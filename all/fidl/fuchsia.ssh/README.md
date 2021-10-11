@@ -136,7 +136,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyEvent.event">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyEvent.event">
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#KeyEventType'>KeyEventType</a></code>
@@ -164,7 +164,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SshAuthorizedKeyEntry.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SshAuthorizedKeyEntry.key">
             <td><code>key</code></td>
             <td>
                 <code>string[8192]</code>
@@ -227,7 +227,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AuthorizedKeys_AddKey_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AuthorizedKeys_AddKey_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AuthorizedKeys_AddKey_Response'>AuthorizedKeys_AddKey_Response</a></code>
@@ -235,6 +236,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="AuthorizedKeys_AddKey_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -249,7 +251,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AuthorizedKeys_RemoveKey_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AuthorizedKeys_RemoveKey_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AuthorizedKeys_RemoveKey_Response'>AuthorizedKeys_RemoveKey_Response</a></code>
@@ -257,6 +260,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="AuthorizedKeys_RemoveKey_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

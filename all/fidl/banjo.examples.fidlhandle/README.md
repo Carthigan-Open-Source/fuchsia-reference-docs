@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SomeStruct.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SomeStruct.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>

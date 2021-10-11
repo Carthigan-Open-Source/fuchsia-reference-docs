@@ -23,7 +23,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DangerousMembers.Abstract">
             <td>1</td>
             <td><code>Abstract</code></td>

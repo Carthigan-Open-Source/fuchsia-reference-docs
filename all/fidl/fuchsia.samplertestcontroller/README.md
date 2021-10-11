@@ -91,7 +91,8 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SamplerTestController_WaitForSample_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SamplerTestController_WaitForSample_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SamplerTestController_WaitForSample_Response'>SamplerTestController_WaitForSample_Response</a></code>
@@ -99,6 +100,7 @@ Type: <code>int32</code>
             <td>
 </td>
         </tr><tr id="SamplerTestController_WaitForSample_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#SamplingError'>SamplingError</a></code>

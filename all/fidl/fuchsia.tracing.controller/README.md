@@ -227,7 +227,7 @@ until finished, then closes the output.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KnownCategory.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KnownCategory.name">
             <td><code>name</code></td>
             <td>
                 <code>string[100]</code>
@@ -433,7 +433,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProviderInfo.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -472,7 +472,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProviderSpec.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -501,7 +501,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StartOptions.buffer_disposition">
             <td>1</td>
             <td><code>buffer_disposition</code></td>
@@ -539,7 +539,7 @@ limit then the extra categories past the limit are discarded.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StopOptions.write_results">
             <td>1</td>
             <td><code>write_results</code></td>
@@ -564,7 +564,7 @@ trace and start a new one.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TerminateOptions.write_results">
             <td>1</td>
             <td><code>write_results</code></td>
@@ -587,7 +587,7 @@ If false then discard trace results.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### TraceConfig  {#TraceConfig data-text="TraceConfig"}
@@ -600,7 +600,7 @@ If false then discard trace results.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TraceConfig.categories">
             <td>1</td>
             <td><code>categories</code></td>
@@ -657,7 +657,8 @@ If false then discard trace results.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_StartTracing_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_StartTracing_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_StartTracing_Response'>Controller_StartTracing_Response</a></code>
@@ -665,6 +666,7 @@ If false then discard trace results.</p>
             <td>
 </td>
         </tr><tr id="Controller_StartTracing_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StartErrorCode'>StartErrorCode</a></code>

@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Peer.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Peer.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -83,7 +83,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Peers.addrs">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Peers.addrs">
             <td><code>addrs</code></td>
             <td>
                 <code>vector&lt;array&gt;</code>
@@ -101,7 +101,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StatsEntry.tx_vector_idx">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StatsEntry.tx_vector_idx">
             <td><code>tx_vector_idx</code></td>
             <td>
                 <code>uint16</code>

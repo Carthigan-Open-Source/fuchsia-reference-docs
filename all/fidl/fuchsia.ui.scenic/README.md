@@ -512,7 +512,7 @@ struct.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScreenshotData.info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScreenshotData.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImageInfo'>ImageInfo</a></code>
@@ -547,7 +547,7 @@ struct.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Present2Args.requested_presentation_time">
             <td>1</td>
             <td><code>requested_presentation_time</code></td>
@@ -618,7 +618,7 @@ least one future time.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionEndpoints.session">
             <td>1</td>
             <td><code>session</code></td>
@@ -691,7 +691,8 @@ Optional.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Command.gfx">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.gfx">
+            <td>1</td>
             <td><code>gfx</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#Command'>Command</a></code>
@@ -699,6 +700,7 @@ Optional.</p>
             <td>
 </td>
         </tr><tr id="Command.">
+            <td>2</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -706,6 +708,7 @@ Optional.</p>
             <td>
 </td>
         </tr><tr id="Command.views">
+            <td>3</td>
             <td><code>views</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Command'>Command</a></code>
@@ -713,6 +716,7 @@ Optional.</p>
             <td>
 </td>
         </tr><tr id="Command.input">
+            <td>4</td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#Command'>Command</a></code>
@@ -727,7 +731,8 @@ Optional.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Event.gfx">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Event.gfx">
+            <td>1</td>
             <td><code>gfx</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#Event'>Event</a></code>
@@ -735,6 +740,7 @@ Optional.</p>
             <td>
 </td>
         </tr><tr id="Event.input">
+            <td>2</td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#InputEvent'>InputEvent</a></code>
@@ -742,6 +748,7 @@ Optional.</p>
             <td>
 </td>
         </tr><tr id="Event.unhandled">
+            <td>3</td>
             <td><code>unhandled</code></td>
             <td>
                 <code><a class='link' href='#Command'>Command</a></code>

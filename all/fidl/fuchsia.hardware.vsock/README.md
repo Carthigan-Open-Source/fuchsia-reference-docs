@@ -320,7 +320,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Addr.local_port">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Addr.local_port">
             <td><code>local_port</code></td>
             <td>
                 <code>uint32</code>

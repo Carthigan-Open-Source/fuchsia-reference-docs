@@ -94,7 +94,7 @@ output[k].buffer[output[k].latency_frames].</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputConfiguration.format">
             <td>1</td>
             <td><code>format</code></td>
@@ -128,7 +128,7 @@ enough space for <code>ProcessorConfiguration.max_frames_per_call</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OutputConfiguration.format">
             <td>1</td>
             <td><code>format</code></td>
@@ -188,7 +188,7 @@ frames followed by infinite silence, the effect will produce up to N +
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProcessOptions.total_applied_gain_db_per_input">
             <td>1</td>
             <td><code>total_applied_gain_db_per_input</code></td>
@@ -216,7 +216,7 @@ should contain a sine wave with amplitude -5.0dB.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProcessorConfiguration.processor">
             <td>1</td>
             <td><code>processor</code></td>
@@ -289,7 +289,8 @@ allowed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Processor_Process_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Processor_Process_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Processor_Process_Response'>Processor_Process_Response</a></code>
@@ -297,6 +298,7 @@ allowed.</p>
             <td>
 </td>
         </tr><tr id="Processor_Process_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

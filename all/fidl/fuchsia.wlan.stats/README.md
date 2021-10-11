@@ -18,7 +18,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AntennaId.freq">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AntennaId.freq">
             <td><code>freq</code></td>
             <td>
                 <code><a class='link' href='#AntennaFreq'>AntennaFreq</a></code>
@@ -45,7 +45,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ApMlmeStats.not_used">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ApMlmeStats.not_used">
             <td><code>not_used</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
@@ -63,7 +63,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClientMlmeStats.svc_msg">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClientMlmeStats.svc_msg">
             <td><code>svc_msg</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
@@ -165,7 +165,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Counter.count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Counter.count">
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>
@@ -191,7 +191,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DispatcherStats.any_packet">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DispatcherStats.any_packet">
             <td><code>any_packet</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
@@ -234,7 +234,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistBucket.bucket_index">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistBucket.bucket_index">
             <td><code>bucket_index</code></td>
             <td>
                 <code>uint16</code>
@@ -263,7 +263,7 @@ described below in the comments for each type.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IfaceStats.dispatcher_stats">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IfaceStats.dispatcher_stats">
             <td><code>dispatcher_stats</code></td>
             <td>
                 <code><a class='link' href='#DispatcherStats'>DispatcherStats</a></code>
@@ -290,7 +290,7 @@ described below in the comments for each type.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoiseFloorHistogram.hist_scope">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoiseFloorHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#HistScope'>HistScope</a></code>
@@ -338,7 +338,7 @@ means there were 50 frames counted that had a noise floor of -90 dBm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PacketCounter.in">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PacketCounter.in">
             <td><code>in</code></td>
             <td>
                 <code><a class='link' href='#Counter'>Counter</a></code>
@@ -397,7 +397,7 @@ means there were 50 frames counted that had a noise floor of -90 dBm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RssiHistogram.hist_scope">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RssiHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#HistScope'>HistScope</a></code>
@@ -448,7 +448,7 @@ where r is defined in [-128, 0] in dBm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RssiStats.hist">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RssiStats.hist">
             <td><code>hist</code></td>
             <td>
                 <code>vector&lt;uint64&gt;[129]</code>
@@ -467,7 +467,7 @@ where r is defined in [-128, 0] in dBm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxRateIndexHistogram.hist_scope">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxRateIndexHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#HistScope'>HistScope</a></code>
@@ -535,7 +535,7 @@ to N-MCS 15 (BW40:SGI).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SnrHistogram.hist_scope">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SnrHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#HistScope'>HistScope</a></code>
@@ -639,7 +639,8 @@ data for just a single antenna.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MlmeStats.client_mlme_stats">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MlmeStats.client_mlme_stats">
+            <td>1</td>
             <td><code>client_mlme_stats</code></td>
             <td>
                 <code><a class='link' href='#ClientMlmeStats'>ClientMlmeStats</a></code>
@@ -647,6 +648,7 @@ data for just a single antenna.</p>
             <td>
 </td>
         </tr><tr id="MlmeStats.ap_mlme_stats">
+            <td>2</td>
             <td><code>ap_mlme_stats</code></td>
             <td>
                 <code><a class='link' href='#ApMlmeStats'>ApMlmeStats</a></code>

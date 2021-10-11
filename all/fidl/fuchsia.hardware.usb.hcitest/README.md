@@ -43,7 +43,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_Run_Response.results">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_Run_Response.results">
             <td><code>results</code></td>
             <td>
                 <code><a class='link' href='#TestResults'>TestResults</a></code>
@@ -61,7 +61,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestResults.received_bulk_packets">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestResults.received_bulk_packets">
             <td><code>received_bulk_packets</code></td>
             <td>
                 <code>uint64</code>
@@ -118,7 +118,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Run_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_Run_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Run_Response'>Device_Run_Response</a></code>
@@ -126,6 +127,7 @@
             <td>
 </td>
         </tr><tr id="Device_Run_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

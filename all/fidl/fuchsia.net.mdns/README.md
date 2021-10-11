@@ -576,7 +576,7 @@ channel being closed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Publication.port">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Publication.port">
             <td><code>port</code></td>
             <td>
                 <code>uint16</code>
@@ -771,7 +771,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceInstance.service">
             <td>1</td>
             <td><code>service</code></td>
@@ -858,7 +858,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceInstance2.service">
             <td>1</td>
             <td><code>service</code></td>
@@ -945,7 +945,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Publisher_PublishServiceInstance2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Publisher_PublishServiceInstance2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Publisher_PublishServiceInstance2_Response'>Publisher_PublishServiceInstance2_Response</a></code>
@@ -953,6 +954,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Publisher_PublishServiceInstance2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -967,7 +969,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Publisher_PublishServiceInstance_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Publisher_PublishServiceInstance_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Publisher_PublishServiceInstance_Response'>Publisher_PublishServiceInstance_Response</a></code>
@@ -975,6 +978,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Publisher_PublishServiceInstance_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

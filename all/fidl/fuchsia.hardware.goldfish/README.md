@@ -766,7 +766,7 @@ drivers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddressSpaceChildDriverPingMessage.offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddressSpaceChildDriverPingMessage.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
@@ -832,7 +832,7 @@ drivers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControlDevice_CreateBuffer2_Response.hw_address_page_offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControlDevice_CreateBuffer2_Response.hw_address_page_offset">
             <td><code>hw_address_page_offset</code></td>
             <td>
                 <code>int32</code>
@@ -858,7 +858,7 @@ drivers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControlDevice_GetBufferHandleInfo_Response.info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControlDevice_GetBufferHandleInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#BufferHandleInfo'>BufferHandleInfo</a></code>
@@ -966,7 +966,7 @@ defined using their format definitions in GL headers.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BufferHandleInfo.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -1004,7 +1004,7 @@ Includes necessary properties of a Vulkan-backed data buffer.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateBuffer2Params.size">
             <td>1</td>
             <td><code>size</code></td>
@@ -1060,7 +1060,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateColorBuffer2Params.width">
             <td>1</td>
             <td><code>width</code></td>
@@ -1138,7 +1138,8 @@ bit, this argument is ignored.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_CreateBuffer2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_CreateBuffer2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ControlDevice_CreateBuffer2_Response'>ControlDevice_CreateBuffer2_Response</a></code>
@@ -1146,6 +1147,7 @@ bit, this argument is ignored.</p>
             <td>
 </td>
         </tr><tr id="ControlDevice_CreateBuffer2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1160,7 +1162,8 @@ bit, this argument is ignored.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_CreateSyncFence_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_CreateSyncFence_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ControlDevice_CreateSyncFence_Response'>ControlDevice_CreateSyncFence_Response</a></code>
@@ -1168,6 +1171,7 @@ bit, this argument is ignored.</p>
             <td>
 </td>
         </tr><tr id="ControlDevice_CreateSyncFence_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1182,7 +1186,8 @@ bit, this argument is ignored.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_GetBufferHandleInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_GetBufferHandleInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ControlDevice_GetBufferHandleInfo_Response'>ControlDevice_GetBufferHandleInfo_Response</a></code>
@@ -1190,6 +1195,7 @@ bit, this argument is ignored.</p>
             <td>
 </td>
         </tr><tr id="ControlDevice_GetBufferHandleInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

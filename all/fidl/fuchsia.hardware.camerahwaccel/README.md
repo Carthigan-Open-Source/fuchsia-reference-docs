@@ -82,7 +82,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameAvailableInfo.frame_status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameAvailableInfo.frame_status">
             <td><code>frame_status</code></td>
             <td>
                 <code><a class='link' href='#FrameStatus'>FrameStatus</a></code>
@@ -116,7 +116,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameMetadata.timestamp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameMetadata.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code>uint64</code>

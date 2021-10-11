@@ -356,7 +356,7 @@ FIDL interface.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OperatingPoint.opp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OperatingPoint.opp">
             <td><code>opp</code></td>
             <td>
                 <code>[16]</code>
@@ -394,7 +394,7 @@ FIDL interface.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OperatingPointEntry.freq_hz">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OperatingPointEntry.freq_hz">
             <td><code>freq_hz</code></td>
             <td>
                 <code>uint32</code>
@@ -422,7 +422,7 @@ FIDL interface.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalDeviceInfo.active_cooling">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalDeviceInfo.active_cooling">
             <td><code>active_cooling</code></td>
             <td>
                 <code>bool</code>
@@ -505,7 +505,7 @@ FIDL interface.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalInfo.state">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalInfo.state">
             <td><code>state</code></td>
             <td>
                 <code>uint32</code>
@@ -561,7 +561,7 @@ FIDL interface.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalTemperatureInfo.up_temp_celsius">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalTemperatureInfo.up_temp_celsius">
             <td><code>up_temp_celsius</code></td>
             <td>
                 <code>float32</code>

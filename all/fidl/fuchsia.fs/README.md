@@ -127,7 +127,7 @@ representing a connection to that node.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Query_GetInfo_Response.info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Query_GetInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#FilesystemInfo'>FilesystemInfo</a></code>
@@ -206,7 +206,7 @@ should leave it absent.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FilesystemInfo.total_bytes">
             <td>1</td>
             <td><code>total_bytes</code></td>
@@ -321,7 +321,8 @@ volume manager. Note that this value may change in the mean time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Query_GetInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Query_GetInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Query_GetInfo_Response'>Query_GetInfo_Response</a></code>
@@ -329,6 +330,7 @@ volume manager. Note that this value may change in the mean time.</p>
             <td>
 </td>
         </tr><tr id="Query_GetInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

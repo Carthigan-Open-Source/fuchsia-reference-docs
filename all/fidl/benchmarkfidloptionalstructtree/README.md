@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalStructTree.left">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalStructTree.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#OptionalStructTree'>OptionalStructTree</a>?</code>

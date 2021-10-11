@@ -165,7 +165,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InstanceDevice_SubscribeToLifecycle_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InstanceDevice_SubscribeToLifecycle_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InstanceDevice_SubscribeToLifecycle_Response'>InstanceDevice_SubscribeToLifecycle_Response</a></code>
@@ -173,6 +174,7 @@
             <td>
 </td>
         </tr><tr id="InstanceDevice_SubscribeToLifecycle_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -187,7 +189,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_CreateDevice_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_CreateDevice_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_CreateDevice_Response'>TestDevice_CreateDevice_Response</a></code>
@@ -195,6 +198,7 @@
             <td>
 </td>
         </tr><tr id="TestDevice_CreateDevice_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

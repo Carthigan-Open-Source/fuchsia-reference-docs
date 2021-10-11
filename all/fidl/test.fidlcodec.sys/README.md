@@ -337,7 +337,7 @@ and its size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Buffer.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Buffer.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -366,7 +366,7 @@ than the physical size of the vmo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentOptions.inherit_parent_services">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentOptions.inherit_parent_services">
             <td><code>inherit_parent_services</code></td>
             <td>
                 <code>bool</code>
@@ -408,7 +408,7 @@ than the physical size of the vmo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileDescriptor.type0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileDescriptor.type0">
             <td><code>type0</code></td>
             <td>
                 <code>int32</code>
@@ -466,7 +466,7 @@ than the physical size of the vmo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlatNamespace.paths">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlatNamespace.paths">
             <td><code>paths</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -492,7 +492,7 @@ than the physical size of the vmo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.url">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.url">
             <td><code>url</code></td>
             <td>
                 <code>string</code>
@@ -558,7 +558,7 @@ than the physical size of the vmo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Package.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Package.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Buffer'>Buffer</a>?</code>
@@ -592,7 +592,7 @@ than the physical size of the vmo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProgramMetadata.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProgramMetadata.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
@@ -618,7 +618,7 @@ than the physical size of the vmo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceList.names">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceList.names">
             <td><code>names</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -652,7 +652,7 @@ than the physical size of the vmo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartupInfo.launch_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartupInfo.launch_info">
             <td><code>launch_info</code></td>
             <td>
                 <code><a class='link' href='#LaunchInfo'>LaunchInfo</a></code>

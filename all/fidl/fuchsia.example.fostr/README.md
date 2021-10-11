@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyStruct.nums">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyStruct.nums">
             <td><code>nums</code></td>
             <td>
                 <code>vector&lt;int32&gt;[10]?</code>
@@ -98,7 +98,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SimpleTable.x">
             <td>1</td>
             <td><code>x</code></td>
@@ -159,7 +159,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MyUnion.i">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MyUnion.i">
+            <td>1</td>
             <td><code>i</code></td>
             <td>
                 <code>int32</code>
@@ -167,6 +168,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MyUnion.b">
+            <td>2</td>
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -174,6 +176,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MyUnion.">
+            <td>3</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -181,6 +184,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MyUnion.my_uint8">
+            <td>4</td>
             <td><code>my_uint8</code></td>
             <td>
                 <code>uint8</code>
@@ -188,6 +192,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MyUnion.my_int8">
+            <td>5</td>
             <td><code>my_int8</code></td>
             <td>
                 <code>int8</code>
@@ -202,7 +207,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MyXunion.i">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MyXunion.i">
+            <td>1</td>
             <td><code>i</code></td>
             <td>
                 <code>int32</code>
@@ -210,6 +216,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MyXunion.b">
+            <td>2</td>
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -217,6 +224,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MyXunion.">
+            <td>3</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -224,6 +232,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MyXunion.my_uint8">
+            <td>4</td>
             <td><code>my_uint8</code></td>
             <td>
                 <code>uint8</code>
@@ -231,6 +240,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MyXunion.my_int8">
+            <td>5</td>
             <td><code>my_int8</code></td>
             <td>
                 <code>int8</code>

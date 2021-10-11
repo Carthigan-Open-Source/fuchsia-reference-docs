@@ -78,7 +78,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MutableField.some_string">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MutableField.some_string">
             <td><code>some_string</code></td>
             <td>
                 <code>string</code>
@@ -112,7 +112,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SomeType.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SomeType.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -130,7 +130,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorFieldInStruct.the_vector">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorFieldInStruct.the_vector">
             <td><code>the_vector</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SomeType'>SomeType</a>&gt;</code>

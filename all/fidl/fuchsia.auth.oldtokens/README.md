@@ -63,7 +63,7 @@ to make requests on the user's behalf.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Credential.user_id">
             <td>1</td>
             <td><code>user_id</code></td>

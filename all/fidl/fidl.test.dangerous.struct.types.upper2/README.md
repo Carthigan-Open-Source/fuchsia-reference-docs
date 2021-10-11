@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ALIGNAS.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ALIGNAS.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AS.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AS.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -53,7 +53,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ATOMIC_CANCEL.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ATOMIC_CANCEL.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -71,7 +71,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AWAIT.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AWAIT.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -89,7 +89,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BOOL.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BOOL.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -107,7 +107,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CASE.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CASE.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -125,7 +125,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CHAR16_T.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CHAR16_T.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -143,7 +143,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="COMPL.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="COMPL.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -161,7 +161,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CONSTEXPR.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CONSTEXPR.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -179,7 +179,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CO_AWAIT.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CO_AWAIT.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -197,7 +197,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CRATE.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CRATE.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -215,7 +215,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DEFAULT.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DEFAULT.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -233,7 +233,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DO.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DO.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -251,7 +251,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DangerousMembers.f0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DangerousMembers.f0">
             <td><code>f0</code></td>
             <td>
                 <code><a class='link' href='#ALIGNAS'>ALIGNAS</a></code>
@@ -701,7 +701,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ELSE.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ELSE.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -719,7 +719,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ENUM.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ENUM.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -737,7 +737,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EXPORT.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EXPORT.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -755,7 +755,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FACTORY.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FACTORY.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -773,7 +773,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FINAL.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FINAL.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -791,7 +791,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FOR.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FOR.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -809,7 +809,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FUTURE.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FUTURE.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -827,7 +827,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GOTO.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GOTO.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -845,7 +845,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IMPL.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IMPL.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -863,7 +863,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="INDEX.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="INDEX.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -881,7 +881,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="INT32.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="INT32.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -899,7 +899,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="INTERNAL_TAG.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="INTERNAL_TAG.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -917,7 +917,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LIBRARY.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LIBRARY.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -935,7 +935,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MACRO.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MACRO.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -953,7 +953,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MOD.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MOD.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -971,7 +971,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MUTABLE.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MUTABLE.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -989,7 +989,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NOT_EQ.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NOT_EQ.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1007,7 +1007,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NO_SUCH_METHOD.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NO_SUCH_METHOD.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1025,7 +1025,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OBJECT.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OBJECT.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1043,7 +1043,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ON_OPEN.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ON_OPEN.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1061,7 +1061,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OR_EQ.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OR_EQ.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1079,7 +1079,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PRIV.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PRIV.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1097,7 +1097,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PROXY.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PROXY.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1115,7 +1115,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RANGE.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RANGE.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1133,7 +1133,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="REQUIRES.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="REQUIRES.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1151,7 +1151,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RHS.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RHS.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1169,7 +1169,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SELF.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SELF.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1187,7 +1187,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SHORT.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SHORT.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1205,7 +1205,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="STATIC.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="STATIC.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1223,7 +1223,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="STRING.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="STRING.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1241,7 +1241,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SWITCH.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SWITCH.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1259,7 +1259,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="THREAD_LOCAL.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="THREAD_LOCAL.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1277,7 +1277,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TRY.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TRY.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1295,7 +1295,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TYPENAME.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TYPENAME.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1313,7 +1313,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UINT64.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UINT64.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1331,7 +1331,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UNKNOWN_BYTES.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UNKNOWN_BYTES.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1349,7 +1349,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UNSIZED.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UNSIZED.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1367,7 +1367,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VALUE_OF.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VALUE_OF.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1385,7 +1385,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VEC.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VEC.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1403,7 +1403,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WCHAR_T.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WCHAR_T.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1421,7 +1421,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WITH.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WITH.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1439,7 +1439,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="YIELD.member">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="YIELD.member">
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>

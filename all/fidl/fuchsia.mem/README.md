@@ -22,7 +22,7 @@ property.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Buffer.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Buffer.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -55,7 +55,7 @@ the beginning of the VMO, use <code>Range</code> rather than buffer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -111,7 +111,8 @@ need to be provided out-of-line in a <code>Buffer</code>).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Data.bytes">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Data.bytes">
+            <td>1</td>
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -120,6 +121,7 @@ need to be provided out-of-line in a <code>Buffer</code>).</p>
 
 </td>
         </tr><tr id="Data.buffer">
+            <td>2</td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='#Buffer'>Buffer</a></code>

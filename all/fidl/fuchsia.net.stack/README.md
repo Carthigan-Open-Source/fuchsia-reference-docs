@@ -487,7 +487,7 @@ call is processed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthernetDeviceDefinition.network_device">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthernetDeviceDefinition.network_device">
             <td><code>network_device</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a></code>
@@ -516,7 +516,7 @@ call is processed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ForwardingEntry.subnet">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ForwardingEntry.subnet">
             <td><code>subnet</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
@@ -544,7 +544,7 @@ call is processed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterfaceInfo.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterfaceInfo.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
@@ -575,7 +575,7 @@ instances.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterfaceProperties.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterfaceProperties.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
@@ -669,7 +669,7 @@ accessing the interface using netdump.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_AddEthernetInterface_Response.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_AddEthernetInterface_Response.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
@@ -703,7 +703,7 @@ accessing the interface using netdump.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_AddInterface_Response.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_AddInterface_Response.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
@@ -761,7 +761,7 @@ accessing the interface using netdump.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_GetInterfaceInfo_Response.info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_GetInterfaceInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#InterfaceInfo'>InterfaceInfo</a></code>
@@ -779,7 +779,7 @@ accessing the interface using netdump.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_GetInterfaceIpForwarding_Response.enabled">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_GetInterfaceIpForwarding_Response.enabled">
             <td><code>enabled</code></td>
             <td>
                 <code>bool</code>
@@ -912,7 +912,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InterfaceConfig.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -954,7 +954,8 @@ identifier for the interface hardware.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceDefinition.ip">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceDefinition.ip">
+            <td>1</td>
             <td><code>ip</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a></code>
@@ -965,6 +966,7 @@ irrelevant to the <code>Stack</code>.</p>
 
 </td>
         </tr><tr id="DeviceDefinition.ethernet">
+            <td>2</td>
             <td><code>ethernet</code></td>
             <td>
                 <code><a class='link' href='#EthernetDeviceDefinition'>EthernetDeviceDefinition</a></code>
@@ -983,7 +985,8 @@ frames. Its MAC address and MAC filtering is controlled by
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ForwardingDestination.device_id">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ForwardingDestination.device_id">
+            <td>1</td>
             <td><code>device_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
@@ -993,6 +996,7 @@ forwarded.</p>
 
 </td>
         </tr><tr id="ForwardingDestination.next_hop">
+            <td>2</td>
             <td><code>next_hop</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -1009,7 +1013,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_AddEthernetInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_AddEthernetInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_AddEthernetInterface_Response'>Stack_AddEthernetInterface_Response</a></code>
@@ -1017,6 +1022,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_AddEthernetInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1031,7 +1037,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_AddForwardingEntry_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_AddForwardingEntry_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_AddForwardingEntry_Response'>Stack_AddForwardingEntry_Response</a></code>
@@ -1039,6 +1046,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_AddForwardingEntry_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1053,7 +1061,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_AddInterfaceAddress_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_AddInterfaceAddress_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_AddInterfaceAddress_Response'>Stack_AddInterfaceAddress_Response</a></code>
@@ -1061,6 +1070,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_AddInterfaceAddress_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1075,7 +1085,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_AddInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_AddInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_AddInterface_Response'>Stack_AddInterface_Response</a></code>
@@ -1083,6 +1094,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_AddInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1097,7 +1109,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_DelEthernetInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_DelEthernetInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_DelEthernetInterface_Response'>Stack_DelEthernetInterface_Response</a></code>
@@ -1105,6 +1118,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_DelEthernetInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1119,7 +1133,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_DelForwardingEntry_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_DelForwardingEntry_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_DelForwardingEntry_Response'>Stack_DelForwardingEntry_Response</a></code>
@@ -1127,6 +1142,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_DelForwardingEntry_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1141,7 +1157,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_DelInterfaceAddress_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_DelInterfaceAddress_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_DelInterfaceAddress_Response'>Stack_DelInterfaceAddress_Response</a></code>
@@ -1149,6 +1166,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_DelInterfaceAddress_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1163,7 +1181,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_DisableInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_DisableInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_DisableInterface_Response'>Stack_DisableInterface_Response</a></code>
@@ -1171,6 +1190,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_DisableInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1185,7 +1205,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_EnableInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_EnableInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_EnableInterface_Response'>Stack_EnableInterface_Response</a></code>
@@ -1193,6 +1214,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_EnableInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1207,7 +1229,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_GetInterfaceInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_GetInterfaceInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_GetInterfaceInfo_Response'>Stack_GetInterfaceInfo_Response</a></code>
@@ -1215,6 +1238,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_GetInterfaceInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1229,7 +1253,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_GetInterfaceIpForwarding_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_GetInterfaceIpForwarding_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_GetInterfaceIpForwarding_Response'>Stack_GetInterfaceIpForwarding_Response</a></code>
@@ -1237,6 +1262,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_GetInterfaceIpForwarding_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1251,7 +1277,8 @@ entry.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_SetInterfaceIpForwarding_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_SetInterfaceIpForwarding_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_SetInterfaceIpForwarding_Response'>Stack_SetInterfaceIpForwarding_Response</a></code>
@@ -1259,6 +1286,7 @@ entry.</p>
             <td>
 </td>
         </tr><tr id="Stack_SetInterfaceIpForwarding_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

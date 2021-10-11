@@ -90,7 +90,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NullableUnionCollision.foo">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NullableUnionCollision.foo">
+            <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>uint32</code>
@@ -105,7 +106,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionCollision.foo">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionCollision.foo">
+            <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>uint32</code>

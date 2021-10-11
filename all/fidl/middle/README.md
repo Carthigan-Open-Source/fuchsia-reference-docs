@@ -65,7 +65,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Bar.f">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Bar.f">
             <td><code>f</code></td>
             <td>
                 <code><a class='link' href='../bottom/'>bottom</a>/<a class='link' href='../bottom/#Foo'>Foo</a></code>

@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructField16.field1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructField16.field1">
             <td><code>field1</code></td>
             <td>
                 <code>uint8</code>
@@ -155,7 +155,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructField256.field1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructField256.field1">
             <td><code>field1</code></td>
             <td>
                 <code>uint8</code>

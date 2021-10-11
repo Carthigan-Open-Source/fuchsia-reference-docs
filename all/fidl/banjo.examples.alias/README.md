@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SomeStruct.one">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SomeStruct.one">
             <td><code>one</code></td>
             <td>
                 <code>uint16</code>

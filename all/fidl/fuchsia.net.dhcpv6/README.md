@@ -171,7 +171,7 @@ epitaph if the client cannot be created.</li>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AddressAssignmentConfig.non_temporary_address_config">
             <td>1</td>
             <td><code>non_temporary_address_config</code></td>
@@ -197,7 +197,7 @@ addresses will be negotiated).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AddressConfig.address_count">
             <td>1</td>
             <td><code>address_count</code></td>
@@ -242,7 +242,7 @@ provided.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ClientConfig.address_assignment_config">
             <td>1</td>
             <td><code>address_assignment_config</code></td>
@@ -278,7 +278,7 @@ information will be requested).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InformationConfig.dns_servers">
             <td>1</td>
             <td><code>dns_servers</code></td>
@@ -301,7 +301,7 @@ information will be requested).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NewClientParams.interface_id">
             <td>1</td>
             <td><code>interface_id</code></td>
@@ -363,7 +363,8 @@ information, or if it contains invalid fields.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Client_Shutdown_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Client_Shutdown_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Client_Shutdown_Response'>Client_Shutdown_Response</a></code>
@@ -371,6 +372,7 @@ information, or if it contains invalid fields.</p>
             <td>
 </td>
         </tr><tr id="Client_Shutdown_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

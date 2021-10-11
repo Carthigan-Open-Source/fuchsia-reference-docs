@@ -195,7 +195,7 @@ a device's media pipeline.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioMixGroup.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioMixGroup.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
@@ -271,7 +271,7 @@ additional rechannelization.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Volume.level">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Volume.level">
             <td><code>level</code></td>
             <td>
                 <code>float32</code>
@@ -361,7 +361,7 @@ renderer is explicitly created with fuchsia.ultrasound.Factory.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AudioDeviceTuningProfile.pipeline">
             <td>1</td>
             <td><code>pipeline</code></td>
@@ -395,7 +395,7 @@ name. For example, an 'equalizer' effect type can be instantiated twice as
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AudioEffectConfig.instance_name">
             <td>1</td>
             <td><code>instance_name</code></td>
@@ -447,7 +447,7 @@ such as module 'google_audio_effects.so' with name 'equalizer'.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AudioEffectType.module_name">
             <td>1</td>
             <td><code>module_name</code></td>

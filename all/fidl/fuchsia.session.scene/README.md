@@ -101,7 +101,8 @@ of <code>Manager</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Manager_RequestFocus_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Manager_RequestFocus_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Manager_RequestFocus_Response'>Manager_RequestFocus_Response</a></code>
@@ -109,6 +110,7 @@ of <code>Manager</code>.</p>
             <td>
 </td>
         </tr><tr id="Manager_RequestFocus_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Error'>Error</a></code>

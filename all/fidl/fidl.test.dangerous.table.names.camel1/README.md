@@ -23,7 +23,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Abstract.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -43,7 +43,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AndEq.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -63,7 +63,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Async.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -83,7 +83,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Auto.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -103,7 +103,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Bitor.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -123,7 +123,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Bytes.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -143,7 +143,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Char.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -163,7 +163,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Clone.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -183,7 +183,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CodingTraits.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -203,7 +203,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConstCast.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -223,7 +223,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Covariant.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -243,7 +243,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DangerousMembers.f0">
             <td>1</td>
             <td><code>f0</code></td>
@@ -695,7 +695,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Decoder.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -715,7 +715,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Delete.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -735,7 +735,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DynamicCast.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -755,7 +755,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EnsureValuesInstantiated.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -775,7 +775,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Explicit.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -795,7 +795,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="External.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -815,7 +815,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FidlType.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -835,7 +835,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Fn.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -855,7 +855,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Func.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -875,7 +875,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Go.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -895,7 +895,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="If.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -915,7 +915,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="In.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -935,7 +935,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Int16.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -955,7 +955,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Interface.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -975,7 +975,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Lhs.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -995,7 +995,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Loop.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1015,7 +1015,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Mixin.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1035,7 +1035,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Mut.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1055,7 +1055,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="New.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1075,7 +1075,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Not.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1095,7 +1095,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Num.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1115,7 +1115,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Ok.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1135,7 +1135,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Or.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1155,7 +1155,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Part.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1175,7 +1175,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Protected.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1195,7 +1195,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Pure.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1215,7 +1215,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReinterpretCast.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1235,7 +1235,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Return.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1255,7 +1255,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Select.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1275,7 +1275,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SetController.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1295,7 +1295,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Some.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1315,7 +1315,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Stream.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1335,7 +1335,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Super.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1355,7 +1355,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="This.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1375,7 +1375,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Trait.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1395,7 +1395,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Typeid.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1415,7 +1415,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Uint32.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1435,7 +1435,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Unknown.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1455,7 +1455,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Unsigned.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1475,7 +1475,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Value.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1495,7 +1495,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Var.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1515,7 +1515,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Volatile.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1535,7 +1535,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="While.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -1555,7 +1555,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Xunion.member">
             <td>1</td>
             <td><code>member</code></td>

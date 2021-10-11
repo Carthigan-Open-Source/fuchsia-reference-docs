@@ -25,7 +25,7 @@ subsequent tables to cross over 64 KiB.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LargeTable.filler">
             <td>1</td>
             <td><code>filler</code></td>
@@ -53,7 +53,7 @@ subsequent tables to cross over 64 KiB.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Overflow.placeholder">
             <td>1</td>
             <td><code>placeholder</code></td>

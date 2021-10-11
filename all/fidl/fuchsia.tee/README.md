@@ -149,7 +149,7 @@ Applications. This structure matches the UUID type as defined by RFC4122.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uuid.time_low">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uuid.time_low">
             <td><code>time_low</code></td>
             <td>
                 <code>uint32</code>
@@ -260,7 +260,7 @@ return code.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Buffer.direction">
             <td>1</td>
             <td><code>direction</code></td>
@@ -314,7 +314,7 @@ Buffer.size to the number of bytes written.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OpResult.return_code">
             <td>1</td>
             <td><code>return_code</code></td>
@@ -350,7 +350,7 @@ Buffer.size to the number of bytes written.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OsInfo.uuid">
             <td>1</td>
             <td><code>uuid</code></td>
@@ -386,7 +386,7 @@ Buffer.size to the number of bytes written.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OsRevision.major">
             <td>1</td>
             <td><code>major</code></td>
@@ -415,7 +415,7 @@ Buffer.size to the number of bytes written.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Value.direction">
             <td>1</td>
             <td><code>direction</code></td>
@@ -466,7 +466,8 @@ the calling convention.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Parameter.none">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Parameter.none">
+            <td>1</td>
             <td><code>none</code></td>
             <td>
                 <code><a class='link' href='#None'>None</a></code>
@@ -474,6 +475,7 @@ the calling convention.</p>
             <td>
 </td>
         </tr><tr id="Parameter.buffer">
+            <td>2</td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='#Buffer'>Buffer</a></code>
@@ -481,6 +483,7 @@ the calling convention.</p>
             <td>
 </td>
         </tr><tr id="Parameter.value">
+            <td>3</td>
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>

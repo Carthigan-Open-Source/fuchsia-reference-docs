@@ -320,7 +320,7 @@ this is going to move into the device FIDL API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GUID.data1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GUID.data1">
             <td><code>data1</code></td>
             <td>
                 <code>uint32</code>
@@ -364,7 +364,7 @@ a partition.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GUID.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GUID.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8[16]</code>

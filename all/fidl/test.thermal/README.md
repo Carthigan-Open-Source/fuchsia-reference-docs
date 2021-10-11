@@ -77,7 +77,7 @@ fuchsia.thermal.Agent.SetThermalState call has completed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubscriberInfo.actor_type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubscriberInfo.actor_type">
             <td><code>actor_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.thermal/'>fuchsia.thermal</a>/<a class='link' href='../fuchsia.thermal/#ActorType'>ActorType</a></code>

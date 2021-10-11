@@ -1401,7 +1401,7 @@ to determine what that actually means.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AccessibilitySettings.audio_description">
             <td>1</td>
             <td><code>audio_description</code></td>
@@ -1468,7 +1468,7 @@ that explains what is happening visually while there is no dialogue.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AudioInput.muted">
             <td>1</td>
             <td><code>muted</code></td>
@@ -1489,7 +1489,7 @@ that explains what is happening visually while there is no dialogue.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AudioSettings.streams">
             <td>1</td>
             <td><code>streams</code></td>
@@ -1520,7 +1520,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AudioStreamSettings.stream">
             <td>1</td>
             <td><code>stream</code></td>
@@ -1561,7 +1561,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CaptionFontStyle.family">
             <td>1</td>
             <td><code>family</code></td>
@@ -1613,7 +1613,7 @@ establishes). Size should be a finite number.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CaptionsSettings.for_media">
             <td>1</td>
             <td><code>for_media</code></td>
@@ -1675,7 +1675,7 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceState.toggle_flags">
             <td>1</td>
             <td><code>toggle_flags</code></td>
@@ -1704,7 +1704,7 @@ for the screen. This level will be maintained while in manual mode.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DisplaySettings.auto_brightness">
             <td>1</td>
             <td><code>auto_brightness</code></td>
@@ -1780,7 +1780,7 @@ negative infinity will cause SetDisplayInfo to fail with INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DoNotDisturbSettings.user_initiated_do_not_disturb">
             <td>1</td>
             <td><code>user_initiated_do_not_disturb</code></td>
@@ -1824,7 +1824,7 @@ fields.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FactoryResetSettings.is_local_reset_allowed">
             <td>1</td>
             <td><code>is_local_reset_allowed</code></td>
@@ -1848,7 +1848,7 @@ by the combination of device_name and device_type.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputDevice.device_name">
             <td>1</td>
             <td><code>device_name</code></td>
@@ -1907,7 +1907,7 @@ of the source states.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputDeviceSettings.microphone">
             <td>1</td>
             <td><code>microphone</code></td>
@@ -1933,7 +1933,7 @@ DeviceType::Microphone -&gt; &quot;microphone&quot;.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputSettings.devices">
             <td>1</td>
             <td><code>devices</code></td>
@@ -1955,7 +1955,7 @@ software state of an InputDevice.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputState.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1992,7 +1992,7 @@ software state of an InputDevice.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="IntlSettings.locales">
             <td>1</td>
             <td><code>locales</code></td>
@@ -2042,7 +2042,7 @@ lights.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LightGroup.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -2094,7 +2094,7 @@ visible until the light group is back on.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LightSensorData.illuminance_lux">
             <td>1</td>
             <td><code>illuminance_lux</code></td>
@@ -2125,7 +2125,7 @@ visible until the light group is back on.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LightState.value">
             <td>1</td>
             <td><code>value</code></td>
@@ -2146,7 +2146,7 @@ visible until the light group is back on.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Microphone.muted">
             <td>1</td>
             <td><code>muted</code></td>
@@ -2173,7 +2173,7 @@ turns the microphone off.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NightModeSettings.night_mode_enabled">
             <td>1</td>
             <td><code>night_mode_enabled</code></td>
@@ -2194,7 +2194,7 @@ turns the microphone off.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PrivacySettings.user_data_sharing_consent">
             <td>1</td>
             <td><code>user_data_sharing_consent</code></td>
@@ -2216,7 +2216,7 @@ metrics collection and crash reporting.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SetupSettings.enabled_configuration_interfaces">
             <td>1</td>
             <td><code>enabled_configuration_interfaces</code></td>
@@ -2239,7 +2239,7 @@ over during setup.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SourceState.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -2267,7 +2267,7 @@ over during setup.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Theme.theme_type">
             <td>1</td>
             <td><code>theme_type</code></td>
@@ -2295,7 +2295,7 @@ over during setup.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Volume.level">
             <td>1</td>
             <td><code>level</code></td>
@@ -2329,7 +2329,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Accessibility_Set_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Accessibility_Set_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Accessibility_Set_Response'>Accessibility_Set_Response</a></code>
@@ -2337,6 +2338,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Accessibility_Set_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2351,7 +2353,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Audio_Set_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Audio_Set_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Audio_Set_Response'>Audio_Set_Response</a></code>
@@ -2359,6 +2362,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Audio_Set_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2373,7 +2377,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Display_Set_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Display_Set_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Display_Set_Response'>Display_Set_Response</a></code>
@@ -2381,6 +2386,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Display_Set_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2395,7 +2401,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DoNotDisturb_Set_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DoNotDisturb_Set_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DoNotDisturb_Set_Response'>DoNotDisturb_Set_Response</a></code>
@@ -2403,6 +2410,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="DoNotDisturb_Set_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2417,7 +2425,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FactoryReset_Set_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FactoryReset_Set_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryReset_Set_Response'>FactoryReset_Set_Response</a></code>
@@ -2425,6 +2434,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="FactoryReset_Set_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2439,7 +2449,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Input_SetStates_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Input_SetStates_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Input_SetStates_Response'>Input_SetStates_Response</a></code>
@@ -2447,6 +2458,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Input_SetStates_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2461,7 +2473,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Input_Set_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Input_Set_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Input_Set_Response'>Input_Set_Response</a></code>
@@ -2469,6 +2482,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Input_Set_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2483,7 +2497,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Intl_Set_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Intl_Set_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Intl_Set_Response'>Intl_Set_Response</a></code>
@@ -2491,6 +2506,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Intl_Set_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2507,7 +2523,8 @@ depending on the light's LightType.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LightValue.on">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LightValue.on">
+            <td>1</td>
             <td><code>on</code></td>
             <td>
                 <code>bool</code>
@@ -2516,6 +2533,7 @@ depending on the light's LightType.</p>
 
 </td>
         </tr><tr id="LightValue.brightness">
+            <td>2</td>
             <td><code>brightness</code></td>
             <td>
                 <code>float64</code>
@@ -2527,6 +2545,7 @@ fail with INVALID_VALUE.</p>
 
 </td>
         </tr><tr id="LightValue.color">
+            <td>3</td>
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
@@ -2545,7 +2564,8 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_SetLightGroupValues_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetLightGroupValues_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetLightGroupValues_Response'>Light_SetLightGroupValues_Response</a></code>
@@ -2553,6 +2573,7 @@ INVALID_VALUE.</p>
             <td>
 </td>
         </tr><tr id="Light_SetLightGroupValues_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -2567,7 +2588,8 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NightMode_Set_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NightMode_Set_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NightMode_Set_Response'>NightMode_Set_Response</a></code>
@@ -2575,6 +2597,7 @@ INVALID_VALUE.</p>
             <td>
 </td>
         </tr><tr id="NightMode_Set_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2589,7 +2612,8 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Privacy_Set_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Privacy_Set_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Privacy_Set_Response'>Privacy_Set_Response</a></code>
@@ -2597,6 +2621,7 @@ INVALID_VALUE.</p>
             <td>
 </td>
         </tr><tr id="Privacy_Set_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2611,7 +2636,8 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Setup_Set2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Setup_Set2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Setup_Set2_Response'>Setup_Set2_Response</a></code>
@@ -2619,6 +2645,7 @@ INVALID_VALUE.</p>
             <td>
 </td>
         </tr><tr id="Setup_Set2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2633,7 +2660,8 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Setup_Set_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Setup_Set_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Setup_Set_Response'>Setup_Set_Response</a></code>
@@ -2641,6 +2669,7 @@ INVALID_VALUE.</p>
             <td>
 </td>
         </tr><tr id="Setup_Set_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

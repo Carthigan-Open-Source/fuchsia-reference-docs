@@ -377,7 +377,7 @@ attempting to reconnect by itself, there's not need for caller to intervene for 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ActiveScanRequest.ssids">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ActiveScanRequest.ssids">
             <td><code>ssids</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[16]</code>
@@ -403,7 +403,7 @@ attempting to reconnect by itself, there's not need for caller to intervene for 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ap.ssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ap.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
@@ -437,7 +437,7 @@ attempting to reconnect by itself, there's not need for caller to intervene for 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ApConfig.ssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ApConfig.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
@@ -471,7 +471,7 @@ attempting to reconnect by itself, there's not need for caller to intervene for 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ApStatusResponse.running_ap">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ApStatusResponse.running_ap">
             <td><code>running_ap</code></td>
             <td>
                 <code><a class='link' href='#Ap'>Ap</a>?</code>
@@ -489,7 +489,7 @@ attempting to reconnect by itself, there's not need for caller to intervene for 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClientSme_WmmStatus_Response.resp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClientSme_WmmStatus_Response.resp">
             <td><code>resp</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#WmmStatusResponse'>WmmStatusResponse</a></code>
@@ -507,7 +507,7 @@ attempting to reconnect by itself, there's not need for caller to intervene for 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectRequest.ssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectRequest.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
@@ -569,7 +569,7 @@ currently SoftMAC still honor this argument.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectResult.code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectResult.code">
             <td><code>code</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
@@ -607,7 +607,7 @@ If it's true, the result comes from an SME-initiated reconnection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisconnectInfo.is_sme_reconnecting">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisconnectInfo.is_sme_reconnecting">
             <td><code>is_sme_reconnecting</code></td>
             <td>
                 <code>bool</code>
@@ -653,7 +653,7 @@ If it's true, the result comes from an SME-initiated reconnection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshConfig.mesh_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshConfig.mesh_id">
             <td><code>mesh_id</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -687,7 +687,7 @@ If it's true, the result comes from an SME-initiated reconnection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioConfig.override_phy">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioConfig.override_phy">
             <td><code>override_phy</code></td>
             <td>
                 <code>bool</code>
@@ -745,7 +745,7 @@ If it's true, the result comes from an SME-initiated reconnection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanError.code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanError.code">
             <td><code>code</code></td>
             <td>
                 <code><a class='link' href='#ScanErrorCode'>ScanErrorCode</a></code>
@@ -771,7 +771,7 @@ If it's true, the result comes from an SME-initiated reconnection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResult.compatible">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResult.compatible">
             <td><code>compatible</code></td>
             <td>
                 <code>bool</code>
@@ -805,7 +805,7 @@ If it's true, the result comes from an SME-initiated reconnection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServingApInfo.bssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServingApInfo.bssid">
             <td><code>bssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1242,7 +1242,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ClientSme_WmmStatus_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ClientSme_WmmStatus_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ClientSme_WmmStatus_Response'>ClientSme_WmmStatus_Response</a></code>
@@ -1250,6 +1251,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="ClientSme_WmmStatus_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>int32</code>
@@ -1264,7 +1266,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ClientStatusResponse.connected">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ClientStatusResponse.connected">
+            <td>1</td>
             <td><code>connected</code></td>
             <td>
                 <code><a class='link' href='#ServingApInfo'>ServingApInfo</a></code>
@@ -1272,6 +1275,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="ClientStatusResponse.connecting">
+            <td>2</td>
             <td><code>connecting</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
@@ -1279,6 +1283,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="ClientStatusResponse.idle">
+            <td>3</td>
             <td><code>idle</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1294,7 +1299,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Credential.none">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Credential.none">
+            <td>1</td>
             <td><code>none</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1303,6 +1309,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Credential.password">
+            <td>2</td>
             <td><code>password</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1311,6 +1318,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Credential.psk">
+            <td>3</td>
             <td><code>psk</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1326,7 +1334,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ScanRequest.active">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ScanRequest.active">
+            <td>1</td>
             <td><code>active</code></td>
             <td>
                 <code><a class='link' href='#ActiveScanRequest'>ActiveScanRequest</a></code>
@@ -1334,6 +1343,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="ScanRequest.passive">
+            <td>2</td>
             <td><code>passive</code></td>
             <td>
                 <code><a class='link' href='#PassiveScanRequest'>PassiveScanRequest</a></code>

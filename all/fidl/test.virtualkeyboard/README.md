@@ -43,7 +43,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BoundingBox.x0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BoundingBox.x0">
             <td><code>x0</code></td>
             <td>
                 <code>uint32</code>

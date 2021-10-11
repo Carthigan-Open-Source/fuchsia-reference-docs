@@ -314,7 +314,7 @@ badly formed RandomRange).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RandomRange.min_rand">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RandomRange.min_rand">
             <td><code>min_rand</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -375,7 +375,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FakeClockControl_AddStopPoint_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FakeClockControl_AddStopPoint_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FakeClockControl_AddStopPoint_Response'>FakeClockControl_AddStopPoint_Response</a></code>
@@ -383,6 +384,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="FakeClockControl_AddStopPoint_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -397,7 +399,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FakeClockControl_Advance_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FakeClockControl_Advance_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FakeClockControl_Advance_Response'>FakeClockControl_Advance_Response</a></code>
@@ -405,6 +408,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="FakeClockControl_Advance_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -419,7 +423,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FakeClockControl_ResumeWithIncrements_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FakeClockControl_ResumeWithIncrements_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FakeClockControl_ResumeWithIncrements_Response'>FakeClockControl_ResumeWithIncrements_Response</a></code>
@@ -427,6 +432,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="FakeClockControl_ResumeWithIncrements_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -442,7 +448,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Increment.determined">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Increment.determined">
+            <td>1</td>
             <td><code>determined</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -451,6 +458,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Increment.random">
+            <td>2</td>
             <td><code>random</code></td>
             <td>
                 <code><a class='link' href='#RandomRange'>RandomRange</a></code>

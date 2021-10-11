@@ -261,7 +261,7 @@ The device is to enter the &quot;running&quot; state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConfigureBssArgs.wlanmac_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConfigureBssArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
@@ -287,7 +287,7 @@ The device is to enter the &quot;running&quot; state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetChannelArgs.wlanmac_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetChannelArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
@@ -316,7 +316,7 @@ See also phy.fidl CountryCode.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCountryArgs.alpha2">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCountryArgs.alpha2">
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
@@ -334,7 +334,7 @@ See also phy.fidl CountryCode.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeyArgs.wlanmac_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeyArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
@@ -360,7 +360,7 @@ See also phy.fidl CountryCode.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxArgs.wlanmac_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
@@ -389,7 +389,7 @@ See wlan_key_config_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanKeyConfig.protection">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanKeyConfig.protection">
             <td><code>protection</code></td>
             <td>
                 <code>uint8</code>
@@ -458,7 +458,7 @@ See wlan_rx_info_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanRxInfo.rx_flags">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanRxInfo.rx_flags">
             <td><code>rx_flags</code></td>
             <td>
                 <code>uint32</code>
@@ -535,7 +535,7 @@ See wlan_tx_info_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxInfo.tx_flags">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxInfo.tx_flags">
             <td><code>tx_flags</code></td>
             <td>
                 <code>uint32</code>
@@ -595,7 +595,7 @@ in its wire format.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxPacket.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxPacket.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -624,7 +624,7 @@ See wlan_tx_status_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatus.peer_addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatus.peer_addr">
             <td><code>peer_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -661,7 +661,7 @@ See wlan_tx_status_entry_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatusEntry.tx_vec_idx">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatusEntry.tx_vec_idx">
             <td><code>tx_vec_idx</code></td>
             <td>
                 <code>uint16</code>
@@ -687,7 +687,7 @@ See wlan_tx_status_entry_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanmacStartArgs.wlanmac_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanmacStartArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
@@ -706,7 +706,7 @@ See wlan_tx_status_entry_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlantapPhyConfig.sta_addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlantapPhyConfig.sta_addr">
             <td><code>sta_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>

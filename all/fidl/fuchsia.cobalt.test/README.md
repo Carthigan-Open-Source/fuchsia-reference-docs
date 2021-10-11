@@ -135,7 +135,7 @@ without sleeps or timeouts.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LoggerQuerier_WatchLogs_Response.events">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LoggerQuerier_WatchLogs_Response.events">
             <td><code>events</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.cobalt/'>fuchsia.cobalt</a>/<a class='link' href='../fuchsia.cobalt/#CobaltEvent'>CobaltEvent</a>&gt;[64]</code>
@@ -239,7 +239,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LoggerQuerier_WatchLogs_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LoggerQuerier_WatchLogs_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LoggerQuerier_WatchLogs_Response'>LoggerQuerier_WatchLogs_Response</a></code>
@@ -247,6 +248,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="LoggerQuerier_WatchLogs_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#QueryError'>QueryError</a></code>

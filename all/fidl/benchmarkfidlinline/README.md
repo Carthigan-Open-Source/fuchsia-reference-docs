@@ -25,7 +25,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MessageHeader.txid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MessageHeader.txid">
             <td><code>txid</code></td>
             <td>
                 <code>uint32</code>

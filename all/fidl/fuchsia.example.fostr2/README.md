@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyStruct2.optional_external_value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyStruct2.optional_external_value">
             <td><code>optional_external_value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.example.fostr/'>fuchsia.example.fostr</a>/<a class='link' href='../fuchsia.example.fostr/#MyStruct'>MyStruct</a>?</code>

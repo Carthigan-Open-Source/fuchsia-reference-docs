@@ -85,7 +85,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VregParams.min_uv">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VregParams.min_uv">
             <td><code>min_uv</code></td>
             <td>
                 <code>uint32</code>
@@ -127,7 +127,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Metadata.pwm_vreg">
             <td>1</td>
             <td><code>pwm_vreg</code></td>
@@ -148,7 +148,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PwmVregMetadataEntry.pwm_index">
             <td>1</td>
             <td><code>pwm_index</code></td>

@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BasicResourceXUnionStruct.val">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BasicResourceXUnionStruct.val">
             <td><code>val</code></td>
             <td>
                 <code><a class='link' href='#BasicResourceXUnion'>BasicResourceXUnion</a></code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BasicUnionStruct.val">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BasicUnionStruct.val">
             <td><code>val</code></td>
             <td>
                 <code><a class='link' href='#BasicUnion'>BasicUnion</a></code>
@@ -53,7 +53,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BasicXUnionStruct.val">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BasicXUnionStruct.val">
             <td><code>val</code></td>
             <td>
                 <code><a class='link' href='#BasicXUnion'>BasicXUnion</a></code>
@@ -71,7 +71,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleVariantUnionStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleVariantUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#SingleVariantUnion'>SingleVariantUnion</a></code>
@@ -89,7 +89,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleVariantUnionStructWithHeader.header">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleVariantUnionStructWithHeader.header">
             <td><code>header</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -122,7 +122,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BasicResourceXUnion.i32">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BasicResourceXUnion.i32">
+            <td>1</td>
             <td><code>i32</code></td>
             <td>
                 <code>int32</code>
@@ -137,7 +138,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BasicUnion.i32">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BasicUnion.i32">
+            <td>1</td>
             <td><code>i32</code></td>
             <td>
                 <code>int32</code>
@@ -152,7 +154,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BasicXUnion.i32">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BasicXUnion.i32">
+            <td>1</td>
             <td><code>i32</code></td>
             <td>
                 <code>int32</code>
@@ -167,7 +170,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SingleVariantUnion.x">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SingleVariantUnion.x">
+            <td>1</td>
             <td><code>x</code></td>
             <td>
                 <code>uint32</code>

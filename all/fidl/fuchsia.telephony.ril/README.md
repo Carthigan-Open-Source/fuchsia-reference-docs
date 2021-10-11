@@ -214,7 +214,7 @@ binary formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetworkSettings.ip_v4_addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetworkSettings.ip_v4_addr">
             <td><code>ip_v4_addr</code></td>
             <td>
                 <code>uint32</code>
@@ -264,7 +264,7 @@ binary formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_GetDeviceIdentity_Response.imei">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_GetDeviceIdentity_Response.imei">
             <td><code>imei</code></td>
             <td>
                 <code>string</code>
@@ -282,7 +282,7 @@ binary formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_GetNetworkSettings_Response.settings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_GetNetworkSettings_Response.settings">
             <td><code>settings</code></td>
             <td>
                 <code><a class='link' href='#NetworkSettings'>NetworkSettings</a></code>
@@ -300,7 +300,7 @@ binary formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_GetSignalStrength_Response.dbm">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_GetSignalStrength_Response.dbm">
             <td><code>dbm</code></td>
             <td>
                 <code>float32</code>
@@ -318,7 +318,7 @@ binary formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_RadioPowerStatus_Response.state">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_RadioPowerStatus_Response.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#RadioPowerState'>RadioPowerState</a></code>
@@ -336,7 +336,7 @@ binary formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_RawCommand_Response.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_RawCommand_Response.result">
             <td><code>result</code></td>
             <td>
                 <code>string</code>
@@ -354,7 +354,7 @@ binary formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_StartNetwork_Response.conn">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioInterfaceLayer_StartNetwork_Response.conn">
             <td><code>conn</code></td>
             <td>
                 <code><a class='link' href='#NetworkConnection'>NetworkConnection</a></code>
@@ -455,7 +455,8 @@ that is currently unsupported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_GetDeviceIdentity_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_GetDeviceIdentity_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadioInterfaceLayer_GetDeviceIdentity_Response'>RadioInterfaceLayer_GetDeviceIdentity_Response</a></code>
@@ -463,6 +464,7 @@ that is currently unsupported.</p>
             <td>
 </td>
         </tr><tr id="RadioInterfaceLayer_GetDeviceIdentity_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RilError'>RilError</a></code>
@@ -477,7 +479,8 @@ that is currently unsupported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_GetNetworkSettings_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_GetNetworkSettings_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadioInterfaceLayer_GetNetworkSettings_Response'>RadioInterfaceLayer_GetNetworkSettings_Response</a></code>
@@ -485,6 +488,7 @@ that is currently unsupported.</p>
             <td>
 </td>
         </tr><tr id="RadioInterfaceLayer_GetNetworkSettings_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RilError'>RilError</a></code>
@@ -499,7 +503,8 @@ that is currently unsupported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_GetSignalStrength_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_GetSignalStrength_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadioInterfaceLayer_GetSignalStrength_Response'>RadioInterfaceLayer_GetSignalStrength_Response</a></code>
@@ -507,6 +512,7 @@ that is currently unsupported.</p>
             <td>
 </td>
         </tr><tr id="RadioInterfaceLayer_GetSignalStrength_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RilError'>RilError</a></code>
@@ -521,7 +527,8 @@ that is currently unsupported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_RadioPowerStatus_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_RadioPowerStatus_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadioInterfaceLayer_RadioPowerStatus_Response'>RadioInterfaceLayer_RadioPowerStatus_Response</a></code>
@@ -529,6 +536,7 @@ that is currently unsupported.</p>
             <td>
 </td>
         </tr><tr id="RadioInterfaceLayer_RadioPowerStatus_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RilError'>RilError</a></code>
@@ -543,7 +551,8 @@ that is currently unsupported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_RawCommand_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_RawCommand_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadioInterfaceLayer_RawCommand_Response'>RadioInterfaceLayer_RawCommand_Response</a></code>
@@ -551,6 +560,7 @@ that is currently unsupported.</p>
             <td>
 </td>
         </tr><tr id="RadioInterfaceLayer_RawCommand_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RilError'>RilError</a></code>
@@ -565,7 +575,8 @@ that is currently unsupported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_StartNetwork_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadioInterfaceLayer_StartNetwork_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadioInterfaceLayer_StartNetwork_Response'>RadioInterfaceLayer_StartNetwork_Response</a></code>
@@ -573,6 +584,7 @@ that is currently unsupported.</p>
             <td>
 </td>
         </tr><tr id="RadioInterfaceLayer_StartNetwork_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RilError'>RilError</a></code>
@@ -587,7 +599,8 @@ that is currently unsupported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Setup_ConnectTransport_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Setup_ConnectTransport_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Setup_ConnectTransport_Response'>Setup_ConnectTransport_Response</a></code>
@@ -595,6 +608,7 @@ that is currently unsupported.</p>
             <td>
 </td>
         </tr><tr id="Setup_ConnectTransport_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RilError'>RilError</a></code>

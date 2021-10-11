@@ -581,7 +581,7 @@ wide power manager to manage power for this device</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetDevicePowerCaps_Response.dpstates">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetDevicePowerCaps_Response.dpstates">
             <td><code>dpstates</code></td>
             <td>
                 <code>[5]</code>
@@ -599,7 +599,7 @@ wide power manager to manage power for this device</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetPowerStateMapping_Response.mapping">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetPowerStateMapping_Response.mapping">
             <td><code>mapping</code></td>
             <td>
                 <code>[7]</code>
@@ -617,7 +617,7 @@ wide power manager to manage power for this device</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetTopologicalPath_Response.path">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetTopologicalPath_Response.path">
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -669,7 +669,7 @@ when the device is in non-sleeping working device power state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DevicePerformanceStateInfo.state_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DevicePerformanceStateInfo.state_id">
             <td><code>state_id</code></td>
             <td>
                 <code>int32</code>
@@ -705,7 +705,7 @@ when the device is in non-sleeping working device power state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DevicePowerStateInfo.state_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DevicePowerStateInfo.state_id">
             <td><code>state_id</code></td>
             <td>
                 <code><a class='link' href='#DevicePowerState'>DevicePowerState</a></code>
@@ -759,7 +759,7 @@ when the device is in non-sleeping working device power state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameProvider_GetDeviceName_Response.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameProvider_GetDeviceName_Response.name">
             <td><code>name</code></td>
             <td>
                 <code>string[255]</code>
@@ -777,7 +777,7 @@ when the device is in non-sleeping working device power state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SystemPowerStateInfo.suspend_flag">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SystemPowerStateInfo.suspend_flag">
             <td><code>suspend_flag</code></td>
             <td>
                 <code>uint32</code>
@@ -904,7 +904,8 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Bind_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Bind_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Bind_Response'>Controller_Bind_Response</a></code>
@@ -912,6 +913,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td>
 </td>
         </tr><tr id="Controller_Bind_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -926,7 +928,8 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetDevicePowerCaps_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetDevicePowerCaps_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_GetDevicePowerCaps_Response'>Controller_GetDevicePowerCaps_Response</a></code>
@@ -934,6 +937,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td>
 </td>
         </tr><tr id="Controller_GetDevicePowerCaps_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -948,7 +952,8 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetPowerStateMapping_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetPowerStateMapping_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_GetPowerStateMapping_Response'>Controller_GetPowerStateMapping_Response</a></code>
@@ -956,6 +961,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td>
 </td>
         </tr><tr id="Controller_GetPowerStateMapping_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -970,7 +976,8 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetTopologicalPath_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetTopologicalPath_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_GetTopologicalPath_Response'>Controller_GetTopologicalPath_Response</a></code>
@@ -978,6 +985,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td>
 </td>
         </tr><tr id="Controller_GetTopologicalPath_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -992,7 +1000,8 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Rebind_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Rebind_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Rebind_Response'>Controller_Rebind_Response</a></code>
@@ -1000,6 +1009,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td>
 </td>
         </tr><tr id="Controller_Rebind_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1014,7 +1024,8 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_ScheduleUnbind_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_ScheduleUnbind_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_ScheduleUnbind_Response'>Controller_ScheduleUnbind_Response</a></code>
@@ -1022,6 +1033,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td>
 </td>
         </tr><tr id="Controller_ScheduleUnbind_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1036,7 +1048,8 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_UnbindChildren_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_UnbindChildren_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_UnbindChildren_Response'>Controller_UnbindChildren_Response</a></code>
@@ -1044,6 +1057,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td>
 </td>
         </tr><tr id="Controller_UnbindChildren_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1058,7 +1072,8 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_UpdatePowerStateMapping_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_UpdatePowerStateMapping_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_UpdatePowerStateMapping_Response'>Controller_UpdatePowerStateMapping_Response</a></code>
@@ -1066,6 +1081,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td>
 </td>
         </tr><tr id="Controller_UpdatePowerStateMapping_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1080,7 +1096,8 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NameProvider_GetDeviceName_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NameProvider_GetDeviceName_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NameProvider_GetDeviceName_Response'>NameProvider_GetDeviceName_Response</a></code>
@@ -1088,6 +1105,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td>
 </td>
         </tr><tr id="NameProvider_GetDeviceName_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

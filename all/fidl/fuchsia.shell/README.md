@@ -322,7 +322,7 @@ empty).</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Addition.with_exceptions">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Addition.with_exceptions">
             <td><code>with_exceptions</code></td>
             <td>
                 <code>bool</code>
@@ -360,7 +360,7 @@ empty).</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Assignment.destination">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Assignment.destination">
             <td><code>destination</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -389,7 +389,7 @@ empty).</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IntegerLiteral.absolute_value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IntegerLiteral.absolute_value">
             <td><code>absolute_value</code></td>
             <td>
                 <code>vector&lt;uint64&gt;</code>
@@ -421,7 +421,7 @@ by another node.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeDefinition.node_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeDefinition.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -468,7 +468,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeId.file_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeId.file_id">
             <td><code>file_id</code></td>
             <td>
                 <code>uint64</code>
@@ -497,7 +497,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectDefinition.fields">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectDefinition.fields">
             <td><code>fields</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
@@ -524,7 +524,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectFieldDefinition.object_field_schema">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectFieldDefinition.object_field_schema">
             <td><code>object_field_schema</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -553,7 +553,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectFieldSchemaDefinition.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectFieldSchemaDefinition.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ShellType'>ShellType</a></code>
@@ -581,7 +581,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectSchemaDefinition.fields">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectSchemaDefinition.fields">
             <td><code>fields</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
@@ -600,7 +600,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VariableDefinition.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VariableDefinition.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -789,7 +789,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Location.node_id">
             <td>1</td>
             <td><code>node_id</code></td>
@@ -812,7 +812,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node.integer_literal">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Node.integer_literal">
+            <td>1</td>
             <td><code>integer_literal</code></td>
             <td>
                 <code><a class='link' href='#IntegerLiteral'>IntegerLiteral</a></code>
@@ -821,6 +822,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Node.variable_definition">
+            <td>2</td>
             <td><code>variable_definition</code></td>
             <td>
                 <code><a class='link' href='#VariableDefinition'>VariableDefinition</a></code>
@@ -829,6 +831,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Node.object_schema">
+            <td>3</td>
             <td><code>object_schema</code></td>
             <td>
                 <code><a class='link' href='#ObjectSchemaDefinition'>ObjectSchemaDefinition</a></code>
@@ -836,6 +839,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Node.field_schema">
+            <td>4</td>
             <td><code>field_schema</code></td>
             <td>
                 <code><a class='link' href='#ObjectFieldSchemaDefinition'>ObjectFieldSchemaDefinition</a></code>
@@ -843,6 +847,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Node.object">
+            <td>5</td>
             <td><code>object</code></td>
             <td>
                 <code><a class='link' href='#ObjectDefinition'>ObjectDefinition</a></code>
@@ -850,6 +855,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Node.object_field">
+            <td>6</td>
             <td><code>object_field</code></td>
             <td>
                 <code><a class='link' href='#ObjectFieldDefinition'>ObjectFieldDefinition</a></code>
@@ -857,6 +863,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Node.string_literal">
+            <td>7</td>
             <td><code>string_literal</code></td>
             <td>
                 <code>string</code>
@@ -865,6 +872,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Node.variable">
+            <td>8</td>
             <td><code>variable</code></td>
             <td>
                 <code>string</code>
@@ -874,6 +882,7 @@ definition using its name.</p>
 
 </td>
         </tr><tr id="Node.emit_result">
+            <td>9</td>
             <td><code>emit_result</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -882,6 +891,7 @@ definition using its name.</p>
 
 </td>
         </tr><tr id="Node.assignment">
+            <td>10</td>
             <td><code>assignment</code></td>
             <td>
                 <code><a class='link' href='#Assignment'>Assignment</a></code>
@@ -890,6 +900,7 @@ definition using its name.</p>
 
 </td>
         </tr><tr id="Node.addition">
+            <td>11</td>
             <td><code>addition</code></td>
             <td>
                 <code><a class='link' href='#Addition'>Addition</a></code>
@@ -906,7 +917,8 @@ definition using its name.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ShellType.undef">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ShellType.undef">
+            <td>1</td>
             <td><code>undef</code></td>
             <td>
                 <code>bool</code>
@@ -915,6 +927,7 @@ definition using its name.</p>
 
 </td>
         </tr><tr id="ShellType.builtin_type">
+            <td>2</td>
             <td><code>builtin_type</code></td>
             <td>
                 <code><a class='link' href='#BuiltinType'>BuiltinType</a></code>
@@ -923,6 +936,7 @@ definition using its name.</p>
 
 </td>
         </tr><tr id="ShellType.object_schema">
+            <td>3</td>
             <td><code>object_schema</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>

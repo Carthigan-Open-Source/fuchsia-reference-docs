@@ -493,7 +493,7 @@ constraints from multiple participants.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BufferCollectionConstraints.usage">
             <td>1</td>
             <td><code>usage</code></td>
@@ -674,7 +674,7 @@ need_clear_aux_buffers_for_secure true.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BufferCollectionInfo.settings">
             <td>1</td>
             <td><code>settings</code></td>
@@ -719,7 +719,7 @@ use to the participant.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BufferMemoryConstraints.min_size_bytes">
             <td>1</td>
             <td><code>min_size_bytes</code></td>
@@ -808,7 +808,7 @@ memory is allocated on should leave this field un-set.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BufferMemorySettings.size_bytes">
             <td>1</td>
             <td><code>size_bytes</code></td>
@@ -862,7 +862,7 @@ See above in this file for heap identifier values.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BufferUsage.none">
             <td>1</td>
             <td><code>none</code></td>
@@ -919,7 +919,7 @@ in the CoherencyDomain enum.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CoherencyDomainSupport.cpu_supported">
             <td>1</td>
             <td><code>cpu_supported</code></td>
@@ -958,7 +958,7 @@ Parametric color spaces may require additional properties.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ColorSpace.type">
             <td>1</td>
             <td><code>type</code></td>
@@ -981,7 +981,7 @@ on which sysmem can select the correct Heap to use.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="HeapProperties.coherency_domain_support">
             <td>1</td>
             <td><code>coherency_domain_support</code></td>
@@ -1022,7 +1022,7 @@ zeroes to RAM yet.  Flush is also performed if need_clear is true.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ImageFormat.pixel_format">
             <td>1</td>
             <td><code>pixel_format</code></td>
@@ -1128,7 +1128,7 @@ means.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ImageFormatConstraints.pixel_format">
             <td>1</td>
             <td><code>pixel_format</code></td>
@@ -1388,7 +1388,7 @@ reasons).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PixelFormat.type">
             <td>1</td>
             <td><code>type</code></td>
@@ -1422,7 +1422,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SingleBufferSettings.buffer_settings">
             <td>1</td>
             <td><code>buffer_settings</code></td>
@@ -1456,7 +1456,7 @@ buffers.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="VmoBuffer.vmo">
             <td>1</td>
             <td><code>vmo</code></td>

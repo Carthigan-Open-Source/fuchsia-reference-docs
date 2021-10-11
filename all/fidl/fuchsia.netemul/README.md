@@ -400,7 +400,7 @@ has access to.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ChildDef.url">
             <td>1</td>
             <td><code>url</code></td>
@@ -476,7 +476,7 @@ the same realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ChildDep.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -509,7 +509,7 @@ the same realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DevfsDep.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -542,7 +542,7 @@ the same realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RealmOptions.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -578,7 +578,7 @@ netemul.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StorageDep.variant">
             <td>1</td>
             <td><code>variant</code></td>
@@ -612,7 +612,8 @@ netemul.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Capability.netemul_devfs">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Capability.netemul_devfs">
+            <td>1</td>
             <td><code>netemul_devfs</code></td>
             <td>
                 <code><a class='link' href='#DevfsDep'>DevfsDep</a></code>
@@ -622,6 +623,7 @@ mounted.</p>
 
 </td>
         </tr><tr id="Capability.netemul_sync_manager">
+            <td>2</td>
             <td><code>netemul_sync_manager</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -631,6 +633,7 @@ managed realms in a given sandbox.</p>
 
 </td>
         </tr><tr id="Capability.netemul_network_context">
+            <td>3</td>
             <td><code>netemul_network_context</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -640,6 +643,7 @@ realms in a given sandbox.</p>
 
 </td>
         </tr><tr id="Capability.log_sink">
+            <td>4</td>
             <td><code>log_sink</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -650,6 +654,7 @@ them to syslog.</p>
 
 </td>
         </tr><tr id="Capability.child_dep">
+            <td>5</td>
             <td><code>child_dep</code></td>
             <td>
                 <code><a class='link' href='#ChildDep'>ChildDep</a></code>
@@ -659,6 +664,7 @@ same test realm.</p>
 
 </td>
         </tr><tr id="Capability.storage_dep">
+            <td>6</td>
             <td><code>storage_dep</code></td>
             <td>
                 <code><a class='link' href='#StorageDep'>StorageDep</a></code>
@@ -675,7 +681,8 @@ same test realm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ChildUses.capabilities">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ChildUses.capabilities">
+            <td>1</td>
             <td><code>capabilities</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Capability'>Capability</a>&gt;</code>
@@ -693,7 +700,8 @@ same test realm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExposedCapability.protocol">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ExposedCapability.protocol">
+            <td>1</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -709,7 +717,8 @@ same test realm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ManagedRealm_AddDevice_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ManagedRealm_AddDevice_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ManagedRealm_AddDevice_Response'>ManagedRealm_AddDevice_Response</a></code>
@@ -717,6 +726,7 @@ same test realm.</p>
             <td>
 </td>
         </tr><tr id="ManagedRealm_AddDevice_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -731,7 +741,8 @@ same test realm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ManagedRealm_RemoveDevice_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ManagedRealm_RemoveDevice_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ManagedRealm_RemoveDevice_Response'>ManagedRealm_RemoveDevice_Response</a></code>
@@ -739,6 +750,7 @@ same test realm.</p>
             <td>
 </td>
         </tr><tr id="ManagedRealm_RemoveDevice_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -753,7 +765,8 @@ same test realm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ManagedRealm_StopChildComponent_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ManagedRealm_StopChildComponent_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ManagedRealm_StopChildComponent_Response'>ManagedRealm_StopChildComponent_Response</a></code>
@@ -761,6 +774,7 @@ same test realm.</p>
             <td>
 </td>
         </tr><tr id="ManagedRealm_StopChildComponent_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

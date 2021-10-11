@@ -18,7 +18,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeadlineId.component_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeadlineId.component_id">
             <td><code>component_id</code></td>
             <td>
                 <code>string[256]</code>

@@ -176,7 +176,7 @@ composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more detai
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentNamespaceEntry.path">
             <td>1</td>
             <td><code>path</code></td>
@@ -208,7 +208,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentStartInfo.resolved_url">
             <td>1</td>
             <td><code>resolved_url</code></td>

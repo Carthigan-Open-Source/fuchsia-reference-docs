@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringStruct.str">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringStruct.str">
             <td><code>str</code></td>
             <td>
                 <code>string</code>

@@ -152,7 +152,7 @@ this event, containing the set parameters request arguments.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.options">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.options">
             <td><code>options</code></td>
             <td>
                 <code>uint32</code>

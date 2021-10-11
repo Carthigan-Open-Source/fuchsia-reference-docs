@@ -632,7 +632,7 @@ otherwise.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMetadata.port">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMetadata.port">
             <td><code>port</code></td>
             <td>
                 <code><a class='link' href='#port_id'>port_id</a></code>
@@ -697,7 +697,7 @@ memory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferRegion.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferRegion.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code><a class='link' href='#vmo_id'>vmo_id</a></code>
@@ -736,7 +736,7 @@ memory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.device_features">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.device_features">
             <td><code>device_features</code></td>
             <td>
                 <code>uint32</code>
@@ -896,7 +896,7 @@ semantic acceleration features described by <code>TxAcceleration</code>. Positio
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoInfo.nothing">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoInfo.nothing">
             <td><code>nothing</code></td>
             <td>
                 <code>uint8</code>
@@ -915,7 +915,7 @@ semantic acceleration features described by <code>TxAcceleration</code>. Positio
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortInfo.port_class">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortInfo.port_class">
             <td><code>port_class</code></td>
             <td>
                 <code>uint8</code>
@@ -956,7 +956,7 @@ semantic acceleration features described by <code>TxAcceleration</code>. Positio
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortStatus.mtu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortStatus.mtu">
             <td><code>mtu</code></td>
             <td>
                 <code>uint32</code>
@@ -986,7 +986,7 @@ semantic acceleration features described by <code>TxAcceleration</code>. Positio
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxBuffer.meta">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxBuffer.meta">
             <td><code>meta</code></td>
             <td>
                 <code><a class='link' href='#BufferMetadata'>BufferMetadata</a></code>
@@ -1017,7 +1017,7 @@ semantic acceleration features described by <code>TxAcceleration</code>. Positio
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxBufferPart.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxBufferPart.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#buffer_id'>buffer_id</a></code>
@@ -1061,7 +1061,7 @@ always be returned as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> w
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxSpaceBuffer.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RxSpaceBuffer.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#buffer_id'>buffer_id</a></code>
@@ -1090,7 +1090,7 @@ always be returned as an <a class='link' href='#RxBufferPart'>RxBufferPart</a> w
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxBuffer.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxBuffer.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#buffer_id'>buffer_id</a></code>
@@ -1151,7 +1151,7 @@ value. The tail bytes are always at the end of the buffer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxResult.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxResult.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#buffer_id'>buffer_id</a></code>
@@ -1193,7 +1193,7 @@ generic <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxSupport.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxSupport.type">
             <td><code>type</code></td>
             <td>
                 <code>uint8</code>
@@ -1238,7 +1238,8 @@ generic <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FrameInfo.no_info">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameInfo.no_info">
+            <td>1</td>
             <td><code>no_info</code></td>
             <td>
                 <code><a class='link' href='#NoInfo'>NoInfo</a></code>

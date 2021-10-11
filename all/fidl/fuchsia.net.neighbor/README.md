@@ -403,7 +403,7 @@ and optionally watching for state changes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="View_GetUnreachabilityConfig_Response.config">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="View_GetUnreachabilityConfig_Response.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#UnreachabilityConfig'>UnreachabilityConfig</a></code>
@@ -516,7 +516,7 @@ always <a class='link' href='#EntryState.STATIC'>EntryState.STATIC</a>.</li>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Entry.interface">
             <td>1</td>
             <td><code>interface</code></td>
@@ -583,7 +583,7 @@ Absent for dynamic entries in <a class='link' href='#EntryState.INCOMPLETE'>Entr
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### UnreachabilityConfig  {#UnreachabilityConfig data-text="UnreachabilityConfig"}
@@ -606,7 +606,7 @@ of generic terminology.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UnreachabilityConfig.base_reachable_time">
             <td>1</td>
             <td><code>base_reachable_time</code></td>
@@ -756,7 +756,8 @@ determines its link-layer address has changed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_AddEntry_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_AddEntry_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_AddEntry_Response'>Controller_AddEntry_Response</a></code>
@@ -764,6 +765,7 @@ determines its link-layer address has changed.</p>
             <td>
 </td>
         </tr><tr id="Controller_AddEntry_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -778,7 +780,8 @@ determines its link-layer address has changed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_ClearEntries_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_ClearEntries_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_ClearEntries_Response'>Controller_ClearEntries_Response</a></code>
@@ -786,6 +789,7 @@ determines its link-layer address has changed.</p>
             <td>
 </td>
         </tr><tr id="Controller_ClearEntries_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -800,7 +804,8 @@ determines its link-layer address has changed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_RemoveEntry_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_RemoveEntry_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_RemoveEntry_Response'>Controller_RemoveEntry_Response</a></code>
@@ -808,6 +813,7 @@ determines its link-layer address has changed.</p>
             <td>
 </td>
         </tr><tr id="Controller_RemoveEntry_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -822,7 +828,8 @@ determines its link-layer address has changed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_UpdateUnreachabilityConfig_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_UpdateUnreachabilityConfig_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_UpdateUnreachabilityConfig_Response'>Controller_UpdateUnreachabilityConfig_Response</a></code>
@@ -830,6 +837,7 @@ determines its link-layer address has changed.</p>
             <td>
 </td>
         </tr><tr id="Controller_UpdateUnreachabilityConfig_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -844,7 +852,8 @@ determines its link-layer address has changed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EntryIteratorItem.existing">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EntryIteratorItem.existing">
+            <td>1</td>
             <td><code>existing</code></td>
             <td>
                 <code><a class='link' href='#Entry'>Entry</a></code>
@@ -854,6 +863,7 @@ an event occurred.</p>
 
 </td>
         </tr><tr id="EntryIteratorItem.idle">
+            <td>2</td>
             <td><code>idle</code></td>
             <td>
                 <code><a class='link' href='#IdleEvent'>IdleEvent</a></code>
@@ -863,6 +873,7 @@ items.</p>
 
 </td>
         </tr><tr id="EntryIteratorItem.added">
+            <td>3</td>
             <td><code>added</code></td>
             <td>
                 <code><a class='link' href='#Entry'>Entry</a></code>
@@ -872,6 +883,7 @@ items.</p>
 
 </td>
         </tr><tr id="EntryIteratorItem.changed">
+            <td>4</td>
             <td><code>changed</code></td>
             <td>
                 <code><a class='link' href='#Entry'>Entry</a></code>
@@ -880,6 +892,7 @@ items.</p>
 
 </td>
         </tr><tr id="EntryIteratorItem.removed">
+            <td>5</td>
             <td><code>removed</code></td>
             <td>
                 <code><a class='link' href='#Entry'>Entry</a></code>
@@ -896,7 +909,8 @@ table.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="View_GetUnreachabilityConfig_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="View_GetUnreachabilityConfig_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#View_GetUnreachabilityConfig_Response'>View_GetUnreachabilityConfig_Response</a></code>
@@ -904,6 +918,7 @@ table.</p>
             <td>
 </td>
         </tr><tr id="View_GetUnreachabilityConfig_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

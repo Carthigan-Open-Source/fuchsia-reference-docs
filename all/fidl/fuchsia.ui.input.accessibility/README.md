@@ -142,7 +142,7 @@ screen coordinates as well as some metadata about the event type.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PointerEvent.event_time">
             <td>1</td>
             <td><code>event_time</code></td>

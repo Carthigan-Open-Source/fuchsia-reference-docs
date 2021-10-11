@@ -420,7 +420,7 @@ being &gt;=4GB, or if a requested |in_base| cannot be provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciBdf.bus_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciBdf.bus_id">
             <td><code>bus_id</code></td>
             <td>
                 <code>uint8</code>
@@ -460,7 +460,7 @@ bridges their upstream port address will be contained in these fields.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciIrqRoutingEntry.port_device_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciIrqRoutingEntry.port_device_id">
             <td><code>port_device_id</code></td>
             <td>
                 <code>uint8</code>
@@ -506,7 +506,7 @@ zx_get_object_info.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciLegacyIrq.interrupt">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciLegacyIrq.interrupt">
             <td><code>interrupt</code></td>
             <td>
                 <code>handle&lt;interrupt&gt;</code>
@@ -537,7 +537,7 @@ the bus number specified by |start_bus_num|.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciPlatformInfo.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciPlatformInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>string[8]</code>

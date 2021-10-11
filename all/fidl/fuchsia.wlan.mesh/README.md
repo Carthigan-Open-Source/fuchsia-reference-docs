@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPath.dest_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPath.dest_address">
             <td><code>dest_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -51,7 +51,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPathTable.paths">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPathTable.paths">
             <td><code>paths</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#MeshPath'>MeshPath</a>&gt;</code>

@@ -89,7 +89,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Launcher_Launch_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Launcher_Launch_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Launcher_Launch_Response'>Launcher_Launch_Response</a></code>
@@ -97,6 +98,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Launcher_Launch_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LaunchError'>LaunchError</a></code>

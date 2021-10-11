@@ -296,7 +296,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Event.code">
             <td>1</td>
             <td><code>code</code></td>

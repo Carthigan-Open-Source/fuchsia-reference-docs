@@ -191,7 +191,7 @@ conditions above.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Lookup_LookupHostname_Response.hostname">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Lookup_LookupHostname_Response.hostname">
             <td><code>hostname</code></td>
             <td>
                 <code><a class='link' href='#Hostname'>Hostname</a></code>
@@ -209,7 +209,7 @@ conditions above.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Lookup_LookupIp_Response.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Lookup_LookupIp_Response.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#LookupResult'>LookupResult</a></code>
@@ -275,7 +275,7 @@ was not encoded correctly, or was too long).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DhcpDnsServerSource.source_interface">
             <td>1</td>
             <td><code>source_interface</code></td>
@@ -296,7 +296,7 @@ was not encoded correctly, or was too long).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Dhcpv6DnsServerSource.source_interface">
             <td>1</td>
             <td><code>source_interface</code></td>
@@ -318,7 +318,7 @@ was not encoded correctly, or was too long).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DnsServer.address">
             <td>1</td>
             <td><code>address</code></td>
@@ -349,7 +349,7 @@ was not encoded correctly, or was too long).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LookupIpOptions.ipv4_lookup">
             <td>1</td>
             <td><code>ipv4_lookup</code></td>
@@ -394,7 +394,7 @@ selection described in
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LookupResult.addresses">
             <td>1</td>
             <td><code>addresses</code></td>
@@ -417,7 +417,7 @@ preference, most preferred destination address first.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NdpDnsServerSource.source_interface">
             <td>1</td>
             <td><code>source_interface</code></td>
@@ -438,7 +438,7 @@ preference, most preferred destination address first.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 
@@ -451,7 +451,8 @@ preference, most preferred destination address first.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DnsServerSource.static_source">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DnsServerSource.static_source">
+            <td>1</td>
             <td><code>static_source</code></td>
             <td>
                 <code><a class='link' href='#StaticDnsServerSource'>StaticDnsServerSource</a></code>
@@ -461,6 +462,7 @@ preference, most preferred destination address first.</p>
 
 </td>
         </tr><tr id="DnsServerSource.dhcp">
+            <td>2</td>
             <td><code>dhcp</code></td>
             <td>
                 <code><a class='link' href='#DhcpDnsServerSource'>DhcpDnsServerSource</a></code>
@@ -469,6 +471,7 @@ preference, most preferred destination address first.</p>
 
 </td>
         </tr><tr id="DnsServerSource.ndp">
+            <td>3</td>
             <td><code>ndp</code></td>
             <td>
                 <code><a class='link' href='#NdpDnsServerSource'>NdpDnsServerSource</a></code>
@@ -477,6 +480,7 @@ preference, most preferred destination address first.</p>
 
 </td>
         </tr><tr id="DnsServerSource.dhcpv6">
+            <td>4</td>
             <td><code>dhcpv6</code></td>
             <td>
                 <code><a class='link' href='#Dhcpv6DnsServerSource'>Dhcpv6DnsServerSource</a></code>
@@ -492,7 +496,8 @@ preference, most preferred destination address first.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LookupAdmin_SetDnsServers_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LookupAdmin_SetDnsServers_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LookupAdmin_SetDnsServers_Response'>LookupAdmin_SetDnsServers_Response</a></code>
@@ -500,6 +505,7 @@ preference, most preferred destination address first.</p>
             <td>
 </td>
         </tr><tr id="LookupAdmin_SetDnsServers_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -514,7 +520,8 @@ preference, most preferred destination address first.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Lookup_LookupHostname_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Lookup_LookupHostname_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Lookup_LookupHostname_Response'>Lookup_LookupHostname_Response</a></code>
@@ -522,6 +529,7 @@ preference, most preferred destination address first.</p>
             <td>
 </td>
         </tr><tr id="Lookup_LookupHostname_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LookupError'>LookupError</a></code>
@@ -536,7 +544,8 @@ preference, most preferred destination address first.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Lookup_LookupIp_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Lookup_LookupIp_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Lookup_LookupIp_Response'>Lookup_LookupIp_Response</a></code>
@@ -544,6 +553,7 @@ preference, most preferred destination address first.</p>
             <td>
 </td>
         </tr><tr id="Lookup_LookupIp_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LookupError'>LookupError</a></code>

@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="One.one_field">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="One.one_field">
             <td><code>one_field</code></td>
             <td>
                 <code>uint64</code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Two.two_field">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Two.two_field">
             <td><code>two_field</code></td>
             <td>
                 <code>uint32</code>

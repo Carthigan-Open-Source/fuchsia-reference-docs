@@ -246,7 +246,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Coordinate.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Coordinate.x">
             <td><code>x</code></td>
             <td>
                 <code>uint8</code>
@@ -272,7 +272,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorSyntaxProtocol_TestErrorSyntax_Response.h">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorSyntaxProtocol_TestErrorSyntax_Response.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -352,7 +352,7 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ResourceRecord.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -380,7 +380,7 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ValueRecord.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -409,7 +409,8 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ErrorSyntaxProtocol_TestErrorSyntax_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ErrorSyntaxProtocol_TestErrorSyntax_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ErrorSyntaxProtocol_TestErrorSyntax_Response'>ErrorSyntaxProtocol_TestErrorSyntax_Response</a></code>
@@ -417,6 +418,7 @@ Type: <code>int32</code>
             <td>
 </td>
         </tr><tr id="ErrorSyntaxProtocol_TestErrorSyntax_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
@@ -431,7 +433,8 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FlexibleResourceThing.number">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FlexibleResourceThing.number">
+            <td>1</td>
             <td><code>number</code></td>
             <td>
                 <code>uint32</code>
@@ -439,6 +442,7 @@ Type: <code>int32</code>
             <td>
 </td>
         </tr><tr id="FlexibleResourceThing.name">
+            <td>2</td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -453,7 +457,8 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FlexibleValueThing.number">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FlexibleValueThing.number">
+            <td>1</td>
             <td><code>number</code></td>
             <td>
                 <code>uint32</code>
@@ -461,6 +466,7 @@ Type: <code>int32</code>
             <td>
 </td>
         </tr><tr id="FlexibleValueThing.name">
+            <td>2</td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -475,7 +481,8 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StrictResourceThing.number">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StrictResourceThing.number">
+            <td>1</td>
             <td><code>number</code></td>
             <td>
                 <code>uint32</code>
@@ -483,6 +490,7 @@ Type: <code>int32</code>
             <td>
 </td>
         </tr><tr id="StrictResourceThing.name">
+            <td>2</td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -497,7 +505,8 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StrictValueThing.number">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StrictValueThing.number">
+            <td>1</td>
             <td><code>number</code></td>
             <td>
                 <code>uint32</code>
@@ -505,6 +514,7 @@ Type: <code>int32</code>
             <td>
 </td>
         </tr><tr id="StrictValueThing.name">
+            <td>2</td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>

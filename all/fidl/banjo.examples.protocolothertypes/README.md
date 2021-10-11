@@ -694,7 +694,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThisIsAStruct.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThisIsAStruct.s">
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -737,7 +737,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ThisIsAUnion.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ThisIsAUnion.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code>string</code>

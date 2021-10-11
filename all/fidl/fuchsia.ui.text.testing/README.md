@@ -83,7 +83,7 @@ if not.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestInfo.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestInfo.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>

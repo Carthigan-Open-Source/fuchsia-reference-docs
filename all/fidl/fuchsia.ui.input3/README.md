@@ -265,7 +265,7 @@ At least one of <code>key</code> and <code>key_meaning</code>  must be set for a
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyEvent.timestamp">
             <td>1</td>
             <td><code>timestamp</code></td>
@@ -360,7 +360,8 @@ is otherwise unprintable.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyMeaning.codepoint">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="KeyMeaning.codepoint">
+            <td>1</td>
             <td><code>codepoint</code></td>
             <td>
                 <code>uint32</code>
@@ -374,6 +375,7 @@ is otherwise unprintable.</p>
 
 </td>
         </tr><tr id="KeyMeaning.non_printable_key">
+            <td>2</td>
             <td><code>non_printable_key</code></td>
             <td>
                 <code><a class='link' href='#NonPrintableKey'>NonPrintableKey</a></code>

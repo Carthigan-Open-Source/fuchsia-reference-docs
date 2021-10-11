@@ -18,7 +18,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Address.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Address.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#AddressType'>AddressType</a></code>
@@ -46,7 +46,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Bool.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Bool.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -70,7 +70,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceClass.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceClass.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -88,7 +88,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Error.error_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Error.error_code">
             <td><code>error_code</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -123,7 +123,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HostId.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HostId.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -141,7 +141,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int8.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int8.value">
             <td><code>value</code></td>
             <td>
                 <code>int8</code>
@@ -160,7 +160,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PeerId.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PeerId.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -178,7 +178,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Status.error">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Status.error">
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a>?</code>
@@ -196,7 +196,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UInt16.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UInt16.value">
             <td><code>value</code></td>
             <td>
                 <code>uint16</code>
@@ -217,7 +217,7 @@ be represented in their canonical 128-bit form.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uuid.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uuid.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8[16]</code>

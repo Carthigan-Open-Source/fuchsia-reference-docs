@@ -165,7 +165,7 @@ If <code>no_admin</code> is false, the admin right should also be supported.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Directory.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -200,7 +200,7 @@ should fail with ACCESS_DENIED. If writable pseudofiles are required, use File/V
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExecutableFile.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -223,7 +223,7 @@ should fail with ACCESS_DENIED. If executable files are required, use ExecFile.<
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="File.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -270,7 +270,7 @@ support mutation.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Io1Config.immutable_file">
             <td>1</td>
             <td><code>immutable_file</code></td>
@@ -396,7 +396,7 @@ should fail with ACCESS_DENIED. If executable pseudofiles are required, use Exec
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="VmoFile.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -425,7 +425,8 @@ should fail with ACCESS_DENIED. If executable pseudofiles are required, use Exec
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DirectoryEntry.directory">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DirectoryEntry.directory">
+            <td>1</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#Directory'>Directory</a></code>
@@ -433,6 +434,7 @@ should fail with ACCESS_DENIED. If executable pseudofiles are required, use Exec
             <td>
 </td>
         </tr><tr id="DirectoryEntry.file">
+            <td>2</td>
             <td><code>file</code></td>
             <td>
                 <code><a class='link' href='#File'>File</a></code>
@@ -440,6 +442,7 @@ should fail with ACCESS_DENIED. If executable pseudofiles are required, use Exec
             <td>
 </td>
         </tr><tr id="DirectoryEntry.vmo_file">
+            <td>3</td>
             <td><code>vmo_file</code></td>
             <td>
                 <code><a class='link' href='#VmoFile'>VmoFile</a></code>
@@ -447,6 +450,7 @@ should fail with ACCESS_DENIED. If executable pseudofiles are required, use Exec
             <td>
 </td>
         </tr><tr id="DirectoryEntry.exec_file">
+            <td>4</td>
             <td><code>exec_file</code></td>
             <td>
                 <code><a class='link' href='#ExecutableFile'>ExecutableFile</a></code>

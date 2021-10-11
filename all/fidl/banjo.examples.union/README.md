@@ -22,7 +22,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FormerlyWithoutOrdinal.one">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FormerlyWithoutOrdinal.one">
+            <td>1</td>
             <td><code>one</code></td>
             <td>
                 <code>string</code>
@@ -30,6 +31,7 @@
             <td>
 </td>
         </tr><tr id="FormerlyWithoutOrdinal.two">
+            <td>2</td>
             <td><code>two</code></td>
             <td>
                 <code>int8</code>
@@ -37,6 +39,7 @@
             <td>
 </td>
         </tr><tr id="FormerlyWithoutOrdinal.three">
+            <td>3</td>
             <td><code>three</code></td>
             <td>
                 <code>uint32[3]</code>
@@ -51,7 +54,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WithOrdinal.one">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WithOrdinal.one">
+            <td>1</td>
             <td><code>one</code></td>
             <td>
                 <code>string</code>
@@ -59,6 +63,7 @@
             <td>
 </td>
         </tr><tr id="WithOrdinal.two">
+            <td>2</td>
             <td><code>two</code></td>
             <td>
                 <code>int8</code>
@@ -66,6 +71,7 @@
             <td>
 </td>
         </tr><tr id="WithOrdinal.three">
+            <td>3</td>
             <td><code>three</code></td>
             <td>
                 <code>uint32[3]</code>

@@ -209,7 +209,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frobinator_FailHard_Response.froyo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frobinator_FailHard_Response.froyo">
             <td><code>froyo</code></td>
             <td>
                 <code>string</code>
@@ -227,7 +227,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frobinator_FailHardest_Response.fro">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frobinator_FailHardest_Response.fro">
             <td><code>fro</code></td>
             <td>
                 <code>string</code>
@@ -268,7 +268,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BasicUnion.v">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BasicUnion.v">
+            <td>1</td>
             <td><code>v</code></td>
             <td>
                 <code>uint32</code>
@@ -283,7 +284,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Frobinator_FailHard_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Frobinator_FailHard_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frobinator_FailHard_Response'>Frobinator_FailHard_Response</a></code>
@@ -291,6 +293,7 @@
             <td>
 </td>
         </tr><tr id="Frobinator_FailHard_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
@@ -305,7 +308,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Frobinator_FailHardest_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Frobinator_FailHardest_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frobinator_FailHardest_Response'>Frobinator_FailHardest_Response</a></code>
@@ -313,6 +317,7 @@
             <td>
 </td>
         </tr><tr id="Frobinator_FailHardest_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
@@ -327,7 +332,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Frobinator_Fail_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Frobinator_Fail_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frobinator_Fail_Response'>Frobinator_Fail_Response</a></code>
@@ -335,6 +341,7 @@
             <td>
 </td>
         </tr><tr id="Frobinator_Fail_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>

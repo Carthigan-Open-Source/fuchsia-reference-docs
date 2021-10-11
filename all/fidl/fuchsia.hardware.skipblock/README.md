@@ -195,7 +195,7 @@ range using either WriteBytes or Write method.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PartitionInfo.partition_guid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PartitionInfo.partition_guid">
             <td><code>partition_guid</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -232,7 +232,7 @@ range using either WriteBytes or Write method.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReadWriteOperation.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReadWriteOperation.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -278,7 +278,7 @@ range using either WriteBytes or Write method.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WriteBytesOperation.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WriteBytesOperation.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>

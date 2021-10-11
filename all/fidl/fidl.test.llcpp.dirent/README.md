@@ -131,7 +131,7 @@ But here we send an eventpair which the server will signal upon receipt of messa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DirEnt.is_dir">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DirEnt.is_dir">
             <td><code>is_dir</code></td>
             <td>
                 <code>bool</code>

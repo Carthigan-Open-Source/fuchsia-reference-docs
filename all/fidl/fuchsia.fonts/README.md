@@ -191,7 +191,7 @@ A client can register as many listeners as it wishes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FamilyInfo.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FamilyInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>string[128]</code>
@@ -224,7 +224,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FamilyName.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FamilyName.name">
             <td><code>name</code></td>
             <td>
                 <code>string[128]</code>
@@ -244,7 +244,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Request.family">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Request.family">
             <td><code>family</code></td>
             <td>
                 <code>string[128]?</code>
@@ -336,7 +336,7 @@ family.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Response.buffer">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Response.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -377,7 +377,7 @@ See <code>Style2</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Style.weight">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Style.weight">
             <td><code>weight</code></td>
             <td>
                 <code>uint32</code>
@@ -689,7 +689,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FontFamilyInfo.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -724,7 +724,7 @@ re-requesting fonts and re-rendering any displayed text.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### Style2  {#Style2 data-text="Style2"}
@@ -737,7 +737,7 @@ re-requesting fonts and re-rendering any displayed text.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Style2.slant">
             <td>1</td>
             <td><code>slant</code></td>
@@ -782,7 +782,7 @@ https://docs.microsoft.com/en-us/typography/opentype/spec/os2#usweightclass</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TypefaceQuery.family">
             <td>1</td>
             <td><code>family</code></td>
@@ -853,7 +853,7 @@ that would be used as a fallback.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TypefaceRequest.query">
             <td>1</td>
             <td><code>query</code></td>
@@ -901,7 +901,7 @@ returned typeface. Clients are expected to cache the results if they plan to reu
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TypefaceResponse.buffer">
             <td>1</td>
             <td><code>buffer</code></td>

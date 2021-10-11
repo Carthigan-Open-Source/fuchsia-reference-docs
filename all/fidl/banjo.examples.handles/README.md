@@ -60,7 +60,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Container.a_handle">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Container.a_handle">
             <td><code>a_handle</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>

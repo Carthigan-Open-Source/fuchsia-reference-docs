@@ -685,7 +685,7 @@ revisions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Position.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Position.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -707,7 +707,7 @@ ranges to clients, TextField must ensure <code>start</code> is always upstream o
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.start">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.start">
             <td><code>start</code></td>
             <td>
                 <code><a class='link' href='#Position'>Position</a></code>
@@ -733,7 +733,7 @@ ranges to clients, TextField must ensure <code>start</code> is always upstream o
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReadableTextField_GetContents_Response.contents">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReadableTextField_GetContents_Response.contents">
             <td><code>contents</code></td>
             <td>
                 <code>string</code>
@@ -758,7 +758,7 @@ special code is needed to handle crossing the boundary in the model.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Selection.range">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Selection.range">
             <td><code>range</code></td>
             <td>
                 <code><a class='link' href='#Range'>Range</a></code>
@@ -935,7 +935,7 @@ should be obtained using <code>TextField.WatchState</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TextFieldState.revision">
             <td>1</td>
             <td><code>revision</code></td>
@@ -978,7 +978,7 @@ become invalid, and a new TextFieldStateLegacy is sent through OnUpdate.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TextFieldStateLegacy.document">
             <td>1</td>
             <td><code>document</code></td>
@@ -1056,7 +1056,8 @@ if the selection is changed, or if anything else about the state is changed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ReadableTextField_GetContents_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ReadableTextField_GetContents_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ReadableTextField_GetContents_Response'>ReadableTextField_GetContents_Response</a></code>
@@ -1064,6 +1065,7 @@ if the selection is changed, or if anything else about the state is changed.</p>
             <td>
 </td>
         </tr><tr id="ReadableTextField_GetContents_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

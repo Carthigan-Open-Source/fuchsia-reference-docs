@@ -90,7 +90,7 @@ is_sink.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_Read_Response.event">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_Read_Response.event">
             <td><code>event</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[3]</code>
@@ -117,7 +117,7 @@ is_sink.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.is_sink">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.is_sink">
             <td><code>is_sink</code></td>
             <td>
                 <code>bool</code>
@@ -152,7 +152,8 @@ is_sink.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Read_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_Read_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Read_Response'>Device_Read_Response</a></code>
@@ -160,6 +161,7 @@ is_sink.</p>
             <td>
 </td>
         </tr><tr id="Device_Read_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -174,7 +176,8 @@ is_sink.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Write_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_Write_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Write_Response'>Device_Write_Response</a></code>
@@ -182,6 +185,7 @@ is_sink.</p>
             <td>
 </td>
         </tr><tr id="Device_Write_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

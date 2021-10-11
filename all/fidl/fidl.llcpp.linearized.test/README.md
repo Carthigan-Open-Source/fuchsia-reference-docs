@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FullyLinearizedStruct.ptr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FullyLinearizedStruct.ptr">
             <td><code>ptr</code></td>
             <td>
                 <code><a class='link' href='#InnerStruct'>InnerStruct</a>?</code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InnerStruct.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InnerStruct.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
@@ -53,7 +53,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoOpLinearizedStruct.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoOpLinearizedStruct.x">
             <td><code>x</code></td>
             <td>
                 <code>int64</code>

@@ -121,7 +121,7 @@ except for the string fields.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceDescriptor.bcd_usb">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceDescriptor.bcd_usb">
             <td><code>bcd_usb</code></td>
             <td>
                 <code>uint16</code>
@@ -235,7 +235,7 @@ except for the string fields.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FunctionDescriptor.interface_class">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FunctionDescriptor.interface_class">
             <td><code>interface_class</code></td>
             <td>
                 <code>uint8</code>
@@ -276,7 +276,8 @@ except for the string fields.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_SetConfiguration_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_SetConfiguration_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_SetConfiguration_Response'>Device_SetConfiguration_Response</a></code>
@@ -284,6 +285,7 @@ except for the string fields.</p>
             <td>
 </td>
         </tr><tr id="Device_SetConfiguration_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

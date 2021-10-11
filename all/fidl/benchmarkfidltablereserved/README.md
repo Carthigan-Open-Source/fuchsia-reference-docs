@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableReserved16Struct.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableReserved16Struct.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#TableReserved16'>TableReserved16</a></code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableReserved63Struct.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableReserved63Struct.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#TableReserved63'>TableReserved63</a></code>
@@ -61,7 +61,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableReserved16.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -201,7 +201,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableReserved63.">
             <td>1</td>
             <td><code>RESERVED</code></td>

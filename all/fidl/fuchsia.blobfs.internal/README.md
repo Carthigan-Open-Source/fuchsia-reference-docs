@@ -64,7 +64,7 @@ for requests is read from <code>compressed_vmo</code> and results written to
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DecompressRequest.decompressed">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DecompressRequest.decompressed">
             <td><code>decompressed</code></td>
             <td>
                 <code><a class='link' href='#Range'>Range</a></code>
@@ -102,7 +102,7 @@ for requests is read from <code>compressed_vmo</code> and results written to
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DecompressResponse.size">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DecompressResponse.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -140,7 +140,7 @@ for requests is read from <code>compressed_vmo</code> and results written to
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>

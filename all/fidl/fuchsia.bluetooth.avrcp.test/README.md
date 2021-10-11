@@ -160,7 +160,7 @@ controller clients interacting with the same remote peer while using the test co
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControllerExt_GetEventsSupported_Response.events_supported">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControllerExt_GetEventsSupported_Response.events_supported">
             <td><code>events_supported</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth.avrcp/'>fuchsia.bluetooth.avrcp</a>/<a class='link' href='../fuchsia.bluetooth.avrcp/#NotificationEvent'>NotificationEvent</a>&gt;[255]</code>
@@ -178,7 +178,7 @@ controller clients interacting with the same remote peer while using the test co
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControllerExt_SendRawVendorDependentCommand_Response.response">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControllerExt_SendRawVendorDependentCommand_Response.response">
             <td><code>response</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -211,7 +211,8 @@ controller clients interacting with the same remote peer while using the test co
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ControllerExt_GetEventsSupported_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ControllerExt_GetEventsSupported_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ControllerExt_GetEventsSupported_Response'>ControllerExt_GetEventsSupported_Response</a></code>
@@ -219,6 +220,7 @@ controller clients interacting with the same remote peer while using the test co
             <td>
 </td>
         </tr><tr id="ControllerExt_GetEventsSupported_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth.avrcp/'>fuchsia.bluetooth.avrcp</a>/<a class='link' href='../fuchsia.bluetooth.avrcp/#ControllerError'>ControllerError</a></code>
@@ -233,7 +235,8 @@ controller clients interacting with the same remote peer while using the test co
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ControllerExt_SendRawVendorDependentCommand_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ControllerExt_SendRawVendorDependentCommand_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ControllerExt_SendRawVendorDependentCommand_Response'>ControllerExt_SendRawVendorDependentCommand_Response</a></code>
@@ -241,6 +244,7 @@ controller clients interacting with the same remote peer while using the test co
             <td>
 </td>
         </tr><tr id="ControllerExt_SendRawVendorDependentCommand_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth.avrcp/'>fuchsia.bluetooth.avrcp</a>/<a class='link' href='../fuchsia.bluetooth.avrcp/#ControllerError'>ControllerError</a></code>
@@ -255,7 +259,8 @@ controller clients interacting with the same remote peer while using the test co
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerManagerExt_GetControllerForTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerManagerExt_GetControllerForTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerManagerExt_GetControllerForTarget_Response'>PeerManagerExt_GetControllerForTarget_Response</a></code>
@@ -263,6 +268,7 @@ controller clients interacting with the same remote peer while using the test co
             <td>
 </td>
         </tr><tr id="PeerManagerExt_GetControllerForTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

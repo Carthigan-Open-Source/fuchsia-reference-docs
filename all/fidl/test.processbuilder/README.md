@@ -157,7 +157,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvVar.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvVar.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>

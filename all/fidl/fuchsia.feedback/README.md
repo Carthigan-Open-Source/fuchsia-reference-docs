@@ -364,7 +364,7 @@ Annotations are short strings, e.g., the board name or the build version.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
             <td><code>key</code></td>
             <td>
                 <code>string[128]</code>
@@ -392,7 +392,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Attachment.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Attachment.key">
             <td><code>key</code></td>
             <td>
                 <code>string[128]</code>
@@ -427,7 +427,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Screenshot.image">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Screenshot.image">
             <td><code>image</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -604,7 +604,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Annotations.annotations">
             <td>1</td>
             <td><code>annotations</code></td>
@@ -626,7 +626,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentData.namespace">
             <td>1</td>
             <td><code>namespace</code></td>
@@ -680,7 +680,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CrashReport.program_name">
             <td>1</td>
             <td><code>program_name</code></td>
@@ -802,7 +802,7 @@ each corresponding to the field being set to true, set to false, or not set resp
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CrashReportingProduct.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -855,7 +855,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GetAnnotationsParameters.collection_timeout_per_annotation">
             <td>1</td>
             <td><code>collection_timeout_per_annotation</code></td>
@@ -881,7 +881,7 @@ certain time.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GetSnapshotParameters.collection_timeout_per_data">
             <td>1</td>
             <td><code>collection_timeout_per_data</code></td>
@@ -921,7 +921,7 @@ the client is on the host and does not support VMOs.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LastReboot.graceful">
             <td>1</td>
             <td><code>graceful</code></td>
@@ -968,7 +968,7 @@ always have a value this field is provided.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NativeCrashReport.minidump">
             <td>1</td>
             <td><code>minidump</code></td>
@@ -1026,7 +1026,7 @@ always have a value this field is provided.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RuntimeCrashReport.exception_type">
             <td>1</td>
             <td><code>exception_type</code></td>
@@ -1068,7 +1068,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Snapshot.archive">
             <td>1</td>
             <td><code>archive</code></td>
@@ -1105,7 +1105,8 @@ separately to index or augment them so we provide them separately as well.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CrashReporter_File_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CrashReporter_File_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CrashReporter_File_Response'>CrashReporter_File_Response</a></code>
@@ -1113,6 +1114,7 @@ separately to index or augment them so we provide them separately as well.</p>
             <td>
 </td>
         </tr><tr id="CrashReporter_File_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1130,7 +1132,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SpecificCrashReport.">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SpecificCrashReport.">
+            <td>1</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -1138,6 +1141,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td>
 </td>
         </tr><tr id="SpecificCrashReport.native">
+            <td>2</td>
             <td><code>native</code></td>
             <td>
                 <code><a class='link' href='#NativeCrashReport'>NativeCrashReport</a></code>
@@ -1146,6 +1150,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 
 </td>
         </tr><tr id="SpecificCrashReport.dart">
+            <td>3</td>
             <td><code>dart</code></td>
             <td>
                 <code><a class='link' href='#RuntimeCrashReport'>RuntimeCrashReport</a></code>

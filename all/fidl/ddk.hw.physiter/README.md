@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SgEntry.length">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SgEntry.length">
             <td><code>length</code></td>
             <td>
                 <code>uint64</code>

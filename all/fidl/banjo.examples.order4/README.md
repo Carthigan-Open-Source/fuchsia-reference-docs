@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="One.one_handle">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="One.one_handle">
             <td><code>one_handle</code></td>
             <td>
                 <code>vector&lt;handle&gt;</code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Two.two_handle">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Two.two_handle">
             <td><code>two_handle</code></td>
             <td>
                 <code>handle[1]</code>

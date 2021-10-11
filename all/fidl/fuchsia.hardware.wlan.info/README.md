@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanAssocCtx.bssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanAssocCtx.bssid">
             <td><code>bssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -180,7 +180,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanHtOp.primary_channel">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanHtOp.primary_channel">
             <td><code>primary_channel</code></td>
             <td>
                 <code>uint8</code>
@@ -262,7 +262,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanVhtOp.vht_cbw">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanVhtOp.vht_cbw">
             <td><code>vht_cbw</code></td>
             <td>
                 <code>uint8</code>
@@ -305,7 +305,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanWmmAcParams.ecw_min">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanWmmAcParams.ecw_min">
             <td><code>ecw_min</code></td>
             <td>
                 <code>uint8</code>
@@ -364,7 +364,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanWmmParams.apsd">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanWmmParams.apsd">
             <td><code>apsd</code></td>
             <td>
                 <code>bool</code>

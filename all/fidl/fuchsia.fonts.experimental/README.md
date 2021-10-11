@@ -151,7 +151,7 @@ list of fonts matching <code>request</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_GetTypefaceById_Response.response">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_GetTypefaceById_Response.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#TypefaceResponse'>TypefaceResponse</a></code>
@@ -169,7 +169,7 @@ list of fonts matching <code>request</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_GetTypefacesByFamily_Response.response">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_GetTypefacesByFamily_Response.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TypefaceInfoResponse'>TypefaceInfoResponse</a></code>
@@ -196,7 +196,7 @@ list of fonts matching <code>request</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SlantRange.lower">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SlantRange.lower">
             <td><code>lower</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Slant'>Slant</a></code>
@@ -223,7 +223,7 @@ list of fonts matching <code>request</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WeightRange.lower">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WeightRange.lower">
             <td><code>lower</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Weight'>Weight</a></code>
@@ -250,7 +250,7 @@ list of fonts matching <code>request</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WidthRange.lower">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WidthRange.lower">
             <td><code>lower</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Width'>Width</a></code>
@@ -309,7 +309,7 @@ fields. All fields are optional; omitted fields will match any font.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ListTypefacesRequest.flags">
             <td>1</td>
             <td><code>flags</code></td>
@@ -402,7 +402,7 @@ perform some kind of selection (likely via human) and request an exact font.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TypefaceInfo.asset_id">
             <td>1</td>
             <td><code>asset_id</code></td>
@@ -467,7 +467,7 @@ with <code>asset_id</code> to directly request this font.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TypefaceInfoResponse.results">
             <td>1</td>
             <td><code>results</code></td>
@@ -488,7 +488,8 @@ with <code>asset_id</code> to directly request this font.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetTypefaceById_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetTypefaceById_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_GetTypefaceById_Response'>Provider_GetTypefaceById_Response</a></code>
@@ -496,6 +497,7 @@ with <code>asset_id</code> to directly request this font.</p>
             <td>
 </td>
         </tr><tr id="Provider_GetTypefaceById_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -510,7 +512,8 @@ with <code>asset_id</code> to directly request this font.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetTypefacesByFamily_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetTypefacesByFamily_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_GetTypefacesByFamily_Response'>Provider_GetTypefacesByFamily_Response</a></code>
@@ -518,6 +521,7 @@ with <code>asset_id</code> to directly request this font.</p>
             <td>
 </td>
         </tr><tr id="Provider_GetTypefacesByFamily_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -532,7 +536,8 @@ with <code>asset_id</code> to directly request this font.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_ListTypefaces_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_ListTypefaces_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_ListTypefaces_Response'>Provider_ListTypefaces_Response</a></code>
@@ -540,6 +545,7 @@ with <code>asset_id</code> to directly request this font.</p>
             <td>
 </td>
         </tr><tr id="Provider_ListTypefaces_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

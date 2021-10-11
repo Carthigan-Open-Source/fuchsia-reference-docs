@@ -204,7 +204,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Color.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Color.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -300,7 +300,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="User.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -337,7 +337,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FlexibleJsonValue.">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FlexibleJsonValue.">
+            <td>1</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -345,6 +346,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="FlexibleJsonValue.int_value">
+            <td>2</td>
             <td><code>int_value</code></td>
             <td>
                 <code>int32</code>
@@ -352,6 +354,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="FlexibleJsonValue.string_value">
+            <td>3</td>
             <td><code>string_value</code></td>
             <td>
                 <code>string[32]</code>
@@ -366,7 +369,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="JsonValue.">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="JsonValue.">
+            <td>1</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -374,6 +378,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="JsonValue.int_value">
+            <td>2</td>
             <td><code>int_value</code></td>
             <td>
                 <code>int32</code>
@@ -381,6 +386,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="JsonValue.string_value">
+            <td>3</td>
             <td><code>string_value</code></td>
             <td>
                 <code>string[32]</code>

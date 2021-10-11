@@ -173,7 +173,7 @@ data necessary to run a story: see story_model.fidl for that.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StoryData.story_info">
             <td>1</td>
             <td><code>story_info</code></td>

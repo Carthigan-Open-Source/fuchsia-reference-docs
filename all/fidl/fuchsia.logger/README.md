@@ -288,7 +288,7 @@ conveyed, clients should emit messages based on their default
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogFilterOptions.filter_by_pid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogFilterOptions.filter_by_pid">
             <td><code>filter_by_pid</code></td>
             <td>
                 <code>bool</code>
@@ -364,7 +364,7 @@ specified via a ComponentSelector.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogInterestSelector.selector">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogInterestSelector.selector">
             <td><code>selector</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#ComponentSelector'>ComponentSelector</a></code>
@@ -390,7 +390,7 @@ specified via a ComponentSelector.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogMessage.pid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogMessage.pid">
             <td><code>pid</code></td>
             <td>
                 <code>uint64</code>

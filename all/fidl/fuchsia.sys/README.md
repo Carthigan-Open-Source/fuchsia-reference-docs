@@ -431,7 +431,7 @@ or able to provide the requested service, it should close the <code>channel</cod
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentOptions.inherit_parent_services">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentOptions.inherit_parent_services">
             <td><code>inherit_parent_services</code></td>
             <td>
                 <code>bool</code>
@@ -484,7 +484,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileDescriptor.type0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileDescriptor.type0">
             <td><code>type0</code></td>
             <td>
                 <code>int32</code>
@@ -544,7 +544,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlatNamespace.paths">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlatNamespace.paths">
             <td><code>paths</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -575,7 +575,7 @@ services from it.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.url">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.url">
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='#component_url'>component_url</a></code>
@@ -663,7 +663,7 @@ services are in addition to those coming from Environment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Package.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Package.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
@@ -706,7 +706,7 @@ directory containing the package.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProgramMetadata.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProgramMetadata.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
@@ -736,7 +736,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceList.names">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceList.names">
             <td><code>names</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -776,7 +776,7 @@ message given to <code>libc</code> by <code>fuchsia.process.Launcher</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartupInfo.launch_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartupInfo.launch_info">
             <td><code>launch_info</code></td>
             <td>
                 <code><a class='link' href='#LaunchInfo'>LaunchInfo</a></code>

@@ -70,7 +70,7 @@ range cause the channel to close.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectionBehavior.autoconnect">
             <td>1</td>
             <td><code>autoconnect</code></td>

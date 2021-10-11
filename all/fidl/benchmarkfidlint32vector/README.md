@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int32Vector.values">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int32Vector.values">
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>

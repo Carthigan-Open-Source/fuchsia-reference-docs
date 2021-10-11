@@ -106,7 +106,8 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MockRebootController_CrashRebootChannel_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MockRebootController_CrashRebootChannel_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#MockRebootController_CrashRebootChannel_Response'>MockRebootController_CrashRebootChannel_Response</a></code>
@@ -114,6 +115,7 @@ Type: <code>int32</code>
             <td>
 </td>
         </tr><tr id="MockRebootController_CrashRebootChannel_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RebootError'>RebootError</a></code>
@@ -128,7 +130,8 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MockRebootController_TriggerReboot_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MockRebootController_TriggerReboot_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#MockRebootController_TriggerReboot_Response'>MockRebootController_TriggerReboot_Response</a></code>
@@ -136,6 +139,7 @@ Type: <code>int32</code>
             <td>
 </td>
         </tr><tr id="MockRebootController_TriggerReboot_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RebootError'>RebootError</a></code>

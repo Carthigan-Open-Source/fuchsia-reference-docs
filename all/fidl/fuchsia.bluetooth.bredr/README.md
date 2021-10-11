@@ -602,7 +602,7 @@ dropped if results are received while too many results are unacknowledged.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Attribute.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Attribute.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
@@ -646,7 +646,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProfileDescriptor.profile_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProfileDescriptor.profile_id">
             <td><code>profile_id</code></td>
             <td>
                 <code><a class='link' href='#ServiceClassProfileIdentifier'>ServiceClassProfileIdentifier</a></code>
@@ -688,7 +688,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Profile_Connect_Response.channel">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Profile_Connect_Response.channel">
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='#Channel'>Channel</a></code>
@@ -708,7 +708,7 @@ Usually used to describe a protocol endpoint in a ProtocolDescriptorList</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProtocolDescriptor.protocol">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProtocolDescriptor.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ProtocolIdentifier'>ProtocolIdentifier</a></code>
@@ -1264,7 +1264,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Channel.socket">
             <td>1</td>
             <td><code>socket</code></td>
@@ -1335,7 +1335,7 @@ Always present for L2CAP Channels, never present for other Channels.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ChannelParameters.channel_mode">
             <td>1</td>
             <td><code>channel_mode</code></td>
@@ -1394,7 +1394,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Sections 5.1.15 through 5.1.17</
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Information.language">
             <td>1</td>
             <td><code>language</code></td>
@@ -1445,7 +1445,7 @@ Must be present.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="L2capParameters.psm">
             <td>1</td>
             <td><code>psm</code></td>
@@ -1476,7 +1476,7 @@ Must be present.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LaunchInfo.component_url">
             <td>1</td>
             <td><code>component_url</code></td>
@@ -1507,7 +1507,7 @@ Must be present.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RfcommParameters.channel">
             <td>1</td>
             <td><code>channel</code></td>
@@ -1528,7 +1528,7 @@ Must be present.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ScoConnection.socket">
             <td>1</td>
             <td><code>socket</code></td>
@@ -1551,7 +1551,7 @@ If audio is offloaded, data written to the socket will be dropped and reads will
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ScoConnectionParameters.parameter_set">
             <td>1</td>
             <td><code>parameter_set</code></td>
@@ -1660,7 +1660,7 @@ Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SecurityRequirements.authentication_required">
             <td>1</td>
             <td><code>authentication_required</code></td>
@@ -1694,7 +1694,7 @@ support Secure Connections.  See Bluetooth Spec v5.2, Vol 3, Part C, Sec 5.2.2.8
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceDefinition.service_class_uuids">
             <td>1</td>
             <td><code>service_class_uuids</code></td>
@@ -1768,7 +1768,8 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioDirectionExt_SetPriority_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioDirectionExt_SetPriority_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AudioDirectionExt_SetPriority_Response'>AudioDirectionExt_SetPriority_Response</a></code>
@@ -1776,6 +1777,7 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
             <td>
 </td>
         </tr><tr id="AudioDirectionExt_SetPriority_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ErrorCode'>ErrorCode</a></code>
@@ -1791,7 +1793,8 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ConnectParameters.l2cap">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConnectParameters.l2cap">
+            <td>1</td>
             <td><code>l2cap</code></td>
             <td>
                 <code><a class='link' href='#L2capParameters'>L2capParameters</a></code>
@@ -1800,6 +1803,7 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 
 </td>
         </tr><tr id="ConnectParameters.rfcomm">
+            <td>2</td>
             <td><code>rfcomm</code></td>
             <td>
                 <code><a class='link' href='#RfcommParameters'>RfcommParameters</a></code>
@@ -1817,7 +1821,8 @@ expresssed in DataElements.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DataElement.int8">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DataElement.int8">
+            <td>1</td>
             <td><code>int8</code></td>
             <td>
                 <code>int8</code>
@@ -1825,6 +1830,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.int16">
+            <td>2</td>
             <td><code>int16</code></td>
             <td>
                 <code>int16</code>
@@ -1832,6 +1838,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.int32">
+            <td>3</td>
             <td><code>int32</code></td>
             <td>
                 <code>int32</code>
@@ -1839,6 +1846,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.int64">
+            <td>4</td>
             <td><code>int64</code></td>
             <td>
                 <code>int64</code>
@@ -1846,6 +1854,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.uint8">
+            <td>5</td>
             <td><code>uint8</code></td>
             <td>
                 <code>uint8</code>
@@ -1853,6 +1862,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.uint16">
+            <td>6</td>
             <td><code>uint16</code></td>
             <td>
                 <code>uint16</code>
@@ -1860,6 +1870,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.uint32">
+            <td>7</td>
             <td><code>uint32</code></td>
             <td>
                 <code>uint32</code>
@@ -1867,6 +1878,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.uint64">
+            <td>8</td>
             <td><code>uint64</code></td>
             <td>
                 <code>uint64</code>
@@ -1874,6 +1886,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.str">
+            <td>9</td>
             <td><code>str</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1881,6 +1894,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.url">
+            <td>10</td>
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -1888,6 +1902,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.uuid">
+            <td>11</td>
             <td><code>uuid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
@@ -1895,6 +1910,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.b">
+            <td>12</td>
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -1902,6 +1918,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.sequence">
+            <td>13</td>
             <td><code>sequence</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>&gt;[255]</code>
@@ -1909,6 +1926,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="DataElement.alternatives">
+            <td>14</td>
             <td><code>alternatives</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>&gt;[255]</code>
@@ -1923,7 +1941,8 @@ expresssed in DataElements.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MockPeer_LaunchProfile_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MockPeer_LaunchProfile_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#MockPeer_LaunchProfile_Response'>MockPeer_LaunchProfile_Response</a></code>
@@ -1931,6 +1950,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="MockPeer_LaunchProfile_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ErrorCode'>ErrorCode</a></code>
@@ -1945,7 +1965,8 @@ expresssed in DataElements.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Profile_Advertise_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Profile_Advertise_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Profile_Advertise_Response'>Profile_Advertise_Response</a></code>
@@ -1953,6 +1974,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="Profile_Advertise_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ErrorCode'>ErrorCode</a></code>
@@ -1967,7 +1989,8 @@ expresssed in DataElements.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Profile_Connect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Profile_Connect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Profile_Connect_Response'>Profile_Connect_Response</a></code>
@@ -1975,6 +1998,7 @@ expresssed in DataElements.</p>
             <td>
 </td>
         </tr><tr id="Profile_Connect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ErrorCode'>ErrorCode</a></code>

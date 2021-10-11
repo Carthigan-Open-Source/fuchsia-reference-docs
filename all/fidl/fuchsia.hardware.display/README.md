@@ -1101,7 +1101,7 @@ will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClientCompositionOp.display_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClientCompositionOp.display_id">
             <td><code>display_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1139,7 +1139,7 @@ conversion and gamma tables.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_ImportImageForCapture_Response.image_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_ImportImageForCapture_Response.image_id">
             <td><code>image_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1157,7 +1157,7 @@ conversion and gamma tables.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_IsCaptureSupported_Response.supported">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_IsCaptureSupported_Response.supported">
             <td><code>supported</code></td>
             <td>
                 <code>bool</code>
@@ -1199,7 +1199,7 @@ conversion and gamma tables.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CursorInfo.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CursorInfo.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -1233,7 +1233,7 @@ conversion and gamma tables.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayFence.event">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayFence.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -1263,7 +1263,7 @@ elsewhere (e.g. for ApplyConfig2(), the array is <code>display_ids</code>.)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frame.x_pos">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frame.x_pos">
             <td><code>x_pos</code></td>
             <td>
                 <code>uint32</code>
@@ -1305,7 +1305,7 @@ elsewhere (e.g. for ApplyConfig2(), the array is <code>display_ids</code>.)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageConfig.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageConfig.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -1347,7 +1347,7 @@ elsewhere (e.g. for ApplyConfig2(), the array is <code>display_ids</code>.)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -1443,7 +1443,7 @@ to actual values reported by the display.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Mode.horizontal_resolution">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Mode.horizontal_resolution">
             <td><code>horizontal_resolution</code></td>
             <td>
                 <code>uint32</code>
@@ -1689,7 +1689,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_ImportImageForCapture_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_ImportImageForCapture_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_ImportImageForCapture_Response'>Controller_ImportImageForCapture_Response</a></code>
@@ -1697,6 +1698,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Controller_ImportImageForCapture_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1711,7 +1713,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_IsCaptureSupported_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_IsCaptureSupported_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_IsCaptureSupported_Response'>Controller_IsCaptureSupported_Response</a></code>
@@ -1719,6 +1722,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Controller_IsCaptureSupported_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1733,7 +1737,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_ReleaseCapture_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_ReleaseCapture_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_ReleaseCapture_Response'>Controller_ReleaseCapture_Response</a></code>
@@ -1741,6 +1746,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Controller_ReleaseCapture_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1755,7 +1761,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_SetMinimumRgb_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_SetMinimumRgb_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_SetMinimumRgb_Response'>Controller_SetMinimumRgb_Response</a></code>
@@ -1763,6 +1770,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Controller_SetMinimumRgb_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1777,7 +1785,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_StartCapture_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_StartCapture_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_StartCapture_Response'>Controller_StartCapture_Response</a></code>
@@ -1785,6 +1794,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Controller_StartCapture_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

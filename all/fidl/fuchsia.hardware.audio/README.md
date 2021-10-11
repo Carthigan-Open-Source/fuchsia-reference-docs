@@ -876,7 +876,7 @@ from what was most recently reported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CodecInfo.unique_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CodecInfo.unique_id">
             <td><code>unique_id</code></td>
             <td>
                 <code>string[16]</code>
@@ -913,7 +913,7 @@ from what was most recently reported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Codec_GetDaiFormats_Response.formats">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Codec_GetDaiFormats_Response.formats">
             <td><code>formats</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;[64]</code>
@@ -931,7 +931,7 @@ from what was most recently reported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Codec_SetDaiFormat_Response.state">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Codec_SetDaiFormat_Response.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#CodecFormatInfo'>CodecFormatInfo</a></code>
@@ -952,7 +952,7 @@ of data within <code>bits_per_slot</code> arranged in <code>frame_format</code>.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DaiFormat.number_of_channels">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DaiFormat.number_of_channels">
             <td><code>number_of_channels</code></td>
             <td>
                 <code>uint32</code>
@@ -1028,7 +1028,7 @@ fit.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DaiFrameFormatCustom.left_justified">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DaiFrameFormatCustom.left_justified">
             <td><code>left_justified</code></td>
             <td>
                 <code>bool</code>
@@ -1083,7 +1083,7 @@ For more detailed information see
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DaiSupportedFormats.number_of_channels">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DaiSupportedFormats.number_of_channels">
             <td><code>number_of_channels</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[64]</code>
@@ -1147,7 +1147,7 @@ For more detailed information see
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Dai_GetDaiFormats_Response.dai_formats">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Dai_GetDaiFormats_Response.dai_formats">
             <td><code>dai_formats</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;[64]</code>
@@ -1165,7 +1165,7 @@ For more detailed information see
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Dai_GetRingBufferFormats_Response.ring_buffer_formats">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Dai_GetRingBufferFormats_Response.ring_buffer_formats">
             <td><code>ring_buffer_formats</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SupportedFormats'>SupportedFormats</a>&gt;[64]</code>
@@ -1187,7 +1187,7 @@ bytes. For more detailed information see
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PcmFormat.number_of_channels">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PcmFormat.number_of_channels">
             <td><code>number_of_channels</code></td>
             <td>
                 <code>uint8</code>
@@ -1255,7 +1255,7 @@ receiver.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RingBufferPositionInfo.timestamp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RingBufferPositionInfo.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -1287,7 +1287,7 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RingBuffer_GetVmo_Response.num_frames">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RingBuffer_GetVmo_Response.num_frames">
             <td><code>num_frames</code></td>
             <td>
                 <code>uint32</code>
@@ -1313,7 +1313,7 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RingBuffer_SetActiveChannels_Response.set_time">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RingBuffer_SetActiveChannels_Response.set_time">
             <td><code>set_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -1524,7 +1524,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ChannelAttributes.min_frequency">
             <td>1</td>
             <td><code>min_frequency</code></td>
@@ -1562,7 +1562,7 @@ to express tolerances related to this.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ChannelSet.attributes">
             <td>1</td>
             <td><code>attributes</code></td>
@@ -1586,7 +1586,7 @@ Each element of the vector defines attributes of a single channel.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CodecFormatInfo.external_delay">
             <td>1</td>
             <td><code>external_delay</code></td>
@@ -1635,7 +1635,7 @@ after a 'Stop' command is not acceptable. Optional.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DaiProperties.is_input">
             <td>1</td>
             <td><code>is_input</code></td>
@@ -1674,7 +1674,7 @@ after a 'Stop' command is not acceptable. Optional.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Format.pcm_format">
             <td>1</td>
             <td><code>pcm_format</code></td>
@@ -1696,7 +1696,7 @@ after a 'Stop' command is not acceptable. Optional.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GainFormat.type">
             <td>1</td>
             <td><code>type</code></td>
@@ -1765,7 +1765,7 @@ Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GainState.muted">
             <td>1</td>
             <td><code>muted</code></td>
@@ -1810,7 +1810,7 @@ For more detailed information see <a href="https://fuchsia.dev/fuchsia-src/conce
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PcmSupportedFormats.channel_sets">
             <td>1</td>
             <td><code>channel_sets</code></td>
@@ -1875,7 +1875,7 @@ additional bits will be ignored. Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlugState.plugged">
             <td>1</td>
             <td><code>plugged</code></td>
@@ -1906,7 +1906,7 @@ additional bits will be ignored. Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RingBufferProperties.external_delay">
             <td>1</td>
             <td><code>external_delay</code></td>
@@ -1996,7 +1996,7 @@ considered 0.</li>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamProperties.unique_id">
             <td>1</td>
             <td><code>unique_id</code></td>
@@ -2119,7 +2119,7 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SupportedFormats.pcm_supported_formats">
             <td>1</td>
             <td><code>pcm_supported_formats</code></td>
@@ -2141,7 +2141,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Codec_GetDaiFormats_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Codec_GetDaiFormats_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Codec_GetDaiFormats_Response'>Codec_GetDaiFormats_Response</a></code>
@@ -2149,6 +2150,7 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="Codec_GetDaiFormats_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2163,7 +2165,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Codec_SetDaiFormat_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Codec_SetDaiFormat_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Codec_SetDaiFormat_Response'>Codec_SetDaiFormat_Response</a></code>
@@ -2171,6 +2174,7 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="Codec_SetDaiFormat_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2186,7 +2190,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DaiFrameFormat.frame_format_standard">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DaiFrameFormat.frame_format_standard">
+            <td>1</td>
             <td><code>frame_format_standard</code></td>
             <td>
                 <code><a class='link' href='#DaiFrameFormatStandard'>DaiFrameFormatStandard</a></code>
@@ -2195,6 +2200,7 @@ system wide entity. Required.</p>
 
 </td>
         </tr><tr id="DaiFrameFormat.frame_format_custom">
+            <td>2</td>
             <td><code>frame_format_custom</code></td>
             <td>
                 <code><a class='link' href='#DaiFrameFormatCustom'>DaiFrameFormatCustom</a></code>
@@ -2210,7 +2216,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Dai_GetDaiFormats_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Dai_GetDaiFormats_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Dai_GetDaiFormats_Response'>Dai_GetDaiFormats_Response</a></code>
@@ -2218,6 +2225,7 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="Dai_GetDaiFormats_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2232,7 +2240,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Dai_GetRingBufferFormats_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Dai_GetRingBufferFormats_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Dai_GetRingBufferFormats_Response'>Dai_GetRingBufferFormats_Response</a></code>
@@ -2240,6 +2249,7 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="Dai_GetRingBufferFormats_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2254,7 +2264,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RingBuffer_GetVmo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RingBuffer_GetVmo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RingBuffer_GetVmo_Response'>RingBuffer_GetVmo_Response</a></code>
@@ -2262,6 +2273,7 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="RingBuffer_GetVmo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetVmoError'>GetVmoError</a></code>
@@ -2276,7 +2288,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RingBuffer_SetActiveChannels_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RingBuffer_SetActiveChannels_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RingBuffer_SetActiveChannels_Response'>RingBuffer_SetActiveChannels_Response</a></code>
@@ -2284,6 +2297,7 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="RingBuffer_SetActiveChannels_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

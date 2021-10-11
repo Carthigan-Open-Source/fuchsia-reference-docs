@@ -83,7 +83,7 @@ The size is: (abs(max.x - min.x), abs(max.y - min.y)).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AlignedExtent.min">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AlignedExtent.min">
             <td><code>min</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#PointF'>PointF</a></code>
@@ -117,7 +117,7 @@ these values &quot;immediately&quot;, within a few frames.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Layout.extent">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Layout.extent">
             <td><code>extent</code></td>
             <td>
                 <code><a class='link' href='#AlignedExtent'>AlignedExtent</a></code>
@@ -157,7 +157,7 @@ that view.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_Watch_Response.epoch_end">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_Watch_Response.epoch_end">
             <td><code>epoch_end</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -200,7 +200,7 @@ computation may give only approximate results.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RotatableExtent.origin">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RotatableExtent.origin">
             <td><code>origin</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#PointF'>PointF</a></code>
@@ -277,7 +277,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ViewDescriptor.view_ref_koid">
             <td>1</td>
             <td><code>view_ref_koid</code></td>
@@ -362,7 +362,7 @@ change in position, relative to the context view.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ViewTreeSnapshot.time">
             <td>1</td>
             <td><code>time</code></td>
@@ -409,7 +409,8 @@ incomplete data.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_Watch_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_Watch_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_Watch_Response'>Provider_Watch_Response</a></code>
@@ -417,6 +418,7 @@ incomplete data.</p>
             <td>
 </td>
         </tr><tr id="Provider_Watch_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

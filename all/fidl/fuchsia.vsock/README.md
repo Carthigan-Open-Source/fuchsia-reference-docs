@@ -190,7 +190,7 @@ a single port at a time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectionTransport.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectionTransport.data">
             <td><code>data</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>

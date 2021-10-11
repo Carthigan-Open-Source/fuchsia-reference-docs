@@ -127,7 +127,7 @@ the same L2 protocol as other devices on the bridge.</li>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 
@@ -140,7 +140,8 @@ the same L2 protocol as other devices on the bridge.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Config.bridged">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Config.bridged">
+            <td>1</td>
             <td><code>bridged</code></td>
             <td>
                 <code><a class='link' href='#Bridged'>Bridged</a></code>

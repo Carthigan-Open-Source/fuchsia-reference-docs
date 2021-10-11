@@ -22,7 +22,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="JsonValue.int_value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="JsonValue.int_value">
+            <td>1</td>
             <td><code>int_value</code></td>
             <td>
                 <code>int32</code>
@@ -30,6 +31,7 @@
             <td>
 </td>
         </tr><tr id="JsonValue.string_value">
+            <td>2</td>
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
@@ -37,6 +39,7 @@
             <td>
 </td>
         </tr><tr id="JsonValue.float_value">
+            <td>3</td>
             <td><code>float_value</code></td>
             <td>
                 <code>float32</code>
@@ -51,7 +54,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="JsonValue.int_value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="JsonValue.int_value">
+            <td>1</td>
             <td><code>int_value</code></td>
             <td>
                 <code>int32</code>
@@ -59,6 +63,7 @@
             <td>
 </td>
         </tr><tr id="JsonValue.string_value">
+            <td>2</td>
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>

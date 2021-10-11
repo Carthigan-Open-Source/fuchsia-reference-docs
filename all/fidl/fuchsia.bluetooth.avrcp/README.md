@@ -766,7 +766,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddressedPlayerId.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddressedPlayerId.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
@@ -784,7 +784,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetMediaAttributes_Response.attributes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetMediaAttributes_Response.attributes">
             <td><code>attributes</code></td>
             <td>
                 <code><a class='link' href='#MediaAttributes'>MediaAttributes</a></code>
@@ -802,7 +802,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetPlayStatus_Response.play_status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetPlayStatus_Response.play_status">
             <td><code>play_status</code></td>
             <td>
                 <code><a class='link' href='#PlayStatus'>PlayStatus</a></code>
@@ -820,7 +820,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetPlayerApplicationSettings_Response.current_settings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetPlayerApplicationSettings_Response.current_settings">
             <td><code>current_settings</code></td>
             <td>
                 <code><a class='link' href='#PlayerApplicationSettings'>PlayerApplicationSettings</a></code>
@@ -854,7 +854,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_SetAbsoluteVolume_Response.set_volume">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_SetAbsoluteVolume_Response.set_volume">
             <td><code>set_volume</code></td>
             <td>
                 <code>uint8</code>
@@ -880,7 +880,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_SetPlayerApplicationSettings_Response.set_settings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_SetPlayerApplicationSettings_Response.set_settings">
             <td><code>set_settings</code></td>
             <td>
                 <code><a class='link' href='#PlayerApplicationSettings'>PlayerApplicationSettings</a></code>
@@ -899,7 +899,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CustomAttributeValue.description">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CustomAttributeValue.description">
             <td><code>description</code></td>
             <td>
                 <code>string[255]</code>
@@ -949,7 +949,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetEventsSupported_Response.notification_ids">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetEventsSupported_Response.notification_ids">
             <td><code>notification_ids</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NotificationEvent'>NotificationEvent</a>&gt;[255]</code>
@@ -967,7 +967,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetMediaAttributes_Response.attributes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetMediaAttributes_Response.attributes">
             <td><code>attributes</code></td>
             <td>
                 <code><a class='link' href='#MediaAttributes'>MediaAttributes</a></code>
@@ -985,7 +985,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetMediaPlayerItems_Response.items">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetMediaPlayerItems_Response.items">
             <td><code>items</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#MediaPlayerItem'>MediaPlayerItem</a>&gt;[16]</code>
@@ -1003,7 +1003,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetNotification_Response.current_value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetNotification_Response.current_value">
             <td><code>current_value</code></td>
             <td>
                 <code><a class='link' href='#Notification'>Notification</a></code>
@@ -1021,7 +1021,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetPlayStatus_Response.play_status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetPlayStatus_Response.play_status">
             <td><code>play_status</code></td>
             <td>
                 <code><a class='link' href='#PlayStatus'>PlayStatus</a></code>
@@ -1039,7 +1039,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetPlayerApplicationSettings_Response.current_settings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_GetPlayerApplicationSettings_Response.current_settings">
             <td><code>current_settings</code></td>
             <td>
                 <code><a class='link' href='#PlayerApplicationSettings'>PlayerApplicationSettings</a></code>
@@ -1057,7 +1057,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_ListPlayerApplicationSettingAttributes_Response.attributes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_ListPlayerApplicationSettingAttributes_Response.attributes">
             <td><code>attributes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PlayerApplicationSettingAttributeId'>PlayerApplicationSettingAttributeId</a>&gt;[131]</code>
@@ -1091,7 +1091,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_SetPlayerApplicationSettings_Response.set_settings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_SetPlayerApplicationSettings_Response.set_settings">
             <td><code>set_settings</code></td>
             <td>
                 <code><a class='link' href='#PlayerApplicationSettings'>PlayerApplicationSettings</a></code>
@@ -1109,7 +1109,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_WatchNotification_Response.new_value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetHandler_WatchNotification_Response.new_value">
             <td><code>new_value</code></td>
             <td>
                 <code><a class='link' href='#Notification'>Notification</a></code>
@@ -1923,7 +1923,7 @@ Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CustomPlayerApplicationSetting.attribute_id">
             <td>1</td>
             <td><code>attribute_id</code></td>
@@ -1973,7 +1973,7 @@ defined in AVRCP 1.6.2 Appendix F.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MediaAttributes.title">
             <td>1</td>
             <td><code>title</code></td>
@@ -2050,7 +2050,7 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MediaPlayerItem.player_id">
             <td>1</td>
             <td><code>player_id</code></td>
@@ -2104,7 +2104,7 @@ Defined by AVRCP 1.6.2 Sec 6.7.2.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Notification.status">
             <td>1</td>
             <td><code>status</code></td>
@@ -2199,7 +2199,7 @@ Defined by AVRCP 1.6.2 section 6.7.1, Table 6.29.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlayStatus.song_length">
             <td>1</td>
             <td><code>song_length</code></td>
@@ -2242,7 +2242,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlayerApplicationSettings.equalizer">
             <td>1</td>
             <td><code>equalizer</code></td>
@@ -2300,7 +2300,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetMediaAttributes_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetMediaAttributes_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_GetMediaAttributes_Response'>Controller_GetMediaAttributes_Response</a></code>
@@ -2308,6 +2309,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="Controller_GetMediaAttributes_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ControllerError'>ControllerError</a></code>
@@ -2322,7 +2324,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetPlayStatus_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetPlayStatus_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_GetPlayStatus_Response'>Controller_GetPlayStatus_Response</a></code>
@@ -2330,6 +2333,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="Controller_GetPlayStatus_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ControllerError'>ControllerError</a></code>
@@ -2344,7 +2348,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetPlayerApplicationSettings_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetPlayerApplicationSettings_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_GetPlayerApplicationSettings_Response'>Controller_GetPlayerApplicationSettings_Response</a></code>
@@ -2352,6 +2357,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="Controller_GetPlayerApplicationSettings_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ControllerError'>ControllerError</a></code>
@@ -2366,7 +2372,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_InformBatteryStatus_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_InformBatteryStatus_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_InformBatteryStatus_Response'>Controller_InformBatteryStatus_Response</a></code>
@@ -2374,6 +2381,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="Controller_InformBatteryStatus_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ControllerError'>ControllerError</a></code>
@@ -2388,7 +2396,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_SendCommand_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_SendCommand_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_SendCommand_Response'>Controller_SendCommand_Response</a></code>
@@ -2396,6 +2405,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="Controller_SendCommand_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ControllerError'>ControllerError</a></code>
@@ -2410,7 +2420,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_SetAbsoluteVolume_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_SetAbsoluteVolume_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_SetAbsoluteVolume_Response'>Controller_SetAbsoluteVolume_Response</a></code>
@@ -2418,6 +2429,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="Controller_SetAbsoluteVolume_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ControllerError'>ControllerError</a></code>
@@ -2432,7 +2444,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_SetAddressedPlayer_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_SetAddressedPlayer_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_SetAddressedPlayer_Response'>Controller_SetAddressedPlayer_Response</a></code>
@@ -2440,6 +2453,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="Controller_SetAddressedPlayer_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ControllerError'>ControllerError</a></code>
@@ -2454,7 +2468,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_SetPlayerApplicationSettings_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_SetPlayerApplicationSettings_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_SetPlayerApplicationSettings_Response'>Controller_SetPlayerApplicationSettings_Response</a></code>
@@ -2462,6 +2477,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="Controller_SetPlayerApplicationSettings_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ControllerError'>ControllerError</a></code>
@@ -2476,7 +2492,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerManager_GetControllerForTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerManager_GetControllerForTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerManager_GetControllerForTarget_Response'>PeerManager_GetControllerForTarget_Response</a></code>
@@ -2484,6 +2501,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="PeerManager_GetControllerForTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2498,7 +2516,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerManager_RegisterTargetHandler_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerManager_RegisterTargetHandler_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerManager_RegisterTargetHandler_Response'>PeerManager_RegisterTargetHandler_Response</a></code>
@@ -2506,6 +2525,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="PeerManager_RegisterTargetHandler_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2520,7 +2540,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerManager_SetAbsoluteVolumeHandler_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerManager_SetAbsoluteVolumeHandler_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerManager_SetAbsoluteVolumeHandler_Response'>PeerManager_SetAbsoluteVolumeHandler_Response</a></code>
@@ -2528,6 +2549,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="PeerManager_SetAbsoluteVolumeHandler_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2542,7 +2564,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetEventsSupported_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetEventsSupported_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandler_GetEventsSupported_Response'>TargetHandler_GetEventsSupported_Response</a></code>
@@ -2550,6 +2573,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="TargetHandler_GetEventsSupported_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetAvcError'>TargetAvcError</a></code>
@@ -2564,7 +2588,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetMediaAttributes_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetMediaAttributes_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandler_GetMediaAttributes_Response'>TargetHandler_GetMediaAttributes_Response</a></code>
@@ -2572,6 +2597,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="TargetHandler_GetMediaAttributes_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetAvcError'>TargetAvcError</a></code>
@@ -2586,7 +2612,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetMediaPlayerItems_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetMediaPlayerItems_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandler_GetMediaPlayerItems_Response'>TargetHandler_GetMediaPlayerItems_Response</a></code>
@@ -2594,6 +2621,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="TargetHandler_GetMediaPlayerItems_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetAvcError'>TargetAvcError</a></code>
@@ -2608,7 +2636,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetNotification_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetNotification_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandler_GetNotification_Response'>TargetHandler_GetNotification_Response</a></code>
@@ -2616,6 +2645,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="TargetHandler_GetNotification_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetAvcError'>TargetAvcError</a></code>
@@ -2630,7 +2660,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetPlayStatus_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetPlayStatus_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandler_GetPlayStatus_Response'>TargetHandler_GetPlayStatus_Response</a></code>
@@ -2638,6 +2669,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="TargetHandler_GetPlayStatus_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetAvcError'>TargetAvcError</a></code>
@@ -2652,7 +2684,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetPlayerApplicationSettings_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_GetPlayerApplicationSettings_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandler_GetPlayerApplicationSettings_Response'>TargetHandler_GetPlayerApplicationSettings_Response</a></code>
@@ -2660,6 +2693,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="TargetHandler_GetPlayerApplicationSettings_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetAvcError'>TargetAvcError</a></code>
@@ -2674,7 +2708,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_ListPlayerApplicationSettingAttributes_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_ListPlayerApplicationSettingAttributes_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandler_ListPlayerApplicationSettingAttributes_Response'>TargetHandler_ListPlayerApplicationSettingAttributes_Response</a></code>
@@ -2682,6 +2717,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="TargetHandler_ListPlayerApplicationSettingAttributes_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetAvcError'>TargetAvcError</a></code>
@@ -2696,7 +2732,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_SendCommand_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_SendCommand_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandler_SendCommand_Response'>TargetHandler_SendCommand_Response</a></code>
@@ -2704,6 +2741,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="TargetHandler_SendCommand_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetPassthroughError'>TargetPassthroughError</a></code>
@@ -2718,7 +2756,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_SetAddressedPlayer_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_SetAddressedPlayer_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandler_SetAddressedPlayer_Response'>TargetHandler_SetAddressedPlayer_Response</a></code>
@@ -2726,6 +2765,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="TargetHandler_SetAddressedPlayer_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetAvcError'>TargetAvcError</a></code>
@@ -2740,7 +2780,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_SetPlayerApplicationSettings_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_SetPlayerApplicationSettings_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandler_SetPlayerApplicationSettings_Response'>TargetHandler_SetPlayerApplicationSettings_Response</a></code>
@@ -2748,6 +2789,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="TargetHandler_SetPlayerApplicationSettings_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetAvcError'>TargetAvcError</a></code>
@@ -2762,7 +2804,8 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_WatchNotification_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandler_WatchNotification_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandler_WatchNotification_Response'>TargetHandler_WatchNotification_Response</a></code>
@@ -2770,6 +2813,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td>
 </td>
         </tr><tr id="TargetHandler_WatchNotification_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetAvcError'>TargetAvcError</a></code>

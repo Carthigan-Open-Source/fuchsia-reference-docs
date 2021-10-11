@@ -57,7 +57,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmptyStructSandwich.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmptyStructSandwich.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
@@ -91,7 +91,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Has2OptionalFieldStruct.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Has2OptionalFieldStruct.x">
             <td><code>x</code></td>
             <td>
                 <code><a class='link' href='#Int64Struct'>Int64Struct</a>?</code>
@@ -117,7 +117,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HasOptionalFieldStruct.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HasOptionalFieldStruct.x">
             <td><code>x</code></td>
             <td>
                 <code><a class='link' href='#Int64Struct'>Int64Struct</a>?</code>
@@ -135,7 +135,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InlineXUnionInStruct.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InlineXUnionInStruct.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
@@ -169,7 +169,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int64Struct.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int64Struct.x">
             <td><code>x</code></td>
             <td>
                 <code>int64</code>
@@ -187,7 +187,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalXUnionInStruct.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalXUnionInStruct.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
@@ -221,7 +221,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SampleXUnionInStruct.xu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SampleXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
@@ -239,7 +239,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VariousDefaults.int64_with_default">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VariousDefaults.int64_with_default">
             <td><code>int64_with_default</code></td>
             <td>
                 <code>int64</code>
@@ -356,7 +356,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComplexTable.simple">
             <td>1</td>
             <td><code>simple</code></td>
@@ -392,7 +392,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NewerSimpleTable.x">
             <td>1</td>
             <td><code>x</code></td>
@@ -460,7 +460,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OlderSimpleTable.x">
             <td>1</td>
             <td><code>x</code></td>
@@ -488,7 +488,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PrimitiveArrayInTable.before">
             <td>1</td>
             <td><code>before</code></td>
@@ -524,7 +524,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SimpleTable.x">
             <td>1</td>
             <td><code>x</code></td>
@@ -576,7 +576,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="XUnionInTable.before">
             <td>1</td>
             <td><code>before</code></td>
@@ -613,7 +613,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SampleXUnion.i">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SampleXUnion.i">
+            <td>1</td>
             <td><code>i</code></td>
             <td>
                 <code>int32</code>
@@ -621,6 +622,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SampleXUnion.su">
+            <td>2</td>
             <td><code>su</code></td>
             <td>
                 <code><a class='link' href='#SimpleUnion'>SimpleUnion</a></code>
@@ -628,6 +630,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SampleXUnion.st">
+            <td>3</td>
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
@@ -642,7 +645,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SimpleUnion.i32">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SimpleUnion.i32">
+            <td>1</td>
             <td><code>i32</code></td>
             <td>
                 <code>int32</code>
@@ -650,6 +654,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SimpleUnion.i64">
+            <td>2</td>
             <td><code>i64</code></td>
             <td>
                 <code>int64</code>
@@ -657,6 +662,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SimpleUnion.s">
+            <td>3</td>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#Int64Struct'>Int64Struct</a></code>
@@ -664,6 +670,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SimpleUnion.reserved_ordinal_3">
+            <td>4</td>
             <td><code>reserved_ordinal_3</code></td>
             <td>
                 <code>uint64</code>
@@ -671,6 +678,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SimpleUnion.str">
+            <td>5</td>
             <td><code>str</code></td>
             <td>
                 <code>string</code>
@@ -685,7 +693,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="XUnionContainingEmptyStruct.empty">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="XUnionContainingEmptyStruct.empty">
+            <td>1</td>
             <td><code>empty</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>

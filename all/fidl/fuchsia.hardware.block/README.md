@@ -390,7 +390,7 @@ before the queue() method returns.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockFifoRequest.opcode">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockFifoRequest.opcode">
             <td><code>opcode</code></td>
             <td>
                 <code>uint32</code>
@@ -466,7 +466,7 @@ before the queue() method returns.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockFifoResponse.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockFifoResponse.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -542,7 +542,7 @@ before the queue() method returns.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockInfo.block_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockInfo.block_count">
             <td><code>block_count</code></td>
             <td>
                 <code>uint64</code>
@@ -598,7 +598,7 @@ is no restriction.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockInfo.block_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockInfo.block_count">
             <td><code>block_count</code></td>
             <td>
                 <code>uint64</code>
@@ -654,7 +654,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockReadWrite.command">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockReadWrite.command">
             <td><code>command</code></td>
             <td>
                 <code>uint32</code>
@@ -718,7 +718,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockStats.total_ops">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockStats.total_ops">
             <td><code>total_ops</code></td>
             <td>
                 <code>uint64</code>
@@ -781,7 +781,7 @@ to be transferred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockStats.read">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockStats.read">
             <td><code>read</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
@@ -846,7 +846,7 @@ to be transferred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockTrim.command">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockTrim.command">
             <td><code>command</code></td>
             <td>
                 <code>uint32</code>
@@ -883,7 +883,7 @@ to be transferred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InspectVmoProvider_GetVmo_Response.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InspectVmoProvider_GetVmo_Response.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -904,7 +904,7 @@ by a block device server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VmoId.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VmoId.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
@@ -929,7 +929,8 @@ by a block device server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BlockOp.command">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BlockOp.command">
+            <td>1</td>
             <td><code>command</code></td>
             <td>
                 <code>uint32</code>
@@ -938,6 +939,7 @@ by a block device server.</p>
 
 </td>
         </tr><tr id="BlockOp.rw">
+            <td>2</td>
             <td><code>rw</code></td>
             <td>
                 <code><a class='link' href='#BlockReadWrite'>BlockReadWrite</a></code>
@@ -946,6 +948,7 @@ by a block device server.</p>
 
 </td>
         </tr><tr id="BlockOp.trim">
+            <td>3</td>
             <td><code>trim</code></td>
             <td>
                 <code><a class='link' href='#BlockTrim'>BlockTrim</a></code>
@@ -960,7 +963,8 @@ by a block device server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InspectVmoProvider_GetVmo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InspectVmoProvider_GetVmo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InspectVmoProvider_GetVmo_Response'>InspectVmoProvider_GetVmo_Response</a></code>
@@ -968,6 +972,7 @@ by a block device server.</p>
             <td>
 </td>
         </tr><tr id="InspectVmoProvider_GetVmo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

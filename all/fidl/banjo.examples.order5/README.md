@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlablaSomethingRequest.opcode">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlablaSomethingRequest.opcode">
             <td><code>opcode</code></td>
             <td>
                 <code>uint32</code>
@@ -43,7 +43,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlablaSomethingResponse.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlablaSomethingResponse.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

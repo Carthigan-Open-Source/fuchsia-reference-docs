@@ -295,7 +295,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArchiveIterator_GetNext_Response.entry">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArchiveIterator_GetNext_Response.entry">
             <td><code>entry</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ArchiveIteratorEntry'>ArchiveIteratorEntry</a>&gt;[1]</code>
@@ -313,7 +313,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InlineData.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InlineData.data">
             <td><code>data</code></td>
             <td>
                 <code>string[32768]</code>
@@ -339,7 +339,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteControl_Connect_Response.match">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteControl_Connect_Response.match">
             <td><code>match</code></td>
             <td>
                 <code><a class='link' href='#ServiceMatch'>ServiceMatch</a></code>
@@ -365,7 +365,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteControl_IdentifyHost_Response.response">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteControl_IdentifyHost_Response.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#IdentifyHostResponse'>IdentifyHostResponse</a></code>
@@ -399,7 +399,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteControl_Select_Response.matches">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteControl_Select_Response.matches">
             <td><code>matches</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ServiceMatch'>ServiceMatch</a>&gt;[250]</code>
@@ -425,7 +425,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceMatch.moniker">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceMatch.moniker">
             <td><code>moniker</code></td>
             <td>
                 <code>vector&lt;string&gt;[25]</code>
@@ -651,7 +651,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ArchiveIteratorEntry.data">
             <td>1</td>
             <td><code>data</code></td>
@@ -687,7 +687,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BridgeStreamParameters.stream_mode">
             <td>1</td>
             <td><code>stream_mode</code></td>
@@ -731,7 +731,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="IdentifyHostResponse.addresses">
             <td>1</td>
             <td><code>addresses</code></td>
@@ -800,7 +800,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ArchiveIterator_GetNext_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ArchiveIterator_GetNext_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ArchiveIterator_GetNext_Response'>ArchiveIterator_GetNext_Response</a></code>
@@ -808,6 +809,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="ArchiveIterator_GetNext_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ArchiveIteratorError'>ArchiveIteratorError</a></code>
@@ -822,7 +824,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DiagnosticsData.inline">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DiagnosticsData.inline">
+            <td>1</td>
             <td><code>inline</code></td>
             <td>
                 <code><a class='link' href='#InlineData'>InlineData</a></code>
@@ -830,6 +833,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="DiagnosticsData.socket">
+            <td>2</td>
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -844,7 +848,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_Connect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_Connect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteControl_Connect_Response'>RemoteControl_Connect_Response</a></code>
@@ -852,6 +857,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="RemoteControl_Connect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ConnectError'>ConnectError</a></code>
@@ -866,7 +872,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_ForwardTcp_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_ForwardTcp_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteControl_ForwardTcp_Response'>RemoteControl_ForwardTcp_Response</a></code>
@@ -874,6 +881,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="RemoteControl_ForwardTcp_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TunnelError'>TunnelError</a></code>
@@ -888,7 +896,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_IdentifyHost_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_IdentifyHost_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteControl_IdentifyHost_Response'>RemoteControl_IdentifyHost_Response</a></code>
@@ -896,6 +905,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="RemoteControl_IdentifyHost_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#IdentifyHostError'>IdentifyHostError</a></code>
@@ -910,7 +920,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_OpenHub_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_OpenHub_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteControl_OpenHub_Response'>RemoteControl_OpenHub_Response</a></code>
@@ -918,6 +929,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="RemoteControl_OpenHub_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -932,7 +944,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_ReverseTcp_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_ReverseTcp_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteControl_ReverseTcp_Response'>RemoteControl_ReverseTcp_Response</a></code>
@@ -940,6 +953,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="RemoteControl_ReverseTcp_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TunnelError'>TunnelError</a></code>
@@ -954,7 +968,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_Select_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_Select_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteControl_Select_Response'>RemoteControl_Select_Response</a></code>
@@ -962,6 +977,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="RemoteControl_Select_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#SelectError'>SelectError</a></code>
@@ -976,7 +992,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteDiagnosticsBridge_StreamDiagnostics_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteDiagnosticsBridge_StreamDiagnostics_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteDiagnosticsBridge_StreamDiagnostics_Response'>RemoteDiagnosticsBridge_StreamDiagnostics_Response</a></code>
@@ -984,6 +1001,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="RemoteDiagnosticsBridge_StreamDiagnostics_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StreamError'>StreamError</a></code>

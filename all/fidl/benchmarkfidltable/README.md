@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table16Struct.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table16Struct.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Table16'>Table16</a></code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table1Struct.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table1Struct.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Table1'>Table1</a></code>
@@ -53,7 +53,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table63Struct.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table63Struct.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Table63'>Table63</a></code>
@@ -79,7 +79,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Table1.field1">
             <td>1</td>
             <td><code>field1</code></td>
@@ -99,7 +99,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Table16.field1">
             <td>1</td>
             <td><code>field1</code></td>
@@ -239,7 +239,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Table63.field1">
             <td>1</td>
             <td><code>field1</code></td>

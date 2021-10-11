@@ -19,7 +19,7 @@ between 0.0 and 1.0.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorRgb.red">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorRgb.red">
             <td><code>red</code></td>
             <td>
                 <code>float32</code>
@@ -56,7 +56,7 @@ usually between 0.0 and 1.0.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorRgba.red">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorRgba.red">
             <td><code>red</code></td>
             <td>
                 <code>float32</code>

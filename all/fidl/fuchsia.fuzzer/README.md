@@ -691,7 +691,7 @@ used to provide test inputs to the adapter.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_Cleanse_Response.cleansed">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_Cleanse_Response.cleansed">
             <td><code>cleansed</code></td>
             <td>
                 <code><a class='link' href='#Input'>Input</a></code>
@@ -709,7 +709,7 @@ used to provide test inputs to the adapter.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_Execute_Response.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_Execute_Response.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Result'>Result</a></code>
@@ -727,7 +727,7 @@ used to provide test inputs to the adapter.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_Fuzz_Response.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_Fuzz_Response.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Result'>Result</a></code>
@@ -753,7 +753,7 @@ used to provide test inputs to the adapter.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_Minimize_Response.minimized">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_Minimize_Response.minimized">
             <td><code>minimized</code></td>
             <td>
                 <code><a class='link' href='#Input'>Input</a></code>
@@ -773,7 +773,7 @@ overnet.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Input.socket">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Input.socket">
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -805,7 +805,7 @@ https://fuchsia.dev/fuchsia-src/reference/syscalls/object_get_info#zx_info_task_
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProcessStats.koid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProcessStats.koid">
             <td><code>koid</code></td>
             <td>
                 <code>uint64</code>
@@ -1031,7 +1031,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Feedback.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -1063,7 +1063,7 @@ https://clang.llvm.org/docs/SanitizerCoverage.html#inline-8bit-counters</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Options.runs">
             <td>1</td>
             <td><code>runs</code></td>
@@ -1242,7 +1242,7 @@ Defaults to 20.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Status.running">
             <td>1</td>
             <td><code>running</code></td>
@@ -1327,7 +1327,8 @@ Defaults to 20.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Cleanse_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Cleanse_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Cleanse_Response'>Controller_Cleanse_Response</a></code>
@@ -1335,6 +1336,7 @@ Defaults to 20.</p>
             <td>
 </td>
         </tr><tr id="Controller_Cleanse_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1349,7 +1351,8 @@ Defaults to 20.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Execute_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Execute_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Execute_Response'>Controller_Execute_Response</a></code>
@@ -1357,6 +1360,7 @@ Defaults to 20.</p>
             <td>
 </td>
         </tr><tr id="Controller_Execute_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1371,7 +1375,8 @@ Defaults to 20.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Fuzz_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Fuzz_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Fuzz_Response'>Controller_Fuzz_Response</a></code>
@@ -1379,6 +1384,7 @@ Defaults to 20.</p>
             <td>
 </td>
         </tr><tr id="Controller_Fuzz_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1393,7 +1399,8 @@ Defaults to 20.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Minimize_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Minimize_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Minimize_Response'>Controller_Minimize_Response</a></code>
@@ -1401,6 +1408,7 @@ Defaults to 20.</p>
             <td>
 </td>
         </tr><tr id="Controller_Minimize_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

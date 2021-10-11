@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructArray256.elems">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructArray256.elems">
             <td><code>elems</code></td>
             <td>
                 <code>[256]</code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructArrayElement.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructArrayElement.a">
             <td><code>a</code></td>
             <td>
                 <code>uint8</code>

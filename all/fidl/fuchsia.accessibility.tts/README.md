@@ -240,7 +240,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Utterance.message">
             <td>1</td>
             <td><code>message</code></td>
@@ -274,7 +274,7 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="VoiceParameters.language">
             <td>1</td>
             <td><code>language</code></td>
@@ -296,7 +296,8 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EngineRegistry_RegisterEngine_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EngineRegistry_RegisterEngine_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EngineRegistry_RegisterEngine_Response'>EngineRegistry_RegisterEngine_Response</a></code>
@@ -304,6 +305,7 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
             <td>
 </td>
         </tr><tr id="EngineRegistry_RegisterEngine_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -318,7 +320,8 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Engine_Enqueue_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Engine_Enqueue_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Engine_Enqueue_Response'>Engine_Enqueue_Response</a></code>
@@ -326,6 +329,7 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
             <td>
 </td>
         </tr><tr id="Engine_Enqueue_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -340,7 +344,8 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Engine_Speak_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Engine_Speak_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Engine_Speak_Response'>Engine_Speak_Response</a></code>
@@ -348,6 +353,7 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
             <td>
 </td>
         </tr><tr id="Engine_Speak_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -362,7 +368,8 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TtsManager_OpenEngine_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TtsManager_OpenEngine_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TtsManager_OpenEngine_Response'>TtsManager_OpenEngine_Response</a></code>
@@ -370,6 +377,7 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
             <td>
 </td>
         </tr><tr id="TtsManager_OpenEngine_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

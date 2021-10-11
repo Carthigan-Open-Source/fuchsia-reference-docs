@@ -244,7 +244,7 @@ all resources are released and all the events in this controller are drained.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaseArtifact.identifier">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaseArtifact.identifier">
             <td><code>identifier</code></td>
             <td>
                 <code><a class='link' href='#TestCaseId'>TestCaseId</a></code>
@@ -270,7 +270,7 @@ all resources are released and all the events in this controller are drained.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaseFinished.identifier">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaseFinished.identifier">
             <td><code>identifier</code></td>
             <td>
                 <code><a class='link' href='#TestCaseId'>TestCaseId</a></code>
@@ -288,7 +288,7 @@ all resources are released and all the events in this controller are drained.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaseFound.test_case_name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaseFound.test_case_name">
             <td><code>test_case_name</code></td>
             <td>
                 <code><a class='link' href='#CaseName'>CaseName</a></code>
@@ -316,7 +316,7 @@ all resources are released and all the events in this controller are drained.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaseStarted.identifier">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaseStarted.identifier">
             <td><code>identifier</code></td>
             <td>
                 <code><a class='link' href='#TestCaseId'>TestCaseId</a></code>
@@ -334,7 +334,7 @@ all resources are released and all the events in this controller are drained.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaseStopped.identifier">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaseStopped.identifier">
             <td><code>identifier</code></td>
             <td>
                 <code><a class='link' href='#TestCaseId'>TestCaseId</a></code>
@@ -365,7 +365,7 @@ is possible to clone and open new channels to the same directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DirectoryAndToken.directory">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DirectoryAndToken.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
@@ -415,7 +415,7 @@ is possible to clone and open new channels to the same directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stderr.socket">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stderr.socket">
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -433,7 +433,7 @@ is possible to clone and open new channels to the same directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stdout.socket">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stdout.socket">
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -451,7 +451,7 @@ is possible to clone and open new channels to the same directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuiteArtifact.artifact">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuiteArtifact.artifact">
             <td><code>artifact</code></td>
             <td>
                 <code><a class='link' href='#Artifact'>Artifact</a></code>
@@ -469,7 +469,7 @@ is possible to clone and open new channels to the same directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuiteController_GetEvents_Response.events">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuiteController_GetEvents_Response.events">
             <td><code>events</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SuiteEvent'>SuiteEvent</a>&gt;</code>
@@ -495,7 +495,7 @@ is possible to clone and open new channels to the same directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuiteStopped.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuiteStopped.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#SuiteStatus'>SuiteStatus</a></code>
@@ -688,7 +688,7 @@ whole suite will be FAILED.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Case.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -710,7 +710,7 @@ whole suite will be FAILED.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CustomArtifact.component_moniker">
             <td>1</td>
             <td><code>component_moniker</code></td>
@@ -741,7 +741,7 @@ the root of the test realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RunEvent.timestamp">
             <td>1</td>
             <td><code>timestamp</code></td>
@@ -770,7 +770,7 @@ the root of the test realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RunOptions.run_disabled_tests">
             <td>1</td>
             <td><code>run_disabled_tests</code></td>
@@ -864,7 +864,7 @@ Batch iterator.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SuiteEvent.timestamp">
             <td>1</td>
             <td><code>timestamp</code></td>
@@ -893,7 +893,8 @@ Batch iterator.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Artifact.stdout">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Artifact.stdout">
+            <td>1</td>
             <td><code>stdout</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -901,6 +902,7 @@ Batch iterator.</p>
             <td>
 </td>
         </tr><tr id="Artifact.stderr">
+            <td>2</td>
             <td><code>stderr</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -908,6 +910,7 @@ Batch iterator.</p>
             <td>
 </td>
         </tr><tr id="Artifact.log">
+            <td>3</td>
             <td><code>log</code></td>
             <td>
                 <code><a class='link' href='#Syslog'>Syslog</a></code>
@@ -915,6 +918,7 @@ Batch iterator.</p>
             <td>
 </td>
         </tr><tr id="Artifact.custom">
+            <td>4</td>
             <td><code>custom</code></td>
             <td>
                 <code><a class='link' href='#CustomArtifact'>CustomArtifact</a></code>
@@ -930,7 +934,8 @@ Batch iterator.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LogsIterator.archive">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LogsIterator.archive">
+            <td>1</td>
             <td><code>archive</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.developer.remotecontrol/'>fuchsia.developer.remotecontrol</a>/<a class='link' href='../fuchsia.developer.remotecontrol/#ArchiveIterator'>ArchiveIterator</a>&gt;</code>
@@ -939,6 +944,7 @@ Batch iterator.</p>
 
 </td>
         </tr><tr id="LogsIterator.batch">
+            <td>2</td>
             <td><code>batch</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#BatchIterator'>BatchIterator</a>&gt;</code>
@@ -954,7 +960,8 @@ Batch iterator.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Query_Enumerate_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Query_Enumerate_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Query_Enumerate_Response'>Query_Enumerate_Response</a></code>
@@ -962,6 +969,7 @@ Batch iterator.</p>
             <td>
 </td>
         </tr><tr id="Query_Enumerate_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LaunchError'>LaunchError</a></code>
@@ -979,7 +987,8 @@ and will always fire after <code>run_started</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RunEventPayload.run_started">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RunEventPayload.run_started">
+            <td>1</td>
             <td><code>run_started</code></td>
             <td>
                 <code><a class='link' href='#RunStarted'>RunStarted</a></code>
@@ -988,6 +997,7 @@ and will always fire after <code>run_started</code>.</p>
 
 </td>
         </tr><tr id="RunEventPayload.run_stopped">
+            <td>2</td>
             <td><code>run_stopped</code></td>
             <td>
                 <code><a class='link' href='#RunStopped'>RunStopped</a></code>
@@ -1003,7 +1013,8 @@ and will always fire after <code>run_started</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SuiteController_GetEvents_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SuiteController_GetEvents_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SuiteController_GetEvents_Response'>SuiteController_GetEvents_Response</a></code>
@@ -1011,6 +1022,7 @@ and will always fire after <code>run_started</code>.</p>
             <td>
 </td>
         </tr><tr id="SuiteController_GetEvents_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LaunchError'>LaunchError</a></code>
@@ -1031,7 +1043,8 @@ suite has finished executing. Note <code>suite_artifact</code> may fire at any t
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SuiteEventPayload.case_found">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SuiteEventPayload.case_found">
+            <td>1</td>
             <td><code>case_found</code></td>
             <td>
                 <code><a class='link' href='#CaseFound'>CaseFound</a></code>
@@ -1040,6 +1053,7 @@ suite has finished executing. Note <code>suite_artifact</code> may fire at any t
 
 </td>
         </tr><tr id="SuiteEventPayload.case_started">
+            <td>2</td>
             <td><code>case_started</code></td>
             <td>
                 <code><a class='link' href='#CaseStarted'>CaseStarted</a></code>
@@ -1048,6 +1062,7 @@ suite has finished executing. Note <code>suite_artifact</code> may fire at any t
 
 </td>
         </tr><tr id="SuiteEventPayload.case_stopped">
+            <td>3</td>
             <td><code>case_stopped</code></td>
             <td>
                 <code><a class='link' href='#CaseStopped'>CaseStopped</a></code>
@@ -1058,6 +1073,7 @@ after this event.</p>
 
 </td>
         </tr><tr id="SuiteEventPayload.case_finished">
+            <td>4</td>
             <td><code>case_finished</code></td>
             <td>
                 <code><a class='link' href='#CaseFinished'>CaseFinished</a></code>
@@ -1067,6 +1083,7 @@ client.</p>
 
 </td>
         </tr><tr id="SuiteEventPayload.case_artifact">
+            <td>5</td>
             <td><code>case_artifact</code></td>
             <td>
                 <code><a class='link' href='#CaseArtifact'>CaseArtifact</a></code>
@@ -1075,6 +1092,7 @@ client.</p>
 
 </td>
         </tr><tr id="SuiteEventPayload.suite_artifact">
+            <td>6</td>
             <td><code>suite_artifact</code></td>
             <td>
                 <code><a class='link' href='#SuiteArtifact'>SuiteArtifact</a></code>
@@ -1083,6 +1101,7 @@ client.</p>
 
 </td>
         </tr><tr id="SuiteEventPayload.suite_started">
+            <td>7</td>
             <td><code>suite_started</code></td>
             <td>
                 <code><a class='link' href='#SuiteStarted'>SuiteStarted</a></code>
@@ -1091,6 +1110,7 @@ client.</p>
 
 </td>
         </tr><tr id="SuiteEventPayload.suite_stopped">
+            <td>8</td>
             <td><code>suite_stopped</code></td>
             <td>
                 <code><a class='link' href='#SuiteStopped'>SuiteStopped</a></code>
@@ -1108,7 +1128,8 @@ event.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Syslog.archive">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Syslog.archive">
+            <td>1</td>
             <td><code>archive</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.developer.remotecontrol/'>fuchsia.developer.remotecontrol</a>/<a class='link' href='../fuchsia.developer.remotecontrol/#ArchiveIterator'>ArchiveIterator</a></code>
@@ -1117,6 +1138,7 @@ event.</p>
 
 </td>
         </tr><tr id="Syslog.batch">
+            <td>2</td>
             <td><code>batch</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#BatchIterator'>BatchIterator</a></code>

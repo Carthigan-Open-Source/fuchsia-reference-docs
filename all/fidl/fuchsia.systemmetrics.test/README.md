@@ -161,7 +161,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SystemMetricsLogger_StartLoggingForever_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SystemMetricsLogger_StartLoggingForever_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SystemMetricsLogger_StartLoggingForever_Response'>SystemMetricsLogger_StartLoggingForever_Response</a></code>
@@ -169,6 +170,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SystemMetricsLogger_StartLoggingForever_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#SystemMetricsLoggerError'>SystemMetricsLoggerError</a></code>
@@ -183,7 +185,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SystemMetricsLogger_StartLogging_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SystemMetricsLogger_StartLogging_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SystemMetricsLogger_StartLogging_Response'>SystemMetricsLogger_StartLogging_Response</a></code>
@@ -191,6 +194,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SystemMetricsLogger_StartLogging_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#SystemMetricsLoggerError'>SystemMetricsLoggerError</a></code>

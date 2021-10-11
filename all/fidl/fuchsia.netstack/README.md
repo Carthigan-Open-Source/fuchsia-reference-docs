@@ -356,7 +356,7 @@ a transaction is currently in progress.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterfaceConfig.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterfaceConfig.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
@@ -393,7 +393,7 @@ accessing the interface using netdump.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetErr.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetErr.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
@@ -419,7 +419,7 @@ accessing the interface using netdump.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Netstack_AddEthernetDevice_Response.nicid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Netstack_AddEthernetDevice_Response.nicid">
             <td><code>nicid</code></td>
             <td>
                 <code>uint32</code>
@@ -445,7 +445,7 @@ accessing the interface using netdump.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RouteTableEntry.destination">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RouteTableEntry.destination">
             <td><code>destination</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
@@ -537,7 +537,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Netstack_AddEthernetDevice_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Netstack_AddEthernetDevice_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Netstack_AddEthernetDevice_Response'>Netstack_AddEthernetDevice_Response</a></code>
@@ -545,6 +546,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Netstack_AddEthernetDevice_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -559,7 +561,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Netstack_GetDhcpClient_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Netstack_GetDhcpClient_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Netstack_GetDhcpClient_Response'>Netstack_GetDhcpClient_Response</a></code>
@@ -567,6 +570,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Netstack_GetDhcpClient_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

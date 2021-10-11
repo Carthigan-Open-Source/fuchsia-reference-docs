@@ -131,7 +131,7 @@ HDMI or DP display.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DotmatrixDisplayConfig.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DotmatrixDisplayConfig.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -175,7 +175,7 @@ HDMI or DP display.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DotmatrixDisplayConfig.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DotmatrixDisplayConfig.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>

@@ -187,7 +187,7 @@ and 1.0</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetMaxAbsoluteBrightness_Response.max_brightness">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetMaxAbsoluteBrightness_Response.max_brightness">
             <td><code>max_brightness</code></td>
             <td>
                 <code>float64</code>
@@ -205,7 +205,7 @@ and 1.0</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetNormalizedBrightnessScale_Response.scale">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetNormalizedBrightnessScale_Response.scale">
             <td><code>scale</code></td>
             <td>
                 <code>float64</code>
@@ -223,7 +223,7 @@ and 1.0</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetStateAbsolute_Response.state">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetStateAbsolute_Response.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#State'>State</a></code>
@@ -241,7 +241,7 @@ and 1.0</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetStateNormalized_Response.state">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetStateNormalized_Response.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#State'>State</a></code>
@@ -283,7 +283,7 @@ and 1.0</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="State.backlight_on">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="State.backlight_on">
             <td><code>backlight_on</code></td>
             <td>
                 <code>bool</code>
@@ -327,7 +327,8 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetMaxAbsoluteBrightness_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetMaxAbsoluteBrightness_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetMaxAbsoluteBrightness_Response'>Device_GetMaxAbsoluteBrightness_Response</a></code>
@@ -335,6 +336,7 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
 </td>
         </tr><tr id="Device_GetMaxAbsoluteBrightness_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -349,7 +351,8 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetNormalizedBrightnessScale_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetNormalizedBrightnessScale_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetNormalizedBrightnessScale_Response'>Device_GetNormalizedBrightnessScale_Response</a></code>
@@ -357,6 +360,7 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
 </td>
         </tr><tr id="Device_GetNormalizedBrightnessScale_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -371,7 +375,8 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetStateAbsolute_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetStateAbsolute_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetStateAbsolute_Response'>Device_GetStateAbsolute_Response</a></code>
@@ -379,6 +384,7 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
 </td>
         </tr><tr id="Device_GetStateAbsolute_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -393,7 +399,8 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetStateNormalized_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetStateNormalized_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetStateNormalized_Response'>Device_GetStateNormalized_Response</a></code>
@@ -401,6 +408,7 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
 </td>
         </tr><tr id="Device_GetStateNormalized_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -415,7 +423,8 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_SetNormalizedBrightnessScale_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_SetNormalizedBrightnessScale_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_SetNormalizedBrightnessScale_Response'>Device_SetNormalizedBrightnessScale_Response</a></code>
@@ -423,6 +432,7 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
 </td>
         </tr><tr id="Device_SetNormalizedBrightnessScale_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -437,7 +447,8 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_SetStateAbsolute_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_SetStateAbsolute_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_SetStateAbsolute_Response'>Device_SetStateAbsolute_Response</a></code>
@@ -445,6 +456,7 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
 </td>
         </tr><tr id="Device_SetStateAbsolute_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -459,7 +471,8 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_SetStateNormalized_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_SetStateNormalized_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_SetStateNormalized_Response'>Device_SetStateNormalized_Response</a></code>
@@ -467,6 +480,7 @@ GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
             <td>
 </td>
         </tr><tr id="Device_SetStateNormalized_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

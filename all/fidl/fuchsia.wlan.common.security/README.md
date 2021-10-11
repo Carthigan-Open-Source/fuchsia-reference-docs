@@ -20,7 +20,7 @@ this type generally restrict authentication to <code>protocol</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Authentication.protocol">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Authentication.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#Protocol'>Protocol</a></code>
@@ -47,7 +47,7 @@ this type generally restrict authentication to <code>protocol</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WepCredentials.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WepCredentials.key">
             <td><code>key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -132,7 +132,8 @@ or protocol suite (i.e., WEP and WPA).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Credentials.wep">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Credentials.wep">
+            <td>1</td>
             <td><code>wep</code></td>
             <td>
                 <code><a class='link' href='#WepCredentials'>WepCredentials</a></code>
@@ -140,6 +141,7 @@ or protocol suite (i.e., WEP and WPA).</p>
             <td>
 </td>
         </tr><tr id="Credentials.wpa">
+            <td>2</td>
             <td><code>wpa</code></td>
             <td>
                 <code><a class='link' href='#WpaCredentials'>WpaCredentials</a></code>
@@ -155,7 +157,8 @@ or protocol suite (i.e., WEP and WPA).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WpaCredentials.psk">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WpaCredentials.psk">
+            <td>1</td>
             <td><code>psk</code></td>
             <td>
                 <code>uint8[32]</code>
@@ -166,6 +169,7 @@ be used here.</p>
 
 </td>
         </tr><tr id="WpaCredentials.passphrase">
+            <td>2</td>
             <td><code>passphrase</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[63]</code>

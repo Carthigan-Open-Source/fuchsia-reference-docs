@@ -76,7 +76,7 @@ https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_Watch_Response.config">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_Watch_Response.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -127,7 +127,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_Watch_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_Watch_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_Watch_Response'>Provider_Watch_Response</a></code>
@@ -135,6 +136,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Provider_Watch_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>

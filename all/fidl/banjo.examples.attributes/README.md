@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="none_struct.foo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="none_struct.foo">
             <td><code>foo</code></td>
             <td>
                 <code>int32</code>
@@ -51,7 +51,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="packed_struct.foo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="packed_struct.foo">
             <td><code>foo</code></td>
             <td>
                 <code>int32</code>
@@ -92,7 +92,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="none_union.foo">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="none_union.foo">
+            <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>int32</code>
@@ -100,6 +101,7 @@
             <td>
 </td>
         </tr><tr id="none_union.bar">
+            <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
@@ -107,6 +109,7 @@
             <td>
 </td>
         </tr><tr id="none_union.baz">
+            <td>3</td>
             <td><code>baz</code></td>
             <td>
                 <code>int32</code>
@@ -121,7 +124,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="packed_union.foo">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="packed_union.foo">
+            <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>int32</code>
@@ -129,6 +133,7 @@
             <td>
 </td>
         </tr><tr id="packed_union.bar">
+            <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
@@ -136,6 +141,7 @@
             <td>
 </td>
         </tr><tr id="packed_union.baz">
+            <td>3</td>
             <td><code>baz</code></td>
             <td>
                 <code>int32</code>

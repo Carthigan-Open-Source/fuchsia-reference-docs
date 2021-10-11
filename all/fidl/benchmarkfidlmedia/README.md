@@ -70,7 +70,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamPacket.pts">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamPacket.pts">
             <td><code>pts</code></td>
             <td>
                 <code>int64</code>

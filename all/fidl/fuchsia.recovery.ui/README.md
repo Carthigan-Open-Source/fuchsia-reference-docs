@@ -57,7 +57,7 @@ current factory reset state.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FactoryResetCountdownState.scheduled_reset_time">
             <td>1</td>
             <td><code>scheduled_reset_time</code></td>

@@ -90,7 +90,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metric.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metric.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
@@ -116,7 +116,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Object.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Object.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -150,7 +150,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Property.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Property.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
@@ -183,7 +183,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MetricValue.int_value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MetricValue.int_value">
+            <td>1</td>
             <td><code>int_value</code></td>
             <td>
                 <code>int64</code>
@@ -191,6 +192,7 @@
             <td>
 </td>
         </tr><tr id="MetricValue.uint_value">
+            <td>2</td>
             <td><code>uint_value</code></td>
             <td>
                 <code>uint64</code>
@@ -198,6 +200,7 @@
             <td>
 </td>
         </tr><tr id="MetricValue.double_value">
+            <td>3</td>
             <td><code>double_value</code></td>
             <td>
                 <code>float64</code>
@@ -212,7 +215,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PropertyValue.str">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PropertyValue.str">
+            <td>1</td>
             <td><code>str</code></td>
             <td>
                 <code>string</code>
@@ -220,6 +224,7 @@
             <td>
 </td>
         </tr><tr id="PropertyValue.bytes">
+            <td>2</td>
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>

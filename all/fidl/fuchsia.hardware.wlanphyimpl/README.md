@@ -179,7 +179,7 @@ country directly from the firmware, where possible.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanphyImplCreateIfaceReq.role">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanphyImplCreateIfaceReq.role">
             <td><code>role</code></td>
             <td>
                 <code><a class='link' href='../ddk.hw.wlan.wlaninfo/'>ddk.hw.wlan.wlaninfo</a>/<a class='link' href='../ddk.hw.wlan.wlaninfo/#WlanInfoMacRole'>WlanInfoMacRole</a></code>
@@ -227,7 +227,7 @@ but an interface is instantiated with a single role.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanphyImplInfo.supported_mac_roles">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanphyImplInfo.supported_mac_roles">
             <td><code>supported_mac_roles</code></td>
             <td>
                 <code><a class='link' href='../ddk.hw.wlan.wlaninfo/'>ddk.hw.wlan.wlaninfo</a>/<a class='link' href='../ddk.hw.wlan.wlaninfo/#WlanInfoMacRole'>WlanInfoMacRole</a></code>
@@ -254,7 +254,8 @@ value.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WlanphyCountry.alpha2">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WlanphyCountry.alpha2">
+            <td>1</td>
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
@@ -265,6 +266,7 @@ requires more than two octets.</p>
 
 </td>
         </tr><tr id="WlanphyCountry.val">
+            <td>2</td>
             <td><code>val</code></td>
             <td>
                 <code>uint16</code>

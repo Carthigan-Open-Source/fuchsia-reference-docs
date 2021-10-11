@@ -1088,7 +1088,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddDeviceAction.action_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddDeviceAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1155,7 +1155,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddDeviceAction.action_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddDeviceAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1222,7 +1222,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HookInvocation.process_koid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HookInvocation.process_koid">
             <td><code>process_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -1260,7 +1260,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HookInvocation.process_koid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HookInvocation.process_koid">
             <td><code>process_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -1298,7 +1298,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResumeReplyAction.action_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResumeReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1318,7 +1318,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResumeReplyAction.action_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResumeReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1338,7 +1338,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuspendReplyAction.action_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuspendReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1358,7 +1358,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuspendReplyAction.action_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuspendReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1378,7 +1378,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnbindReplyAction.action_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnbindReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1398,7 +1398,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnbindReplyAction.action_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnbindReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1425,7 +1425,8 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Action.return_status">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Action.return_status">
+            <td>1</td>
             <td><code>return_status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1434,6 +1435,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.write">
+            <td>2</td>
             <td><code>write</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16384]</code>
@@ -1442,6 +1444,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.create_thread">
+            <td>3</td>
             <td><code>create_thread</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#MockDeviceThread'>MockDeviceThread</a>&gt;</code>
@@ -1450,6 +1453,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.async_remove_device">
+            <td>4</td>
             <td><code>async_remove_device</code></td>
             <td>
                 <code>bool</code>
@@ -1458,6 +1462,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.unbind_reply">
+            <td>5</td>
             <td><code>unbind_reply</code></td>
             <td>
                 <code><a class='link' href='#UnbindReplyAction'>UnbindReplyAction</a></code>
@@ -1466,6 +1471,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.add_device">
+            <td>6</td>
             <td><code>add_device</code></td>
             <td>
                 <code><a class='link' href='#AddDeviceAction'>AddDeviceAction</a></code>
@@ -1474,6 +1480,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.suspend_reply">
+            <td>7</td>
             <td><code>suspend_reply</code></td>
             <td>
                 <code><a class='link' href='#SuspendReplyAction'>SuspendReplyAction</a></code>
@@ -1482,6 +1489,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.resume_reply">
+            <td>8</td>
             <td><code>resume_reply</code></td>
             <td>
                 <code><a class='link' href='#ResumeReplyAction'>ResumeReplyAction</a></code>
@@ -1497,7 +1505,8 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Action.return_status">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Action.return_status">
+            <td>1</td>
             <td><code>return_status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1506,6 +1515,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.write">
+            <td>2</td>
             <td><code>write</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16384]</code>
@@ -1514,6 +1524,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.create_thread">
+            <td>3</td>
             <td><code>create_thread</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#MockDeviceThread'>MockDeviceThread</a>&gt;</code>
@@ -1522,6 +1533,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.async_remove_device">
+            <td>4</td>
             <td><code>async_remove_device</code></td>
             <td>
                 <code>bool</code>
@@ -1530,6 +1542,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.unbind_reply">
+            <td>5</td>
             <td><code>unbind_reply</code></td>
             <td>
                 <code><a class='link' href='#UnbindReplyAction'>UnbindReplyAction</a></code>
@@ -1538,6 +1551,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.add_device">
+            <td>6</td>
             <td><code>add_device</code></td>
             <td>
                 <code><a class='link' href='#AddDeviceAction'>AddDeviceAction</a></code>
@@ -1546,6 +1560,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.suspend_reply">
+            <td>7</td>
             <td><code>suspend_reply</code></td>
             <td>
                 <code><a class='link' href='#SuspendReplyAction'>SuspendReplyAction</a></code>
@@ -1554,6 +1569,7 @@ debug messages.</p>
 
 </td>
         </tr><tr id="Action.resume_reply">
+            <td>8</td>
             <td><code>resume_reply</code></td>
             <td>
                 <code><a class='link' href='#ResumeReplyAction'>ResumeReplyAction</a></code>

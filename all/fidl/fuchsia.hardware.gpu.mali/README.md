@@ -107,7 +107,7 @@ FinishExitProtectedMode().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MaliProperties.supports_protected_mode">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MaliProperties.supports_protected_mode">
             <td><code>supports_protected_mode</code></td>
             <td>
                 <code>bool</code>

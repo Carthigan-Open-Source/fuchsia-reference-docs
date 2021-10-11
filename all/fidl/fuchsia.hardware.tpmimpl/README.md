@@ -123,7 +123,7 @@ See //sdk/fidl/fuchsia.hardware.tpmimpl/tpmimpl.fidl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TpmImpl_Read_Response.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TpmImpl_Read_Response.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[64]</code>
@@ -227,7 +227,8 @@ Addresses).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TpmImpl_Read_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TpmImpl_Read_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TpmImpl_Read_Response'>TpmImpl_Read_Response</a></code>
@@ -235,6 +236,7 @@ Addresses).</p>
             <td>
 </td>
         </tr><tr id="TpmImpl_Read_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -249,7 +251,8 @@ Addresses).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TpmImpl_Write_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TpmImpl_Write_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TpmImpl_Write_Response'>TpmImpl_Write_Response</a></code>
@@ -257,6 +260,7 @@ Addresses).</p>
             <td>
 </td>
         </tr><tr id="TpmImpl_Write_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="XxStruct.field">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="XxStruct.field">
             <td><code>field</code></td>
             <td>
                 <code><a class='link' href='#ZzStruct'>ZzStruct</a></code>
@@ -61,7 +61,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ZzStruct.something">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ZzStruct.something">
             <td><code>something</code></td>
             <td>
                 <code>int8</code>

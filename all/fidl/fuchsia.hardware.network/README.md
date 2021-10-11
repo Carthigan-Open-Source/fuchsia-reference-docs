@@ -610,7 +610,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_OpenSession_Response.session">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_OpenSession_Response.session">
             <td><code>session</code></td>
             <td>
                 <code><a class='link' href='#Session'>Session</a></code>
@@ -645,7 +645,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fifos.rx">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fifos.rx">
             <td><code>rx</code></td>
             <td>
                 <code>handle&lt;fifo&gt;</code>
@@ -688,7 +688,7 @@ allowed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameTypeSupport.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameTypeSupport.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#FrameType'>FrameType</a></code>
@@ -954,7 +954,7 @@ place.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceInfo.min_descriptor_length">
             <td>1</td>
             <td><code>min_descriptor_length</code></td>
@@ -1109,7 +1109,7 @@ semantic acceleration features described by <a class='link' href='#TxAcceleratio
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PortInfo.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -1168,7 +1168,7 @@ not any &quot;raw&quot; Ethernet frame.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PortStatus.flags">
             <td>1</td>
             <td><code>flags</code></td>
@@ -1201,7 +1201,7 @@ and trailer bytes for whatever protocols this port supports.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionInfo.descriptors">
             <td>1</td>
             <td><code>descriptors</code></td>
@@ -1280,7 +1280,8 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DevicePortEvent.existing">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DevicePortEvent.existing">
+            <td>1</td>
             <td><code>existing</code></td>
             <td>
                 <code><a class='link' href='#port_id'>port_id</a></code>
@@ -1289,6 +1290,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 </td>
         </tr><tr id="DevicePortEvent.added">
+            <td>2</td>
             <td><code>added</code></td>
             <td>
                 <code><a class='link' href='#port_id'>port_id</a></code>
@@ -1297,6 +1299,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 </td>
         </tr><tr id="DevicePortEvent.removed">
+            <td>3</td>
             <td><code>removed</code></td>
             <td>
                 <code><a class='link' href='#port_id'>port_id</a></code>
@@ -1305,6 +1308,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 </td>
         </tr><tr id="DevicePortEvent.idle">
+            <td>4</td>
             <td><code>idle</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1320,7 +1324,8 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_OpenSession_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_OpenSession_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_OpenSession_Response'>Device_OpenSession_Response</a></code>
@@ -1328,6 +1333,7 @@ in the range [0, <code>descriptor_count</code>).</p>
             <td>
 </td>
         </tr><tr id="Device_OpenSession_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1342,7 +1348,8 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Session_Attach_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Session_Attach_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Session_Attach_Response'>Session_Attach_Response</a></code>
@@ -1350,6 +1357,7 @@ in the range [0, <code>descriptor_count</code>).</p>
             <td>
 </td>
         </tr><tr id="Session_Attach_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1364,7 +1372,8 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Session_Detach_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Session_Detach_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Session_Detach_Response'>Session_Detach_Response</a></code>
@@ -1372,6 +1381,7 @@ in the range [0, <code>descriptor_count</code>).</p>
             <td>
 </td>
         </tr><tr id="Session_Detach_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

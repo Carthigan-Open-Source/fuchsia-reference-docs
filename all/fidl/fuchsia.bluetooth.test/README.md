@@ -284,7 +284,7 @@ a response as soon as there is a change to the connection state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AclBufferSettings.data_packet_length">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AclBufferSettings.data_packet_length">
             <td><code>data_packet_length</code></td>
             <td>
                 <code>uint16</code>
@@ -312,7 +312,7 @@ a response as soon as there is a change to the connection state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AdvertisingData.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AdvertisingData.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[31]</code>
@@ -859,7 +859,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BredrPeerParameters.address">
             <td>1</td>
             <td><code>address</code></td>
@@ -909,7 +909,7 @@ fall under a particular procedural category (as are those defined below).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ControllerParameters.local_name">
             <td>1</td>
             <td><code>local_name</code></td>
@@ -942,7 +942,7 @@ via GATT.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EmulatorSettings.address">
             <td>1</td>
             <td><code>address</code></td>
@@ -1006,7 +1006,7 @@ configured.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LeScanState.enabled">
             <td>1</td>
             <td><code>enabled</code></td>
@@ -1074,7 +1074,7 @@ ms).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LegacyAdvertisingState.enabled">
             <td>1</td>
             <td><code>enabled</code></td>
@@ -1151,7 +1151,7 @@ This field is always present.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LowEnergyPeerParameters.address">
             <td>1</td>
             <td><code>address</code></td>
@@ -1203,7 +1203,8 @@ advertising packets and scan response events.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HciEmulator_AddBredrPeer_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="HciEmulator_AddBredrPeer_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#HciEmulator_AddBredrPeer_Response'>HciEmulator_AddBredrPeer_Response</a></code>
@@ -1211,6 +1212,7 @@ advertising packets and scan response events.</p>
             <td>
 </td>
         </tr><tr id="HciEmulator_AddBredrPeer_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EmulatorPeerError'>EmulatorPeerError</a></code>
@@ -1225,7 +1227,8 @@ advertising packets and scan response events.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HciEmulator_AddLowEnergyPeer_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="HciEmulator_AddLowEnergyPeer_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#HciEmulator_AddLowEnergyPeer_Response'>HciEmulator_AddLowEnergyPeer_Response</a></code>
@@ -1233,6 +1236,7 @@ advertising packets and scan response events.</p>
             <td>
 </td>
         </tr><tr id="HciEmulator_AddLowEnergyPeer_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EmulatorPeerError'>EmulatorPeerError</a></code>
@@ -1247,7 +1251,8 @@ advertising packets and scan response events.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HciEmulator_Publish_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="HciEmulator_Publish_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#HciEmulator_Publish_Response'>HciEmulator_Publish_Response</a></code>
@@ -1255,6 +1260,7 @@ advertising packets and scan response events.</p>
             <td>
 </td>
         </tr><tr id="HciEmulator_Publish_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EmulatorError'>EmulatorError</a></code>

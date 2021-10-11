@@ -304,7 +304,7 @@ dropped.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MacAddressFilterItem.mac_address">
             <td>1</td>
             <td><code>mac_address</code></td>
@@ -337,7 +337,7 @@ what the mesh topology ultimately looks like.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MacAddressFilterSettings.mode">
             <td>1</td>
             <td><code>mode</code></td>
@@ -373,7 +373,7 @@ the epitaph <code>ZX_ERR_INVALID_ARGUMENT</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NeighborInfo.mac_address">
             <td>1</td>
             <td><code>mac_address</code></td>

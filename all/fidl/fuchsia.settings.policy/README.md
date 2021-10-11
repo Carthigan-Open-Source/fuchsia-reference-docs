@@ -117,7 +117,7 @@ and active policies for the property.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VolumePolicyController_AddPolicy_Response.policy_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VolumePolicyController_AddPolicy_Response.policy_id">
             <td><code>policy_id</code></td>
             <td>
                 <code><a class='link' href='#PolicyId'>PolicyId</a></code>
@@ -238,7 +238,7 @@ documentation of the MAX volume transform for more information.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Policy.policy_id">
             <td>1</td>
             <td><code>policy_id</code></td>
@@ -271,7 +271,7 @@ transforms applied to it.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Property.target">
             <td>1</td>
             <td><code>target</code></td>
@@ -311,7 +311,7 @@ transforms applied to it.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Volume.volume">
             <td>1</td>
             <td><code>volume</code></td>
@@ -336,7 +336,8 @@ apply to.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PolicyParameters.min">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PolicyParameters.min">
+            <td>1</td>
             <td><code>min</code></td>
             <td>
                 <code><a class='link' href='#Volume'>Volume</a></code>
@@ -346,6 +347,7 @@ the volume level to clamp the audio stream to.</p>
 
 </td>
         </tr><tr id="PolicyParameters.max">
+            <td>2</td>
             <td><code>max</code></td>
             <td>
                 <code><a class='link' href='#Volume'>Volume</a></code>
@@ -363,7 +365,8 @@ the volume level to clamp the audio stream to.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Target.stream">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Target.stream">
+            <td>1</td>
             <td><code>stream</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a></code>
@@ -379,7 +382,8 @@ the volume level to clamp the audio stream to.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VolumePolicyController_AddPolicy_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VolumePolicyController_AddPolicy_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#VolumePolicyController_AddPolicy_Response'>VolumePolicyController_AddPolicy_Response</a></code>
@@ -387,6 +391,7 @@ the volume level to clamp the audio stream to.</p>
             <td>
 </td>
         </tr><tr id="VolumePolicyController_AddPolicy_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -401,7 +406,8 @@ the volume level to clamp the audio stream to.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VolumePolicyController_RemovePolicy_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VolumePolicyController_RemovePolicy_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#VolumePolicyController_RemovePolicy_Response'>VolumePolicyController_RemovePolicy_Response</a></code>
@@ -409,6 +415,7 @@ the volume level to clamp the audio stream to.</p>
             <td>
 </td>
         </tr><tr id="VolumePolicyController_RemovePolicy_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

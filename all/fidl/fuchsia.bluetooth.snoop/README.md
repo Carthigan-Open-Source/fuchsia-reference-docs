@@ -91,7 +91,7 @@ always return an error.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SnoopPacket.is_received">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SnoopPacket.is_received">
             <td><code>is_received</code></td>
             <td>
                 <code>bool</code>
@@ -147,7 +147,7 @@ by the host system.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Timestamp.subsec_nanos">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Timestamp.subsec_nanos">
             <td><code>subsec_nanos</code></td>
             <td>
                 <code>uint32</code>

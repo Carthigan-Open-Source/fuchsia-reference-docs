@@ -241,6 +241,24 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
             </td>
         </tr></table>
 
+### ReleaseRegisteredVmos {#SpiImpl.ReleaseRegisteredVmos}
+
+<p>Release all VMOs registered to this chip_select. Called by the core driver after the client
+has disconnected and the VMOs are no longer needed.</p>
+
+
+#### Request {#SpiImpl.ReleaseRegisteredVmos_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>chip_select</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
 ### TransmitVmo {#SpiImpl.TransmitVmo}
 
 

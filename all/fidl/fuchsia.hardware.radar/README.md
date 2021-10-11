@@ -318,7 +318,7 @@ provided server channel.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Burst.vmo_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Burst.vmo_id">
             <td><code>vmo_id</code></td>
             <td>
                 <code>uint32</code>
@@ -352,7 +352,7 @@ provided server channel.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadarBurstReader_OnBurst_Response.burst">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadarBurstReader_OnBurst_Response.burst">
             <td><code>burst</code></td>
             <td>
                 <code><a class='link' href='#Burst'>Burst</a></code>
@@ -378,7 +378,7 @@ provided server channel.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadarBurstReader_UnregisterVmos_Response.vmos">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadarBurstReader_UnregisterVmos_Response.vmos">
             <td><code>vmos</code></td>
             <td>
                 <code>vector&lt;vmo&gt;[300]</code>
@@ -498,7 +498,8 @@ permissions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReaderProvider_Connect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReaderProvider_Connect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReaderProvider_Connect_Response'>RadarBurstReaderProvider_Connect_Response</a></code>
@@ -506,6 +507,7 @@ permissions.</p>
             <td>
 </td>
         </tr><tr id="RadarBurstReaderProvider_Connect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>
@@ -520,7 +522,8 @@ permissions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_OnBurst_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_OnBurst_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReader_OnBurst_Response'>RadarBurstReader_OnBurst_Response</a></code>
@@ -528,6 +531,7 @@ permissions.</p>
             <td>
 </td>
         </tr><tr id="RadarBurstReader_OnBurst_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>
@@ -542,7 +546,8 @@ permissions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_RegisterVmos_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_RegisterVmos_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReader_RegisterVmos_Response'>RadarBurstReader_RegisterVmos_Response</a></code>
@@ -550,6 +555,7 @@ permissions.</p>
             <td>
 </td>
         </tr><tr id="RadarBurstReader_RegisterVmos_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>
@@ -564,7 +570,8 @@ permissions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_UnregisterVmos_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_UnregisterVmos_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReader_UnregisterVmos_Response'>RadarBurstReader_UnregisterVmos_Response</a></code>
@@ -572,6 +579,7 @@ permissions.</p>
             <td>
 </td>
         </tr><tr id="RadarBurstReader_UnregisterVmos_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>

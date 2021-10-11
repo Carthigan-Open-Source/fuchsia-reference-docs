@@ -165,7 +165,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TemperatureLogger_StartLoggingForever_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TemperatureLogger_StartLoggingForever_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TemperatureLogger_StartLoggingForever_Response'>TemperatureLogger_StartLoggingForever_Response</a></code>
@@ -173,6 +174,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="TemperatureLogger_StartLoggingForever_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TemperatureLoggerError'>TemperatureLoggerError</a></code>
@@ -187,7 +189,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TemperatureLogger_StartLogging_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TemperatureLogger_StartLogging_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TemperatureLogger_StartLogging_Response'>TemperatureLogger_StartLogging_Response</a></code>
@@ -195,6 +198,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="TemperatureLogger_StartLogging_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TemperatureLoggerError'>TemperatureLoggerError</a></code>

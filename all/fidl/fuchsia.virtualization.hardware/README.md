@@ -1273,7 +1273,7 @@ driver and device have agreed upon.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartInfo.trap">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartInfo.trap">
             <td><code>trap</code></td>
             <td>
                 <code><a class='link' href='#Trap'>Trap</a></code>
@@ -1325,7 +1325,7 @@ documented by the EVENT_* constants above.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Trap.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Trap.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
@@ -1357,7 +1357,7 @@ opaque image info needed by VirtioMagma.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VirtioImage.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VirtioImage.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>

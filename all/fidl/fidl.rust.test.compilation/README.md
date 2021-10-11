@@ -196,7 +196,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HasBigArray.big_arr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HasBigArray.big_arr">
             <td><code>big_arr</code></td>
             <td>
                 <code>uint8[256]</code>
@@ -214,7 +214,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HasHostFidlHandleStubbing.log">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HasHostFidlHandleStubbing.log">
             <td><code>log</code></td>
             <td>
                 <code>handle&lt;debuglog&gt;</code>
@@ -232,7 +232,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Result.ensure_that_type_named_result_compiles">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Result.ensure_that_type_named_result_compiles">
             <td><code>ensure_that_type_named_result_compiles</code></td>
             <td>
                 <code>string</code>
@@ -288,7 +288,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HasStructWithBigArray.variant">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="HasStructWithBigArray.variant">
+            <td>1</td>
             <td><code>variant</code></td>
             <td>
                 <code><a class='link' href='#HasBigArray'>HasBigArray</a></code>
@@ -296,6 +297,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="HasStructWithBigArray.variant2">
+            <td>2</td>
             <td><code>variant2</code></td>
             <td>
                 <code>uint8</code>
@@ -310,7 +312,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestInterface_TestErrorMethod_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TestInterface_TestErrorMethod_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestInterface_TestErrorMethod_Response'>TestInterface_TestErrorMethod_Response</a></code>
@@ -318,6 +321,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="TestInterface_TestErrorMethod_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorReturn'>ErrorReturn</a></code>
@@ -332,7 +336,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestXUnion.variant">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TestXUnion.variant">
+            <td>1</td>
             <td><code>variant</code></td>
             <td>
                 <code>bool</code>

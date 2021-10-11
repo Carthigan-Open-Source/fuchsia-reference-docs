@@ -590,7 +590,7 @@ call to Watch().</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AdvertisingDataDeprecated.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AdvertisingDataDeprecated.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
@@ -675,7 +675,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ManufacturerData.company_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ManufacturerData.company_id">
             <td><code>company_id</code></td>
             <td>
                 <code>uint16</code>
@@ -701,7 +701,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ManufacturerSpecificDataEntry.company_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ManufacturerSpecificDataEntry.company_id">
             <td><code>company_id</code></td>
             <td>
                 <code>uint16</code>
@@ -745,7 +745,7 @@ broadcaster, or peripheral based on the API from which it was received.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteDevice.identifier">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteDevice.identifier">
             <td><code>identifier</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
@@ -795,7 +795,7 @@ ignored.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanFilter.service_uuids">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanFilter.service_uuids">
             <td><code>service_uuids</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
@@ -871,7 +871,7 @@ loss calculation;</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceData.uuid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceData.uuid">
             <td><code>uuid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
@@ -897,7 +897,7 @@ loss calculation;</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceDataEntry.uuid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceDataEntry.uuid">
             <td><code>uuid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#UuidString'>UuidString</a></code>
@@ -1057,7 +1057,7 @@ broadcaster.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AdvertisingData.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1147,7 +1147,7 @@ for code-points used by the system to compress the scheme to save space in the p
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AdvertisingParameters.data">
             <td>1</td>
             <td><code>data</code></td>
@@ -1216,7 +1216,7 @@ Low Energy connections.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectionOptions.bondable_mode">
             <td>1</td>
             <td><code>bondable_mode</code></td>
@@ -1252,7 +1252,7 @@ filter if it satisfies all of the present filter parameters.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Filter.service_uuid">
             <td>1</td>
             <td><code>service_uuid</code></td>
@@ -1339,7 +1339,7 @@ role. The peer's role depends on whether it is obtained from the Central or Peri
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Peer.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -1435,7 +1435,7 @@ was last updated (e.g. due to reception of an advertisement).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ScanData.tx_power">
             <td>1</td>
             <td><code>tx_power</code></td>
@@ -1517,7 +1517,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ScanOptions.filters">
             <td>1</td>
             <td><code>filters</code></td>
@@ -1542,7 +1542,8 @@ reported can specify an empty filter.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Peripheral_Advertise_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Peripheral_Advertise_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Peripheral_Advertise_Response'>Peripheral_Advertise_Response</a></code>
@@ -1550,6 +1551,7 @@ reported can specify an empty filter.</p>
             <td>
 </td>
         </tr><tr id="Peripheral_Advertise_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeripheralError'>PeripheralError</a></code>
@@ -1564,7 +1566,8 @@ reported can specify an empty filter.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Peripheral_StartAdvertising_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Peripheral_StartAdvertising_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Peripheral_StartAdvertising_Response'>Peripheral_StartAdvertising_Response</a></code>
@@ -1572,6 +1575,7 @@ reported can specify an empty filter.</p>
             <td>
 </td>
         </tr><tr id="Peripheral_StartAdvertising_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeripheralError'>PeripheralError</a></code>

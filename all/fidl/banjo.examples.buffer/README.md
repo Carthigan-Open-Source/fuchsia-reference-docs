@@ -42,7 +42,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SomeData.one">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SomeData.one">
             <td><code>one</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>

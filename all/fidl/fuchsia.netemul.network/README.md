@@ -589,7 +589,7 @@ Networks and endpoints created by Setup are tied to the lifecycle of the SetupHa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EndpointConfig.mtu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EndpointConfig.mtu">
             <td><code>mtu</code></td>
             <td>
                 <code>uint16</code>
@@ -628,7 +628,7 @@ using endpoint name as seed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EndpointSetup.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EndpointSetup.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -667,7 +667,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LatencyConfig.average">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LatencyConfig.average">
             <td><code>average</code></td>
             <td>
                 <code>uint64</code>
@@ -696,7 +696,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetworkSetup.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetworkSetup.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -734,7 +734,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReorderConfig.store_buff">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReorderConfig.store_buff">
             <td><code>store_buff</code></td>
             <td>
                 <code>uint32</code>
@@ -799,7 +799,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NetworkConfig.latency">
             <td>1</td>
             <td><code>latency</code></td>
@@ -840,7 +840,8 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceConnection.ethernet">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceConnection.ethernet">
+            <td>1</td>
             <td><code>ethernet</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#Device'>Device</a></code>
@@ -849,6 +850,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 
 </td>
         </tr><tr id="DeviceConnection.network_device">
+            <td>2</td>
             <td><code>network_device</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DeviceInstance'>DeviceInstance</a></code>
@@ -865,7 +867,8 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LossConfig.random_rate">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LossConfig.random_rate">
+            <td>1</td>
             <td><code>random_rate</code></td>
             <td>
                 <code>uint8</code>

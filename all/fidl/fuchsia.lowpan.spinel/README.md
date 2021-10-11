@@ -383,7 +383,8 @@ presenting a UI message indicating a malfunction) and stop.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceSetup_SetChannel_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceSetup_SetChannel_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceSetup_SetChannel_Response'>DeviceSetup_SetChannel_Response</a></code>
@@ -391,6 +392,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
             <td>
 </td>
         </tr><tr id="DeviceSetup_SetChannel_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -405,7 +407,8 @@ presenting a UI message indicating a malfunction) and stop.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Close_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_Close_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Close_Response'>Device_Close_Response</a></code>
@@ -413,6 +416,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
             <td>
 </td>
         </tr><tr id="Device_Close_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -427,7 +431,8 @@ presenting a UI message indicating a malfunction) and stop.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Open_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_Open_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Open_Response'>Device_Open_Response</a></code>
@@ -435,6 +440,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
             <td>
 </td>
         </tr><tr id="Device_Open_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

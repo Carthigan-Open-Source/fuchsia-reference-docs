@@ -257,7 +257,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NumberCollision.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NumberCollision.a">
             <td><code>a</code></td>
             <td>
                 <code>[11]</code>
@@ -315,7 +315,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingAtEndStruct.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingAtEndStruct.a">
             <td><code>a</code></td>
             <td>
                 <code>uint16</code>
@@ -341,7 +341,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SomeStruct.foo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SomeStruct.foo">
             <td><code>foo</code></td>
             <td>
                 <code>bool</code>
@@ -367,7 +367,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithAllFieldsRemovedFromCodingTables.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithAllFieldsRemovedFromCodingTables.a">
             <td><code>a</code></td>
             <td>
                 <code>int8</code>
@@ -401,7 +401,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithPadding.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithPadding.a">
             <td><code>a</code></td>
             <td>
                 <code>int8</code>
@@ -427,7 +427,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithSomeFieldsRemovedFromCodingTables.padding_struct">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithSomeFieldsRemovedFromCodingTables.padding_struct">
             <td><code>padding_struct</code></td>
             <td>
                 <code><a class='link' href='#StructWithPadding'>StructWithPadding</a></code>
@@ -524,7 +524,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MyTable.foo">
             <td>1</td>
             <td><code>foo</code></td>
@@ -577,7 +577,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MyStrictXUnion.foo">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MyStrictXUnion.foo">
+            <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>bool</code>
@@ -585,6 +586,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MyStrictXUnion.bar">
+            <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
@@ -599,7 +601,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MyXUnion.foo">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MyXUnion.foo">
+            <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>bool</code>
@@ -607,6 +610,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MyXUnion.bar">
+            <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>

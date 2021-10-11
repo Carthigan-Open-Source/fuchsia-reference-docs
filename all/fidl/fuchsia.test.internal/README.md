@@ -58,7 +58,7 @@ doesn't pertain to a test realm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info_GetTestUrl_Response.url">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info_GetTestUrl_Response.url">
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -83,7 +83,8 @@ doesn't pertain to a test realm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Info_GetTestUrl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Info_GetTestUrl_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Info_GetTestUrl_Response'>Info_GetTestUrl_Response</a></code>
@@ -91,6 +92,7 @@ doesn't pertain to a test realm.</p>
             <td>
 </td>
         </tr><tr id="Info_GetTestUrl_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

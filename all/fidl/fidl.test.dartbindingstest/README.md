@@ -887,7 +887,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelWithDefaultRights.c">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelWithDefaultRights.c">
             <td><code>c</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
@@ -905,7 +905,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelWithReducedRights.c">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelWithReducedRights.c">
             <td><code>c</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
@@ -931,7 +931,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExampleStruct.foo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExampleStruct.foo">
             <td><code>foo</code></td>
             <td>
                 <code>string</code>
@@ -965,7 +965,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStruct.foo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStruct.foo">
             <td><code>foo</code></td>
             <td>
                 <code>string</code>
@@ -999,7 +999,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int64Struct.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int64Struct.x">
             <td><code>x</code></td>
             <td>
                 <code>int64</code>
@@ -1017,7 +1017,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoHandleStruct.foo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoHandleStruct.foo">
             <td><code>foo</code></td>
             <td>
                 <code>string</code>
@@ -1051,7 +1051,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NumberHandleNumber.n1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NumberHandleNumber.n1">
             <td><code>n1</code></td>
             <td>
                 <code>uint32</code>
@@ -1085,7 +1085,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestEmptyStructSandwich.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestEmptyStructSandwich.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
@@ -1119,7 +1119,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestInlineXUnionInStruct.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestInlineXUnionInStruct.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
@@ -1153,7 +1153,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalXUnionInStruct.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalXUnionInStruct.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
@@ -1187,7 +1187,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorEnumMore_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorEnumMore_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
@@ -1213,7 +1213,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorEnumOne_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorEnumOne_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
@@ -1239,7 +1239,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorMore_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorMore_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
@@ -1265,7 +1265,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorOne_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestServer_ReplyWithErrorOne_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
@@ -1291,7 +1291,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestSimpleTable.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestSimpleTable.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
@@ -1309,7 +1309,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestString3.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestString3.a">
             <td><code>a</code></td>
             <td>
                 <code>[2]</code>
@@ -1335,7 +1335,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestStringWithBound.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestStringWithBound.a">
             <td><code>a</code></td>
             <td>
                 <code>string[8]</code>
@@ -1353,7 +1353,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestTableWithStringAndVector.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestTableWithStringAndVector.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#TableWithStringAndVector'>TableWithStringAndVector</a></code>
@@ -1371,7 +1371,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestXUnionInTable.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestXUnionInTable.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#XUnionInTable'>XUnionInTable</a></code>
@@ -1508,7 +1508,7 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExampleTable.foo">
             <td>1</td>
             <td><code>foo</code></td>
@@ -1544,7 +1544,7 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SimpleTable.x">
             <td>1</td>
             <td><code>x</code></td>
@@ -1596,7 +1596,7 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableWithStringAndVector.foo">
             <td>1</td>
             <td><code>foo</code></td>
@@ -1632,7 +1632,7 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="XUnionInTable.before">
             <td>1</td>
             <td><code>before</code></td>
@@ -1669,7 +1669,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExampleStrictXunion.foo">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ExampleStrictXunion.foo">
+            <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>string</code>
@@ -1677,6 +1678,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="ExampleStrictXunion.bar">
+            <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
@@ -1684,6 +1686,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="ExampleStrictXunion.baz">
+            <td>3</td>
             <td><code>baz</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1691,6 +1694,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="ExampleStrictXunion.with_handle">
+            <td>4</td>
             <td><code>with_handle</code></td>
             <td>
                 <code><a class='link' href='#NumberHandleNumber'>NumberHandleNumber</a></code>
@@ -1705,7 +1709,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExampleXunion.foo">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ExampleXunion.foo">
+            <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>string</code>
@@ -1713,6 +1718,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="ExampleXunion.bar">
+            <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
@@ -1720,6 +1726,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="ExampleXunion.baz">
+            <td>3</td>
             <td><code>baz</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1727,6 +1734,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="ExampleXunion.with_handle">
+            <td>4</td>
             <td><code>with_handle</code></td>
             <td>
                 <code><a class='link' href='#NumberHandleNumber'>NumberHandleNumber</a></code>
@@ -1741,7 +1749,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SampleXUnion.u">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SampleXUnion.u">
+            <td>1</td>
             <td><code>u</code></td>
             <td>
                 <code>uint32</code>
@@ -1749,6 +1758,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="SampleXUnion.su">
+            <td>2</td>
             <td><code>su</code></td>
             <td>
                 <code><a class='link' href='#SimpleUnion'>SimpleUnion</a></code>
@@ -1756,6 +1766,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="SampleXUnion.st">
+            <td>3</td>
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
@@ -1770,7 +1781,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SimpleUnion.i32">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SimpleUnion.i32">
+            <td>1</td>
             <td><code>i32</code></td>
             <td>
                 <code>int32</code>
@@ -1778,6 +1790,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="SimpleUnion.i64">
+            <td>2</td>
             <td><code>i64</code></td>
             <td>
                 <code>int64</code>
@@ -1785,6 +1798,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="SimpleUnion.s">
+            <td>3</td>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#Int64Struct'>Int64Struct</a></code>
@@ -1792,6 +1806,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="SimpleUnion.str">
+            <td>4</td>
             <td><code>str</code></td>
             <td>
                 <code>string</code>
@@ -1806,7 +1821,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorEnumMore_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorEnumMore_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorEnumMore_Response'>TestServer_ReplyWithErrorEnumMore_Response</a></code>
@@ -1814,6 +1830,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="TestServer_ReplyWithErrorEnumMore_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EnumOne'>EnumOne</a></code>
@@ -1828,7 +1845,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorEnumOne_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorEnumOne_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorEnumOne_Response'>TestServer_ReplyWithErrorEnumOne_Response</a></code>
@@ -1836,6 +1854,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="TestServer_ReplyWithErrorEnumOne_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EnumOne'>EnumOne</a></code>
@@ -1850,7 +1869,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorEnumZero_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorEnumZero_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorEnumZero_Response'>TestServer_ReplyWithErrorEnumZero_Response</a></code>
@@ -1858,6 +1878,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="TestServer_ReplyWithErrorEnumZero_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EnumOne'>EnumOne</a></code>
@@ -1872,7 +1893,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorMore_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorMore_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorMore_Response'>TestServer_ReplyWithErrorMore_Response</a></code>
@@ -1880,6 +1902,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="TestServer_ReplyWithErrorMore_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
@@ -1894,7 +1917,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorOne_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorOne_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorOne_Response'>TestServer_ReplyWithErrorOne_Response</a></code>
@@ -1902,6 +1926,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="TestServer_ReplyWithErrorOne_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
@@ -1916,7 +1941,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorZero_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TestServer_ReplyWithErrorZero_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestServer_ReplyWithErrorZero_Response'>TestServer_ReplyWithErrorZero_Response</a></code>
@@ -1924,6 +1950,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="TestServer_ReplyWithErrorZero_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
@@ -1938,7 +1965,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionOne.foo">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionOne.foo">
+            <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>string</code>
@@ -1946,6 +1974,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="UnionOne.bar">
+            <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>string</code>
@@ -1953,6 +1982,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="UnionOne.baz">
+            <td>3</td>
             <td><code>baz</code></td>
             <td>
                 <code>uint32</code>
@@ -1967,7 +1997,8 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionTwo.foo">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionTwo.foo">
+            <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>string</code>
@@ -1975,6 +2006,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="UnionTwo.bar">
+            <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>string</code>
@@ -1982,6 +2014,7 @@ Type: <code>uint64</code>
             <td>
 </td>
         </tr><tr id="UnionTwo.baz">
+            <td>3</td>
             <td><code>baz</code></td>
             <td>
                 <code>uint32</code>

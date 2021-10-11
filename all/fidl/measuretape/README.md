@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AnotherTopLevelThing.just_a_simple_example">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AnotherTopLevelThing.just_a_simple_example">
             <td><code>just_a_simple_example</code></td>
             <td>
                 <code>uint32</code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithAVector.vector_of_strings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithAVector.vector_of_strings">
             <td><code>vector_of_strings</code></td>
             <td>
                 <code>vector&lt;string&gt;[5]</code>
@@ -53,7 +53,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithOneHandle.tiny1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithOneHandle.tiny1">
             <td><code>tiny1</code></td>
             <td>
                 <code>uint8</code>
@@ -87,7 +87,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithOptString.opt_string">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithOptString.opt_string">
             <td><code>opt_string</code></td>
             <td>
                 <code>string?</code>
@@ -105,7 +105,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithString.string">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithString.string">
             <td><code>string</code></td>
             <td>
                 <code>string</code>
@@ -123,7 +123,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithTwoArrays.array_of_twelve_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithTwoArrays.array_of_twelve_bytes">
             <td><code>array_of_twelve_bytes</code></td>
             <td>
                 <code>uint8[12]</code>
@@ -149,7 +149,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithTwoHandles.tiny1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithTwoHandles.tiny1">
             <td><code>tiny1</code></td>
             <td>
                 <code>uint8</code>
@@ -183,7 +183,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithTwoVectors.vector_of_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithTwoVectors.vector_of_bytes">
             <td><code>vector_of_bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
@@ -217,7 +217,7 @@
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Table.primitive">
             <td>5</td>
             <td><code>primitive</code></td>
@@ -270,7 +270,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FlexibleUnion.primitive">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FlexibleUnion.primitive">
+            <td>1</td>
             <td><code>primitive</code></td>
             <td>
                 <code>uint64</code>
@@ -285,7 +286,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TopLevelUnion.primitive">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TopLevelUnion.primitive">
+            <td>1</td>
             <td><code>primitive</code></td>
             <td>
                 <code>uint64</code>
@@ -293,6 +295,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.handle">
+            <td>2</td>
             <td><code>handle</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -300,6 +303,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.struct_with_string">
+            <td>3</td>
             <td><code>struct_with_string</code></td>
             <td>
                 <code><a class='link' href='#StructWithString'>StructWithString</a></code>
@@ -307,6 +311,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.struct_with_opt_string">
+            <td>4</td>
             <td><code>struct_with_opt_string</code></td>
             <td>
                 <code><a class='link' href='#StructWithOptString'>StructWithOptString</a></code>
@@ -314,6 +319,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.table">
+            <td>5</td>
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#Table'>Table</a></code>
@@ -321,6 +327,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.array_of_twelve_bytes">
+            <td>6</td>
             <td><code>array_of_twelve_bytes</code></td>
             <td>
                 <code>uint8[12]</code>
@@ -328,6 +335,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.array_of_three_strings">
+            <td>7</td>
             <td><code>array_of_three_strings</code></td>
             <td>
                 <code>[3]</code>
@@ -335,6 +343,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.array_of_three_handles">
+            <td>8</td>
             <td><code>array_of_three_handles</code></td>
             <td>
                 <code>handle[3]</code>
@@ -342,6 +351,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.array_of_two_tables">
+            <td>9</td>
             <td><code>array_of_two_tables</code></td>
             <td>
                 <code>[2]</code>
@@ -349,6 +359,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.array_of_two_unions">
+            <td>10</td>
             <td><code>array_of_two_unions</code></td>
             <td>
                 <code>[2]</code>
@@ -356,6 +367,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.struct_with_two_arrays">
+            <td>11</td>
             <td><code>struct_with_two_arrays</code></td>
             <td>
                 <code><a class='link' href='#StructWithTwoArrays'>StructWithTwoArrays</a></code>
@@ -363,6 +375,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.array_of_three_structs_with_one_handle">
+            <td>12</td>
             <td><code>array_of_three_structs_with_one_handle</code></td>
             <td>
                 <code>[3]</code>
@@ -370,6 +383,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.array_of_three_structs_with_two_handles">
+            <td>21</td>
             <td><code>array_of_three_structs_with_two_handles</code></td>
             <td>
                 <code>[3]</code>
@@ -377,6 +391,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.vector_of_bytes">
+            <td>13</td>
             <td><code>vector_of_bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -384,6 +399,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.vector_of_strings">
+            <td>14</td>
             <td><code>vector_of_strings</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -391,6 +407,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.vector_of_handles">
+            <td>15</td>
             <td><code>vector_of_handles</code></td>
             <td>
                 <code>vector&lt;handle&gt;</code>
@@ -398,6 +415,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.vector_of_tables">
+            <td>16</td>
             <td><code>vector_of_tables</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Table'>Table</a>&gt;</code>
@@ -405,6 +423,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.vector_of_unions">
+            <td>17</td>
             <td><code>vector_of_unions</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Union'>Union</a>&gt;</code>
@@ -412,6 +431,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.struct_with_two_vectors">
+            <td>18</td>
             <td><code>struct_with_two_vectors</code></td>
             <td>
                 <code><a class='link' href='#StructWithTwoVectors'>StructWithTwoVectors</a></code>
@@ -419,6 +439,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.vector_of_structs_with_one_handle">
+            <td>19</td>
             <td><code>vector_of_structs_with_one_handle</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StructWithOneHandle'>StructWithOneHandle</a>&gt;</code>
@@ -426,6 +447,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.vector_of_structs_with_two_handles">
+            <td>20</td>
             <td><code>vector_of_structs_with_two_handles</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StructWithTwoHandles'>StructWithTwoHandles</a>&gt;</code>
@@ -433,6 +455,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.flexible_union">
+            <td>22</td>
             <td><code>flexible_union</code></td>
             <td>
                 <code><a class='link' href='#FlexibleUnion'>FlexibleUnion</a></code>
@@ -440,6 +463,7 @@
             <td>
 </td>
         </tr><tr id="TopLevelUnion.struct_with_a_vector">
+            <td>23</td>
             <td><code>struct_with_a_vector</code></td>
             <td>
                 <code><a class='link' href='#StructWithAVector'>StructWithAVector</a></code>
@@ -454,7 +478,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Union.primitive">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Union.primitive">
+            <td>1</td>
             <td><code>primitive</code></td>
             <td>
                 <code>uint64</code>

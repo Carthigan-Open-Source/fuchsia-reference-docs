@@ -184,7 +184,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddNumber.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddNumber.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -210,7 +210,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayAdd.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayAdd.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -244,7 +244,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArraySet.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArraySet.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -278,7 +278,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArraySubtract.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArraySubtract.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -312,7 +312,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateArrayProperty.parent">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateArrayProperty.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
@@ -363,7 +363,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateBoolProperty.parent">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateBoolProperty.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
@@ -406,7 +406,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateBytesProperty.parent">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateBytesProperty.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
@@ -448,7 +448,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateExponentialHistogram.parent">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateExponentialHistogram.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
@@ -514,7 +514,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateLazyNode.parent">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateLazyNode.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
@@ -564,7 +564,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateLinearHistogram.parent">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateLinearHistogram.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
@@ -624,7 +624,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateNode.parent">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateNode.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
@@ -659,7 +659,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateNumericProperty.parent">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateNumericProperty.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
@@ -702,7 +702,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateStringProperty.parent">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateStringProperty.parent">
             <td><code>parent</code></td>
             <td>
                 <code>uint32</code>
@@ -744,7 +744,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteLazyNode.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteLazyNode.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -763,7 +763,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteNode.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteNode.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -782,7 +782,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteProperty.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteProperty.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -800,7 +800,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Insert.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Insert.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -826,7 +826,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InsertMultiple.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InsertMultiple.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -860,7 +860,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetBool.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetBool.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -886,7 +886,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetBytes.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetBytes.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -912,7 +912,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetNumber.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetNumber.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -938,7 +938,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetString.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetString.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -964,7 +964,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubtractNumber.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubtractNumber.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -1084,7 +1084,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InitializationParams.vmoSize">
             <td>1</td>
             <td><code>vmoSize</code></td>
@@ -1106,7 +1106,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Action.create_node">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Action.create_node">
+            <td>1</td>
             <td><code>create_node</code></td>
             <td>
                 <code><a class='link' href='#CreateNode'>CreateNode</a></code>
@@ -1114,6 +1115,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.delete_node">
+            <td>2</td>
             <td><code>delete_node</code></td>
             <td>
                 <code><a class='link' href='#DeleteNode'>DeleteNode</a></code>
@@ -1121,6 +1123,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.create_numeric_property">
+            <td>3</td>
             <td><code>create_numeric_property</code></td>
             <td>
                 <code><a class='link' href='#CreateNumericProperty'>CreateNumericProperty</a></code>
@@ -1128,6 +1131,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.create_bytes_property">
+            <td>4</td>
             <td><code>create_bytes_property</code></td>
             <td>
                 <code><a class='link' href='#CreateBytesProperty'>CreateBytesProperty</a></code>
@@ -1135,6 +1139,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.create_string_property">
+            <td>5</td>
             <td><code>create_string_property</code></td>
             <td>
                 <code><a class='link' href='#CreateStringProperty'>CreateStringProperty</a></code>
@@ -1142,6 +1147,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.delete_property">
+            <td>6</td>
             <td><code>delete_property</code></td>
             <td>
                 <code><a class='link' href='#DeleteProperty'>DeleteProperty</a></code>
@@ -1149,6 +1155,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.set_number">
+            <td>7</td>
             <td><code>set_number</code></td>
             <td>
                 <code><a class='link' href='#SetNumber'>SetNumber</a></code>
@@ -1156,6 +1163,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.set_string">
+            <td>8</td>
             <td><code>set_string</code></td>
             <td>
                 <code><a class='link' href='#SetString'>SetString</a></code>
@@ -1163,6 +1171,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.set_bytes">
+            <td>9</td>
             <td><code>set_bytes</code></td>
             <td>
                 <code><a class='link' href='#SetBytes'>SetBytes</a></code>
@@ -1170,6 +1179,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.add_number">
+            <td>10</td>
             <td><code>add_number</code></td>
             <td>
                 <code><a class='link' href='#AddNumber'>AddNumber</a></code>
@@ -1177,6 +1187,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.subtract_number">
+            <td>11</td>
             <td><code>subtract_number</code></td>
             <td>
                 <code><a class='link' href='#SubtractNumber'>SubtractNumber</a></code>
@@ -1184,6 +1195,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.create_array_property">
+            <td>12</td>
             <td><code>create_array_property</code></td>
             <td>
                 <code><a class='link' href='#CreateArrayProperty'>CreateArrayProperty</a></code>
@@ -1191,6 +1203,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.array_set">
+            <td>13</td>
             <td><code>array_set</code></td>
             <td>
                 <code><a class='link' href='#ArraySet'>ArraySet</a></code>
@@ -1198,6 +1211,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.array_add">
+            <td>14</td>
             <td><code>array_add</code></td>
             <td>
                 <code><a class='link' href='#ArrayAdd'>ArrayAdd</a></code>
@@ -1205,6 +1219,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.array_subtract">
+            <td>15</td>
             <td><code>array_subtract</code></td>
             <td>
                 <code><a class='link' href='#ArraySubtract'>ArraySubtract</a></code>
@@ -1212,6 +1227,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.create_linear_histogram">
+            <td>16</td>
             <td><code>create_linear_histogram</code></td>
             <td>
                 <code><a class='link' href='#CreateLinearHistogram'>CreateLinearHistogram</a></code>
@@ -1219,6 +1235,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.create_exponential_histogram">
+            <td>17</td>
             <td><code>create_exponential_histogram</code></td>
             <td>
                 <code><a class='link' href='#CreateExponentialHistogram'>CreateExponentialHistogram</a></code>
@@ -1226,6 +1243,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.insert">
+            <td>18</td>
             <td><code>insert</code></td>
             <td>
                 <code><a class='link' href='#Insert'>Insert</a></code>
@@ -1233,6 +1251,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.insert_multiple">
+            <td>19</td>
             <td><code>insert_multiple</code></td>
             <td>
                 <code><a class='link' href='#InsertMultiple'>InsertMultiple</a></code>
@@ -1240,6 +1259,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.create_bool_property">
+            <td>20</td>
             <td><code>create_bool_property</code></td>
             <td>
                 <code><a class='link' href='#CreateBoolProperty'>CreateBoolProperty</a></code>
@@ -1247,6 +1267,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Action.set_bool">
+            <td>21</td>
             <td><code>set_bool</code></td>
             <td>
                 <code><a class='link' href='#SetBool'>SetBool</a></code>
@@ -1262,7 +1283,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LazyAction.create_lazy_node">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LazyAction.create_lazy_node">
+            <td>1</td>
             <td><code>create_lazy_node</code></td>
             <td>
                 <code><a class='link' href='#CreateLazyNode'>CreateLazyNode</a></code>
@@ -1270,6 +1292,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="LazyAction.delete_lazy_node">
+            <td>2</td>
             <td><code>delete_lazy_node</code></td>
             <td>
                 <code><a class='link' href='#DeleteLazyNode'>DeleteLazyNode</a></code>
@@ -1284,7 +1307,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Number.int_t">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Number.int_t">
+            <td>1</td>
             <td><code>int_t</code></td>
             <td>
                 <code>int64</code>
@@ -1292,6 +1316,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Number.uint_t">
+            <td>2</td>
             <td><code>uint_t</code></td>
             <td>
                 <code>uint64</code>
@@ -1299,6 +1324,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Number.double_t">
+            <td>3</td>
             <td><code>double_t</code></td>
             <td>
                 <code>float64</code>

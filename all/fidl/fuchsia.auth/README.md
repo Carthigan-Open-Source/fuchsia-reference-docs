@@ -440,7 +440,7 @@ details are used in the OAuth authorization step.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AppConfig.auth_provider_type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AppConfig.auth_provider_type">
             <td><code>auth_provider_type</code></td>
             <td>
                 <code>string</code>
@@ -492,7 +492,7 @@ during startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthProviderConfig.auth_provider_type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthProviderConfig.auth_provider_type">
             <td><code>auth_provider_type</code></td>
             <td>
                 <code>string</code>
@@ -540,7 +540,7 @@ service provider.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceProviderAccount.identity_provider_domain">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceProviderAccount.identity_provider_domain">
             <td><code>identity_provider_domain</code></td>
             <td>
                 <code>string</code>
@@ -573,7 +573,7 @@ user profile apis.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UserProfileInfo.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UserProfileInfo.id">
             <td><code>id</code></td>
             <td>
                 <code>string</code>

@@ -125,7 +125,7 @@ Returns an error if record contains unsupported type</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncodingPuppet_Encode_Response.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncodingPuppet_Encode_Response.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -143,7 +143,7 @@ Returns an error if record contains unsupported type</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PrintfRecordSpec.record">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PrintfRecordSpec.record">
             <td><code>record</code></td>
             <td>
                 <code><a class='link' href='#RecordSpec'>RecordSpec</a></code>
@@ -177,7 +177,7 @@ Returns an error if record contains unsupported type</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PuppetInfo.tag">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PuppetInfo.tag">
             <td><code>tag</code></td>
             <td>
                 <code>string?</code>
@@ -211,7 +211,7 @@ Returns an error if record contains unsupported type</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecordSpec.file">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecordSpec.file">
             <td><code>file</code></td>
             <td>
                 <code>string[256]</code>
@@ -270,7 +270,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EncodingPuppet_Encode_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EncodingPuppet_Encode_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EncodingPuppet_Encode_Response'>EncodingPuppet_Encode_Response</a></code>
@@ -278,6 +279,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="EncodingPuppet_Encode_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PuppetError'>PuppetError</a></code>
@@ -292,7 +294,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PrintfValue.unsigned_integer_value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PrintfValue.unsigned_integer_value">
+            <td>1</td>
             <td><code>unsigned_integer_value</code></td>
             <td>
                 <code>uint64</code>
@@ -300,6 +303,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PrintfValue.string_value">
+            <td>2</td>
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
@@ -307,6 +311,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PrintfValue.float_value">
+            <td>3</td>
             <td><code>float_value</code></td>
             <td>
                 <code>float64</code>
@@ -314,6 +319,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PrintfValue.integer_value">
+            <td>4</td>
             <td><code>integer_value</code></td>
             <td>
                 <code>int64</code>

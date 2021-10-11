@@ -54,7 +54,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="arrays.b_0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="arrays.b_0">
             <td><code>b_0</code></td>
             <td>
                 <code>bool[1]</code>
@@ -352,7 +352,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="default_values.b1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="default_values.b1">
             <td><code>b1</code></td>
             <td>
                 <code>bool</code>
@@ -450,7 +450,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="handles.handle_handle">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="handles.handle_handle">
             <td><code>handle_handle</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -812,7 +812,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="interfaces.nonnullable_interface">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="interfaces.nonnullable_interface">
             <td><code>nonnullable_interface</code></td>
             <td>
                 <code><a class='link' href='#this_is_an_interface'>this_is_an_interface</a></code>
@@ -838,7 +838,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="primitive_types.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="primitive_types.b">
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -936,7 +936,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="strings.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="strings.s">
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -994,7 +994,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="structs.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="structs.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a></code>
@@ -1020,7 +1020,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="this_is_a_struct.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="this_is_a_struct.s">
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -1038,7 +1038,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="unions.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="unions.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#this_is_a_union'>this_is_a_union</a></code>
@@ -1064,7 +1064,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="vectors.b_0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="vectors.b_0">
             <td><code>b_0</code></td>
             <td>
                 <code>vector&lt;bool&gt;</code>
@@ -2034,7 +2034,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="zx_types.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="zx_types.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2293,7 +2293,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="this_is_a_union.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="this_is_a_union.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -2308,7 +2309,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="union_types.b">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="union_types.b">
+            <td>1</td>
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -2316,6 +2318,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.i8">
+            <td>2</td>
             <td><code>i8</code></td>
             <td>
                 <code>int8</code>
@@ -2323,6 +2326,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.i16">
+            <td>3</td>
             <td><code>i16</code></td>
             <td>
                 <code>int16</code>
@@ -2330,6 +2334,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.i32">
+            <td>4</td>
             <td><code>i32</code></td>
             <td>
                 <code>int32</code>
@@ -2337,6 +2342,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.i64">
+            <td>5</td>
             <td><code>i64</code></td>
             <td>
                 <code>int64</code>
@@ -2344,6 +2350,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.u8">
+            <td>6</td>
             <td><code>u8</code></td>
             <td>
                 <code>uint8</code>
@@ -2351,6 +2358,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.u16">
+            <td>7</td>
             <td><code>u16</code></td>
             <td>
                 <code>uint16</code>
@@ -2358,6 +2366,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.u32">
+            <td>8</td>
             <td><code>u32</code></td>
             <td>
                 <code>uint32</code>
@@ -2365,6 +2374,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.u64">
+            <td>9</td>
             <td><code>u64</code></td>
             <td>
                 <code>uint64</code>
@@ -2372,6 +2382,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.f32">
+            <td>10</td>
             <td><code>f32</code></td>
             <td>
                 <code>float32</code>
@@ -2379,6 +2390,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.f64">
+            <td>11</td>
             <td><code>f64</code></td>
             <td>
                 <code>float64</code>
@@ -2386,6 +2398,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.b_0">
+            <td>12</td>
             <td><code>b_0</code></td>
             <td>
                 <code>bool[1]</code>
@@ -2393,6 +2406,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.i8_0">
+            <td>13</td>
             <td><code>i8_0</code></td>
             <td>
                 <code>int8[1]</code>
@@ -2400,6 +2414,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.i16_0">
+            <td>14</td>
             <td><code>i16_0</code></td>
             <td>
                 <code>int16[1]</code>
@@ -2407,6 +2422,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.i32_0">
+            <td>15</td>
             <td><code>i32_0</code></td>
             <td>
                 <code>int32[1]</code>
@@ -2414,6 +2430,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.i64_0">
+            <td>16</td>
             <td><code>i64_0</code></td>
             <td>
                 <code>int64[1]</code>
@@ -2421,6 +2438,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.u8_0">
+            <td>17</td>
             <td><code>u8_0</code></td>
             <td>
                 <code>uint8[1]</code>
@@ -2428,6 +2446,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.u16_0">
+            <td>18</td>
             <td><code>u16_0</code></td>
             <td>
                 <code>uint16[1]</code>
@@ -2435,6 +2454,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.u32_0">
+            <td>19</td>
             <td><code>u32_0</code></td>
             <td>
                 <code>uint32[1]</code>
@@ -2442,6 +2462,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.u64_0">
+            <td>20</td>
             <td><code>u64_0</code></td>
             <td>
                 <code>uint64[1]</code>
@@ -2449,6 +2470,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.f32_0">
+            <td>21</td>
             <td><code>f32_0</code></td>
             <td>
                 <code>float32[1]</code>
@@ -2456,6 +2478,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.f64_0">
+            <td>22</td>
             <td><code>f64_0</code></td>
             <td>
                 <code>float64[1]</code>
@@ -2463,6 +2486,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.handle_0">
+            <td>23</td>
             <td><code>handle_0</code></td>
             <td>
                 <code>handle[1]</code>
@@ -2470,6 +2494,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.str">
+            <td>24</td>
             <td><code>str</code></td>
             <td>
                 <code>string</code>
@@ -2477,6 +2502,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.s">
+            <td>25</td>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a></code>
@@ -2484,6 +2510,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="union_types.u">
+            <td>26</td>
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#this_is_a_union'>this_is_a_union</a></code>

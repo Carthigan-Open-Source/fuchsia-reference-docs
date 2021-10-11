@@ -47,7 +47,7 @@ with an empty array being returned if no compositors were found at all.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SnapshotResult.success">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SnapshotResult.success">
             <td><code>success</code></td>
             <td>
                 <code>bool</code>

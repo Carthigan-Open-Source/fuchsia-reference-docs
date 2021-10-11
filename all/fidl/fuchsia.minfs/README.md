@@ -128,7 +128,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockRegion.offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockRegion.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
@@ -155,7 +155,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metrics.fs_metrics">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metrics.fs_metrics">
             <td><code>fs_metrics</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#FsMetrics'>FsMetrics</a></code>
@@ -245,7 +245,7 @@ The number is filesystem block aligned.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MountState.readonly_after_initialization">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MountState.readonly_after_initialization">
             <td><code>readonly_after_initialization</code></td>
             <td>
                 <code>bool</code>

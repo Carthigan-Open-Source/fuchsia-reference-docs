@@ -697,7 +697,8 @@ by a higher layer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Host_Connect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host_Connect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Host_Connect_Response'>Host_Connect_Response</a></code>
@@ -705,6 +706,7 @@ by a higher layer.</p>
             <td>
 </td>
         </tr><tr id="Host_Connect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
@@ -719,7 +721,8 @@ by a higher layer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Host_Disconnect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host_Disconnect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Host_Disconnect_Response'>Host_Disconnect_Response</a></code>
@@ -727,6 +730,7 @@ by a higher layer.</p>
             <td>
 </td>
         </tr><tr id="Host_Disconnect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
@@ -741,7 +745,8 @@ by a higher layer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Host_Forget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host_Forget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Host_Forget_Response'>Host_Forget_Response</a></code>
@@ -749,6 +754,7 @@ by a higher layer.</p>
             <td>
 </td>
         </tr><tr id="Host_Forget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
@@ -763,7 +769,8 @@ by a higher layer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Host_Pair_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host_Pair_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Host_Pair_Response'>Host_Pair_Response</a></code>
@@ -771,6 +778,7 @@ by a higher layer.</p>
             <td>
 </td>
         </tr><tr id="Host_Pair_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
@@ -785,7 +793,8 @@ by a higher layer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Host_SetConnectable_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host_SetConnectable_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Host_SetConnectable_Response'>Host_SetConnectable_Response</a></code>
@@ -793,6 +802,7 @@ by a higher layer.</p>
             <td>
 </td>
         </tr><tr id="Host_SetConnectable_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
@@ -807,7 +817,8 @@ by a higher layer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Host_SetDeviceClass_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host_SetDeviceClass_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Host_SetDeviceClass_Response'>Host_SetDeviceClass_Response</a></code>
@@ -815,6 +826,7 @@ by a higher layer.</p>
             <td>
 </td>
         </tr><tr id="Host_SetDeviceClass_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
@@ -829,7 +841,8 @@ by a higher layer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Host_SetDiscoverable_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host_SetDiscoverable_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Host_SetDiscoverable_Response'>Host_SetDiscoverable_Response</a></code>
@@ -837,6 +850,7 @@ by a higher layer.</p>
             <td>
 </td>
         </tr><tr id="Host_SetDiscoverable_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
@@ -851,7 +865,8 @@ by a higher layer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Host_SetLocalName_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host_SetLocalName_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Host_SetLocalName_Response'>Host_SetLocalName_Response</a></code>
@@ -859,6 +874,7 @@ by a higher layer.</p>
             <td>
 </td>
         </tr><tr id="Host_SetLocalName_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
@@ -873,7 +889,8 @@ by a higher layer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Host_StartDiscovery_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host_StartDiscovery_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Host_StartDiscovery_Response'>Host_StartDiscovery_Response</a></code>
@@ -881,6 +898,7 @@ by a higher layer.</p>
             <td>
 </td>
         </tr><tr id="Host_StartDiscovery_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>

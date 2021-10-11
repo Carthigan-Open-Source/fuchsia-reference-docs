@@ -693,7 +693,7 @@ contain 1 or more complete Wayland messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockSpec.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockSpec.id">
             <td><code>id</code></td>
             <td>
                 <code>string[20]</code>
@@ -739,7 +739,7 @@ contain 1 or more complete Wayland messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentInfo.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentInfo.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -776,7 +776,7 @@ contain 1 or more complete Wayland messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Guest_GetConsole_Response.socket">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Guest_GetConsole_Response.socket">
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -794,7 +794,7 @@ contain 1 or more complete Wayland messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InstanceInfo.cid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InstanceInfo.cid">
             <td><code>cid</code></td>
             <td>
                 <code>uint32</code>
@@ -825,7 +825,7 @@ or, if it was the null, the <code>url</code></p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MagmaDevice.memory">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MagmaDevice.memory">
             <td><code>memory</code></td>
             <td>
                 <code>uint64</code>
@@ -847,7 +847,7 @@ buffers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MemStat.tag">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MemStat.tag">
             <td><code>tag</code></td>
             <td>
                 <code>uint16</code>
@@ -874,7 +874,7 @@ buffers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MemorySpec.base">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MemorySpec.base">
             <td><code>base</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
@@ -912,7 +912,7 @@ buffers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetSpec.mac_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetSpec.mac_address">
             <td><code>mac_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#MacAddress'>MacAddress</a></code>
@@ -941,7 +941,7 @@ buffers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WaylandDevice.memory">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WaylandDevice.memory">
             <td><code>memory</code></td>
             <td>
                 <code>uint64</code>
@@ -1090,7 +1090,7 @@ a guest physical address space.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GuestConfig.kernel_type">
             <td>1</td>
             <td><code>kernel_type</code></td>
@@ -1277,7 +1277,8 @@ command-line.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Guest_GetConsole_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Guest_GetConsole_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Guest_GetConsole_Response'>Guest_GetConsole_Response</a></code>
@@ -1285,6 +1286,7 @@ command-line.</p>
             <td>
 </td>
         </tr><tr id="Guest_GetConsole_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

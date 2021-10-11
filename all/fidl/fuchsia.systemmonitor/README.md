@@ -65,7 +65,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Harvester_ConnectGrpc_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Harvester_ConnectGrpc_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Harvester_ConnectGrpc_Response'>Harvester_ConnectGrpc_Response</a></code>
@@ -73,6 +74,7 @@
             <td>
 </td>
         </tr><tr id="Harvester_ConnectGrpc_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

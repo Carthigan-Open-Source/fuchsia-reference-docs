@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructVector.elems">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructVector.elems">
             <td><code>elems</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StructVectorElement'>StructVectorElement</a>&gt;</code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructVectorElement.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructVectorElement.a">
             <td><code>a</code></td>
             <td>
                 <code>uint8</code>

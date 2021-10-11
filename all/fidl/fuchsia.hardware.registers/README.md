@@ -325,7 +325,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister16_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister16_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint16</code>
@@ -343,7 +343,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister32_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister32_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -361,7 +361,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister64_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister64_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -379,7 +379,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister8_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister8_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -437,7 +437,7 @@ bit register, mask should be 0x0000FFFF.
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MaskEntry.mask">
             <td>1</td>
             <td><code>mask</code></td>
@@ -488,7 +488,7 @@ If absent, interpreted as true.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Metadata.mmio">
             <td>1</td>
             <td><code>mmio</code></td>
@@ -518,7 +518,7 @@ If absent, interpreted as true.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MmioMetadataEntry.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -539,7 +539,7 @@ If absent, interpreted as true.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RegistersMetadataEntry.bind_id">
             <td>1</td>
             <td><code>bind_id</code></td>
@@ -580,7 +580,8 @@ Should be in order starting from base address. Masks should all be of the same t
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister16_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister16_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_ReadRegister16_Response'>Device_ReadRegister16_Response</a></code>
@@ -588,6 +589,7 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
 </td>
         </tr><tr id="Device_ReadRegister16_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -602,7 +604,8 @@ Should be in order starting from base address. Masks should all be of the same t
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister32_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister32_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_ReadRegister32_Response'>Device_ReadRegister32_Response</a></code>
@@ -610,6 +613,7 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
 </td>
         </tr><tr id="Device_ReadRegister32_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -624,7 +628,8 @@ Should be in order starting from base address. Masks should all be of the same t
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister64_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister64_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_ReadRegister64_Response'>Device_ReadRegister64_Response</a></code>
@@ -632,6 +637,7 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
 </td>
         </tr><tr id="Device_ReadRegister64_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -646,7 +652,8 @@ Should be in order starting from base address. Masks should all be of the same t
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister8_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister8_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_ReadRegister8_Response'>Device_ReadRegister8_Response</a></code>
@@ -654,6 +661,7 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
 </td>
         </tr><tr id="Device_ReadRegister8_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -668,7 +676,8 @@ Should be in order starting from base address. Masks should all be of the same t
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister16_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister16_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_WriteRegister16_Response'>Device_WriteRegister16_Response</a></code>
@@ -676,6 +685,7 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
 </td>
         </tr><tr id="Device_WriteRegister16_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -690,7 +700,8 @@ Should be in order starting from base address. Masks should all be of the same t
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister32_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister32_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_WriteRegister32_Response'>Device_WriteRegister32_Response</a></code>
@@ -698,6 +709,7 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
 </td>
         </tr><tr id="Device_WriteRegister32_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -712,7 +724,8 @@ Should be in order starting from base address. Masks should all be of the same t
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister64_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister64_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_WriteRegister64_Response'>Device_WriteRegister64_Response</a></code>
@@ -720,6 +733,7 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
 </td>
         </tr><tr id="Device_WriteRegister64_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -734,7 +748,8 @@ Should be in order starting from base address. Masks should all be of the same t
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister8_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister8_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_WriteRegister8_Response'>Device_WriteRegister8_Response</a></code>
@@ -742,6 +757,7 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
 </td>
         </tr><tr id="Device_WriteRegister8_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -756,7 +772,8 @@ Should be in order starting from base address. Masks should all be of the same t
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Mask.r8">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Mask.r8">
+            <td>1</td>
             <td><code>r8</code></td>
             <td>
                 <code>uint8</code>
@@ -764,6 +781,7 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
 </td>
         </tr><tr id="Mask.r16">
+            <td>2</td>
             <td><code>r16</code></td>
             <td>
                 <code>uint16</code>
@@ -771,6 +789,7 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
 </td>
         </tr><tr id="Mask.r32">
+            <td>3</td>
             <td><code>r32</code></td>
             <td>
                 <code>uint32</code>
@@ -778,6 +797,7 @@ Should be in order starting from base address. Masks should all be of the same t
             <td>
 </td>
         </tr><tr id="Mask.r64">
+            <td>4</td>
             <td><code>r64</code></td>
             <td>
                 <code>uint64</code>

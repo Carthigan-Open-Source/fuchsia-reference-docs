@@ -377,7 +377,7 @@ or one of the handles provided to the call had insufficient rights.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateChildArgs.numbered_handles">
             <td>1</td>
             <td><code>numbered_handles</code></td>
@@ -431,7 +431,8 @@ the child component is being created must specify
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_CreateChild_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_CreateChild_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_CreateChild_Response'>Realm_CreateChild_Response</a></code>
@@ -439,6 +440,7 @@ the child component is being created must specify
             <td>
 </td>
         </tr><tr id="Realm_CreateChild_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -453,7 +455,8 @@ the child component is being created must specify
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_DestroyChild_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_DestroyChild_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_DestroyChild_Response'>Realm_DestroyChild_Response</a></code>
@@ -461,6 +464,7 @@ the child component is being created must specify
             <td>
 </td>
         </tr><tr id="Realm_DestroyChild_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -475,7 +479,8 @@ the child component is being created must specify
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_ListChildren_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ListChildren_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_ListChildren_Response'>Realm_ListChildren_Response</a></code>
@@ -483,6 +488,7 @@ the child component is being created must specify
             <td>
 </td>
         </tr><tr id="Realm_ListChildren_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -497,7 +503,8 @@ the child component is being created must specify
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_OpenExposedDir_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_OpenExposedDir_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_OpenExposedDir_Response'>Realm_OpenExposedDir_Response</a></code>
@@ -505,6 +512,7 @@ the child component is being created must specify
             <td>
 </td>
         </tr><tr id="Realm_OpenExposedDir_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

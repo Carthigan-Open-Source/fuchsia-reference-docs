@@ -116,7 +116,7 @@ underlying channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Header.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Header.name">
             <td><code>name</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -201,7 +201,7 @@ agree on the interpretation of the redirect response from the server.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RedirectTarget.method">
             <td>1</td>
             <td><code>method</code></td>
@@ -241,7 +241,7 @@ agree on the interpretation of the redirect response from the server.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Request.method">
             <td>1</td>
             <td><code>method</code></td>
@@ -304,7 +304,7 @@ provided, the implementation will provide a reasonable default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Response.error">
             <td>1</td>
             <td><code>error</code></td>
@@ -382,7 +382,8 @@ set.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Body.buffer">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Body.buffer">
+            <td>1</td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -391,6 +392,7 @@ set.</p>
 
 </td>
         </tr><tr id="Body.stream">
+            <td>2</td>
             <td><code>stream</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>

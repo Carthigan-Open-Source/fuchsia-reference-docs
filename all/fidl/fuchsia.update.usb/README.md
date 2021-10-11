@@ -94,7 +94,7 @@ system update.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Checker_Check_Response.response">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Checker_Check_Response.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CheckSuccess'>CheckSuccess</a></code>
@@ -171,7 +171,8 @@ installed system version, so no update needs to be installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Checker_Check_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Checker_Check_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Checker_Check_Response'>Checker_Check_Response</a></code>
@@ -179,6 +180,7 @@ installed system version, so no update needs to be installed.</p>
             <td>
 </td>
         </tr><tr id="Checker_Check_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#CheckError'>CheckError</a></code>

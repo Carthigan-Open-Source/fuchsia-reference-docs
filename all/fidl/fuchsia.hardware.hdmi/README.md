@@ -323,7 +323,7 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorParam.input_color_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorParam.input_color_format">
             <td><code>input_color_format</code></td>
             <td>
                 <code><a class='link' href='#ColorFormat'>ColorFormat</a></code>
@@ -357,7 +357,7 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EdidOp.address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EdidOp.address">
             <td><code>address</code></td>
             <td>
                 <code>uint32</code>
@@ -383,7 +383,7 @@ protocol or to write to registers that don't really belong in the HDMI IP block.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Hdmi_EdidTransfer_Response.read_segments_data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Hdmi_EdidTransfer_Response.read_segments_data">
             <td><code>read_segments_data</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[8]</code>
@@ -435,7 +435,7 @@ Should be the same as display-controller.banjo</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StandardDisplayMode.pixel_clock_10khz">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StandardDisplayMode.pixel_clock_10khz">
             <td><code>pixel_clock_10khz</code></td>
             <td>
                 <code>uint32</code>
@@ -590,7 +590,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DisplayMode.mode">
             <td>1</td>
             <td><code>mode</code></td>
@@ -619,7 +619,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Hdmi_EdidTransfer_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Hdmi_EdidTransfer_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Hdmi_EdidTransfer_Response'>Hdmi_EdidTransfer_Response</a></code>
@@ -627,6 +628,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Hdmi_EdidTransfer_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -641,7 +643,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Hdmi_EnableBist_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Hdmi_EnableBist_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Hdmi_EnableBist_Response'>Hdmi_EnableBist_Response</a></code>
@@ -649,6 +652,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Hdmi_EnableBist_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -663,7 +667,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Hdmi_ModeSet_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Hdmi_ModeSet_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Hdmi_ModeSet_Response'>Hdmi_ModeSet_Response</a></code>
@@ -671,6 +676,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Hdmi_ModeSet_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -685,7 +691,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Hdmi_PowerUp_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Hdmi_PowerUp_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Hdmi_PowerUp_Response'>Hdmi_PowerUp_Response</a></code>
@@ -693,6 +700,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Hdmi_PowerUp_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -707,7 +715,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Hdmi_Reset_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Hdmi_Reset_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Hdmi_Reset_Response'>Hdmi_Reset_Response</a></code>
@@ -715,6 +724,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Hdmi_Reset_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

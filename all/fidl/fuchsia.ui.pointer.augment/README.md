@@ -231,7 +231,7 @@ augmented data.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorForGlobalMouse.error_reason">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorForGlobalMouse.error_reason">
             <td><code>error_reason</code></td>
             <td>
                 <code><a class='link' href='#ErrorReason'>ErrorReason</a></code>
@@ -259,7 +259,7 @@ augmented data.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorForLocalHit.error_reason">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorForLocalHit.error_reason">
             <td><code>error_reason</code></td>
             <td>
                 <code><a class='link' href='#ErrorReason'>ErrorReason</a></code>
@@ -293,7 +293,7 @@ the top-most intersection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchEventWithLocalHit.touch_event">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchEventWithLocalHit.touch_event">
             <td><code>touch_event</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchEvent'>TouchEvent</a></code>
@@ -376,7 +376,7 @@ subtree.</li>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseEventWithGlobalMouse.mouse_event">
             <td>1</td>
             <td><code>mouse_event</code></td>

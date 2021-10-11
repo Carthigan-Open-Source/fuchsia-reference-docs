@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketRecvMsgRequest.addr_len">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketRecvMsgRequest.addr_len">
             <td><code>addr_len</code></td>
             <td>
                 <code>uint32</code>
@@ -59,7 +59,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketRecvMsgResponse.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketRecvMsgResponse.addr">
             <td><code>addr</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[128]</code>
@@ -101,7 +101,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketRecvMsgResultStruct.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketRecvMsgResultStruct.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocketRecvMsgResult'>DatagramSocketRecvMsgResult</a></code>
@@ -119,7 +119,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketSendMsg2Request.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketSendMsg2Request.addr">
             <td><code>addr</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[128]</code>
@@ -161,7 +161,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketSendMsg2Response.len">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketSendMsg2Response.len">
             <td><code>len</code></td>
             <td>
                 <code>int64</code>
@@ -179,7 +179,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketSendMsg2ResultStruct.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocketSendMsg2ResultStruct.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocketSendMsg2Result'>DatagramSocketSendMsg2Result</a></code>
@@ -204,7 +204,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DatagramSocketRecvMsgResult.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DatagramSocketRecvMsgResult.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocketRecvMsgResponse'>DatagramSocketRecvMsgResponse</a></code>
@@ -212,6 +213,7 @@
             <td>
 </td>
         </tr><tr id="DatagramSocketRecvMsgResult.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
@@ -226,7 +228,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DatagramSocketSendMsg2Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DatagramSocketSendMsg2Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocketSendMsg2Response'>DatagramSocketSendMsg2Response</a></code>
@@ -234,6 +237,7 @@
             <td>
 </td>
         </tr><tr id="DatagramSocketSendMsg2Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>

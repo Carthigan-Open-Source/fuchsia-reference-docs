@@ -45,7 +45,7 @@ available at startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_GetSystemInfo_Response.systemInfo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_GetSystemInfo_Response.systemInfo">
             <td><code>systemInfo</code></td>
             <td>
                 <code><a class='link' href='#SystemInfo'>SystemInfo</a></code>
@@ -101,7 +101,7 @@ don't change unless there is a factory reset.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SystemInfo.local_device_id">
             <td>1</td>
             <td><code>local_device_id</code></td>
@@ -135,7 +135,8 @@ the command is accepted and consumed by the device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetSystemInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetSystemInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_GetSystemInfo_Response'>Provider_GetSystemInfo_Response</a></code>
@@ -143,6 +144,7 @@ the command is accepted and consumed by the device.</p>
             <td>
 </td>
         </tr><tr id="Provider_GetSystemInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>

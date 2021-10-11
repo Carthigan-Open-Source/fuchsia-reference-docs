@@ -436,7 +436,7 @@ server is stopped.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Server_GetOption_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Server_GetOption_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Option'>Option</a></code>
@@ -454,7 +454,7 @@ server is stopped.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Server_GetParameter_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Server_GetParameter_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Parameter'>Parameter</a></code>
@@ -472,7 +472,7 @@ server is stopped.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Server_ListOptions_Response.options">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Server_ListOptions_Response.options">
             <td><code>options</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Option'>Option</a>&gt;[256]</code>
@@ -490,7 +490,7 @@ server is stopped.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Server_ListParameters_Response.parameters">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Server_ListParameters_Response.parameters">
             <td><code>parameters</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Parameter'>Parameter</a>&gt;[256]</code>
@@ -1041,7 +1041,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AddressPool.prefix_length">
             <td>1</td>
             <td><code>prefix_length</code></td>
@@ -1082,7 +1082,7 @@ server will lease to clients.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LeaseLength.default">
             <td>1</td>
             <td><code>default</code></td>
@@ -1115,7 +1115,7 @@ max lease length is equivalent to the default lease length.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StaticAssignment.host">
             <td>1</td>
             <td><code>host</code></td>
@@ -1148,7 +1148,8 @@ server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Client_Start_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Client_Start_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Client_Start_Response'>Client_Start_Response</a></code>
@@ -1156,6 +1157,7 @@ server.</p>
             <td>
 </td>
         </tr><tr id="Client_Start_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1170,7 +1172,8 @@ server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Client_Stop_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Client_Stop_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Client_Stop_Response'>Client_Stop_Response</a></code>
@@ -1178,6 +1181,7 @@ server.</p>
             <td>
 </td>
         </tr><tr id="Client_Stop_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1210,7 +1214,8 @@ from this xunion. The omitted options are:</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Option.subnet_mask">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Option.subnet_mask">
+            <td>1</td>
             <td><code>subnet_mask</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
@@ -1219,6 +1224,7 @@ from this xunion. The omitted options are:</p>
 
 </td>
         </tr><tr id="Option.time_offset">
+            <td>2</td>
             <td><code>time_offset</code></td>
             <td>
                 <code>int32</code>
@@ -1228,6 +1234,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.router">
+            <td>3</td>
             <td><code>router</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1236,6 +1243,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.time_server">
+            <td>4</td>
             <td><code>time_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1244,6 +1252,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.name_server">
+            <td>5</td>
             <td><code>name_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1252,6 +1261,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.domain_name_server">
+            <td>6</td>
             <td><code>domain_name_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1260,6 +1270,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.log_server">
+            <td>7</td>
             <td><code>log_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1268,6 +1279,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.cookie_server">
+            <td>8</td>
             <td><code>cookie_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1276,6 +1288,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.lpr_server">
+            <td>9</td>
             <td><code>lpr_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1284,6 +1297,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.impress_server">
+            <td>10</td>
             <td><code>impress_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1292,6 +1306,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.resource_location_server">
+            <td>11</td>
             <td><code>resource_location_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1300,6 +1315,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.host_name">
+            <td>12</td>
             <td><code>host_name</code></td>
             <td>
                 <code><a class='link' href='#AsciiString'>AsciiString</a></code>
@@ -1308,6 +1324,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.boot_file_size">
+            <td>13</td>
             <td><code>boot_file_size</code></td>
             <td>
                 <code>uint16</code>
@@ -1316,6 +1333,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.merit_dump_file">
+            <td>14</td>
             <td><code>merit_dump_file</code></td>
             <td>
                 <code><a class='link' href='#AsciiString'>AsciiString</a></code>
@@ -1324,6 +1342,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.domain_name">
+            <td>15</td>
             <td><code>domain_name</code></td>
             <td>
                 <code><a class='link' href='#AsciiString'>AsciiString</a></code>
@@ -1332,6 +1351,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.swap_server">
+            <td>16</td>
             <td><code>swap_server</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
@@ -1340,6 +1360,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.root_path">
+            <td>17</td>
             <td><code>root_path</code></td>
             <td>
                 <code><a class='link' href='#AsciiString'>AsciiString</a></code>
@@ -1348,6 +1369,7 @@ a negative offset is west of the zero meridian.</p>
 
 </td>
         </tr><tr id="Option.extensions_path">
+            <td>18</td>
             <td><code>extensions_path</code></td>
             <td>
                 <code><a class='link' href='#AsciiString'>AsciiString</a></code>
@@ -1358,6 +1380,7 @@ an unconstrained length and any references to Tag 18 are ignored.</p>
 
 </td>
         </tr><tr id="Option.ip_forwarding">
+            <td>19</td>
             <td><code>ip_forwarding</code></td>
             <td>
                 <code>bool</code>
@@ -1366,6 +1389,7 @@ an unconstrained length and any references to Tag 18 are ignored.</p>
 
 </td>
         </tr><tr id="Option.non_local_source_routing">
+            <td>20</td>
             <td><code>non_local_source_routing</code></td>
             <td>
                 <code>bool</code>
@@ -1374,6 +1398,7 @@ an unconstrained length and any references to Tag 18 are ignored.</p>
 
 </td>
         </tr><tr id="Option.policy_filter">
+            <td>21</td>
             <td><code>policy_filter</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1384,6 +1409,7 @@ next-hop that does not match one of these pairs, then the packet will be dropped
 
 </td>
         </tr><tr id="Option.max_datagram_reassembly_size">
+            <td>22</td>
             <td><code>max_datagram_reassembly_size</code></td>
             <td>
                 <code>uint16</code>
@@ -1393,6 +1419,7 @@ minimum legal value is 576.</p>
 
 </td>
         </tr><tr id="Option.default_ip_ttl">
+            <td>23</td>
             <td><code>default_ip_ttl</code></td>
             <td>
                 <code>uint8</code>
@@ -1402,6 +1429,7 @@ minimum legal value is 576.</p>
 
 </td>
         </tr><tr id="Option.path_mtu_aging_timeout">
+            <td>24</td>
             <td><code>path_mtu_aging_timeout</code></td>
             <td>
                 <code><a class='link' href='#Duration'>Duration</a></code>
@@ -1410,6 +1438,7 @@ minimum legal value is 576.</p>
 
 </td>
         </tr><tr id="Option.path_mtu_plateau_table">
+            <td>25</td>
             <td><code>path_mtu_plateau_table</code></td>
             <td>
                 <code>vector&lt;uint16&gt;[127]</code>
@@ -1420,6 +1449,7 @@ than 68.</p>
 
 </td>
         </tr><tr id="Option.interface_mtu">
+            <td>26</td>
             <td><code>interface_mtu</code></td>
             <td>
                 <code>uint16</code>
@@ -1428,6 +1458,7 @@ than 68.</p>
 
 </td>
         </tr><tr id="Option.all_subnets_local">
+            <td>27</td>
             <td><code>all_subnets_local</code></td>
             <td>
                 <code>bool</code>
@@ -1437,6 +1468,7 @@ same MTU.</p>
 
 </td>
         </tr><tr id="Option.broadcast_address">
+            <td>28</td>
             <td><code>broadcast_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
@@ -1445,6 +1477,7 @@ same MTU.</p>
 
 </td>
         </tr><tr id="Option.perform_mask_discovery">
+            <td>29</td>
             <td><code>perform_mask_discovery</code></td>
             <td>
                 <code>bool</code>
@@ -1453,6 +1486,7 @@ same MTU.</p>
 
 </td>
         </tr><tr id="Option.mask_supplier">
+            <td>30</td>
             <td><code>mask_supplier</code></td>
             <td>
                 <code>bool</code>
@@ -1462,6 +1496,7 @@ ICMP.</p>
 
 </td>
         </tr><tr id="Option.perform_router_discovery">
+            <td>31</td>
             <td><code>perform_router_discovery</code></td>
             <td>
                 <code>bool</code>
@@ -1471,6 +1506,7 @@ defined in RFC 1256.</p>
 
 </td>
         </tr><tr id="Option.router_solicitation_address">
+            <td>32</td>
             <td><code>router_solicitation_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
@@ -1479,6 +1515,7 @@ defined in RFC 1256.</p>
 
 </td>
         </tr><tr id="Option.static_route">
+            <td>33</td>
             <td><code>static_route</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1490,6 +1527,7 @@ to use 0.0.0.0 as the destination in a static route.</p>
 
 </td>
         </tr><tr id="Option.trailer_encapsulation">
+            <td>34</td>
             <td><code>trailer_encapsulation</code></td>
             <td>
                 <code>bool</code>
@@ -1499,6 +1537,7 @@ to use 0.0.0.0 as the destination in a static route.</p>
 
 </td>
         </tr><tr id="Option.arp_cache_timeout">
+            <td>35</td>
             <td><code>arp_cache_timeout</code></td>
             <td>
                 <code><a class='link' href='#Duration'>Duration</a></code>
@@ -1507,6 +1546,7 @@ to use 0.0.0.0 as the destination in a static route.</p>
 
 </td>
         </tr><tr id="Option.ethernet_encapsulation">
+            <td>36</td>
             <td><code>ethernet_encapsulation</code></td>
             <td>
                 <code>bool</code>
@@ -1516,6 +1556,7 @@ to use 0.0.0.0 as the destination in a static route.</p>
 
 </td>
         </tr><tr id="Option.tcp_default_ttl">
+            <td>37</td>
             <td><code>tcp_default_ttl</code></td>
             <td>
                 <code>uint8</code>
@@ -1525,6 +1566,7 @@ value is 1.</p>
 
 </td>
         </tr><tr id="Option.tcp_keepalive_interval">
+            <td>38</td>
             <td><code>tcp_keepalive_interval</code></td>
             <td>
                 <code><a class='link' href='#Duration'>Duration</a></code>
@@ -1535,6 +1577,7 @@ requested by an application.</p>
 
 </td>
         </tr><tr id="Option.tcp_keepalive_garbage">
+            <td>39</td>
             <td><code>tcp_keepalive_garbage</code></td>
             <td>
                 <code>bool</code>
@@ -1544,6 +1587,7 @@ garbage for compatibility with older implementations.</p>
 
 </td>
         </tr><tr id="Option.network_information_service_domain">
+            <td>40</td>
             <td><code>network_information_service_domain</code></td>
             <td>
                 <code><a class='link' href='#AsciiString'>AsciiString</a></code>
@@ -1552,6 +1596,7 @@ garbage for compatibility with older implementations.</p>
 
 </td>
         </tr><tr id="Option.network_information_servers">
+            <td>41</td>
             <td><code>network_information_servers</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1561,6 +1606,7 @@ order of preference.</p>
 
 </td>
         </tr><tr id="Option.network_time_protocol_servers">
+            <td>42</td>
             <td><code>network_time_protocol_servers</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1570,6 +1616,7 @@ order of preference.</p>
 
 </td>
         </tr><tr id="Option.vendor_specific_information">
+            <td>43</td>
             <td><code>vendor_specific_information</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[255]</code>
@@ -1578,6 +1625,7 @@ order of preference.</p>
 
 </td>
         </tr><tr id="Option.netbios_over_tcpip_name_server">
+            <td>44</td>
             <td><code>netbios_over_tcpip_name_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1587,6 +1635,7 @@ preference.</p>
 
 </td>
         </tr><tr id="Option.netbios_over_tcpip_datagram_distribution_server">
+            <td>45</td>
             <td><code>netbios_over_tcpip_datagram_distribution_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1596,6 +1645,7 @@ preference.</p>
 
 </td>
         </tr><tr id="Option.netbios_over_tcpip_node_type">
+            <td>46</td>
             <td><code>netbios_over_tcpip_node_type</code></td>
             <td>
                 <code><a class='link' href='#NodeTypes'>NodeTypes</a></code>
@@ -1604,6 +1654,7 @@ preference.</p>
 
 </td>
         </tr><tr id="Option.netbios_over_tcpip_scope">
+            <td>47</td>
             <td><code>netbios_over_tcpip_scope</code></td>
             <td>
                 <code><a class='link' href='#AsciiString'>AsciiString</a></code>
@@ -1612,6 +1663,7 @@ preference.</p>
 
 </td>
         </tr><tr id="Option.x_window_system_font_server">
+            <td>48</td>
             <td><code>x_window_system_font_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1621,6 +1673,7 @@ preference.</p>
 
 </td>
         </tr><tr id="Option.x_window_system_display_manager">
+            <td>49</td>
             <td><code>x_window_system_display_manager</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1630,6 +1683,7 @@ in order of preference.</p>
 
 </td>
         </tr><tr id="Option.network_information_service_plus_domain">
+            <td>50</td>
             <td><code>network_information_service_plus_domain</code></td>
             <td>
                 <code><a class='link' href='#AsciiString'>AsciiString</a></code>
@@ -1638,6 +1692,7 @@ in order of preference.</p>
 
 </td>
         </tr><tr id="Option.network_information_service_plus_servers">
+            <td>51</td>
             <td><code>network_information_service_plus_servers</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1647,6 +1702,7 @@ order of preference.</p>
 
 </td>
         </tr><tr id="Option.mobile_ip_home_agent">
+            <td>52</td>
             <td><code>mobile_ip_home_agent</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1656,6 +1712,7 @@ preference.</p>
 
 </td>
         </tr><tr id="Option.smtp_server">
+            <td>53</td>
             <td><code>smtp_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1665,6 +1722,7 @@ listed in order of preference.</p>
 
 </td>
         </tr><tr id="Option.pop3_server">
+            <td>54</td>
             <td><code>pop3_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1674,6 +1732,7 @@ order of preference.</p>
 
 </td>
         </tr><tr id="Option.nntp_server">
+            <td>55</td>
             <td><code>nntp_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1683,6 +1742,7 @@ listed in order of preference.</p>
 
 </td>
         </tr><tr id="Option.default_www_server">
+            <td>56</td>
             <td><code>default_www_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1692,6 +1752,7 @@ order of preference.</p>
 
 </td>
         </tr><tr id="Option.default_finger_server">
+            <td>57</td>
             <td><code>default_finger_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1701,6 +1762,7 @@ preference.</p>
 
 </td>
         </tr><tr id="Option.default_irc_server">
+            <td>58</td>
             <td><code>default_irc_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1710,6 +1772,7 @@ preference.</p>
 
 </td>
         </tr><tr id="Option.streettalk_server">
+            <td>59</td>
             <td><code>streettalk_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1719,6 +1782,7 @@ preference.</p>
 
 </td>
         </tr><tr id="Option.streettalk_directory_assistance_server">
+            <td>60</td>
             <td><code>streettalk_directory_assistance_server</code></td>
             <td>
                 <code><a class='link' href='#Addresses'>Addresses</a></code>
@@ -1728,6 +1792,7 @@ in order of preference.</p>
 
 </td>
         </tr><tr id="Option.option_overload">
+            <td>61</td>
             <td><code>option_overload</code></td>
             <td>
                 <code><a class='link' href='#OptionOverloadValue'>OptionOverloadValue</a></code>
@@ -1738,6 +1803,7 @@ after it concludes interpreting standard option fields.</p>
 
 </td>
         </tr><tr id="Option.tftp_server_name">
+            <td>62</td>
             <td><code>tftp_server_name</code></td>
             <td>
                 <code><a class='link' href='#AsciiString'>AsciiString</a></code>
@@ -1747,6 +1813,7 @@ field has been overloaded to carry options.</p>
 
 </td>
         </tr><tr id="Option.bootfile_name">
+            <td>63</td>
             <td><code>bootfile_name</code></td>
             <td>
                 <code><a class='link' href='#AsciiString'>AsciiString</a></code>
@@ -1756,6 +1823,7 @@ overloaded to carry options.</p>
 
 </td>
         </tr><tr id="Option.max_dhcp_message_size">
+            <td>64</td>
             <td><code>max_dhcp_message_size</code></td>
             <td>
                 <code>uint16</code>
@@ -1765,6 +1833,7 @@ The minimum value is 576.</p>
 
 </td>
         </tr><tr id="Option.renewal_time_value">
+            <td>65</td>
             <td><code>renewal_time_value</code></td>
             <td>
                 <code><a class='link' href='#Duration'>Duration</a></code>
@@ -1774,6 +1843,7 @@ to the Renewing state.</p>
 
 </td>
         </tr><tr id="Option.rebinding_time_value">
+            <td>66</td>
             <td><code>rebinding_time_value</code></td>
             <td>
                 <code><a class='link' href='#Duration'>Duration</a></code>
@@ -1791,7 +1861,8 @@ to the Rebinding state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Parameter.ip_addrs">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Parameter.ip_addrs">
+            <td>1</td>
             <td><code>ip_addrs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a>&gt;[256]</code>
@@ -1801,6 +1872,7 @@ arbitrarily selected as a generous upper limit.</p>
 
 </td>
         </tr><tr id="Parameter.address_pool">
+            <td>2</td>
             <td><code>address_pool</code></td>
             <td>
                 <code><a class='link' href='#AddressPool'>AddressPool</a></code>
@@ -1828,6 +1900,7 @@ leases.</p>
 
 </td>
         </tr><tr id="Parameter.lease">
+            <td>3</td>
             <td><code>lease</code></td>
             <td>
                 <code><a class='link' href='#LeaseLength'>LeaseLength</a></code>
@@ -1836,6 +1909,7 @@ leases.</p>
 
 </td>
         </tr><tr id="Parameter.permitted_macs">
+            <td>4</td>
             <td><code>permitted_macs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a>&gt;[256]</code>
@@ -1849,6 +1923,7 @@ has been arbitrarily selected as a generous upper limit.</p>
 
 </td>
         </tr><tr id="Parameter.statically_assigned_addrs">
+            <td>5</td>
             <td><code>statically_assigned_addrs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StaticAssignment'>StaticAssignment</a>&gt;[256]</code>
@@ -1861,6 +1936,7 @@ generous upper limit.</p>
 
 </td>
         </tr><tr id="Parameter.arp_probe">
+            <td>6</td>
             <td><code>arp_probe</code></td>
             <td>
                 <code>bool</code>
@@ -1871,6 +1947,7 @@ will mark the address as in-use and try again with a different address.</p>
 
 </td>
         </tr><tr id="Parameter.bound_device_names">
+            <td>7</td>
             <td><code>bound_device_names</code></td>
             <td>
                 <code>vector&lt;string&gt;[256]</code>
@@ -1892,7 +1969,8 @@ generous upper limits.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Server_ClearLeases_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_ClearLeases_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_ClearLeases_Response'>Server_ClearLeases_Response</a></code>
@@ -1900,6 +1978,7 @@ generous upper limits.</p>
             <td>
 </td>
         </tr><tr id="Server_ClearLeases_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1914,7 +1993,8 @@ generous upper limits.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Server_GetOption_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_GetOption_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_GetOption_Response'>Server_GetOption_Response</a></code>
@@ -1922,6 +2002,7 @@ generous upper limits.</p>
             <td>
 </td>
         </tr><tr id="Server_GetOption_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1936,7 +2017,8 @@ generous upper limits.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Server_GetParameter_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_GetParameter_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_GetParameter_Response'>Server_GetParameter_Response</a></code>
@@ -1944,6 +2026,7 @@ generous upper limits.</p>
             <td>
 </td>
         </tr><tr id="Server_GetParameter_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1958,7 +2041,8 @@ generous upper limits.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Server_ListOptions_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_ListOptions_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_ListOptions_Response'>Server_ListOptions_Response</a></code>
@@ -1966,6 +2050,7 @@ generous upper limits.</p>
             <td>
 </td>
         </tr><tr id="Server_ListOptions_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1980,7 +2065,8 @@ generous upper limits.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Server_ListParameters_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_ListParameters_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_ListParameters_Response'>Server_ListParameters_Response</a></code>
@@ -1988,6 +2074,7 @@ generous upper limits.</p>
             <td>
 </td>
         </tr><tr id="Server_ListParameters_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2002,7 +2089,8 @@ generous upper limits.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Server_ResetOptions_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_ResetOptions_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_ResetOptions_Response'>Server_ResetOptions_Response</a></code>
@@ -2010,6 +2098,7 @@ generous upper limits.</p>
             <td>
 </td>
         </tr><tr id="Server_ResetOptions_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2024,7 +2113,8 @@ generous upper limits.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Server_ResetParameters_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_ResetParameters_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_ResetParameters_Response'>Server_ResetParameters_Response</a></code>
@@ -2032,6 +2122,7 @@ generous upper limits.</p>
             <td>
 </td>
         </tr><tr id="Server_ResetParameters_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2046,7 +2137,8 @@ generous upper limits.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Server_SetOption_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_SetOption_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_SetOption_Response'>Server_SetOption_Response</a></code>
@@ -2054,6 +2146,7 @@ generous upper limits.</p>
             <td>
 </td>
         </tr><tr id="Server_SetOption_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2068,7 +2161,8 @@ generous upper limits.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Server_SetParameter_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_SetParameter_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_SetParameter_Response'>Server_SetParameter_Response</a></code>
@@ -2076,6 +2170,7 @@ generous upper limits.</p>
             <td>
 </td>
         </tr><tr id="Server_SetParameter_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2090,7 +2185,8 @@ generous upper limits.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Server_StartServing_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_StartServing_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_StartServing_Response'>Server_StartServing_Response</a></code>
@@ -2098,6 +2194,7 @@ generous upper limits.</p>
             <td>
 </td>
         </tr><tr id="Server_StartServing_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

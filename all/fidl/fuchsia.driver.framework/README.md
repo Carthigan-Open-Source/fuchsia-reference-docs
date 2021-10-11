@@ -201,7 +201,7 @@ appropriate driver to bind the child to.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_MatchDriver_Response.driver">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_MatchDriver_Response.driver">
             <td><code>driver</code></td>
             <td>
                 <code><a class='link' href='#MatchedDriver'>MatchedDriver</a></code>
@@ -219,7 +219,7 @@ appropriate driver to bind the child to.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_MatchDriversV1_Response.drivers">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_MatchDriversV1_Response.drivers">
             <td><code>drivers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#MatchedDriver'>MatchedDriver</a>&gt;</code>
@@ -315,7 +315,7 @@ in its name.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DriverCapabilities.node_name">
             <td>1</td>
             <td><code>node_name</code></td>
@@ -356,7 +356,7 @@ be accessed through |exposed_dir|.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DriverStartArgs.node">
             <td>1</td>
             <td><code>node</code></td>
@@ -444,7 +444,7 @@ driver will be launched in a new driver host.</li>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MatchedDriver.url">
             <td>1</td>
             <td><code>url</code></td>
@@ -494,7 +494,7 @@ This should only be used by DriverManager before Drivers-As-Components.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NodeAddArgs.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -544,7 +544,7 @@ node to a driver for driver binding.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NodeProperty.key">
             <td>1</td>
             <td><code>key</code></td>
@@ -576,7 +576,7 @@ a driver host.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NodeSymbol.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -607,7 +607,8 @@ a driver host.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverIndex_MatchDriver_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DriverIndex_MatchDriver_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DriverIndex_MatchDriver_Response'>DriverIndex_MatchDriver_Response</a></code>
@@ -615,6 +616,7 @@ a driver host.</p>
             <td>
 </td>
         </tr><tr id="DriverIndex_MatchDriver_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -629,7 +631,8 @@ a driver host.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverIndex_MatchDriversV1_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DriverIndex_MatchDriversV1_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DriverIndex_MatchDriversV1_Response'>DriverIndex_MatchDriversV1_Response</a></code>
@@ -637,6 +640,7 @@ a driver host.</p>
             <td>
 </td>
         </tr><tr id="DriverIndex_MatchDriversV1_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -651,7 +655,8 @@ a driver host.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NodePropertyKey.int_value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NodePropertyKey.int_value">
+            <td>1</td>
             <td><code>int_value</code></td>
             <td>
                 <code><a class='link' href='#NodePropertyKeyUint'>NodePropertyKeyUint</a></code>
@@ -659,6 +664,7 @@ a driver host.</p>
             <td>
 </td>
         </tr><tr id="NodePropertyKey.string_value">
+            <td>2</td>
             <td><code>string_value</code></td>
             <td>
                 <code><a class='link' href='#NodePropertyKeyString'>NodePropertyKeyString</a></code>
@@ -673,7 +679,8 @@ a driver host.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NodePropertyValue.int_value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NodePropertyValue.int_value">
+            <td>1</td>
             <td><code>int_value</code></td>
             <td>
                 <code><a class='link' href='#NodePropertyValueUint'>NodePropertyValueUint</a></code>
@@ -681,6 +688,7 @@ a driver host.</p>
             <td>
 </td>
         </tr><tr id="NodePropertyValue.string_value">
+            <td>2</td>
             <td><code>string_value</code></td>
             <td>
                 <code><a class='link' href='#NodePropertyValueString'>NodePropertyValueString</a></code>
@@ -688,6 +696,7 @@ a driver host.</p>
             <td>
 </td>
         </tr><tr id="NodePropertyValue.bool_value">
+            <td>3</td>
             <td><code>bool_value</code></td>
             <td>
                 <code><a class='link' href='#NodePropertyValueBool'>NodePropertyValueBool</a></code>
@@ -702,7 +711,8 @@ a driver host.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_AddChild_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Node_AddChild_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_AddChild_Response'>Node_AddChild_Response</a></code>
@@ -710,6 +720,7 @@ a driver host.</p>
             <td>
 </td>
         </tr><tr id="Node_AddChild_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NodeError'>NodeError</a></code>

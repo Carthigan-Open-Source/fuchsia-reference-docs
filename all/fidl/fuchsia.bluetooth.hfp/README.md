@@ -779,7 +779,7 @@ information regarding the state of connectivity to a telephony network.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NetworkInformation.service_available">
             <td>1</td>
             <td><code>service_available</code></td>
@@ -822,7 +822,7 @@ HFP v1.8, Section 4.6</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NextCall.call">
             <td>1</td>
             <td><code>call</code></td>
@@ -877,7 +877,8 @@ This field is required.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CallAction.dial_from_number">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CallAction.dial_from_number">
+            <td>1</td>
             <td><code>dial_from_number</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
@@ -887,6 +888,7 @@ Section 4.18.</p>
 
 </td>
         </tr><tr id="CallAction.dial_from_location">
+            <td>2</td>
             <td><code>dial_from_location</code></td>
             <td>
                 <code><a class='link' href='#Memory'>Memory</a></code>
@@ -896,6 +898,7 @@ looked up. See HFP v1.8 Section 4.19.</p>
 
 </td>
         </tr><tr id="CallAction.redial_last">
+            <td>3</td>
             <td><code>redial_last</code></td>
             <td>
                 <code><a class='link' href='#RedialLast'>RedialLast</a></code>
@@ -905,6 +908,7 @@ Section 4.20.</p>
 
 </td>
         </tr><tr id="CallAction.transfer_active">
+            <td>4</td>
             <td><code>transfer_active</code></td>
             <td>
                 <code><a class='link' href='#TransferActive'>TransferActive</a></code>
@@ -923,7 +927,8 @@ place. See HFP v1.8 Section 4.16.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Call_SendDtmfCode_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Call_SendDtmfCode_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Call_SendDtmfCode_Response'>Call_SendDtmfCode_Response</a></code>
@@ -931,6 +936,7 @@ place. See HFP v1.8 Section 4.16.</p>
             <td>
 </td>
         </tr><tr id="Call_SendDtmfCode_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -945,7 +951,8 @@ place. See HFP v1.8 Section 4.16.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerHandler_RequestOutgoingCall_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerHandler_RequestOutgoingCall_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerHandler_RequestOutgoingCall_Response'>PeerHandler_RequestOutgoingCall_Response</a></code>
@@ -953,6 +960,7 @@ place. See HFP v1.8 Section 4.16.</p>
             <td>
 </td>
         </tr><tr id="PeerHandler_RequestOutgoingCall_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -967,7 +975,8 @@ place. See HFP v1.8 Section 4.16.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerHandler_SetNrecMode_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerHandler_SetNrecMode_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerHandler_SetNrecMode_Response'>PeerHandler_SetNrecMode_Response</a></code>
@@ -975,6 +984,7 @@ place. See HFP v1.8 Section 4.16.</p>
             <td>
 </td>
         </tr><tr id="PeerHandler_SetNrecMode_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

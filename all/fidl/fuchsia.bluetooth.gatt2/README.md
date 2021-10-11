@@ -480,7 +480,7 @@ rejects the write with a reason.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Handle.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Handle.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -498,7 +498,7 @@ rejects the write with a reason.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadByType_Response.results">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadByType_Response.results">
             <td><code>results</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ReadByTypeResult'>ReadByTypeResult</a>&gt;[65535]</code>
@@ -516,7 +516,7 @@ rejects the write with a reason.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadCharacteristic_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadCharacteristic_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#ReadValue'>ReadValue</a></code>
@@ -534,7 +534,7 @@ rejects the write with a reason.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadDescriptor_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadDescriptor_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#ReadValue'>ReadValue</a></code>
@@ -721,7 +721,7 @@ Only supported for characteristics.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AttributePermissions.read">
             <td>1</td>
             <td><code>read</code></td>
@@ -771,7 +771,7 @@ must be left as null.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Characteristic.handle">
             <td>1</td>
             <td><code>handle</code></td>
@@ -839,7 +839,7 @@ Present only if non-empty. Optional for local characteristics.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Descriptor.handle">
             <td>1</td>
             <td><code>handle</code></td>
@@ -888,7 +888,7 @@ message (longer than 22 bytes).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LongReadOptions.offset">
             <td>1</td>
             <td><code>offset</code></td>
@@ -923,7 +923,7 @@ Default: <code>MAX_VALUE_LENGTH</code></p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReadByTypeResult.handle">
             <td>1</td>
             <td><code>handle</code></td>
@@ -963,7 +963,7 @@ Default: <code>MAX_VALUE_LENGTH</code></p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReadValue.handle">
             <td>1</td>
             <td><code>handle</code></td>
@@ -1007,7 +1007,7 @@ be assigned to a specific access permission.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SecurityRequirements.encryption_required">
             <td>1</td>
             <td><code>encryption_required</code></td>
@@ -1049,7 +1049,7 @@ attribute.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceInfo.handle">
             <td>1</td>
             <td><code>handle</code></td>
@@ -1115,7 +1115,7 @@ to a server.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="WriteOptions.write_mode">
             <td>1</td>
             <td><code>write_mode</code></td>
@@ -1154,7 +1154,8 @@ value from a server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ReadOptions.short_read">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ReadOptions.short_read">
+            <td>1</td>
             <td><code>short_read</code></td>
             <td>
                 <code><a class='link' href='#ShortReadOptions'>ShortReadOptions</a></code>
@@ -1165,6 +1166,7 @@ Most reads in GATT services are short reads (&lt;= 22 bytes).</p>
 
 </td>
         </tr><tr id="ReadOptions.long_read">
+            <td>2</td>
             <td><code>long_read</code></td>
             <td>
                 <code><a class='link' href='#LongReadOptions'>LongReadOptions</a></code>
@@ -1182,7 +1184,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadByType_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadByType_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadByType_Response'>RemoteService_ReadByType_Response</a></code>
@@ -1190,6 +1193,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_ReadByType_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1204,7 +1208,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadCharacteristic_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadCharacteristic_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadCharacteristic_Response'>RemoteService_ReadCharacteristic_Response</a></code>
@@ -1212,6 +1217,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_ReadCharacteristic_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1226,7 +1232,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadDescriptor_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadDescriptor_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadDescriptor_Response'>RemoteService_ReadDescriptor_Response</a></code>
@@ -1234,6 +1241,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_ReadDescriptor_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1248,7 +1256,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_RegisterCharacteristicNotifier_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_RegisterCharacteristicNotifier_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_RegisterCharacteristicNotifier_Response'>RemoteService_RegisterCharacteristicNotifier_Response</a></code>
@@ -1256,6 +1265,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_RegisterCharacteristicNotifier_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1270,7 +1280,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_WriteCharacteristic_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_WriteCharacteristic_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_WriteCharacteristic_Response'>RemoteService_WriteCharacteristic_Response</a></code>
@@ -1278,6 +1289,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_WriteCharacteristic_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1292,7 +1304,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_WriteDescriptor_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_WriteDescriptor_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_WriteDescriptor_Response'>RemoteService_WriteDescriptor_Response</a></code>
@@ -1300,6 +1313,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_WriteDescriptor_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

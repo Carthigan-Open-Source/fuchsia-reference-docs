@@ -58,7 +58,7 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentIndex_FuzzySearch_Response.uris">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentIndex_FuzzySearch_Response.uris">
             <td><code>uris</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -102,7 +102,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ComponentIndex_FuzzySearch_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ComponentIndex_FuzzySearch_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ComponentIndex_FuzzySearch_Response'>ComponentIndex_FuzzySearch_Response</a></code>
@@ -110,6 +111,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="ComponentIndex_FuzzySearch_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FuzzySearchError'>FuzzySearchError</a></code>

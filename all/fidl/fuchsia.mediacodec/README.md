@@ -173,7 +173,7 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CodecDescription.codec_type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CodecDescription.codec_type">
             <td><code>codec_type</code></td>
             <td>
                 <code><a class='link' href='#CodecType'>CodecType</a></code>
@@ -310,7 +310,7 @@ warnings/errors when a new value is added.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateDecoder_Params.input_details">
             <td>1</td>
             <td><code>input_details</code></td>
@@ -536,7 +536,7 @@ builds may lack a SW-based decoder for some formats.  See also
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateEncoder_Params.input_details">
             <td>1</td>
             <td><code>input_details</code></td>

@@ -120,7 +120,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterruptControllerInfo.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterruptControllerInfo.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#InterruptControllerType'>InterruptControllerType</a></code>

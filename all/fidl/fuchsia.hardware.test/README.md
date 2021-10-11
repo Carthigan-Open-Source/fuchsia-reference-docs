@@ -187,7 +187,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestReport.n_tests">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestReport.n_tests">
             <td><code>n_tests</code></td>
             <td>
                 <code>uint32</code>

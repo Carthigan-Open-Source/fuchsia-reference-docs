@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CSsid.len">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CSsid.len">
             <td><code>len</code></td>
             <td>
                 <code>uint8</code>

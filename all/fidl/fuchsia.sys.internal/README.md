@@ -200,7 +200,7 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Response.component_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Response.component_info">
             <td><code>component_info</code></td>
             <td>
                 <code><a class='link' href='#SourceIdentity'>SourceIdentity</a></code>
@@ -219,7 +219,7 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogConnection.log_request">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogConnection.log_request">
             <td><code>log_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a>&gt;</code>
@@ -261,7 +261,7 @@ instance_id: 19226</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SourceIdentity.realm_path">
             <td>1</td>
             <td><code>realm_path</code></td>
@@ -310,7 +310,8 @@ instance_id: 19226</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CrashIntrospect_FindComponentByThreadKoid_Response'>CrashIntrospect_FindComponentByThreadKoid_Response</a></code>
@@ -318,6 +319,7 @@ instance_id: 19226</p>
             <td>
 </td>
         </tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

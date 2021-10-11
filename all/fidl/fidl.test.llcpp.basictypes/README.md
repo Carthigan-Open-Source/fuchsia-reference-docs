@@ -57,7 +57,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SimpleStruct.field">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SimpleStruct.field">
             <td><code>field</code></td>
             <td>
                 <code>int32</code>

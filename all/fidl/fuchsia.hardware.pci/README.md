@@ -640,7 +640,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseAddress.address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseAddress.address">
             <td><code>address</code></td>
             <td>
                 <code>uint64</code>
@@ -698,7 +698,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Capability.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Capability.id">
             <td><code>id</code></td>
             <td>
                 <code>uint8</code>
@@ -724,7 +724,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device.base_addresses">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device.base_addresses">
             <td><code>base_addresses</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#BaseAddress'>BaseAddress</a>&gt;[6]</code>
@@ -790,7 +790,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExtendedCapability.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExtendedCapability.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
@@ -816,7 +816,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HostBridgeInfo.start_bus_number">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HostBridgeInfo.start_bus_number">
             <td><code>start_bus_number</code></td>
             <td>
                 <code>uint8</code>

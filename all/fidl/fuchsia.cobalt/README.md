@@ -1985,7 +1985,7 @@ only a single event code.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CobaltEvent.metric_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CobaltEvent.metric_id">
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
@@ -2038,7 +2038,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CountEvent.period_duration_micros">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CountEvent.period_duration_micros">
             <td><code>period_duration_micros</code></td>
             <td>
                 <code>int64</code>
@@ -2067,7 +2067,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CustomEventValue.dimension_name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CustomEventValue.dimension_name">
             <td><code>dimension_name</code></td>
             <td>
                 <code>string</code>
@@ -2106,7 +2106,7 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Experiment.experiment_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Experiment.experiment_id">
             <td><code>experiment_id</code></td>
             <td>
                 <code>uint64</code>
@@ -2136,7 +2136,7 @@ Cobalt 1.0 and LogIntegerHistogram from Cobalt 1.1.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.index">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.index">
             <td><code>index</code></td>
             <td>
                 <code>uint32</code>
@@ -2225,7 +2225,7 @@ Events at this time. Try again later. This condition should be rare</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReportSpec.customer_id">
             <td>1</td>
             <td><code>customer_id</code></td>
@@ -2274,7 +2274,7 @@ Events at this time. Try again later. This condition should be rare</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SoftwareDistributionInfo.current_channel">
             <td>1</td>
             <td><code>current_channel</code></td>
@@ -2310,7 +2310,8 @@ with any realm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.event">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.event">
+            <td>1</td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#Event'>Event</a></code>
@@ -2319,6 +2320,7 @@ with any realm.</p>
 
 </td>
         </tr><tr id="EventPayload.event_count">
+            <td>2</td>
             <td><code>event_count</code></td>
             <td>
                 <code><a class='link' href='#CountEvent'>CountEvent</a></code>
@@ -2327,6 +2329,7 @@ with any realm.</p>
 
 </td>
         </tr><tr id="EventPayload.elapsed_micros">
+            <td>3</td>
             <td><code>elapsed_micros</code></td>
             <td>
                 <code>int64</code>
@@ -2335,6 +2338,7 @@ with any realm.</p>
 
 </td>
         </tr><tr id="EventPayload.fps">
+            <td>4</td>
             <td><code>fps</code></td>
             <td>
                 <code>float32</code>
@@ -2343,6 +2347,7 @@ with any realm.</p>
 
 </td>
         </tr><tr id="EventPayload.memory_bytes_used">
+            <td>5</td>
             <td><code>memory_bytes_used</code></td>
             <td>
                 <code>int64</code>
@@ -2351,6 +2356,7 @@ with any realm.</p>
 
 </td>
         </tr><tr id="EventPayload.">
+            <td>6</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -2358,6 +2364,7 @@ with any realm.</p>
             <td>
 </td>
         </tr><tr id="EventPayload.int_histogram">
+            <td>7</td>
             <td><code>int_histogram</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HistogramBucket'>HistogramBucket</a>&gt;[500]</code>
@@ -2374,7 +2381,8 @@ with any realm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.string_value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.string_value">
+            <td>1</td>
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
@@ -2382,6 +2390,7 @@ with any realm.</p>
             <td>
 </td>
         </tr><tr id="Value.int_value">
+            <td>2</td>
             <td><code>int_value</code></td>
             <td>
                 <code>int64</code>
@@ -2389,6 +2398,7 @@ with any realm.</p>
             <td>
 </td>
         </tr><tr id="Value.double_value">
+            <td>3</td>
             <td><code>double_value</code></td>
             <td>
                 <code>float64</code>
@@ -2396,6 +2406,7 @@ with any realm.</p>
             <td>
 </td>
         </tr><tr id="Value.index_value">
+            <td>4</td>
             <td><code>index_value</code></td>
             <td>
                 <code>uint32</code>

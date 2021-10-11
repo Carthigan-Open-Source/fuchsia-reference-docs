@@ -1071,7 +1071,7 @@ read/write sysconfig-data channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BootManager_QueryActiveConfiguration_Response.configuration">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BootManager_QueryActiveConfiguration_Response.configuration">
             <td><code>configuration</code></td>
             <td>
                 <code><a class='link' href='#Configuration'>Configuration</a></code>
@@ -1089,7 +1089,7 @@ read/write sysconfig-data channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BootManager_QueryConfigurationLastSetActive_Response.configuration">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BootManager_QueryConfigurationLastSetActive_Response.configuration">
             <td><code>configuration</code></td>
             <td>
                 <code><a class='link' href='#Configuration'>Configuration</a></code>
@@ -1107,7 +1107,7 @@ read/write sysconfig-data channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BootManager_QueryConfigurationStatus_Response.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BootManager_QueryConfigurationStatus_Response.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#ConfigurationStatus'>ConfigurationStatus</a></code>
@@ -1125,7 +1125,7 @@ read/write sysconfig-data channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BootManager_QueryCurrentConfiguration_Response.configuration">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BootManager_QueryCurrentConfiguration_Response.configuration">
             <td><code>configuration</code></td>
             <td>
                 <code><a class='link' href='#Configuration'>Configuration</a></code>
@@ -1143,7 +1143,7 @@ read/write sysconfig-data channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DataSink_ReadAsset_Response.asset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DataSink_ReadAsset_Response.asset">
             <td><code>asset</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -1161,7 +1161,7 @@ read/write sysconfig-data channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DataSink_WipeVolume_Response.volume">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DataSink_WipeVolume_Response.volume">
             <td><code>volume</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.block.volume/'>fuchsia.hardware.block.volume</a>/<a class='link' href='../fuchsia.hardware.block.volume/#VolumeManager'>VolumeManager</a></code>
@@ -1179,7 +1179,7 @@ read/write sysconfig-data channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReadInfo.offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReadInfo.offset">
             <td><code>offset</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#off'>off</a></code>
@@ -1207,7 +1207,7 @@ read/write sysconfig-data channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sysconfig_GetPartitionSize_Response.size">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sysconfig_GetPartitionSize_Response.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -1225,7 +1225,7 @@ read/write sysconfig-data channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sysconfig_Read_Response.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sysconfig_Read_Response.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -1334,7 +1334,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BootManager_QueryActiveConfiguration_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BootManager_QueryActiveConfiguration_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BootManager_QueryActiveConfiguration_Response'>BootManager_QueryActiveConfiguration_Response</a></code>
@@ -1342,6 +1343,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="BootManager_QueryActiveConfiguration_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1356,7 +1358,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BootManager_QueryConfigurationLastSetActive_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BootManager_QueryConfigurationLastSetActive_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BootManager_QueryConfigurationLastSetActive_Response'>BootManager_QueryConfigurationLastSetActive_Response</a></code>
@@ -1364,6 +1367,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="BootManager_QueryConfigurationLastSetActive_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1378,7 +1382,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BootManager_QueryConfigurationStatus_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BootManager_QueryConfigurationStatus_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BootManager_QueryConfigurationStatus_Response'>BootManager_QueryConfigurationStatus_Response</a></code>
@@ -1386,6 +1391,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="BootManager_QueryConfigurationStatus_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1400,7 +1406,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BootManager_QueryCurrentConfiguration_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BootManager_QueryCurrentConfiguration_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BootManager_QueryCurrentConfiguration_Response'>BootManager_QueryCurrentConfiguration_Response</a></code>
@@ -1408,6 +1415,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="BootManager_QueryCurrentConfiguration_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1422,7 +1430,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DataSink_ReadAsset_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DataSink_ReadAsset_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DataSink_ReadAsset_Response'>DataSink_ReadAsset_Response</a></code>
@@ -1430,6 +1439,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="DataSink_ReadAsset_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1444,7 +1454,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DataSink_WipeVolume_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DataSink_WipeVolume_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DataSink_WipeVolume_Response'>DataSink_WipeVolume_Response</a></code>
@@ -1452,6 +1463,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="DataSink_WipeVolume_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1466,7 +1478,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ReadResult.err">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ReadResult.err">
+            <td>1</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1475,6 +1488,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ReadResult.eof">
+            <td>2</td>
             <td><code>eof</code></td>
             <td>
                 <code>bool</code>
@@ -1483,6 +1497,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ReadResult.info">
+            <td>3</td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#ReadInfo'>ReadInfo</a></code>
@@ -1498,7 +1513,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Sysconfig_GetPartitionSize_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Sysconfig_GetPartitionSize_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Sysconfig_GetPartitionSize_Response'>Sysconfig_GetPartitionSize_Response</a></code>
@@ -1506,6 +1522,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Sysconfig_GetPartitionSize_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1520,7 +1537,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Sysconfig_Read_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Sysconfig_Read_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Sysconfig_Read_Response'>Sysconfig_Read_Response</a></code>
@@ -1528,6 +1546,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Sysconfig_Read_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1542,7 +1561,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WriteFirmwareResult.status">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WriteFirmwareResult.status">
+            <td>1</td>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1551,6 +1571,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="WriteFirmwareResult.unsupported">
+            <td>2</td>
             <td><code>unsupported</code></td>
             <td>
                 <code>bool</code>

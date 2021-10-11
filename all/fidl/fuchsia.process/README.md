@@ -245,7 +245,7 @@ identifier.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleInfo.handle">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleInfo.handle">
             <td><code>handle</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -276,7 +276,7 @@ arguments.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.executable">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.executable">
             <td><code>executable</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -318,7 +318,7 @@ their intended use by the new process as namespace entries.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameInfo.path">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameInfo.path">
             <td><code>path</code></td>
             <td>
                 <code>string[4096]</code>
@@ -349,7 +349,7 @@ their intended use by the new process as namespace entries.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProcessStartData.process">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProcessStartData.process">
             <td><code>process</code></td>
             <td>
                 <code>handle&lt;process&gt;</code>

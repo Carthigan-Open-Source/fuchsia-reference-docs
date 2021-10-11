@@ -158,7 +158,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cImplOp.address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cImplOp.address">
             <td><code>address</code></td>
             <td>
                 <code>uint16</code>

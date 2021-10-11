@@ -50,7 +50,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddStreamCommand.stream_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddStreamCommand.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code>uint32</code>
@@ -77,7 +77,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaptureFrameCommand.stream_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CaptureFrameCommand.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code>uint32</code>
@@ -104,7 +104,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetConfigCommand.config_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetConfigCommand.config_id">
             <td><code>config_id</code></td>
             <td>
                 <code>uint32</code>
@@ -131,7 +131,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCropCommand.stream_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCropCommand.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code>uint32</code>
@@ -190,7 +190,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetDescriptionCommand.enable">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetDescriptionCommand.enable">
             <td><code>enable</code></td>
             <td>
                 <code>bool</code>
@@ -209,7 +209,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetResolutionCommand.stream_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetResolutionCommand.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code>uint32</code>
@@ -278,7 +278,8 @@ the instance of camera-gym running.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Command.set_config">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.set_config">
+            <td>1</td>
             <td><code>set_config</code></td>
             <td>
                 <code><a class='link' href='#SetConfigCommand'>SetConfigCommand</a></code>
@@ -286,6 +287,7 @@ the instance of camera-gym running.</p>
             <td>
 </td>
         </tr><tr id="Command.add_stream">
+            <td>2</td>
             <td><code>add_stream</code></td>
             <td>
                 <code><a class='link' href='#AddStreamCommand'>AddStreamCommand</a></code>
@@ -293,6 +295,7 @@ the instance of camera-gym running.</p>
             <td>
 </td>
         </tr><tr id="Command.set_crop">
+            <td>3</td>
             <td><code>set_crop</code></td>
             <td>
                 <code><a class='link' href='#SetCropCommand'>SetCropCommand</a></code>
@@ -300,6 +303,7 @@ the instance of camera-gym running.</p>
             <td>
 </td>
         </tr><tr id="Command.set_resolution">
+            <td>4</td>
             <td><code>set_resolution</code></td>
             <td>
                 <code><a class='link' href='#SetResolutionCommand'>SetResolutionCommand</a></code>
@@ -307,6 +311,7 @@ the instance of camera-gym running.</p>
             <td>
 </td>
         </tr><tr id="Command.set_description">
+            <td>5</td>
             <td><code>set_description</code></td>
             <td>
                 <code><a class='link' href='#SetDescriptionCommand'>SetDescriptionCommand</a></code>
@@ -314,6 +319,7 @@ the instance of camera-gym running.</p>
             <td>
 </td>
         </tr><tr id="Command.capture_frame">
+            <td>6</td>
             <td><code>capture_frame</code></td>
             <td>
                 <code><a class='link' href='#CaptureFrameCommand'>CaptureFrameCommand</a></code>
@@ -328,7 +334,8 @@ the instance of camera-gym running.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_SendCommand_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_SendCommand_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_SendCommand_Response'>Controller_SendCommand_Response</a></code>
@@ -336,6 +343,7 @@ the instance of camera-gym running.</p>
             <td>
 </td>
         </tr><tr id="Controller_SendCommand_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#CommandError'>CommandError</a></code>

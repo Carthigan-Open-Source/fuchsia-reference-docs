@@ -212,7 +212,7 @@ location on the guest under test.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentVariable.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentVariable.key">
             <td><code>key</code></td>
             <td>
                 <code>string[1024]</code>

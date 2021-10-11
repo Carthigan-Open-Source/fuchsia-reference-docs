@@ -131,7 +131,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.stream_configs">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.stream_configs">
             <td><code>stream_configs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StreamConfig'>StreamConfig</a>&gt;[64]</code>
@@ -150,7 +150,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamConfig.frame_rate">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamConfig.frame_rate">
             <td><code>frame_rate</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.camera2/'>fuchsia.camera2</a>/<a class='link' href='../fuchsia.camera2/#FrameRate'>FrameRate</a></code>

@@ -222,7 +222,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Result.ensure_that_type_named_result_compiles">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Result.ensure_that_type_named_result_compiles">
             <td><code>ensure_that_type_named_result_compiles</code></td>
             <td>
                 <code>string</code>

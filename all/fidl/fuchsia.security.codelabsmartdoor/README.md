@@ -287,7 +287,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Access_Open_Response.group">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Access_Open_Response.group">
             <td><code>group</code></td>
             <td>
                 <code><a class='link' href='#UserGroup'>UserGroup</a></code>
@@ -305,7 +305,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Memory_GenerateToken_Response.token">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Memory_GenerateToken_Response.token">
             <td><code>token</code></td>
             <td>
                 <code><a class='link' href='#Token'>Token</a></code>
@@ -339,7 +339,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Reader_Read_Response.bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Reader_Read_Response.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -357,7 +357,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Writer_Write_Response.bytes_written">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Writer_Write_Response.bytes_written">
             <td><code>bytes_written</code></td>
             <td>
                 <code>uint32</code>
@@ -437,7 +437,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Token.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -458,7 +458,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Access_AddHomeMember_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_AddHomeMember_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_AddHomeMember_Response'>Access_AddHomeMember_Response</a></code>
@@ -466,6 +467,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Access_AddHomeMember_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -480,7 +482,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Access_Open_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Open_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_Open_Response'>Access_Open_Response</a></code>
@@ -488,6 +491,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Access_Open_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -502,7 +506,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Memory_GenerateToken_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Memory_GenerateToken_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Memory_GenerateToken_Response'>Memory_GenerateToken_Response</a></code>
@@ -510,6 +515,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Memory_GenerateToken_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -524,7 +530,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Memory_GetReader_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Memory_GetReader_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Memory_GetReader_Response'>Memory_GetReader_Response</a></code>
@@ -532,6 +539,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Memory_GetReader_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -546,7 +554,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Memory_GetWriter_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Memory_GetWriter_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Memory_GetWriter_Response'>Memory_GetWriter_Response</a></code>
@@ -554,6 +563,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Memory_GetWriter_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -568,7 +578,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Reader_Read_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Reader_Read_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Reader_Read_Response'>Reader_Read_Response</a></code>
@@ -576,6 +587,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Reader_Read_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -590,7 +602,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Writer_Write_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Writer_Write_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Writer_Write_Response'>Writer_Write_Response</a></code>
@@ -598,6 +611,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Writer_Write_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

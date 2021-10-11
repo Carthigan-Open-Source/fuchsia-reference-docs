@@ -96,7 +96,7 @@ Otherwise, it does not affect the authentication state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AttemptedEvent.timestamp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AttemptedEvent.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -149,7 +149,7 @@ such as a fingerprint, a password or a security key.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Enrollment.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Enrollment.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#EnrollmentId'>EnrollmentId</a></code>
@@ -179,7 +179,7 @@ authentication state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NegativeEvent.timestamp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NegativeEvent.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -204,7 +204,7 @@ authentication state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PositiveEvent.timestamp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PositiveEvent.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -223,7 +223,7 @@ authentication state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StorageUnlockMechanism_Authenticate_Response.attempt">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StorageUnlockMechanism_Authenticate_Response.attempt">
             <td><code>attempt</code></td>
             <td>
                 <code><a class='link' href='#AttemptedEvent'>AttemptedEvent</a></code>
@@ -241,7 +241,7 @@ authentication state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StorageUnlockMechanism_Enroll_Response.enrollment_data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StorageUnlockMechanism_Enroll_Response.enrollment_data">
             <td><code>enrollment_data</code></td>
             <td>
                 <code><a class='link' href='#EnrollmentData'>EnrollmentData</a></code>
@@ -344,7 +344,8 @@ failure. Retry, after a delay, is recommended.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StorageUnlockMechanism_Authenticate_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StorageUnlockMechanism_Authenticate_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StorageUnlockMechanism_Authenticate_Response'>StorageUnlockMechanism_Authenticate_Response</a></code>
@@ -352,6 +353,7 @@ failure. Retry, after a delay, is recommended.</p>
             <td>
 </td>
         </tr><tr id="StorageUnlockMechanism_Authenticate_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -366,7 +368,8 @@ failure. Retry, after a delay, is recommended.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StorageUnlockMechanism_Enroll_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StorageUnlockMechanism_Enroll_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StorageUnlockMechanism_Enroll_Response'>StorageUnlockMechanism_Enroll_Response</a></code>
@@ -374,6 +377,7 @@ failure. Retry, after a delay, is recommended.</p>
             <td>
 </td>
         </tr><tr id="StorageUnlockMechanism_Enroll_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

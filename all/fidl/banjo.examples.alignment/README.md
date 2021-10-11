@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="packing_0.i16_0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="packing_0.i16_0">
             <td><code>i16_0</code></td>
             <td>
                 <code>int16</code>
@@ -51,7 +51,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="packing_1.i16_0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="packing_1.i16_0">
             <td><code>i16_0</code></td>
             <td>
                 <code>int16</code>
@@ -93,7 +93,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="packing_2.i16_0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="packing_2.i16_0">
             <td><code>i16_0</code></td>
             <td>
                 <code>int16</code>
@@ -135,7 +135,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="packing_3.i32_0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="packing_3.i32_0">
             <td><code>i32_0</code></td>
             <td>
                 <code>int32</code>

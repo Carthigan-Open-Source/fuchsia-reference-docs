@@ -181,7 +181,7 @@ present.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrokerRequestData.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrokerRequestData.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;?</code>
@@ -247,7 +247,7 @@ present.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrokerRequestDataBytes.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrokerRequestDataBytes.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>

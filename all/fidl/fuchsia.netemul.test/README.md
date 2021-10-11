@@ -151,7 +151,8 @@ namespace.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Counter_TryOpenDirectory_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Counter_TryOpenDirectory_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Counter_TryOpenDirectory_Response'>Counter_TryOpenDirectory_Response</a></code>
@@ -159,6 +160,7 @@ namespace.</li>
             <td>
 </td>
         </tr><tr id="Counter_TryOpenDirectory_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

@@ -595,7 +595,7 @@ Safe to call if the ethermac is already stopped.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthDevMetadata.vid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthDevMetadata.vid">
             <td><code>vid</code></td>
             <td>
                 <code>uint32</code>
@@ -629,7 +629,7 @@ Safe to call if the ethermac is already stopped.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthernetInfo.features">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthernetInfo.features">
             <td><code>features</code></td>
             <td>
                 <code>uint32</code>
@@ -689,7 +689,7 @@ device's |Query| to get the correct size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthernetNetbuf.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthernetNetbuf.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -733,7 +733,7 @@ device's |Query| to get the correct size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fifos.rx">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fifos.rx">
             <td><code>rx</code></td>
             <td>
                 <code>handle&lt;fifo&gt;</code>
@@ -775,7 +775,7 @@ device's |Query| to get the correct size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.features">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.features">
             <td><code>features</code></td>
             <td>
                 <code><a class='link' href='#Features'>Features</a></code>
@@ -809,7 +809,7 @@ device's |Query| to get the correct size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MacAddress.octets">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MacAddress.octets">
             <td><code>octets</code></td>
             <td>
                 <code>uint8[6]</code>

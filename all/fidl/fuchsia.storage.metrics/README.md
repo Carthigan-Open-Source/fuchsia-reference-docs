@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CallStat.success">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CallStat.success">
             <td><code>success</code></td>
             <td>
                 <code><a class='link' href='#CallStatRaw'>CallStatRaw</a></code>
@@ -51,7 +51,7 @@ data transferred is in bytes</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CallStatRaw.minimum_latency">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CallStatRaw.minimum_latency">
             <td><code>minimum_latency</code></td>
             <td>
                 <code>uint64</code>
@@ -119,7 +119,7 @@ caller.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FsMetrics.create">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FsMetrics.create">
             <td><code>create</code></td>
             <td>
                 <code><a class='link' href='#CallStat'>CallStat</a></code>

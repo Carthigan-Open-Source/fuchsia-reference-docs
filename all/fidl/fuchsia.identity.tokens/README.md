@@ -473,7 +473,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_AddAccount_Response.account_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_AddAccount_Response.account_id">
             <td><code>account_id</code></td>
             <td>
                 <code><a class='link' href='#AccountId'>AccountId</a></code>
@@ -499,7 +499,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOauthAccessToken_Response.access_token">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOauthAccessToken_Response.access_token">
             <td><code>access_token</code></td>
             <td>
                 <code><a class='link' href='#OauthAccessToken'>OauthAccessToken</a></code>
@@ -517,7 +517,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOpenIdToken_Response.id_token">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOpenIdToken_Response.id_token">
             <td><code>id_token</code></td>
             <td>
                 <code><a class='link' href='#OpenIdToken'>OpenIdToken</a></code>
@@ -535,7 +535,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOpenIdUserInfo_Response.user_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOpenIdUserInfo_Response.user_info">
             <td><code>user_info</code></td>
             <td>
                 <code><a class='link' href='#OpenIdUserInfo'>OpenIdUserInfo</a></code>
@@ -553,7 +553,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_ListAccounts_Response.account_ids">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_ListAccounts_Response.account_ids">
             <td><code>account_ids</code></td>
             <td>
                 <code>vector&lt;string&gt;[128]</code>
@@ -571,7 +571,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_ListServiceProviders_Response.service_providers">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_ListServiceProviders_Response.service_providers">
             <td><code>service_providers</code></td>
             <td>
                 <code>vector&lt;string&gt;[128]</code>
@@ -706,7 +706,7 @@ gather user consent before any retry of the request.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OauthAccessToken.content">
             <td>1</td>
             <td><code>content</code></td>
@@ -738,7 +738,7 @@ token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OauthRefreshToken.content">
             <td>1</td>
             <td><code>content</code></td>
@@ -770,7 +770,7 @@ specified by the authorization server.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OpenIdToken.content">
             <td>1</td>
             <td><code>content</code></td>
@@ -802,7 +802,7 @@ token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OpenIdUserInfo.subject">
             <td>1</td>
             <td><code>subject</code></td>
@@ -851,7 +851,8 @@ token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_AddAccount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_AddAccount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_AddAccount_Response'>TokenManager_AddAccount_Response</a></code>
@@ -859,6 +860,7 @@ token does not have a fixed expiry time.</p>
             <td>
 </td>
         </tr><tr id="TokenManager_AddAccount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -873,7 +875,8 @@ token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_DeleteAccount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_DeleteAccount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_DeleteAccount_Response'>TokenManager_DeleteAccount_Response</a></code>
@@ -881,6 +884,7 @@ token does not have a fixed expiry time.</p>
             <td>
 </td>
         </tr><tr id="TokenManager_DeleteAccount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -895,7 +899,8 @@ token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_GetOauthAccessToken_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_GetOauthAccessToken_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_GetOauthAccessToken_Response'>TokenManager_GetOauthAccessToken_Response</a></code>
@@ -903,6 +908,7 @@ token does not have a fixed expiry time.</p>
             <td>
 </td>
         </tr><tr id="TokenManager_GetOauthAccessToken_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -917,7 +923,8 @@ token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_GetOpenIdToken_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_GetOpenIdToken_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_GetOpenIdToken_Response'>TokenManager_GetOpenIdToken_Response</a></code>
@@ -925,6 +932,7 @@ token does not have a fixed expiry time.</p>
             <td>
 </td>
         </tr><tr id="TokenManager_GetOpenIdToken_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -939,7 +947,8 @@ token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_GetOpenIdUserInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_GetOpenIdUserInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_GetOpenIdUserInfo_Response'>TokenManager_GetOpenIdUserInfo_Response</a></code>
@@ -947,6 +956,7 @@ token does not have a fixed expiry time.</p>
             <td>
 </td>
         </tr><tr id="TokenManager_GetOpenIdUserInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -961,7 +971,8 @@ token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_ListAccounts_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_ListAccounts_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_ListAccounts_Response'>TokenManager_ListAccounts_Response</a></code>
@@ -969,6 +980,7 @@ token does not have a fixed expiry time.</p>
             <td>
 </td>
         </tr><tr id="TokenManager_ListAccounts_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -983,7 +995,8 @@ token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_ListServiceProviders_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_ListServiceProviders_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_ListServiceProviders_Response'>TokenManager_ListServiceProviders_Response</a></code>
@@ -991,6 +1004,7 @@ token does not have a fixed expiry time.</p>
             <td>
 </td>
         </tr><tr id="TokenManager_ListServiceProviders_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1005,7 +1019,8 @@ token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_ReauthorizeAccount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_ReauthorizeAccount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_ReauthorizeAccount_Response'>TokenManager_ReauthorizeAccount_Response</a></code>
@@ -1013,6 +1028,7 @@ token does not have a fixed expiry time.</p>
             <td>
 </td>
         </tr><tr id="TokenManager_ReauthorizeAccount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

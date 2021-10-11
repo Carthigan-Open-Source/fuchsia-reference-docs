@@ -2255,7 +2255,7 @@ the beginning of the file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AdvisoryLockRange.origin">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AdvisoryLockRange.origin">
             <td><code>origin</code></td>
             <td>
                 <code><a class='link' href='#SeekOrigin'>SeekOrigin</a></code>
@@ -2306,7 +2306,7 @@ not extend beyond the beginning of the file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DirectoryIterator_GetNext_Response.entries">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DirectoryIterator_GetNext_Response.entries">
             <td><code>entries</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DirectoryEntry'>DirectoryEntry</a>&gt;[8192]</code>
@@ -2348,7 +2348,7 @@ not extend beyond the beginning of the file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_GetMemRange_Response.buffer">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_GetMemRange_Response.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
@@ -2366,7 +2366,7 @@ not extend beyond the beginning of the file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_ReadAt_Response.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_ReadAt_Response.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Transfer'>Transfer</a></code>
@@ -2384,7 +2384,7 @@ not extend beyond the beginning of the file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Read_Response.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Read_Response.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Transfer'>Transfer</a></code>
@@ -2410,7 +2410,7 @@ not extend beyond the beginning of the file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Seek_Response.offset_from_start">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Seek_Response.offset_from_start">
             <td><code>offset_from_start</code></td>
             <td>
                 <code>uint64</code>
@@ -2428,7 +2428,7 @@ not extend beyond the beginning of the file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_WriteAt_Response.actual_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_WriteAt_Response.actual_count">
             <td><code>actual_count</code></td>
             <td>
                 <code>uint64</code>
@@ -2446,7 +2446,7 @@ not extend beyond the beginning of the file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Write_Response.actual_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Write_Response.actual_count">
             <td><code>actual_count</code></td>
             <td>
                 <code>uint64</code>
@@ -2472,7 +2472,7 @@ not extend beyond the beginning of the file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InotifyEvent.watch_descriptor">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InotifyEvent.watch_descriptor">
             <td><code>watch_descriptor</code></td>
             <td>
                 <code>uint32</code>
@@ -2522,7 +2522,7 @@ not extend beyond the beginning of the file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Node_GetAttributes_Response.attributes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Node_GetAttributes_Response.attributes">
             <td><code>attributes</code></td>
             <td>
                 <code><a class='link' href='#NodeAttributes'>NodeAttributes</a></code>
@@ -2540,7 +2540,7 @@ not extend beyond the beginning of the file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Node_GetToken_Response.token">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Node_GetToken_Response.token">
             <td><code>token</code></td>
             <td>
                 <code><a class='link' href='#Token'>Token</a></code>
@@ -2592,7 +2592,7 @@ We recommend client libraries to define a helper function like follows:</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RightsRequest.at_most">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RightsRequest.at_most">
             <td><code>at_most</code></td>
             <td>
                 <code><a class='link' href='#Rights'>Rights</a></code>
@@ -2818,7 +2818,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AdvisoryLockRequest.type">
             <td>1</td>
             <td><code>type</code></td>
@@ -2865,7 +2865,7 @@ current connection.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectionInfo.representation">
             <td>1</td>
             <td><code>representation</code></td>
@@ -2916,7 +2916,7 @@ See <a class='link' href='#ConnectionOptions.rights'>ConnectionOptions.rights</a
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectionOptions.flags">
             <td>1</td>
             <td><code>flags</code></td>
@@ -3030,7 +3030,7 @@ server at a path, including ones that do not compose <a class='link' href='../fu
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### DebuglogInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DebuglogInfo data-text="DebuglogInfo"}
@@ -3045,7 +3045,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DebuglogInfo.debuglog">
             <td>1</td>
             <td><code>debuglog</code></td>
@@ -3067,7 +3067,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceInfo.event">
             <td>1</td>
             <td><code>event</code></td>
@@ -3092,7 +3092,7 @@ implementations should leave the corresponding field absent.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DirectoryEntry.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -3142,7 +3142,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### DirectoryInfo  {#DirectoryInfo data-text="DirectoryInfo"}
@@ -3157,7 +3157,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### DirectoryWatchOptions  {#DirectoryWatchOptions data-text="DirectoryWatchOptions"}
@@ -3169,7 +3169,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### FileInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileInfo data-text="FileInfo"}
@@ -3184,7 +3184,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FileInfo.observer">
             <td>1</td>
             <td><code>observer</code></td>
@@ -3243,7 +3243,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MemoryInfo.buffer">
             <td>1</td>
             <td><code>buffer</code></td>
@@ -3278,7 +3278,7 @@ filesystems should leave the corresponding field absent.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NodeAttributes.protocols">
             <td>1</td>
             <td><code>protocols</code></td>
@@ -3378,7 +3378,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PipeInfo.socket">
             <td>1</td>
             <td><code>socket</code></td>
@@ -3404,7 +3404,7 @@ connection speaks the <a class='link' href='../fuchsia.posix.socket/'>fuchsia.po
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PosixSocketInfo.socket">
             <td>1</td>
             <td><code>socket</code></td>
@@ -3428,7 +3428,7 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TtyInfo.event">
             <td>1</td>
             <td><code>event</code></td>
@@ -3451,7 +3451,7 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UnlinkOptions.flags">
             <td>1</td>
             <td><code>flags</code></td>
@@ -3472,7 +3472,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AdvisoryLocking_AdvisoryLock_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AdvisoryLocking_AdvisoryLock_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AdvisoryLocking_AdvisoryLock_Response'>AdvisoryLocking_AdvisoryLock_Response</a></code>
@@ -3480,6 +3481,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="AdvisoryLocking_AdvisoryLock_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3494,7 +3496,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DirectoryIterator_GetNext_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DirectoryIterator_GetNext_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DirectoryIterator_GetNext_Response'>DirectoryIterator_GetNext_Response</a></code>
@@ -3502,6 +3505,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="DirectoryIterator_GetNext_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3517,7 +3521,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DirectoryWatchedEvent.existing">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DirectoryWatchedEvent.existing">
+            <td>1</td>
             <td><code>existing</code></td>
             <td>
                 <code><a class='link' href='#DirectoryEntry'>DirectoryEntry</a></code>
@@ -3526,6 +3531,7 @@ node connection.</p>
 
 </td>
         </tr><tr id="DirectoryWatchedEvent.idle">
+            <td>2</td>
             <td><code>idle</code></td>
             <td>
                 <code><a class='link' href='#IdleEvent'>IdleEvent</a></code>
@@ -3534,6 +3540,7 @@ node connection.</p>
 
 </td>
         </tr><tr id="DirectoryWatchedEvent.added">
+            <td>3</td>
             <td><code>added</code></td>
             <td>
                 <code><a class='link' href='#DirectoryEntry'>DirectoryEntry</a></code>
@@ -3543,6 +3550,7 @@ directory.</p>
 
 </td>
         </tr><tr id="DirectoryWatchedEvent.removed">
+            <td>4</td>
             <td><code>removed</code></td>
             <td>
                 <code><a class='link' href='#Name'>Name</a></code>
@@ -3559,7 +3567,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Link_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Directory_Link_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Directory_Link_Response'>Directory_Link_Response</a></code>
@@ -3567,6 +3576,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="Directory_Link_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3581,7 +3591,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Rename_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Directory_Rename_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Directory_Rename_Response'>Directory_Rename_Response</a></code>
@@ -3589,6 +3600,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="Directory_Rename_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3603,7 +3615,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Unlink_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Directory_Unlink_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Directory_Unlink_Response'>Directory_Unlink_Response</a></code>
@@ -3611,6 +3624,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="Directory_Unlink_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3625,7 +3639,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_GetMemRange_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_GetMemRange_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_GetMemRange_Response'>File_GetMemRange_Response</a></code>
@@ -3633,6 +3648,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="File_GetMemRange_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3647,7 +3663,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_ReadAt_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_ReadAt_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_ReadAt_Response'>File_ReadAt_Response</a></code>
@@ -3655,6 +3672,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="File_ReadAt_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3669,7 +3687,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Read_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_Read_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Read_Response'>File_Read_Response</a></code>
@@ -3677,6 +3696,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="File_Read_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3691,7 +3711,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Resize_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_Resize_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Resize_Response'>File_Resize_Response</a></code>
@@ -3699,6 +3720,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="File_Resize_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3713,7 +3735,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Seek_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_Seek_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Seek_Response'>File_Seek_Response</a></code>
@@ -3721,6 +3744,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="File_Seek_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3735,7 +3759,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_WriteAt_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_WriteAt_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_WriteAt_Response'>File_WriteAt_Response</a></code>
@@ -3743,6 +3768,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="File_WriteAt_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3757,7 +3783,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Write_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_Write_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Write_Response'>File_Write_Response</a></code>
@@ -3765,6 +3792,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="File_Write_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3779,7 +3807,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_GetAttributes_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Node_GetAttributes_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_GetAttributes_Response'>Node_GetAttributes_Response</a></code>
@@ -3787,6 +3816,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="Node_GetAttributes_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3801,7 +3831,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_GetToken_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Node_GetToken_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_GetToken_Response'>Node_GetToken_Response</a></code>
@@ -3809,6 +3840,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="Node_GetToken_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3823,7 +3855,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_Sync_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Node_Sync_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_Sync_Response'>Node_Sync_Response</a></code>
@@ -3831,6 +3864,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="Node_Sync_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3845,7 +3879,8 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_UpdateAttributes_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Node_UpdateAttributes_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_UpdateAttributes_Response'>Node_UpdateAttributes_Response</a></code>
@@ -3853,6 +3888,7 @@ directory.</p>
             <td>
 </td>
         </tr><tr id="Node_UpdateAttributes_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3877,7 +3913,8 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Representation.connector">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Representation.connector">
+            <td>1</td>
             <td><code>connector</code></td>
             <td>
                 <code><a class='link' href='#ConnectorInfo'>ConnectorInfo</a></code>
@@ -3886,6 +3923,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.directory">
+            <td>2</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#DirectoryInfo'>DirectoryInfo</a></code>
@@ -3894,6 +3932,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.file">
+            <td>3</td>
             <td><code>file</code></td>
             <td>
                 <code><a class='link' href='#FileInfo'>FileInfo</a></code>
@@ -3902,6 +3941,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.memory">
+            <td>4</td>
             <td><code>memory</code></td>
             <td>
                 <code><a class='link' href='#MemoryInfo'>MemoryInfo</a></code>
@@ -3910,6 +3950,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.posix_socket">
+            <td>5</td>
             <td><code>posix_socket</code></td>
             <td>
                 <code><a class='link' href='#PosixSocketInfo'>PosixSocketInfo</a></code>
@@ -3918,6 +3959,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.pipe">
+            <td>6</td>
             <td><code>pipe</code></td>
             <td>
                 <code><a class='link' href='#PipeInfo'>PipeInfo</a></code>
@@ -3926,6 +3968,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.debuglog">
+            <td>7</td>
             <td><code>debuglog</code></td>
             <td>
                 <code><a class='link' href='#DebuglogInfo'>DebuglogInfo</a></code>
@@ -3934,6 +3977,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.device">
+            <td>8</td>
             <td><code>device</code></td>
             <td>
                 <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
@@ -3941,6 +3985,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
             <td><p><b>DEPRECATED </b>- devices will be services in the future</p>
 </td>
         </tr><tr id="Representation.tty">
+            <td>9</td>
             <td><code>tty</code></td>
             <td>
                 <code><a class='link' href='#TtyInfo'>TtyInfo</a></code>

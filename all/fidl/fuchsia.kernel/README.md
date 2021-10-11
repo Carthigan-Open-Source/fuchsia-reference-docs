@@ -506,7 +506,7 @@ executable.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuStats.actual_num_cpus">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuStats.actual_num_cpus">
             <td><code>actual_num_cpus</code></td>
             <td>
                 <code>uint64</code>
@@ -543,7 +543,7 @@ for all CPUs.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MemoryStats.total_bytes">
             <td>1</td>
             <td><code>total_bytes</code></td>
@@ -627,7 +627,7 @@ for all CPUs.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MemoryStatsExtended.total_bytes">
             <td>1</td>
             <td><code>total_bytes</code></td>
@@ -751,7 +751,7 @@ for all CPUs.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PerCpuStats.cpu_number">
             <td>1</td>
             <td><code>cpu_number</code></td>

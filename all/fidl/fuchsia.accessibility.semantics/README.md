@@ -600,7 +600,7 @@ sparingly.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AnnounceEvent.message">
             <td>1</td>
             <td><code>message</code></td>
@@ -625,7 +625,7 @@ the same element.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Attributes.label">
             <td>1</td>
             <td><code>label</code></td>
@@ -763,7 +763,7 @@ Runtimes(like Flutter/Chrome) and sent to Accessibility.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Hit.node_id">
             <td>1</td>
             <td><code>node_id</code></td>
@@ -798,7 +798,7 @@ semantic meaning so that assistive technology can understand the current UI.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Node.node_id">
             <td>1</td>
             <td><code>node_id</code></td>
@@ -904,7 +904,7 @@ If not present, this is interpreted as this node's parent.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RangeAttributes.min_value">
             <td>1</td>
             <td><code>min_value</code></td>
@@ -947,7 +947,7 @@ name attribute are part of the same set.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SetAttributes.size">
             <td>1</td>
             <td><code>size</code></td>
@@ -989,7 +989,7 @@ in an important point, which is frequency of change.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="States.checked">
             <td>1</td>
             <td><code>checked</code></td>
@@ -1100,7 +1100,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableAttributes.column_span">
             <td>1</td>
             <td><code>column_span</code></td>
@@ -1149,7 +1149,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableCellAttributes.row_index">
             <td>1</td>
             <td><code>row_index</code></td>
@@ -1198,7 +1198,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableRowAttributes.row_index">
             <td>1</td>
             <td><code>row_index</code></td>
@@ -1221,7 +1221,8 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SemanticEvent.announce">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SemanticEvent.announce">
+            <td>1</td>
             <td><code>announce</code></td>
             <td>
                 <code><a class='link' href='#AnnounceEvent'>AnnounceEvent</a></code>

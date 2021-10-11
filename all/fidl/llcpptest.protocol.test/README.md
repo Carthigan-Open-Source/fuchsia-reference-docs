@@ -250,7 +250,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorMethods_ManyArgsCustomError_Response.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorMethods_ManyArgsCustomError_Response.a">
             <td><code>a</code></td>
             <td>
                 <code>int32</code>
@@ -292,7 +292,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStruct.h">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStruct.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -310,7 +310,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleUnionStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#HandleUnion'>HandleUnion</a></code>
@@ -328,7 +328,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HandleStruct'>HandleStruct</a>&gt;</code>
@@ -376,7 +376,8 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ErrorMethods_ManyArgsCustomError_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ErrorMethods_ManyArgsCustomError_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ErrorMethods_ManyArgsCustomError_Response'>ErrorMethods_ManyArgsCustomError_Response</a></code>
@@ -384,6 +385,7 @@ Type: <code>int32</code>
             <td>
 </td>
         </tr><tr id="ErrorMethods_ManyArgsCustomError_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#MyError'>MyError</a></code>
@@ -398,7 +400,8 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ErrorMethods_NoArgsPrimitiveError_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ErrorMethods_NoArgsPrimitiveError_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ErrorMethods_NoArgsPrimitiveError_Response'>ErrorMethods_NoArgsPrimitiveError_Response</a></code>
@@ -406,6 +409,7 @@ Type: <code>int32</code>
             <td>
 </td>
         </tr><tr id="ErrorMethods_NoArgsPrimitiveError_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>int32</code>
@@ -420,7 +424,8 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HandleUnion.h">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="HandleUnion.h">
+            <td>1</td>
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>

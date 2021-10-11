@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciBar.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PciBar.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -67,7 +67,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PcieDeviceInfo.vendor_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PcieDeviceInfo.vendor_id">
             <td><code>vendor_id</code></td>
             <td>
                 <code>uint16</code>

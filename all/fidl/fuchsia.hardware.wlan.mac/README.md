@@ -553,7 +553,7 @@ the completion state of the transmission itself.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanBcnConfig.tmpl">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanBcnConfig.tmpl">
             <td><code>tmpl</code></td>
             <td>
                 <code><a class='link' href='#WlanTxPacket'>WlanTxPacket</a></code>
@@ -594,7 +594,7 @@ which is the tag ID.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanHwScanConfig.scan_type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanHwScanConfig.scan_type">
             <td><code>scan_type</code></td>
             <td>
                 <code><a class='link' href='#WlanHwScanType'>WlanHwScanType</a></code>
@@ -639,7 +639,7 @@ which is the tag ID.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanHwScanResult.code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanHwScanResult.code">
             <td><code>code</code></td>
             <td>
                 <code><a class='link' href='#WlanHwScan'>WlanHwScan</a></code>
@@ -657,7 +657,7 @@ which is the tag ID.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanKeyConfig.bssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanKeyConfig.bssid">
             <td><code>bssid</code></td>
             <td>
                 <code>uint8</code>
@@ -758,7 +758,7 @@ In all other cases the RSC will be 0.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanRxInfo.rx_flags">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanRxInfo.rx_flags">
             <td><code>rx_flags</code></td>
             <td>
                 <code>uint32</code>
@@ -843,7 +843,7 @@ on the PHY format and channel width.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxInfo.tx_flags">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxInfo.tx_flags">
             <td><code>tx_flags</code></td>
             <td>
                 <code>uint32</code>
@@ -908,7 +908,7 @@ channel width.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxPacket.packet_head">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxPacket.packet_head">
             <td><code>packet_head</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#EthernetNetbuf'>EthernetNetbuf</a></code>
@@ -957,7 +957,7 @@ the offset.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatus.tx_status_entry">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatus.tx_status_entry">
             <td><code>tx_status_entry</code></td>
             <td>
                 <code>[8]</code>
@@ -995,7 +995,7 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatusEntry.tx_vector_idx">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatusEntry.tx_vector_idx">
             <td><code>tx_vector_idx</code></td>
             <td>
                 <code>uint16</code>
@@ -1023,7 +1023,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (usually &lt;
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanmacInfo.sta_addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanmacInfo.sta_addr">
             <td><code>sta_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>

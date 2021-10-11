@@ -58,7 +58,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestInspect_ModifyInspect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TestInspect_ModifyInspect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestInspect_ModifyInspect_Response'>TestInspect_ModifyInspect_Response</a></code>
@@ -66,6 +67,7 @@
             <td>
 </td>
         </tr><tr id="TestInspect_ModifyInspect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

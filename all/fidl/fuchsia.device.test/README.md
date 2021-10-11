@@ -172,7 +172,7 @@ the socket set by SetOutputSocket().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestReport.test_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestReport.test_count">
             <td><code>test_count</code></td>
             <td>
                 <code>uint32</code>

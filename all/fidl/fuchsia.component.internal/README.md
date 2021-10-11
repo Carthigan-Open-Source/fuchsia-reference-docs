@@ -166,7 +166,7 @@ manager's namespace, and made available to the root realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### AllowlistedEvent  {#AllowlistedEvent data-text="AllowlistedEvent"}
@@ -178,7 +178,7 @@ manager's namespace, and made available to the root realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### AllowlistedProtocol  {#AllowlistedProtocol data-text="AllowlistedProtocol"}
@@ -190,7 +190,7 @@ manager's namespace, and made available to the root realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### AllowlistedResolver  {#AllowlistedResolver data-text="AllowlistedResolver"}
@@ -202,7 +202,7 @@ manager's namespace, and made available to the root realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### AllowlistedRunner  {#AllowlistedRunner data-text="AllowlistedRunner"}
@@ -214,7 +214,7 @@ manager's namespace, and made available to the root realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### AllowlistedService  {#AllowlistedService data-text="AllowlistedService"}
@@ -226,7 +226,7 @@ manager's namespace, and made available to the root realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### AllowlistedStorage  {#AllowlistedStorage data-text="AllowlistedStorage"}
@@ -238,7 +238,7 @@ manager's namespace, and made available to the root realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### AppmgrMoniker  {#AppmgrMoniker data-text="AppmgrMoniker"}
@@ -250,7 +250,7 @@ manager's namespace, and made available to the root realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AppmgrMoniker.url">
             <td>1</td>
             <td><code>url</code></td>
@@ -297,7 +297,7 @@ allowlists.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityAllowlistEntry.source_moniker">
             <td>1</td>
             <td><code>source_moniker</code></td>
@@ -359,7 +359,7 @@ that are allowed to use this specific capability.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityPolicyAllowlists.allowlist">
             <td>1</td>
             <td><code>allowlist</code></td>
@@ -380,7 +380,7 @@ that are allowed to use this specific capability.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ChildPolicyAllowlists.reboot_on_terminate">
             <td>1</td>
             <td><code>reboot_on_terminate</code></td>
@@ -403,7 +403,7 @@ that are allowed to use this specific capability.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentIdIndex.appmgr_restrict_isolated_persistent_storage">
             <td>1</td>
             <td><code>appmgr_restrict_isolated_persistent_storage</code></td>
@@ -437,7 +437,7 @@ and is ignored by component_manager.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Config.debug">
             <td>1</td>
             <td><code>debug</code></td>
@@ -630,7 +630,7 @@ allowlists.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DebugRegistrationAllowlistEntry.source_moniker">
             <td>1</td>
             <td><code>source_moniker</code></td>
@@ -691,7 +691,7 @@ this capability in its environment's debug sction.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DebugRegistrationPolicyAllowlists.allowlist">
             <td>1</td>
             <td><code>allowlist</code></td>
@@ -711,7 +711,7 @@ this capability in its environment's debug sction.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InstanceIdEntry.instance_id">
             <td>1</td>
             <td><code>instance_id</code></td>
@@ -755,7 +755,7 @@ appmgr ignores thie field; it is only consumed by component manager.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="JobPolicyAllowlists.ambient_mark_vmo_exec">
             <td>1</td>
             <td><code>ambient_mark_vmo_exec</code></td>
@@ -805,7 +805,7 @@ their manifest's program object and must be using the ELF runner.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SecurityPolicy.job_policy">
             <td>1</td>
             <td><code>job_policy</code></td>
@@ -855,7 +855,8 @@ their manifest's program object and must be using the ELF runner.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AllowlistedCapability.directory">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AllowlistedCapability.directory">
+            <td>1</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#AllowlistedDirectory'>AllowlistedDirectory</a></code>
@@ -863,6 +864,7 @@ their manifest's program object and must be using the ELF runner.</p>
             <td>
 </td>
         </tr><tr id="AllowlistedCapability.event">
+            <td>2</td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#AllowlistedEvent'>AllowlistedEvent</a></code>
@@ -870,6 +872,7 @@ their manifest's program object and must be using the ELF runner.</p>
             <td>
 </td>
         </tr><tr id="AllowlistedCapability.protocol">
+            <td>3</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#AllowlistedProtocol'>AllowlistedProtocol</a></code>
@@ -877,6 +880,7 @@ their manifest's program object and must be using the ELF runner.</p>
             <td>
 </td>
         </tr><tr id="AllowlistedCapability.service">
+            <td>4</td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#AllowlistedService'>AllowlistedService</a></code>
@@ -884,6 +888,7 @@ their manifest's program object and must be using the ELF runner.</p>
             <td>
 </td>
         </tr><tr id="AllowlistedCapability.storage">
+            <td>5</td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#AllowlistedStorage'>AllowlistedStorage</a></code>
@@ -891,6 +896,7 @@ their manifest's program object and must be using the ELF runner.</p>
             <td>
 </td>
         </tr><tr id="AllowlistedCapability.runner">
+            <td>6</td>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#AllowlistedRunner'>AllowlistedRunner</a></code>
@@ -898,6 +904,7 @@ their manifest's program object and must be using the ELF runner.</p>
             <td>
 </td>
         </tr><tr id="AllowlistedCapability.resolver">
+            <td>7</td>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#AllowlistedResolver'>AllowlistedResolver</a></code>
@@ -913,7 +920,8 @@ their manifest's program object and must be using the ELF runner.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AllowlistedDebugRegistration.protocol">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AllowlistedDebugRegistration.protocol">
+            <td>1</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#AllowlistedProtocol'>AllowlistedProtocol</a></code>

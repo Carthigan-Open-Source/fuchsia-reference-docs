@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExampleHandleStruct.channel">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExampleHandleStruct.channel">
             <td><code>channel</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExampleStruct.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExampleStruct.s">
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -95,7 +95,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExampleTable.s">
             <td>1</td>
             <td><code>s</code></td>
@@ -124,7 +124,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExampleFlexibleUnion.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ExampleFlexibleUnion.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -139,7 +140,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExampleStrictUnion.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ExampleStrictUnion.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code>string</code>

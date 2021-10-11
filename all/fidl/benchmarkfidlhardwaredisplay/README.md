@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OnVsyncEvent.display_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OnVsyncEvent.display_id">
             <td><code>display_id</code></td>
             <td>
                 <code>uint64</code>

@@ -65,7 +65,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Uint32Union.v">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Uint32Union.v">
+            <td>1</td>
             <td><code>v</code></td>
             <td>
                 <code>uint32</code>

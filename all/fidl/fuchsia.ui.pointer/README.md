@@ -185,7 +185,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MouseEventStreamInfo.device_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MouseEventStreamInfo.device_id">
             <td><code>device_id</code></td>
             <td>
                 <code>uint32</code>
@@ -215,7 +215,7 @@ in a coordinate system.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rectangle.min">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rectangle.min">
             <td><code>min</code></td>
             <td>
                 <code><a class='link' href='#Point2'>Point2</a></code>
@@ -267,7 +267,7 @@ well as an open interaction.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchInteractionId.device_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchInteractionId.device_id">
             <td><code>device_id</code></td>
             <td>
                 <code>uint32</code>
@@ -310,7 +310,7 @@ from server to client.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchInteractionResult.interaction">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchInteractionResult.interaction">
             <td><code>interaction</code></td>
             <td>
                 <code><a class='link' href='#TouchInteractionId'>TouchInteractionId</a></code>
@@ -347,7 +347,7 @@ correct use of asynchronously received parameters.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewParameters.view">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewParameters.view">
             <td><code>view</code></td>
             <td>
                 <code><a class='link' href='#Rectangle'>Rectangle</a></code>
@@ -605,7 +605,7 @@ priority over lower-priority &quot;yes&quot; claims.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseDeviceInfo.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -656,7 +656,7 @@ sent from server to client.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseEvent.timestamp">
             <td>1</td>
             <td><code>timestamp</code></td>
@@ -743,7 +743,7 @@ component boundaries or abstraction layers.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MousePointerSample.device_id">
             <td>1</td>
             <td><code>device_id</code></td>
@@ -803,7 +803,7 @@ Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchDeviceInfo.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -829,7 +829,7 @@ sent from server to client.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchEvent.timestamp">
             <td>1</td>
             <td><code>timestamp</code></td>
@@ -915,7 +915,7 @@ All fields are required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchPointerSample.interaction">
             <td>1</td>
             <td><code>interaction</code></td>
@@ -957,7 +957,7 @@ the server expects an empty |TouchResponse| table.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchResponse.response_type">
             <td>1</td>
             <td><code>response_type</code></td>

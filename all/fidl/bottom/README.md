@@ -42,7 +42,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.a">
             <td><code>a</code></td>
             <td>
                 <code>int32</code>
@@ -60,7 +60,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.a">
             <td><code>a</code></td>
             <td>
                 <code>int32</code>
@@ -78,7 +78,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.a">
             <td><code>a</code></td>
             <td>
                 <code>int32</code>

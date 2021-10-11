@@ -777,7 +777,7 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferOffset.buffer_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferOffset.buffer_id">
             <td><code>buffer_id</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -811,7 +811,7 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CommandBuffer2.batch_buffer_resource_index">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CommandBuffer2.batch_buffer_resource_index">
             <td><code>batch_buffer_resource_index</code></td>
             <td>
                 <code>uint32</code>
@@ -848,7 +848,7 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_Query2_Response.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_Query2_Response.result">
             <td><code>result</code></td>
             <td>
                 <code>uint64</code>
@@ -866,7 +866,7 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_QueryReturnsBuffer_Response.buffer">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_QueryReturnsBuffer_Response.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -884,7 +884,7 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Resource.buffer">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Resource.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -1076,7 +1076,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="IcdInfo.component_url">
             <td>1</td>
             <td><code>component_url</code></td>
@@ -1107,7 +1107,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Query2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_Query2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Query2_Response'>Device_Query2_Response</a></code>
@@ -1115,6 +1116,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_Query2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
@@ -1129,7 +1131,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_QueryReturnsBuffer_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_QueryReturnsBuffer_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_QueryReturnsBuffer_Response'>Device_QueryReturnsBuffer_Response</a></code>
@@ -1137,6 +1140,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_QueryReturnsBuffer_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>

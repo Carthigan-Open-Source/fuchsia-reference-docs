@@ -59,7 +59,7 @@ this value was part of previous [Spec] and identifies the part of
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ButtonValue.label">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ButtonValue.label">
             <td><code>label</code></td>
             <td>
                 <code>string[64]</code>
@@ -86,7 +86,7 @@ this value was part of previous [Spec] and identifies the part of
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GraphValue.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GraphValue.value">
             <td><code>value</code></td>
             <td>
                 <code>float32</code>
@@ -121,7 +121,7 @@ this value was part of previous [Spec] and identifies the part of
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GridValue.columns">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GridValue.columns">
             <td><code>columns</code></td>
             <td>
                 <code>uint8</code>
@@ -148,7 +148,7 @@ this value was part of previous [Spec] and identifies the part of
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IconValue.code_point">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IconValue.code_point">
             <td><code>code_point</code></td>
             <td>
                 <code>int32</code>
@@ -183,7 +183,7 @@ this value was part of previous [Spec] and identifies the part of
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputValue.text">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputValue.text">
             <td><code>text</code></td>
             <td>
                 <code>string[1024]</code>
@@ -218,7 +218,7 @@ this value was part of previous [Spec] and identifies the part of
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListValue.multiselect">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListValue.multiselect">
             <td><code>multiselect</code></td>
             <td>
                 <code>bool</code>
@@ -261,7 +261,7 @@ this value was part of previous [Spec] and identifies the part of
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NumberValue.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NumberValue.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
@@ -288,7 +288,7 @@ this value was part of previous [Spec] and identifies the part of
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProgressValue.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProgressValue.value">
             <td><code>value</code></td>
             <td>
                 <code>float32</code>
@@ -315,7 +315,7 @@ this value was part of previous [Spec] and identifies the part of
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TextValue.text">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TextValue.text">
             <td><code>text</code></td>
             <td>
                 <code>string[64]</code>
@@ -393,7 +393,7 @@ consider the associated list item as selected.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Group.title">
             <td>1</td>
             <td><code>title</code></td>
@@ -430,7 +430,7 @@ consider the associated list item as selected.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Spec.title">
             <td>1</td>
             <td><code>title</code></td>
@@ -460,7 +460,8 @@ consider the associated list item as selected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Number.int_value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Number.int_value">
+            <td>1</td>
             <td><code>int_value</code></td>
             <td>
                 <code>int64</code>
@@ -468,6 +469,7 @@ consider the associated list item as selected.</p>
             <td>
 </td>
         </tr><tr id="Number.uint_value">
+            <td>2</td>
             <td><code>uint_value</code></td>
             <td>
                 <code>uint64</code>
@@ -475,6 +477,7 @@ consider the associated list item as selected.</p>
             <td>
 </td>
         </tr><tr id="Number.double_value">
+            <td>3</td>
             <td><code>double_value</code></td>
             <td>
                 <code>float64</code>
@@ -490,7 +493,8 @@ consider the associated list item as selected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.number">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.number">
+            <td>1</td>
             <td><code>number</code></td>
             <td>
                 <code><a class='link' href='#NumberValue'>NumberValue</a></code>
@@ -498,6 +502,7 @@ consider the associated list item as selected.</p>
             <td>
 </td>
         </tr><tr id="Value.text">
+            <td>2</td>
             <td><code>text</code></td>
             <td>
                 <code><a class='link' href='#TextValue'>TextValue</a></code>
@@ -505,6 +510,7 @@ consider the associated list item as selected.</p>
             <td>
 </td>
         </tr><tr id="Value.progress">
+            <td>3</td>
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#ProgressValue'>ProgressValue</a></code>
@@ -512,6 +518,7 @@ consider the associated list item as selected.</p>
             <td>
 </td>
         </tr><tr id="Value.button">
+            <td>4</td>
             <td><code>button</code></td>
             <td>
                 <code><a class='link' href='#ButtonValue'>ButtonValue</a></code>
@@ -519,6 +526,7 @@ consider the associated list item as selected.</p>
             <td>
 </td>
         </tr><tr id="Value.input">
+            <td>5</td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='#InputValue'>InputValue</a></code>
@@ -526,6 +534,7 @@ consider the associated list item as selected.</p>
             <td>
 </td>
         </tr><tr id="Value.icon">
+            <td>6</td>
             <td><code>icon</code></td>
             <td>
                 <code><a class='link' href='#IconValue'>IconValue</a></code>
@@ -533,6 +542,7 @@ consider the associated list item as selected.</p>
             <td>
 </td>
         </tr><tr id="Value.grid">
+            <td>7</td>
             <td><code>grid</code></td>
             <td>
                 <code><a class='link' href='#GridValue'>GridValue</a></code>
@@ -540,6 +550,7 @@ consider the associated list item as selected.</p>
             <td>
 </td>
         </tr><tr id="Value.graph">
+            <td>8</td>
             <td><code>graph</code></td>
             <td>
                 <code><a class='link' href='#GraphValue'>GraphValue</a></code>
@@ -547,6 +558,7 @@ consider the associated list item as selected.</p>
             <td>
 </td>
         </tr><tr id="Value.list">
+            <td>9</td>
             <td><code>list</code></td>
             <td>
                 <code><a class='link' href='#ListValue'>ListValue</a></code>

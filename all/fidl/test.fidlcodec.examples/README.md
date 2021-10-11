@@ -1232,7 +1232,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BoolStructType.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BoolStructType.b">
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -1250,7 +1250,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStruct.h1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStruct.h1">
             <td><code>h1</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
@@ -1284,7 +1284,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptHandleStruct.sh1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptHandleStruct.sh1">
             <td><code>sh1</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
@@ -1310,7 +1310,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PrimitiveTypes.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PrimitiveTypes.s">
             <td><code>s</code></td>
             <td>
                 <code>string[100]</code>
@@ -1416,7 +1416,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SmallStruct.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SmallStruct.a">
             <td><code>a</code></td>
             <td>
                 <code>uint8</code>
@@ -1450,7 +1450,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SmallUnevenStruct.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SmallUnevenStruct.a">
             <td><code>a</code></td>
             <td>
                 <code>uint32</code>
@@ -1476,7 +1476,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TraversalMain.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TraversalMain.x">
             <td><code>x</code></td>
             <td>
                 <code>uint32</code>
@@ -1502,7 +1502,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TraversalOrder.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TraversalOrder.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#OptHandleStruct'>OptHandleStruct</a>?</code>
@@ -1536,7 +1536,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TraversalStruct.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TraversalStruct.a">
             <td><code>a</code></td>
             <td>
                 <code>uint32</code>
@@ -1562,7 +1562,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TwoStringStruct.value1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TwoStringStruct.value1">
             <td><code>value1</code></td>
             <td>
                 <code>string[100]</code>
@@ -1588,7 +1588,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="U8U16UnionStructType.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="U8U16UnionStructType.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#U8U16Union'>U8U16Union</a></code>
@@ -1696,7 +1696,7 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="HandleTable.h1">
             <td>1</td>
             <td><code>h1</code></td>
@@ -1724,7 +1724,7 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReservedExample.first_int16">
             <td>1</td>
             <td><code>first_int16</code></td>
@@ -1752,7 +1752,7 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ValueTable.first_int16">
             <td>1</td>
             <td><code>first_int16</code></td>
@@ -1797,7 +1797,8 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DataElement.int8">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DataElement.int8">
+            <td>1</td>
             <td><code>int8</code></td>
             <td>
                 <code>int8</code>
@@ -1805,6 +1806,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="DataElement.int16">
+            <td>2</td>
             <td><code>int16</code></td>
             <td>
                 <code>int16</code>
@@ -1812,6 +1814,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="DataElement.int32">
+            <td>3</td>
             <td><code>int32</code></td>
             <td>
                 <code>int32</code>
@@ -1819,6 +1822,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="DataElement.int64">
+            <td>4</td>
             <td><code>int64</code></td>
             <td>
                 <code>int64</code>
@@ -1826,6 +1830,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="DataElement.uint8">
+            <td>5</td>
             <td><code>uint8</code></td>
             <td>
                 <code>uint8</code>
@@ -1833,6 +1838,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="DataElement.uint16">
+            <td>6</td>
             <td><code>uint16</code></td>
             <td>
                 <code>uint16</code>
@@ -1840,6 +1846,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="DataElement.uint32">
+            <td>7</td>
             <td><code>uint32</code></td>
             <td>
                 <code>uint32</code>
@@ -1847,6 +1854,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="DataElement.uint64">
+            <td>8</td>
             <td><code>uint64</code></td>
             <td>
                 <code>uint64</code>
@@ -1854,6 +1862,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="DataElement.str">
+            <td>9</td>
             <td><code>str</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1861,6 +1870,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="DataElement.b">
+            <td>10</td>
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -1868,6 +1878,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="DataElement.sequence">
+            <td>11</td>
             <td><code>sequence</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>&gt;[255]</code>
@@ -1875,6 +1886,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="DataElement.alternatives">
+            <td>12</td>
             <td><code>alternatives</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>&gt;[255]</code>
@@ -1889,7 +1901,8 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="IntStructUnion.variant_i">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="IntStructUnion.variant_i">
+            <td>1</td>
             <td><code>variant_i</code></td>
             <td>
                 <code>int32</code>
@@ -1897,6 +1910,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="IntStructUnion.variant_tss">
+            <td>2</td>
             <td><code>variant_tss</code></td>
             <td>
                 <code><a class='link' href='#TwoStringStruct'>TwoStringStruct</a></code>
@@ -1911,7 +1925,8 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="IntStructXunion.variant_i">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="IntStructXunion.variant_i">
+            <td>1</td>
             <td><code>variant_i</code></td>
             <td>
                 <code>int32</code>
@@ -1919,6 +1934,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="IntStructXunion.variant_tss">
+            <td>2</td>
             <td><code>variant_tss</code></td>
             <td>
                 <code><a class='link' href='#TwoStringStruct'>TwoStringStruct</a></code>
@@ -1933,7 +1949,8 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NowAsXUnion.variant_u8">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NowAsXUnion.variant_u8">
+            <td>1</td>
             <td><code>variant_u8</code></td>
             <td>
                 <code>uint8</code>
@@ -1941,6 +1958,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="NowAsXUnion.variant_u16">
+            <td>2</td>
             <td><code>variant_u16</code></td>
             <td>
                 <code>uint16</code>
@@ -1955,7 +1973,8 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OriginalUnion.variant_u8">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OriginalUnion.variant_u8">
+            <td>1</td>
             <td><code>variant_u8</code></td>
             <td>
                 <code>uint8</code>
@@ -1963,6 +1982,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="OriginalUnion.variant_u16">
+            <td>2</td>
             <td><code>variant_u16</code></td>
             <td>
                 <code>uint16</code>
@@ -1977,7 +1997,8 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="U8U16Union.variant_u8">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="U8U16Union.variant_u8">
+            <td>1</td>
             <td><code>variant_u8</code></td>
             <td>
                 <code>uint8</code>
@@ -1985,6 +2006,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="U8U16Union.variant_u16">
+            <td>2</td>
             <td><code>variant_u16</code></td>
             <td>
                 <code>uint16</code>
@@ -1999,7 +2021,8 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="U8U16UnionReserved.variant_u8">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="U8U16UnionReserved.variant_u8">
+            <td>1</td>
             <td><code>variant_u8</code></td>
             <td>
                 <code>uint8</code>
@@ -2007,6 +2030,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="U8U16UnionReserved.">
+            <td>2</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -2014,6 +2038,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="U8U16UnionReserved.variant_u16">
+            <td>3</td>
             <td><code>variant_u16</code></td>
             <td>
                 <code>uint16</code>
@@ -2028,7 +2053,8 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="U8U16Xunion.variant_u8">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="U8U16Xunion.variant_u8">
+            <td>1</td>
             <td><code>variant_u8</code></td>
             <td>
                 <code>uint8</code>
@@ -2036,6 +2062,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="U8U16Xunion.variant_u16">
+            <td>2</td>
             <td><code>variant_u16</code></td>
             <td>
                 <code>uint16</code>

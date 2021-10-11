@@ -122,7 +122,7 @@ FormattedDataHierarchies.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BatchIterator_GetNext_Response.batch">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BatchIterator_GetNext_Response.batch">
             <td><code>batch</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#FormattedContent'>FormattedContent</a>&gt;[64]</code>
@@ -142,7 +142,7 @@ properties to match.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PropertySelector.node_path">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PropertySelector.node_path">
             <td><code>node_path</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[100]</code>
@@ -185,7 +185,7 @@ those nodes are selected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubtreeSelector.node_path">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubtreeSelector.node_path">
             <td><code>node_path</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[100]</code>
@@ -395,7 +395,7 @@ The recursive wildcard is only allowed as the final segment of the selector.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentSelector.moniker_segments">
             <td>1</td>
             <td><code>moniker_segments</code></td>
@@ -423,7 +423,7 @@ e.g. for filtering messages or controlling their generation.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Interest.min_severity">
             <td>1</td>
             <td><code>min_severity</code></td>
@@ -447,7 +447,7 @@ above this severity.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PerformanceConfiguration.max_aggregate_content_size_bytes">
             <td>1</td>
             <td><code>max_aggregate_content_size_bytes</code></td>
@@ -500,7 +500,7 @@ realm1/realm2/echo.cmx:root/active_users:user_count</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Selector.component_selector">
             <td>1</td>
             <td><code>component_selector</code></td>
@@ -534,7 +534,7 @@ within the data hierarchies owned by components matched by
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamParameters.data_type">
             <td>1</td>
             <td><code>data_type</code></td>
@@ -618,7 +618,8 @@ NOTE: OPTIONAL</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BatchIterator_GetNext_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BatchIterator_GetNext_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BatchIterator_GetNext_Response'>BatchIterator_GetNext_Response</a></code>
@@ -626,6 +627,7 @@ NOTE: OPTIONAL</p>
             <td>
 </td>
         </tr><tr id="BatchIterator_GetNext_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ReaderError'>ReaderError</a></code>
@@ -640,7 +642,8 @@ NOTE: OPTIONAL</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ClientSelectorConfiguration.selectors">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ClientSelectorConfiguration.selectors">
+            <td>1</td>
             <td><code>selectors</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
@@ -651,6 +654,7 @@ a misconfiguration and will result in an epitaph signaling incorrect parameters.
 
 </td>
         </tr><tr id="ClientSelectorConfiguration.select_all">
+            <td>2</td>
             <td><code>select_all</code></td>
             <td>
                 <code>bool</code>
@@ -669,7 +673,8 @@ data, such that the content can be parsed into a file by itself.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FormattedContent.json">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FormattedContent.json">
+            <td>1</td>
             <td><code>json</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -679,6 +684,7 @@ The VMO will contain up to 1mb of diagnostics data.</p>
 
 </td>
         </tr><tr id="FormattedContent.text">
+            <td>2</td>
             <td><code>text</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -697,7 +703,8 @@ fidl struct or string representation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SelectorArgument.structured_selector">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SelectorArgument.structured_selector">
+            <td>1</td>
             <td><code>structured_selector</code></td>
             <td>
                 <code><a class='link' href='#Selector'>Selector</a></code>
@@ -707,6 +714,7 @@ and properties in a data hierarchy namespaced by component.</p>
 
 </td>
         </tr><tr id="SelectorArgument.raw_selector">
+            <td>2</td>
             <td><code>raw_selector</code></td>
             <td>
                 <code>string[1024]</code>
@@ -729,7 +737,8 @@ strings against.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StringSelector.string_pattern">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StringSelector.string_pattern">
+            <td>1</td>
             <td><code>string_pattern</code></td>
             <td>
                 <code>string[100]</code>
@@ -753,6 +762,7 @@ details.</p>
 
 </td>
         </tr><tr id="StringSelector.exact_match">
+            <td>2</td>
             <td><code>exact_match</code></td>
             <td>
                 <code>string[100]</code>
@@ -771,7 +781,8 @@ named properties on those nodes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TreeSelector.subtree_selector">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TreeSelector.subtree_selector">
+            <td>1</td>
             <td><code>subtree_selector</code></td>
             <td>
                 <code><a class='link' href='#SubtreeSelector'>SubtreeSelector</a></code>
@@ -781,6 +792,7 @@ those nodes are selected.</p>
 
 </td>
         </tr><tr id="TreeSelector.property_selector">
+            <td>2</td>
             <td><code>property_selector</code></td>
             <td>
                 <code><a class='link' href='#PropertySelector'>PropertySelector</a></code>

@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfHandles.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfHandles.a">
             <td><code>a</code></td>
             <td>
                 <code>handle[3]</code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfOptionalHandles.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfOptionalHandles.a">
             <td><code>a</code></td>
             <td>
                 <code>handle[3]</code>
@@ -53,7 +53,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInStructWithDefaultRights.h">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInStructWithDefaultRights.h">
             <td><code>h</code></td>
             <td>
                 <code>[1]</code>
@@ -71,7 +71,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInStructWithReducedRights.h">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInStructWithReducedRights.h">
             <td><code>h</code></td>
             <td>
                 <code>[1]</code>
@@ -89,7 +89,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInTableWithDefaultRightsStruct.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInTableWithDefaultRightsStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#ArrayOfVectorOfEventInTableWithDefaultRights'>ArrayOfVectorOfEventInTableWithDefaultRights</a></code>
@@ -107,7 +107,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInTableWithReducedRightsStruct.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInTableWithReducedRightsStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#ArrayOfVectorOfEventInTableWithReducedRights'>ArrayOfVectorOfEventInTableWithReducedRights</a></code>
@@ -125,7 +125,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInUnionWithDefaultRightsStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInUnionWithDefaultRightsStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#ArrayOfVectorOfEventInUnionWithDefaultRights'>ArrayOfVectorOfEventInUnionWithDefaultRights</a></code>
@@ -143,7 +143,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInUnionWithReducedRightsStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInUnionWithReducedRightsStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#ArrayOfVectorOfEventInUnionWithReducedRights'>ArrayOfVectorOfEventInUnionWithReducedRights</a></code>
@@ -161,7 +161,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayStruct.unions">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayStruct.unions">
             <td><code>unions</code></td>
             <td>
                 <code>[3]</code>
@@ -187,7 +187,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CompatTable.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CompatTable.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#CompatTableValue'>CompatTableValue</a></code>
@@ -213,7 +213,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateComponentRequest.launch_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateComponentRequest.launch_info">
             <td><code>launch_info</code></td>
             <td>
                 <code><a class='link' href='#LaunchInfo'>LaunchInfo</a></code>
@@ -247,7 +247,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmptyStructSandwich.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmptyStructSandwich.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
@@ -281,7 +281,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmptyStructUnionStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmptyStructUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#EmptyStructUnion'>EmptyStructUnion</a></code>
@@ -299,7 +299,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvelopeInliningTestUnionStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvelopeInliningTestUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#EnvelopeInliningTestUnion'>EnvelopeInliningTestUnion</a></code>
@@ -317,7 +317,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventWithDefaultRights.h">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventWithDefaultRights.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -335,7 +335,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventWithReducedRights.h">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventWithReducedRights.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -353,7 +353,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FidlvizDemo.f1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FidlvizDemo.f1">
             <td><code>f1</code></td>
             <td>
                 <code>uint8</code>
@@ -619,7 +619,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FidlvizStruct2.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FidlvizStruct2.x">
             <td><code>x</code></td>
             <td>
                 <code>uint64</code>
@@ -637,7 +637,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileGetAttrResponse.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileGetAttrResponse.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -663,7 +663,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FiveByte.elem1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FiveByte.elem1">
             <td><code>elem1</code></td>
             <td>
                 <code>uint32</code>
@@ -689,7 +689,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FiveByteInArray.elems">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FiveByteInArray.elems">
             <td><code>elems</code></td>
             <td>
                 <code>[3]</code>
@@ -707,7 +707,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FiveByteInStruct.elem1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FiveByteInStruct.elem1">
             <td><code>elem1</code></td>
             <td>
                 <code><a class='link' href='#FiveByte'>FiveByte</a></code>
@@ -741,7 +741,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FiveByteInVector.elems">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FiveByteInVector.elems">
             <td><code>elems</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#FiveByte'>FiveByte</a>&gt;</code>
@@ -759,7 +759,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleBitsUint16Struct.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleBitsUint16Struct.b">
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#FlexibleBitsUint16'>FlexibleBitsUint16</a></code>
@@ -777,7 +777,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleBitsUint32Struct.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleBitsUint32Struct.b">
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#FlexibleBitsUint32'>FlexibleBitsUint32</a></code>
@@ -795,7 +795,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleBitsUint64Struct.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleBitsUint64Struct.b">
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#FlexibleBitsUint64'>FlexibleBitsUint64</a></code>
@@ -813,7 +813,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleBitsUint8Struct.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleBitsUint8Struct.b">
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#FlexibleBitsUint8'>FlexibleBitsUint8</a></code>
@@ -831,7 +831,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumInt16Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumInt16Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#FlexibleEnumInt16'>FlexibleEnumInt16</a></code>
@@ -849,7 +849,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumInt32Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumInt32Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#FlexibleEnumInt32'>FlexibleEnumInt32</a></code>
@@ -867,7 +867,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumInt64Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumInt64Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#FlexibleEnumInt64'>FlexibleEnumInt64</a></code>
@@ -885,7 +885,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumInt8Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumInt8Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#FlexibleEnumInt8'>FlexibleEnumInt8</a></code>
@@ -903,7 +903,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumUint16Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumUint16Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#FlexibleEnumUint16'>FlexibleEnumUint16</a></code>
@@ -921,7 +921,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumUint32Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumUint32Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#FlexibleEnumUint32'>FlexibleEnumUint32</a></code>
@@ -939,7 +939,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumUint64Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumUint64Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#FlexibleEnumUint64'>FlexibleEnumUint64</a></code>
@@ -957,7 +957,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumUint8Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlexibleEnumUint8Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#FlexibleEnumUint8'>FlexibleEnumUint8</a></code>
@@ -975,7 +975,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenBitsStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenBitsStruct.v">
             <td><code>v</code></td>
             <td>
                 <code><a class='link' href='#GoldenBits'>GoldenBits</a></code>
@@ -993,7 +993,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenBoolStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenBoolStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>bool</code>
@@ -1011,7 +1011,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenByteArrayStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenByteArrayStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>uint8[4]</code>
@@ -1029,7 +1029,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenByteVectorStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenByteVectorStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1047,7 +1047,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenDoubleStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenDoubleStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>float64</code>
@@ -1065,7 +1065,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenEnumStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenEnumStruct.v">
             <td><code>v</code></td>
             <td>
                 <code><a class='link' href='#GoldenEnum'>GoldenEnum</a></code>
@@ -1083,7 +1083,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenFloatStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenFloatStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>float32</code>
@@ -1101,7 +1101,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenHandleBasicRightsStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenHandleBasicRightsStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -1119,7 +1119,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenIntStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenIntStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>int16</code>
@@ -1137,7 +1137,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableByteVectorStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableByteVectorStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
@@ -1155,7 +1155,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableHandleStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableHandleStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>handle&lt;handle&gt;?</code>
@@ -1173,7 +1173,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableStringStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableStringStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>string?</code>
@@ -1191,7 +1191,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableStruct.v">
             <td><code>v</code></td>
             <td>
                 <code><a class='link' href='#GoldenBoolStruct'>GoldenBoolStruct</a>?</code>
@@ -1209,7 +1209,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableUnionStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableUnionStruct.v">
             <td><code>v</code></td>
             <td>
                 <code><a class='link' href='#GoldenUnion'>GoldenUnion</a>?</code>
@@ -1227,7 +1227,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStringStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStringStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>string</code>
@@ -1245,7 +1245,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStringWithMaxSize2.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStringWithMaxSize2.s">
             <td><code>s</code></td>
             <td>
                 <code>string[2]</code>
@@ -1263,7 +1263,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStructArrayStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStructArrayStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>[2]</code>
@@ -1281,7 +1281,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStructVectorStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStructVectorStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#GoldenIntStruct'>GoldenIntStruct</a>&gt;</code>
@@ -1299,7 +1299,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenTableStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenTableStruct.v">
             <td><code>v</code></td>
             <td>
                 <code><a class='link' href='#GoldenTable'>GoldenTable</a></code>
@@ -1317,7 +1317,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenUintStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenUintStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>uint16</code>
@@ -1335,7 +1335,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenUnionStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenUnionStruct.v">
             <td><code>v</code></td>
             <td>
                 <code><a class='link' href='#GoldenUnion'>GoldenUnion</a></code>
@@ -1353,7 +1353,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int64Struct.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int64Struct.x">
             <td><code>x</code></td>
             <td>
                 <code>int64</code>
@@ -1371,7 +1371,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterfaceConfig.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterfaceConfig.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -1397,7 +1397,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LargeArrays.a33">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LargeArrays.a33">
             <td><code>a33</code></td>
             <td>
                 <code>[33]</code>
@@ -1431,7 +1431,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.url">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.url">
             <td><code>url</code></td>
             <td>
                 <code>string[200]</code>
@@ -1497,7 +1497,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Length2StringWrapper.length_2_string">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Length2StringWrapper.length_2_string">
             <td><code>length_2_string</code></td>
             <td>
                 <code>string[2]</code>
@@ -1515,7 +1515,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MixedFieldsBody.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MixedFieldsBody.before">
             <td><code>before</code></td>
             <td>
                 <code>uint32</code>
@@ -1573,7 +1573,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MixedFieldsMessage.header">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MixedFieldsMessage.header">
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#TransactionHeader'>TransactionHeader</a></code>
@@ -1599,7 +1599,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MultipleHandleSubtypes.untyped">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MultipleHandleSubtypes.untyped">
             <td><code>untyped</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -1633,7 +1633,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MutualRecursionUnionStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MutualRecursionUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#MutualRecursionUnion'>MutualRecursionUnion</a>?</code>
@@ -1651,7 +1651,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyBool.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyBool.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -1669,7 +1669,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyByte.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyByte.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -1687,7 +1687,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyFloat32.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyFloat32.value">
             <td><code>value</code></td>
             <td>
                 <code>float32</code>
@@ -1705,7 +1705,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyFloat64.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyFloat64.value">
             <td><code>value</code></td>
             <td>
                 <code>float64</code>
@@ -1723,7 +1723,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyInt16.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyInt16.value">
             <td><code>value</code></td>
             <td>
                 <code>int16</code>
@@ -1741,7 +1741,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyInt32.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyInt32.value">
             <td><code>value</code></td>
             <td>
                 <code>int32</code>
@@ -1759,7 +1759,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyInt64.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyInt64.value">
             <td><code>value</code></td>
             <td>
                 <code>int64</code>
@@ -1777,7 +1777,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyInt8.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyInt8.value">
             <td><code>value</code></td>
             <td>
                 <code>int8</code>
@@ -1795,7 +1795,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyUint16.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyUint16.value">
             <td><code>value</code></td>
             <td>
                 <code>uint16</code>
@@ -1813,7 +1813,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyUint32.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyUint32.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -1831,7 +1831,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyUint64.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyUint64.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -1849,7 +1849,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyUint8.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyUint8.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -1867,7 +1867,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoCodingTablesStressor.f1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NoCodingTablesStressor.f1">
             <td><code>f1</code></td>
             <td>
                 <code>uint64</code>
@@ -1989,7 +1989,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeAttributes.mode">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeAttributes.mode">
             <td><code>mode</code></td>
             <td>
                 <code>uint32</code>
@@ -2055,7 +2055,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLinePaddingZeroed4.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLinePaddingZeroed4.a">
             <td><code>a</code></td>
             <td>
                 <code><a class='link' href='#Uint32Struct'>Uint32Struct</a>?</code>
@@ -2081,7 +2081,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLinePaddingZeroed6.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLinePaddingZeroed6.a">
             <td><code>a</code></td>
             <td>
                 <code><a class='link' href='#Uint16Struct'>Uint16Struct</a>?</code>
@@ -2107,7 +2107,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLinePaddingZeroed7.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLinePaddingZeroed7.a">
             <td><code>a</code></td>
             <td>
                 <code><a class='link' href='#Uint8Struct'>Uint8Struct</a>?</code>
@@ -2133,7 +2133,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLineSandwich1.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLineSandwich1.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
@@ -2167,7 +2167,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLineSandwich1WithOptUnion.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLineSandwich1WithOptUnion.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
@@ -2201,7 +2201,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedTableStruct.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedTableStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#PaddedTable'>PaddedTable</a></code>
@@ -2219,7 +2219,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedUnionStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#PaddedUnion'>PaddedUnion</a></code>
@@ -2237,7 +2237,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt16Int32.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt16Int32.a">
             <td><code>a</code></td>
             <td>
                 <code>int16</code>
@@ -2263,7 +2263,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt16Int64.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt16Int64.a">
             <td><code>a</code></td>
             <td>
                 <code>int16</code>
@@ -2289,7 +2289,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt32Int64.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt32Int64.a">
             <td><code>a</code></td>
             <td>
                 <code>int32</code>
@@ -2315,7 +2315,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt8Int16.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt8Int16.a">
             <td><code>a</code></td>
             <td>
                 <code>int8</code>
@@ -2341,7 +2341,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt8Int32.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt8Int32.a">
             <td><code>a</code></td>
             <td>
                 <code>int8</code>
@@ -2367,7 +2367,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt8Int64.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingBetweenFieldsInt8Int64.a">
             <td><code>a</code></td>
             <td>
                 <code>int8</code>
@@ -2393,7 +2393,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject1Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject1Byte.a">
             <td><code>a</code></td>
             <td>
                 <code><a class='link' href='#Struct1Byte'>Struct1Byte</a></code>
@@ -2411,7 +2411,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject2Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject2Byte.a">
             <td><code>a</code></td>
             <td>
                 <code><a class='link' href='#Struct2Byte'>Struct2Byte</a></code>
@@ -2429,7 +2429,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject3Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject3Byte.a">
             <td><code>a</code></td>
             <td>
                 <code><a class='link' href='#Struct3Byte'>Struct3Byte</a></code>
@@ -2447,7 +2447,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject4Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject4Byte.a">
             <td><code>a</code></td>
             <td>
                 <code><a class='link' href='#Struct4Byte'>Struct4Byte</a></code>
@@ -2465,7 +2465,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject5Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject5Byte.a">
             <td><code>a</code></td>
             <td>
                 <code><a class='link' href='#Struct5Byte'>Struct5Byte</a></code>
@@ -2483,7 +2483,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject6Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject6Byte.a">
             <td><code>a</code></td>
             <td>
                 <code><a class='link' href='#Struct6Byte'>Struct6Byte</a></code>
@@ -2501,7 +2501,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject7Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObject7Byte.a">
             <td><code>a</code></td>
             <td>
                 <code><a class='link' href='#Struct7Byte'>Struct7Byte</a></code>
@@ -2519,7 +2519,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject1Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject1Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
@@ -2545,7 +2545,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject2Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject2Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
@@ -2571,7 +2571,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject3Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject3Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
@@ -2597,7 +2597,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject4Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject4Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
@@ -2623,7 +2623,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject5Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject5Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
@@ -2649,7 +2649,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject6Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject6Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
@@ -2675,7 +2675,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject7Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfInlineObjectBeforeNextObject7Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
@@ -2701,7 +2701,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject1Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject1Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct1Byte'>Struct1Byte</a>?</code>
@@ -2719,7 +2719,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject2Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject2Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct2Byte'>Struct2Byte</a>?</code>
@@ -2737,7 +2737,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject3Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject3Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct3Byte'>Struct3Byte</a>?</code>
@@ -2755,7 +2755,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject4Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject4Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct4Byte'>Struct4Byte</a>?</code>
@@ -2773,7 +2773,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject5Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject5Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct5Byte'>Struct5Byte</a>?</code>
@@ -2791,7 +2791,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject6Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject6Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct6Byte'>Struct6Byte</a>?</code>
@@ -2809,7 +2809,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject7Byte.out_of_line">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingEndOfOutOfLineObject7Byte.out_of_line">
             <td><code>out_of_line</code></td>
             <td>
                 <code><a class='link' href='#Struct7Byte'>Struct7Byte</a>?</code>
@@ -2827,7 +2827,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects1Byte.first">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects1Byte.first">
             <td><code>first</code></td>
             <td>
                 <code><a class='link' href='#Struct1Byte'>Struct1Byte</a>?</code>
@@ -2853,7 +2853,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects2Byte.first">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects2Byte.first">
             <td><code>first</code></td>
             <td>
                 <code><a class='link' href='#Struct2Byte'>Struct2Byte</a>?</code>
@@ -2879,7 +2879,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects3Byte.first">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects3Byte.first">
             <td><code>first</code></td>
             <td>
                 <code><a class='link' href='#Struct3Byte'>Struct3Byte</a>?</code>
@@ -2905,7 +2905,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects4Byte.first">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects4Byte.first">
             <td><code>first</code></td>
             <td>
                 <code><a class='link' href='#Struct4Byte'>Struct4Byte</a>?</code>
@@ -2931,7 +2931,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects5Byte.first">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects5Byte.first">
             <td><code>first</code></td>
             <td>
                 <code><a class='link' href='#Struct5Byte'>Struct5Byte</a>?</code>
@@ -2957,7 +2957,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects6Byte.first">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects6Byte.first">
             <td><code>first</code></td>
             <td>
                 <code><a class='link' href='#Struct6Byte'>Struct6Byte</a>?</code>
@@ -2983,7 +2983,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects7Byte.first">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingInBetweenOutOfLineObjects7Byte.first">
             <td><code>first</code></td>
             <td>
                 <code><a class='link' href='#Struct7Byte'>Struct7Byte</a>?</code>
@@ -3009,7 +3009,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Persistent1Message.header">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Persistent1Message.header">
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#PersistentHeader'>PersistentHeader</a></code>
@@ -3035,7 +3035,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PersistentHeader.flags">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PersistentHeader.flags">
             <td><code>flags</code></td>
             <td>
                 <code>uint8[3]</code>
@@ -3061,7 +3061,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalAndTableStruct.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalAndTableStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#RecursiveOptionalAndTable'>RecursiveOptionalAndTable</a></code>
@@ -3079,7 +3079,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalAndUnionStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalAndUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#RecursiveOptionalAndUnion'>RecursiveOptionalAndUnion</a></code>
@@ -3097,7 +3097,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalAndVectorStruct.vec">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalAndVectorStruct.vec">
             <td><code>vec</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#RecursiveOptionalStruct'>RecursiveOptionalStruct</a>&gt;</code>
@@ -3115,7 +3115,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalStruct.inner">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalStruct.inner">
             <td><code>inner</code></td>
             <td>
                 <code><a class='link' href='#RecursiveOptionalStruct'>RecursiveOptionalStruct</a>?</code>
@@ -3133,7 +3133,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalStructArrayWrapper.arr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalStructArrayWrapper.arr">
             <td><code>arr</code></td>
             <td>
                 <code>[1]</code>
@@ -3151,7 +3151,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalStructWithString.inner">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptionalStructWithString.inner">
             <td><code>inner</code></td>
             <td>
                 <code><a class='link' href='#RecursiveOptionalStructWithString'>RecursiveOptionalStructWithString</a>?</code>
@@ -3177,7 +3177,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveVectorUnionStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveVectorUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#RecursiveVectorUnion'>RecursiveVectorUnion</a></code>
@@ -3195,7 +3195,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression1.f1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression1.f1">
             <td><code>f1</code></td>
             <td>
                 <code>uint8</code>
@@ -3253,7 +3253,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression10V1.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression10V1.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#Regression10TableV1'>Regression10TableV1</a></code>
@@ -3271,7 +3271,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression10V2.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression10V2.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#Regression10TableV2'>Regression10TableV2</a></code>
@@ -3289,7 +3289,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression10V3.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression10V3.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#Regression10TableV3'>Regression10TableV3</a></code>
@@ -3307,7 +3307,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression11.table_of_table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression11.table_of_table">
             <td><code>table_of_table</code></td>
             <td>
                 <code><a class='link' href='#UnionWithRegression10Table'>UnionWithRegression10Table</a></code>
@@ -3325,7 +3325,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression2.head">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression2.head">
             <td><code>head</code></td>
             <td>
                 <code><a class='link' href='#Regression1'>Regression1</a></code>
@@ -3351,7 +3351,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression3.opt_value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression3.opt_value">
             <td><code>opt_value</code></td>
             <td>
                 <code><a class='link' href='#Regression2'>Regression2</a>?</code>
@@ -3369,7 +3369,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression4.f1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression4.f1">
             <td><code>f1</code></td>
             <td>
                 <code>uint8</code>
@@ -3435,7 +3435,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression5.f1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression5.f1">
             <td><code>f1</code></td>
             <td>
                 <code>uint8</code>
@@ -3493,7 +3493,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression6.f1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression6.f1">
             <td><code>f1</code></td>
             <td>
                 <code>uint8</code>
@@ -3551,7 +3551,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression7TableUnionXUnion.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression7TableUnionXUnion.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#TableOfUnionThenXUnionThenTableThenXUnionThenUnion'>TableOfUnionThenXUnionThenTableThenXUnionThenUnion</a></code>
@@ -3569,7 +3569,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression8OptUnionSize12Align4.opt_union1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression8OptUnionSize12Align4.opt_union1">
             <td><code>opt_union1</code></td>
             <td>
                 <code><a class='link' href='#UnionSize12Align4'>UnionSize12Align4</a>?</code>
@@ -3603,7 +3603,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression8TableWithUnionSize12Align4.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression8TableWithUnionSize12Align4.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#TableWithUnionSize12Align4'>TableWithUnionSize12Align4</a></code>
@@ -3621,7 +3621,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression8VectorOfOptUnionSize12Align4.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression8VectorOfOptUnionSize12Align4.value">
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#UnionSize12Align4'>UnionSize12Align4</a>&gt;</code>
@@ -3639,7 +3639,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression9Message.header">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression9Message.header">
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#TransactionHeader'>TransactionHeader</a></code>
@@ -3665,7 +3665,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression9Value.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regression9Value.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#StringBoolUnion'>StringBoolUnion</a></code>
@@ -3691,7 +3691,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReservedFieldTableStruct.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReservedFieldTableStruct.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#ReservedFieldTable'>ReservedFieldTable</a></code>
@@ -3709,7 +3709,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReverseOrdinalUnionStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReverseOrdinalUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#ReverseOrdinalUnion'>ReverseOrdinalUnion</a></code>
@@ -3727,7 +3727,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich1.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich1.before">
             <td><code>before</code></td>
             <td>
                 <code>uint32</code>
@@ -3761,7 +3761,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich1Message.header">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich1Message.header">
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#TransactionHeader'>TransactionHeader</a></code>
@@ -3787,7 +3787,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich1WithOptUnion.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich1WithOptUnion.before">
             <td><code>before</code></td>
             <td>
                 <code>uint32</code>
@@ -3821,7 +3821,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich2.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich2.before">
             <td><code>before</code></td>
             <td>
                 <code>uint32</code>
@@ -3855,7 +3855,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich3.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich3.before">
             <td><code>before</code></td>
             <td>
                 <code>uint32</code>
@@ -3889,7 +3889,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich4.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich4.before">
             <td><code>before</code></td>
             <td>
                 <code>uint32</code>
@@ -3923,7 +3923,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich4Align8.sandwich4">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich4Align8.sandwich4">
             <td><code>sandwich4</code></td>
             <td>
                 <code><a class='link' href='#Sandwich4'>Sandwich4</a></code>
@@ -3949,7 +3949,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich4Align8WithPointer.sandwich4">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich4Align8WithPointer.sandwich4">
             <td><code>sandwich4</code></td>
             <td>
                 <code><a class='link' href='#Sandwich4'>Sandwich4</a></code>
@@ -3975,7 +3975,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich4Message.header">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich4Message.header">
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#TransactionHeader'>TransactionHeader</a></code>
@@ -4001,7 +4001,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich5.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich5.before">
             <td><code>before</code></td>
             <td>
                 <code>uint32</code>
@@ -4035,7 +4035,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich5Message.header">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich5Message.header">
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#TransactionHeader'>TransactionHeader</a></code>
@@ -4061,7 +4061,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich6.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich6.before">
             <td><code>before</code></td>
             <td>
                 <code>uint32</code>
@@ -4095,7 +4095,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich7.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich7.before">
             <td><code>before</code></td>
             <td>
                 <code>uint32</code>
@@ -4129,7 +4129,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich7Message.header">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich7Message.header">
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#TransactionHeader'>TransactionHeader</a></code>
@@ -4155,7 +4155,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich8.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich8.before">
             <td><code>before</code></td>
             <td>
                 <code>uint64</code>
@@ -4189,7 +4189,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich9.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sandwich9.before">
             <td><code>before</code></td>
             <td>
                 <code>uint16</code>
@@ -4223,7 +4223,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SimpleTableArrayStruct.the_array">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SimpleTableArrayStruct.the_array">
             <td><code>the_array</code></td>
             <td>
                 <code>[2]</code>
@@ -4241,7 +4241,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SimpleTableThenUint64.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SimpleTableThenUint64.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
@@ -4267,7 +4267,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleHandle.h">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleHandle.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -4285,7 +4285,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleOptionalHandle.h">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleOptionalHandle.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;?</code>
@@ -4303,7 +4303,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleVariantUnionStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleVariantUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#SingleVariantUnion'>SingleVariantUnion</a></code>
@@ -4321,7 +4321,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment1.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment1.data">
             <td><code>data</code></td>
             <td>
                 <code>uint8[5]</code>
@@ -4339,7 +4339,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment1Array.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment1Array.a">
             <td><code>a</code></td>
             <td>
                 <code>[3]</code>
@@ -4357,7 +4357,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment1Vector.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment1Vector.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Size5Alignment1'>Size5Alignment1</a>&gt;</code>
@@ -4375,7 +4375,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment4.four">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment4.four">
             <td><code>four</code></td>
             <td>
                 <code>uint32</code>
@@ -4401,7 +4401,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment4Array.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment4Array.a">
             <td><code>a</code></td>
             <td>
                 <code>[3]</code>
@@ -4419,7 +4419,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment4Vector.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size5Alignment4Vector.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Size5Alignment4'>Size5Alignment4</a>&gt;</code>
@@ -4437,7 +4437,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size8Align8.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size8Align8.data">
             <td><code>data</code></td>
             <td>
                 <code>uint64</code>
@@ -4455,7 +4455,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictBitsUint16Struct.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictBitsUint16Struct.b">
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#StrictBitsUint16'>StrictBitsUint16</a></code>
@@ -4473,7 +4473,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictBitsUint32Struct.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictBitsUint32Struct.b">
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#StrictBitsUint32'>StrictBitsUint32</a></code>
@@ -4491,7 +4491,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictBitsUint64Struct.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictBitsUint64Struct.b">
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#StrictBitsUint64'>StrictBitsUint64</a></code>
@@ -4509,7 +4509,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictBitsUint8Struct.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictBitsUint8Struct.b">
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#StrictBitsUint8'>StrictBitsUint8</a></code>
@@ -4527,7 +4527,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumInt16Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumInt16Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#StrictEnumInt16'>StrictEnumInt16</a></code>
@@ -4545,7 +4545,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumInt32Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumInt32Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#StrictEnumInt32'>StrictEnumInt32</a></code>
@@ -4563,7 +4563,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumInt64Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumInt64Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#StrictEnumInt64'>StrictEnumInt64</a></code>
@@ -4581,7 +4581,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumInt8Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumInt8Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#StrictEnumInt8'>StrictEnumInt8</a></code>
@@ -4599,7 +4599,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumUint16Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumUint16Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#StrictEnumUint16'>StrictEnumUint16</a></code>
@@ -4617,7 +4617,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumUint32Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumUint32Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#StrictEnumUint32'>StrictEnumUint32</a></code>
@@ -4635,7 +4635,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumUint64Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumUint64Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#StrictEnumUint64'>StrictEnumUint64</a></code>
@@ -4653,7 +4653,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumUint8Struct.e">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StrictEnumUint8Struct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#StrictEnumUint8'>StrictEnumUint8</a></code>
@@ -4671,7 +4671,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringUnionStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#StringBoolUnion'>StringBoolUnion</a></code>
@@ -4697,7 +4697,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringUnionStructWrapper.sus">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringUnionStructWrapper.sus">
             <td><code>sus</code></td>
             <td>
                 <code><a class='link' href='#StringUnionStruct'>StringUnionStruct</a></code>
@@ -4715,7 +4715,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringUnionStructWrapperResponse.header">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringUnionStructWrapperResponse.header">
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#TransactionHeader'>TransactionHeader</a></code>
@@ -4741,7 +4741,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringUnionVector.the_vector">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringUnionVector.the_vector">
             <td><code>the_vector</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StringUnion'>StringUnion</a>&gt;[3]</code>
@@ -4759,7 +4759,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringWrapper.str">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringWrapper.str">
             <td><code>str</code></td>
             <td>
                 <code>string</code>
@@ -4777,7 +4777,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct1Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct1Byte.a">
             <td><code>a</code></td>
             <td>
                 <code>int8</code>
@@ -4795,7 +4795,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct2Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct2Byte.a">
             <td><code>a</code></td>
             <td>
                 <code>int16</code>
@@ -4813,7 +4813,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct3Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct3Byte.a">
             <td><code>a</code></td>
             <td>
                 <code>int16</code>
@@ -4839,7 +4839,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct4Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct4Byte.a">
             <td><code>a</code></td>
             <td>
                 <code>int32</code>
@@ -4857,7 +4857,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct5Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct5Byte.a">
             <td><code>a</code></td>
             <td>
                 <code>int32</code>
@@ -4883,7 +4883,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct6Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct6Byte.a">
             <td><code>a</code></td>
             <td>
                 <code>int32</code>
@@ -4909,7 +4909,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct7Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct7Byte.a">
             <td><code>a</code></td>
             <td>
                 <code>int32</code>
@@ -4943,7 +4943,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct8Byte.a">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct8Byte.a">
             <td><code>a</code></td>
             <td>
                 <code>int64</code>
@@ -4961,7 +4961,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfEmptyTable.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfEmptyTable.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#EmptyTable'>EmptyTable</a></code>
@@ -4979,7 +4979,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfReverseOrdinalTable.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfReverseOrdinalTable.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#ReverseOrdinalTable'>ReverseOrdinalTable</a></code>
@@ -4997,7 +4997,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfSimpleResourceTable.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfSimpleResourceTable.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#SimpleResourceTable'>SimpleResourceTable</a></code>
@@ -5015,7 +5015,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfSimpleTable.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfSimpleTable.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
@@ -5033,7 +5033,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfTableWithGaps.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfTableWithGaps.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#TableWithGaps'>TableWithGaps</a></code>
@@ -5051,7 +5051,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfTableWithStringAndVector.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfTableWithStringAndVector.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#TableWithStringAndVector'>TableWithStringAndVector</a></code>
@@ -5069,7 +5069,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfTableWithXUnion.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfTableWithXUnion.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#TableWithXUnion'>TableWithXUnion</a></code>
@@ -5087,7 +5087,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfUnionOfTable.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfUnionOfTable.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#UnionOfTable'>UnionOfTable</a></code>
@@ -5105,7 +5105,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructSize16Align8.f1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructSize16Align8.f1">
             <td><code>f1</code></td>
             <td>
                 <code>uint64</code>
@@ -5131,7 +5131,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructSize3Align1.three_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructSize3Align1.three_bytes">
             <td><code>three_bytes</code></td>
             <td>
                 <code>uint8[3]</code>
@@ -5149,7 +5149,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructSize3Align2.f1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructSize3Align2.f1">
             <td><code>f1</code></td>
             <td>
                 <code>uint16</code>
@@ -5175,7 +5175,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithArrays.arr_int">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithArrays.arr_int">
             <td><code>arr_int</code></td>
             <td>
                 <code>int32[2]</code>
@@ -5233,7 +5233,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithInt.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithInt.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
@@ -5251,7 +5251,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithOptionals.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithOptionals.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#EmptyStruct'>EmptyStruct</a></code>
@@ -5317,7 +5317,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithVectors.vec_empty">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithVectors.vec_empty">
             <td><code>vec_empty</code></td>
             <td>
                 <code>vector&lt;int32&gt;</code>
@@ -5383,7 +5383,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct_Table_NoFields.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct_Table_NoFields.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#Table_NoFields'>Table_NoFields</a></code>
@@ -5401,7 +5401,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct_Table_TwoReservedFields.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct_Table_TwoReservedFields.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#Table_TwoReservedFields'>Table_TwoReservedFields</a></code>
@@ -5419,7 +5419,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldInlinedHandleStruct.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldInlinedHandleStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#TableFieldInlinedHandle'>TableFieldInlinedHandle</a></code>
@@ -5437,7 +5437,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldInlinedStruct.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldInlinedStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#TableFieldInlined'>TableFieldInlined</a></code>
@@ -5455,7 +5455,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldOutOfLineStruct.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldOutOfLineStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#TableFieldOutOfLine'>TableFieldOutOfLine</a></code>
@@ -5473,7 +5473,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldUnknownResourceStruct.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldUnknownResourceStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#TableFieldUnknownResource'>TableFieldUnknownResource</a></code>
@@ -5491,7 +5491,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldUnknownStruct.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableFieldUnknownStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#TableFieldUnknown'>TableFieldUnknown</a></code>
@@ -5509,7 +5509,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableWithReservedFieldThenUnionStruct.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableWithReservedFieldThenUnionStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#TableWithReservedFieldThenUnion'>TableWithReservedFieldThenUnion</a></code>
@@ -5527,7 +5527,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table_StructWithReservedSandwichStruct.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table_StructWithReservedSandwichStruct.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#Table_StructWithReservedSandwich'>Table_StructWithReservedSandwich</a></code>
@@ -5545,7 +5545,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table_StructWithUint32SandwichStruct.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table_StructWithUint32SandwichStruct.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#Table_StructWithUint32Sandwich'>Table_StructWithUint32Sandwich</a></code>
@@ -5563,7 +5563,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table_UnionWithVector_ReservedSandwichStruct.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table_UnionWithVector_ReservedSandwichStruct.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#Table_UnionWithVector_ReservedSandwich'>Table_UnionWithVector_ReservedSandwich</a></code>
@@ -5581,7 +5581,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table_UnionWithVector_StructSandwichStruct.table">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Table_UnionWithVector_StructSandwichStruct.table">
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#Table_UnionWithVector_StructSandwich'>Table_UnionWithVector_StructSandwich</a></code>
@@ -5599,7 +5599,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestAddEthernetDeviceRequest.topological_path">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestAddEthernetDeviceRequest.topological_path">
             <td><code>topological_path</code></td>
             <td>
                 <code>string</code>
@@ -5633,7 +5633,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestFlexibleResourceXUnionInStruct.xu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestFlexibleResourceXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleResourceXUnion'>SampleResourceXUnion</a></code>
@@ -5651,7 +5651,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestFlexibleXUnionInStruct.xu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestFlexibleXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
@@ -5669,7 +5669,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestInlineXUnionInStruct.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestInlineXUnionInStruct.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
@@ -5703,7 +5703,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalFlexibleResourceXUnionInStruct.xu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalFlexibleResourceXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleResourceXUnion'>SampleResourceXUnion</a>?</code>
@@ -5721,7 +5721,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalFlexibleXUnionInStruct.xu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalFlexibleXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleXUnion'>SampleXUnion</a>?</code>
@@ -5739,7 +5739,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalStrictResourceXUnionInStruct.xu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalStrictResourceXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleStrictResourceXUnion'>SampleStrictResourceXUnion</a>?</code>
@@ -5757,7 +5757,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalStrictXUnionInStruct.xu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalStrictXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleStrictXUnion'>SampleStrictXUnion</a>?</code>
@@ -5775,7 +5775,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalXUnionInStruct.before">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestOptionalXUnionInStruct.before">
             <td><code>before</code></td>
             <td>
                 <code>string</code>
@@ -5809,7 +5809,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestStrictResourceXUnionInStruct.xu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestStrictResourceXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleStrictResourceXUnion'>SampleStrictResourceXUnion</a></code>
@@ -5827,7 +5827,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestStrictXUnionInStruct.xu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestStrictXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleStrictXUnion'>SampleStrictXUnion</a></code>
@@ -5845,7 +5845,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestXUnionInTable.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestXUnionInTable.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#XUnionInTable'>XUnionInTable</a></code>
@@ -5863,7 +5863,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThreeByte.elem1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThreeByte.elem1">
             <td><code>elem1</code></td>
             <td>
                 <code>uint8</code>
@@ -5897,7 +5897,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThreeByteInArray.elems">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThreeByteInArray.elems">
             <td><code>elems</code></td>
             <td>
                 <code>[3]</code>
@@ -5915,7 +5915,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThreeByteInStruct.elem1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThreeByteInStruct.elem1">
             <td><code>elem1</code></td>
             <td>
                 <code><a class='link' href='#ThreeByte'>ThreeByte</a></code>
@@ -5949,7 +5949,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThreeByteInVector.elems">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThreeByteInVector.elems">
             <td><code>elems</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ThreeByte'>ThreeByte</a>&gt;</code>
@@ -5967,7 +5967,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TransactionHeader.tx_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TransactionHeader.tx_id">
             <td><code>tx_id</code></td>
             <td>
                 <code>uint32</code>
@@ -6017,7 +6017,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint16Struct.val">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint16Struct.val">
             <td><code>val</code></td>
             <td>
                 <code>uint16</code>
@@ -6035,7 +6035,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint32Struct.val">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint32Struct.val">
             <td><code>val</code></td>
             <td>
                 <code>uint32</code>
@@ -6053,7 +6053,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint64Struct.val">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint64Struct.val">
             <td><code>val</code></td>
             <td>
                 <code>uint64</code>
@@ -6071,7 +6071,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint64Uint32Uint16Uint8.f1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint64Uint32Uint16Uint8.f1">
             <td><code>f1</code></td>
             <td>
                 <code>uint64</code>
@@ -6113,7 +6113,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint8Struct.val">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint8Struct.val">
             <td><code>val</code></td>
             <td>
                 <code>uint8</code>
@@ -6131,7 +6131,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint8Uint16Uint32Uint64.f1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint8Uint16Uint32Uint64.f1">
             <td><code>f1</code></td>
             <td>
                 <code>uint8</code>
@@ -6173,7 +6173,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnionInlinePaddingStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnionInlinePaddingStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#UnionInlinePadding'>UnionInlinePadding</a></code>
@@ -6191,7 +6191,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnionWithBoundStringStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnionWithBoundStringStruct.v">
             <td><code>v</code></td>
             <td>
                 <code><a class='link' href='#UnionWithBoundString'>UnionWithBoundString</a></code>
@@ -6209,7 +6209,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfArrayOfEventInStructWithDefaultRights.h">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfArrayOfEventInStructWithDefaultRights.h">
             <td><code>h</code></td>
             <td>
                 <code>vector&lt;array&gt;[1]</code>
@@ -6227,7 +6227,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfArrayOfEventInStructWithReducedRights.h">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfArrayOfEventInStructWithReducedRights.h">
             <td><code>h</code></td>
             <td>
                 <code>vector&lt;array&gt;[1]</code>
@@ -6245,7 +6245,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfArrayOfEventInTableWithReducedRightsStruct.t">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfArrayOfEventInTableWithReducedRightsStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#VectorOfArrayOfEventInTableWithReducedRights'>VectorOfArrayOfEventInTableWithReducedRights</a></code>
@@ -6263,7 +6263,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfArrayOfEventInUnionWithReducedRightsStruct.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfArrayOfEventInUnionWithReducedRightsStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#VectorOfArrayOfEventInUnionWithReducedRights'>VectorOfArrayOfEventInUnionWithReducedRights</a></code>
@@ -6281,7 +6281,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfEnumStruct.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfEnumStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StrictEnumInt16'>StrictEnumInt16</a>&gt;</code>
@@ -6299,7 +6299,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfHandles.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfHandles.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;handle&gt;</code>
@@ -6317,7 +6317,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfOptionalHandles.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfOptionalHandles.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;handle&gt;</code>
@@ -6335,7 +6335,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorWrapper.v">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorWrapper.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -6353,7 +6353,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="XUnionWithStructStruct.xu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="XUnionWithStructStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#XUnionWithStruct'>XUnionWithStruct</a></code>
@@ -6371,7 +6371,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="XUnionWithXUnionStruct.xu">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="XUnionWithXUnionStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#XUnionWithXUnion'>XUnionWithXUnion</a></code>
@@ -6825,7 +6825,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ArrayOfVectorOfEventInTableWithDefaultRights.h">
             <td>1</td>
             <td><code>h</code></td>
@@ -6845,7 +6845,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ArrayOfVectorOfEventInTableWithReducedRights.h">
             <td>1</td>
             <td><code>h</code></td>
@@ -6865,7 +6865,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CompatTableString.s">
             <td>1</td>
             <td><code>s</code></td>
@@ -6885,7 +6885,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CompatTableValue.union_member">
             <td>1</td>
             <td><code>union_member</code></td>
@@ -6929,7 +6929,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### FidlvizTable  {#FidlvizTable data-text="FidlvizTable"}
@@ -6941,7 +6941,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FidlvizTable.f1">
             <td>1</td>
             <td><code>f1</code></td>
@@ -6977,7 +6977,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GoldenTable.v">
             <td>1</td>
             <td><code>v</code></td>
@@ -6997,7 +6997,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PaddedTable.field">
             <td>1</td>
             <td><code>field</code></td>
@@ -7017,7 +7017,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RecursiveOptionalAndTable.recursive_optional">
             <td>1</td>
             <td><code>recursive_optional</code></td>
@@ -7037,7 +7037,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Regression10TableV1.member1">
             <td>1</td>
             <td><code>member1</code></td>
@@ -7057,7 +7057,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Regression10TableV2.member1">
             <td>1</td>
             <td><code>member1</code></td>
@@ -7109,7 +7109,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Regression10TableV3.x">
             <td>1</td>
             <td><code>x</code></td>
@@ -7177,7 +7177,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReservedFieldTable.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -7197,7 +7197,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReverseOrdinalTable.x">
             <td>4</td>
             <td><code>x</code></td>
@@ -7241,7 +7241,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SimpleResourceTable.x">
             <td>1</td>
             <td><code>x</code></td>
@@ -7293,7 +7293,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SimpleTable.x">
             <td>1</td>
             <td><code>x</code></td>
@@ -7345,7 +7345,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableFieldInlined.f">
             <td>1</td>
             <td><code>f</code></td>
@@ -7365,7 +7365,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableFieldInlinedHandle.f">
             <td>1</td>
             <td><code>f</code></td>
@@ -7385,7 +7385,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableFieldOutOfLine.f">
             <td>1</td>
             <td><code>f</code></td>
@@ -7405,7 +7405,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### TableFieldUnknownResource [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TableFieldUnknownResource data-text="TableFieldUnknownResource"}
@@ -7417,7 +7417,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### TableOfUnionThenXUnionThenTableThenXUnionThenUnion  {#TableOfUnionThenXUnionThenTableThenXUnionThenUnion data-text="TableOfUnionThenXUnionThenTableThenXUnionThenUnion"}
@@ -7429,7 +7429,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableOfUnionThenXUnionThenTableThenXUnionThenUnion.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -7465,7 +7465,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableOfXUnionThenUnion.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -7493,7 +7493,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableWithEmptyStruct.s">
             <td>1</td>
             <td><code>s</code></td>
@@ -7513,7 +7513,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableWithGaps.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -7557,7 +7557,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableWithReservedFieldThenUnion.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -7585,7 +7585,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableWithStringAndVector.foo">
             <td>1</td>
             <td><code>foo</code></td>
@@ -7621,7 +7621,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableWithUnionSize12Align4.before">
             <td>1</td>
             <td><code>before</code></td>
@@ -7673,7 +7673,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableWithXUnion.member">
             <td>1</td>
             <td><code>member</code></td>
@@ -7693,7 +7693,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### Table_PersistentMessage  {#Table_PersistentMessage data-text="Table_PersistentMessage"}
@@ -7705,7 +7705,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Table_PersistentMessage.i">
             <td>1</td>
             <td><code>i</code></td>
@@ -7725,7 +7725,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Table_StructWithReservedSandwich.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -7769,7 +7769,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Table_StructWithUint32Sandwich.i">
             <td>1</td>
             <td><code>i</code></td>
@@ -7813,7 +7813,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Table_TwoReservedFields.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -7841,7 +7841,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Table_UnionWithVector_ReservedSandwich.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -7877,7 +7877,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Table_UnionWithVector_StructSandwich.s1">
             <td>1</td>
             <td><code>s1</code></td>
@@ -7913,7 +7913,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TransformerSimpleTable.value">
             <td>1</td>
             <td><code>value</code></td>
@@ -7933,7 +7933,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="VectorOfArrayOfEventInTableWithReducedRights.h">
             <td>1</td>
             <td><code>h</code></td>
@@ -7953,7 +7953,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="XUnionInTable.before">
             <td>1</td>
             <td><code>before</code></td>
@@ -7990,7 +7990,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ArrayOfVectorOfEventInUnionWithDefaultRights.h">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ArrayOfVectorOfEventInUnionWithDefaultRights.h">
+            <td>1</td>
             <td><code>h</code></td>
             <td>
                 <code>[1]</code>
@@ -8005,7 +8006,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ArrayOfVectorOfEventInUnionWithReducedRights.h">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ArrayOfVectorOfEventInUnionWithReducedRights.h">
+            <td>1</td>
             <td><code>h</code></td>
             <td>
                 <code>[1]</code>
@@ -8020,7 +8022,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CompatUnion.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CompatUnion.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -8028,6 +8031,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="CompatUnion.b">
+            <td>2</td>
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -8042,7 +8046,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CompatXUnion.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CompatXUnion.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -8050,6 +8055,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="CompatXUnion.b">
+            <td>2</td>
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -8064,7 +8070,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EmptyStructUnion.unused">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EmptyStructUnion.unused">
+            <td>1</td>
             <td><code>unused</code></td>
             <td>
                 <code>uint8</code>
@@ -8072,6 +8079,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="EmptyStructUnion.es">
+            <td>2</td>
             <td><code>es</code></td>
             <td>
                 <code><a class='link' href='#TransformerEmptyStruct'>TransformerEmptyStruct</a></code>
@@ -8086,7 +8094,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EnvelopeInliningTestUnion.small">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EnvelopeInliningTestUnion.small">
+            <td>1</td>
             <td><code>small</code></td>
             <td>
                 <code>uint32</code>
@@ -8094,6 +8103,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="EnvelopeInliningTestUnion.large">
+            <td>2</td>
             <td><code>large</code></td>
             <td>
                 <code>uint64</code>
@@ -8101,6 +8111,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="EnvelopeInliningTestUnion.handle">
+            <td>3</td>
             <td><code>handle</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -8115,7 +8126,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FidlvizUnion.">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FidlvizUnion.">
+            <td>1</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -8123,6 +8135,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="FidlvizUnion.">
+            <td>2</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -8130,6 +8143,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="FidlvizUnion.">
+            <td>3</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -8137,6 +8151,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="FidlvizUnion.">
+            <td>4</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -8144,6 +8159,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="FidlvizUnion.">
+            <td>5</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -8151,6 +8167,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="FidlvizUnion.">
+            <td>6</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -8158,6 +8175,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="FidlvizUnion.f7">
+            <td>7</td>
             <td><code>f7</code></td>
             <td>
                 <code>string</code>
@@ -8172,7 +8190,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="GoldenUnion.v">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GoldenUnion.v">
+            <td>1</td>
             <td><code>v</code></td>
             <td>
                 <code>int16</code>
@@ -8187,7 +8206,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="IpAddressConfig.padding_size_24_align_4">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="IpAddressConfig.padding_size_24_align_4">
+            <td>1</td>
             <td><code>padding_size_24_align_4</code></td>
             <td>
                 <code>uint32[6]</code>
@@ -8195,6 +8215,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="IpAddressConfig.dhcp">
+            <td>2</td>
             <td><code>dhcp</code></td>
             <td>
                 <code>bool</code>
@@ -8209,7 +8230,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MutualRecursionUnion.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MutualRecursionUnion.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#MutualRecursionUnionStruct'>MutualRecursionUnionStruct</a></code>
@@ -8224,7 +8246,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PaddedUnion.field">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PaddedUnion.field">
+            <td>1</td>
             <td><code>field</code></td>
             <td>
                 <code>int8</code>
@@ -8239,7 +8262,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RecursiveOptionalAndUnion.recursive_optional">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RecursiveOptionalAndUnion.recursive_optional">
+            <td>1</td>
             <td><code>recursive_optional</code></td>
             <td>
                 <code><a class='link' href='#RecursiveOptionalStruct'>RecursiveOptionalStruct</a></code>
@@ -8254,7 +8278,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RecursiveVectorUnion.vec">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RecursiveVectorUnion.vec">
+            <td>1</td>
             <td><code>vec</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#RecursiveVectorUnion'>RecursiveVectorUnion</a>&gt;</code>
@@ -8269,7 +8294,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Regression9Result.ok">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Regression9Result.ok">
+            <td>1</td>
             <td><code>ok</code></td>
             <td>
                 <code><a class='link' href='#Regression9Value'>Regression9Value</a></code>
@@ -8277,6 +8303,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Regression9Result.error">
+            <td>2</td>
             <td><code>error</code></td>
             <td>
                 <code>uint32</code>
@@ -8291,7 +8318,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ReverseOrdinalUnion.x">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ReverseOrdinalUnion.x">
+            <td>4</td>
             <td><code>x</code></td>
             <td>
                 <code>int64</code>
@@ -8299,6 +8327,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="ReverseOrdinalUnion.">
+            <td>3</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -8306,6 +8335,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="ReverseOrdinalUnion.y">
+            <td>2</td>
             <td><code>y</code></td>
             <td>
                 <code>bool</code>
@@ -8313,6 +8343,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="ReverseOrdinalUnion.z">
+            <td>1</td>
             <td><code>z</code></td>
             <td>
                 <code>uint32</code>
@@ -8327,7 +8358,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SampleResourceXUnion.u">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SampleResourceXUnion.u">
+            <td>1</td>
             <td><code>u</code></td>
             <td>
                 <code>uint32</code>
@@ -8335,6 +8367,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SampleResourceXUnion.su">
+            <td>2</td>
             <td><code>su</code></td>
             <td>
                 <code><a class='link' href='#SimpleUnion'>SimpleUnion</a></code>
@@ -8342,6 +8375,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SampleResourceXUnion.st">
+            <td>3</td>
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
@@ -8356,7 +8390,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SampleStrictResourceXUnion.u">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SampleStrictResourceXUnion.u">
+            <td>1</td>
             <td><code>u</code></td>
             <td>
                 <code>uint32</code>
@@ -8364,6 +8399,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SampleStrictResourceXUnion.su">
+            <td>2</td>
             <td><code>su</code></td>
             <td>
                 <code><a class='link' href='#SimpleUnion'>SimpleUnion</a></code>
@@ -8371,6 +8407,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SampleStrictResourceXUnion.st">
+            <td>3</td>
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
@@ -8385,7 +8422,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SampleStrictXUnion.u">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SampleStrictXUnion.u">
+            <td>1</td>
             <td><code>u</code></td>
             <td>
                 <code>uint32</code>
@@ -8393,6 +8431,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SampleStrictXUnion.su">
+            <td>2</td>
             <td><code>su</code></td>
             <td>
                 <code><a class='link' href='#SimpleUnion'>SimpleUnion</a></code>
@@ -8400,6 +8439,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SampleStrictXUnion.st">
+            <td>3</td>
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
@@ -8414,7 +8454,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SampleXUnion.u">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SampleXUnion.u">
+            <td>1</td>
             <td><code>u</code></td>
             <td>
                 <code>uint32</code>
@@ -8422,6 +8463,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SampleXUnion.su">
+            <td>2</td>
             <td><code>su</code></td>
             <td>
                 <code><a class='link' href='#SimpleUnion'>SimpleUnion</a></code>
@@ -8429,6 +8471,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SampleXUnion.st">
+            <td>3</td>
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
@@ -8443,7 +8486,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SimpleUnion.i32">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SimpleUnion.i32">
+            <td>1</td>
             <td><code>i32</code></td>
             <td>
                 <code>int32</code>
@@ -8451,6 +8495,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SimpleUnion.i64">
+            <td>2</td>
             <td><code>i64</code></td>
             <td>
                 <code>int64</code>
@@ -8458,6 +8503,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SimpleUnion.s">
+            <td>3</td>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#Int64Struct'>Int64Struct</a></code>
@@ -8465,6 +8511,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="SimpleUnion.str">
+            <td>4</td>
             <td><code>str</code></td>
             <td>
                 <code>string</code>
@@ -8479,7 +8526,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SingleVariantUnion.x">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SingleVariantUnion.x">
+            <td>1</td>
             <td><code>x</code></td>
             <td>
                 <code>uint32</code>
@@ -8494,7 +8542,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StringBoolUnion.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StringBoolUnion.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -8502,6 +8551,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="StringBoolUnion.b">
+            <td>2</td>
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -8516,7 +8566,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StringUnion.unused">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StringUnion.unused">
+            <td>1</td>
             <td><code>unused</code></td>
             <td>
                 <code>uint8</code>
@@ -8524,6 +8575,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="StringUnion.s">
+            <td>2</td>
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -8531,6 +8583,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="StringUnion.u8">
+            <td>3</td>
             <td><code>u8</code></td>
             <td>
                 <code>uint8</code>
@@ -8545,7 +8598,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionAtTheBottom.unused1">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionAtTheBottom.unused1">
+            <td>1</td>
             <td><code>unused1</code></td>
             <td>
                 <code>uint8</code>
@@ -8553,6 +8607,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionAtTheBottom.unused2">
+            <td>2</td>
             <td><code>unused2</code></td>
             <td>
                 <code>uint8</code>
@@ -8560,6 +8615,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionAtTheBottom.tiny">
+            <td>3</td>
             <td><code>tiny</code></td>
             <td>
                 <code>uint8</code>
@@ -8574,7 +8630,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionInlinePadding.three_padding_bytes">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionInlinePadding.three_padding_bytes">
+            <td>1</td>
             <td><code>three_padding_bytes</code></td>
             <td>
                 <code>uint8</code>
@@ -8582,6 +8639,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionInlinePadding.two_padding_bytes">
+            <td>2</td>
             <td><code>two_padding_bytes</code></td>
             <td>
                 <code>uint16</code>
@@ -8589,6 +8647,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionInlinePadding.one_padding_byte">
+            <td>3</td>
             <td><code>one_padding_byte</code></td>
             <td>
                 <code>uint8[3]</code>
@@ -8603,7 +8662,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionOfTable.t">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionOfTable.t">
+            <td>1</td>
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
@@ -8618,7 +8678,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionOfUnion.unused1">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionOfUnion.unused1">
+            <td>1</td>
             <td><code>unused1</code></td>
             <td>
                 <code>uint8</code>
@@ -8626,6 +8687,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionOfUnion.size8align4">
+            <td>2</td>
             <td><code>size8align4</code></td>
             <td>
                 <code><a class='link' href='#UnionSize8Align4'>UnionSize8Align4</a></code>
@@ -8633,6 +8695,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionOfUnion.size12align4">
+            <td>3</td>
             <td><code>size12align4</code></td>
             <td>
                 <code><a class='link' href='#UnionSize12Align4'>UnionSize12Align4</a></code>
@@ -8640,6 +8703,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionOfUnion.unused2">
+            <td>4</td>
             <td><code>unused2</code></td>
             <td>
                 <code>uint8</code>
@@ -8647,6 +8711,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionOfUnion.size24align8">
+            <td>5</td>
             <td><code>size24align8</code></td>
             <td>
                 <code><a class='link' href='#UnionSize24Align8'>UnionSize24Align8</a></code>
@@ -8661,7 +8726,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionOfXUnionThenTableThenXUnionThenUnion.unused1">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionOfXUnionThenTableThenXUnionThenUnion.unused1">
+            <td>1</td>
             <td><code>unused1</code></td>
             <td>
                 <code>uint8</code>
@@ -8669,6 +8735,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionOfXUnionThenTableThenXUnionThenUnion.">
+            <td>2</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -8676,6 +8743,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionOfXUnionThenTableThenXUnionThenUnion.variant">
+            <td>3</td>
             <td><code>variant</code></td>
             <td>
                 <code><a class='link' href='#XUnionOfTableThenXUnionThenUnion'>XUnionOfTableThenXUnionThenUnion</a></code>
@@ -8690,7 +8758,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionSize12Align4.unused1">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionSize12Align4.unused1">
+            <td>1</td>
             <td><code>unused1</code></td>
             <td>
                 <code>uint8</code>
@@ -8698,6 +8767,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionSize12Align4.unused2">
+            <td>2</td>
             <td><code>unused2</code></td>
             <td>
                 <code>uint8</code>
@@ -8705,6 +8775,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionSize12Align4.unused3">
+            <td>3</td>
             <td><code>unused3</code></td>
             <td>
                 <code>uint8</code>
@@ -8712,6 +8783,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionSize12Align4.variant">
+            <td>4</td>
             <td><code>variant</code></td>
             <td>
                 <code>uint8[6]</code>
@@ -8726,7 +8798,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionSize24Align8.unused1">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionSize24Align8.unused1">
+            <td>1</td>
             <td><code>unused1</code></td>
             <td>
                 <code>uint8</code>
@@ -8734,6 +8807,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionSize24Align8.unused2">
+            <td>2</td>
             <td><code>unused2</code></td>
             <td>
                 <code>uint8</code>
@@ -8741,6 +8815,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionSize24Align8.unused3">
+            <td>3</td>
             <td><code>unused3</code></td>
             <td>
                 <code>uint8</code>
@@ -8748,6 +8823,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionSize24Align8.variant">
+            <td>4</td>
             <td><code>variant</code></td>
             <td>
                 <code><a class='link' href='#StructSize16Align8'>StructSize16Align8</a></code>
@@ -8762,7 +8838,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionSize36Align4.unused1">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionSize36Align4.unused1">
+            <td>1</td>
             <td><code>unused1</code></td>
             <td>
                 <code>uint8</code>
@@ -8770,6 +8847,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionSize36Align4.unused2">
+            <td>2</td>
             <td><code>unused2</code></td>
             <td>
                 <code>uint8</code>
@@ -8777,6 +8855,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionSize36Align4.unused3">
+            <td>3</td>
             <td><code>unused3</code></td>
             <td>
                 <code>uint8</code>
@@ -8784,6 +8863,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionSize36Align4.variant">
+            <td>4</td>
             <td><code>variant</code></td>
             <td>
                 <code>uint8[32]</code>
@@ -8798,7 +8878,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionSize8Align4.unused1">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionSize8Align4.unused1">
+            <td>1</td>
             <td><code>unused1</code></td>
             <td>
                 <code>uint8</code>
@@ -8806,6 +8887,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionSize8Align4.unused2">
+            <td>2</td>
             <td><code>unused2</code></td>
             <td>
                 <code>uint8</code>
@@ -8813,6 +8895,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionSize8Align4.variant">
+            <td>3</td>
             <td><code>variant</code></td>
             <td>
                 <code>uint32</code>
@@ -8827,7 +8910,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionWithBoundString.boundFiveStr">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionWithBoundString.boundFiveStr">
+            <td>1</td>
             <td><code>boundFiveStr</code></td>
             <td>
                 <code>string[5]</code>
@@ -8842,7 +8926,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionWithEmptyStruct.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionWithEmptyStruct.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#EmptyStruct'>EmptyStruct</a></code>
@@ -8850,6 +8935,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionWithEmptyStruct.force_alignment_of_8">
+            <td>2</td>
             <td><code>force_alignment_of_8</code></td>
             <td>
                 <code>uint64</code>
@@ -8864,7 +8950,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionWithRegression10Table.unused">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionWithRegression10Table.unused">
+            <td>1</td>
             <td><code>unused</code></td>
             <td>
                 <code>uint8</code>
@@ -8872,6 +8959,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionWithRegression10Table.">
+            <td>2</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -8879,6 +8967,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionWithRegression10Table.at_v2">
+            <td>3</td>
             <td><code>at_v2</code></td>
             <td>
                 <code><a class='link' href='#Regression10TableV2'>Regression10TableV2</a></code>
@@ -8893,7 +8982,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionWithVector.unused">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionWithVector.unused">
+            <td>1</td>
             <td><code>unused</code></td>
             <td>
                 <code>uint8</code>
@@ -8901,6 +8991,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionWithVector.vector_of_uint8">
+            <td>2</td>
             <td><code>vector_of_uint8</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -8908,6 +8999,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionWithVector.s">
+            <td>3</td>
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -8915,6 +9007,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionWithVector.vector_s3_a1">
+            <td>4</td>
             <td><code>vector_s3_a1</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StructSize3Align1'>StructSize3Align1</a>&gt;</code>
@@ -8922,6 +9015,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionWithVector.vector_s3_a2">
+            <td>5</td>
             <td><code>vector_s3_a2</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StructSize3Align2'>StructSize3Align2</a>&gt;</code>
@@ -8929,6 +9023,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionWithVector.handles">
+            <td>6</td>
             <td><code>handles</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
@@ -8936,6 +9031,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionWithVector.array_s3_a1">
+            <td>7</td>
             <td><code>array_s3_a1</code></td>
             <td>
                 <code>[2]</code>
@@ -8943,6 +9039,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionWithVector.array_s3_a2">
+            <td>8</td>
             <td><code>array_s3_a2</code></td>
             <td>
                 <code>[2]</code>
@@ -8950,6 +9047,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="UnionWithVector.vector_union">
+            <td>9</td>
             <td><code>vector_union</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#UnionSize8Align4'>UnionSize8Align4</a>&gt;</code>
@@ -8964,7 +9062,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionWithVectorOfVectors.v">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UnionWithVectorOfVectors.v">
+            <td>1</td>
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;vector&lt;<a class='link' href='#StructSize3Align1'>StructSize3Align1</a>&gt;&gt;</code>
@@ -8979,7 +9078,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VectorOfArrayOfEventInUnionWithReducedRights.h">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VectorOfArrayOfEventInUnionWithReducedRights.h">
+            <td>1</td>
             <td><code>h</code></td>
             <td>
                 <code>vector&lt;array&gt;[1]</code>
@@ -8994,7 +9094,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="XUnionOfTableThenXUnionThenUnion.variant">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="XUnionOfTableThenXUnionThenUnion.variant">
+            <td>1</td>
             <td><code>variant</code></td>
             <td>
                 <code><a class='link' href='#TableOfXUnionThenUnion'>TableOfXUnionThenUnion</a></code>
@@ -9009,7 +9110,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="XUnionOfUnion.variant">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="XUnionOfUnion.variant">
+            <td>1</td>
             <td><code>variant</code></td>
             <td>
                 <code><a class='link' href='#UnionAtTheBottom'>UnionAtTheBottom</a></code>
@@ -9024,7 +9126,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="XUnionWithEmptyStruct.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="XUnionWithEmptyStruct.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#EmptyStruct'>EmptyStruct</a></code>
@@ -9039,7 +9142,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="XUnionWithStruct.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="XUnionWithStruct.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#StructSize3Align1'>StructSize3Align1</a></code>
@@ -9054,7 +9158,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="XUnionWithUnions.u1">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="XUnionWithUnions.u1">
+            <td>1</td>
             <td><code>u1</code></td>
             <td>
                 <code><a class='link' href='#UnionSize8Align4'>UnionSize8Align4</a></code>
@@ -9062,6 +9167,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="XUnionWithUnions.u2">
+            <td>2</td>
             <td><code>u2</code></td>
             <td>
                 <code><a class='link' href='#UnionSize12Align4'>UnionSize12Align4</a></code>
@@ -9076,7 +9182,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="XUnionWithXUnion.xu">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="XUnionWithXUnion.xu">
+            <td>1</td>
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#XUnionWithStruct'>XUnionWithStruct</a></code>

@@ -232,7 +232,7 @@ Connect tokens.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OauthOpenIdConnect_GetIdTokenFromRefreshToken_Response.id_token">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OauthOpenIdConnect_GetIdTokenFromRefreshToken_Response.id_token">
             <td><code>id_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.tokens/'>fuchsia.identity.tokens</a>/<a class='link' href='../fuchsia.identity.tokens/#OpenIdToken'>OpenIdToken</a></code>
@@ -250,7 +250,7 @@ Connect tokens.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OauthOpenIdConnect_GetUserInfoFromAccessToken_Response.user_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OauthOpenIdConnect_GetUserInfoFromAccessToken_Response.user_info">
             <td><code>user_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.tokens/'>fuchsia.identity.tokens</a>/<a class='link' href='../fuchsia.identity.tokens/#OpenIdUserInfo'>OpenIdUserInfo</a></code>
@@ -268,7 +268,7 @@ Connect tokens.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Oauth_CreateRefreshToken_Response.refresh_token">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Oauth_CreateRefreshToken_Response.refresh_token">
             <td><code>refresh_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.tokens/'>fuchsia.identity.tokens</a>/<a class='link' href='../fuchsia.identity.tokens/#OauthRefreshToken'>OauthRefreshToken</a></code>
@@ -294,7 +294,7 @@ Connect tokens.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Oauth_GetAccessTokenFromRefreshToken_Response.access_token">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Oauth_GetAccessTokenFromRefreshToken_Response.access_token">
             <td><code>access_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.tokens/'>fuchsia.identity.tokens</a>/<a class='link' href='../fuchsia.identity.tokens/#OauthAccessToken'>OauthAccessToken</a></code>
@@ -439,7 +439,7 @@ Access Token.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OauthAccessTokenFromOauthRefreshTokenRequest.refresh_token">
             <td>1</td>
             <td><code>refresh_token</code></td>
@@ -481,7 +481,7 @@ default set of scopes defined by the implementation will be used.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OauthRefreshTokenRequest.account_id">
             <td>1</td>
             <td><code>account_id</code></td>
@@ -515,7 +515,7 @@ OpenID Connect ID token.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OpenIdTokenFromOauthRefreshTokenRequest.refresh_token">
             <td>1</td>
             <td><code>refresh_token</code></td>
@@ -549,7 +549,7 @@ Info response as defined by OpenID Connect.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OpenIdUserInfoFromOauthAccessTokenRequest.access_token">
             <td>1</td>
             <td><code>access_token</code></td>
@@ -571,7 +571,8 @@ Info response as defined by OpenID Connect.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OauthOpenIdConnect_GetIdTokenFromRefreshToken_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OauthOpenIdConnect_GetIdTokenFromRefreshToken_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#OauthOpenIdConnect_GetIdTokenFromRefreshToken_Response'>OauthOpenIdConnect_GetIdTokenFromRefreshToken_Response</a></code>
@@ -579,6 +580,7 @@ Info response as defined by OpenID Connect.</p>
             <td>
 </td>
         </tr><tr id="OauthOpenIdConnect_GetIdTokenFromRefreshToken_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -593,7 +595,8 @@ Info response as defined by OpenID Connect.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OauthOpenIdConnect_GetUserInfoFromAccessToken_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OauthOpenIdConnect_GetUserInfoFromAccessToken_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#OauthOpenIdConnect_GetUserInfoFromAccessToken_Response'>OauthOpenIdConnect_GetUserInfoFromAccessToken_Response</a></code>
@@ -601,6 +604,7 @@ Info response as defined by OpenID Connect.</p>
             <td>
 </td>
         </tr><tr id="OauthOpenIdConnect_GetUserInfoFromAccessToken_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -615,7 +619,8 @@ Info response as defined by OpenID Connect.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Oauth_CreateRefreshToken_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Oauth_CreateRefreshToken_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Oauth_CreateRefreshToken_Response'>Oauth_CreateRefreshToken_Response</a></code>
@@ -623,6 +628,7 @@ Info response as defined by OpenID Connect.</p>
             <td>
 </td>
         </tr><tr id="Oauth_CreateRefreshToken_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -637,7 +643,8 @@ Info response as defined by OpenID Connect.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Oauth_GetAccessTokenFromRefreshToken_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Oauth_GetAccessTokenFromRefreshToken_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Oauth_GetAccessTokenFromRefreshToken_Response'>Oauth_GetAccessTokenFromRefreshToken_Response</a></code>
@@ -645,6 +652,7 @@ Info response as defined by OpenID Connect.</p>
             <td>
 </td>
         </tr><tr id="Oauth_GetAccessTokenFromRefreshToken_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -659,7 +667,8 @@ Info response as defined by OpenID Connect.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Oauth_RevokeAccessToken_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Oauth_RevokeAccessToken_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Oauth_RevokeAccessToken_Response'>Oauth_RevokeAccessToken_Response</a></code>
@@ -667,6 +676,7 @@ Info response as defined by OpenID Connect.</p>
             <td>
 </td>
         </tr><tr id="Oauth_RevokeAccessToken_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -681,7 +691,8 @@ Info response as defined by OpenID Connect.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Oauth_RevokeRefreshToken_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Oauth_RevokeRefreshToken_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Oauth_RevokeRefreshToken_Response'>Oauth_RevokeRefreshToken_Response</a></code>
@@ -689,6 +700,7 @@ Info response as defined by OpenID Connect.</p>
             <td>
 </td>
         </tr><tr id="Oauth_RevokeRefreshToken_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -703,7 +715,8 @@ Info response as defined by OpenID Connect.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OpenIdConnect_RevokeIdToken_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OpenIdConnect_RevokeIdToken_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#OpenIdConnect_RevokeIdToken_Response'>OpenIdConnect_RevokeIdToken_Response</a></code>
@@ -711,6 +724,7 @@ Info response as defined by OpenID Connect.</p>
             <td>
 </td>
         </tr><tr id="OpenIdConnect_RevokeIdToken_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

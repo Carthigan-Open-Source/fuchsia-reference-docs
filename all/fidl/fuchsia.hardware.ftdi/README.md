@@ -49,7 +49,7 @@ to create an I2C bus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cBusLayout.scl">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cBusLayout.scl">
             <td><code>scl</code></td>
             <td>
                 <code>uint32</code>
@@ -89,7 +89,7 @@ a driver on the bus with the given VID, PID, DID.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cDevice.address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cDevice.address">
             <td><code>address</code></td>
             <td>
                 <code>uint32</code>

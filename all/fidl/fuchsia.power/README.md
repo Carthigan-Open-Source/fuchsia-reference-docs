@@ -333,7 +333,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BatteryInfo.status">
             <td>1</td>
             <td><code>status</code></td>
@@ -422,7 +422,8 @@ level status is known.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TimeRemaining.indeterminate">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TimeRemaining.indeterminate">
+            <td>1</td>
             <td><code>indeterminate</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -431,6 +432,7 @@ level status is known.</p>
 
 </td>
         </tr><tr id="TimeRemaining.battery_life">
+            <td>2</td>
             <td><code>battery_life</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -439,6 +441,7 @@ level status is known.</p>
 
 </td>
         </tr><tr id="TimeRemaining.full_charge">
+            <td>3</td>
             <td><code>full_charge</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>

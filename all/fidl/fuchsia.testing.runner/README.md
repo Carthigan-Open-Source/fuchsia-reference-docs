@@ -236,7 +236,7 @@ Put()s to <code>key</code> are queued up until they are read by a <code>Get()</c
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestResult.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestResult.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>

@@ -787,7 +787,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_DoRwByte_Response.read_byte">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_DoRwByte_Response.read_byte">
             <td><code>read_byte</code></td>
             <td>
                 <code>uint8</code>
@@ -805,7 +805,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_DoRwTxn_Response.txn">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_DoRwTxn_Response.txn">
             <td><code>txn</code></td>
             <td>
                 <code><a class='link' href='#SdioRwTxn'>SdioRwTxn</a></code>
@@ -823,7 +823,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_DoVendorControlRwByte_Response.read_byte">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_DoVendorControlRwByte_Response.read_byte">
             <td><code>read_byte</code></td>
             <td>
                 <code>uint8</code>
@@ -857,7 +857,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetBlockSize_Response.cur_blk_size">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetBlockSize_Response.cur_blk_size">
             <td><code>cur_blk_size</code></td>
             <td>
                 <code>uint16</code>
@@ -875,7 +875,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetDevHwInfo_Response.hw_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetDevHwInfo_Response.hw_info">
             <td><code>hw_info</code></td>
             <td>
                 <code><a class='link' href='#SdioHwInfo'>SdioHwInfo</a></code>
@@ -893,7 +893,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetInBandIntr_Response.irq">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetInBandIntr_Response.irq">
             <td><code>irq</code></td>
             <td>
                 <code>handle&lt;interrupt&gt;</code>
@@ -911,7 +911,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_IntrPending_Response.pending">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_IntrPending_Response.pending">
             <td><code>pending</code></td>
             <td>
                 <code>bool</code>
@@ -945,7 +945,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioDeviceHwInfo.num_funcs">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioDeviceHwInfo.num_funcs">
             <td><code>num_funcs</code></td>
             <td>
                 <code>uint32</code>
@@ -988,7 +988,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioDeviceHwInfo.num_funcs">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioDeviceHwInfo.num_funcs">
             <td><code>num_funcs</code></td>
             <td>
                 <code>uint32</code>
@@ -1031,7 +1031,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioFuncHwInfo.manufacturer_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioFuncHwInfo.manufacturer_id">
             <td><code>manufacturer_id</code></td>
             <td>
                 <code>uint32</code>
@@ -1081,7 +1081,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioFuncHwInfo.manufacturer_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioFuncHwInfo.manufacturer_id">
             <td><code>manufacturer_id</code></td>
             <td>
                 <code>uint32</code>
@@ -1131,7 +1131,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioHwInfo.dev_hw_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioHwInfo.dev_hw_info">
             <td><code>dev_hw_info</code></td>
             <td>
                 <code><a class='link' href='#SdioDeviceHwInfo'>SdioDeviceHwInfo</a></code>
@@ -1165,7 +1165,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioHwInfo.dev_hw_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioHwInfo.dev_hw_info">
             <td><code>dev_hw_info</code></td>
             <td>
                 <code><a class='link' href='#SdioDeviceHwInfo'>SdioDeviceHwInfo</a></code>
@@ -1199,7 +1199,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioRwTxn.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioRwTxn.addr">
             <td><code>addr</code></td>
             <td>
                 <code>uint32</code>
@@ -1276,7 +1276,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioRwTxn.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioRwTxn.addr">
             <td><code>addr</code></td>
             <td>
                 <code>uint32</code>
@@ -1353,7 +1353,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioRwTxnNew.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioRwTxnNew.addr">
             <td><code>addr</code></td>
             <td>
                 <code>uint32</code>
@@ -1596,7 +1596,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_DisableFnIntr_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_DisableFnIntr_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_DisableFnIntr_Response'>Device_DisableFnIntr_Response</a></code>
@@ -1604,6 +1605,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_DisableFnIntr_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1618,7 +1620,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_DisableFn_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_DisableFn_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_DisableFn_Response'>Device_DisableFn_Response</a></code>
@@ -1626,6 +1629,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_DisableFn_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1640,7 +1644,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_DoRwByte_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_DoRwByte_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_DoRwByte_Response'>Device_DoRwByte_Response</a></code>
@@ -1648,6 +1653,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_DoRwByte_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1662,7 +1668,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_DoRwTxn_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_DoRwTxn_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_DoRwTxn_Response'>Device_DoRwTxn_Response</a></code>
@@ -1670,6 +1677,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_DoRwTxn_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1684,7 +1692,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_DoVendorControlRwByte_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_DoVendorControlRwByte_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_DoVendorControlRwByte_Response'>Device_DoVendorControlRwByte_Response</a></code>
@@ -1692,6 +1701,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_DoVendorControlRwByte_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1706,7 +1716,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_EnableFnIntr_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_EnableFnIntr_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_EnableFnIntr_Response'>Device_EnableFnIntr_Response</a></code>
@@ -1714,6 +1725,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_EnableFnIntr_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1728,7 +1740,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_EnableFn_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_EnableFn_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_EnableFn_Response'>Device_EnableFn_Response</a></code>
@@ -1736,6 +1749,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_EnableFn_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1750,7 +1764,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetBlockSize_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetBlockSize_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetBlockSize_Response'>Device_GetBlockSize_Response</a></code>
@@ -1758,6 +1773,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetBlockSize_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1772,7 +1788,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetDevHwInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetDevHwInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetDevHwInfo_Response'>Device_GetDevHwInfo_Response</a></code>
@@ -1780,6 +1797,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetDevHwInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1794,7 +1812,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetInBandIntr_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetInBandIntr_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetInBandIntr_Response'>Device_GetInBandIntr_Response</a></code>
@@ -1802,6 +1821,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetInBandIntr_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1816,7 +1836,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_IntrPending_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_IntrPending_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_IntrPending_Response'>Device_IntrPending_Response</a></code>
@@ -1824,6 +1845,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_IntrPending_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1838,7 +1860,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_IoAbort_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_IoAbort_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_IoAbort_Response'>Device_IoAbort_Response</a></code>
@@ -1846,6 +1869,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_IoAbort_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1860,7 +1884,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_UpdateBlockSize_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_UpdateBlockSize_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_UpdateBlockSize_Response'>Device_UpdateBlockSize_Response</a></code>
@@ -1868,6 +1893,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_UpdateBlockSize_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Bar.two">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Bar.two">
             <td><code>two</code></td>
             <td>
                 <code><a class='link' href='../banjo.examples.order7/'>banjo.examples.order7</a>/<a class='link' href='../banjo.examples.order7/#Two'>Two</a></code>
@@ -78,7 +78,8 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Foo.code">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Foo.code">
+            <td>1</td>
             <td><code>code</code></td>
             <td>
                 <code>uint64</code>
@@ -86,6 +87,7 @@ Type: <code>int8</code>
             <td>
 </td>
         </tr><tr id="Foo.one">
+            <td>2</td>
             <td><code>one</code></td>
             <td>
                 <code><a class='link' href='../banjo.examples.order7/'>banjo.examples.order7</a>/<a class='link' href='../banjo.examples.order7/#One'>One</a></code>

@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ByteArray16.bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ByteArray16.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -35,7 +35,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ByteArray256.bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ByteArray256.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[256]</code>
@@ -53,7 +53,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ByteArray4096.bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ByteArray4096.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[4096]</code>

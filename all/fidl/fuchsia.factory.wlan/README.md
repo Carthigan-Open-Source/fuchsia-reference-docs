@@ -115,7 +115,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Iovar_Get_Response.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Iovar_Get_Response.result">
             <td><code>result</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16384]</code>
@@ -148,7 +148,8 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Iovar_Get_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Iovar_Get_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Iovar_Get_Response'>Iovar_Get_Response</a></code>
@@ -156,6 +157,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
             <td>
 </td>
         </tr><tr id="Iovar_Get_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -170,7 +172,8 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Iovar_Set_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Iovar_Set_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Iovar_Set_Response'>Iovar_Set_Response</a></code>
@@ -178,6 +181,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
             <td>
 </td>
         </tr><tr id="Iovar_Set_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

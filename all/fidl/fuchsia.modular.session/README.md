@@ -99,7 +99,7 @@ ZX_ERR_INVALID_ARGS if not present.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AgentServiceIndexEntry.service_name">
             <td>1</td>
             <td><code>service_name</code></td>
@@ -131,7 +131,7 @@ session shell, story shell, and agents.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AppConfig.url">
             <td>1</td>
             <td><code>url</code></td>
@@ -161,7 +161,7 @@ session shell, story shell, and agents.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BaseShellConfig.app_config">
             <td>1</td>
             <td><code>app_config</code></td>
@@ -196,7 +196,7 @@ Optional, if absent presumed to be false.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BasemgrConfig.enable_cobalt">
             <td>1</td>
             <td><code>enable_cobalt</code></td>
@@ -287,7 +287,7 @@ to launch sessionmgr with a particular configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ModularConfig.basemgr_config">
             <td>1</td>
             <td><code>basemgr_config</code></td>
@@ -315,7 +315,7 @@ to launch sessionmgr with a particular configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionShellConfig.app_config">
             <td>1</td>
             <td><code>app_config</code></td>
@@ -366,7 +366,7 @@ to launch sessionmgr with a particular configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionShellMapEntry.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -396,7 +396,7 @@ to launch sessionmgr with a particular configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionmgrConfig.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -523,7 +523,7 @@ observed to have crashed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StoryShellConfig.app_config">
             <td>1</td>
             <td><code>app_config</code></td>

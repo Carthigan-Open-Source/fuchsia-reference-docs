@@ -22,7 +22,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MyXUnionA.a">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MyXUnionA.a">
+            <td>1</td>
             <td><code>a</code></td>
             <td>
                 <code>uint64</code>
@@ -30,6 +31,7 @@
             <td>
 </td>
         </tr><tr id="MyXUnionA.b">
+            <td>2</td>
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#MyXUnionB'>MyXUnionB</a></code>
@@ -44,7 +46,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MyXUnionB.foo">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MyXUnionB.foo">
+            <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>uint32</code>
@@ -52,6 +55,7 @@
             <td>
 </td>
         </tr><tr id="MyXUnionB.bar">
+            <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>bool</code>

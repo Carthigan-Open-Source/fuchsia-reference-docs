@@ -32,7 +32,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ABSTRACT.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ABSTRACT.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -47,7 +48,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AND_EQ.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AND_EQ.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -62,7 +64,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ASYNC.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ASYNC.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -77,7 +80,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AUTO.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AUTO.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -92,7 +96,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BITOR.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BITOR.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -107,7 +112,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BYTES.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BYTES.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -122,7 +128,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CHAR.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CHAR.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -137,7 +144,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CLONE.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CLONE.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -152,7 +160,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CODING_TRAITS.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CODING_TRAITS.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -167,7 +176,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CONST_CAST.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CONST_CAST.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -182,7 +192,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="COVARIANT.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="COVARIANT.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -197,7 +208,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DECODER.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DECODER.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -212,7 +224,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DELETE.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DELETE.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -227,7 +240,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DYNAMIC_CAST.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DYNAMIC_CAST.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -242,7 +256,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DangerousMembers.f0">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DangerousMembers.f0">
+            <td>1</td>
             <td><code>f0</code></td>
             <td>
                 <code><a class='link' href='#ABSTRACT'>ABSTRACT</a></code>
@@ -250,6 +265,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f1">
+            <td>2</td>
             <td><code>f1</code></td>
             <td>
                 <code><a class='link' href='#AND_EQ'>AND_EQ</a></code>
@@ -257,6 +273,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f2">
+            <td>3</td>
             <td><code>f2</code></td>
             <td>
                 <code><a class='link' href='#ASYNC'>ASYNC</a></code>
@@ -264,6 +281,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f3">
+            <td>4</td>
             <td><code>f3</code></td>
             <td>
                 <code><a class='link' href='#AUTO'>AUTO</a></code>
@@ -271,6 +289,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f4">
+            <td>5</td>
             <td><code>f4</code></td>
             <td>
                 <code><a class='link' href='#BITOR'>BITOR</a></code>
@@ -278,6 +297,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f5">
+            <td>6</td>
             <td><code>f5</code></td>
             <td>
                 <code><a class='link' href='#BYTES'>BYTES</a></code>
@@ -285,6 +305,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f6">
+            <td>7</td>
             <td><code>f6</code></td>
             <td>
                 <code><a class='link' href='#CHAR'>CHAR</a></code>
@@ -292,6 +313,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f7">
+            <td>8</td>
             <td><code>f7</code></td>
             <td>
                 <code><a class='link' href='#CLONE'>CLONE</a></code>
@@ -299,6 +321,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f8">
+            <td>9</td>
             <td><code>f8</code></td>
             <td>
                 <code><a class='link' href='#CODING_TRAITS'>CODING_TRAITS</a></code>
@@ -306,6 +329,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f9">
+            <td>10</td>
             <td><code>f9</code></td>
             <td>
                 <code><a class='link' href='#CONST_CAST'>CONST_CAST</a></code>
@@ -313,6 +337,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f10">
+            <td>11</td>
             <td><code>f10</code></td>
             <td>
                 <code><a class='link' href='#COVARIANT'>COVARIANT</a></code>
@@ -320,6 +345,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f11">
+            <td>12</td>
             <td><code>f11</code></td>
             <td>
                 <code><a class='link' href='#DECODER'>DECODER</a></code>
@@ -327,6 +353,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f12">
+            <td>13</td>
             <td><code>f12</code></td>
             <td>
                 <code><a class='link' href='#DELETE'>DELETE</a></code>
@@ -334,6 +361,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f13">
+            <td>14</td>
             <td><code>f13</code></td>
             <td>
                 <code><a class='link' href='#DYNAMIC_CAST'>DYNAMIC_CAST</a></code>
@@ -341,6 +369,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f14">
+            <td>15</td>
             <td><code>f14</code></td>
             <td>
                 <code><a class='link' href='#ENSURE_VALUES_INSTANTIATED'>ENSURE_VALUES_INSTANTIATED</a></code>
@@ -348,6 +377,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f15">
+            <td>16</td>
             <td><code>f15</code></td>
             <td>
                 <code><a class='link' href='#EXPLICIT'>EXPLICIT</a></code>
@@ -355,6 +385,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f16">
+            <td>17</td>
             <td><code>f16</code></td>
             <td>
                 <code><a class='link' href='#EXTERNAL'>EXTERNAL</a></code>
@@ -362,6 +393,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f17">
+            <td>18</td>
             <td><code>f17</code></td>
             <td>
                 <code><a class='link' href='#FIDL_TYPE'>FIDL_TYPE</a></code>
@@ -369,6 +401,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f18">
+            <td>19</td>
             <td><code>f18</code></td>
             <td>
                 <code><a class='link' href='#FN'>FN</a></code>
@@ -376,6 +409,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f19">
+            <td>20</td>
             <td><code>f19</code></td>
             <td>
                 <code><a class='link' href='#FUNC'>FUNC</a></code>
@@ -383,6 +417,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f20">
+            <td>21</td>
             <td><code>f20</code></td>
             <td>
                 <code><a class='link' href='#GO'>GO</a></code>
@@ -390,6 +425,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f21">
+            <td>22</td>
             <td><code>f21</code></td>
             <td>
                 <code><a class='link' href='#IF'>IF</a></code>
@@ -397,6 +433,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f22">
+            <td>23</td>
             <td><code>f22</code></td>
             <td>
                 <code><a class='link' href='#IN'>IN</a></code>
@@ -404,6 +441,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f23">
+            <td>24</td>
             <td><code>f23</code></td>
             <td>
                 <code><a class='link' href='#INT16'>INT16</a></code>
@@ -411,6 +449,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f24">
+            <td>25</td>
             <td><code>f24</code></td>
             <td>
                 <code><a class='link' href='#INTERFACE'>INTERFACE</a></code>
@@ -418,6 +457,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f25">
+            <td>26</td>
             <td><code>f25</code></td>
             <td>
                 <code><a class='link' href='#LHS'>LHS</a></code>
@@ -425,6 +465,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f26">
+            <td>27</td>
             <td><code>f26</code></td>
             <td>
                 <code><a class='link' href='#LOOP'>LOOP</a></code>
@@ -432,6 +473,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f27">
+            <td>28</td>
             <td><code>f27</code></td>
             <td>
                 <code><a class='link' href='#MIXIN'>MIXIN</a></code>
@@ -439,6 +481,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f28">
+            <td>29</td>
             <td><code>f28</code></td>
             <td>
                 <code><a class='link' href='#MUT'>MUT</a></code>
@@ -446,6 +489,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f29">
+            <td>30</td>
             <td><code>f29</code></td>
             <td>
                 <code><a class='link' href='#NEW'>NEW</a></code>
@@ -453,6 +497,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f30">
+            <td>31</td>
             <td><code>f30</code></td>
             <td>
                 <code><a class='link' href='#NOT'>NOT</a></code>
@@ -460,6 +505,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f31">
+            <td>32</td>
             <td><code>f31</code></td>
             <td>
                 <code><a class='link' href='#NUM'>NUM</a></code>
@@ -467,6 +513,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f32">
+            <td>33</td>
             <td><code>f32</code></td>
             <td>
                 <code><a class='link' href='#OK'>OK</a></code>
@@ -474,6 +521,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f33">
+            <td>34</td>
             <td><code>f33</code></td>
             <td>
                 <code><a class='link' href='#OR'>OR</a></code>
@@ -481,6 +529,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f34">
+            <td>35</td>
             <td><code>f34</code></td>
             <td>
                 <code><a class='link' href='#PART'>PART</a></code>
@@ -488,6 +537,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f35">
+            <td>36</td>
             <td><code>f35</code></td>
             <td>
                 <code><a class='link' href='#PROTECTED'>PROTECTED</a></code>
@@ -495,6 +545,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f36">
+            <td>37</td>
             <td><code>f36</code></td>
             <td>
                 <code><a class='link' href='#PURE'>PURE</a></code>
@@ -502,6 +553,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f37">
+            <td>38</td>
             <td><code>f37</code></td>
             <td>
                 <code><a class='link' href='#REINTERPRET_CAST'>REINTERPRET_CAST</a></code>
@@ -509,6 +561,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f38">
+            <td>39</td>
             <td><code>f38</code></td>
             <td>
                 <code><a class='link' href='#RETURN'>RETURN</a></code>
@@ -516,6 +569,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f39">
+            <td>40</td>
             <td><code>f39</code></td>
             <td>
                 <code><a class='link' href='#SELECT'>SELECT</a></code>
@@ -523,6 +577,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f40">
+            <td>41</td>
             <td><code>f40</code></td>
             <td>
                 <code><a class='link' href='#SET_CONTROLLER'>SET_CONTROLLER</a></code>
@@ -530,6 +585,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f41">
+            <td>42</td>
             <td><code>f41</code></td>
             <td>
                 <code><a class='link' href='#SOME'>SOME</a></code>
@@ -537,6 +593,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f42">
+            <td>43</td>
             <td><code>f42</code></td>
             <td>
                 <code><a class='link' href='#STREAM'>STREAM</a></code>
@@ -544,6 +601,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f43">
+            <td>44</td>
             <td><code>f43</code></td>
             <td>
                 <code><a class='link' href='#SUPER'>SUPER</a></code>
@@ -551,6 +609,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f44">
+            <td>45</td>
             <td><code>f44</code></td>
             <td>
                 <code><a class='link' href='#THIS'>THIS</a></code>
@@ -558,6 +617,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f45">
+            <td>46</td>
             <td><code>f45</code></td>
             <td>
                 <code><a class='link' href='#TRAIT'>TRAIT</a></code>
@@ -565,6 +625,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f46">
+            <td>47</td>
             <td><code>f46</code></td>
             <td>
                 <code><a class='link' href='#TYPEID'>TYPEID</a></code>
@@ -572,6 +633,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f47">
+            <td>48</td>
             <td><code>f47</code></td>
             <td>
                 <code><a class='link' href='#UINT32'>UINT32</a></code>
@@ -579,6 +641,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f48">
+            <td>49</td>
             <td><code>f48</code></td>
             <td>
                 <code><a class='link' href='#UNKNOWN'>UNKNOWN</a></code>
@@ -586,6 +649,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f49">
+            <td>50</td>
             <td><code>f49</code></td>
             <td>
                 <code><a class='link' href='#UNSIGNED'>UNSIGNED</a></code>
@@ -593,6 +657,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f50">
+            <td>51</td>
             <td><code>f50</code></td>
             <td>
                 <code><a class='link' href='#VALUE'>VALUE</a></code>
@@ -600,6 +665,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f51">
+            <td>52</td>
             <td><code>f51</code></td>
             <td>
                 <code><a class='link' href='#VAR'>VAR</a></code>
@@ -607,6 +673,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f52">
+            <td>53</td>
             <td><code>f52</code></td>
             <td>
                 <code><a class='link' href='#VOLATILE'>VOLATILE</a></code>
@@ -614,6 +681,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f53">
+            <td>54</td>
             <td><code>f53</code></td>
             <td>
                 <code><a class='link' href='#WHILE'>WHILE</a></code>
@@ -621,6 +689,7 @@
             <td>
 </td>
         </tr><tr id="DangerousMembers.f54">
+            <td>55</td>
             <td><code>f54</code></td>
             <td>
                 <code><a class='link' href='#XUNION'>XUNION</a></code>
@@ -635,7 +704,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ENSURE_VALUES_INSTANTIATED.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ENSURE_VALUES_INSTANTIATED.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -650,7 +720,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EXPLICIT.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EXPLICIT.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -665,7 +736,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EXTERNAL.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EXTERNAL.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -680,7 +752,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FIDL_TYPE.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FIDL_TYPE.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -695,7 +768,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FN.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FN.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -710,7 +784,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FUNC.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FUNC.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -725,7 +800,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="GO.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GO.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -740,7 +816,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="IF.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="IF.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -755,7 +832,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="IN.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="IN.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -770,7 +848,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="INT16.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="INT16.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -785,7 +864,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="INTERFACE.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="INTERFACE.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -800,7 +880,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LHS.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LHS.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -815,7 +896,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LOOP.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LOOP.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -830,7 +912,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MIXIN.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MIXIN.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -845,7 +928,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MUT.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MUT.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -860,7 +944,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NEW.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NEW.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -875,7 +960,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NOT.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NOT.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -890,7 +976,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NUM.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NUM.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -905,7 +992,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OK.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OK.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -920,7 +1008,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OR.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OR.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -935,7 +1024,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PART.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PART.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -950,7 +1040,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PROTECTED.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PROTECTED.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -965,7 +1056,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PURE.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PURE.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -980,7 +1072,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="REINTERPRET_CAST.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="REINTERPRET_CAST.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -995,7 +1088,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RETURN.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RETURN.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1010,7 +1104,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SELECT.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SELECT.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1025,7 +1120,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SET_CONTROLLER.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SET_CONTROLLER.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1040,7 +1136,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SOME.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SOME.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1055,7 +1152,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="STREAM.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="STREAM.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1070,7 +1168,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SUPER.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SUPER.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1085,7 +1184,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="THIS.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="THIS.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1100,7 +1200,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TRAIT.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TRAIT.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1115,7 +1216,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TYPEID.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TYPEID.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1130,7 +1232,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UINT32.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UINT32.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1145,7 +1248,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UNKNOWN.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UNKNOWN.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1160,7 +1264,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UNSIGNED.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UNSIGNED.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1175,7 +1280,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VALUE.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VALUE.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1190,7 +1296,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VAR.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VAR.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1205,7 +1312,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VOLATILE.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VOLATILE.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1220,7 +1328,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WHILE.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WHILE.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>
@@ -1235,7 +1344,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="XUNION.member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="XUNION.member">
+            <td>1</td>
             <td><code>member</code></td>
             <td>
                 <code><a class='link' href='#membertype'>membertype</a></code>

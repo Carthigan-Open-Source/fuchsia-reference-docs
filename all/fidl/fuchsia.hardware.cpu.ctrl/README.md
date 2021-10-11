@@ -100,7 +100,7 @@ domain.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuPerformanceStateInfo.frequency_hz">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuPerformanceStateInfo.frequency_hz">
             <td><code>frequency_hz</code></td>
             <td>
                 <code>int64</code>
@@ -127,7 +127,7 @@ domain.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetPerformanceStateInfo_Response.info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetPerformanceStateInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#CpuPerformanceStateInfo'>CpuPerformanceStateInfo</a></code>
@@ -152,7 +152,8 @@ domain.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetPerformanceStateInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetPerformanceStateInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetPerformanceStateInfo_Response'>Device_GetPerformanceStateInfo_Response</a></code>
@@ -160,6 +161,7 @@ domain.</p>
             <td>
 </td>
         </tr><tr id="Device_GetPerformanceStateInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

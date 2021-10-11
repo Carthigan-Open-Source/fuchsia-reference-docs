@@ -1088,7 +1088,7 @@ callback</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountAuthState.account_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountAuthState.account_id">
             <td><code>account_id</code></td>
             <td>
                 <code><a class='link' href='#AccountId'>AccountId</a></code>
@@ -1118,7 +1118,7 @@ will receive.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountListenerOptions.initial_state">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountListenerOptions.initial_state">
             <td><code>initial_state</code></td>
             <td>
                 <code>bool</code>
@@ -1197,7 +1197,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_GetAccountAuthStates_Response.account_auth_states">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_GetAccountAuthStates_Response.account_auth_states">
             <td><code>account_auth_states</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AccountAuthState'>AccountAuthState</a>&gt;[128]</code>
@@ -1215,7 +1215,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_GetAccountMetadata_Response.metadata">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_GetAccountMetadata_Response.metadata">
             <td><code>metadata</code></td>
             <td>
                 <code><a class='link' href='#AccountMetadata'>AccountMetadata</a></code>
@@ -1241,7 +1241,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_GetAuthenticationMechanisms_Response.auth_mechanisms">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_GetAuthenticationMechanisms_Response.auth_mechanisms">
             <td><code>auth_mechanisms</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AuthMechanismProperties'>AuthMechanismProperties</a>&gt;[16]</code>
@@ -1259,7 +1259,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_ProvisionNewAccount_Response.account_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_ProvisionNewAccount_Response.account_id">
             <td><code>account_id</code></td>
             <td>
                 <code><a class='link' href='#AccountId'>AccountId</a></code>
@@ -1293,7 +1293,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Account_CreateAuthMechanismEnrollment_Response.enrollment_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Account_CreateAuthMechanismEnrollment_Response.enrollment_id">
             <td><code>enrollment_id</code></td>
             <td>
                 <code><a class='link' href='#AuthMechanismEnrollmentId'>AuthMechanismEnrollmentId</a></code>
@@ -1311,7 +1311,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Account_GetAuthMechanismEnrollments_Response.enrollments">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Account_GetAuthMechanismEnrollments_Response.enrollments">
             <td><code>enrollments</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AuthMechanismEnrollmentMetadata'>AuthMechanismEnrollmentMetadata</a>&gt;[32]</code>
@@ -1337,7 +1337,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Account_GetDefaultPersona_Response.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Account_GetDefaultPersona_Response.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#PersonaId'>PersonaId</a></code>
@@ -1381,7 +1381,7 @@ reported over listener interfaces. By default no changes will be reported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthChangeGranularity.summary_changes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthChangeGranularity.summary_changes">
             <td><code>summary_changes</code></td>
             <td>
                 <code>bool</code>
@@ -1422,7 +1422,7 @@ be reported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthMechanismEnrollmentMetadata.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthMechanismEnrollmentMetadata.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#AuthMechanismEnrollmentId'>AuthMechanismEnrollmentId</a></code>
@@ -1452,7 +1452,7 @@ fingerprint authenticator.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthMechanismProperties.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthMechanismProperties.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#AuthMechanismId'>AuthMechanismId</a></code>
@@ -1483,7 +1483,7 @@ assessment and its timeliness.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthState.scenario">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthState.scenario">
             <td><code>scenario</code></td>
             <td>
                 <code><a class='link' href='#Scenario'>Scenario</a></code>
@@ -1531,7 +1531,7 @@ engaged.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthTarget_GetAuthState_Response.auth_state">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthTarget_GetAuthState_Response.auth_state">
             <td><code>auth_state</code></td>
             <td>
                 <code><a class='link' href='#AuthState'>AuthState</a></code>
@@ -1558,7 +1558,7 @@ engaged.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InitialAccountState.account_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InitialAccountState.account_id">
             <td><code>account_id</code></td>
             <td>
                 <code><a class='link' href='#AccountId'>AccountId</a></code>
@@ -1597,7 +1597,7 @@ created.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Scenario.include_test">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Scenario.include_test">
             <td><code>include_test</code></td>
             <td>
                 <code>bool</code>
@@ -1904,7 +1904,7 @@ account is locked.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AccountMetadata.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1928,7 +1928,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_DeprecatedGetAccount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_DeprecatedGetAccount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_DeprecatedGetAccount_Response'>AccountManager_DeprecatedGetAccount_Response</a></code>
@@ -1936,6 +1937,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="AccountManager_DeprecatedGetAccount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1950,7 +1952,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_DeprecatedProvisionNewAccount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_DeprecatedProvisionNewAccount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_DeprecatedProvisionNewAccount_Response'>AccountManager_DeprecatedProvisionNewAccount_Response</a></code>
@@ -1958,6 +1961,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="AccountManager_DeprecatedProvisionNewAccount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1972,7 +1976,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_GetAccountAuthStates_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_GetAccountAuthStates_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_GetAccountAuthStates_Response'>AccountManager_GetAccountAuthStates_Response</a></code>
@@ -1980,6 +1985,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="AccountManager_GetAccountAuthStates_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1994,7 +2000,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_GetAccountMetadata_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_GetAccountMetadata_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_GetAccountMetadata_Response'>AccountManager_GetAccountMetadata_Response</a></code>
@@ -2002,6 +2009,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="AccountManager_GetAccountMetadata_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2016,7 +2024,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_GetAccount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_GetAccount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_GetAccount_Response'>AccountManager_GetAccount_Response</a></code>
@@ -2024,6 +2033,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="AccountManager_GetAccount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2038,7 +2048,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_GetAuthenticationMechanisms_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_GetAuthenticationMechanisms_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_GetAuthenticationMechanisms_Response'>AccountManager_GetAuthenticationMechanisms_Response</a></code>
@@ -2046,6 +2057,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="AccountManager_GetAuthenticationMechanisms_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2060,7 +2072,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_ProvisionNewAccount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_ProvisionNewAccount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_ProvisionNewAccount_Response'>AccountManager_ProvisionNewAccount_Response</a></code>
@@ -2068,6 +2081,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="AccountManager_ProvisionNewAccount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2082,7 +2096,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_RegisterAccountListener_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_RegisterAccountListener_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_RegisterAccountListener_Response'>AccountManager_RegisterAccountListener_Response</a></code>
@@ -2090,6 +2105,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="AccountManager_RegisterAccountListener_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2104,7 +2120,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_RemoveAccount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_RemoveAccount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_RemoveAccount_Response'>AccountManager_RemoveAccount_Response</a></code>
@@ -2112,6 +2129,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="AccountManager_RemoveAccount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2126,7 +2144,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_CreateAuthMechanismEnrollment_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Account_CreateAuthMechanismEnrollment_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_CreateAuthMechanismEnrollment_Response'>Account_CreateAuthMechanismEnrollment_Response</a></code>
@@ -2134,6 +2153,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="Account_CreateAuthMechanismEnrollment_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2148,7 +2168,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_GetAuthMechanismEnrollments_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Account_GetAuthMechanismEnrollments_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_GetAuthMechanismEnrollments_Response'>Account_GetAuthMechanismEnrollments_Response</a></code>
@@ -2156,6 +2177,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="Account_GetAuthMechanismEnrollments_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2170,7 +2192,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_GetDataDirectory_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Account_GetDataDirectory_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_GetDataDirectory_Response'>Account_GetDataDirectory_Response</a></code>
@@ -2178,6 +2201,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="Account_GetDataDirectory_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2192,7 +2216,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_GetDefaultPersona_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Account_GetDefaultPersona_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_GetDefaultPersona_Response'>Account_GetDefaultPersona_Response</a></code>
@@ -2200,6 +2225,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="Account_GetDefaultPersona_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2214,7 +2240,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_GetPersona_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Account_GetPersona_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_GetPersona_Response'>Account_GetPersona_Response</a></code>
@@ -2222,6 +2249,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="Account_GetPersona_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2236,7 +2264,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_Lock_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Account_Lock_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_Lock_Response'>Account_Lock_Response</a></code>
@@ -2244,6 +2273,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="Account_Lock_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2258,7 +2288,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_RemoveAuthMechanismEnrollment_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Account_RemoveAuthMechanismEnrollment_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_RemoveAuthMechanismEnrollment_Response'>Account_RemoveAuthMechanismEnrollment_Response</a></code>
@@ -2266,6 +2297,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="Account_RemoveAuthMechanismEnrollment_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2280,7 +2312,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AuthTarget_GetAuthState_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AuthTarget_GetAuthState_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AuthTarget_GetAuthState_Response'>AuthTarget_GetAuthState_Response</a></code>
@@ -2288,6 +2321,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="AuthTarget_GetAuthState_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2302,7 +2336,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AuthTarget_RegisterAuthListener_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AuthTarget_RegisterAuthListener_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AuthTarget_RegisterAuthListener_Response'>AuthTarget_RegisterAuthListener_Response</a></code>
@@ -2310,6 +2345,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="AuthTarget_RegisterAuthListener_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2324,7 +2360,8 @@ accounts on a single device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Persona_GetTokenManager_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Persona_GetTokenManager_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Persona_GetTokenManager_Response'>Persona_GetTokenManager_Response</a></code>
@@ -2332,6 +2369,7 @@ accounts on a single device.</p>
             <td>
 </td>
         </tr><tr id="Persona_GetTokenManager_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

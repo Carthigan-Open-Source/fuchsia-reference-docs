@@ -162,7 +162,7 @@ the transaction to infer which field is present. See flexible_test.cc.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FlexibleTable.want_more_than_30_bytes_at_ordinal_3">
             <td>1</td>
             <td><code>want_more_than_30_bytes_at_ordinal_3</code></td>
@@ -191,7 +191,8 @@ the transaction to infer which field is present. See flexible_test.cc.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FlexibleXUnion.want_more_than_30_bytes">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FlexibleXUnion.want_more_than_30_bytes">
+            <td>1</td>
             <td><code>want_more_than_30_bytes</code></td>
             <td>
                 <code>uint8[30]</code>
@@ -199,6 +200,7 @@ the transaction to infer which field is present. See flexible_test.cc.</p>
             <td>
 </td>
         </tr><tr id="FlexibleXUnion.want_more_than_4_handles">
+            <td>2</td>
             <td><code>want_more_than_4_handles</code></td>
             <td>
                 <code>handle[4]</code>
@@ -213,7 +215,8 @@ the transaction to infer which field is present. See flexible_test.cc.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StrictBoundedXUnion.v">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StrictBoundedXUnion.v">
+            <td>1</td>
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[200]</code>
@@ -228,7 +231,8 @@ the transaction to infer which field is present. See flexible_test.cc.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StrictUnboundedXUnion.v">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StrictUnboundedXUnion.v">
+            <td>1</td>
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>

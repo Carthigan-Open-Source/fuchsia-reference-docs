@@ -96,7 +96,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Argument.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Argument.name">
             <td><code>name</code></td>
             <td>
                 <code>string[256]</code>
@@ -125,7 +125,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Record.timestamp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Record.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -170,7 +170,8 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.signed_int">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.signed_int">
+            <td>1</td>
             <td><code>signed_int</code></td>
             <td>
                 <code>int64</code>
@@ -179,6 +180,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 </td>
         </tr><tr id="Value.unsigned_int">
+            <td>2</td>
             <td><code>unsigned_int</code></td>
             <td>
                 <code>uint64</code>
@@ -187,6 +189,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 </td>
         </tr><tr id="Value.floating">
+            <td>3</td>
             <td><code>floating</code></td>
             <td>
                 <code>float64</code>
@@ -195,6 +198,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 </td>
         </tr><tr id="Value.text">
+            <td>4</td>
             <td><code>text</code></td>
             <td>
                 <code>string[32768]</code>

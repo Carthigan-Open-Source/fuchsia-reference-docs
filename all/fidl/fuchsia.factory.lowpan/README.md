@@ -190,7 +190,8 @@ using the given interface name.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FactoryLookup_Lookup_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FactoryLookup_Lookup_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryLookup_Lookup_Response'>FactoryLookup_Lookup_Response</a></code>
@@ -198,6 +199,7 @@ using the given interface name.</p>
             <td>
 </td>
         </tr><tr id="FactoryLookup_Lookup_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ServiceError'>ServiceError</a></code>
@@ -212,7 +214,8 @@ using the given interface name.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FactoryRegister_Register_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FactoryRegister_Register_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryRegister_Register_Response'>FactoryRegister_Register_Response</a></code>
@@ -220,6 +223,7 @@ using the given interface name.</p>
             <td>
 </td>
         </tr><tr id="FactoryRegister_Register_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ServiceError'>ServiceError</a></code>

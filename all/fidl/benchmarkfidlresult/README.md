@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorSyntaxResponse.ptrs">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorSyntaxResponse.ptrs">
             <td><code>ptrs</code></td>
             <td>
                 <code>int64</code>
@@ -83,7 +83,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorSyntaxResultStruct.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorSyntaxResultStruct.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#ErrorSyntaxResult'>ErrorSyntaxResult</a></code>
@@ -108,7 +108,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ErrorSyntaxResult.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ErrorSyntaxResult.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ErrorSyntaxResponse'>ErrorSyntaxResponse</a></code>
@@ -116,6 +117,7 @@
             <td>
 </td>
         </tr><tr id="ErrorSyntaxResult.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>

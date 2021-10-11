@@ -99,7 +99,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamConfig.width">
             <td>1</td>
             <td><code>width</code></td>
@@ -128,7 +128,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VirtualCameraDevice_AddToDeviceWatcher_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VirtualCameraDevice_AddToDeviceWatcher_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#VirtualCameraDevice_AddToDeviceWatcher_Response'>VirtualCameraDevice_AddToDeviceWatcher_Response</a></code>
@@ -136,6 +137,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="VirtualCameraDevice_AddToDeviceWatcher_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

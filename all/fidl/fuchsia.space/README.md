@@ -85,7 +85,8 @@ when the commit completes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Manager_Gc_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Manager_Gc_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Manager_Gc_Response'>Manager_Gc_Response</a></code>
@@ -93,6 +94,7 @@ when the commit completes.</p>
             <td>
 </td>
         </tr><tr id="Manager_Gc_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>

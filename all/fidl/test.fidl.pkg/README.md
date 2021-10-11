@@ -130,7 +130,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Harness_ConnectPackage_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Harness_ConnectPackage_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Harness_ConnectPackage_Response'>Harness_ConnectPackage_Response</a></code>
@@ -138,6 +139,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Harness_ConnectPackage_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ConnectError'>ConnectError</a></code>

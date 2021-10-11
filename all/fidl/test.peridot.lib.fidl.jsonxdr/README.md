@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayData.string">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayData.string">
             <td><code>string</code></td>
             <td>
                 <code>[10]</code>
@@ -147,7 +147,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalData.string">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalData.string">
             <td><code>string</code></td>
             <td>
                 <code>string?</code>
@@ -181,7 +181,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalRepeatedOptionalData.string">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalRepeatedOptionalData.string">
             <td><code>string</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
@@ -215,7 +215,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalRepeatedRequiredData.string">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalRepeatedRequiredData.string">
             <td><code>string</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
@@ -345,7 +345,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RequiredData.string">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RequiredData.string">
             <td><code>string</code></td>
             <td>
                 <code>string</code>
@@ -475,7 +475,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RequiredRepeatedOptionalData.string">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RequiredRepeatedOptionalData.string">
             <td><code>string</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -509,7 +509,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RequiredRepeatedRequiredData.string">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RequiredRepeatedRequiredData.string">
             <td><code>string</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -639,7 +639,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct.item">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct.item">
             <td><code>item</code></td>
             <td>
                 <code>int32</code>
@@ -693,7 +693,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FillWithDefaultValues.string">
             <td>1</td>
             <td><code>string</code></td>
@@ -817,7 +817,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ObjectWithOptionalFields.string">
             <td>1</td>
             <td><code>string</code></td>
@@ -870,7 +870,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Union.int32">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Union.int32">
+            <td>1</td>
             <td><code>int32</code></td>
             <td>
                 <code>int32</code>
@@ -878,6 +879,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Union.string">
+            <td>2</td>
             <td><code>string</code></td>
             <td>
                 <code>string</code>

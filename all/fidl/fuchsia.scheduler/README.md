@@ -176,7 +176,7 @@ device-specific tuning and/or runtime system goals.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuSet.mask">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuSet.mask">
             <td><code>mask</code></td>
             <td>
                 <code>uint64[8]</code>

@@ -123,7 +123,7 @@ to setup the testing environment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchService.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchService.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -162,7 +162,7 @@ Virtual devices are mounted on /vdev.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VirtualDevice.path">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VirtualDevice.path">
             <td><code>path</code></td>
             <td>
                 <code>string</code>
@@ -199,7 +199,7 @@ Virtual devices are mounted on /vdev.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EnvironmentOptions.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -264,7 +264,7 @@ If none provided, log printing is disabled by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LoggerOptions.enabled">
             <td>1</td>
             <td><code>enabled</code></td>

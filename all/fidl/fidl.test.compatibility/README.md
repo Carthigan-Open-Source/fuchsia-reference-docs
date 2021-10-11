@@ -484,7 +484,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArraysStruct.bools">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArraysStruct.bools">
             <td><code>bools</code></td>
             <td>
                 <code>bool[3]</code>
@@ -702,7 +702,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Echo_EchoArraysWithError_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Echo_EchoArraysWithError_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#ArraysStruct'>ArraysStruct</a></code>
@@ -728,7 +728,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Echo_EchoStructWithError_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Echo_EchoStructWithError_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Struct'>Struct</a></code>
@@ -746,7 +746,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Echo_EchoTableWithError_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Echo_EchoTableWithError_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#AllTypesTable'>AllTypesTable</a></code>
@@ -764,7 +764,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Echo_EchoVectorsWithError_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Echo_EchoVectorsWithError_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#VectorsStruct'>VectorsStruct</a></code>
@@ -782,7 +782,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Echo_EchoXunionsWithError_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Echo_EchoXunionsWithError_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AllTypesXunion'>AllTypesXunion</a>&gt;</code>
@@ -800,7 +800,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct.primitive_types">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Struct.primitive_types">
             <td><code>primitive_types</code></td>
             <td>
                 <code><a class='link' href='#primitive_types'>primitive_types</a></code>
@@ -1018,7 +1018,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorsStruct.bools">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorsStruct.bools">
             <td><code>bools</code></td>
             <td>
                 <code>vector&lt;bool&gt;[3]</code>
@@ -1236,7 +1236,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="arrays.b_0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="arrays.b_0">
             <td><code>b_0</code></td>
             <td>
                 <code>bool[1]</code>
@@ -1438,7 +1438,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="arrays_2d.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="arrays_2d.b">
             <td><code>b</code></td>
             <td>
                 <code>[3]</code>
@@ -1544,7 +1544,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="default_values.b1">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="default_values.b1">
             <td><code>b1</code></td>
             <td>
                 <code>bool</code>
@@ -1658,7 +1658,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="handles.handle_handle">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="handles.handle_handle">
             <td><code>handle_handle</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -1884,7 +1884,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="primitive_types.b">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="primitive_types.b">
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -1982,7 +1982,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="strings.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="strings.s">
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -2040,7 +2040,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="structs.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="structs.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a></code>
@@ -2074,7 +2074,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="this_is_a_struct.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="this_is_a_struct.s">
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -2100,7 +2100,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="unions.u">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="unions.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#this_is_a_union'>this_is_a_union</a></code>
@@ -2126,7 +2126,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="vectors.b_0">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="vectors.b_0">
             <td><code>b_0</code></td>
             <td>
                 <code>vector&lt;bool&gt;</code>
@@ -3522,7 +3522,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AllTypesTable.bool_member">
             <td>1</td>
             <td><code>bool_member</code></td>
@@ -3702,7 +3702,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="this_is_a_table.s">
             <td>1</td>
             <td><code>s</code></td>
@@ -3723,7 +3723,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AllTypesXunion.bool_member">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AllTypesXunion.bool_member">
+            <td>1</td>
             <td><code>bool_member</code></td>
             <td>
                 <code>bool</code>
@@ -3731,6 +3732,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.int8_member">
+            <td>2</td>
             <td><code>int8_member</code></td>
             <td>
                 <code>int8</code>
@@ -3738,6 +3740,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.int16_member">
+            <td>3</td>
             <td><code>int16_member</code></td>
             <td>
                 <code>int16</code>
@@ -3745,6 +3748,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.int32_member">
+            <td>4</td>
             <td><code>int32_member</code></td>
             <td>
                 <code>int32</code>
@@ -3752,6 +3756,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.int64_member">
+            <td>5</td>
             <td><code>int64_member</code></td>
             <td>
                 <code>int64</code>
@@ -3759,6 +3764,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.uint8_member">
+            <td>6</td>
             <td><code>uint8_member</code></td>
             <td>
                 <code>uint8</code>
@@ -3766,6 +3772,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.uint16_member">
+            <td>7</td>
             <td><code>uint16_member</code></td>
             <td>
                 <code>uint16</code>
@@ -3773,6 +3780,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.uint32_member">
+            <td>8</td>
             <td><code>uint32_member</code></td>
             <td>
                 <code>uint32</code>
@@ -3780,6 +3788,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.uint64_member">
+            <td>9</td>
             <td><code>uint64_member</code></td>
             <td>
                 <code>uint64</code>
@@ -3787,6 +3796,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.float32_member">
+            <td>10</td>
             <td><code>float32_member</code></td>
             <td>
                 <code>float32</code>
@@ -3794,6 +3804,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.float64_member">
+            <td>11</td>
             <td><code>float64_member</code></td>
             <td>
                 <code>float64</code>
@@ -3801,6 +3812,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.enum_member">
+            <td>12</td>
             <td><code>enum_member</code></td>
             <td>
                 <code><a class='link' href='#default_enum'>default_enum</a></code>
@@ -3808,6 +3820,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.bits_member">
+            <td>13</td>
             <td><code>bits_member</code></td>
             <td>
                 <code><a class='link' href='#default_bits'>default_bits</a></code>
@@ -3815,6 +3828,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.handle_member">
+            <td>14</td>
             <td><code>handle_member</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -3822,6 +3836,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.string_member">
+            <td>15</td>
             <td><code>string_member</code></td>
             <td>
                 <code>string</code>
@@ -3829,6 +3844,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.struct_member">
+            <td>16</td>
             <td><code>struct_member</code></td>
             <td>
                 <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a></code>
@@ -3836,6 +3852,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.union_member">
+            <td>17</td>
             <td><code>union_member</code></td>
             <td>
                 <code><a class='link' href='#this_is_a_union'>this_is_a_union</a></code>
@@ -3843,6 +3860,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.array_member">
+            <td>18</td>
             <td><code>array_member</code></td>
             <td>
                 <code>uint32[3]</code>
@@ -3850,6 +3868,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.vector_member">
+            <td>19</td>
             <td><code>vector_member</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
@@ -3857,6 +3876,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.table_member">
+            <td>20</td>
             <td><code>table_member</code></td>
             <td>
                 <code><a class='link' href='#this_is_a_table'>this_is_a_table</a></code>
@@ -3864,6 +3884,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="AllTypesXunion.xunion_member">
+            <td>21</td>
             <td><code>xunion_member</code></td>
             <td>
                 <code><a class='link' href='#this_is_a_xunion'>this_is_a_xunion</a></code>
@@ -3878,7 +3899,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoArraysWithError_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoArraysWithError_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Echo_EchoArraysWithError_Response'>Echo_EchoArraysWithError_Response</a></code>
@@ -3886,6 +3908,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Echo_EchoArraysWithError_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#default_enum'>default_enum</a></code>
@@ -3900,7 +3923,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoMinimalWithError_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoMinimalWithError_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Echo_EchoMinimalWithError_Response'>Echo_EchoMinimalWithError_Response</a></code>
@@ -3908,6 +3932,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Echo_EchoMinimalWithError_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>
@@ -3922,7 +3947,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoStructWithError_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoStructWithError_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Echo_EchoStructWithError_Response'>Echo_EchoStructWithError_Response</a></code>
@@ -3930,6 +3956,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Echo_EchoStructWithError_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#default_enum'>default_enum</a></code>
@@ -3944,7 +3971,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoTableWithError_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoTableWithError_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Echo_EchoTableWithError_Response'>Echo_EchoTableWithError_Response</a></code>
@@ -3952,6 +3980,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Echo_EchoTableWithError_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#default_enum'>default_enum</a></code>
@@ -3966,7 +3995,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoVectorsWithError_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoVectorsWithError_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Echo_EchoVectorsWithError_Response'>Echo_EchoVectorsWithError_Response</a></code>
@@ -3974,6 +4004,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Echo_EchoVectorsWithError_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#default_enum'>default_enum</a></code>
@@ -3988,7 +4019,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoXunionsWithError_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Echo_EchoXunionsWithError_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Echo_EchoXunionsWithError_Response'>Echo_EchoXunionsWithError_Response</a></code>
@@ -3996,6 +4028,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Echo_EchoXunionsWithError_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#default_enum'>default_enum</a></code>
@@ -4010,7 +4043,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="this_is_a_union.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="this_is_a_union.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -4018,6 +4052,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="this_is_a_union.b">
+            <td>2</td>
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
@@ -4032,7 +4067,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="this_is_a_xunion.s">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="this_is_a_xunion.s">
+            <td>1</td>
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -4040,6 +4076,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="this_is_a_xunion.b">
+            <td>2</td>
             <td><code>b</code></td>
             <td>
                 <code>bool</code>

@@ -1156,7 +1156,7 @@ constraints from multiple participants.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraints.usage">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraints.usage">
             <td><code>usage</code></td>
             <td>
                 <code><a class='link' href='#BufferUsage'>BufferUsage</a></code>
@@ -1311,7 +1311,7 @@ constraints from multiple participants.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraints.usage">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraints.usage">
             <td><code>usage</code></td>
             <td>
                 <code><a class='link' href='#BufferUsage'>BufferUsage</a></code>
@@ -1463,7 +1463,7 @@ BufferCollectionConstraints) are retained.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraintsAuxBuffers.need_clear_aux_buffers_for_secure">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraintsAuxBuffers.need_clear_aux_buffers_for_secure">
             <td><code>need_clear_aux_buffers_for_secure</code></td>
             <td>
                 <code>bool</code>
@@ -1506,7 +1506,7 @@ need_clear_aux_buffers_for_secure true.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraintsAuxBuffers.need_clear_aux_buffers_for_secure">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraintsAuxBuffers.need_clear_aux_buffers_for_secure">
             <td><code>need_clear_aux_buffers_for_secure</code></td>
             <td>
                 <code>bool</code>
@@ -1550,7 +1550,7 @@ need_clear_aux_buffers_for_secure true.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionInfo.buffer_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionInfo.buffer_count">
             <td><code>buffer_count</code></td>
             <td>
                 <code>uint32</code>
@@ -1606,7 +1606,7 @@ This property is only present when the buffers are backed by VMOs.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionInfo_2.buffer_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionInfo_2.buffer_count">
             <td><code>buffer_count</code></td>
             <td>
                 <code>uint32</code>
@@ -1654,7 +1654,7 @@ parameter to BufferCollectionToken.Duplicate() calls.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionInfo_2.buffer_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionInfo_2.buffer_count">
             <td><code>buffer_count</code></td>
             <td>
                 <code>uint32</code>
@@ -1703,7 +1703,7 @@ Buffers of each type are described by their own tables.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferFormat.tag">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferFormat.tag">
             <td><code>tag</code></td>
             <td>
                 <code>uint32</code>
@@ -1732,7 +1732,7 @@ no other value is correct.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemoryConstraints.min_size_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemoryConstraints.min_size_bytes">
             <td><code>min_size_bytes</code></td>
             <td>
                 <code>uint32</code>
@@ -1826,7 +1826,7 @@ memory is allocated on should leave this field 0.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemoryConstraints.min_size_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemoryConstraints.min_size_bytes">
             <td><code>min_size_bytes</code></td>
             <td>
                 <code>uint32</code>
@@ -1920,7 +1920,7 @@ memory is allocated on should leave this field 0.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemorySettings.size_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemorySettings.size_bytes">
             <td><code>size_bytes</code></td>
             <td>
                 <code>uint32</code>
@@ -1972,7 +1972,7 @@ See above in this file for heap identifier values.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemorySettings.size_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemorySettings.size_bytes">
             <td><code>size_bytes</code></td>
             <td>
                 <code>uint32</code>
@@ -2024,7 +2024,7 @@ See above in this file for heap identifier values.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferUsage.none">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferUsage.none">
             <td><code>none</code></td>
             <td>
                 <code>uint32</code>
@@ -2074,7 +2074,7 @@ See above in this file for heap identifier values.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferUsage.none">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferUsage.none">
             <td><code>none</code></td>
             <td>
                 <code>uint32</code>
@@ -2127,7 +2127,7 @@ Parametric color spaces may require additional properties.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorSpace.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorSpace.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ColorSpaceType'>ColorSpaceType</a></code>
@@ -2148,7 +2148,7 @@ Parametric color spaces may require additional properties.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorSpace.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorSpace.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ColorSpaceType'>ColorSpaceType</a></code>
@@ -2166,7 +2166,7 @@ Parametric color spaces may require additional properties.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FormatModifier.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FormatModifier.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -2188,7 +2188,7 @@ compatibility reasons.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FormatModifier.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FormatModifier.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -2211,7 +2211,7 @@ compatibility reasons.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -2276,7 +2276,7 @@ Defaults to 1 if not specified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -2341,7 +2341,7 @@ Defaults to 1 if not specified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormatConstraints.pixel_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormatConstraints.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
@@ -2613,7 +2613,7 @@ dimensions / alternate required bounds for another main aspect ratio.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormatConstraints.pixel_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormatConstraints.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
@@ -2885,7 +2885,7 @@ dimensions / alternate required bounds for another main aspect ratio.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat_2.pixel_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat_2.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
@@ -3004,7 +3004,7 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat_2.pixel_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat_2.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
@@ -3122,7 +3122,7 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImagePlane.byte_offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImagePlane.byte_offset">
             <td><code>byte_offset</code></td>
             <td>
                 <code>uint32</code>
@@ -3151,7 +3151,7 @@ Only meaningful for linear buffer formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImagePlane.byte_offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImagePlane.byte_offset">
             <td><code>byte_offset</code></td>
             <td>
                 <code>uint32</code>
@@ -3181,7 +3181,7 @@ Only meaningful for linear buffer formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageSpec.min_width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageSpec.min_width">
             <td><code>min_width</code></td>
             <td>
                 <code>uint32</code>
@@ -3238,7 +3238,7 @@ Defaults to 1 if not specified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageSpec.min_width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageSpec.min_width">
             <td><code>min_width</code></td>
             <td>
                 <code>uint32</code>
@@ -3294,7 +3294,7 @@ Defaults to 1 if not specified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhysicalSecureHeap.heap">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhysicalSecureHeap.heap">
             <td><code>heap</code></td>
             <td>
                 <code><a class='link' href='#HeapType'>HeapType</a></code>
@@ -3331,7 +3331,7 @@ Defaults to 1 if not specified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhysicalSecureHeaps.heaps_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhysicalSecureHeaps.heaps_count">
             <td><code>heaps_count</code></td>
             <td>
                 <code>uint32</code>
@@ -3362,7 +3362,7 @@ Parametric pixel formats may require additional properties.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PixelFormat.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PixelFormat.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PixelFormatType'>PixelFormatType</a></code>
@@ -3401,7 +3401,7 @@ Parametric pixel formats may require additional properties.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PixelFormat.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PixelFormat.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PixelFormatType'>PixelFormatType</a></code>
@@ -3437,7 +3437,7 @@ Parametric pixel formats may require additional properties.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SecureMem_GetPhysicalSecureHeaps_Response.heaps">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SecureMem_GetPhysicalSecureHeaps_Response.heaps">
             <td><code>heaps</code></td>
             <td>
                 <code><a class='link' href='#PhysicalSecureHeaps'>PhysicalSecureHeaps</a></code>
@@ -3463,7 +3463,7 @@ Parametric pixel formats may require additional properties.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferInfo.settings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferInfo.settings">
             <td><code>settings</code></td>
             <td>
                 <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
@@ -3489,7 +3489,7 @@ Parametric pixel formats may require additional properties.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferInfo.settings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferInfo.settings">
             <td><code>settings</code></td>
             <td>
                 <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
@@ -3520,7 +3520,7 @@ struct:</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferSettings.buffer_settings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferSettings.buffer_settings">
             <td><code>buffer_settings</code></td>
             <td>
                 <code><a class='link' href='#BufferMemorySettings'>BufferMemorySettings</a></code>
@@ -3564,7 +3564,7 @@ struct:</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferSettings.buffer_settings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferSettings.buffer_settings">
             <td><code>buffer_settings</code></td>
             <td>
                 <code><a class='link' href='#BufferMemorySettings'>BufferMemorySettings</a></code>
@@ -3603,7 +3603,7 @@ buffers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SysmemMetadata.vid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SysmemMetadata.vid">
             <td><code>vid</code></td>
             <td>
                 <code>uint32</code>
@@ -3645,7 +3645,7 @@ buffers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VmoBuffer.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VmoBuffer.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;?</code>
@@ -3678,7 +3678,7 @@ BufferMemorySettings.size_bytes before the end of the VMO.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VmoBuffer.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VmoBuffer.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;?</code>
@@ -4335,7 +4335,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SecureMem_GetPhysicalSecureHeaps_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SecureMem_GetPhysicalSecureHeaps_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SecureMem_GetPhysicalSecureHeaps_Response'>SecureMem_GetPhysicalSecureHeaps_Response</a></code>
@@ -4343,6 +4344,7 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
             <td>
 </td>
         </tr><tr id="SecureMem_GetPhysicalSecureHeaps_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -4357,7 +4359,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SecureMem_SetPhysicalSecureHeaps_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SecureMem_SetPhysicalSecureHeaps_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SecureMem_SetPhysicalSecureHeaps_Response'>SecureMem_SetPhysicalSecureHeaps_Response</a></code>
@@ -4365,6 +4368,7 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
             <td>
 </td>
         </tr><tr id="SecureMem_SetPhysicalSecureHeaps_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
