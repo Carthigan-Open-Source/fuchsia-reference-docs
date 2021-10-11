@@ -364,7 +364,7 @@ as the index to SetInput.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrequencyInfo.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrequencyInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>uint8[30]</code>
@@ -397,7 +397,8 @@ as the index to SetInput.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Disable_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_Disable_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Disable_Response'>Device_Disable_Response</a></code>
@@ -405,6 +406,7 @@ as the index to SetInput.</p>
             <td>
 </td>
         </tr><tr id="Device_Disable_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -419,7 +421,8 @@ as the index to SetInput.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Enable_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_Enable_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Enable_Response'>Device_Enable_Response</a></code>
@@ -427,6 +430,7 @@ as the index to SetInput.</p>
             <td>
 </td>
         </tr><tr id="Device_Enable_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

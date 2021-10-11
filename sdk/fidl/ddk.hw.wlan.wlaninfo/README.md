@@ -19,7 +19,7 @@ de facto industry standard.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanInfoBandInfo.band">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanInfoBandInfo.band">
             <td><code>band</code></td>
             <td>
                 <code><a class='link' href='#WlanInfoBand'>WlanInfoBand</a></code>
@@ -99,7 +99,7 @@ n = 1-14</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanInfoChannelList.base_freq">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanInfoChannelList.base_freq">
             <td><code>base_freq</code></td>
             <td>
                 <code>uint16</code>

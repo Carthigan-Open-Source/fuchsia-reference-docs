@@ -210,7 +210,7 @@ A precondition for running the test was not satisfied.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Case.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -243,7 +243,7 @@ If the member is omitted, the test is assumed to be enabled.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Invocation.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -277,7 +277,7 @@ back as is by <code>OnTestCaseStarted</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Result.status">
             <td>1</td>
             <td><code>status</code></td>
@@ -299,7 +299,7 @@ back as is by <code>OnTestCaseStarted</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RunOptions.include_disabled_tests">
             <td>1</td>
             <td><code>include_disabled_tests</code></td>
@@ -342,7 +342,7 @@ implementation.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StdHandles.out">
             <td>1</td>
             <td><code>out</code></td>

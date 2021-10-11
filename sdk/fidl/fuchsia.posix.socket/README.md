@@ -10139,7 +10139,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastInterface_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastInterface_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
@@ -10157,7 +10157,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastLoopback_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastLoopback_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10175,7 +10175,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastTtl_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastTtl_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -10193,7 +10193,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpPacketInfo_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpPacketInfo_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10211,7 +10211,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpReceiveTypeOfService_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpReceiveTypeOfService_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10229,7 +10229,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpTtl_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpTtl_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -10247,7 +10247,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpTypeOfService_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpTypeOfService_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -10265,7 +10265,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastHops_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastHops_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -10283,7 +10283,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastInterface_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastInterface_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
@@ -10301,7 +10301,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastLoopback_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastLoopback_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10319,7 +10319,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6Only_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6Only_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10337,7 +10337,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6ReceiveTrafficClass_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6ReceiveTrafficClass_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10355,7 +10355,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6TrafficClass_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6TrafficClass_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -10373,7 +10373,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetPeerName_Response.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetPeerName_Response.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
@@ -10391,7 +10391,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetSockName_Response.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_BaseSocketGetSockName_Response.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
@@ -10569,7 +10569,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpMulticastInterface_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpMulticastInterface_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
@@ -10587,7 +10587,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpMulticastLoopback_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpMulticastLoopback_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10605,7 +10605,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpMulticastTtl_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpMulticastTtl_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -10623,7 +10623,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpPacketInfo_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpPacketInfo_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10641,7 +10641,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpReceiveTypeOfService_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpReceiveTypeOfService_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10659,7 +10659,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpTtl_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpTtl_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -10677,7 +10677,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpTypeOfService_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpTypeOfService_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -10695,7 +10695,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastHops_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastHops_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -10713,7 +10713,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastInterface_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastInterface_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
@@ -10731,7 +10731,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastLoopback_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastLoopback_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10749,7 +10749,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6Only_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6Only_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10767,7 +10767,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10785,7 +10785,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6TrafficClass_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetIpv6TrafficClass_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -10803,7 +10803,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetPeerName_Response.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetPeerName_Response.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
@@ -10821,7 +10821,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetSockName_Response.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseNetworkSocket_GetSockName_Response.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
@@ -10959,7 +10959,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetAcceptConn_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetAcceptConn_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -10977,7 +10977,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetBindToDevice_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetBindToDevice_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
@@ -10995,7 +10995,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetBroadcast_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetBroadcast_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -11021,7 +11021,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetKeepAlive_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetKeepAlive_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -11039,7 +11039,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetLinger_Response.linger">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetLinger_Response.linger">
             <td><code>linger</code></td>
             <td>
                 <code>bool</code>
@@ -11065,7 +11065,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetNoCheck_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetNoCheck_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -11083,7 +11083,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetOutOfBandInline_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetOutOfBandInline_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -11101,7 +11101,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetReceiveBuffer_Response.value_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetReceiveBuffer_Response.value_bytes">
             <td><code>value_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -11119,7 +11119,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetReuseAddress_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetReuseAddress_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -11137,7 +11137,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetReusePort_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetReusePort_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -11155,7 +11155,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetSendBuffer_Response.value_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetSendBuffer_Response.value_bytes">
             <td><code>value_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -11173,7 +11173,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetTimestamp_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseSocket_GetTimestamp_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -11279,7 +11279,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocket_GetInfo_Response.domain">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocket_GetInfo_Response.domain">
             <td><code>domain</code></td>
             <td>
                 <code><a class='link' href='#Domain'>Domain</a></code>
@@ -11305,7 +11305,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocket_RecvMsg_Response.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocket_RecvMsg_Response.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a>?</code>
@@ -11347,7 +11347,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocket_SendMsg_Response.len">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocket_SendMsg_Response.len">
             <td><code>len</code></td>
             <td>
                 <code>int64</code>
@@ -11374,7 +11374,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IpMulticastMembership.iface">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IpMulticastMembership.iface">
             <td><code>iface</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
@@ -11412,7 +11412,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6MulticastMembership.iface">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6MulticastMembership.iface">
             <td><code>iface</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
@@ -11440,7 +11440,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_DatagramSocket_Response.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_DatagramSocket_Response.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocket'>DatagramSocket</a></code>
@@ -11458,7 +11458,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_InterfaceIndexToName_Response.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_InterfaceIndexToName_Response.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#name'>name</a></code>
@@ -11476,7 +11476,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_InterfaceNameToFlags_Response.flags">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_InterfaceNameToFlags_Response.flags">
             <td><code>flags</code></td>
             <td>
                 <code><a class='link' href='#InterfaceFlags'>InterfaceFlags</a></code>
@@ -11494,7 +11494,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_InterfaceNameToIndex_Response.index">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_InterfaceNameToIndex_Response.index">
             <td><code>index</code></td>
             <td>
                 <code>uint64</code>
@@ -11512,7 +11512,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_StreamSocket_Response.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_StreamSocket_Response.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket'>StreamSocket</a></code>
@@ -11530,7 +11530,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_Accept_Response.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_Accept_Response.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a>?</code>
@@ -11556,7 +11556,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetInfo_Response.domain">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetInfo_Response.domain">
             <td><code>domain</code></td>
             <td>
                 <code><a class='link' href='#Domain'>Domain</a></code>
@@ -11582,7 +11582,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpCongestion_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpCongestion_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#TcpCongestionControl'>TcpCongestionControl</a></code>
@@ -11600,7 +11600,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpCork_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpCork_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -11618,7 +11618,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpDeferAccept_Response.value_secs">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpDeferAccept_Response.value_secs">
             <td><code>value_secs</code></td>
             <td>
                 <code>uint32</code>
@@ -11636,7 +11636,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpInfo_Response.info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#TcpInfo'>TcpInfo</a></code>
@@ -11654,7 +11654,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpKeepAliveCount_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpKeepAliveCount_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -11672,7 +11672,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpKeepAliveIdle_Response.value_secs">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpKeepAliveIdle_Response.value_secs">
             <td><code>value_secs</code></td>
             <td>
                 <code>uint32</code>
@@ -11690,7 +11690,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpKeepAliveInterval_Response.value_secs">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpKeepAliveInterval_Response.value_secs">
             <td><code>value_secs</code></td>
             <td>
                 <code>uint32</code>
@@ -11708,7 +11708,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpLinger_Response.value_secs">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpLinger_Response.value_secs">
             <td><code>value_secs</code></td>
             <td>
                 <code><a class='link' href='#OptionalUint32'>OptionalUint32</a></code>
@@ -11726,7 +11726,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpMaxSegment_Response.value_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpMaxSegment_Response.value_bytes">
             <td><code>value_bytes</code></td>
             <td>
                 <code>uint32</code>
@@ -11744,7 +11744,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpNoDelay_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpNoDelay_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -11762,7 +11762,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpQuickAck_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpQuickAck_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -11780,7 +11780,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpSynCount_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpSynCount_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -11798,7 +11798,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpUserTimeout_Response.value_millis">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpUserTimeout_Response.value_millis">
             <td><code>value_millis</code></td>
             <td>
                 <code>uint32</code>
@@ -11816,7 +11816,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpWindowClamp_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket_GetTcpWindowClamp_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -12161,7 +12161,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InterfaceAddresses.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -12223,7 +12223,7 @@ operation.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### SendControlData  {#SendControlData data-text="SendControlData"}
@@ -12236,7 +12236,7 @@ operation.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### TcpInfo  {#TcpInfo data-text="TcpInfo"}
@@ -12249,7 +12249,7 @@ operation.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TcpInfo.state">
             <td>1</td>
             <td><code>state</code></td>
@@ -12710,7 +12710,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_AddIpMembership_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_AddIpMembership_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_AddIpMembership_Response'>BaseNetworkSocket_AddIpMembership_Response</a></code>
@@ -12718,6 +12719,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_AddIpMembership_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12732,7 +12734,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_AddIpv6Membership_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_AddIpv6Membership_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_AddIpv6Membership_Response'>BaseNetworkSocket_AddIpv6Membership_Response</a></code>
@@ -12740,6 +12743,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_AddIpv6Membership_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12754,7 +12758,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketAddIpMembership_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketAddIpMembership_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketAddIpMembership_Response'>BaseNetworkSocket_BaseSocketAddIpMembership_Response</a></code>
@@ -12762,6 +12767,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketAddIpMembership_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12776,7 +12782,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketAddIpv6Membership_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketAddIpv6Membership_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketAddIpv6Membership_Response'>BaseNetworkSocket_BaseSocketAddIpv6Membership_Response</a></code>
@@ -12784,6 +12791,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketAddIpv6Membership_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12798,7 +12806,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketBind_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketBind_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketBind_Response'>BaseNetworkSocket_BaseSocketBind_Response</a></code>
@@ -12806,6 +12815,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketBind_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12820,7 +12830,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketConnect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketConnect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketConnect_Response'>BaseNetworkSocket_BaseSocketConnect_Response</a></code>
@@ -12828,6 +12839,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketConnect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12842,7 +12854,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketDisconnect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketDisconnect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketDisconnect_Response'>BaseNetworkSocket_BaseSocketDisconnect_Response</a></code>
@@ -12850,6 +12863,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketDisconnect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12864,7 +12878,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketDropIpMembership_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketDropIpMembership_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketDropIpMembership_Response'>BaseNetworkSocket_BaseSocketDropIpMembership_Response</a></code>
@@ -12872,6 +12887,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketDropIpMembership_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12886,7 +12902,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketDropIpv6Membership_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketDropIpv6Membership_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketDropIpv6Membership_Response'>BaseNetworkSocket_BaseSocketDropIpv6Membership_Response</a></code>
@@ -12894,6 +12911,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketDropIpv6Membership_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12908,7 +12926,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpMulticastInterface_Response'>BaseNetworkSocket_BaseSocketGetIpMulticastInterface_Response</a></code>
@@ -12916,6 +12935,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12930,7 +12950,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastLoopback_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastLoopback_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpMulticastLoopback_Response'>BaseNetworkSocket_BaseSocketGetIpMulticastLoopback_Response</a></code>
@@ -12938,6 +12959,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastLoopback_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12952,7 +12974,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastTtl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastTtl_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpMulticastTtl_Response'>BaseNetworkSocket_BaseSocketGetIpMulticastTtl_Response</a></code>
@@ -12960,6 +12983,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpMulticastTtl_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12974,7 +12998,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpPacketInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpPacketInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpPacketInfo_Response'>BaseNetworkSocket_BaseSocketGetIpPacketInfo_Response</a></code>
@@ -12982,6 +13007,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpPacketInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -12996,7 +13022,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpReceiveTypeOfService_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpReceiveTypeOfService_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpReceiveTypeOfService_Response'>BaseNetworkSocket_BaseSocketGetIpReceiveTypeOfService_Response</a></code>
@@ -13004,6 +13031,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpReceiveTypeOfService_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13018,7 +13046,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpTtl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpTtl_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpTtl_Response'>BaseNetworkSocket_BaseSocketGetIpTtl_Response</a></code>
@@ -13026,6 +13055,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpTtl_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13040,7 +13070,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpTypeOfService_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpTypeOfService_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpTypeOfService_Response'>BaseNetworkSocket_BaseSocketGetIpTypeOfService_Response</a></code>
@@ -13048,6 +13079,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpTypeOfService_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13062,7 +13094,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastHops_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastHops_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpv6MulticastHops_Response'>BaseNetworkSocket_BaseSocketGetIpv6MulticastHops_Response</a></code>
@@ -13070,6 +13103,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastHops_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13084,7 +13118,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpv6MulticastInterface_Response'>BaseNetworkSocket_BaseSocketGetIpv6MulticastInterface_Response</a></code>
@@ -13092,6 +13127,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13106,7 +13142,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastLoopback_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastLoopback_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpv6MulticastLoopback_Response'>BaseNetworkSocket_BaseSocketGetIpv6MulticastLoopback_Response</a></code>
@@ -13114,6 +13151,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6MulticastLoopback_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13128,7 +13166,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6Only_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6Only_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpv6Only_Response'>BaseNetworkSocket_BaseSocketGetIpv6Only_Response</a></code>
@@ -13136,6 +13175,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6Only_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13150,7 +13190,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6ReceiveTrafficClass_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6ReceiveTrafficClass_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpv6ReceiveTrafficClass_Response'>BaseNetworkSocket_BaseSocketGetIpv6ReceiveTrafficClass_Response</a></code>
@@ -13158,6 +13199,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6ReceiveTrafficClass_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13172,7 +13214,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6TrafficClass_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6TrafficClass_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetIpv6TrafficClass_Response'>BaseNetworkSocket_BaseSocketGetIpv6TrafficClass_Response</a></code>
@@ -13180,6 +13223,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetIpv6TrafficClass_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13194,7 +13238,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetPeerName_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetPeerName_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetPeerName_Response'>BaseNetworkSocket_BaseSocketGetPeerName_Response</a></code>
@@ -13202,6 +13247,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetPeerName_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13216,7 +13262,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetSockName_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketGetSockName_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketGetSockName_Response'>BaseNetworkSocket_BaseSocketGetSockName_Response</a></code>
@@ -13224,6 +13271,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketGetSockName_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13238,7 +13286,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpMulticastInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpMulticastInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpMulticastInterface_Response'>BaseNetworkSocket_BaseSocketSetIpMulticastInterface_Response</a></code>
@@ -13246,6 +13295,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpMulticastInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13260,7 +13310,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpMulticastLoopback_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpMulticastLoopback_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpMulticastLoopback_Response'>BaseNetworkSocket_BaseSocketSetIpMulticastLoopback_Response</a></code>
@@ -13268,6 +13319,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpMulticastLoopback_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13282,7 +13334,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpMulticastTtl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpMulticastTtl_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpMulticastTtl_Response'>BaseNetworkSocket_BaseSocketSetIpMulticastTtl_Response</a></code>
@@ -13290,6 +13343,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpMulticastTtl_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13304,7 +13358,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpPacketInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpPacketInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpPacketInfo_Response'>BaseNetworkSocket_BaseSocketSetIpPacketInfo_Response</a></code>
@@ -13312,6 +13367,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpPacketInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13326,7 +13382,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpReceiveTypeOfService_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpReceiveTypeOfService_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpReceiveTypeOfService_Response'>BaseNetworkSocket_BaseSocketSetIpReceiveTypeOfService_Response</a></code>
@@ -13334,6 +13391,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpReceiveTypeOfService_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13348,7 +13406,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpTtl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpTtl_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpTtl_Response'>BaseNetworkSocket_BaseSocketSetIpTtl_Response</a></code>
@@ -13356,6 +13415,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpTtl_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13370,7 +13430,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpTypeOfService_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpTypeOfService_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpTypeOfService_Response'>BaseNetworkSocket_BaseSocketSetIpTypeOfService_Response</a></code>
@@ -13378,6 +13439,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpTypeOfService_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13392,7 +13454,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6MulticastHops_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6MulticastHops_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpv6MulticastHops_Response'>BaseNetworkSocket_BaseSocketSetIpv6MulticastHops_Response</a></code>
@@ -13400,6 +13463,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6MulticastHops_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13414,7 +13478,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6MulticastInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6MulticastInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpv6MulticastInterface_Response'>BaseNetworkSocket_BaseSocketSetIpv6MulticastInterface_Response</a></code>
@@ -13422,6 +13487,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6MulticastInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13436,7 +13502,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6MulticastLoopback_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6MulticastLoopback_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpv6MulticastLoopback_Response'>BaseNetworkSocket_BaseSocketSetIpv6MulticastLoopback_Response</a></code>
@@ -13444,6 +13511,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6MulticastLoopback_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13458,7 +13526,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6Only_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6Only_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpv6Only_Response'>BaseNetworkSocket_BaseSocketSetIpv6Only_Response</a></code>
@@ -13466,6 +13535,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6Only_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13480,7 +13550,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6ReceiveTrafficClass_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6ReceiveTrafficClass_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpv6ReceiveTrafficClass_Response'>BaseNetworkSocket_BaseSocketSetIpv6ReceiveTrafficClass_Response</a></code>
@@ -13488,6 +13559,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6ReceiveTrafficClass_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13502,7 +13574,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6TrafficClass_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6TrafficClass_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketSetIpv6TrafficClass_Response'>BaseNetworkSocket_BaseSocketSetIpv6TrafficClass_Response</a></code>
@@ -13510,6 +13583,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketSetIpv6TrafficClass_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13524,7 +13598,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketShutdown2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketShutdown2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketShutdown2_Response'>BaseNetworkSocket_BaseSocketShutdown2_Response</a></code>
@@ -13532,6 +13607,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketShutdown2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13546,7 +13622,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketShutdown_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_BaseSocketShutdown_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_BaseSocketShutdown_Response'>BaseNetworkSocket_BaseSocketShutdown_Response</a></code>
@@ -13554,6 +13631,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_BaseSocketShutdown_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13568,7 +13646,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_Bind_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_Bind_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_Bind_Response'>BaseNetworkSocket_Bind_Response</a></code>
@@ -13576,6 +13655,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_Bind_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13590,7 +13670,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_Connect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_Connect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_Connect_Response'>BaseNetworkSocket_Connect_Response</a></code>
@@ -13598,6 +13679,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_Connect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13612,7 +13694,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_Disconnect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_Disconnect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_Disconnect_Response'>BaseNetworkSocket_Disconnect_Response</a></code>
@@ -13620,6 +13703,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_Disconnect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13634,7 +13718,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_DropIpMembership_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_DropIpMembership_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_DropIpMembership_Response'>BaseNetworkSocket_DropIpMembership_Response</a></code>
@@ -13642,6 +13727,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_DropIpMembership_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13656,7 +13742,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_DropIpv6Membership_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_DropIpv6Membership_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_DropIpv6Membership_Response'>BaseNetworkSocket_DropIpv6Membership_Response</a></code>
@@ -13664,6 +13751,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_DropIpv6Membership_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13678,7 +13766,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpMulticastInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpMulticastInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpMulticastInterface_Response'>BaseNetworkSocket_GetIpMulticastInterface_Response</a></code>
@@ -13686,6 +13775,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpMulticastInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13700,7 +13790,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpMulticastLoopback_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpMulticastLoopback_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpMulticastLoopback_Response'>BaseNetworkSocket_GetIpMulticastLoopback_Response</a></code>
@@ -13708,6 +13799,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpMulticastLoopback_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13722,7 +13814,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpMulticastTtl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpMulticastTtl_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpMulticastTtl_Response'>BaseNetworkSocket_GetIpMulticastTtl_Response</a></code>
@@ -13730,6 +13823,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpMulticastTtl_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13744,7 +13838,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpPacketInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpPacketInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpPacketInfo_Response'>BaseNetworkSocket_GetIpPacketInfo_Response</a></code>
@@ -13752,6 +13847,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpPacketInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13766,7 +13862,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpReceiveTypeOfService_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpReceiveTypeOfService_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpReceiveTypeOfService_Response'>BaseNetworkSocket_GetIpReceiveTypeOfService_Response</a></code>
@@ -13774,6 +13871,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpReceiveTypeOfService_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13788,7 +13886,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpTtl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpTtl_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpTtl_Response'>BaseNetworkSocket_GetIpTtl_Response</a></code>
@@ -13796,6 +13895,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpTtl_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13810,7 +13910,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpTypeOfService_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpTypeOfService_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpTypeOfService_Response'>BaseNetworkSocket_GetIpTypeOfService_Response</a></code>
@@ -13818,6 +13919,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpTypeOfService_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13832,7 +13934,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastHops_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastHops_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpv6MulticastHops_Response'>BaseNetworkSocket_GetIpv6MulticastHops_Response</a></code>
@@ -13840,6 +13943,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpv6MulticastHops_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13854,7 +13958,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpv6MulticastInterface_Response'>BaseNetworkSocket_GetIpv6MulticastInterface_Response</a></code>
@@ -13862,6 +13967,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpv6MulticastInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13876,7 +13982,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastLoopback_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6MulticastLoopback_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpv6MulticastLoopback_Response'>BaseNetworkSocket_GetIpv6MulticastLoopback_Response</a></code>
@@ -13884,6 +13991,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpv6MulticastLoopback_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13898,7 +14006,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6Only_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6Only_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpv6Only_Response'>BaseNetworkSocket_GetIpv6Only_Response</a></code>
@@ -13906,6 +14015,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpv6Only_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13920,7 +14030,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Response'>BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Response</a></code>
@@ -13928,6 +14039,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpv6ReceiveTrafficClass_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13942,7 +14054,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6TrafficClass_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetIpv6TrafficClass_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetIpv6TrafficClass_Response'>BaseNetworkSocket_GetIpv6TrafficClass_Response</a></code>
@@ -13950,6 +14063,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetIpv6TrafficClass_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13964,7 +14078,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetPeerName_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetPeerName_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetPeerName_Response'>BaseNetworkSocket_GetPeerName_Response</a></code>
@@ -13972,6 +14087,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetPeerName_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -13986,7 +14102,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetSockName_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_GetSockName_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_GetSockName_Response'>BaseNetworkSocket_GetSockName_Response</a></code>
@@ -13994,6 +14111,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_GetSockName_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14008,7 +14126,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpMulticastInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpMulticastInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpMulticastInterface_Response'>BaseNetworkSocket_SetIpMulticastInterface_Response</a></code>
@@ -14016,6 +14135,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpMulticastInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14030,7 +14150,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpMulticastLoopback_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpMulticastLoopback_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpMulticastLoopback_Response'>BaseNetworkSocket_SetIpMulticastLoopback_Response</a></code>
@@ -14038,6 +14159,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpMulticastLoopback_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14052,7 +14174,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpMulticastTtl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpMulticastTtl_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpMulticastTtl_Response'>BaseNetworkSocket_SetIpMulticastTtl_Response</a></code>
@@ -14060,6 +14183,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpMulticastTtl_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14074,7 +14198,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpPacketInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpPacketInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpPacketInfo_Response'>BaseNetworkSocket_SetIpPacketInfo_Response</a></code>
@@ -14082,6 +14207,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpPacketInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14096,7 +14222,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpReceiveTypeOfService_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpReceiveTypeOfService_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpReceiveTypeOfService_Response'>BaseNetworkSocket_SetIpReceiveTypeOfService_Response</a></code>
@@ -14104,6 +14231,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpReceiveTypeOfService_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14118,7 +14246,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpTtl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpTtl_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpTtl_Response'>BaseNetworkSocket_SetIpTtl_Response</a></code>
@@ -14126,6 +14255,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpTtl_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14140,7 +14270,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpTypeOfService_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpTypeOfService_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpTypeOfService_Response'>BaseNetworkSocket_SetIpTypeOfService_Response</a></code>
@@ -14148,6 +14279,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpTypeOfService_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14162,7 +14294,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6MulticastHops_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6MulticastHops_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpv6MulticastHops_Response'>BaseNetworkSocket_SetIpv6MulticastHops_Response</a></code>
@@ -14170,6 +14303,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpv6MulticastHops_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14184,7 +14318,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6MulticastInterface_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6MulticastInterface_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpv6MulticastInterface_Response'>BaseNetworkSocket_SetIpv6MulticastInterface_Response</a></code>
@@ -14192,6 +14327,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpv6MulticastInterface_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14206,7 +14342,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6MulticastLoopback_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6MulticastLoopback_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpv6MulticastLoopback_Response'>BaseNetworkSocket_SetIpv6MulticastLoopback_Response</a></code>
@@ -14214,6 +14351,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpv6MulticastLoopback_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14228,7 +14366,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6Only_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6Only_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpv6Only_Response'>BaseNetworkSocket_SetIpv6Only_Response</a></code>
@@ -14236,6 +14375,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpv6Only_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14250,7 +14390,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Response'>BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Response</a></code>
@@ -14258,6 +14399,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpv6ReceiveTrafficClass_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14272,7 +14414,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6TrafficClass_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_SetIpv6TrafficClass_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_SetIpv6TrafficClass_Response'>BaseNetworkSocket_SetIpv6TrafficClass_Response</a></code>
@@ -14280,6 +14423,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_SetIpv6TrafficClass_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14294,7 +14438,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_Shutdown2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_Shutdown2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_Shutdown2_Response'>BaseNetworkSocket_Shutdown2_Response</a></code>
@@ -14302,6 +14447,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_Shutdown2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14316,7 +14462,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_Shutdown_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseNetworkSocket_Shutdown_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseNetworkSocket_Shutdown_Response'>BaseNetworkSocket_Shutdown_Response</a></code>
@@ -14324,6 +14471,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseNetworkSocket_Shutdown_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14338,7 +14486,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetAcceptConn_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetAcceptConn_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetAcceptConn_Response'>BaseSocket_GetAcceptConn_Response</a></code>
@@ -14346,6 +14495,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetAcceptConn_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14360,7 +14510,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetBindToDevice_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetBindToDevice_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetBindToDevice_Response'>BaseSocket_GetBindToDevice_Response</a></code>
@@ -14368,6 +14519,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetBindToDevice_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14382,7 +14534,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetBroadcast_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetBroadcast_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetBroadcast_Response'>BaseSocket_GetBroadcast_Response</a></code>
@@ -14390,6 +14543,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetBroadcast_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14404,7 +14558,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetError_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetError_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetError_Response'>BaseSocket_GetError_Response</a></code>
@@ -14412,6 +14567,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetError_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14426,7 +14582,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetKeepAlive_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetKeepAlive_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetKeepAlive_Response'>BaseSocket_GetKeepAlive_Response</a></code>
@@ -14434,6 +14591,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetKeepAlive_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14448,7 +14606,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetLinger_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetLinger_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetLinger_Response'>BaseSocket_GetLinger_Response</a></code>
@@ -14456,6 +14615,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetLinger_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14470,7 +14630,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetNoCheck_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetNoCheck_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetNoCheck_Response'>BaseSocket_GetNoCheck_Response</a></code>
@@ -14478,6 +14639,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetNoCheck_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14492,7 +14654,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetOutOfBandInline_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetOutOfBandInline_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetOutOfBandInline_Response'>BaseSocket_GetOutOfBandInline_Response</a></code>
@@ -14500,6 +14663,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetOutOfBandInline_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14514,7 +14678,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetReceiveBuffer_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetReceiveBuffer_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetReceiveBuffer_Response'>BaseSocket_GetReceiveBuffer_Response</a></code>
@@ -14522,6 +14687,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetReceiveBuffer_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14536,7 +14702,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetReuseAddress_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetReuseAddress_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetReuseAddress_Response'>BaseSocket_GetReuseAddress_Response</a></code>
@@ -14544,6 +14711,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetReuseAddress_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14558,7 +14726,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetReusePort_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetReusePort_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetReusePort_Response'>BaseSocket_GetReusePort_Response</a></code>
@@ -14566,6 +14735,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetReusePort_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14580,7 +14750,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetSendBuffer_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetSendBuffer_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetSendBuffer_Response'>BaseSocket_GetSendBuffer_Response</a></code>
@@ -14588,6 +14759,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetSendBuffer_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14602,7 +14774,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetTimestamp_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_GetTimestamp_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_GetTimestamp_Response'>BaseSocket_GetTimestamp_Response</a></code>
@@ -14610,6 +14783,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_GetTimestamp_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14624,7 +14798,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetBindToDevice_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetBindToDevice_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_SetBindToDevice_Response'>BaseSocket_SetBindToDevice_Response</a></code>
@@ -14632,6 +14807,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_SetBindToDevice_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14646,7 +14822,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetBroadcast_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetBroadcast_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_SetBroadcast_Response'>BaseSocket_SetBroadcast_Response</a></code>
@@ -14654,6 +14831,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_SetBroadcast_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14668,7 +14846,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetKeepAlive_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetKeepAlive_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_SetKeepAlive_Response'>BaseSocket_SetKeepAlive_Response</a></code>
@@ -14676,6 +14855,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_SetKeepAlive_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14690,7 +14870,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetLinger_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetLinger_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_SetLinger_Response'>BaseSocket_SetLinger_Response</a></code>
@@ -14698,6 +14879,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_SetLinger_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14712,7 +14894,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetNoCheck_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetNoCheck_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_SetNoCheck_Response'>BaseSocket_SetNoCheck_Response</a></code>
@@ -14720,6 +14903,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_SetNoCheck_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14734,7 +14918,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetOutOfBandInline_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetOutOfBandInline_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_SetOutOfBandInline_Response'>BaseSocket_SetOutOfBandInline_Response</a></code>
@@ -14742,6 +14927,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_SetOutOfBandInline_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14756,7 +14942,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetReceiveBuffer_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetReceiveBuffer_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_SetReceiveBuffer_Response'>BaseSocket_SetReceiveBuffer_Response</a></code>
@@ -14764,6 +14951,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_SetReceiveBuffer_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14778,7 +14966,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetReuseAddress_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetReuseAddress_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_SetReuseAddress_Response'>BaseSocket_SetReuseAddress_Response</a></code>
@@ -14786,6 +14975,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_SetReuseAddress_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14800,7 +14990,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetReusePort_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetReusePort_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_SetReusePort_Response'>BaseSocket_SetReusePort_Response</a></code>
@@ -14808,6 +14999,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_SetReusePort_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14822,7 +15014,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetSendBuffer_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetSendBuffer_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_SetSendBuffer_Response'>BaseSocket_SetSendBuffer_Response</a></code>
@@ -14830,6 +15023,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_SetSendBuffer_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14844,7 +15038,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetTimestamp_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BaseSocket_SetTimestamp_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket_SetTimestamp_Response'>BaseSocket_SetTimestamp_Response</a></code>
@@ -14852,6 +15047,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="BaseSocket_SetTimestamp_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14866,7 +15062,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DatagramSocket_GetInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DatagramSocket_GetInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocket_GetInfo_Response'>DatagramSocket_GetInfo_Response</a></code>
@@ -14874,6 +15071,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="DatagramSocket_GetInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14888,7 +15086,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DatagramSocket_RecvMsg_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DatagramSocket_RecvMsg_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocket_RecvMsg_Response'>DatagramSocket_RecvMsg_Response</a></code>
@@ -14896,6 +15095,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="DatagramSocket_RecvMsg_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14910,7 +15110,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DatagramSocket_SendMsg_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DatagramSocket_SendMsg_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocket_SendMsg_Response'>DatagramSocket_SendMsg_Response</a></code>
@@ -14918,6 +15119,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="DatagramSocket_SendMsg_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -14933,7 +15135,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OptionalUint32.value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OptionalUint32.value">
+            <td>1</td>
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -14941,6 +15144,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="OptionalUint32.unset">
+            <td>2</td>
             <td><code>unset</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -14956,7 +15160,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OptionalUint8.value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OptionalUint8.value">
+            <td>1</td>
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -14964,6 +15169,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="OptionalUint8.unset">
+            <td>2</td>
             <td><code>unset</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -14978,7 +15184,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_DatagramSocket_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_DatagramSocket_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_DatagramSocket_Response'>Provider_DatagramSocket_Response</a></code>
@@ -14986,6 +15193,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="Provider_DatagramSocket_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15000,7 +15208,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_InterfaceIndexToName_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_InterfaceIndexToName_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_InterfaceIndexToName_Response'>Provider_InterfaceIndexToName_Response</a></code>
@@ -15008,6 +15217,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="Provider_InterfaceIndexToName_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -15022,7 +15232,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_InterfaceNameToFlags_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_InterfaceNameToFlags_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_InterfaceNameToFlags_Response'>Provider_InterfaceNameToFlags_Response</a></code>
@@ -15030,6 +15241,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="Provider_InterfaceNameToFlags_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -15044,7 +15256,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_InterfaceNameToIndex_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_InterfaceNameToIndex_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_InterfaceNameToIndex_Response'>Provider_InterfaceNameToIndex_Response</a></code>
@@ -15052,6 +15265,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="Provider_InterfaceNameToIndex_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -15066,7 +15280,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_StreamSocket_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_StreamSocket_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_StreamSocket_Response'>Provider_StreamSocket_Response</a></code>
@@ -15074,6 +15289,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="Provider_StreamSocket_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15088,7 +15304,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_Accept_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_Accept_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_Accept_Response'>StreamSocket_Accept_Response</a></code>
@@ -15096,6 +15313,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_Accept_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15110,7 +15328,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetInfo_Response'>StreamSocket_GetInfo_Response</a></code>
@@ -15118,6 +15337,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15132,7 +15352,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpCongestion_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpCongestion_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpCongestion_Response'>StreamSocket_GetTcpCongestion_Response</a></code>
@@ -15140,6 +15361,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpCongestion_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15154,7 +15376,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpCork_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpCork_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpCork_Response'>StreamSocket_GetTcpCork_Response</a></code>
@@ -15162,6 +15385,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpCork_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15176,7 +15400,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpDeferAccept_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpDeferAccept_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpDeferAccept_Response'>StreamSocket_GetTcpDeferAccept_Response</a></code>
@@ -15184,6 +15409,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpDeferAccept_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15198,7 +15424,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpInfo_Response'>StreamSocket_GetTcpInfo_Response</a></code>
@@ -15206,6 +15433,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15220,7 +15448,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpKeepAliveCount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpKeepAliveCount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpKeepAliveCount_Response'>StreamSocket_GetTcpKeepAliveCount_Response</a></code>
@@ -15228,6 +15457,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpKeepAliveCount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15242,7 +15472,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpKeepAliveIdle_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpKeepAliveIdle_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpKeepAliveIdle_Response'>StreamSocket_GetTcpKeepAliveIdle_Response</a></code>
@@ -15250,6 +15481,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpKeepAliveIdle_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15264,7 +15496,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpKeepAliveInterval_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpKeepAliveInterval_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpKeepAliveInterval_Response'>StreamSocket_GetTcpKeepAliveInterval_Response</a></code>
@@ -15272,6 +15505,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpKeepAliveInterval_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15286,7 +15520,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpLinger_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpLinger_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpLinger_Response'>StreamSocket_GetTcpLinger_Response</a></code>
@@ -15294,6 +15529,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpLinger_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15308,7 +15544,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpMaxSegment_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpMaxSegment_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpMaxSegment_Response'>StreamSocket_GetTcpMaxSegment_Response</a></code>
@@ -15316,6 +15553,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpMaxSegment_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15330,7 +15568,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpNoDelay_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpNoDelay_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpNoDelay_Response'>StreamSocket_GetTcpNoDelay_Response</a></code>
@@ -15338,6 +15577,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpNoDelay_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15352,7 +15592,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpQuickAck_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpQuickAck_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpQuickAck_Response'>StreamSocket_GetTcpQuickAck_Response</a></code>
@@ -15360,6 +15601,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpQuickAck_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15374,7 +15616,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpSynCount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpSynCount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpSynCount_Response'>StreamSocket_GetTcpSynCount_Response</a></code>
@@ -15382,6 +15625,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpSynCount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15396,7 +15640,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpUserTimeout_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpUserTimeout_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpUserTimeout_Response'>StreamSocket_GetTcpUserTimeout_Response</a></code>
@@ -15404,6 +15649,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpUserTimeout_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15418,7 +15664,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpWindowClamp_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_GetTcpWindowClamp_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_GetTcpWindowClamp_Response'>StreamSocket_GetTcpWindowClamp_Response</a></code>
@@ -15426,6 +15673,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_GetTcpWindowClamp_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15440,7 +15688,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_Listen_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_Listen_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_Listen_Response'>StreamSocket_Listen_Response</a></code>
@@ -15448,6 +15697,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_Listen_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15462,7 +15712,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpCongestion_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpCongestion_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpCongestion_Response'>StreamSocket_SetTcpCongestion_Response</a></code>
@@ -15470,6 +15721,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpCongestion_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15484,7 +15736,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpCork_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpCork_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpCork_Response'>StreamSocket_SetTcpCork_Response</a></code>
@@ -15492,6 +15745,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpCork_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15506,7 +15760,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpDeferAccept_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpDeferAccept_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpDeferAccept_Response'>StreamSocket_SetTcpDeferAccept_Response</a></code>
@@ -15514,6 +15769,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpDeferAccept_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15528,7 +15784,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpKeepAliveCount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpKeepAliveCount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpKeepAliveCount_Response'>StreamSocket_SetTcpKeepAliveCount_Response</a></code>
@@ -15536,6 +15793,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpKeepAliveCount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15550,7 +15808,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpKeepAliveIdle_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpKeepAliveIdle_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpKeepAliveIdle_Response'>StreamSocket_SetTcpKeepAliveIdle_Response</a></code>
@@ -15558,6 +15817,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpKeepAliveIdle_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15572,7 +15832,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpKeepAliveInterval_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpKeepAliveInterval_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpKeepAliveInterval_Response'>StreamSocket_SetTcpKeepAliveInterval_Response</a></code>
@@ -15580,6 +15841,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpKeepAliveInterval_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15594,7 +15856,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpLinger_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpLinger_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpLinger_Response'>StreamSocket_SetTcpLinger_Response</a></code>
@@ -15602,6 +15865,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpLinger_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15616,7 +15880,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpMaxSegment_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpMaxSegment_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpMaxSegment_Response'>StreamSocket_SetTcpMaxSegment_Response</a></code>
@@ -15624,6 +15889,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpMaxSegment_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15638,7 +15904,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpNoDelay_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpNoDelay_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpNoDelay_Response'>StreamSocket_SetTcpNoDelay_Response</a></code>
@@ -15646,6 +15913,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpNoDelay_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15660,7 +15928,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpQuickAck_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpQuickAck_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpQuickAck_Response'>StreamSocket_SetTcpQuickAck_Response</a></code>
@@ -15668,6 +15937,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpQuickAck_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15682,7 +15952,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpSynCount_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpSynCount_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpSynCount_Response'>StreamSocket_SetTcpSynCount_Response</a></code>
@@ -15690,6 +15961,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpSynCount_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15704,7 +15976,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpUserTimeout_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpUserTimeout_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpUserTimeout_Response'>StreamSocket_SetTcpUserTimeout_Response</a></code>
@@ -15712,6 +15985,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpUserTimeout_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -15726,7 +16000,8 @@ operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpWindowClamp_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamSocket_SetTcpWindowClamp_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket_SetTcpWindowClamp_Response'>StreamSocket_SetTcpWindowClamp_Response</a></code>
@@ -15734,6 +16009,7 @@ operation.</p>
             <td>
 </td>
         </tr><tr id="StreamSocket_SetTcpWindowClamp_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>

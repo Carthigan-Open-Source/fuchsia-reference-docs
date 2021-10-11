@@ -337,7 +337,7 @@ state is read via <code>GetPowerInfo</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BatteryInfo.unit">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BatteryInfo.unit">
             <td><code>unit</code></td>
             <td>
                 <code><a class='link' href='#BatteryUnit'>BatteryUnit</a></code>
@@ -448,7 +448,7 @@ negative is discharging</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SourceInfo.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SourceInfo.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PowerType'>PowerType</a></code>

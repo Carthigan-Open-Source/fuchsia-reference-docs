@@ -301,7 +301,7 @@ these parameters.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CustomEventValue.dimension_name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CustomEventValue.dimension_name">
             <td><code>dimension_name</code></td>
             <td>
                 <code>string</code>
@@ -330,7 +330,7 @@ these parameters.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.index">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.index">
             <td><code>index</code></td>
             <td>
                 <code>uint32</code>
@@ -361,7 +361,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MetricEvent.metric_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MetricEvent.metric_id">
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
@@ -458,7 +458,7 @@ Events at this time. Try again later. This condition should be rare.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProjectSpec.customer_id">
             <td>1</td>
             <td><code>customer_id</code></td>
@@ -491,7 +491,8 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MetricEventPayload.count">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MetricEventPayload.count">
+            <td>1</td>
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>
@@ -500,6 +501,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
 
 </td>
         </tr><tr id="MetricEventPayload.integer_value">
+            <td>2</td>
             <td><code>integer_value</code></td>
             <td>
                 <code>int64</code>
@@ -508,6 +510,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
 
 </td>
         </tr><tr id="MetricEventPayload.histogram">
+            <td>3</td>
             <td><code>histogram</code></td>
             <td>
                 <code><a class='link' href='#integer_histogram'>integer_histogram</a></code>
@@ -517,6 +520,7 @@ LogIntegerHistogram().</p>
 
 </td>
         </tr><tr id="MetricEventPayload.string_value">
+            <td>4</td>
             <td><code>string_value</code></td>
             <td>
                 <code>string[256]</code>
@@ -533,7 +537,8 @@ LogIntegerHistogram().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.string_value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.string_value">
+            <td>1</td>
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
@@ -541,6 +546,7 @@ LogIntegerHistogram().</p>
             <td>
 </td>
         </tr><tr id="Value.int_value">
+            <td>2</td>
             <td><code>int_value</code></td>
             <td>
                 <code>int64</code>
@@ -548,6 +554,7 @@ LogIntegerHistogram().</p>
             <td>
 </td>
         </tr><tr id="Value.double_value">
+            <td>3</td>
             <td><code>double_value</code></td>
             <td>
                 <code>float64</code>
@@ -555,6 +562,7 @@ LogIntegerHistogram().</p>
             <td>
 </td>
         </tr><tr id="Value.index_value">
+            <td>4</td>
             <td><code>index_value</code></td>
             <td>
                 <code>uint32</code>

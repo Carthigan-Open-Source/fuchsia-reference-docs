@@ -830,7 +830,7 @@ that can be used to unregister the service.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AttributePermissions.read">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AttributePermissions.read">
             <td><code>read</code></td>
             <td>
                 <code><a class='link' href='#SecurityRequirements'>SecurityRequirements</a>?</code>
@@ -878,7 +878,7 @@ must be left as null.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Characteristic.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Characteristic.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -939,7 +939,7 @@ discovered via read and write requests.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Descriptor.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Descriptor.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -981,7 +981,7 @@ discovered via read and write requests.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadByType_Response.results">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadByType_Response.results">
             <td><code>results</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ReadByTypeResult'>ReadByTypeResult</a>&gt;[189]</code>
@@ -1001,7 +1001,7 @@ be assigned to a specific access permission.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SecurityRequirements.encryption_required">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SecurityRequirements.encryption_required">
             <td><code>encryption_required</code></td>
             <td>
                 <code>bool</code>
@@ -1041,7 +1041,7 @@ attribute.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceInfo.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceInfo.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -1232,7 +1232,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReadByTypeResult.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -1272,7 +1272,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="WriteOptions.reliable_mode">
             <td>1</td>
             <td><code>reliable_mode</code></td>
@@ -1295,7 +1295,8 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadByType_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadByType_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadByType_Response'>RemoteService_ReadByType_Response</a></code>
@@ -1303,6 +1304,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
             <td>
 </td>
         </tr><tr id="RemoteService_ReadByType_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

@@ -192,7 +192,7 @@ protocol in the device tree, then return.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceManager_CloseAndGenerateSeal_Response.seal">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceManager_CloseAndGenerateSeal_Response.seal">
             <td><code>seal</code></td>
             <td>
                 <code><a class='link' href='#Seal'>Seal</a></code>
@@ -235,7 +235,7 @@ protocol in the device tree, then return.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sha256Seal.superblock_hash">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sha256Seal.superblock_hash">
             <td><code>superblock_hash</code></td>
             <td>
                 <code>uint8[32]</code>
@@ -309,7 +309,7 @@ on-disk layout.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Config.hash_function">
             <td>1</td>
             <td><code>hash_function</code></td>
@@ -341,7 +341,8 @@ a Seal over the superblock.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceManager_CloseAndGenerateSeal_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceManager_CloseAndGenerateSeal_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceManager_CloseAndGenerateSeal_Response'>DeviceManager_CloseAndGenerateSeal_Response</a></code>
@@ -349,6 +350,7 @@ a Seal over the superblock.</p>
             <td>
 </td>
         </tr><tr id="DeviceManager_CloseAndGenerateSeal_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -363,7 +365,8 @@ a Seal over the superblock.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceManager_Close_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceManager_Close_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceManager_Close_Response'>DeviceManager_Close_Response</a></code>
@@ -371,6 +374,7 @@ a Seal over the superblock.</p>
             <td>
 </td>
         </tr><tr id="DeviceManager_Close_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -385,7 +389,8 @@ a Seal over the superblock.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceManager_OpenForVerifiedRead_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceManager_OpenForVerifiedRead_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceManager_OpenForVerifiedRead_Response'>DeviceManager_OpenForVerifiedRead_Response</a></code>
@@ -393,6 +398,7 @@ a Seal over the superblock.</p>
             <td>
 </td>
         </tr><tr id="DeviceManager_OpenForVerifiedRead_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -407,7 +413,8 @@ a Seal over the superblock.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceManager_OpenForWrite_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceManager_OpenForWrite_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceManager_OpenForWrite_Response'>DeviceManager_OpenForWrite_Response</a></code>
@@ -415,6 +422,7 @@ a Seal over the superblock.</p>
             <td>
 </td>
         </tr><tr id="DeviceManager_OpenForWrite_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -433,7 +441,8 @@ integrity information Merkle tree</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Seal.sha256">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Seal.sha256">
+            <td>1</td>
             <td><code>sha256</code></td>
             <td>
                 <code><a class='link' href='#Sha256Seal'>Sha256Seal</a></code>

@@ -43,7 +43,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbHeader.frame">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbHeader.frame">
             <td><code>frame</code></td>
             <td>
                 <code>uint64</code>
@@ -97,7 +97,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbRequest.header">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbRequest.header">
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#UsbHeader'>UsbHeader</a></code>
@@ -261,7 +261,7 @@ hardware.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbResponse.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbResponse.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

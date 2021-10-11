@@ -136,7 +136,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TreeContent.buffer">
             <td>1</td>
             <td><code>buffer</code></td>

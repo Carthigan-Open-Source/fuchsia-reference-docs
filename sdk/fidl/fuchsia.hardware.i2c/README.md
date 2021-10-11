@@ -174,7 +174,7 @@ The cookie parameter can be used to pass your own private data to the transact_c
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device2_Transfer_Response.read_segments_data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device2_Transfer_Response.read_segments_data">
             <td><code>read_segments_data</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[8]</code>
@@ -193,7 +193,7 @@ The cookie parameter can be used to pass your own private data to the transact_c
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cOp.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cOp.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -230,7 +230,7 @@ TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfe
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Segment.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Segment.type">
             <td><code>type</code></td>
             <td>
                 <code>uint32</code>
@@ -296,7 +296,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="I2CBusMetadata.channels">
             <td>1</td>
             <td><code>channels</code></td>
@@ -317,7 +317,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="I2CChannel.bus_id">
             <td>1</td>
             <td><code>bus_id</code></td>
@@ -412,7 +412,8 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device2_Transfer_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device2_Transfer_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device2_Transfer_Response'>Device2_Transfer_Response</a></code>
@@ -420,6 +421,7 @@ TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
             <td>
 </td>
         </tr><tr id="Device2_Transfer_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

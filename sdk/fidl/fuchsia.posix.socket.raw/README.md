@@ -2927,7 +2927,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_Socket_Response.s">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_Socket_Response.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#Socket'>Socket</a></code>
@@ -2945,7 +2945,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Socket_GetInfo_Response.domain">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Socket_GetInfo_Response.domain">
             <td><code>domain</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#Domain'>Domain</a></code>
@@ -2971,7 +2971,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Socket_GetIpHeaderIncluded_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Socket_GetIpHeaderIncluded_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -2989,7 +2989,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Socket_RecvMsg_Response.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Socket_RecvMsg_Response.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a>?</code>
@@ -3031,7 +3031,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Socket_SendMsg_Response.len">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Socket_SendMsg_Response.len">
             <td><code>len</code></td>
             <td>
                 <code>int64</code>
@@ -3066,7 +3066,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### SendControlData  {#SendControlData data-text="SendControlData"}
@@ -3079,7 +3079,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 
@@ -3093,7 +3093,8 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProtocolAssociation.unassociated">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProtocolAssociation.unassociated">
+            <td>1</td>
             <td><code>unassociated</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -3104,6 +3105,7 @@ network header.</p>
 
 </td>
         </tr><tr id="ProtocolAssociation.associated">
+            <td>2</td>
             <td><code>associated</code></td>
             <td>
                 <code><a class='link' href='#Protocol'>Protocol</a></code>
@@ -3121,7 +3123,8 @@ protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_Socket_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_Socket_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_Socket_Response'>Provider_Socket_Response</a></code>
@@ -3129,6 +3132,7 @@ protocol.</p>
             <td>
 </td>
         </tr><tr id="Provider_Socket_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -3143,7 +3147,8 @@ protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Socket_GetInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Socket_GetInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Socket_GetInfo_Response'>Socket_GetInfo_Response</a></code>
@@ -3151,6 +3156,7 @@ protocol.</p>
             <td>
 </td>
         </tr><tr id="Socket_GetInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -3165,7 +3171,8 @@ protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Socket_GetIpHeaderIncluded_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Socket_GetIpHeaderIncluded_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Socket_GetIpHeaderIncluded_Response'>Socket_GetIpHeaderIncluded_Response</a></code>
@@ -3173,6 +3180,7 @@ protocol.</p>
             <td>
 </td>
         </tr><tr id="Socket_GetIpHeaderIncluded_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -3187,7 +3195,8 @@ protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Socket_RecvMsg_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Socket_RecvMsg_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Socket_RecvMsg_Response'>Socket_RecvMsg_Response</a></code>
@@ -3195,6 +3204,7 @@ protocol.</p>
             <td>
 </td>
         </tr><tr id="Socket_RecvMsg_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -3209,7 +3219,8 @@ protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Socket_SendMsg_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Socket_SendMsg_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Socket_SendMsg_Response'>Socket_SendMsg_Response</a></code>
@@ -3217,6 +3228,7 @@ protocol.</p>
             <td>
 </td>
         </tr><tr id="Socket_SendMsg_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
@@ -3231,7 +3243,8 @@ protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Socket_SetIpHeaderIncluded_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Socket_SetIpHeaderIncluded_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Socket_SetIpHeaderIncluded_Response'>Socket_SetIpHeaderIncluded_Response</a></code>
@@ -3239,6 +3252,7 @@ protocol.</p>
             <td>
 </td>
         </tr><tr id="Socket_SetIpHeaderIncluded_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>

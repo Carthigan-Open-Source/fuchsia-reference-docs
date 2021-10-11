@@ -92,7 +92,7 @@ is only provided (though it can still be empty) when <code>mode</code> is
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Features.multicast_filter_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Features.multicast_filter_count">
             <td><code>multicast_filter_count</code></td>
             <td>
                 <code>uint32</code>

@@ -269,7 +269,7 @@ and derives the block count from the size of the VMO.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockWriteCounts.received">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockWriteCounts.received">
             <td><code>received</code></td>
             <td>
                 <code>uint64</code>
@@ -305,7 +305,7 @@ allow optional GUIDs.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GUID.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GUID.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8[16]</code>

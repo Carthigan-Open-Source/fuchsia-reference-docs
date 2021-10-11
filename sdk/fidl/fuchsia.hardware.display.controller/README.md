@@ -444,7 +444,7 @@ are present.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddedDisplayArgs.display_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddedDisplayArgs.display_id">
             <td><code>display_id</code></td>
             <td>
                 <code>uint64</code>
@@ -509,7 +509,7 @@ should be valid at most times.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddedDisplayInfo.is_hdmi_out">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddedDisplayInfo.is_hdmi_out">
             <td><code>is_hdmi_out</code></td>
             <td>
                 <code>bool</code>
@@ -596,7 +596,7 @@ length 3, all other strings may be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorLayer.format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorLayer.format">
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='#ZxPixelFormat'>ZxPixelFormat</a></code>
@@ -625,7 +625,7 @@ guaranteed to be of the appropriate size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CursorInfo.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CursorInfo.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -660,7 +660,7 @@ guaranteed to be of the appropriate size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CursorLayer.image">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CursorLayer.image">
             <td><code>image</code></td>
             <td>
                 <code><a class='link' href='#Image'>Image</a></code>
@@ -697,7 +697,7 @@ pixel of overlap with the display.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayConfig.display_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayConfig.display_id">
             <td><code>display_id</code></td>
             <td>
                 <code>uint64</code>
@@ -812,7 +812,7 @@ pixel of overlap with the display.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayMode.pixel_clock_10khz">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayMode.pixel_clock_10khz">
             <td><code>pixel_clock_10khz</code></td>
             <td>
                 <code>uint32</code>
@@ -904,7 +904,7 @@ pixel of overlap with the display.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayParams.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayParams.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -938,7 +938,7 @@ pixel of overlap with the display.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frame.x_pos">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frame.x_pos">
             <td><code>x_pos</code></td>
             <td>
                 <code>uint32</code>
@@ -983,7 +983,7 @@ of the frame.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Image.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Image.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -1039,7 +1039,7 @@ of the value through some mechanism outside the scope of this API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Layer.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Layer.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#LayerType'>LayerType</a></code>
@@ -1074,7 +1074,7 @@ of the value through some mechanism outside the scope of this API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PrimaryLayer.image">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PrimaryLayer.image">
             <td><code>image</code></td>
             <td>
                 <code><a class='link' href='#Image'>Image</a></code>
@@ -1457,7 +1457,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LayerConfig.primary">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LayerConfig.primary">
+            <td>1</td>
             <td><code>primary</code></td>
             <td>
                 <code><a class='link' href='#PrimaryLayer'>PrimaryLayer</a></code>
@@ -1465,6 +1466,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="LayerConfig.cursor">
+            <td>2</td>
             <td><code>cursor</code></td>
             <td>
                 <code><a class='link' href='#CursorLayer'>CursorLayer</a></code>
@@ -1472,6 +1474,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="LayerConfig.color">
+            <td>3</td>
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='#ColorLayer'>ColorLayer</a></code>
@@ -1486,7 +1489,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Panel.i2c_bus_id">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Panel.i2c_bus_id">
+            <td>1</td>
             <td><code>i2c_bus_id</code></td>
             <td>
                 <code>uint32</code>
@@ -1495,6 +1499,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Panel.params">
+            <td>2</td>
             <td><code>params</code></td>
             <td>
                 <code><a class='link' href='#DisplayParams'>DisplayParams</a></code>

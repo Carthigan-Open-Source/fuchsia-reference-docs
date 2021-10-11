@@ -648,7 +648,7 @@ It is safe to call this if streaming is already stopped.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRateInfo.frame_rate">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRateInfo.frame_rate">
             <td><code>frame_rate</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#FrameRate'>FrameRate</a></code>
@@ -676,7 +676,7 @@ This structure keeps all necessary information about a mode.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OperatingMode.idx">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OperatingMode.idx">
             <td><code>idx</code></td>
             <td>
                 <code>uint8</code>
@@ -804,7 +804,7 @@ operations carried out on frame data.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReadoutConfig.sampling_x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReadoutConfig.sampling_x">
             <td><code>sampling_x</code></td>
             <td>
                 <code><a class='link' href='#SamplingParams'>SamplingParams</a></code>
@@ -841,7 +841,7 @@ operations carried out on frame data.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SamplingParams.mode">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SamplingParams.mode">
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#BinningMode'>BinningMode</a></code>
@@ -958,7 +958,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExtensionValueDataType.int_value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ExtensionValueDataType.int_value">
+            <td>1</td>
             <td><code>int_value</code></td>
             <td>
                 <code>int32</code>
@@ -966,6 +967,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="ExtensionValueDataType.uint_value">
+            <td>2</td>
             <td><code>uint_value</code></td>
             <td>
                 <code>uint32</code>
@@ -973,6 +975,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="ExtensionValueDataType.byte_array_value">
+            <td>3</td>
             <td><code>byte_array_value</code></td>
             <td>
                 <code>uint8[32]</code>
@@ -980,6 +983,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="ExtensionValueDataType.dimension_value">
+            <td>4</td>
             <td><code>dimension_value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#Dimensions'>Dimensions</a></code>
@@ -987,6 +991,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="ExtensionValueDataType.constraints_value">
+            <td>5</td>
             <td><code>constraints_value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#MinMaxConstraints'>MinMaxConstraints</a></code>
@@ -994,6 +999,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="ExtensionValueDataType.frame_rate_info_value">
+            <td>6</td>
             <td><code>frame_rate_info_value</code></td>
             <td>
                 <code>[32]</code>

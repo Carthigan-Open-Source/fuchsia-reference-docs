@@ -184,7 +184,7 @@ topological name, just the last component).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.page_size">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.page_size">
             <td><code>page_size</code></td>
             <td>
                 <code>uint32</code>
@@ -250,7 +250,7 @@ topological name, just the last component).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NandErase.command">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NandErase.command">
             <td><code>command</code></td>
             <td>
                 <code><a class='link' href='#NandOp'>NandOp</a></code>
@@ -308,7 +308,7 @@ followed by 16 * 5 bytes of OOB data starting at offset 2048 * 5.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NandReadWrite.command">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NandReadWrite.command">
             <td><code>command</code></td>
             <td>
                 <code><a class='link' href='#NandOp'>NandOp</a></code>
@@ -397,7 +397,7 @@ Not supported by all NAND devices.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NandReadWriteBytes.command">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NandReadWriteBytes.command">
             <td><code>command</code></td>
             <td>
                 <code><a class='link' href='#NandOp'>NandOp</a></code>
@@ -453,7 +453,7 @@ Not supported by all NAND devices.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Partition.type_guid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Partition.type_guid">
             <td><code>type_guid</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -541,7 +541,7 @@ Not supported by all NAND devices.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PartitionMap.device_guid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PartitionMap.device_guid">
             <td><code>device_guid</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -577,7 +577,7 @@ Not supported by all NAND devices.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RamNandInfo.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RamNandInfo.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;?</code>
@@ -734,7 +734,8 @@ may issue multiple simultaneous request to the IO chips.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NandOperation.command">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NandOperation.command">
+            <td>1</td>
             <td><code>command</code></td>
             <td>
                 <code><a class='link' href='#NandOp'>NandOp</a></code>
@@ -743,6 +744,7 @@ may issue multiple simultaneous request to the IO chips.</p>
 
 </td>
         </tr><tr id="NandOperation.rw">
+            <td>2</td>
             <td><code>rw</code></td>
             <td>
                 <code><a class='link' href='#NandReadWrite'>NandReadWrite</a></code>
@@ -751,6 +753,7 @@ may issue multiple simultaneous request to the IO chips.</p>
 
 </td>
         </tr><tr id="NandOperation.erase">
+            <td>3</td>
             <td><code>erase</code></td>
             <td>
                 <code><a class='link' href='#NandErase'>NandErase</a></code>
@@ -759,6 +762,7 @@ may issue multiple simultaneous request to the IO chips.</p>
 
 </td>
         </tr><tr id="NandOperation.rw_bytes">
+            <td>4</td>
             <td><code>rw_bytes</code></td>
             <td>
                 <code><a class='link' href='#NandReadWriteBytes'>NandReadWriteBytes</a></code>

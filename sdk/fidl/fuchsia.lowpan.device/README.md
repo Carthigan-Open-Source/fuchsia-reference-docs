@@ -856,7 +856,7 @@ by the LoWPAN service.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceChanges.removed">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceChanges.removed">
             <td><code>removed</code></td>
             <td>
                 <code>vector&lt;string&gt;[8]</code>
@@ -890,7 +890,7 @@ by the LoWPAN service.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningMonitor_WatchProgress_Response.progress">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningMonitor_WatchProgress_Response.progress">
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#ProvisioningProgress'>ProvisioningProgress</a></code>
@@ -1044,7 +1044,7 @@ error codes would be a better description.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AllCounters.mac_tx">
             <td>1</td>
             <td><code>mac_tx</code></td>
@@ -1104,7 +1104,7 @@ error codes would be a better description.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CoexCounters.requests">
             <td>1</td>
             <td><code>requests</code></td>
@@ -1206,7 +1206,7 @@ invocations of that method will return deltas.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceState.connectivity_state">
             <td>1</td>
             <td><code>connectivity_state</code></td>
@@ -1241,7 +1241,7 @@ on the current network.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EnergyScanParameters.channels">
             <td>1</td>
             <td><code>channels</code></td>
@@ -1286,7 +1286,7 @@ device is capable of.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EnergyScanResult.channel_index">
             <td>1</td>
             <td><code>channel_index</code></td>
@@ -1326,7 +1326,7 @@ device is capable of.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExternalRoute.subnet">
             <td>1</td>
             <td><code>subnet</code></td>
@@ -1376,7 +1376,7 @@ Specification.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MacCounters.total">
             <td>1</td>
             <td><code>total</code></td>
@@ -1637,7 +1637,7 @@ TX only.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NetworkScanParameters.channels">
             <td>1</td>
             <td><code>channels</code></td>
@@ -1678,7 +1678,7 @@ by the hardware, then that will be used instead.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OnMeshPrefix.subnet">
             <td>1</td>
             <td><code>subnet</code></td>
@@ -1757,7 +1757,7 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Protocols.device">
             <td>1</td>
             <td><code>device</code></td>
@@ -1826,7 +1826,8 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Lookup_LookupDevice_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Lookup_LookupDevice_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Lookup_LookupDevice_Response'>Lookup_LookupDevice_Response</a></code>
@@ -1834,6 +1835,7 @@ and <code>Driver.GetProtocols()</code>.</p>
             <td>
 </td>
         </tr><tr id="Lookup_LookupDevice_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ServiceError'>ServiceError</a></code>
@@ -1848,7 +1850,8 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProvisioningMonitor_WatchProgress_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProvisioningMonitor_WatchProgress_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ProvisioningMonitor_WatchProgress_Response'>ProvisioningMonitor_WatchProgress_Response</a></code>
@@ -1856,6 +1859,7 @@ and <code>Driver.GetProtocols()</code>.</p>
             <td>
 </td>
         </tr><tr id="ProvisioningMonitor_WatchProgress_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ProvisionError'>ProvisionError</a></code>
@@ -1872,7 +1876,8 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProvisioningProgress.progress">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProvisioningProgress.progress">
+            <td>1</td>
             <td><code>progress</code></td>
             <td>
                 <code>float32</code>
@@ -1881,6 +1886,7 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 </td>
         </tr><tr id="ProvisioningProgress.identity">
+            <td>2</td>
             <td><code>identity</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#Identity'>Identity</a></code>
@@ -1896,7 +1902,8 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Register_RegisterDevice_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Register_RegisterDevice_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Register_RegisterDevice_Response'>Register_RegisterDevice_Response</a></code>
@@ -1904,6 +1911,7 @@ and <code>Driver.GetProtocols()</code>.</p>
             <td>
 </td>
         </tr><tr id="Register_RegisterDevice_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ServiceError'>ServiceError</a></code>

@@ -80,7 +80,7 @@ versions of the protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorVal.red">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorVal.red">
             <td><code>red</code></td>
             <td>
                 <code>uint16</code>
@@ -125,7 +125,7 @@ where |x| is width and |y| is height.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Dimensions.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Dimensions.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
@@ -153,7 +153,7 @@ Decoded via frames_per_sec_numerator / frames_per_sec_denominator.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.frames_per_sec_numerator">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.frames_per_sec_numerator">
             <td><code>frames_per_sec_numerator</code></td>
             <td>
                 <code>uint32</code>
@@ -181,7 +181,7 @@ For example, for use as sensor constraints for exposure settings.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinMaxConstraints.min">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinMaxConstraints.min">
             <td><code>min</code></td>
             <td>
                 <code>uint32</code>
@@ -208,7 +208,7 @@ For example, for use as sensor constraints for exposure settings.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rect.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rect.x">
             <td><code>x</code></td>
             <td>
                 <code>uint32</code>

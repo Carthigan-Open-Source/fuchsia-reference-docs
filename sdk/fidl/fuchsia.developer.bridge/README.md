@@ -1730,7 +1730,7 @@ file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_GetSshAddress_Response.ip">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_GetSshAddress_Response.ip">
             <td><code>ip</code></td>
             <td>
                 <code><a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a></code>
@@ -1756,7 +1756,7 @@ file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_RemoveTarget_Response.removed">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_RemoveTarget_Response.removed">
             <td><code>removed</code></td>
             <td>
                 <code>bool</code>
@@ -1814,7 +1814,7 @@ file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fastboot_GetVar_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fastboot_GetVar_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>string[64]</code>
@@ -1880,7 +1880,7 @@ file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RepositoryConfig.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RepositoryConfig.name">
             <td><code>name</code></td>
             <td>
                 <code>string[255]</code>
@@ -1970,7 +1970,7 @@ file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetIp.ip">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetIp.ip">
             <td><code>ip</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -1996,7 +1996,7 @@ file.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetIpPort.ip">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetIpPort.ip">
             <td><code>ip</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -2645,7 +2645,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DaemonDiagnosticsStreamParameters.stream_mode">
             <td>1</td>
             <td><code>stream_mode</code></td>
@@ -2673,7 +2673,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FastbootTarget.serial">
             <td>1</td>
             <td><code>serial</code></td>
@@ -2695,7 +2695,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FileSystemRepositorySpec.path">
             <td>1</td>
             <td><code>path</code></td>
@@ -2717,7 +2717,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MdnsBindEvent.port">
             <td>1</td>
             <td><code>port</code></td>
@@ -2737,7 +2737,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PackageEntry.path">
             <td>1</td>
             <td><code>path</code></td>
@@ -2787,7 +2787,7 @@ depending on repository source.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PmRepositorySpec.path">
             <td>1</td>
             <td><code>path</code></td>
@@ -2808,7 +2808,7 @@ depending on repository source.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RepositoryPackage.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -2866,7 +2866,7 @@ source.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RepositoryTarget.repo_name">
             <td>1</td>
             <td><code>repo_name</code></td>
@@ -2916,7 +2916,7 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Target.nodename">
             <td>1</td>
             <td><code>nodename</code></td>
@@ -3020,7 +3020,7 @@ port number has been set.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TraceOptions.duration">
             <td>1</td>
             <td><code>duration</code></td>
@@ -3046,7 +3046,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="VersionInfo.commit_hash">
             <td>1</td>
             <td><code>commit_hash</code></td>
@@ -3083,7 +3083,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_AddTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_AddTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Daemon_AddTarget_Response'>Daemon_AddTarget_Response</a></code>
@@ -3091,6 +3092,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Daemon_AddTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
@@ -3105,7 +3107,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_ConnectToService_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_ConnectToService_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Daemon_ConnectToService_Response'>Daemon_ConnectToService_Response</a></code>
@@ -3113,6 +3116,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Daemon_ConnectToService_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
@@ -3127,7 +3131,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetFastboot_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetFastboot_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Daemon_GetFastboot_Response'>Daemon_GetFastboot_Response</a></code>
@@ -3135,6 +3140,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Daemon_GetFastboot_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
@@ -3149,7 +3155,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetRemoteControl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetRemoteControl_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Daemon_GetRemoteControl_Response'>Daemon_GetRemoteControl_Response</a></code>
@@ -3157,6 +3164,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Daemon_GetRemoteControl_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
@@ -3171,7 +3179,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetSshAddress_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetSshAddress_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Daemon_GetSshAddress_Response'>Daemon_GetSshAddress_Response</a></code>
@@ -3179,6 +3188,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Daemon_GetSshAddress_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
@@ -3193,7 +3203,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Daemon_GetTarget_Response'>Daemon_GetTarget_Response</a></code>
@@ -3201,6 +3212,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Daemon_GetTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
@@ -3215,7 +3227,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_RemoveTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_RemoveTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Daemon_RemoveTarget_Response'>Daemon_RemoveTarget_Response</a></code>
@@ -3223,6 +3236,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Daemon_RemoveTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
@@ -3237,7 +3251,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_StreamDiagnostics_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_StreamDiagnostics_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Daemon_StreamDiagnostics_Response'>Daemon_StreamDiagnostics_Response</a></code>
@@ -3245,6 +3260,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Daemon_StreamDiagnostics_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DiagnosticsStreamError'>DiagnosticsStreamError</a></code>
@@ -3259,7 +3275,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_ContinueBoot_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_ContinueBoot_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_ContinueBoot_Response'>Fastboot_ContinueBoot_Response</a></code>
@@ -3267,6 +3284,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Fastboot_ContinueBoot_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -3281,7 +3299,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Erase_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Erase_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_Erase_Response'>Fastboot_Erase_Response</a></code>
@@ -3289,6 +3308,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Fastboot_Erase_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -3303,7 +3323,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Flash_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Flash_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_Flash_Response'>Fastboot_Flash_Response</a></code>
@@ -3311,6 +3332,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Fastboot_Flash_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -3325,7 +3347,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_GetAllVars_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_GetAllVars_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_GetAllVars_Response'>Fastboot_GetAllVars_Response</a></code>
@@ -3333,6 +3356,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Fastboot_GetAllVars_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -3347,7 +3371,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_GetVar_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_GetVar_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_GetVar_Response'>Fastboot_GetVar_Response</a></code>
@@ -3355,6 +3380,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Fastboot_GetVar_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -3369,7 +3395,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Oem_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Oem_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_Oem_Response'>Fastboot_Oem_Response</a></code>
@@ -3377,6 +3404,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Fastboot_Oem_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -3391,7 +3419,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Prepare_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Prepare_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_Prepare_Response'>Fastboot_Prepare_Response</a></code>
@@ -3399,6 +3428,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Fastboot_Prepare_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -3413,7 +3443,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_RebootBootloader_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_RebootBootloader_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_RebootBootloader_Response'>Fastboot_RebootBootloader_Response</a></code>
@@ -3421,6 +3452,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Fastboot_RebootBootloader_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -3435,7 +3467,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Reboot_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Reboot_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_Reboot_Response'>Fastboot_Reboot_Response</a></code>
@@ -3443,6 +3476,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Fastboot_Reboot_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -3457,7 +3491,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_SetActive_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_SetActive_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_SetActive_Response'>Fastboot_SetActive_Response</a></code>
@@ -3465,6 +3500,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Fastboot_SetActive_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -3479,7 +3515,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Stage_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Stage_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_Stage_Response'>Fastboot_Stage_Response</a></code>
@@ -3487,6 +3524,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Fastboot_Stage_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -3501,7 +3539,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MdnsEventType.target_found">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MdnsEventType.target_found">
+            <td>1</td>
             <td><code>target_found</code></td>
             <td>
                 <code><a class='link' href='#Target'>Target</a></code>
@@ -3512,6 +3551,7 @@ or if the target has previously expired.</p>
 
 </td>
         </tr><tr id="MdnsEventType.target_rediscovered">
+            <td>2</td>
             <td><code>target_rediscovered</code></td>
             <td>
                 <code><a class='link' href='#Target'>Target</a></code>
@@ -3522,6 +3562,7 @@ as <code>target_found</code>.</p>
 
 </td>
         </tr><tr id="MdnsEventType.target_expired">
+            <td>3</td>
             <td><code>target_expired</code></td>
             <td>
                 <code><a class='link' href='#Target'>Target</a></code>
@@ -3532,6 +3573,7 @@ rediscovered later. If this happens a <code>target_found</code> event will be se
 
 </td>
         </tr><tr id="MdnsEventType.socket_bound">
+            <td>4</td>
             <td><code>socket_bound</code></td>
             <td>
                 <code><a class='link' href='#MdnsBindEvent'>MdnsBindEvent</a></code>
@@ -3548,7 +3590,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_AddRepository_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_AddRepository_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryRegistry_AddRepository_Response'>RepositoryRegistry_AddRepository_Response</a></code>
@@ -3556,6 +3599,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="RepositoryRegistry_AddRepository_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
@@ -3570,7 +3614,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_DeregisterTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_DeregisterTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryRegistry_DeregisterTarget_Response'>RepositoryRegistry_DeregisterTarget_Response</a></code>
@@ -3578,6 +3623,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="RepositoryRegistry_DeregisterTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
@@ -3592,7 +3638,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_ListPackages_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_ListPackages_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryRegistry_ListPackages_Response'>RepositoryRegistry_ListPackages_Response</a></code>
@@ -3600,6 +3647,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="RepositoryRegistry_ListPackages_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
@@ -3614,7 +3662,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_RegisterTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_RegisterTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryRegistry_RegisterTarget_Response'>RepositoryRegistry_RegisterTarget_Response</a></code>
@@ -3622,6 +3671,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="RepositoryRegistry_RegisterTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
@@ -3636,7 +3686,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_ShowPackage_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_ShowPackage_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryRegistry_ShowPackage_Response'>RepositoryRegistry_ShowPackage_Response</a></code>
@@ -3644,6 +3695,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="RepositoryRegistry_ShowPackage_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
@@ -3659,7 +3711,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositorySpec.file_system">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RepositorySpec.file_system">
+            <td>1</td>
             <td><code>file_system</code></td>
             <td>
                 <code><a class='link' href='#FileSystemRepositorySpec'>FileSystemRepositorySpec</a></code>
@@ -3667,6 +3720,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="RepositorySpec.pm">
+            <td>2</td>
             <td><code>pm</code></td>
             <td>
                 <code><a class='link' href='#PmRepositorySpec'>PmRepositorySpec</a></code>
@@ -3681,7 +3735,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetAddrInfo.ip">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetAddrInfo.ip">
+            <td>1</td>
             <td><code>ip</code></td>
             <td>
                 <code><a class='link' href='#TargetIp'>TargetIp</a></code>
@@ -3689,6 +3744,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="TargetAddrInfo.ip_port">
+            <td>2</td>
             <td><code>ip_port</code></td>
             <td>
                 <code><a class='link' href='#TargetIpPort'>TargetIpPort</a></code>
@@ -3703,7 +3759,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetCollection_OpenTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetCollection_OpenTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetCollection_OpenTarget_Response'>TargetCollection_OpenTarget_Response</a></code>
@@ -3711,6 +3768,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="TargetCollection_OpenTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#OpenTargetError'>OpenTargetError</a></code>
@@ -3725,7 +3783,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetControl_Reboot_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetControl_Reboot_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetControl_Reboot_Response'>TargetControl_Reboot_Response</a></code>
@@ -3733,6 +3792,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="TargetControl_Reboot_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetRebootError'>TargetRebootError</a></code>
@@ -3747,7 +3807,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetHandle_Reboot_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TargetHandle_Reboot_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TargetHandle_Reboot_Response'>TargetHandle_Reboot_Response</a></code>
@@ -3755,6 +3816,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="TargetHandle_Reboot_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetRebootError'>TargetRebootError</a></code>
@@ -3769,7 +3831,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Tracing_StartRecording_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Tracing_StartRecording_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Tracing_StartRecording_Response'>Tracing_StartRecording_Response</a></code>
@@ -3777,6 +3840,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="Tracing_StartRecording_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RecordingError'>RecordingError</a></code>
@@ -3791,7 +3855,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Tracing_StopRecording_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Tracing_StopRecording_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Tracing_StopRecording_Response'>Tracing_StopRecording_Response</a></code>
@@ -3799,6 +3864,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="Tracing_StopRecording_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RecordingError'>RecordingError</a></code>
@@ -3813,7 +3879,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Tunnel_ForwardPort_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Tunnel_ForwardPort_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Tunnel_ForwardPort_Response'>Tunnel_ForwardPort_Response</a></code>
@@ -3821,6 +3888,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="Tunnel_ForwardPort_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TunnelError'>TunnelError</a></code>
@@ -3835,7 +3903,8 @@ for testing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Tunnel_ReversePort_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Tunnel_ReversePort_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Tunnel_ReversePort_Response'>Tunnel_ReversePort_Response</a></code>
@@ -3843,6 +3912,7 @@ for testing.</p>
             <td>
 </td>
         </tr><tr id="Tunnel_ReversePort_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TunnelError'>TunnelError</a></code>

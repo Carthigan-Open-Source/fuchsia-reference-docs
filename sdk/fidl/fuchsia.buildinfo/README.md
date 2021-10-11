@@ -73,7 +73,7 @@ much longer than the maximum FIDL message size.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BuildInfo.product_config">
             <td>1</td>
             <td><code>product_config</code></td>

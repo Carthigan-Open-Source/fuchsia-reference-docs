@@ -247,7 +247,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PwmConfig.polarity">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PwmConfig.polarity">
             <td><code>polarity</code></td>
             <td>
                 <code>bool</code>

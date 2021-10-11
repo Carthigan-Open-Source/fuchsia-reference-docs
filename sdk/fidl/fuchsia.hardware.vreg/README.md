@@ -85,7 +85,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VregParams.min_uv">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VregParams.min_uv">
             <td><code>min_uv</code></td>
             <td>
                 <code>uint32</code>

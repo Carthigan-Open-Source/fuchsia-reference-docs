@@ -516,7 +516,7 @@ for the lifetime of the target.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GroupEditor_AddTarget_Response.target_change">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GroupEditor_AddTarget_Response.target_change">
             <td><code>target_change</code></td>
             <td>
                 <code><a class='link' href='#TargetChange'>TargetChange</a>?</code>
@@ -534,7 +534,7 @@ for the lifetime of the target.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GroupEditor_RemoveTarget_Response.target_change">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GroupEditor_RemoveTarget_Response.target_change">
             <td><code>target_change</code></td>
             <td>
                 <code><a class='link' href='#TargetChange'>TargetChange</a>?</code>
@@ -552,7 +552,7 @@ for the lifetime of the target.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Selector_BindGroupTarget_Response.target_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Selector_BindGroupTarget_Response.target_id">
             <td><code>target_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
@@ -580,7 +580,7 @@ is rendered on the target.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SessionBinding.session_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SessionBinding.session_id">
             <td><code>session_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media.sessions2/'>fuchsia.media.sessions2</a>/<a class='link' href='../fuchsia.media.sessions2/#SessionId'>SessionId</a></code>
@@ -606,7 +606,7 @@ is rendered on the target.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetChange.new_target_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetChange.new_target_id">
             <td><code>new_target_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
@@ -681,7 +681,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Description.target_id">
             <td>1</td>
             <td><code>target_id</code></td>
@@ -727,7 +727,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionBindingsWatchEvent.updated">
             <td>1</td>
             <td><code>updated</code></td>
@@ -759,7 +759,7 @@ notified.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TargetsWatchEvent.updated">
             <td>1</td>
             <td><code>updated</code></td>
@@ -790,7 +790,8 @@ notified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="GroupEditor_AddTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GroupEditor_AddTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#GroupEditor_AddTarget_Response'>GroupEditor_AddTarget_Response</a></code>
@@ -798,6 +799,7 @@ notified.</p>
             <td>
 </td>
         </tr><tr id="GroupEditor_AddTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -812,7 +814,8 @@ notified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="GroupEditor_RemoveTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GroupEditor_RemoveTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#GroupEditor_RemoveTarget_Response'>GroupEditor_RemoveTarget_Response</a></code>
@@ -820,6 +823,7 @@ notified.</p>
             <td>
 </td>
         </tr><tr id="GroupEditor_RemoveTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -834,7 +838,8 @@ notified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Selector_BindGroupTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Selector_BindGroupTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Selector_BindGroupTarget_Response'>Selector_BindGroupTarget_Response</a></code>
@@ -842,6 +847,7 @@ notified.</p>
             <td>
 </td>
         </tr><tr id="Selector_BindGroupTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -856,7 +862,8 @@ notified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Selector_BindTarget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Selector_BindTarget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Selector_BindTarget_Response'>Selector_BindTarget_Response</a></code>
@@ -864,6 +871,7 @@ notified.</p>
             <td>
 </td>
         </tr><tr id="Selector_BindTarget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

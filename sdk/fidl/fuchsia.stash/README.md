@@ -388,7 +388,7 @@ for the store is being set.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyValue.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyValue.key">
             <td><code>key</code></td>
             <td>
                 <code>string[256]</code>
@@ -415,7 +415,7 @@ for the store is being set.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListItem.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListItem.key">
             <td><code>key</code></td>
             <td>
                 <code>string[256]</code>
@@ -516,7 +516,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StoreAccessor_Flush_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StoreAccessor_Flush_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StoreAccessor_Flush_Response'>StoreAccessor_Flush_Response</a></code>
@@ -524,6 +525,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="StoreAccessor_Flush_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FlushError'>FlushError</a></code>
@@ -539,7 +541,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.intval">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.intval">
+            <td>1</td>
             <td><code>intval</code></td>
             <td>
                 <code>int64</code>
@@ -547,6 +550,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Value.floatval">
+            <td>2</td>
             <td><code>floatval</code></td>
             <td>
                 <code>float64</code>
@@ -554,6 +558,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Value.boolval">
+            <td>3</td>
             <td><code>boolval</code></td>
             <td>
                 <code>bool</code>
@@ -561,6 +566,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Value.stringval">
+            <td>4</td>
             <td><code>stringval</code></td>
             <td>
                 <code>string[12000]</code>
@@ -568,6 +574,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Value.bytesval">
+            <td>5</td>
             <td><code>bytesval</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>

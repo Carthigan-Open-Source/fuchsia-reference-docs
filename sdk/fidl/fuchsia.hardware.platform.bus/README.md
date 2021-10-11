@@ -357,7 +357,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBoardInfo.board_name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBoardInfo.board_name">
             <td><code>board_name</code></td>
             <td>
                 <code>string[32]</code>
@@ -387,7 +387,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBootMetadata.zbi_type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBootMetadata.zbi_type">
             <td><code>zbi_type</code></td>
             <td>
                 <code>uint32</code>
@@ -416,7 +416,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBootloaderInfo.vendor">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBootloaderInfo.vendor">
             <td><code>vendor</code></td>
             <td>
                 <code>string[32]</code>
@@ -434,7 +434,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBti.iommu_index">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusBti.iommu_index">
             <td><code>iommu_index</code></td>
             <td>
                 <code>uint32</code>
@@ -460,7 +460,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusDev.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusDev.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -563,7 +563,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusIrq.irq">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusIrq.irq">
             <td><code>irq</code></td>
             <td>
                 <code>uint32</code>
@@ -591,7 +591,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusMetadata.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusMetadata.type">
             <td><code>type</code></td>
             <td>
                 <code>uint32</code>
@@ -619,7 +619,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusMmio.base">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusMmio.base">
             <td><code>base</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#paddr'>paddr</a></code>
@@ -649,7 +649,7 @@ Does not need to be page aligned.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusSmc.service_call_num_base">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PbusSmc.service_call_num_base">
             <td><code>service_call_num_base</code></td>
             <td>
                 <code>uint32</code>

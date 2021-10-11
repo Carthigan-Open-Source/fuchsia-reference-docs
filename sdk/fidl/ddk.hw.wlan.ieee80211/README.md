@@ -25,7 +25,7 @@ specification, in particular IEEE Std 802.11-2016. Accordingly:</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ieee80211HtCapabilities.ht_capability_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ieee80211HtCapabilities.ht_capability_info">
             <td><code>ht_capability_info</code></td>
             <td>
                 <code>uint16</code>
@@ -85,7 +85,7 @@ are approximately as defined in 9.4.2.56.4.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ieee80211HtCapabilitiesSupportedMcsSetFields.rx_mcs_head">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ieee80211HtCapabilitiesSupportedMcsSetFields.rx_mcs_head">
             <td><code>rx_mcs_head</code></td>
             <td>
                 <code>uint64</code>
@@ -120,7 +120,7 @@ are approximately as defined in 9.4.2.56.4.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ieee80211VhtCapabilities.vht_capability_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ieee80211VhtCapabilities.vht_capability_info">
             <td><code>vht_capability_info</code></td>
             <td>
                 <code>uint32</code>
@@ -1013,7 +1013,8 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Ieee80211HtCapabilitiesSupportedMcsSet.bytes">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Ieee80211HtCapabilitiesSupportedMcsSet.bytes">
+            <td>1</td>
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -1021,6 +1022,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td>
 </td>
         </tr><tr id="Ieee80211HtCapabilitiesSupportedMcsSet.fields">
+            <td>2</td>
             <td><code>fields</code></td>
             <td>
                 <code><a class='link' href='#Ieee80211HtCapabilitiesSupportedMcsSetFields'>Ieee80211HtCapabilitiesSupportedMcsSetFields</a></code>

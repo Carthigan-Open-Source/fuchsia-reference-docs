@@ -543,7 +543,7 @@ the new resolution.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Configuration.streams">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Configuration.streams">
             <td><code>streams</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StreamProperties'>StreamProperties</a>&gt;[256]</code>
@@ -563,7 +563,7 @@ the new resolution.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameInfo.buffer_index">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameInfo.buffer_index">
             <td><code>buffer_index</code></td>
             <td>
                 <code>uint32</code>
@@ -615,7 +615,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.numerator">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.numerator">
             <td><code>numerator</code></td>
             <td>
                 <code>uint32</code>
@@ -644,7 +644,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamProperties.image_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamProperties.image_format">
             <td><code>image_format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a></code>
@@ -754,7 +754,7 @@ illustrating the orientation of the stream's encoded data.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Configuration2.streams">
             <td>1</td>
             <td><code>streams</code></td>
@@ -776,7 +776,7 @@ illustrating the orientation of the stream's encoded data.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FrameInfo2.buffer_index">
             <td>1</td>
             <td><code>buffer_index</code></td>
@@ -839,7 +839,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamProperties2.image_format">
             <td>1</td>
             <td><code>image_format</code></td>
@@ -891,7 +891,8 @@ reflecting the native resolution specified by |image_format|.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WatchDevicesEvent.existing">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WatchDevicesEvent.existing">
+            <td>1</td>
             <td><code>existing</code></td>
             <td>
                 <code><a class='link' href='#DeviceId'>DeviceId</a></code>
@@ -900,6 +901,7 @@ reflecting the native resolution specified by |image_format|.</p>
 
 </td>
         </tr><tr id="WatchDevicesEvent.added">
+            <td>2</td>
             <td><code>added</code></td>
             <td>
                 <code><a class='link' href='#DeviceId'>DeviceId</a></code>
@@ -908,6 +910,7 @@ reflecting the native resolution specified by |image_format|.</p>
 
 </td>
         </tr><tr id="WatchDevicesEvent.removed">
+            <td>3</td>
             <td><code>removed</code></td>
             <td>
                 <code><a class='link' href='#DeviceId'>DeviceId</a></code>

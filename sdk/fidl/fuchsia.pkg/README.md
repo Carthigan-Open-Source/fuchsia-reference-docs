@@ -1019,7 +1019,7 @@ packaging system.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlobId.merkle_root">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlobId.merkle_root">
             <td><code>merkle_root</code></td>
             <td>
                 <code>uint8[32]</code>
@@ -1039,7 +1039,7 @@ artifact's length in bytes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlobInfo.blob_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlobInfo.blob_id">
             <td><code>blob_id</code></td>
             <td>
                 <code><a class='link' href='#BlobId'>BlobId</a></code>
@@ -1089,7 +1089,7 @@ artifact's length in bytes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NeededBlobs_OpenBlob_Response.needed">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NeededBlobs_OpenBlob_Response.needed">
             <td><code>needed</code></td>
             <td>
                 <code>bool</code>
@@ -1107,7 +1107,7 @@ artifact's length in bytes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NeededBlobs_OpenMetaBlob_Response.needed">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NeededBlobs_OpenMetaBlob_Response.needed">
             <td><code>needed</code></td>
             <td>
                 <code>bool</code>
@@ -1150,7 +1150,7 @@ artifact's length in bytes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageIndexEntry.package_url">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageIndexEntry.package_url">
             <td><code>package_url</code></td>
             <td>
                 <code><a class='link' href='#PackageUrl'>PackageUrl</a></code>
@@ -1176,7 +1176,7 @@ artifact's length in bytes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageResolver_GetHash_Response.meta_far_blob_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageResolver_GetHash_Response.meta_far_blob_id">
             <td><code>meta_far_blob_id</code></td>
             <td>
                 <code><a class='link' href='#BlobId'>BlobId</a></code>
@@ -1204,7 +1204,7 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package_identity</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageUrl.url">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageUrl.url">
             <td><code>url</code></td>
             <td>
                 <code>string[2048]</code>
@@ -1256,7 +1256,7 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#repository_identit
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RepositoryUrl.url">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RepositoryUrl.url">
             <td><code>url</code></td>
             <td>
                 <code>string[2048]</code>
@@ -1475,7 +1475,7 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MirrorConfig.mirror_url">
             <td>1</td>
             <td><code>mirror_url</code></td>
@@ -1524,7 +1524,7 @@ If absent presumed to be <code>mirror_url + &quot;/blobs&quot;</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RepositoryConfig.repo_url">
             <td>1</td>
             <td><code>repo_url</code></td>
@@ -1626,7 +1626,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FontResolver_Resolve_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FontResolver_Resolve_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FontResolver_Resolve_Response'>FontResolver_Resolve_Response</a></code>
@@ -1634,6 +1635,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="FontResolver_Resolve_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1648,7 +1650,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LocalMirror_GetBlob_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LocalMirror_GetBlob_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LocalMirror_GetBlob_Response'>LocalMirror_GetBlob_Response</a></code>
@@ -1656,6 +1659,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="LocalMirror_GetBlob_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetBlobError'>GetBlobError</a></code>
@@ -1670,7 +1674,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LocalMirror_GetMetadata_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LocalMirror_GetMetadata_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LocalMirror_GetMetadata_Response'>LocalMirror_GetMetadata_Response</a></code>
@@ -1678,6 +1683,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="LocalMirror_GetMetadata_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetMetadataError'>GetMetadataError</a></code>
@@ -1692,7 +1698,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NeededBlobs_OpenBlob_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NeededBlobs_OpenBlob_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NeededBlobs_OpenBlob_Response'>NeededBlobs_OpenBlob_Response</a></code>
@@ -1700,6 +1707,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="NeededBlobs_OpenBlob_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#OpenBlobError'>OpenBlobError</a></code>
@@ -1714,7 +1722,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NeededBlobs_OpenMetaBlob_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NeededBlobs_OpenMetaBlob_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NeededBlobs_OpenMetaBlob_Response'>NeededBlobs_OpenMetaBlob_Response</a></code>
@@ -1722,6 +1731,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="NeededBlobs_OpenMetaBlob_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#OpenBlobError'>OpenBlobError</a></code>
@@ -1736,7 +1746,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PackageCache_Get_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PackageCache_Get_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PackageCache_Get_Response'>PackageCache_Get_Response</a></code>
@@ -1744,6 +1755,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="PackageCache_Get_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1758,7 +1770,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PackageCache_Open_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PackageCache_Open_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PackageCache_Open_Response'>PackageCache_Open_Response</a></code>
@@ -1766,6 +1779,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="PackageCache_Open_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1780,7 +1794,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PackageCache_Sync_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PackageCache_Sync_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PackageCache_Sync_Response'>PackageCache_Sync_Response</a></code>
@@ -1788,6 +1803,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="PackageCache_Sync_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1802,7 +1818,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PackageResolver_GetHash_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PackageResolver_GetHash_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PackageResolver_GetHash_Response'>PackageResolver_GetHash_Response</a></code>
@@ -1810,6 +1827,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="PackageResolver_GetHash_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1824,7 +1842,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PackageResolver_Resolve_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PackageResolver_Resolve_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PackageResolver_Resolve_Response'>PackageResolver_Resolve_Response</a></code>
@@ -1832,6 +1851,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="PackageResolver_Resolve_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ResolveError'>ResolveError</a></code>
@@ -1848,7 +1868,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryKeyConfig.ed25519_key">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RepositoryKeyConfig.ed25519_key">
+            <td>1</td>
             <td><code>ed25519_key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1864,7 +1885,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_AddMirror_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_AddMirror_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryManager_AddMirror_Response'>RepositoryManager_AddMirror_Response</a></code>
@@ -1872,6 +1894,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="RepositoryManager_AddMirror_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1886,7 +1909,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_Add_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_Add_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryManager_Add_Response'>RepositoryManager_Add_Response</a></code>
@@ -1894,6 +1918,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="RepositoryManager_Add_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1908,7 +1933,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_RemoveMirror_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_RemoveMirror_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryManager_RemoveMirror_Response'>RepositoryManager_RemoveMirror_Response</a></code>
@@ -1916,6 +1942,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="RepositoryManager_RemoveMirror_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1930,7 +1957,8 @@ to be EPHEMERAL.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_Remove_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_Remove_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryManager_Remove_Response'>RepositoryManager_Remove_Response</a></code>
@@ -1938,6 +1966,7 @@ to be EPHEMERAL.</p>
             <td>
 </td>
         </tr><tr id="RepositoryManager_Remove_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

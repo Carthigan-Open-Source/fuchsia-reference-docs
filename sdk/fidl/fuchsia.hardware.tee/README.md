@@ -119,7 +119,7 @@ service provider will be used in serving filesystem requests from the TEE.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uuid.time_low">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uuid.time_low">
             <td><code>time_low</code></td>
             <td>
                 <code>uint32</code>
@@ -170,7 +170,7 @@ service provider will be used in serving filesystem requests from the TEE.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CustomThreadConfig.role">
             <td>1</td>
             <td><code>role</code></td>
@@ -210,7 +210,7 @@ service provider will be used in serving filesystem requests from the TEE.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TeeMetadata.default_thread_count">
             <td>1</td>
             <td><code>default_thread_count</code></td>

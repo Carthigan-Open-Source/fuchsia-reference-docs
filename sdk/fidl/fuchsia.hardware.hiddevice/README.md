@@ -205,7 +205,7 @@ from the computer's monotonic clock.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HidDeviceInfo.vendor_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HidDeviceInfo.vendor_id">
             <td><code>vendor_id</code></td>
             <td>
                 <code>uint32</code>

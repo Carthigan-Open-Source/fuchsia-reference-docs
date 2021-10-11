@@ -320,7 +320,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.camera_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint64</code>
@@ -390,7 +390,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameAvailableEvent.frame_status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameAvailableEvent.frame_status">
             <td><code>frame_status</code></td>
             <td>
                 <code><a class='link' href='#FrameStatus'>FrameStatus</a></code>
@@ -426,7 +426,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.frames_per_sec_numerator">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.frames_per_sec_numerator">
             <td><code>frames_per_sec_numerator</code></td>
             <td>
                 <code>uint32</code>
@@ -453,7 +453,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metadata.timestamp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metadata.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code>int64</code>
@@ -471,7 +471,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoFormat.format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoFormat.format">
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat'>ImageFormat</a></code>
@@ -501,7 +501,7 @@ This is being deprecated - please use VideoStreamV2 (below).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoStream.camera_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoStream.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint64</code>
@@ -538,7 +538,7 @@ dependencies are removed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoStreamV2.camera_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoStreamV2.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint64</code>

@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BeaconInfo.identity">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BeaconInfo.identity">
             <td><code>identity</code></td>
             <td>
                 <code><a class='link' href='#Identity'>Identity</a></code>
@@ -89,7 +89,7 @@ flags associated with this beacon, like
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6Subnet.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6Subnet.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6Address'>Ipv6Address</a></code>
@@ -118,7 +118,7 @@ Must be between 0 and 128, inclusive.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningParams.identity">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningParams.identity">
             <td><code>identity</code></td>
             <td>
                 <code><a class='link' href='#Identity'>Identity</a></code>
@@ -356,7 +356,7 @@ considered as a synonym to Role::ROUTER.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ChannelInfo.index">
             <td>1</td>
             <td><code>index</code></td>
@@ -462,7 +462,7 @@ to be used.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Identity.raw_name">
             <td>1</td>
             <td><code>raw_name</code></td>
@@ -551,7 +551,7 @@ https://www.threadgroup.org/Portals/0/documents/support/CommissioningWhitePaper_
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="JoinerCommissioningParams.pskd">
             <td>1</td>
             <td><code>pskd</code></td>
@@ -624,7 +624,8 @@ pair.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Credential.master_key">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Credential.master_key">
+            <td>1</td>
             <td><code>master_key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -645,7 +646,8 @@ is a 16-byte value.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="JoinParams.provisioning_parameter">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="JoinParams.provisioning_parameter">
+            <td>1</td>
             <td><code>provisioning_parameter</code></td>
             <td>
                 <code><a class='link' href='#ProvisioningParams'>ProvisioningParams</a></code>
@@ -654,6 +656,7 @@ is a 16-byte value.</p>
 
 </td>
         </tr><tr id="JoinParams.joiner_parameter">
+            <td>2</td>
             <td><code>joiner_parameter</code></td>
             <td>
                 <code><a class='link' href='#JoinerCommissioningParams'>JoinerCommissioningParams</a></code>

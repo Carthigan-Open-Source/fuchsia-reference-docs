@@ -354,7 +354,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BoolPair.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BoolPair.key">
             <td><code>key</code></td>
             <td>
                 <code>string[64]</code>

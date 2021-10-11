@@ -336,7 +336,7 @@ something like that it should fill this with <code>zx_clock_get_monotonic()</cod
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HidInfo.dev_num">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HidInfo.dev_num">
             <td><code>dev_num</code></td>
             <td>
                 <code>uint8</code>

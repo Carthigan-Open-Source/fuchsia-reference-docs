@@ -417,7 +417,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameAvailableInfo.frame_status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameAvailableInfo.frame_status">
             <td><code>frame_status</code></td>
             <td>
                 <code><a class='link' href='#FrameStatus'>FrameStatus</a></code>
@@ -453,7 +453,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.frames_per_sec_numerator">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.frames_per_sec_numerator">
             <td><code>frames_per_sec_numerator</code></td>
             <td>
                 <code>uint32</code>
@@ -543,7 +543,7 @@ notification.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceInfo.vendor_id">
             <td>1</td>
             <td><code>vendor_id</code></td>
@@ -597,7 +597,7 @@ notification.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FrameMetadata.timestamp">
             <td>1</td>
             <td><code>timestamp</code></td>
@@ -639,7 +639,7 @@ Camera Manager will use these constraints to match an appropriate stream.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamConstraints.properties">
             <td>1</td>
             <td><code>properties</code></td>
@@ -671,7 +671,7 @@ If unspecified, the first stream format will be used.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamProperties.stream_type">
             <td>1</td>
             <td><code>stream_type</code></td>

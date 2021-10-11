@@ -445,7 +445,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerController_AbortStream_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerController_AbortStream_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerController_AbortStream_Response'>PeerController_AbortStream_Response</a></code>
@@ -453,6 +454,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PeerController_AbortStream_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeerError'>PeerError</a></code>
@@ -467,7 +469,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerController_EstablishStream_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerController_EstablishStream_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerController_EstablishStream_Response'>PeerController_EstablishStream_Response</a></code>
@@ -475,6 +478,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PeerController_EstablishStream_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeerError'>PeerError</a></code>
@@ -489,7 +493,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerController_GetAllCapabilities_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerController_GetAllCapabilities_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerController_GetAllCapabilities_Response'>PeerController_GetAllCapabilities_Response</a></code>
@@ -497,6 +502,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PeerController_GetAllCapabilities_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeerError'>PeerError</a></code>
@@ -511,7 +517,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerController_GetCapabilities_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerController_GetCapabilities_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerController_GetCapabilities_Response'>PeerController_GetCapabilities_Response</a></code>
@@ -519,6 +526,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PeerController_GetCapabilities_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeerError'>PeerError</a></code>
@@ -533,7 +541,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerController_GetConfiguration_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerController_GetConfiguration_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerController_GetConfiguration_Response'>PeerController_GetConfiguration_Response</a></code>
@@ -541,6 +550,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PeerController_GetConfiguration_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeerError'>PeerError</a></code>
@@ -555,7 +565,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerController_ReconfigureStream_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerController_ReconfigureStream_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerController_ReconfigureStream_Response'>PeerController_ReconfigureStream_Response</a></code>
@@ -563,6 +574,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PeerController_ReconfigureStream_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeerError'>PeerError</a></code>
@@ -577,7 +589,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerController_ReleaseStream_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerController_ReleaseStream_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerController_ReleaseStream_Response'>PeerController_ReleaseStream_Response</a></code>
@@ -585,6 +598,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PeerController_ReleaseStream_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeerError'>PeerError</a></code>
@@ -599,7 +613,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerController_SetConfiguration_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerController_SetConfiguration_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerController_SetConfiguration_Response'>PeerController_SetConfiguration_Response</a></code>
@@ -607,6 +622,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PeerController_SetConfiguration_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeerError'>PeerError</a></code>
@@ -621,7 +637,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerController_StartStream_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerController_StartStream_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerController_StartStream_Response'>PeerController_StartStream_Response</a></code>
@@ -629,6 +646,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PeerController_StartStream_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeerError'>PeerError</a></code>
@@ -643,7 +661,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerController_SuspendAndReconfigure_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerController_SuspendAndReconfigure_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerController_SuspendAndReconfigure_Response'>PeerController_SuspendAndReconfigure_Response</a></code>
@@ -651,6 +670,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PeerController_SuspendAndReconfigure_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeerError'>PeerError</a></code>
@@ -665,7 +685,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerController_SuspendStream_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerController_SuspendStream_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerController_SuspendStream_Response'>PeerController_SuspendStream_Response</a></code>
@@ -673,6 +694,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="PeerController_SuspendStream_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeerError'>PeerError</a></code>

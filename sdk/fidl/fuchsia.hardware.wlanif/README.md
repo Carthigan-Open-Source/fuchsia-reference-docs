@@ -936,7 +936,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteKeyDescriptor.key_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteKeyDescriptor.key_id">
             <td><code>key_id</code></td>
             <td>
                 <code>uint16</code>
@@ -970,7 +970,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeyDescriptor.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeyDescriptor.key">
             <td><code>key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1037,7 +1037,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAntennaId.freq">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAntennaId.freq">
             <td><code>freq</code></td>
             <td>
                 <code><a class='link' href='#WlanifAntennaFreq'>WlanifAntennaFreq</a></code>
@@ -1064,7 +1064,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifApMlmeStats.not_used">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifApMlmeStats.not_used">
             <td><code>not_used</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
@@ -1082,7 +1082,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocConfirm.result_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
@@ -1124,7 +1124,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocInd.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocInd.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1190,7 +1190,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocReq.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1240,7 +1240,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocResp.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAssocResp.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1274,7 +1274,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthConfirm.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthConfirm.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1308,7 +1308,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthInd.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthInd.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1334,7 +1334,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthReq.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1376,7 +1376,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthResp.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifAuthResp.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1402,7 +1402,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifBandCapabilities.band_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifBandCapabilities.band_id">
             <td><code>band_id</code></td>
             <td>
                 <code>uint8</code>
@@ -1493,7 +1493,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifCapturedFrameResult.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifCapturedFrameResult.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1511,7 +1511,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifChannelSwitchInfo.new_channel">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifChannelSwitchInfo.new_channel">
             <td><code>new_channel</code></td>
             <td>
                 <code>uint8</code>
@@ -1529,7 +1529,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifClientMlmeStats.svc_msg">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifClientMlmeStats.svc_msg">
             <td><code>svc_msg</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
@@ -1631,7 +1631,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifCounter.count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifCounter.count">
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>
@@ -1657,7 +1657,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthConfirm.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthConfirm.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1675,7 +1675,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthIndication.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1711,7 +1711,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthReq.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDeauthReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1737,7 +1737,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDelKeysReq.num_keys">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDelKeysReq.num_keys">
             <td><code>num_keys</code></td>
             <td>
                 <code>uint64</code>
@@ -1763,7 +1763,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDisassocConfirm.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDisassocConfirm.status">
             <td><code>status</code></td>
             <td>
                 <code>int32</code>
@@ -1781,7 +1781,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDisassocIndication.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDisassocIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1817,7 +1817,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDisassocReq.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDisassocReq.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1843,7 +1843,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDispatcherStats.any_packet">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifDispatcherStats.any_packet">
             <td><code>any_packet</code></td>
             <td>
                 <code><a class='link' href='#WlanifPacketCounter'>WlanifPacketCounter</a></code>
@@ -1885,7 +1885,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifEapolConfirm.result_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifEapolConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#WlanEapolResult'>WlanEapolResult</a></code>
@@ -1914,7 +1914,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifEapolIndication.src_addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifEapolIndication.src_addr">
             <td><code>src_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1948,7 +1948,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifEapolReq.src_addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifEapolReq.src_addr">
             <td><code>src_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1983,7 +1983,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifHistBucket.bucket_index">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifHistBucket.bucket_index">
             <td><code>bucket_index</code></td>
             <td>
                 <code>uint16</code>
@@ -2012,7 +2012,7 @@ described below in the comments for each type.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifJoinConfirm.result_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifJoinConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
@@ -2030,7 +2030,7 @@ described below in the comments for each type.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifJoinReq.selected_bss">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifJoinReq.selected_bss">
             <td><code>selected_bss</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssDescription'>BssDescription</a></code>
@@ -2080,7 +2080,7 @@ described below in the comments for each type.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifMlmeStats.tag">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifMlmeStats.tag">
             <td><code>tag</code></td>
             <td>
                 <code><a class='link' href='#WlanifMlmeStatsType'>WlanifMlmeStatsType</a></code>
@@ -2107,7 +2107,7 @@ described below in the comments for each type.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifNoiseFloorHistogram.hist_scope">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifNoiseFloorHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#WlanifHistScope'>WlanifHistScope</a></code>
@@ -2155,7 +2155,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifPacketCounter.in">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifPacketCounter.in">
             <td><code>in</code></td>
             <td>
                 <code><a class='link' href='#WlanifCounter'>WlanifCounter</a></code>
@@ -2213,7 +2213,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifPmkInfo.pmk">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifPmkInfo.pmk">
             <td><code>pmk</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -2239,7 +2239,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifQueryInfo.sta_addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifQueryInfo.sta_addr">
             <td><code>sta_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2300,7 +2300,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifResetReq.sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifResetReq.sta_address">
             <td><code>sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2327,7 +2327,7 @@ noise_floor_samples contains a WlanifHistBucket with bucket_index = 165 and num_
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifRssiHistogram.hist_scope">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifRssiHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#WlanifHistScope'>WlanifHistScope</a></code>
@@ -2375,7 +2375,7 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifRssiStats.hist">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifRssiStats.hist">
             <td><code>hist</code></td>
             <td>
                 <code>vector&lt;uint64&gt;</code>
@@ -2394,7 +2394,7 @@ there were 50 frames counted that had a signal level of -30 dBm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifRxRateIndexHistogram.hist_scope">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifRxRateIndexHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#WlanifHistScope'>WlanifHistScope</a></code>
@@ -2463,7 +2463,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeFrame.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeFrame.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2505,7 +2505,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeHandshakeInd.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeHandshakeInd.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2524,7 +2524,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeHandshakeResp.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSaeHandshakeResp.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2550,7 +2550,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifScanEnd.txn_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifScanEnd.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
@@ -2576,7 +2576,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifScanReq.txn_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifScanReq.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
@@ -2682,7 +2682,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifScanResult.txn_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifScanResult.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
@@ -2716,7 +2716,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSetKeysReq.num_keys">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSetKeysReq.num_keys">
             <td><code>num_keys</code></td>
             <td>
                 <code>uint64</code>
@@ -2742,7 +2742,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSignalReportIndication.rssi_dbm">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSignalReportIndication.rssi_dbm">
             <td><code>rssi_dbm</code></td>
             <td>
                 <code>int8</code>
@@ -2769,7 +2769,7 @@ frames, sae_fields maps to challenge text, see IEEE Std 802.11-2016, 9.3.3.12.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSnrHistogram.hist_scope">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifSnrHistogram.hist_scope">
             <td><code>hist_scope</code></td>
             <td>
                 <code><a class='link' href='#WlanifHistScope'>WlanifHistScope</a></code>
@@ -2817,7 +2817,7 @@ counted that had a SNR of 60 dB.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartCaptureFramesReq.mgmt_frame_flags">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartCaptureFramesReq.mgmt_frame_flags">
             <td><code>mgmt_frame_flags</code></td>
             <td>
                 <code>uint32</code>
@@ -2835,7 +2835,7 @@ counted that had a SNR of 60 dB.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartCaptureFramesResp.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartCaptureFramesResp.status">
             <td><code>status</code></td>
             <td>
                 <code>int32</code>
@@ -2861,7 +2861,7 @@ counted that had a SNR of 60 dB.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartConfirm.result_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#WlanStartResult'>WlanStartResult</a></code>
@@ -2879,7 +2879,7 @@ counted that had a SNR of 60 dB.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartReq.ssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStartReq.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
@@ -2961,7 +2961,7 @@ counted that had a SNR of 60 dB.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStats.dispatcher_stats">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStats.dispatcher_stats">
             <td><code>dispatcher_stats</code></td>
             <td>
                 <code><a class='link' href='#WlanifDispatcherStats'>WlanifDispatcherStats</a></code>
@@ -2987,7 +2987,7 @@ counted that had a SNR of 60 dB.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStatsQueryResponse.stats">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStatsQueryResponse.stats">
             <td><code>stats</code></td>
             <td>
                 <code><a class='link' href='#WlanifStats'>WlanifStats</a></code>
@@ -3005,7 +3005,7 @@ counted that had a SNR of 60 dB.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStopConfirm.result_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStopConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#WlanStopResult'>WlanStopResult</a></code>
@@ -3023,7 +3023,7 @@ counted that had a SNR of 60 dB.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStopReq.ssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanifStopReq.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#CSsid'>CSsid</a></code>
@@ -3520,7 +3520,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StatsUnion.client_mlme_stats">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StatsUnion.client_mlme_stats">
+            <td>1</td>
             <td><code>client_mlme_stats</code></td>
             <td>
                 <code><a class='link' href='#WlanifClientMlmeStats'>WlanifClientMlmeStats</a></code>
@@ -3528,6 +3529,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="StatsUnion.ap_mlme_stats">
+            <td>2</td>
             <td><code>ap_mlme_stats</code></td>
             <td>
                 <code><a class='link' href='#WlanifApMlmeStats'>WlanifApMlmeStats</a></code>

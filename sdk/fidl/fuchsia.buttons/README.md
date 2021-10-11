@@ -184,7 +184,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Buttons_RegisterNotify_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Buttons_RegisterNotify_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Buttons_RegisterNotify_Response'>Buttons_RegisterNotify_Response</a></code>
@@ -192,6 +193,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Buttons_RegisterNotify_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

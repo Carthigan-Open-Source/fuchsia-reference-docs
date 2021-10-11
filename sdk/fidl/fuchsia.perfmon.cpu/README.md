@@ -222,7 +222,7 @@ This is generally the first call to allocate resources for a trace,
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Allocation.num_buffers">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Allocation.num_buffers">
             <td><code>num_buffers</code></td>
             <td>
                 <code>uint32</code>
@@ -253,7 +253,7 @@ Each cpu gets same buffer size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.events">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.events">
             <td><code>events</code></td>
             <td>
                 <code>[32]</code>
@@ -296,7 +296,7 @@ Each cpu gets same buffer size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventConfig.event">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventConfig.event">
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#EventId'>EventId</a></code>
@@ -345,7 +345,7 @@ Otherwise data for the event is collected once, when tracing stops.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Properties.api_version">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Properties.api_version">
             <td><code>api_version</code></td>
             <td>
                 <code>uint16</code>
@@ -458,7 +458,8 @@ These values are for informational/display purposes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Initialize_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Initialize_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Initialize_Response'>Controller_Initialize_Response</a></code>
@@ -466,6 +467,7 @@ These values are for informational/display purposes.</p>
             <td>
 </td>
         </tr><tr id="Controller_Initialize_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -480,7 +482,8 @@ These values are for informational/display purposes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_StageConfig_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_StageConfig_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_StageConfig_Response'>Controller_StageConfig_Response</a></code>
@@ -488,6 +491,7 @@ These values are for informational/display purposes.</p>
             <td>
 </td>
         </tr><tr id="Controller_StageConfig_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -502,7 +506,8 @@ These values are for informational/display purposes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Start_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Start_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Start_Response'>Controller_Start_Response</a></code>
@@ -510,6 +515,7 @@ These values are for informational/display purposes.</p>
             <td>
 </td>
         </tr><tr id="Controller_Start_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

@@ -642,7 +642,7 @@ transition.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PlayerStatus.duration">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PlayerStatus.duration">
             <td><code>duration</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -796,7 +796,7 @@ general means of dismissing a problem.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Problem.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Problem.type">
             <td><code>type</code></td>
             <td>
                 <code>string</code>
@@ -825,7 +825,7 @@ general means of dismissing a problem.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SourceStatus.duration">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SourceStatus.duration">
             <td><code>duration</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>

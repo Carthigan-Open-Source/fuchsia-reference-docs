@@ -21,7 +21,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Inset.top">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Inset.top">
             <td><code>top</code></td>
             <td>
                 <code>int32</code>
@@ -75,7 +75,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InsetF.top">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InsetF.top">
             <td><code>top</code></td>
             <td>
                 <code>float32</code>
@@ -129,7 +129,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
@@ -161,7 +161,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point3F.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point3F.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
@@ -202,7 +202,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PointF.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PointF.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
@@ -239,7 +239,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RRectF.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RRectF.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
@@ -384,7 +384,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rect.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rect.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
@@ -441,7 +441,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RectF.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RectF.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
@@ -500,7 +500,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size.width">
             <td><code>width</code></td>
             <td>
                 <code>int32</code>
@@ -536,7 +536,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SizeF.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SizeF.width">
             <td><code>width</code></td>
             <td>
                 <code>float32</code>
@@ -569,7 +569,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SizeU.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SizeU.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -602,7 +602,7 @@ where <code>(x', y', z', w') = M (x, y, z, 1)</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Transform.matrix">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Transform.matrix">
             <td><code>matrix</code></td>
             <td>
                 <code>float32[16]</code>
@@ -633,7 +633,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vec.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vec.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>

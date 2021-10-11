@@ -285,7 +285,7 @@ ADD - CHANGE* - REMOVE</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Config.device_id">
             <td>1</td>
             <td><code>device_id</code></td>
@@ -397,7 +397,7 @@ the current system).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Event.timestamp">
             <td>1</td>
             <td><code>timestamp</code></td>
@@ -440,7 +440,7 @@ component boundaries or abstraction layers.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PointerSample.pointer_id">
             <td>1</td>
             <td><code>pointer_id</code></td>
@@ -535,7 +535,7 @@ viewport coordinate system to the dispatch client's coordinate system.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Viewport.extents">
             <td>1</td>
             <td><code>extents</code></td>
@@ -581,7 +581,8 @@ the viewport's position and size, relative to the target.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Context.view">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Context.view">
+            <td>1</td>
             <td><code>view</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
@@ -603,7 +604,8 @@ Each data may have a different issuance policy.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Data.viewport">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Data.viewport">
+            <td>1</td>
             <td><code>viewport</code></td>
             <td>
                 <code><a class='link' href='#Viewport'>Viewport</a></code>
@@ -616,6 +618,7 @@ interpret the position and scale of pointer events dispatched to it.</p>
 
 </td>
         </tr><tr id="Data.pointer_sample">
+            <td>2</td>
             <td><code>pointer_sample</code></td>
             <td>
                 <code><a class='link' href='#PointerSample'>PointerSample</a></code>
@@ -636,7 +639,8 @@ The particular dispatch policy is specified in |Config|.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Target.view">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Target.view">
+            <td>1</td>
             <td><code>view</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>

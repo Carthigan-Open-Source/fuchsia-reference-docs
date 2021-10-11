@@ -358,7 +358,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Axis.range">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Axis.range">
             <td><code>range</code></td>
             <td>
                 <code><a class='link' href='#Range'>Range</a></code>
@@ -392,7 +392,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AxisF.range">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AxisF.range">
             <td><code>range</code></td>
             <td>
                 <code><a class='link' href='#RangeF'>RangeF</a></code>
@@ -426,7 +426,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceDescriptor.device_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceDescriptor.device_info">
             <td><code>device_info</code></td>
             <td>
                 <code><a class='link' href='#DeviceInfo'>DeviceInfo</a>?</code>
@@ -492,7 +492,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.vendor_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.vendor_id">
             <td><code>vendor_id</code></td>
             <td>
                 <code>uint32</code>
@@ -534,7 +534,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FocusEvent.event_time">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FocusEvent.event_time">
             <td><code>event_time</code></td>
             <td>
                 <code>uint64</code>
@@ -563,7 +563,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputReport.event_time">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputReport.event_time">
             <td><code>event_time</code></td>
             <td>
                 <code>uint64</code>
@@ -637,7 +637,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyboardDescriptor.keys">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyboardDescriptor.keys">
             <td><code>keys</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
@@ -665,7 +665,7 @@ available.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyboardEvent.event_time">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyboardEvent.event_time">
             <td><code>event_time</code></td>
             <td>
                 <code>uint64</code>
@@ -732,7 +732,7 @@ Dead keys are represented as Unicode combining characters.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyboardReport.pressed_keys">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyboardReport.pressed_keys">
             <td><code>pressed_keys</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
@@ -750,7 +750,7 @@ Dead keys are represented as Unicode combining characters.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MediaButtonsDescriptor.buttons">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MediaButtonsDescriptor.buttons">
             <td><code>buttons</code></td>
             <td>
                 <code>uint32</code>
@@ -771,7 +771,7 @@ is being pressed. A single report should be sent on every state change.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MediaButtonsReport.volume_up">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MediaButtonsReport.volume_up">
             <td><code>volume_up</code></td>
             <td>
                 <code>bool</code>
@@ -829,7 +829,7 @@ is being pressed. A single report should be sent on every state change.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MouseDescriptor.rel_x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MouseDescriptor.rel_x">
             <td><code>rel_x</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -879,7 +879,7 @@ is being pressed. A single report should be sent on every state change.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MouseReport.rel_x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MouseReport.rel_x">
             <td><code>rel_x</code></td>
             <td>
                 <code>int32</code>
@@ -933,7 +933,7 @@ ADD (-&gt; HOVER) -&gt; DOWN -&gt; MOVE -&gt; UP (-&gt; HOVER) -&gt; REMOVE</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PointerEvent.event_time">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PointerEvent.event_time">
             <td><code>event_time</code></td>
             <td>
                 <code>uint64</code>
@@ -1028,7 +1028,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.min">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.min">
             <td><code>min</code></td>
             <td>
                 <code>int32</code>
@@ -1054,7 +1054,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RangeF.min">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RangeF.min">
             <td><code>min</code></td>
             <td>
                 <code>float32</code>
@@ -1080,7 +1080,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SendKeyboardInputCmd.compositor_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SendKeyboardInputCmd.compositor_id">
             <td><code>compositor_id</code></td>
             <td>
                 <code>uint32</code>
@@ -1106,7 +1106,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SendPointerInputCmd.compositor_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SendPointerInputCmd.compositor_id">
             <td><code>compositor_id</code></td>
             <td>
                 <code>uint32</code>
@@ -1132,7 +1132,7 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SensorDescriptor.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SensorDescriptor.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#SensorType'>SensorType</a></code>
@@ -1202,7 +1202,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetHardKeyboardDeliveryCmd.delivery_request">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetHardKeyboardDeliveryCmd.delivery_request">
             <td><code>delivery_request</code></td>
             <td>
                 <code>bool</code>
@@ -1221,7 +1221,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetParallelDispatchCmd.parallel_dispatch">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetParallelDispatchCmd.parallel_dispatch">
             <td><code>parallel_dispatch</code></td>
             <td>
                 <code>bool</code>
@@ -1239,7 +1239,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StylusDescriptor.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StylusDescriptor.x">
             <td><code>x</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -1289,7 +1289,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StylusReport.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StylusReport.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
@@ -1356,7 +1356,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TextInputState.revision">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TextInputState.revision">
             <td><code>revision</code></td>
             <td>
                 <code>uint32</code>
@@ -1406,7 +1406,7 @@ fuchsia.ui.text, which uses code points instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TextRange.start">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TextRange.start">
             <td><code>start</code></td>
             <td>
                 <code>int64</code>
@@ -1442,7 +1442,7 @@ comparing base and extent.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TextSelection.base">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TextSelection.base">
             <td><code>base</code></td>
             <td>
                 <code>int64</code>
@@ -1486,7 +1486,7 @@ painting the caret.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Touch.finger_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Touch.finger_id">
             <td><code>finger_id</code></td>
             <td>
                 <code>uint32</code>
@@ -1536,7 +1536,7 @@ painting the caret.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchscreenDescriptor.x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchscreenDescriptor.x">
             <td><code>x</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -1570,7 +1570,7 @@ painting the caret.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchscreenReport.touches">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchscreenReport.touches">
             <td><code>touches</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Touch'>Touch</a>&gt;</code>
@@ -1924,7 +1924,7 @@ position represents the start of the second line.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MediaButtonsEvent.volume">
             <td>1</td>
             <td><code>volume</code></td>
@@ -1969,7 +1969,8 @@ position represents the start of the second line.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Command.send_keyboard_input">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.send_keyboard_input">
+            <td>1</td>
             <td><code>send_keyboard_input</code></td>
             <td>
                 <code><a class='link' href='#SendKeyboardInputCmd'>SendKeyboardInputCmd</a></code>
@@ -1979,6 +1980,7 @@ Structs defined in input_events.fidl.</p>
 
 </td>
         </tr><tr id="Command.send_pointer_input">
+            <td>2</td>
             <td><code>send_pointer_input</code></td>
             <td>
                 <code><a class='link' href='#SendPointerInputCmd'>SendPointerInputCmd</a></code>
@@ -1986,6 +1988,7 @@ Structs defined in input_events.fidl.</p>
             <td>
 </td>
         </tr><tr id="Command.set_hard_keyboard_delivery">
+            <td>3</td>
             <td><code>set_hard_keyboard_delivery</code></td>
             <td>
                 <code><a class='link' href='#SetHardKeyboardDeliveryCmd'>SetHardKeyboardDeliveryCmd</a></code>
@@ -1994,6 +1997,7 @@ Structs defined in input_events.fidl.</p>
 
 </td>
         </tr><tr id="Command.set_parallel_dispatch">
+            <td>4</td>
             <td><code>set_parallel_dispatch</code></td>
             <td>
                 <code><a class='link' href='#SetParallelDispatchCmd'>SetParallelDispatchCmd</a></code>
@@ -2010,7 +2014,8 @@ Structs defined in input_events.fidl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InputEvent.pointer">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputEvent.pointer">
+            <td>1</td>
             <td><code>pointer</code></td>
             <td>
                 <code><a class='link' href='#PointerEvent'>PointerEvent</a></code>
@@ -2018,6 +2023,7 @@ Structs defined in input_events.fidl.</p>
             <td>
 </td>
         </tr><tr id="InputEvent.keyboard">
+            <td>2</td>
             <td><code>keyboard</code></td>
             <td>
                 <code><a class='link' href='#KeyboardEvent'>KeyboardEvent</a></code>
@@ -2025,6 +2031,7 @@ Structs defined in input_events.fidl.</p>
             <td>
 </td>
         </tr><tr id="InputEvent.focus">
+            <td>3</td>
             <td><code>focus</code></td>
             <td>
                 <code><a class='link' href='#FocusEvent'>FocusEvent</a></code>
@@ -2039,7 +2046,8 @@ Structs defined in input_events.fidl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SensorReport.vector">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SensorReport.vector">
+            <td>1</td>
             <td><code>vector</code></td>
             <td>
                 <code>int16[3]</code>
@@ -2047,6 +2055,7 @@ Structs defined in input_events.fidl.</p>
             <td>
 </td>
         </tr><tr id="SensorReport.scalar">
+            <td>2</td>
             <td><code>scalar</code></td>
             <td>
                 <code>uint16</code>

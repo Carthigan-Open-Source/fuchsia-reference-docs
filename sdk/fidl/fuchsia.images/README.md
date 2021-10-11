@@ -489,7 +489,7 @@ the image may still be in use in the presentation queue.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncodedImage.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncodedImage.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -518,7 +518,7 @@ the image may still be in use in the presentation queue.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageInfo.transform">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageInfo.transform">
             <td><code>transform</code></td>
             <td>
                 <code><a class='link' href='#Transform'>Transform</a></code>
@@ -602,7 +602,7 @@ which includes the presented content.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PresentationInfo.presentation_time">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PresentationInfo.presentation_time">
             <td><code>presentation_time</code></td>
             <td>
                 <code>uint64</code>

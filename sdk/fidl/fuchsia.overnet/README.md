@@ -210,7 +210,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Peer.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Peer.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.overnet.protocol/'>fuchsia.overnet.protocol</a>/<a class='link' href='../fuchsia.overnet.protocol/#NodeId'>NodeId</a></code>
@@ -256,7 +256,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectionInfo.peer">
             <td>1</td>
             <td><code>peer</code></td>

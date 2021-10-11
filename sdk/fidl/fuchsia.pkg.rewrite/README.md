@@ -296,7 +296,7 @@ vector and then close the channel when there are no more rules.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Engine_TestApply_Response.rewritten">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Engine_TestApply_Response.rewritten">
             <td><code>rewritten</code></td>
             <td>
                 <code>string</code>
@@ -334,7 +334,7 @@ repo would not be rewritten.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LiteralRule.host_match">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LiteralRule.host_match">
             <td><code>host_match</code></td>
             <td>
                 <code>string</code>
@@ -401,7 +401,8 @@ allowed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EditTransaction_Add_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EditTransaction_Add_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EditTransaction_Add_Response'>EditTransaction_Add_Response</a></code>
@@ -409,6 +410,7 @@ allowed.</p>
             <td>
 </td>
         </tr><tr id="EditTransaction_Add_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -423,7 +425,8 @@ allowed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EditTransaction_Commit_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EditTransaction_Commit_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EditTransaction_Commit_Response'>EditTransaction_Commit_Response</a></code>
@@ -431,6 +434,7 @@ allowed.</p>
             <td>
 </td>
         </tr><tr id="EditTransaction_Commit_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -445,7 +449,8 @@ allowed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Engine_TestApply_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Engine_TestApply_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Engine_TestApply_Response'>Engine_TestApply_Response</a></code>
@@ -453,6 +458,7 @@ allowed.</p>
             <td>
 </td>
         </tr><tr id="Engine_TestApply_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -468,7 +474,8 @@ allowed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Rule.literal">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Rule.literal">
+            <td>1</td>
             <td><code>literal</code></td>
             <td>
                 <code><a class='link' href='#LiteralRule'>LiteralRule</a></code>

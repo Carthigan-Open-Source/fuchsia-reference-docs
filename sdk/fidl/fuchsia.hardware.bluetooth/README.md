@@ -158,7 +158,7 @@ protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmulatorController_Create_Response.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmulatorController_Create_Response.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]?</code>
@@ -183,7 +183,8 @@ protocol.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EmulatorController_Create_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EmulatorController_Create_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EmulatorController_Create_Response'>EmulatorController_Create_Response</a></code>
@@ -191,6 +192,7 @@ protocol.</p>
             <td>
 </td>
         </tr><tr id="EmulatorController_Create_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

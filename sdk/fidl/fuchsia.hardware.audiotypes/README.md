@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioTypesAudioStreamFormatRange.sample_formats">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioTypesAudioStreamFormatRange.sample_formats">
             <td><code>sample_formats</code></td>
             <td>
                 <code><a class='link' href='#AudioTypesAudioSampleFormat'>AudioTypesAudioSampleFormat</a></code>

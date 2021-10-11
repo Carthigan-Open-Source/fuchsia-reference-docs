@@ -2620,7 +2620,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocket.event">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocket.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -2639,7 +2639,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device.event">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;?</code>
@@ -2683,7 +2683,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileObject.event">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileObject.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;event&gt;?</code>
@@ -2716,7 +2716,7 @@ connection that does not have the capability to read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_GetBackingMemory_Response.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_GetBackingMemory_Response.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -2734,7 +2734,7 @@ connection that does not have the capability to read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Read2_Response.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Read2_Response.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Transfer'>Transfer</a></code>
@@ -2752,7 +2752,7 @@ connection that does not have the capability to read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_ReadAt2_Response.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_ReadAt2_Response.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Transfer'>Transfer</a></code>
@@ -2778,7 +2778,7 @@ connection that does not have the capability to read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Seek2_Response.offset_from_start">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Seek2_Response.offset_from_start">
             <td><code>offset_from_start</code></td>
             <td>
                 <code>uint64</code>
@@ -2796,7 +2796,7 @@ connection that does not have the capability to read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Write2_Response.actual_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Write2_Response.actual_count">
             <td><code>actual_count</code></td>
             <td>
                 <code>uint64</code>
@@ -2814,7 +2814,7 @@ connection that does not have the capability to read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_WriteAt2_Response.actual_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_WriteAt2_Response.actual_count">
             <td><code>actual_count</code></td>
             <td>
                 <code>uint64</code>
@@ -2833,7 +2833,7 @@ connection that does not have the capability to read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeAttributes.mode">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeAttributes.mode">
             <td><code>mode</code></td>
             <td>
                 <code>uint32</code>
@@ -2914,7 +2914,7 @@ connection that does not have the capability to read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Node_GetAttributes_Response.attributes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Node_GetAttributes_Response.attributes">
             <td><code>attributes</code></td>
             <td>
                 <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
@@ -2948,7 +2948,7 @@ connection that does not have the capability to read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Pipe.socket">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Pipe.socket">
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -2966,7 +2966,7 @@ connection that does not have the capability to read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RawSocket.event">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RawSocket.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -3003,7 +3003,7 @@ We recommend client libraries to define a helper function like follows:</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RightsRequest.at_most">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RightsRequest.at_most">
             <td><code>at_most</code></td>
             <td>
                 <code><a class='link' href='#Rights'>Rights</a></code>
@@ -3078,7 +3078,7 @@ and empty set (<code>{}</code>) notations.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket.socket">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket.socket">
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -3096,7 +3096,7 @@ and empty set (<code>{}</code>) notations.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Tty.event">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Tty.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;?</code>
@@ -3114,7 +3114,7 @@ and empty set (<code>{}</code>) notations.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vmofile.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vmofile.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -3152,7 +3152,7 @@ and empty set (<code>{}</code>) notations.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WatchedEvent.event">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WatchedEvent.event">
             <td><code>event</code></td>
             <td>
                 <code>uint8</code>
@@ -3314,7 +3314,7 @@ current connection.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectionInfo.representation">
             <td>1</td>
             <td><code>representation</code></td>
@@ -3365,7 +3365,7 @@ See <a class='link' href='#ConnectionOptions.rights'>ConnectionOptions.rights</a
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectionOptions.flags">
             <td>1</td>
             <td><code>flags</code></td>
@@ -3479,7 +3479,7 @@ server at a path, including ones that do not compose <a class='link' href='../fu
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### DatagramSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocketInfo data-text="DatagramSocketInfo"}
@@ -3492,7 +3492,7 @@ server at a path, including ones that do not compose <a class='link' href='../fu
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DatagramSocketInfo.event">
             <td>1</td>
             <td><code>event</code></td>
@@ -3515,7 +3515,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DebuglogInfo.debuglog">
             <td>1</td>
             <td><code>debuglog</code></td>
@@ -3537,7 +3537,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceInfo.event">
             <td>1</td>
             <td><code>event</code></td>
@@ -3562,7 +3562,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### FileInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileInfo data-text="FileInfo"}
@@ -3577,7 +3577,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FileInfo.observer">
             <td>1</td>
             <td><code>observer</code></td>
@@ -3636,7 +3636,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MemoryInfo.buffer">
             <td>1</td>
             <td><code>buffer</code></td>
@@ -3671,7 +3671,7 @@ filesystems should leave the corresponding field absent.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NodeAttributes2.protocols">
             <td>1</td>
             <td><code>protocols</code></td>
@@ -3771,7 +3771,7 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PipeInfo.socket">
             <td>1</td>
             <td><code>socket</code></td>
@@ -3795,7 +3795,7 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RawSocketInfo.event">
             <td>1</td>
             <td><code>event</code></td>
@@ -3816,7 +3816,7 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamSocketInfo.socket">
             <td>1</td>
             <td><code>socket</code></td>
@@ -3837,7 +3837,7 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TtyInfo.event">
             <td>1</td>
             <td><code>event</code></td>
@@ -3860,7 +3860,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Rename2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Directory_Rename2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Directory_Rename2_Response'>Directory_Rename2_Response</a></code>
@@ -3868,6 +3869,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="Directory_Rename2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3882,7 +3884,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Unlink_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Directory_Unlink_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Directory_Unlink_Response'>Directory_Unlink_Response</a></code>
@@ -3890,6 +3893,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="Directory_Unlink_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3904,7 +3908,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_GetBackingMemory_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_GetBackingMemory_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_GetBackingMemory_Response'>File_GetBackingMemory_Response</a></code>
@@ -3912,6 +3917,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="File_GetBackingMemory_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3926,7 +3932,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Read2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_Read2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Read2_Response'>File_Read2_Response</a></code>
@@ -3934,6 +3941,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="File_Read2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3948,7 +3956,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_ReadAt2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_ReadAt2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_ReadAt2_Response'>File_ReadAt2_Response</a></code>
@@ -3956,6 +3965,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="File_ReadAt2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3970,7 +3980,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Resize_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_Resize_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Resize_Response'>File_Resize_Response</a></code>
@@ -3978,6 +3989,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="File_Resize_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3992,7 +4004,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Seek2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_Seek2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Seek2_Response'>File_Seek2_Response</a></code>
@@ -4000,6 +4013,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="File_Seek2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -4014,7 +4028,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Write2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_Write2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Write2_Response'>File_Write2_Response</a></code>
@@ -4022,6 +4037,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="File_Write2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -4036,7 +4052,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_WriteAt2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="File_WriteAt2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_WriteAt2_Response'>File_WriteAt2_Response</a></code>
@@ -4044,6 +4061,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="File_WriteAt2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -4060,7 +4078,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NodeInfo.service">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NodeInfo.service">
+            <td>1</td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#Service'>Service</a></code>
@@ -4069,6 +4088,7 @@ node connection.</p>
 
 </td>
         </tr><tr id="NodeInfo.file">
+            <td>2</td>
             <td><code>file</code></td>
             <td>
                 <code><a class='link' href='#FileObject'>FileObject</a></code>
@@ -4077,6 +4097,7 @@ node connection.</p>
 
 </td>
         </tr><tr id="NodeInfo.directory">
+            <td>3</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#DirectoryObject'>DirectoryObject</a></code>
@@ -4085,6 +4106,7 @@ node connection.</p>
 
 </td>
         </tr><tr id="NodeInfo.pipe">
+            <td>4</td>
             <td><code>pipe</code></td>
             <td>
                 <code><a class='link' href='#Pipe'>Pipe</a></code>
@@ -4092,6 +4114,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="NodeInfo.vmofile">
+            <td>5</td>
             <td><code>vmofile</code></td>
             <td>
                 <code><a class='link' href='#Vmofile'>Vmofile</a></code>
@@ -4100,6 +4123,7 @@ node connection.</p>
 
 </td>
         </tr><tr id="NodeInfo.device">
+            <td>6</td>
             <td><code>device</code></td>
             <td>
                 <code><a class='link' href='#Device'>Device</a></code>
@@ -4107,6 +4131,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="NodeInfo.tty">
+            <td>7</td>
             <td><code>tty</code></td>
             <td>
                 <code><a class='link' href='#Tty'>Tty</a></code>
@@ -4114,6 +4139,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="NodeInfo.">
+            <td>8</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -4121,6 +4147,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="NodeInfo.datagram_socket">
+            <td>9</td>
             <td><code>datagram_socket</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocket'>DatagramSocket</a></code>
@@ -4129,6 +4156,7 @@ node connection.</p>
 
 </td>
         </tr><tr id="NodeInfo.stream_socket">
+            <td>10</td>
             <td><code>stream_socket</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket'>StreamSocket</a></code>
@@ -4137,6 +4165,7 @@ node connection.</p>
 
 </td>
         </tr><tr id="NodeInfo.raw_socket">
+            <td>11</td>
             <td><code>raw_socket</code></td>
             <td>
                 <code><a class='link' href='#RawSocket'>RawSocket</a></code>
@@ -4152,7 +4181,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_Close2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Node_Close2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_Close2_Response'>Node_Close2_Response</a></code>
@@ -4160,6 +4190,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="Node_Close2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -4174,7 +4205,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_GetAttributes_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Node_GetAttributes_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_GetAttributes_Response'>Node_GetAttributes_Response</a></code>
@@ -4182,6 +4214,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="Node_GetAttributes_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -4196,7 +4229,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_Sync2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Node_Sync2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_Sync2_Response'>Node_Sync2_Response</a></code>
@@ -4204,6 +4238,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="Node_Sync2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -4218,7 +4253,8 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_UpdateAttributes_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Node_UpdateAttributes_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_UpdateAttributes_Response'>Node_UpdateAttributes_Response</a></code>
@@ -4226,6 +4262,7 @@ node connection.</p>
             <td>
 </td>
         </tr><tr id="Node_UpdateAttributes_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -4250,7 +4287,8 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Representation.connector">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Representation.connector">
+            <td>1</td>
             <td><code>connector</code></td>
             <td>
                 <code><a class='link' href='#ConnectorInfo'>ConnectorInfo</a></code>
@@ -4259,6 +4297,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.directory">
+            <td>2</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#DirectoryInfo'>DirectoryInfo</a></code>
@@ -4267,6 +4306,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.file">
+            <td>3</td>
             <td><code>file</code></td>
             <td>
                 <code><a class='link' href='#FileInfo'>FileInfo</a></code>
@@ -4275,6 +4315,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.memory">
+            <td>4</td>
             <td><code>memory</code></td>
             <td>
                 <code><a class='link' href='#MemoryInfo'>MemoryInfo</a></code>
@@ -4283,6 +4324,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.pipe">
+            <td>5</td>
             <td><code>pipe</code></td>
             <td>
                 <code><a class='link' href='#PipeInfo'>PipeInfo</a></code>
@@ -4291,6 +4333,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.device">
+            <td>6</td>
             <td><code>device</code></td>
             <td>
                 <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
@@ -4298,6 +4341,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
             <td><p><b>DEPRECATED </b>- devices will be services in the future</p>
 </td>
         </tr><tr id="Representation.tty">
+            <td>7</td>
             <td><code>tty</code></td>
             <td>
                 <code><a class='link' href='#TtyInfo'>TtyInfo</a></code>
@@ -4305,6 +4349,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
             <td><p><b>DEPRECATED </b>- tty may not be useful</p>
 </td>
         </tr><tr id="Representation.datagram_socket">
+            <td>8</td>
             <td><code>datagram_socket</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocketInfo'>DatagramSocketInfo</a></code>
@@ -4313,6 +4358,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.stream_socket">
+            <td>9</td>
             <td><code>stream_socket</code></td>
             <td>
                 <code><a class='link' href='#StreamSocketInfo'>StreamSocketInfo</a></code>
@@ -4321,6 +4367,7 @@ additionally the result of the connection-time negotiation via its tag.</p>
 
 </td>
         </tr><tr id="Representation.raw_socket">
+            <td>10</td>
             <td><code>raw_socket</code></td>
             <td>
                 <code><a class='link' href='#RawSocketInfo'>RawSocketInfo</a></code>

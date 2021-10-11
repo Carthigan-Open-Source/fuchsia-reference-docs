@@ -400,7 +400,7 @@ client.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcBufferRegion.buffer">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcBufferRegion.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='#SdmmcBuffer'>SdmmcBuffer</a></code>
@@ -445,7 +445,7 @@ RegisterVmo if type is VMO_ID.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcHostInfo.caps">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcHostInfo.caps">
             <td><code>caps</code></td>
             <td>
                 <code>uint64</code>
@@ -500,7 +500,7 @@ RegisterVmo if type is VMO_ID.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcReq.cmd_idx">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcReq.cmd_idx">
             <td><code>cmd_idx</code></td>
             <td>
                 <code>uint32</code>
@@ -623,7 +623,7 @@ which errors are expected or not fatal.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcReqNew.cmd_idx">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdmmcReqNew.cmd_idx">
             <td><code>cmd_idx</code></td>
             <td>
                 <code>uint32</code>
@@ -946,7 +946,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SdmmcBuffer.vmo_id">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SdmmcBuffer.vmo_id">
+            <td>1</td>
             <td><code>vmo_id</code></td>
             <td>
                 <code>uint32</code>
@@ -955,6 +956,7 @@ Type: <code>uint8</code>
 
 </td>
         </tr><tr id="SdmmcBuffer.vmo">
+            <td>2</td>
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>

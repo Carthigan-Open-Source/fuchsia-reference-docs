@@ -82,7 +82,8 @@ know about the repo.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverRegistrar_Register_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DriverRegistrar_Register_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DriverRegistrar_Register_Response'>DriverRegistrar_Register_Response</a></code>
@@ -90,6 +91,7 @@ know about the repo.</li>
             <td>
 </td>
         </tr><tr id="DriverRegistrar_Register_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

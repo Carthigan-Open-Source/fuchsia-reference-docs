@@ -170,7 +170,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Player_AddSoundFromFile_Response.duration">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Player_AddSoundFromFile_Response.duration">
             <td><code>duration</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -235,7 +235,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Player_AddSoundFromFile_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Player_AddSoundFromFile_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Player_AddSoundFromFile_Response'>Player_AddSoundFromFile_Response</a></code>
@@ -243,6 +244,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Player_AddSoundFromFile_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -257,7 +259,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Player_PlaySound_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Player_PlaySound_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Player_PlaySound_Response'>Player_PlaySound_Response</a></code>
@@ -265,6 +268,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Player_PlaySound_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PlaySoundError'>PlaySoundError</a></code>

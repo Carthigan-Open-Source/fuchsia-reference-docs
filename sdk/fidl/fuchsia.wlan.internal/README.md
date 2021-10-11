@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BssConfig.bssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BssConfig.bssid">
             <td><code>bssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -51,7 +51,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BssDescription.bssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BssDescription.bssid">
             <td><code>bssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -126,7 +126,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelSwitchInfo.new_channel">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelSwitchInfo.new_channel">
             <td><code>new_channel</code></td>
             <td>
                 <code>uint8</code>
@@ -144,7 +144,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HtCapabilities.bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HtCapabilities.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[26]</code>
@@ -162,7 +162,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HtOperation.bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HtOperation.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[22]</code>
@@ -180,7 +180,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SignalReportIndication.rssi_dbm">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SignalReportIndication.rssi_dbm">
             <td><code>rssi_dbm</code></td>
             <td>
                 <code>int8</code>
@@ -206,7 +206,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VhtCapabilities.bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VhtCapabilities.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[12]</code>
@@ -224,7 +224,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VhtOperation.bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VhtOperation.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[5]</code>
@@ -243,7 +243,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WmmAcParams.ecw_min">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WmmAcParams.ecw_min">
             <td><code>ecw_min</code></td>
             <td>
                 <code>uint8</code>
@@ -302,7 +302,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WmmStatusResponse.apsd">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WmmStatusResponse.apsd">
             <td><code>apsd</code></td>
             <td>
                 <code>bool</code>

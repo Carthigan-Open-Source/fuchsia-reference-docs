@@ -288,7 +288,7 @@ it is only used as an unclonable object with peer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewCreationToken.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewCreationToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
@@ -312,7 +312,7 @@ a <code>View</code> resource using the corresponding <code>ViewToken</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewHolderToken.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewHolderToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -342,7 +342,7 @@ pair as one argument. It improves readability and reduces mishandling.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewIdentityOnCreation.view_ref">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewIdentityOnCreation.view_ref">
             <td><code>view_ref</code></td>
             <td>
                 <code><a class='link' href='#ViewRef'>ViewRef</a></code>
@@ -386,7 +386,7 @@ Scenic signals to all FocusChain holders that the ViewRef is now invalid.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewRef.reference">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewRef.reference">
             <td><code>reference</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -416,7 +416,7 @@ is not created.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewRefControl.reference">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewRefControl.reference">
             <td><code>reference</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -448,7 +448,7 @@ create a <code>ViewHolder</code> resource using the corresponding <code>ViewHold
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewToken.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -471,7 +471,7 @@ used as an unclonable object with peer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewportCreationToken.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewportCreationToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
@@ -536,7 +536,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FocusState.focused">
             <td>1</td>
             <td><code>focused</code></td>
@@ -561,7 +561,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Command.empty">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.empty">
+            <td>1</td>
             <td><code>empty</code></td>
             <td>
                 <code>int32</code>
@@ -576,7 +577,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Focuser_RequestFocus_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Focuser_RequestFocus_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Focuser_RequestFocus_Response'>Focuser_RequestFocus_Response</a></code>
@@ -584,6 +586,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Focuser_RequestFocus_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -598,7 +601,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ViewRefInstalled_Watch_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ViewRefInstalled_Watch_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ViewRefInstalled_Watch_Response'>ViewRefInstalled_Watch_Response</a></code>
@@ -606,6 +610,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="ViewRefInstalled_Watch_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ViewRefInstalledError'>ViewRefInstalledError</a></code>

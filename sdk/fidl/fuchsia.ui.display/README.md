@@ -114,7 +114,7 @@ operations on displays in the DisplayManager protocol and other protocols
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayRef.reference">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayRef.reference">
             <td><code>reference</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -140,7 +140,7 @@ operations on displays in the DisplayManager protocol and other protocols
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Info.display_ref">
             <td>1</td>
             <td><code>display_ref</code></td>

@@ -158,7 +158,7 @@ and configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetActiveApFirmware_Response.slot">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetActiveApFirmware_Response.slot">
             <td><code>slot</code></td>
             <td>
                 <code><a class='link' href='#BootSlot'>BootSlot</a></code>
@@ -176,7 +176,7 @@ and configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetFlashmapAddress_Response.address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetFlashmapAddress_Response.address">
             <td><code>address</code></td>
             <td>
                 <code>uint64</code>
@@ -194,7 +194,7 @@ and configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetHardwareId_Response.hwid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetHardwareId_Response.hwid">
             <td><code>hwid</code></td>
             <td>
                 <code>string[256]</code>
@@ -212,7 +212,7 @@ and configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetNvdataVersion_Response.version">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetNvdataVersion_Response.version">
             <td><code>version</code></td>
             <td>
                 <code>uint32</code>
@@ -230,7 +230,7 @@ and configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetNvramMetadataLocation_Response.offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetNvramMetadataLocation_Response.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint32</code>
@@ -256,7 +256,7 @@ and configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetRoFirmwareVersion_Response.version">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetRoFirmwareVersion_Response.version">
             <td><code>version</code></td>
             <td>
                 <code>string[256]</code>
@@ -274,7 +274,7 @@ and configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetRwFirmwareVersion_Response.version">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetRwFirmwareVersion_Response.version">
             <td><code>version</code></td>
             <td>
                 <code>string[256]</code>
@@ -331,7 +331,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetActiveApFirmware_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetActiveApFirmware_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetActiveApFirmware_Response'>Device_GetActiveApFirmware_Response</a></code>
@@ -339,6 +340,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetActiveApFirmware_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -353,7 +355,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetFlashmapAddress_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetFlashmapAddress_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetFlashmapAddress_Response'>Device_GetFlashmapAddress_Response</a></code>
@@ -361,6 +364,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetFlashmapAddress_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -375,7 +379,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetHardwareId_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetHardwareId_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetHardwareId_Response'>Device_GetHardwareId_Response</a></code>
@@ -383,6 +388,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetHardwareId_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -397,7 +403,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetNvdataVersion_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetNvdataVersion_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetNvdataVersion_Response'>Device_GetNvdataVersion_Response</a></code>
@@ -405,6 +412,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetNvdataVersion_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -419,7 +427,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetNvramMetadataLocation_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetNvramMetadataLocation_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetNvramMetadataLocation_Response'>Device_GetNvramMetadataLocation_Response</a></code>
@@ -427,6 +436,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetNvramMetadataLocation_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -441,7 +451,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetRoFirmwareVersion_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetRoFirmwareVersion_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetRoFirmwareVersion_Response'>Device_GetRoFirmwareVersion_Response</a></code>
@@ -449,6 +460,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetRoFirmwareVersion_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -463,7 +475,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetRwFirmwareVersion_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetRwFirmwareVersion_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetRwFirmwareVersion_Response'>Device_GetRwFirmwareVersion_Response</a></code>
@@ -471,6 +484,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetRwFirmwareVersion_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

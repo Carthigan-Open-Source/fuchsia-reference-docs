@@ -203,7 +203,7 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Axis.range">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Axis.range">
             <td><code>range</code></td>
             <td>
                 <code><a class='link' href='#Range'>Range</a></code>
@@ -235,7 +235,7 @@ assign sensible ids.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.vendor_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.vendor_id">
             <td><code>vendor_id</code></td>
             <td>
                 <code>uint32</code>
@@ -269,7 +269,7 @@ assign sensible ids.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputDevice_GetFeatureReport_Response.report">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputDevice_GetFeatureReport_Response.report">
             <td><code>report</code></td>
             <td>
                 <code><a class='link' href='#FeatureReport'>FeatureReport</a></code>
@@ -287,7 +287,7 @@ assign sensible ids.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputDevice_GetInputReport_Response.report">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputDevice_GetInputReport_Response.report">
             <td><code>report</code></td>
             <td>
                 <code><a class='link' href='#InputReport'>InputReport</a></code>
@@ -321,7 +321,7 @@ assign sensible ids.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputReportsReader_ReadInputReports_Response.reports">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InputReportsReader_ReadInputReports_Response.reports">
             <td><code>reports</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#InputReport'>InputReport</a>&gt;[50]</code>
@@ -340,7 +340,7 @@ assign sensible ids.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.min">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.min">
             <td><code>min</code></td>
             <td>
                 <code>int64</code>
@@ -368,7 +368,7 @@ axis is measuring.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SensorAxis.axis">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SensorAxis.axis">
             <td><code>axis</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -396,7 +396,7 @@ E.g: Nanometers would have type METERS and exponent -9.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Unit.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Unit.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#UnitType'>UnitType</a></code>
@@ -880,7 +880,7 @@ values on the host. Typical controls are Volume, Power, Media Playback.
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConsumerControlDescriptor.input">
             <td>1</td>
             <td><code>input</code></td>
@@ -902,7 +902,7 @@ ConsumerControl device to the host.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConsumerControlInputDescriptor.buttons">
             <td>1</td>
             <td><code>buttons</code></td>
@@ -924,7 +924,7 @@ ConsumerControl device to the host.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConsumerControlInputReport.pressed_buttons">
             <td>1</td>
             <td><code>pressed_buttons</code></td>
@@ -946,7 +946,7 @@ ConsumerControl device to the host.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ContactInputDescriptor.position_x">
             <td>1</td>
             <td><code>position_x</code></td>
@@ -1004,7 +1004,7 @@ ConsumerControl device to the host.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ContactInputReport.contact_id">
             <td>1</td>
             <td><code>contact_id</code></td>
@@ -1079,7 +1079,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceDescriptor.device_info">
             <td>1</td>
             <td><code>device_info</code></td>
@@ -1151,7 +1151,7 @@ state.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FeatureReport.sensor">
             <td>1</td>
             <td><code>sensor</code></td>
@@ -1172,7 +1172,7 @@ state.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputReport.event_time">
             <td>1</td>
             <td><code>event_time</code></td>
@@ -1249,7 +1249,7 @@ ConsumerControl device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardDescriptor.input">
             <td>1</td>
             <td><code>input</code></td>
@@ -1279,7 +1279,7 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardInputDescriptor.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -1309,7 +1309,7 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardInputReport.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -1339,7 +1339,7 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardOutputDescriptor.leds">
             <td>1</td>
             <td><code>leds</code></td>
@@ -1361,7 +1361,7 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardOutputReport.enabled_leds">
             <td>1</td>
             <td><code>enabled_leds</code></td>
@@ -1384,7 +1384,7 @@ turned off.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseDescriptor.input">
             <td>1</td>
             <td><code>input</code></td>
@@ -1406,7 +1406,7 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseInputDescriptor.movement_x">
             <td>1</td>
             <td><code>movement_x</code></td>
@@ -1487,7 +1487,7 @@ converting it to absolute movement.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseInputReport.movement_x">
             <td>1</td>
             <td><code>movement_x</code></td>
@@ -1567,7 +1567,7 @@ Output information typically represents device output to the user
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OutputDescriptor.keyboard">
             <td>1</td>
             <td><code>keyboard</code></td>
@@ -1590,7 +1590,7 @@ Output information typically represents device output to the user
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OutputReport.keyboard">
             <td>1</td>
             <td><code>keyboard</code></td>
@@ -1611,7 +1611,7 @@ Output information typically represents device output to the user
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorDescriptor.input">
             <td>1</td>
             <td><code>input</code></td>
@@ -1641,7 +1641,7 @@ requested from the sensor, or sent to the sensor.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorFeatureDescriptor.report_interval">
             <td>1</td>
             <td><code>report_interval</code></td>
@@ -1713,7 +1713,7 @@ current configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorFeatureReport.report_interval">
             <td>1</td>
             <td><code>report_interval</code></td>
@@ -1784,7 +1784,7 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorInputDescriptor.values">
             <td>1</td>
             <td><code>values</code></td>
@@ -1807,7 +1807,7 @@ These will directly correspond to the values in <code>SensorReport</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorInputReport.values">
             <td>1</td>
             <td><code>values</code></td>
@@ -1830,7 +1830,7 @@ the values in <code>SensorDescriptor</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchDescriptor.input">
             <td>1</td>
             <td><code>input</code></td>
@@ -1852,7 +1852,7 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchInputDescriptor.contacts">
             <td>1</td>
             <td><code>contacts</code></td>
@@ -1901,7 +1901,7 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchInputReport.contacts">
             <td>1</td>
             <td><code>contacts</code></td>
@@ -1932,7 +1932,8 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_GetFeatureReport_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_GetFeatureReport_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_GetFeatureReport_Response'>InputDevice_GetFeatureReport_Response</a></code>
@@ -1940,6 +1941,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="InputDevice_GetFeatureReport_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1954,7 +1956,8 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_GetInputReport_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_GetInputReport_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_GetInputReport_Response'>InputDevice_GetInputReport_Response</a></code>
@@ -1962,6 +1965,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="InputDevice_GetInputReport_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1976,7 +1980,8 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_SendOutputReport_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_SendOutputReport_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_SendOutputReport_Response'>InputDevice_SendOutputReport_Response</a></code>
@@ -1984,6 +1989,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="InputDevice_SendOutputReport_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1998,7 +2004,8 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_SetFeatureReport_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_SetFeatureReport_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_SetFeatureReport_Response'>InputDevice_SetFeatureReport_Response</a></code>
@@ -2006,6 +2013,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="InputDevice_SetFeatureReport_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2020,7 +2028,8 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InputReportsReader_ReadInputReports_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputReportsReader_ReadInputReports_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputReportsReader_ReadInputReports_Response'>InputReportsReader_ReadInputReports_Response</a></code>
@@ -2028,6 +2037,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="InputReportsReader_ReadInputReports_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

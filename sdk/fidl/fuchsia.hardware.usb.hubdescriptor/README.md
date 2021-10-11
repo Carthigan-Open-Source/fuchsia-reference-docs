@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Usb2Payload.device_removable">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Usb2Payload.device_removable">
             <td><code>device_removable</code></td>
             <td>
                 <code>uint8[4]</code>
@@ -43,7 +43,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Usb3Payload.b_hub_hdr_dec_lat">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Usb3Payload.b_hub_hdr_dec_lat">
             <td><code>b_hub_hdr_dec_lat</code></td>
             <td>
                 <code>uint8</code>
@@ -77,7 +77,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbHubDescriptor.b_desc_length">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbHubDescriptor.b_desc_length">
             <td><code>b_desc_length</code></td>
             <td>
                 <code>uint8</code>
@@ -143,7 +143,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbPortStatus.w_port_status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbPortStatus.w_port_status">
             <td><code>w_port_status</code></td>
             <td>
                 <code>uint16</code>
@@ -176,7 +176,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UsbHubDescriptorPayload.hs">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UsbHubDescriptorPayload.hs">
+            <td>1</td>
             <td><code>hs</code></td>
             <td>
                 <code><a class='link' href='#Usb2Payload'>Usb2Payload</a></code>
@@ -184,6 +185,7 @@
             <td>
 </td>
         </tr><tr id="UsbHubDescriptorPayload.ss">
+            <td>2</td>
             <td><code>ss</code></td>
             <td>
                 <code><a class='link' href='#Usb3Payload'>Usb3Payload</a></code>

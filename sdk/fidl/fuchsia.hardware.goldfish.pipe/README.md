@@ -234,7 +234,7 @@ Note: This structure is known to both the virtual device and driver.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PipeCmdBuffer.cmd">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PipeCmdBuffer.cmd">
             <td><code>cmd</code></td>
             <td>
                 <code>int32</code>
@@ -286,7 +286,7 @@ Note: This structure is known to both the virtual device and driver.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PipeCmdReadWriteParams.buffers_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PipeCmdReadWriteParams.buffers_count">
             <td><code>buffers_count</code></td>
             <td>
                 <code>uint32</code>

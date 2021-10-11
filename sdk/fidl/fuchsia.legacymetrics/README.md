@@ -65,7 +65,7 @@ requests.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.min">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.min">
             <td><code>min</code></td>
             <td>
                 <code>int64</code>
@@ -107,7 +107,7 @@ requests.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Histogram.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -147,7 +147,7 @@ MetricsRecorder implementation for more details on the payload structure.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ImplementationDefinedEvent.data">
             <td>1</td>
             <td><code>data</code></td>
@@ -183,7 +183,7 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UserActionEvent.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -215,7 +215,8 @@ https://cs.chromium.org/chromium/src/base/time/time.h</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Event.user_action_event">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Event.user_action_event">
+            <td>1</td>
             <td><code>user_action_event</code></td>
             <td>
                 <code><a class='link' href='#UserActionEvent'>UserActionEvent</a></code>
@@ -223,6 +224,7 @@ https://cs.chromium.org/chromium/src/base/time/time.h</p>
             <td>
 </td>
         </tr><tr id="Event.histogram">
+            <td>2</td>
             <td><code>histogram</code></td>
             <td>
                 <code><a class='link' href='#Histogram'>Histogram</a></code>
@@ -230,6 +232,7 @@ https://cs.chromium.org/chromium/src/base/time/time.h</p>
             <td>
 </td>
         </tr><tr id="Event.impl_defined_event">
+            <td>3</td>
             <td><code>impl_defined_event</code></td>
             <td>
                 <code><a class='link' href='#ImplementationDefinedEvent'>ImplementationDefinedEvent</a></code>

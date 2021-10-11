@@ -69,7 +69,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Time.seconds">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Time.seconds">
             <td><code>seconds</code></td>
             <td>
                 <code>uint8</code>

@@ -790,7 +790,7 @@ device is instantiated.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ParentVolumeInfo.slice_size">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ParentVolumeInfo.slice_size">
             <td><code>slice_size</code></td>
             <td>
                 <code>uint64</code>
@@ -837,7 +837,7 @@ device is instantiated.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SliceExtent.offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SliceExtent.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
@@ -864,7 +864,7 @@ device is instantiated.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SliceRegion.allocated">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SliceRegion.allocated">
             <td><code>allocated</code></td>
             <td>
                 <code>bool</code>
@@ -894,7 +894,7 @@ Volumes combined.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VolumeInfo.slice_size">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VolumeInfo.slice_size">
             <td><code>slice_size</code></td>
             <td>
                 <code>uint64</code>
@@ -943,7 +943,7 @@ to each Volume.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VolumeManagerInfo.slice_size">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VolumeManagerInfo.slice_size">
             <td><code>slice_size</code></td>
             <td>
                 <code>uint64</code>
@@ -996,7 +996,7 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VsliceRange.allocated">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VsliceRange.allocated">
             <td><code>allocated</code></td>
             <td>
                 <code>bool</code>
@@ -1031,7 +1031,8 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VolumeManager_SetPartitionName_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VolumeManager_SetPartitionName_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#VolumeManager_SetPartitionName_Response'>VolumeManager_SetPartitionName_Response</a></code>
@@ -1039,6 +1040,7 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
             <td>
 </td>
         </tr><tr id="VolumeManager_SetPartitionName_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

@@ -359,7 +359,7 @@ interfaces created from it) no longer exists.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_Disable_Response.did_disable">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_Disable_Response.did_disable">
             <td><code>did_disable</code></td>
             <td>
                 <code>bool</code>
@@ -377,7 +377,7 @@ interfaces created from it) no longer exists.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_Enable_Response.did_enable">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_Enable_Response.did_enable">
             <td><code>did_enable</code></td>
             <td>
                 <code>bool</code>
@@ -395,7 +395,7 @@ interfaces created from it) no longer exists.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_RemoveAddress_Response.did_remove">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_RemoveAddress_Response.did_remove">
             <td><code>did_remove</code></td>
             <td>
                 <code>bool</code>
@@ -558,7 +558,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AddressParameters.initial_properties">
             <td>1</td>
             <td><code>initial_properties</code></td>
@@ -601,7 +601,7 @@ detailed in
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AddressProperties.preferred_lifetime_info">
             <td>1</td>
             <td><code>preferred_lifetime_info</code></td>
@@ -641,7 +641,7 @@ not expire.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Options.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -674,7 +674,8 @@ not expire.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Control_Disable_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Control_Disable_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Control_Disable_Response'>Control_Disable_Response</a></code>
@@ -682,6 +683,7 @@ not expire.</p>
             <td>
 </td>
         </tr><tr id="Control_Disable_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Control_Disable_Error'>Control_Disable_Error</a></code>
@@ -696,7 +698,8 @@ not expire.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Control_Enable_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Control_Enable_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Control_Enable_Response'>Control_Enable_Response</a></code>
@@ -704,6 +707,7 @@ not expire.</p>
             <td>
 </td>
         </tr><tr id="Control_Enable_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Control_Enable_Error'>Control_Enable_Error</a></code>
@@ -718,7 +722,8 @@ not expire.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Control_RemoveAddress_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Control_RemoveAddress_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Control_RemoveAddress_Response'>Control_RemoveAddress_Response</a></code>
@@ -726,6 +731,7 @@ not expire.</p>
             <td>
 </td>
         </tr><tr id="Control_RemoveAddress_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Control_RemoveAddress_Error'>Control_RemoveAddress_Error</a></code>
@@ -741,7 +747,8 @@ not expire.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PreferredLifetimeInfo.preferred_lifetime_end">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PreferredLifetimeInfo.preferred_lifetime_end">
+            <td>1</td>
             <td><code>preferred_lifetime_end</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -757,6 +764,7 @@ does not expire.</p>
 
 </td>
         </tr><tr id="PreferredLifetimeInfo.deprecated">
+            <td>2</td>
             <td><code>deprecated</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>

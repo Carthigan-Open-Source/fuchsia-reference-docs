@@ -185,7 +185,7 @@ corrected color (r', g', b') is
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ColorTransformConfiguration.color_inversion_enabled">
             <td>1</td>
             <td><code>color_inversion_enabled</code></td>

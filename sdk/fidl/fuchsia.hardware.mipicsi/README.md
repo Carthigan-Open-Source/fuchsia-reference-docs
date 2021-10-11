@@ -72,7 +72,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MipiAdapInfo.resolution">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MipiAdapInfo.resolution">
             <td><code>resolution</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#Dimensions'>Dimensions</a></code>
@@ -114,7 +114,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MipiInfo.channel">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MipiInfo.channel">
             <td><code>channel</code></td>
             <td>
                 <code>uint32</code>

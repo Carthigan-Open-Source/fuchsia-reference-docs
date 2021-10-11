@@ -372,7 +372,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResizeInfo.crop">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResizeInfo.crop">
             <td><code>crop</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#Rect'>Rect</a></code>
@@ -398,7 +398,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WaterMarkInfo.loc_x">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WaterMarkInfo.loc_x">
             <td><code>loc_x</code></td>
             <td>
                 <code>uint32</code>

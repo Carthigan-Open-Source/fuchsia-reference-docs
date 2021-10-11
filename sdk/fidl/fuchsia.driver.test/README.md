@@ -108,7 +108,7 @@ Calling <code>Start</code> while the realm is already started will return ZX_ERR
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestCaseResult.passed">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestCaseResult.passed">
             <td><code>passed</code></td>
             <td>
                 <code>uint64</code>
@@ -154,7 +154,7 @@ Calling <code>Start</code> while the realm is already started will return ZX_ERR
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RealmArgs.boot">
             <td>1</td>
             <td><code>boot</code></td>
@@ -199,7 +199,8 @@ Default: false</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_Start_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_Start_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_Start_Response'>Realm_Start_Response</a></code>
@@ -207,6 +208,7 @@ Default: false</p>
             <td>
 </td>
         </tr><tr id="Realm_Start_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

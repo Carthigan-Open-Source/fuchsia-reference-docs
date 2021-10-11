@@ -857,7 +857,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageSizeVariant.url">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageSizeVariant.url">
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -1093,7 +1093,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MediaImage.image_type">
             <td>1</td>
             <td><code>image_type</code></td>
@@ -1123,7 +1123,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlayerCapabilities.flags">
             <td>1</td>
             <td><code>flags</code></td>
@@ -1147,7 +1147,7 @@ The first emission to a new client should be a snapshot.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlayerInfoDelta.local">
             <td>1</td>
             <td><code>local</code></td>
@@ -1230,7 +1230,7 @@ it.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlayerRegistration.domain">
             <td>1</td>
             <td><code>domain</code></td>
@@ -1263,7 +1263,7 @@ to be MEDIA.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlayerStatus.duration">
             <td>1</td>
             <td><code>duration</code></td>
@@ -1360,7 +1360,7 @@ be rescinded.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionInfoDelta.domain">
             <td>1</td>
             <td><code>domain</code></td>
@@ -1449,7 +1449,7 @@ session is not active.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="WatchOptions.only_active">
             <td>1</td>
             <td><code>only_active</code></td>

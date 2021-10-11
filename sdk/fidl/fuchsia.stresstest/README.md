@@ -113,7 +113,7 @@ If the action failed, the corresponding error message is returned.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Action.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -137,7 +137,8 @@ This member is required.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Error.error_string">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Error.error_string">
+            <td>1</td>
             <td><code>error_string</code></td>
             <td>
                 <code>string[512]</code>

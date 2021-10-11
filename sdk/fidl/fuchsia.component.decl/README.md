@@ -18,7 +18,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CapabilityRef.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CapabilityRef.name">
             <td><code>name</code></td>
             <td>
                 <code>string[100]</code>
@@ -37,7 +37,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChildRef.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChildRef.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -70,7 +70,7 @@ a component declaration. Optional.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CollectionRef.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CollectionRef.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -361,7 +361,7 @@ capability is used to key its isolated storage directory.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Child.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -426,7 +426,7 @@ following characters: [a-z0-9-_.].</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Collection.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -485,7 +485,7 @@ those that don't.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Component.program">
             <td>1</td>
             <td><code>program</code></td>
@@ -596,7 +596,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DebugProtocolRegistration.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -639,7 +639,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Directory.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -679,7 +679,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Environment.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -758,7 +758,7 @@ the framework's built-in capabilities declared in <code>internal.Config</code>.<
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Event.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -781,7 +781,7 @@ Must be non-empty, unique among built-in capabilities.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EventSubscription.event_name">
             <td>1</td>
             <td><code>event_name</code></td>
@@ -812,7 +812,7 @@ directory exposed by the component or one of its children at runtime.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeDirectory.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -886,7 +886,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeProtocol.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -939,7 +939,7 @@ resolver exposed by the component or one of its children at runtime.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeResolver.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -991,7 +991,7 @@ runner exposed by the component or one of its children at runtime.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeRunner.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -1045,7 +1045,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeService.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -1099,7 +1099,7 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferDirectory.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -1180,7 +1180,7 @@ point.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferEvent.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -1252,7 +1252,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferProtocol.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -1315,7 +1315,7 @@ or one of its other children.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferResolver.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -1368,7 +1368,7 @@ or one of its other children.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferRunner.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -1423,7 +1423,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferService.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -1475,7 +1475,7 @@ storage offered by the component itself.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferStorage.source_name">
             <td>1</td>
             <td><code>source_name</code></td>
@@ -1529,7 +1529,7 @@ https://fuchsia.dev/fuchsia-src/glossary#runner</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Program.runner">
             <td>1</td>
             <td><code>runner</code></td>
@@ -1568,7 +1568,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Protocol.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1600,7 +1600,7 @@ See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are e
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Resolver.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1632,7 +1632,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ResolverRegistration.resolver">
             <td>1</td>
             <td><code>resolver</code></td>
@@ -1676,7 +1676,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Runner.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1708,7 +1708,7 @@ Must be non-empty, unique among runners declared in the same <code>ComponentDecl
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RunnerRegistration.source_name">
             <td>1</td>
             <td><code>source_name</code></td>
@@ -1752,7 +1752,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Service.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1784,7 +1784,7 @@ or meta storage can be offered.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Storage.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1846,7 +1846,7 @@ This field is required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseDirectory.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -1923,7 +1923,7 @@ dependency, the parent shuts down before the child.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseEvent.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -1997,7 +1997,7 @@ dependency, the parent shuts down before the child.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseEventStream.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -2031,7 +2031,7 @@ protocol.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseProtocol.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -2092,7 +2092,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseService.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -2151,7 +2151,7 @@ dependency, the parent shuts down before the child.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseStorage.source_name">
             <td>1</td>
             <td><code>source_name</code></td>
@@ -2186,7 +2186,8 @@ namespace.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Capability.service">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Capability.service">
+            <td>1</td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#Service'>Service</a></code>
@@ -2194,6 +2195,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.protocol">
+            <td>2</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#Protocol'>Protocol</a></code>
@@ -2201,6 +2203,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.directory">
+            <td>3</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#Directory'>Directory</a></code>
@@ -2208,6 +2211,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.storage">
+            <td>4</td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#Storage'>Storage</a></code>
@@ -2215,6 +2219,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.runner">
+            <td>5</td>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#Runner'>Runner</a></code>
@@ -2222,6 +2227,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.resolver">
+            <td>6</td>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#Resolver'>Resolver</a></code>
@@ -2229,6 +2235,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.event">
+            <td>7</td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#Event'>Event</a></code>
@@ -2244,7 +2251,8 @@ namespace.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DebugRegistration.protocol">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DebugRegistration.protocol">
+            <td>1</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#DebugProtocolRegistration'>DebugProtocolRegistration</a></code>
@@ -2261,7 +2269,8 @@ For example, a legacy service exposed by the component at runtime.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Expose.service">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Expose.service">
+            <td>1</td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#ExposeService'>ExposeService</a></code>
@@ -2269,6 +2278,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="Expose.protocol">
+            <td>2</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ExposeProtocol'>ExposeProtocol</a></code>
@@ -2276,6 +2286,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="Expose.directory">
+            <td>3</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#ExposeDirectory'>ExposeDirectory</a></code>
@@ -2283,6 +2294,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="Expose.runner">
+            <td>4</td>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#ExposeRunner'>ExposeRunner</a></code>
@@ -2290,6 +2302,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="Expose.resolver">
+            <td>5</td>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#ExposeResolver'>ExposeResolver</a></code>
@@ -2307,7 +2320,8 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Offer.service">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Offer.service">
+            <td>1</td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#OfferService'>OfferService</a></code>
@@ -2315,6 +2329,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.protocol">
+            <td>2</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#OfferProtocol'>OfferProtocol</a></code>
@@ -2322,6 +2337,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.directory">
+            <td>3</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#OfferDirectory'>OfferDirectory</a></code>
@@ -2329,6 +2345,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.storage">
+            <td>4</td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#OfferStorage'>OfferStorage</a></code>
@@ -2336,6 +2353,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.runner">
+            <td>5</td>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#OfferRunner'>OfferRunner</a></code>
@@ -2343,6 +2361,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.resolver">
+            <td>6</td>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#OfferResolver'>OfferResolver</a></code>
@@ -2350,6 +2369,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.event">
+            <td>7</td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#OfferEvent'>OfferEvent</a></code>
@@ -2366,7 +2386,8 @@ component.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Ref.parent">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Ref.parent">
+            <td>1</td>
             <td><code>parent</code></td>
             <td>
                 <code><a class='link' href='#ParentRef'>ParentRef</a></code>
@@ -2374,6 +2395,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.self">
+            <td>2</td>
             <td><code>self</code></td>
             <td>
                 <code><a class='link' href='#SelfRef'>SelfRef</a></code>
@@ -2381,6 +2403,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.child">
+            <td>3</td>
             <td><code>child</code></td>
             <td>
                 <code><a class='link' href='#ChildRef'>ChildRef</a></code>
@@ -2388,6 +2411,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.collection">
+            <td>4</td>
             <td><code>collection</code></td>
             <td>
                 <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
@@ -2395,6 +2419,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.framework">
+            <td>5</td>
             <td><code>framework</code></td>
             <td>
                 <code><a class='link' href='#FrameworkRef'>FrameworkRef</a></code>
@@ -2402,6 +2427,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.capability">
+            <td>6</td>
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRef'>CapabilityRef</a></code>
@@ -2409,6 +2435,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.debug">
+            <td>7</td>
             <td><code>debug</code></td>
             <td>
                 <code><a class='link' href='#DebugRef'>DebugRef</a></code>
@@ -2424,7 +2451,8 @@ component.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Use.service">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Use.service">
+            <td>1</td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#UseService'>UseService</a></code>
@@ -2432,6 +2460,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Use.protocol">
+            <td>2</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#UseProtocol'>UseProtocol</a></code>
@@ -2439,6 +2468,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Use.directory">
+            <td>3</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#UseDirectory'>UseDirectory</a></code>
@@ -2446,6 +2476,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Use.storage">
+            <td>4</td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#UseStorage'>UseStorage</a></code>
@@ -2453,6 +2484,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Use.event">
+            <td>5</td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#UseEvent'>UseEvent</a></code>
@@ -2460,6 +2492,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Use.event_stream">
+            <td>6</td>
             <td><code>event_stream</code></td>
             <td>
                 <code><a class='link' href='#UseEventStream'>UseEventStream</a></code>

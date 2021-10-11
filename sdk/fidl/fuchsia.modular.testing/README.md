@@ -220,7 +220,7 @@ twice in <code>spec.env_services</code></li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentService.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentService.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -260,7 +260,7 @@ connection is closed with a <code>ZX_ERR_ALREADY_EXISTS</code> epitaph.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EnvironmentServicesSpec.service_dir">
             <td>1</td>
             <td><code>service_dir</code></td>
@@ -299,7 +299,7 @@ environment's life.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InterceptSpec.component_url">
             <td>1</td>
             <td><code>component_url</code></td>
@@ -354,7 +354,7 @@ default services listed above.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TestHarnessSpec.basemgr_config">
             <td>1</td>
             <td><code>basemgr_config</code></td>
@@ -457,7 +457,8 @@ parent environment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ModularService.puppet_master">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ModularService.puppet_master">
+            <td>1</td>
             <td><code>puppet_master</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#PuppetMaster'>PuppetMaster</a>&gt;</code>
@@ -465,6 +466,7 @@ parent environment.</p>
             <td>
 </td>
         </tr><tr id="ModularService.component_context">
+            <td>2</td>
             <td><code>component_context</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#ComponentContext'>ComponentContext</a>&gt;</code>
@@ -472,6 +474,7 @@ parent environment.</p>
             <td>
 </td>
         </tr><tr id="ModularService.">
+            <td>3</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -479,6 +482,7 @@ parent environment.</p>
             <td>
 </td>
         </tr><tr id="ModularService.element_manager">
+            <td>4</td>
             <td><code>element_manager</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.element/'>fuchsia.element</a>/<a class='link' href='../fuchsia.element/#Manager'>Manager</a>&gt;</code>

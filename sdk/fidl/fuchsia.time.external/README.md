@@ -202,7 +202,7 @@ that it may use to increase accuracy of time measurements.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PullSource_Sample_Response.sample">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PullSource_Sample_Response.sample">
             <td><code>sample</code></td>
             <td>
                 <code><a class='link' href='#TimeSample'>TimeSample</a></code>
@@ -356,7 +356,7 @@ such as IO, FIDL, or memory allocation.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### TimeSample  {#TimeSample data-text="TimeSample"}
@@ -370,7 +370,7 @@ which the time was measured.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TimeSample.utc">
             <td>1</td>
             <td><code>utc</code></td>
@@ -411,7 +411,8 @@ Must always be provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PullSource_Sample_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PullSource_Sample_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PullSource_Sample_Response'>PullSource_Sample_Response</a></code>
@@ -419,6 +420,7 @@ Must always be provided.</p>
             <td>
 </td>
         </tr><tr id="PullSource_Sample_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

@@ -84,7 +84,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv4Address.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv4Address.addr">
             <td><code>addr</code></td>
             <td>
                 <code>uint8[4]</code>
@@ -103,7 +103,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv4AddressWithPrefix.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv4AddressWithPrefix.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='#Ipv4Address'>Ipv4Address</a></code>
@@ -133,7 +133,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv4SocketAddress.address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv4SocketAddress.address">
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='#Ipv4Address'>Ipv4Address</a></code>
@@ -163,7 +163,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6Address.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6Address.addr">
             <td><code>addr</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -182,7 +182,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6AddressWithPrefix.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6AddressWithPrefix.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
@@ -212,7 +212,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6SocketAddress.address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6SocketAddress.address">
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
@@ -255,7 +255,7 @@ interface identifier.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MacAddress.octets">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MacAddress.octets">
             <td><code>octets</code></td>
             <td>
                 <code>uint8[6]</code>
@@ -273,7 +273,7 @@ interface identifier.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameLookup_LookupHostname_Response.hostname">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameLookup_LookupHostname_Response.hostname">
             <td><code>hostname</code></td>
             <td>
                 <code><a class='link' href='#Hostname'>Hostname</a></code>
@@ -291,7 +291,7 @@ interface identifier.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameLookup_LookupIp2_Response.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameLookup_LookupIp2_Response.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#LookupResult'>LookupResult</a></code>
@@ -310,7 +310,7 @@ interface identifier.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Subnet.addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Subnet.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='#IpAddress'>IpAddress</a></code>
@@ -411,7 +411,7 @@ correctly, or was too long).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LookupIpOptions2.ipv4_lookup">
             <td>1</td>
             <td><code>ipv4_lookup</code></td>
@@ -454,7 +454,7 @@ correctly, or was too long).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LookupResult.addresses">
             <td>1</td>
             <td><code>addresses</code></td>
@@ -479,7 +479,8 @@ destination address first.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InterfaceAddress.ipv4">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InterfaceAddress.ipv4">
+            <td>1</td>
             <td><code>ipv4</code></td>
             <td>
                 <code><a class='link' href='#Ipv4AddressWithPrefix'>Ipv4AddressWithPrefix</a></code>
@@ -490,6 +491,7 @@ IPv4 address belongs so that the broadcast address can be inferred.</p>
 
 </td>
         </tr><tr id="InterfaceAddress.ipv6">
+            <td>2</td>
             <td><code>ipv6</code></td>
             <td>
                 <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
@@ -509,7 +511,8 @@ through NDP messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="IpAddress.ipv4">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="IpAddress.ipv4">
+            <td>1</td>
             <td><code>ipv4</code></td>
             <td>
                 <code><a class='link' href='#Ipv4Address'>Ipv4Address</a></code>
@@ -517,6 +520,7 @@ through NDP messages.</p>
             <td>
 </td>
         </tr><tr id="IpAddress.ipv6">
+            <td>2</td>
             <td><code>ipv6</code></td>
             <td>
                 <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
@@ -531,7 +535,8 @@ through NDP messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NameLookup_LookupHostname_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NameLookup_LookupHostname_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NameLookup_LookupHostname_Response'>NameLookup_LookupHostname_Response</a></code>
@@ -539,6 +544,7 @@ through NDP messages.</p>
             <td>
 </td>
         </tr><tr id="NameLookup_LookupHostname_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LookupError'>LookupError</a></code>
@@ -553,7 +559,8 @@ through NDP messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NameLookup_LookupIp2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NameLookup_LookupIp2_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NameLookup_LookupIp2_Response'>NameLookup_LookupIp2_Response</a></code>
@@ -561,6 +568,7 @@ through NDP messages.</p>
             <td>
 </td>
         </tr><tr id="NameLookup_LookupIp2_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LookupError'>LookupError</a></code>
@@ -576,7 +584,8 @@ through NDP messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SocketAddress.ipv4">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SocketAddress.ipv4">
+            <td>1</td>
             <td><code>ipv4</code></td>
             <td>
                 <code><a class='link' href='#Ipv4SocketAddress'>Ipv4SocketAddress</a></code>
@@ -584,6 +593,7 @@ through NDP messages.</p>
             <td>
 </td>
         </tr><tr id="SocketAddress.ipv6">
+            <td>2</td>
             <td><code>ipv6</code></td>
             <td>
                 <code><a class='link' href='#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>

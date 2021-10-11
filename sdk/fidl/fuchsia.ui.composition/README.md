@@ -1082,7 +1082,7 @@ completed by the time this function returns.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionExportToken.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionExportToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -1102,7 +1102,7 @@ collection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionImportToken.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionImportToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -1122,7 +1122,7 @@ collection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ContentId.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ContentId.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -1141,7 +1141,7 @@ collection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HitRegion.region">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HitRegion.region">
             <td><code>region</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a></code>
@@ -1197,7 +1197,7 @@ To specify &quot;no interaction at all&quot;, remove this hit region from the ow
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TransformId.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TransformId.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -1468,7 +1468,7 @@ fields are necessary.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateImageArgs.image_id">
             <td>1</td>
             <td><code>image_id</code></td>
@@ -1522,7 +1522,7 @@ uses the backing BufferCollection. See <a class='link' href='#CreateImage'>Creat
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ImageProperties.size">
             <td>1</td>
             <td><code>size</code></td>
@@ -1547,7 +1547,7 @@ client may lay out content properly before their first call to <a class='link' h
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LayoutInfo.logical_size">
             <td>1</td>
             <td><code>logical_size</code></td>
@@ -1583,7 +1583,7 @@ when this value changes.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OnNextFrameBeginValues.additional_present_credits">
             <td>1</td>
             <td><code>additional_present_credits</code></td>
@@ -1618,7 +1618,7 @@ argument is omitted Flatland will use a reasonable default, specified below.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PresentArgs.requested_presentation_time">
             <td>1</td>
             <td><code>requested_presentation_time</code></td>
@@ -1729,7 +1729,7 @@ fields below are REQUIRED.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RegisterBufferCollectionArgs.export_token">
             <td>1</td>
             <td><code>export_token</code></td>
@@ -1785,7 +1785,7 @@ it has the DEFAULT option.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RemoveImageArgs.image_id">
             <td>1</td>
             <td><code>image_id</code></td>
@@ -1806,7 +1806,7 @@ it has the DEFAULT option.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TakeScreenshotArgs.image_id">
             <td>1</td>
             <td><code>image_id</code></td>
@@ -1848,7 +1848,7 @@ view that ViewCreationToken created in the Flatland session.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ViewBoundProtocols.view_ref_focused">
             <td>1</td>
             <td><code>view_ref_focused</code></td>
@@ -1904,7 +1904,7 @@ Transforms, will be used to compute the LayoutInfo for the View of the Viewport.
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ViewportProperties.logical_size">
             <td>1</td>
             <td><code>logical_size</code></td>
@@ -1927,7 +1927,8 @@ LayoutInfo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Allocator_RegisterBufferCollection_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Allocator_RegisterBufferCollection_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Allocator_RegisterBufferCollection_Response'>Allocator_RegisterBufferCollection_Response</a></code>
@@ -1935,6 +1936,7 @@ LayoutInfo.</p>
             <td>
 </td>
         </tr><tr id="Allocator_RegisterBufferCollection_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RegisterBufferCollectionError'>RegisterBufferCollectionError</a></code>
@@ -1949,7 +1951,8 @@ LayoutInfo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_CreateImage_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_CreateImage_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Screenshot_CreateImage_Response'>Screenshot_CreateImage_Response</a></code>
@@ -1957,6 +1960,7 @@ LayoutInfo.</p>
             <td>
 </td>
         </tr><tr id="Screenshot_CreateImage_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ScreenshotError'>ScreenshotError</a></code>
@@ -1971,7 +1975,8 @@ LayoutInfo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_RemoveImage_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_RemoveImage_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Screenshot_RemoveImage_Response'>Screenshot_RemoveImage_Response</a></code>
@@ -1979,6 +1984,7 @@ LayoutInfo.</p>
             <td>
 </td>
         </tr><tr id="Screenshot_RemoveImage_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ScreenshotError'>ScreenshotError</a></code>
@@ -1993,7 +1999,8 @@ LayoutInfo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_TakeScreenshot_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_TakeScreenshot_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Screenshot_TakeScreenshot_Response'>Screenshot_TakeScreenshot_Response</a></code>
@@ -2001,6 +2008,7 @@ LayoutInfo.</p>
             <td>
 </td>
         </tr><tr id="Screenshot_TakeScreenshot_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ScreenshotError'>ScreenshotError</a></code>

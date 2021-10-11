@@ -175,7 +175,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BandInfo.band_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BandInfo.band_id">
             <td><code>band_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#Band'>Band</a></code>
@@ -225,7 +225,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelList.base_freq">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelList.base_freq">
             <td><code>base_freq</code></td>
             <td>
                 <code>uint16</code>
@@ -253,7 +253,7 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CountryCode.alpha2">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CountryCode.alpha2">
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
@@ -271,7 +271,7 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceRequest.role">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceRequest.role">
             <td><code>role</code></td>
             <td>
                 <code><a class='link' href='#MacRole'>MacRole</a></code>
@@ -305,7 +305,7 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceResponse.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceResponse.status">
             <td><code>status</code></td>
             <td>
                 <code>int32</code>
@@ -331,7 +331,7 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DestroyIfaceRequest.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DestroyIfaceRequest.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
@@ -349,7 +349,7 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DestroyIfaceResponse.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DestroyIfaceResponse.status">
             <td><code>status</code></td>
             <td>
                 <code>int32</code>
@@ -367,7 +367,7 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhyInfo.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhyInfo.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
@@ -401,7 +401,7 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Phy_GetCountry_Response.resp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Phy_GetCountry_Response.resp">
             <td><code>resp</code></td>
             <td>
                 <code><a class='link' href='#CountryCode'>CountryCode</a></code>
@@ -419,7 +419,7 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryResponse.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryResponse.status">
             <td><code>status</code></td>
             <td>
                 <code>int32</code>
@@ -558,7 +558,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Phy_GetCountry_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Phy_GetCountry_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Phy_GetCountry_Response'>Phy_GetCountry_Response</a></code>
@@ -566,6 +567,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Phy_GetCountry_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>int32</code>

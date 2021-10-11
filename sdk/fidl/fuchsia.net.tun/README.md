@@ -481,7 +481,7 @@ between <code>WatchState</code> calls.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadFrame_Response.frame">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadFrame_Response.frame">
             <td><code>frame</code></td>
             <td>
                 <code><a class='link' href='#Frame'>Frame</a></code>
@@ -507,7 +507,7 @@ between <code>WatchState</code> calls.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameMetadata.info_type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameMetadata.info_type">
             <td><code>info_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType'>InfoType</a></code>
@@ -558,7 +558,7 @@ between <code>WatchState</code> calls.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BaseDeviceConfig.report_metadata">
             <td>1</td>
             <td><code>report_metadata</code></td>
@@ -601,7 +601,7 @@ between <code>WatchState</code> calls.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BasePortConfig.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -656,7 +656,7 @@ between <code>WatchState</code> calls.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceConfig.base">
             <td>1</td>
             <td><code>base</code></td>
@@ -690,7 +690,7 @@ corresponding buffers are available to complete the call.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DevicePairConfig.base">
             <td>1</td>
             <td><code>base</code></td>
@@ -736,7 +736,7 @@ to be fallible.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DevicePairPortConfig.base">
             <td>1</td>
             <td><code>base</code></td>
@@ -782,7 +782,7 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DevicePortConfig.base">
             <td>1</td>
             <td><code>base</code></td>
@@ -830,7 +830,7 @@ through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.net
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Frame.frame_type">
             <td>1</td>
             <td><code>frame_type</code></td>
@@ -886,7 +886,7 @@ Network Device data frames.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InternalState.mac">
             <td>1</td>
             <td><code>mac</code></td>
@@ -923,7 +923,7 @@ structure.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MacState.mode">
             <td>1</td>
             <td><code>mode</code></td>
@@ -956,7 +956,8 @@ structure.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DevicePair_AddPort_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DevicePair_AddPort_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DevicePair_AddPort_Response'>DevicePair_AddPort_Response</a></code>
@@ -964,6 +965,7 @@ structure.</p>
             <td>
 </td>
         </tr><tr id="DevicePair_AddPort_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -978,7 +980,8 @@ structure.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DevicePair_RemovePort_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DevicePair_RemovePort_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DevicePair_RemovePort_Response'>DevicePair_RemovePort_Response</a></code>
@@ -986,6 +989,7 @@ structure.</p>
             <td>
 </td>
         </tr><tr id="DevicePair_RemovePort_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1000,7 +1004,8 @@ structure.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadFrame_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadFrame_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_ReadFrame_Response'>Device_ReadFrame_Response</a></code>
@@ -1008,6 +1013,7 @@ structure.</p>
             <td>
 </td>
         </tr><tr id="Device_ReadFrame_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1022,7 +1028,8 @@ structure.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteFrame_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteFrame_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_WriteFrame_Response'>Device_WriteFrame_Response</a></code>
@@ -1030,6 +1037,7 @@ structure.</p>
             <td>
 </td>
         </tr><tr id="Device_WriteFrame_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

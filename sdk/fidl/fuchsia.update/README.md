@@ -328,7 +328,7 @@ be installed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CheckOptions.initiator">
             <td>1</td>
             <td><code>initiator</code></td>
@@ -366,7 +366,7 @@ cases.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### ErrorCheckingForUpdateData  {#ErrorCheckingForUpdateData data-text="ErrorCheckingForUpdateData"}
@@ -381,7 +381,7 @@ state.
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### InstallationDeferredData  {#InstallationDeferredData data-text="InstallationDeferredData"}
@@ -395,7 +395,7 @@ state.
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallationDeferredData.update">
             <td>1</td>
             <td><code>update</code></td>
@@ -425,7 +425,7 @@ state.
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallationErrorData.update">
             <td>1</td>
             <td><code>update</code></td>
@@ -454,7 +454,7 @@ state.
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallationProgress.fraction_completed">
             <td>1</td>
             <td><code>fraction_completed</code></td>
@@ -481,7 +481,7 @@ an update:</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallingData.update">
             <td>1</td>
             <td><code>update</code></td>
@@ -511,7 +511,7 @@ an update:</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### UpdateInfo  {#UpdateInfo data-text="UpdateInfo"}
@@ -524,7 +524,7 @@ an update:</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UpdateInfo.version_available">
             <td>1</td>
             <td><code>version_available</code></td>
@@ -557,7 +557,8 @@ not attempt to inspect this value, it is for display purposes only.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Manager_CheckNow_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Manager_CheckNow_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Manager_CheckNow_Response'>Manager_CheckNow_Response</a></code>
@@ -565,6 +566,7 @@ not attempt to inspect this value, it is for display purposes only.</p>
             <td>
 </td>
         </tr><tr id="Manager_CheckNow_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#CheckNotStartedReason'>CheckNotStartedReason</a></code>
@@ -604,7 +606,8 @@ them.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="State.checking_for_updates">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="State.checking_for_updates">
+            <td>1</td>
             <td><code>checking_for_updates</code></td>
             <td>
                 <code><a class='link' href='#CheckingForUpdatesData'>CheckingForUpdatesData</a></code>
@@ -619,6 +622,7 @@ them.</p>
 
 </td>
         </tr><tr id="State.error_checking_for_update">
+            <td>2</td>
             <td><code>error_checking_for_update</code></td>
             <td>
                 <code><a class='link' href='#ErrorCheckingForUpdateData'>ErrorCheckingForUpdateData</a></code>
@@ -629,6 +633,7 @@ a new update.</p>
 
 </td>
         </tr><tr id="State.no_update_available">
+            <td>3</td>
             <td><code>no_update_available</code></td>
             <td>
                 <code><a class='link' href='#NoUpdateAvailableData'>NoUpdateAvailableData</a></code>
@@ -638,6 +643,7 @@ a new update.</p>
 
 </td>
         </tr><tr id="State.installation_deferred_by_policy">
+            <td>4</td>
             <td><code>installation_deferred_by_policy</code></td>
             <td>
                 <code><a class='link' href='#InstallationDeferredData'>InstallationDeferredData</a></code>
@@ -648,6 +654,7 @@ this time due to policy restrictions.</p>
 
 </td>
         </tr><tr id="State.installing_update">
+            <td>5</td>
             <td><code>installing_update</code></td>
             <td>
                 <code><a class='link' href='#InstallingData'>InstallingData</a></code>
@@ -661,6 +668,7 @@ this time due to policy restrictions.</p>
 
 </td>
         </tr><tr id="State.waiting_for_reboot">
+            <td>6</td>
             <td><code>waiting_for_reboot</code></td>
             <td>
                 <code><a class='link' href='#InstallingData'>InstallingData</a></code>
@@ -674,6 +682,7 @@ this time due to policy restrictions.</p>
 
 </td>
         </tr><tr id="State.installation_error">
+            <td>7</td>
             <td><code>installation_error</code></td>
             <td>
                 <code><a class='link' href='#InstallationErrorData'>InstallationErrorData</a></code>

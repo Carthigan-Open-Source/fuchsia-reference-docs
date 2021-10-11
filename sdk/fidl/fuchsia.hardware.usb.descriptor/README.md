@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbDeviceDescriptor.b_length">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbDeviceDescriptor.b_length">
             <td><code>b_length</code></td>
             <td>
                 <code>uint8</code>
@@ -139,7 +139,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbEndpointDescriptor.b_length">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbEndpointDescriptor.b_length">
             <td><code>b_length</code></td>
             <td>
                 <code>uint8</code>
@@ -197,7 +197,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbInterfaceDescriptor.b_length">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbInterfaceDescriptor.b_length">
             <td><code>b_length</code></td>
             <td>
                 <code>uint8</code>
@@ -279,7 +279,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbSetup.bm_request_type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbSetup.bm_request_type">
             <td><code>bm_request_type</code></td>
             <td>
                 <code>uint8</code>
@@ -329,7 +329,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbSsEpCompDescriptor.b_length">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbSsEpCompDescriptor.b_length">
             <td><code>b_length</code></td>
             <td>
                 <code>uint8</code>

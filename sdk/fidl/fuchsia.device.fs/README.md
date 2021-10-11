@@ -77,7 +77,8 @@ protocol, <code>service_node</code> will also be accessible through a class path
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Exporter_Export_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Exporter_Export_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Exporter_Export_Response'>Exporter_Export_Response</a></code>
@@ -85,6 +86,7 @@ protocol, <code>service_node</code> will also be accessible through a class path
             <td>
 </td>
         </tr><tr id="Exporter_Export_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

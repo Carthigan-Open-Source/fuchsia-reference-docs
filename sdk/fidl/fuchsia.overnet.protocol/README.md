@@ -89,7 +89,7 @@ for existing sockets are learned, or indeed as connected networks change.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BeginTransfer.new_destination_node">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BeginTransfer.new_destination_node">
             <td><code>new_destination_node</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -118,7 +118,7 @@ for existing sockets are learned, or indeed as connected networks change.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelHandle.rights">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelHandle.rights">
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='#ChannelRights'>ChannelRights</a></code>
@@ -149,7 +149,7 @@ advertised service <code>service_name</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectToService.service_name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectToService.service_name">
             <td><code>service_name</code></td>
             <td>
                 <code>string[255]</code>
@@ -204,7 +204,7 @@ advertised service <code>service_name</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventPairHandle.rights">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventPairHandle.rights">
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='#EventPairRights'>EventPairRights</a></code>
@@ -235,7 +235,7 @@ will be per the normal StreamControl/SignalUpdate protocols used for all handle 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LinkControlMessage.seq">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LinkControlMessage.seq">
             <td><code>seq</code></td>
             <td>
                 <code>uint64</code>
@@ -262,7 +262,7 @@ will be per the normal StreamControl/SignalUpdate protocols used for all handle 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeId.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeId.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -282,7 +282,7 @@ labelled <code>transfer_key</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OpenTransfer.stream_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OpenTransfer.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code><a class='link' href='#StreamId'>StreamId</a></code>
@@ -311,7 +311,7 @@ labelled <code>transfer_key</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Route.destination">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Route.destination">
             <td><code>destination</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -340,7 +340,7 @@ labelled <code>transfer_key</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetRoute.is_end">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetRoute.is_end">
             <td><code>is_end</code></td>
             <td>
                 <code>bool</code>
@@ -369,7 +369,7 @@ labelled <code>transfer_key</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SocketHandle.rights">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SocketHandle.rights">
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='#SocketRights'>SocketRights</a></code>
@@ -409,7 +409,7 @@ mesh.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamId.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamId.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -428,7 +428,7 @@ mesh.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TransferInitiator.stream_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TransferInitiator.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code><a class='link' href='#StreamId'>StreamId</a></code>
@@ -469,7 +469,7 @@ Note that this <em>may</em> be the same node that receives this message.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TransferWaiter.stream_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TransferWaiter.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code><a class='link' href='#StreamId'>StreamId</a></code>
@@ -500,7 +500,7 @@ be processed <em>prior</em> to processing any messages from the new endpoint.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ZirconChannelMessage.bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ZirconChannelMessage.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[65536]</code>
@@ -635,7 +635,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AscenddLinkConfig.path">
             <td>1</td>
             <td><code>path</code></td>
@@ -666,7 +666,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### ConfigResponse  {#ConfigResponse data-text="ConfigResponse"}
@@ -680,7 +680,7 @@ message on the connection stream.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### ConnectToServiceOptions  {#ConnectToServiceOptions data-text="ConnectToServiceOptions"}
@@ -693,7 +693,7 @@ message on the connection stream.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### LinkDiagnosticInfo  {#LinkDiagnosticInfo data-text="LinkDiagnosticInfo"}
@@ -706,7 +706,7 @@ message on the connection stream.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LinkDiagnosticInfo.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -818,7 +818,7 @@ message on the connection stream.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LinkIntroduction.you_are">
             <td>1</td>
             <td><code>you_are</code></td>
@@ -841,7 +841,7 @@ by the sender.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NodeDescription.operating_system">
             <td>1</td>
             <td><code>operating_system</code></td>
@@ -891,7 +891,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PeerConnectionDiagnosticInfo.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -1075,7 +1075,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PeerDescription.services">
             <td>1</td>
             <td><code>services</code></td>
@@ -1097,7 +1097,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProbeResult.node_description">
             <td>1</td>
             <td><code>node_description</code></td>
@@ -1146,7 +1146,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RouteMetrics.intermediate_hops">
             <td>1</td>
             <td><code>intermediate_hops</code></td>
@@ -1178,7 +1178,7 @@ Transported as a side channel for each handle type, these propagate some signal 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SignalUpdate.assert_signals">
             <td>1</td>
             <td><code>assert_signals</code></td>
@@ -1201,7 +1201,8 @@ Transported as a side channel for each handle type, these propagate some signal 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LinkConfig.socket">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LinkConfig.socket">
+            <td>7</td>
             <td><code>socket</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1211,6 +1212,7 @@ that are implemented externally to Overnet.</p>
 
 </td>
         </tr><tr id="LinkConfig.">
+            <td>1</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -1218,6 +1220,7 @@ that are implemented externally to Overnet.</p>
             <td>
 </td>
         </tr><tr id="LinkConfig.udp">
+            <td>2</td>
             <td><code>udp</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>
@@ -1227,6 +1230,7 @@ The content of this config is the address of the peer.</p>
 
 </td>
         </tr><tr id="LinkConfig.serial_server">
+            <td>3</td>
             <td><code>serial_server</code></td>
             <td>
                 <code>string[256]</code>
@@ -1236,6 +1240,7 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
 
 </td>
         </tr><tr id="LinkConfig.serial_client">
+            <td>4</td>
             <td><code>serial_client</code></td>
             <td>
                 <code>string[256]</code>
@@ -1245,6 +1250,7 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
 
 </td>
         </tr><tr id="LinkConfig.ascendd_server">
+            <td>5</td>
             <td><code>ascendd_server</code></td>
             <td>
                 <code><a class='link' href='#AscenddLinkConfig'>AscenddLinkConfig</a></code>
@@ -1253,6 +1259,7 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
 
 </td>
         </tr><tr id="LinkConfig.ascendd_client">
+            <td>6</td>
             <td><code>ascendd_client</code></td>
             <td>
                 <code><a class='link' href='#AscenddLinkConfig'>AscenddLinkConfig</a></code>
@@ -1269,7 +1276,8 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LinkControlFrame.ack">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LinkControlFrame.ack">
+            <td>1</td>
             <td><code>ack</code></td>
             <td>
                 <code>uint64</code>
@@ -1277,6 +1285,7 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
             <td>
 </td>
         </tr><tr id="LinkControlFrame.message">
+            <td>2</td>
             <td><code>message</code></td>
             <td>
                 <code><a class='link' href='#LinkControlMessage'>LinkControlMessage</a></code>
@@ -1292,7 +1301,8 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LinkControlPayload.introduction">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LinkControlPayload.introduction">
+            <td>1</td>
             <td><code>introduction</code></td>
             <td>
                 <code><a class='link' href='#LinkIntroduction'>LinkIntroduction</a></code>
@@ -1301,6 +1311,7 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
 
 </td>
         </tr><tr id="LinkControlPayload.set_route">
+            <td>2</td>
             <td><code>set_route</code></td>
             <td>
                 <code><a class='link' href='#SetRoute'>SetRoute</a></code>
@@ -1321,7 +1332,8 @@ Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerMessage.connect_to_service">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerMessage.connect_to_service">
+            <td>1</td>
             <td><code>connect_to_service</code></td>
             <td>
                 <code><a class='link' href='#ConnectToService'>ConnectToService</a></code>
@@ -1330,6 +1342,7 @@ Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
 
 </td>
         </tr><tr id="PeerMessage.update_node_description">
+            <td>2</td>
             <td><code>update_node_description</code></td>
             <td>
                 <code><a class='link' href='#PeerDescription'>PeerDescription</a></code>
@@ -1338,6 +1351,7 @@ Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
 
 </td>
         </tr><tr id="PeerMessage.">
+            <td>3</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -1345,6 +1359,7 @@ Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
             <td>
 </td>
         </tr><tr id="PeerMessage.open_transfer">
+            <td>4</td>
             <td><code>open_transfer</code></td>
             <td>
                 <code><a class='link' href='#OpenTransfer'>OpenTransfer</a></code>
@@ -1353,6 +1368,7 @@ Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
 
 </td>
         </tr><tr id="PeerMessage.">
+            <td>5</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -1369,7 +1385,8 @@ The ConfigResponse message must have been sent already.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerReply.update_link_status_ack">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerReply.update_link_status_ack">
+            <td>1</td>
             <td><code>update_link_status_ack</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1378,6 +1395,7 @@ The ConfigResponse message must have been sent already.</p>
 
 </td>
         </tr><tr id="PeerReply.">
+            <td>2</td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -1395,7 +1413,8 @@ TODO: consider defining the stream framing format in FIDL also.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamControl.begin_transfer">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamControl.begin_transfer">
+            <td>1</td>
             <td><code>begin_transfer</code></td>
             <td>
                 <code><a class='link' href='#BeginTransfer'>BeginTransfer</a></code>
@@ -1405,6 +1424,7 @@ control.</p>
 
 </td>
         </tr><tr id="StreamControl.ack_transfer">
+            <td>2</td>
             <td><code>ack_transfer</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1415,6 +1435,7 @@ This should be the last message sent on a regular stream.</p>
 
 </td>
         </tr><tr id="StreamControl.end_transfer">
+            <td>3</td>
             <td><code>end_transfer</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1424,6 +1445,7 @@ This should be the last message sent on a drain stream.</p>
 
 </td>
         </tr><tr id="StreamControl.shutdown">
+            <td>4</td>
             <td><code>shutdown</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1441,7 +1463,8 @@ will come to be on the receiving node.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamRef.creating">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StreamRef.creating">
+            <td>1</td>
             <td><code>creating</code></td>
             <td>
                 <code><a class='link' href='#StreamId'>StreamId</a></code>
@@ -1452,6 +1475,7 @@ stream ID that will be used to carry traffic.</p>
 
 </td>
         </tr><tr id="StreamRef.transfer_initiator">
+            <td>2</td>
             <td><code>transfer_initiator</code></td>
             <td>
                 <code><a class='link' href='#TransferInitiator'>TransferInitiator</a></code>
@@ -1461,6 +1485,7 @@ initiate communication with the peer.</p>
 
 </td>
         </tr><tr id="StreamRef.transfer_waiter">
+            <td>3</td>
             <td><code>transfer_waiter</code></td>
             <td>
                 <code><a class='link' href='#TransferWaiter'>TransferWaiter</a></code>
@@ -1479,7 +1504,8 @@ Not all Zircon types are supported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ZirconHandle.channel">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ZirconHandle.channel">
+            <td>1</td>
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='#ChannelHandle'>ChannelHandle</a></code>
@@ -1488,6 +1514,7 @@ Not all Zircon types are supported.</p>
 
 </td>
         </tr><tr id="ZirconHandle.socket">
+            <td>2</td>
             <td><code>socket</code></td>
             <td>
                 <code><a class='link' href='#SocketHandle'>SocketHandle</a></code>
@@ -1496,6 +1523,7 @@ Not all Zircon types are supported.</p>
 
 </td>
         </tr><tr id="ZirconHandle.event_pair">
+            <td>3</td>
             <td><code>event_pair</code></td>
             <td>
                 <code><a class='link' href='#EventPairHandle'>EventPairHandle</a></code>

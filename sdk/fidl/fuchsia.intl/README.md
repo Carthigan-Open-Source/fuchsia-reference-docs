@@ -162,7 +162,7 @@ epoch.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CalendarId.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CalendarId.id">
             <td><code>id</code></td>
             <td>
                 <code>string</code>
@@ -189,7 +189,7 @@ priority.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LocaleId.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LocaleId.id">
             <td><code>id</code></td>
             <td>
                 <code>string</code>
@@ -221,7 +221,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZoneId.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZoneId.id">
             <td><code>id</code></td>
             <td>
                 <code>string</code>
@@ -240,7 +240,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZones_AbsoluteToCivilTime_Response.civil_time">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZones_AbsoluteToCivilTime_Response.civil_time">
             <td><code>civil_time</code></td>
             <td>
                 <code><a class='link' href='#CivilTime'>CivilTime</a></code>
@@ -258,7 +258,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZones_CivilToAbsoluteTime_Response.absolute_time">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZones_CivilToAbsoluteTime_Response.absolute_time">
             <td><code>absolute_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -276,7 +276,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZones_GetTimeZoneInfo_Response.time_zone_info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZones_GetTimeZoneInfo_Response.time_zone_info">
             <td><code>time_zone_info</code></td>
             <td>
                 <code><a class='link' href='#TimeZoneInfo'>TimeZoneInfo</a></code>
@@ -531,7 +531,7 @@ structured intermediate format for printing or parsing dates.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CivilTime.year">
             <td>1</td>
             <td><code>year</code></td>
@@ -635,7 +635,7 @@ structured intermediate format for printing or parsing dates.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CivilToAbsoluteTimeOptions.repeated_time_conversion">
             <td>1</td>
             <td><code>repeated_time_conversion</code></td>
@@ -674,7 +674,7 @@ first-day-of-week, time zone) are denormalized into the locale IDs in <code>loca
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Profile.locales">
             <td>1</td>
             <td><code>locales</code></td>
@@ -739,7 +739,7 @@ used.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RegulatoryDomain.country_code">
             <td>1</td>
             <td><code>country_code</code></td>
@@ -763,7 +763,7 @@ used.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TimeZoneInfo.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -796,7 +796,8 @@ positive value; if behind UTC, a negative value.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_AbsoluteToCivilTime_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_AbsoluteToCivilTime_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TimeZones_AbsoluteToCivilTime_Response'>TimeZones_AbsoluteToCivilTime_Response</a></code>
@@ -804,6 +805,7 @@ positive value; if behind UTC, a negative value.</p>
             <td>
 </td>
         </tr><tr id="TimeZones_AbsoluteToCivilTime_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TimeZonesError'>TimeZonesError</a></code>
@@ -818,7 +820,8 @@ positive value; if behind UTC, a negative value.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_CivilToAbsoluteTime_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_CivilToAbsoluteTime_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TimeZones_CivilToAbsoluteTime_Response'>TimeZones_CivilToAbsoluteTime_Response</a></code>
@@ -826,6 +829,7 @@ positive value; if behind UTC, a negative value.</p>
             <td>
 </td>
         </tr><tr id="TimeZones_CivilToAbsoluteTime_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TimeZonesError'>TimeZonesError</a></code>
@@ -840,7 +844,8 @@ positive value; if behind UTC, a negative value.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_GetTimeZoneInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_GetTimeZoneInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TimeZones_GetTimeZoneInfo_Response'>TimeZones_GetTimeZoneInfo_Response</a></code>
@@ -848,6 +853,7 @@ positive value; if behind UTC, a negative value.</p>
             <td>
 </td>
         </tr><tr id="TimeZones_GetTimeZoneInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TimeZonesError'>TimeZonesError</a></code>

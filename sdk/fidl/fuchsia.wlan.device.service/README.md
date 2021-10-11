@@ -575,7 +575,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddIfaceRequest.phy_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddIfaceRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
@@ -609,7 +609,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddIfaceResponse.iface_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddIfaceResponse.iface_id">
             <td><code>iface_id</code></td>
             <td>
                 <code>uint16</code>
@@ -627,7 +627,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClearCountryRequest.phy_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClearCountryRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
@@ -645,7 +645,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceRequest.phy_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
@@ -679,7 +679,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceResponse.iface_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceResponse.iface_id">
             <td><code>iface_id</code></td>
             <td>
                 <code>uint16</code>
@@ -697,7 +697,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DestroyIfaceRequest.iface_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DestroyIfaceRequest.iface_id">
             <td><code>iface_id</code></td>
             <td>
                 <code>uint16</code>
@@ -715,7 +715,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceMonitor_GetCountry_Response.resp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceMonitor_GetCountry_Response.resp">
             <td><code>resp</code></td>
             <td>
                 <code><a class='link' href='#GetCountryResponse'>GetCountryResponse</a></code>
@@ -733,7 +733,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GetCountryResponse.alpha2">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GetCountryResponse.alpha2">
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
@@ -751,7 +751,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IfaceListItem.iface_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IfaceListItem.iface_id">
             <td><code>iface_id</code></td>
             <td>
                 <code>uint16</code>
@@ -769,7 +769,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListIfacesResponse.ifaces">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListIfacesResponse.ifaces">
             <td><code>ifaces</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#IfaceListItem'>IfaceListItem</a>&gt;</code>
@@ -787,7 +787,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListPhysResponse.phys">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListPhysResponse.phys">
             <td><code>phys</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PhyListItem'>PhyListItem</a>&gt;</code>
@@ -805,7 +805,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhyListItem.phy_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhyListItem.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
@@ -831,7 +831,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryIfaceResponse.role">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryIfaceResponse.role">
             <td><code>role</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#MacRole'>MacRole</a></code>
@@ -895,7 +895,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryPhyRequest.phy_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryPhyRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
@@ -913,7 +913,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryPhyResponse.info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryPhyResponse.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#PhyInfo'>PhyInfo</a></code>
@@ -931,7 +931,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCountryRequest.phy_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCountryRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
@@ -964,7 +964,8 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceMonitor_GetCountry_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceMonitor_GetCountry_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceMonitor_GetCountry_Response'>DeviceMonitor_GetCountry_Response</a></code>
@@ -972,6 +973,7 @@
             <td>
 </td>
         </tr><tr id="DeviceMonitor_GetCountry_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code>int32</code>

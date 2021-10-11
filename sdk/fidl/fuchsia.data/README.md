@@ -18,7 +18,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DictionaryEntry.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DictionaryEntry.key">
             <td><code>key</code></td>
             <td>
                 <code>string[1024]</code>
@@ -54,7 +54,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Dictionary.entries">
             <td>1</td>
             <td><code>entries</code></td>
@@ -76,7 +76,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DictionaryValue.str">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DictionaryValue.str">
+            <td>1</td>
             <td><code>str</code></td>
             <td>
                 <code>string[1024]</code>
@@ -84,6 +85,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
             <td>
 </td>
         </tr><tr id="DictionaryValue.str_vec">
+            <td>2</td>
             <td><code>str_vec</code></td>
             <td>
                 <code>vector&lt;string&gt;[1024]</code>

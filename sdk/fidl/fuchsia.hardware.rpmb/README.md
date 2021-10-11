@@ -92,7 +92,7 @@ See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmmcDeviceInfo.cid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmmcDeviceInfo.cid">
             <td><code>cid</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -137,7 +137,7 @@ performed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Request.tx_frames">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Request.tx_frames">
             <td><code>tx_frames</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
@@ -182,7 +182,8 @@ FRAME_SIZE if rx_frames is not null.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceInfo.emmc_info">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceInfo.emmc_info">
+            <td>1</td>
             <td><code>emmc_info</code></td>
             <td>
                 <code><a class='link' href='#EmmcDeviceInfo'>EmmcDeviceInfo</a></code>
@@ -197,7 +198,8 @@ FRAME_SIZE if rx_frames is not null.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Rpmb_Request_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Rpmb_Request_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Rpmb_Request_Response'>Rpmb_Request_Response</a></code>
@@ -205,6 +207,7 @@ FRAME_SIZE if rx_frames is not null.</p>
             <td>
 </td>
         </tr><tr id="Rpmb_Request_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

@@ -83,7 +83,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QmiMessage.timestamp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QmiMessage.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -155,7 +155,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Message.qmi_message">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Message.qmi_message">
+            <td>1</td>
             <td><code>qmi_message</code></td>
             <td>
                 <code><a class='link' href='#QmiMessage'>QmiMessage</a></code>

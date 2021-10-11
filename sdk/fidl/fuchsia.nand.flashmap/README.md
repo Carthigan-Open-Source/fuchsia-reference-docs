@@ -234,7 +234,7 @@ match what was written.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Area.offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Area.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint32</code>
@@ -288,7 +288,7 @@ match what was written.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Flashmap_Read_Response.range">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Flashmap_Read_Response.range">
             <td><code>range</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
@@ -321,7 +321,8 @@ match what was written.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Flashmap_Erase_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Flashmap_Erase_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Flashmap_Erase_Response'>Flashmap_Erase_Response</a></code>
@@ -329,6 +330,7 @@ match what was written.</li>
             <td>
 </td>
         </tr><tr id="Flashmap_Erase_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -343,7 +345,8 @@ match what was written.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Flashmap_Read_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Flashmap_Read_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Flashmap_Read_Response'>Flashmap_Read_Response</a></code>
@@ -351,6 +354,7 @@ match what was written.</li>
             <td>
 </td>
         </tr><tr id="Flashmap_Read_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -365,7 +369,8 @@ match what was written.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Flashmap_Write_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Flashmap_Write_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Flashmap_Write_Response'>Flashmap_Write_Response</a></code>
@@ -373,6 +378,7 @@ match what was written.</li>
             <td>
 </td>
         </tr><tr id="Flashmap_Write_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

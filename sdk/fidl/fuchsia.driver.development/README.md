@@ -212,7 +212,7 @@ maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceInfo.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -304,7 +304,7 @@ will also be the collection relative moniker.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DriverInfo.libname">
             <td>1</td>
             <td><code>libname</code></td>
@@ -357,7 +357,8 @@ device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BindRulesBytecode.bytecode_v1">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BindRulesBytecode.bytecode_v1">
+            <td>1</td>
             <td><code>bytecode_v1</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.device.manager/'>fuchsia.device.manager</a>/<a class='link' href='../fuchsia.device.manager/#BindInstruction'>BindInstruction</a>&gt;[256]</code>
@@ -366,6 +367,7 @@ device.</p>
 
 </td>
         </tr><tr id="BindRulesBytecode.bytecode_v2">
+            <td>2</td>
             <td><code>bytecode_v2</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -381,7 +383,8 @@ device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverDevelopment_RestartDriverHosts_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DriverDevelopment_RestartDriverHosts_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DriverDevelopment_RestartDriverHosts_Response'>DriverDevelopment_RestartDriverHosts_Response</a></code>
@@ -389,6 +392,7 @@ device.</p>
             <td>
 </td>
         </tr><tr id="DriverDevelopment_RestartDriverHosts_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

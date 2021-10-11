@@ -84,7 +84,7 @@ Returns an error status if the command is not supported or the paramaters are in
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BtVendorSetAclPriorityParams.connection_handle">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BtVendorSetAclPriorityParams.connection_handle">
             <td><code>connection_handle</code></td>
             <td>
                 <code>uint16</code>
@@ -206,7 +206,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BtVendorParams.set_acl_priority">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BtVendorParams.set_acl_priority">
+            <td>1</td>
             <td><code>set_acl_priority</code></td>
             <td>
                 <code><a class='link' href='#BtVendorSetAclPriorityParams'>BtVendorSetAclPriorityParams</a></code>

@@ -20,7 +20,7 @@ type should be combined with a <code>Compression</code> struct.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioFormat.sample_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioFormat.sample_format">
             <td><code>sample_format</code></td>
             <td>
                 <code><a class='link' href='#AudioSampleFormat'>AudioSampleFormat</a></code>
@@ -67,7 +67,7 @@ type should be combined with a <code>Compression</code> struct.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Compression.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Compression.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#CompressionType'>CompressionType</a></code>
@@ -96,7 +96,7 @@ of the stream.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Encryption.scheme">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Encryption.scheme">
             <td><code>scheme</code></td>
             <td>
                 <code><a class='link' href='#EncryptionScheme'>EncryptionScheme</a></code>
@@ -138,7 +138,7 @@ of the stream.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncryptionPattern.clear_blocks">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncryptionPattern.clear_blocks">
             <td><code>clear_blocks</code></td>
             <td>
                 <code>uint32</code>
@@ -164,7 +164,7 @@ of the stream.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncryptionSubsampleEntry.clear_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncryptionSubsampleEntry.clear_bytes">
             <td><code>clear_bytes</code></td>
             <td>
                 <code>uint32</code>
@@ -193,7 +193,7 @@ type should be combined with a <code>Compression</code> struct.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoFormat.pixel_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoFormat.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
@@ -447,7 +447,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioChannelLayout.placeholder">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioChannelLayout.placeholder">
+            <td>1</td>
             <td><code>placeholder</code></td>
             <td>
                 <code>uint8</code>
@@ -463,7 +464,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MediaFormat.audio">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MediaFormat.audio">
+            <td>1</td>
             <td><code>audio</code></td>
             <td>
                 <code><a class='link' href='#AudioFormat'>AudioFormat</a></code>
@@ -472,6 +474,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="MediaFormat.video">
+            <td>2</td>
             <td><code>video</code></td>
             <td>
                 <code><a class='link' href='#VideoFormat'>VideoFormat</a></code>

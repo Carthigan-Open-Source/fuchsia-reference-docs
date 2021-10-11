@@ -124,7 +124,7 @@ hardware type</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BoardInfo.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -161,7 +161,7 @@ hardware type</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceInfo.serial_number">
             <td>1</td>
             <td><code>serial_number</code></td>
@@ -199,7 +199,7 @@ product line.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProductInfo.sku">
             <td>1</td>
             <td><code>sku</code></td>

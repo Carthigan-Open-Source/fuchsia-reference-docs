@@ -925,7 +925,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateConfirm.result_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
@@ -991,7 +991,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateIndication.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1049,7 +1049,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateRequest.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateRequest.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1131,7 +1131,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateResponse.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateResponse.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1181,7 +1181,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateConfirm.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateConfirm.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1215,7 +1215,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateIndication.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1241,7 +1241,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateRequest.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateRequest.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1283,7 +1283,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateResponse.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthenticateResponse.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1309,7 +1309,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BandCapabilities.band_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BandCapabilities.band_id">
             <td><code>band_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#Band'>Band</a></code>
@@ -1375,7 +1375,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CapturedFrameResult.frame">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CapturedFrameResult.frame">
             <td><code>frame</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1393,7 +1393,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Country.alpha2">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Country.alpha2">
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
@@ -1419,7 +1419,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeauthenticateConfirm.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeauthenticateConfirm.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1437,7 +1437,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeauthenticateIndication.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeauthenticateIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1473,7 +1473,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeauthenticateRequest.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeauthenticateRequest.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1499,7 +1499,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteKeyDescriptor.key_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteKeyDescriptor.key_id">
             <td><code>key_id</code></td>
             <td>
                 <code>uint16</code>
@@ -1533,7 +1533,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteKeysRequest.keylist">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeleteKeysRequest.keylist">
             <td><code>keylist</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DeleteKeyDescriptor'>DeleteKeyDescriptor</a>&gt;</code>
@@ -1551,7 +1551,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.sta_addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.sta_addr">
             <td><code>sta_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1601,7 +1601,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisassociateConfirm.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisassociateConfirm.status">
             <td><code>status</code></td>
             <td>
                 <code>int32</code>
@@ -1619,7 +1619,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisassociateIndication.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisassociateIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1655,7 +1655,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisassociateRequest.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisassociateRequest.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1681,7 +1681,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EapolConfirm.result_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EapolConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#EapolResultCode'>EapolResultCode</a></code>
@@ -1710,7 +1710,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EapolIndication.src_addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EapolIndication.src_addr">
             <td><code>src_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1744,7 +1744,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EapolRequest.src_addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EapolRequest.src_addr">
             <td><code>src_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1778,7 +1778,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GetMeshPathTableRequest.dummy">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GetMeshPathTableRequest.dummy">
             <td><code>dummy</code></td>
             <td>
                 <code>uint8</code>
@@ -1796,7 +1796,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="JoinConfirm.result_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="JoinConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#StatusCode'>StatusCode</a></code>
@@ -1814,7 +1814,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="JoinRequest.selected_bss">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="JoinRequest.selected_bss">
             <td><code>selected_bss</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#BssDescription'>BssDescription</a></code>
@@ -1872,7 +1872,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshConfiguration.active_path_sel_proto_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshConfiguration.active_path_sel_proto_id">
             <td><code>active_path_sel_proto_id</code></td>
             <td>
                 <code>uint8</code>
@@ -1938,7 +1938,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringCommon.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringCommon.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2028,7 +2028,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringConfirmAction.common">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringConfirmAction.common">
             <td><code>common</code></td>
             <td>
                 <code><a class='link' href='#MeshPeeringCommon'>MeshPeeringCommon</a></code>
@@ -2062,7 +2062,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringOpenAction.common">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringOpenAction.common">
             <td><code>common</code></td>
             <td>
                 <code><a class='link' href='#MeshPeeringCommon'>MeshPeeringCommon</a></code>
@@ -2080,7 +2080,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringParams.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPeeringParams.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2114,7 +2114,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinstrelListResponse.peers">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinstrelListResponse.peers">
             <td><code>peers</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.minstrel/'>fuchsia.wlan.minstrel</a>/<a class='link' href='../fuchsia.wlan.minstrel/#Peers'>Peers</a></code>
@@ -2132,7 +2132,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinstrelStatsRequest.peer_addr">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinstrelStatsRequest.peer_addr">
             <td><code>peer_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2150,7 +2150,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinstrelStatsResponse.peer">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinstrelStatsResponse.peer">
             <td><code>peer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.minstrel/'>fuchsia.wlan.minstrel</a>/<a class='link' href='../fuchsia.wlan.minstrel/#Peer'>Peer</a>?</code>
@@ -2169,7 +2169,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NegotiatedCapabilities.channel">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NegotiatedCapabilities.channel">
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChannel'>WlanChannel</a></code>
@@ -2227,7 +2227,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PmkInfo.pmk">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PmkInfo.pmk">
             <td><code>pmk</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -2253,7 +2253,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResetRequest.sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResetRequest.sta_address">
             <td><code>sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2279,7 +2279,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SaeFrame.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SaeFrame.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2321,7 +2321,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SaeHandshakeIndication.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SaeHandshakeIndication.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2339,7 +2339,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SaeHandshakeResponse.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SaeHandshakeResponse.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2365,7 +2365,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanEnd.txn_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanEnd.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
@@ -2391,7 +2391,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanRequest.txn_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanRequest.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
@@ -2481,7 +2481,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResult.txn_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResult.txn_id">
             <td><code>txn_id</code></td>
             <td>
                 <code>uint64</code>
@@ -2515,7 +2515,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetControlledPortRequest.peer_sta_address">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetControlledPortRequest.peer_sta_address">
             <td><code>peer_sta_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -2541,7 +2541,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeyDescriptor.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeyDescriptor.key">
             <td><code>key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -2607,7 +2607,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeysRequest.keylist">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeysRequest.keylist">
             <td><code>keylist</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SetKeyDescriptor'>SetKeyDescriptor</a>&gt;</code>
@@ -2625,7 +2625,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartCaptureFramesRequest.mgmt_frame_flags">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartCaptureFramesRequest.mgmt_frame_flags">
             <td><code>mgmt_frame_flags</code></td>
             <td>
                 <code><a class='link' href='#MgmtFrameCaptureFlags'>MgmtFrameCaptureFlags</a></code>
@@ -2643,7 +2643,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartCaptureFramesResponse.status">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartCaptureFramesResponse.status">
             <td><code>status</code></td>
             <td>
                 <code>int32</code>
@@ -2669,7 +2669,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartConfirm.result_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#StartResultCode'>StartResultCode</a></code>
@@ -2687,7 +2687,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartRequest.ssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartRequest.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
@@ -2793,7 +2793,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StatsQueryResponse.stats">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StatsQueryResponse.stats">
             <td><code>stats</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.stats/'>fuchsia.wlan.stats</a>/<a class='link' href='../fuchsia.wlan.stats/#IfaceStats'>IfaceStats</a></code>
@@ -2811,7 +2811,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StopConfirm.result_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StopConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
                 <code><a class='link' href='#StopResultCode'>StopResultCode</a></code>
@@ -2829,7 +2829,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StopRequest.ssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StopRequest.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
@@ -2847,7 +2847,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WmmParameter.bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WmmParameter.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[18]</code>

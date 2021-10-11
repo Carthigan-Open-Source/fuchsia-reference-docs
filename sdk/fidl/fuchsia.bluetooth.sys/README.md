@@ -720,7 +720,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Key.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Key.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -739,7 +739,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LeConnectionParameters.connection_interval">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LeConnectionParameters.connection_interval">
             <td><code>connection_interval</code></td>
             <td>
                 <code>uint16</code>
@@ -775,7 +775,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ltk.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ltk.key">
             <td><code>key</code></td>
             <td>
                 <code><a class='link' href='#PeerKey'>PeerKey</a></code>
@@ -810,7 +810,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PeerKey.security">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PeerKey.security">
             <td><code>security</code></td>
             <td>
                 <code><a class='link' href='#SecurityProperties'>SecurityProperties</a></code>
@@ -838,7 +838,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SecurityProperties.authenticated">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SecurityProperties.authenticated">
             <td><code>authenticated</code></td>
             <td>
                 <code>bool</code>
@@ -1191,7 +1191,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BondingData.identifier">
             <td>1</td>
             <td><code>identifier</code></td>
@@ -1273,7 +1273,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BredrBondData.role_preference">
             <td>1</td>
             <td><code>role_preference</code></td>
@@ -1316,7 +1316,7 @@ stronger.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="HostData.irk">
             <td>1</td>
             <td><code>irk</code></td>
@@ -1343,7 +1343,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="HostInfo.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -1431,7 +1431,7 @@ is consistent with that distributed to its bonded peers.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Identity.host">
             <td>1</td>
             <td><code>host</code></td>
@@ -1460,7 +1460,7 @@ is consistent with that distributed to its bonded peers.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LeBondData.connection_parameters">
             <td>1</td>
             <td><code>connection_parameters</code></td>
@@ -1534,7 +1534,7 @@ fields of this table are optional and pairing can still succeed if none of them 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PairingOptions.le_security_level">
             <td>1</td>
             <td><code>le_security_level</code></td>
@@ -1581,7 +1581,7 @@ If not present, interpreted as TechnologyType.DUAL_MODE</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Peer.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -1727,7 +1727,7 @@ can be found in //src/connectivity/bluetooth/core/bt-gap/config/default.js.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Settings.le_privacy">
             <td>1</td>
             <td><code>le_privacy</code></td>
@@ -1789,7 +1789,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Access_Connect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Connect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_Connect_Response'>Access_Connect_Response</a></code>
@@ -1797,6 +1798,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_Connect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1811,7 +1813,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Access_Disconnect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Disconnect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_Disconnect_Response'>Access_Disconnect_Response</a></code>
@@ -1819,6 +1822,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_Disconnect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1833,7 +1837,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Access_Forget_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Forget_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_Forget_Response'>Access_Forget_Response</a></code>
@@ -1841,6 +1846,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_Forget_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1855,7 +1861,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Access_MakeDiscoverable_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_MakeDiscoverable_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_MakeDiscoverable_Response'>Access_MakeDiscoverable_Response</a></code>
@@ -1863,6 +1870,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_MakeDiscoverable_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1877,7 +1885,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Access_Pair_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Pair_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_Pair_Response'>Access_Pair_Response</a></code>
@@ -1885,6 +1894,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_Pair_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1899,7 +1909,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Access_StartDiscovery_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_StartDiscovery_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_StartDiscovery_Response'>Access_StartDiscovery_Response</a></code>
@@ -1907,6 +1918,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_StartDiscovery_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1921,7 +1933,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Bootstrap_Commit_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Bootstrap_Commit_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Bootstrap_Commit_Response'>Bootstrap_Commit_Response</a></code>
@@ -1929,6 +1942,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Bootstrap_Commit_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#BootstrapError'>BootstrapError</a></code>
@@ -1943,7 +1957,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HostWatcher_SetActive_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="HostWatcher_SetActive_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#HostWatcher_SetActive_Response'>HostWatcher_SetActive_Response</a></code>
@@ -1951,6 +1966,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="HostWatcher_SetActive_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

@@ -428,7 +428,7 @@ and sends another request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FactoryDataManager_GetPairingCode_Response.pairing_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FactoryDataManager_GetPairingCode_Response.pairing_code">
             <td><code>pairing_code</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16]</code>
@@ -446,7 +446,7 @@ and sends another request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FactoryDataManager_GetWeaveCertificate_Response.certificate">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FactoryDataManager_GetWeaveCertificate_Response.certificate">
             <td><code>certificate</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -465,7 +465,7 @@ and sends another request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HostPort.host">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HostPort.host">
             <td><code>host</code></td>
             <td>
                 <code><a class='link' href='#Host'>Host</a></code>
@@ -491,7 +491,7 @@ and sends another request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provisioner_GenerateKeyPair_Response.wrapped_private_key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provisioner_GenerateKeyPair_Response.wrapped_private_key">
             <td><code>wrapped_private_key</code></td>
             <td>
                 <code><a class='link' href='#PrivateKey'>PrivateKey</a></code>
@@ -518,7 +518,7 @@ and sends another request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QrCode.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QrCode.data">
             <td><code>data</code></td>
             <td>
                 <code>string[256]</code>
@@ -538,7 +538,7 @@ code should be sufficient for pairing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Signer_SignHashWithPrivateKey_Response.signature">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Signer_SignHashWithPrivateKey_Response.signature">
             <td><code>signature</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[139]</code>
@@ -556,7 +556,7 @@ code should be sufficient for pairing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Signer_SignHash_Response.signature">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Signer_SignHash_Response.signature">
             <td><code>signature</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[139]</code>
@@ -574,7 +574,7 @@ code should be sufficient for pairing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_GetQrCode_Response.qr_code">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_GetQrCode_Response.qr_code">
             <td><code>qr_code</code></td>
             <td>
                 <code><a class='link' href='#QrCode'>QrCode</a></code>
@@ -655,7 +655,7 @@ from <code>false</code> to <code>true</code> as Weave profiles are provisioned.<
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PairingState.is_weave_fully_provisioned">
             <td>1</td>
             <td><code>is_weave_fully_provisioned</code></td>
@@ -714,7 +714,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Bootstrap_ImportWeaveConfig_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Bootstrap_ImportWeaveConfig_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Bootstrap_ImportWeaveConfig_Response'>Bootstrap_ImportWeaveConfig_Response</a></code>
@@ -722,6 +723,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Bootstrap_ImportWeaveConfig_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -736,7 +738,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FactoryDataManager_GetPairingCode_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FactoryDataManager_GetPairingCode_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryDataManager_GetPairingCode_Response'>FactoryDataManager_GetPairingCode_Response</a></code>
@@ -744,6 +747,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="FactoryDataManager_GetPairingCode_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -758,7 +762,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FactoryDataManager_GetWeaveCertificate_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FactoryDataManager_GetWeaveCertificate_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryDataManager_GetWeaveCertificate_Response'>FactoryDataManager_GetWeaveCertificate_Response</a></code>
@@ -766,6 +771,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="FactoryDataManager_GetWeaveCertificate_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -781,7 +787,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Host.hostname">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host.hostname">
+            <td>1</td>
             <td><code>hostname</code></td>
             <td>
                 <code>string[255]</code>
@@ -789,6 +796,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Host.ip_address">
+            <td>2</td>
             <td><code>ip_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -803,7 +811,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provisioner_GenerateKeyPair_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provisioner_GenerateKeyPair_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provisioner_GenerateKeyPair_Response'>Provisioner_GenerateKeyPair_Response</a></code>
@@ -811,6 +820,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Provisioner_GenerateKeyPair_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -825,7 +835,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Signer_SignHashWithPrivateKey_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Signer_SignHashWithPrivateKey_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Signer_SignHashWithPrivateKey_Response'>Signer_SignHashWithPrivateKey_Response</a></code>
@@ -833,6 +844,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Signer_SignHashWithPrivateKey_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -847,7 +859,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Signer_SignHash_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Signer_SignHash_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Signer_SignHash_Response'>Signer_SignHash_Response</a></code>
@@ -855,6 +868,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Signer_SignHash_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -869,7 +883,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_GetQrCode_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_GetQrCode_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_GetQrCode_Response'>Stack_GetQrCode_Response</a></code>
@@ -877,6 +892,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Stack_GetQrCode_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -891,7 +907,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_ResetConfig_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_ResetConfig_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_ResetConfig_Response'>Stack_ResetConfig_Response</a></code>
@@ -899,6 +916,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Stack_ResetConfig_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>

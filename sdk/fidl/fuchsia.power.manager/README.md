@@ -113,7 +113,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverManagerRegistration_Register_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DriverManagerRegistration_Register_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DriverManagerRegistration_Register_Response'>DriverManagerRegistration_Register_Response</a></code>
@@ -121,6 +122,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="DriverManagerRegistration_Register_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RegistrationError'>RegistrationError</a></code>

@@ -217,7 +217,7 @@ a keyboard press or an alarm going off.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GenericActivity.label">
             <td>1</td>
             <td><code>label</code></td>
@@ -241,7 +241,8 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DiscreteActivity.generic">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DiscreteActivity.generic">
+            <td>1</td>
             <td><code>generic</code></td>
             <td>
                 <code><a class='link' href='#GenericActivity'>GenericActivity</a></code>
@@ -258,7 +259,8 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OngoingActivity.generic">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OngoingActivity.generic">
+            <td>1</td>
             <td><code>generic</code></td>
             <td>
                 <code><a class='link' href='#GenericActivity'>GenericActivity</a></code>

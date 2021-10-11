@@ -17,7 +17,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FramePresentedInfo.actual_presentation_time">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FramePresentedInfo.actual_presentation_time">
             <td><code>actual_presentation_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -59,7 +59,7 @@ that method description for more information.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FuturePresentationTimes.future_presentations">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FuturePresentationTimes.future_presentations">
             <td><code>future_presentations</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PresentationInfo'>PresentationInfo</a>&gt;[8]</code>
@@ -105,7 +105,7 @@ OnFramePresented() event.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PresentReceivedInfo.present_received_time">
             <td>1</td>
             <td><code>present_received_time</code></td>
@@ -138,7 +138,7 @@ the <code>CLOCK_MONOTONIC</code> timebase.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PresentationInfo.latch_point">
             <td>1</td>
             <td><code>latch_point</code></td>

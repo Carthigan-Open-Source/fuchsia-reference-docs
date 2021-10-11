@@ -314,7 +314,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EffectsController_UpdateEffect_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EffectsController_UpdateEffect_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EffectsController_UpdateEffect_Response'>EffectsController_UpdateEffect_Response</a></code>
@@ -322,6 +323,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="EffectsController_UpdateEffect_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateEffectError'>UpdateEffectError</a></code>

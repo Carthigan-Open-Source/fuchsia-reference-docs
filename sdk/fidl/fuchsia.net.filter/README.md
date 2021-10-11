@@ -280,7 +280,7 @@ the address of an outgoing packet.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Nat.proto">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Nat.proto">
             <td><code>proto</code></td>
             <td>
                 <code><a class='link' href='#SocketProtocol'>SocketProtocol</a></code>
@@ -323,7 +323,7 @@ the address of an outgoing packet.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortRange.start">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortRange.start">
             <td><code>start</code></td>
             <td>
                 <code>uint16</code>
@@ -351,7 +351,7 @@ to a machine inside the firewall.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rdr.proto">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rdr.proto">
             <td><code>proto</code></td>
             <td>
                 <code><a class='link' href='#SocketProtocol'>SocketProtocol</a></code>
@@ -410,7 +410,7 @@ to a machine inside the firewall.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rule.action">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rule.action">
             <td><code>action</code></td>
             <td>
                 <code><a class='link' href='#Action'>Action</a></code>

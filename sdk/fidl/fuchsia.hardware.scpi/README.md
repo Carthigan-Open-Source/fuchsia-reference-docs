@@ -174,7 +174,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScpiOpp.opp">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScpiOpp.opp">
             <td><code>opp</code></td>
             <td>
                 <code>[16]</code>
@@ -211,7 +211,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScpiOppEntry.freq_hz">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScpiOppEntry.freq_hz">
             <td><code>freq_hz</code></td>
             <td>
                 <code>uint32</code>

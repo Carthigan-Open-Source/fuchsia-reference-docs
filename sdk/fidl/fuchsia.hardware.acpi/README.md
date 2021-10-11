@@ -428,7 +428,7 @@ ALREADY_EXISTS - if a handler is already installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AcpiMmio.offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AcpiMmio.offset">
             <td><code>offset</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#off'>off</a></code>
@@ -464,7 +464,7 @@ ALREADY_EXISTS - if a handler is already installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Acpi_ListTableEntries_Response.entries">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Acpi_ListTableEntries_Response.entries">
             <td><code>entries</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#TableInfo'>TableInfo</a>&gt;[512]</code>
@@ -482,7 +482,7 @@ ALREADY_EXISTS - if a handler is already installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Acpi_ReadNamedTable_Response.size">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Acpi_ReadNamedTable_Response.size">
             <td><code>size</code></td>
             <td>
                 <code>uint32</code>
@@ -500,7 +500,7 @@ ALREADY_EXISTS - if a handler is already installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_EvaluateObject_Response.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_EvaluateObject_Response.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#EncodedObject'>EncodedObject</a></code>
@@ -518,7 +518,7 @@ ALREADY_EXISTS - if a handler is already installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetBusId_Response.bus_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetBusId_Response.bus_id">
             <td><code>bus_id</code></td>
             <td>
                 <code>uint32</code>
@@ -536,7 +536,7 @@ ALREADY_EXISTS - if a handler is already installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetMmio_Response.mmio">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetMmio_Response.mmio">
             <td><code>mmio</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
@@ -554,7 +554,7 @@ ALREADY_EXISTS - if a handler is already installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetPio_Response.pio">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetPio_Response.pio">
             <td><code>pio</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>
@@ -580,7 +580,7 @@ ALREADY_EXISTS - if a handler is already installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_MapInterrupt_Response.irq">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_MapInterrupt_Response.irq">
             <td><code>irq</code></td>
             <td>
                 <code>handle&lt;interrupt&gt;</code>
@@ -599,7 +599,7 @@ ALREADY_EXISTS - if a handler is already installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Handle.object_type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Handle.object_type">
             <td><code>object_type</code></td>
             <td>
                 <code><a class='link' href='#ObjectType'>ObjectType</a></code>
@@ -627,7 +627,7 @@ ALREADY_EXISTS - if a handler is already installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectList.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectList.value">
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Object'>Object</a>&gt;?</code>
@@ -646,7 +646,7 @@ ALREADY_EXISTS - if a handler is already installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PowerResource.system_level">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PowerResource.system_level">
             <td><code>system_level</code></td>
             <td>
                 <code>uint32</code>
@@ -676,7 +676,7 @@ on.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Processor.id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Processor.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -711,7 +711,7 @@ on.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableInfo.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableInfo.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#AcpiTableSignature'>AcpiTableSignature</a></code>
@@ -1395,7 +1395,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Acpi_ListTableEntries_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Acpi_ListTableEntries_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Acpi_ListTableEntries_Response'>Acpi_ListTableEntries_Response</a></code>
@@ -1403,6 +1404,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Acpi_ListTableEntries_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1417,7 +1419,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Acpi_ReadNamedTable_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Acpi_ReadNamedTable_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Acpi_ReadNamedTable_Response'>Acpi_ReadNamedTable_Response</a></code>
@@ -1425,6 +1428,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Acpi_ReadNamedTable_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1439,7 +1443,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_EvaluateObject_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_EvaluateObject_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_EvaluateObject_Response'>Device_EvaluateObject_Response</a></code>
@@ -1447,6 +1452,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_EvaluateObject_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
@@ -1461,7 +1467,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetBusId_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetBusId_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetBusId_Response'>Device_GetBusId_Response</a></code>
@@ -1469,6 +1476,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetBusId_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1483,7 +1491,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetMmio_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetMmio_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetMmio_Response'>Device_GetMmio_Response</a></code>
@@ -1491,6 +1500,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetMmio_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1505,7 +1515,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetPio_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetPio_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetPio_Response'>Device_GetPio_Response</a></code>
@@ -1513,6 +1524,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_GetPio_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1527,7 +1539,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_InstallNotifyHandler_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_InstallNotifyHandler_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_InstallNotifyHandler_Response'>Device_InstallNotifyHandler_Response</a></code>
@@ -1535,6 +1548,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_InstallNotifyHandler_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
@@ -1549,7 +1563,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_MapInterrupt_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_MapInterrupt_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_MapInterrupt_Response'>Device_MapInterrupt_Response</a></code>
@@ -1557,6 +1572,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Device_MapInterrupt_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1572,7 +1588,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EncodedObject.object">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EncodedObject.object">
+            <td>1</td>
             <td><code>object</code></td>
             <td>
                 <code><a class='link' href='#Object'>Object</a></code>
@@ -1581,6 +1598,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="EncodedObject.resources">
+            <td>2</td>
             <td><code>resources</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Resource'>Resource</a>&gt;</code>
@@ -1598,7 +1616,8 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Object.integer_val">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Object.integer_val">
+            <td>1</td>
             <td><code>integer_val</code></td>
             <td>
                 <code>uint64</code>
@@ -1606,6 +1625,7 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
             <td>
 </td>
         </tr><tr id="Object.string_val">
+            <td>2</td>
             <td><code>string_val</code></td>
             <td>
                 <code>string</code>
@@ -1613,6 +1633,7 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
             <td>
 </td>
         </tr><tr id="Object.buffer_val">
+            <td>3</td>
             <td><code>buffer_val</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1620,6 +1641,7 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
             <td>
 </td>
         </tr><tr id="Object.package_val">
+            <td>4</td>
             <td><code>package_val</code></td>
             <td>
                 <code><a class='link' href='#ObjectList'>ObjectList</a></code>
@@ -1627,6 +1649,7 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
             <td>
 </td>
         </tr><tr id="Object.reference_val">
+            <td>5</td>
             <td><code>reference_val</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
@@ -1634,6 +1657,7 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
             <td>
 </td>
         </tr><tr id="Object.processor_val">
+            <td>6</td>
             <td><code>processor_val</code></td>
             <td>
                 <code><a class='link' href='#Processor'>Processor</a></code>
@@ -1641,6 +1665,7 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
             <td>
 </td>
         </tr><tr id="Object.power_resource_val">
+            <td>7</td>
             <td><code>power_resource_val</code></td>
             <td>
                 <code><a class='link' href='#PowerResource'>PowerResource</a></code>
@@ -1656,7 +1681,8 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Resource.mmio">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Resource.mmio">
+            <td>1</td>
             <td><code>mmio</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
@@ -1665,6 +1691,7 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
 
 </td>
         </tr><tr id="Resource.irq">
+            <td>2</td>
             <td><code>irq</code></td>
             <td>
                 <code>handle&lt;interrupt&gt;</code>
@@ -1673,6 +1700,7 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
 
 </td>
         </tr><tr id="Resource.pio">
+            <td>3</td>
             <td><code>pio</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>

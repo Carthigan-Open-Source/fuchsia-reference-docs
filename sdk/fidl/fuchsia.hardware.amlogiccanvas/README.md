@@ -92,7 +92,7 @@ Adds a framebuffer to the canvas lookup table.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CanvasInfo.height">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CanvasInfo.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>

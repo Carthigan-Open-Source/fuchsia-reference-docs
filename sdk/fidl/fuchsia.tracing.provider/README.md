@@ -189,7 +189,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProviderConfig.buffering_mode">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProviderConfig.buffering_mode">
             <td><code>buffering_mode</code></td>
             <td>
                 <code><a class='link' href='#BufferingMode'>BufferingMode</a></code>
@@ -239,7 +239,7 @@ any in-flight trace data.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartOptions.buffer_disposition">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartOptions.buffer_disposition">
             <td><code>buffer_disposition</code></td>
             <td>
                 <code><a class='link' href='#BufferDisposition'>BufferDisposition</a></code>

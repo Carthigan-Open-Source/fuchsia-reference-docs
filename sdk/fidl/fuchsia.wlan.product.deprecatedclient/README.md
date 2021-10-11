@@ -45,7 +45,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ap.ssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ap.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code>string[32]</code>
@@ -72,7 +72,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanStatus.state">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanStatus.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#State'>State</a></code>

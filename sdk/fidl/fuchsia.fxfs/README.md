@@ -176,7 +176,7 @@ volume.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Crypt_CreateKey_Response.wrapped_key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Crypt_CreateKey_Response.wrapped_key">
             <td><code>wrapped_key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -202,7 +202,7 @@ volume.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Crypt_UnwrapKeys_Response.unwrapped_keys">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Crypt_UnwrapKeys_Response.unwrapped_keys">
             <td><code>unwrapped_keys</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[8]</code>
@@ -243,7 +243,8 @@ volume.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Crypt_CreateKey_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Crypt_CreateKey_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Crypt_CreateKey_Response'>Crypt_CreateKey_Response</a></code>
@@ -251,6 +252,7 @@ volume.</p>
             <td>
 </td>
         </tr><tr id="Crypt_CreateKey_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -265,7 +267,8 @@ volume.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Crypt_UnwrapKeys_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Crypt_UnwrapKeys_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Crypt_UnwrapKeys_Response'>Crypt_UnwrapKeys_Response</a></code>
@@ -273,6 +276,7 @@ volume.</p>
             <td>
 </td>
         </tr><tr id="Crypt_UnwrapKeys_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -287,7 +291,8 @@ volume.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Volume_Create_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Volume_Create_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Volume_Create_Response'>Volume_Create_Response</a></code>
@@ -295,6 +300,7 @@ volume.</p>
             <td>
 </td>
         </tr><tr id="Volume_Create_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -309,7 +315,8 @@ volume.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Volume_Unlock_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Volume_Unlock_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Volume_Unlock_Response'>Volume_Unlock_Response</a></code>
@@ -317,6 +324,7 @@ volume.</p>
             <td>
 </td>
         </tr><tr id="Volume_Unlock_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

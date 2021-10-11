@@ -961,7 +961,7 @@ provider (i.e., the framework) and no one else.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CapabilityRef.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CapabilityRef.name">
             <td><code>name</code></td>
             <td>
                 <code>string[100]</code>
@@ -980,7 +980,7 @@ provider (i.e., the framework) and no one else.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChildRef.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChildRef.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1013,7 +1013,7 @@ a component declaration. Optional.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CollectionRef.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CollectionRef.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1031,7 +1031,7 @@ a component declaration. Optional.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentResolver_Resolve_Response.component">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentResolver_Resolve_Response.component">
             <td><code>component</code></td>
             <td>
                 <code><a class='link' href='#Component'>Component</a></code>
@@ -1049,7 +1049,7 @@ a component declaration. Optional.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Response.info">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#ComponentCrashInfo'>ComponentCrashInfo</a></code>
@@ -1084,7 +1084,7 @@ a component declaration. Optional.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventSource_TakeStaticEventStream_Response.server_end">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventSource_TakeStaticEventStream_Response.server_end">
             <td><code>server_end</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#EventStream'>EventStream</a>&gt;</code>
@@ -1225,7 +1225,7 @@ a component declaration. Optional.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WorkSchedulerControl_GetBatchPeriod_Response.batch_period">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WorkSchedulerControl_GetBatchPeriod_Response.batch_period">
             <td><code>batch_period</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -1659,7 +1659,7 @@ capability is used to key its isolated storage directory.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityRequestedError.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1681,7 +1681,7 @@ capability is used to key its isolated storage directory.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityRequestedPayload.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1713,7 +1713,7 @@ capability.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityRoutedError.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1735,7 +1735,7 @@ capability.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityRoutedPayload.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1757,7 +1757,7 @@ capability.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ChildDecl.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1822,7 +1822,7 @@ following characters: [a-z0-9-_.].</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CollectionDecl.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -1880,7 +1880,7 @@ content, and relevant metadata.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Component.resolved_url">
             <td>1</td>
             <td><code>resolved_url</code></td>
@@ -1933,7 +1933,7 @@ rights in order to run the resolved component.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentCrashInfo.url">
             <td>1</td>
             <td><code>url</code></td>
@@ -1965,7 +1965,7 @@ those that don't.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentDecl.program">
             <td>1</td>
             <td><code>program</code></td>
@@ -2071,7 +2071,7 @@ runtime.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateChildArgs.numbered_handles">
             <td>1</td>
             <td><code>numbered_handles</code></td>
@@ -2129,7 +2129,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DebugProtocolRegistration.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -2170,7 +2170,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### DestroyedPayload  {#DestroyedPayload data-text="DestroyedPayload"}
@@ -2183,7 +2183,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### DirectoryDecl  {#DirectoryDecl data-text="DirectoryDecl"}
@@ -2198,7 +2198,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DirectoryDecl.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -2238,7 +2238,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DirectoryReadyError.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -2260,7 +2260,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DirectoryReadyPayload.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -2291,7 +2291,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### DiscoveredPayload  {#DiscoveredPayload data-text="DiscoveredPayload"}
@@ -2304,7 +2304,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### EnvironmentDecl  {#EnvironmentDecl data-text="EnvironmentDecl"}
@@ -2317,7 +2317,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EnvironmentDecl.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -2394,7 +2394,7 @@ it is killed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Event.header">
             <td>1</td>
             <td><code>header</code></td>
@@ -2437,7 +2437,7 @@ the framework's built-in capabilities declared in <code>fuchsia.component.intern
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EventDecl.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -2460,7 +2460,7 @@ Must be non-empty, unique among built-in capabilities.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EventError.description">
             <td>1</td>
             <td><code>description</code></td>
@@ -2493,7 +2493,7 @@ This is a placeholder pending further internal component manager refactors.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EventHeader.event_type">
             <td>1</td>
             <td><code>event_type</code></td>
@@ -2542,7 +2542,7 @@ This is a placeholder pending further internal component manager refactors.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EventSubscription.event_name">
             <td>1</td>
             <td><code>event_name</code></td>
@@ -2573,7 +2573,7 @@ directory exposed by the component or one of its children at runtime.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeDirectoryDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -2647,7 +2647,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeProtocolDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -2700,7 +2700,7 @@ resolver exposed by the component or one of its children at runtime.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeResolverDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -2752,7 +2752,7 @@ runner exposed by the component or one of its children at runtime.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeRunnerDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -2806,7 +2806,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeServiceDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -2860,7 +2860,7 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferDirectoryDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -2941,7 +2941,7 @@ point.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferEventDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -3013,7 +3013,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferProtocolDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -3076,7 +3076,7 @@ or one of its other children.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferResolverDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -3129,7 +3129,7 @@ or one of its other children.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferRunnerDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -3184,7 +3184,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferServiceDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -3236,7 +3236,7 @@ storage offered by the component itself.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferStorageDecl.source_name">
             <td>1</td>
             <td><code>source_name</code></td>
@@ -3287,7 +3287,7 @@ storage offered by the component itself.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Package.package_url">
             <td>1</td>
             <td><code>package_url</code></td>
@@ -3322,7 +3322,7 @@ https://fuchsia.dev/fuchsia-src/glossary#runner</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProgramDecl.runner">
             <td>1</td>
             <td><code>runner</code></td>
@@ -3361,7 +3361,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProtocolDecl.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -3392,7 +3392,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### PurgedPayload  {#PurgedPayload data-text="PurgedPayload"}
@@ -3405,7 +3405,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### ResolvedError  {#ResolvedError data-text="ResolvedError"}
@@ -3418,7 +3418,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### ResolvedPayload  {#ResolvedPayload data-text="ResolvedPayload"}
@@ -3431,7 +3431,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### ResolverDecl  {#ResolverDecl data-text="ResolverDecl"}
@@ -3445,7 +3445,7 @@ See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are e
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ResolverDecl.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -3477,7 +3477,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ResolverRegistration.resolver">
             <td>1</td>
             <td><code>resolver</code></td>
@@ -3521,7 +3521,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RunnerDecl.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -3553,7 +3553,7 @@ Must be non-empty, unique among runners declared in the same <code>ComponentDecl
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RunnerRegistration.source_name">
             <td>1</td>
             <td><code>source_name</code></td>
@@ -3595,7 +3595,7 @@ defined by this component.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RunningError.started_timestamp">
             <td>1</td>
             <td><code>started_timestamp</code></td>
@@ -3617,7 +3617,7 @@ defined by this component.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RunningPayload.started_timestamp">
             <td>1</td>
             <td><code>started_timestamp</code></td>
@@ -3641,7 +3641,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceDecl.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -3672,7 +3672,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### StartedPayload  {#StartedPayload data-text="StartedPayload"}
@@ -3685,7 +3685,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### StoppedError  {#StoppedError data-text="StoppedError"}
@@ -3698,7 +3698,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### StoppedPayload  {#StoppedPayload data-text="StoppedPayload"}
@@ -3711,7 +3711,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StoppedPayload.status">
             <td>1</td>
             <td><code>status</code></td>
@@ -3737,7 +3737,7 @@ or meta storage can be offered.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StorageDecl.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -3799,7 +3799,7 @@ This field is required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseDirectoryDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -3876,7 +3876,7 @@ dependency, the parent shuts down before the child.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseEventDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -3950,7 +3950,7 @@ dependency, the parent shuts down before the child.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseEventStreamDecl.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -3984,7 +3984,7 @@ protocol.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseProtocolDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -4045,7 +4045,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseServiceDecl.source">
             <td>1</td>
             <td><code>source</code></td>
@@ -4104,7 +4104,7 @@ dependency, the parent shuts down before the child.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseStorageDecl.source_name">
             <td>1</td>
             <td><code>source_name</code></td>
@@ -4138,7 +4138,7 @@ namespace.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="WorkRequest.start">
             <td>1</td>
             <td><code>start</code></td>
@@ -4172,7 +4172,8 @@ until it is canceled.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CapabilityDecl.service">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CapabilityDecl.service">
+            <td>1</td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#ServiceDecl'>ServiceDecl</a></code>
@@ -4180,6 +4181,7 @@ until it is canceled.</p>
             <td>
 </td>
         </tr><tr id="CapabilityDecl.protocol">
+            <td>2</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ProtocolDecl'>ProtocolDecl</a></code>
@@ -4187,6 +4189,7 @@ until it is canceled.</p>
             <td>
 </td>
         </tr><tr id="CapabilityDecl.directory">
+            <td>3</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#DirectoryDecl'>DirectoryDecl</a></code>
@@ -4194,6 +4197,7 @@ until it is canceled.</p>
             <td>
 </td>
         </tr><tr id="CapabilityDecl.storage">
+            <td>4</td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#StorageDecl'>StorageDecl</a></code>
@@ -4201,6 +4205,7 @@ until it is canceled.</p>
             <td>
 </td>
         </tr><tr id="CapabilityDecl.runner">
+            <td>5</td>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#RunnerDecl'>RunnerDecl</a></code>
@@ -4208,6 +4213,7 @@ until it is canceled.</p>
             <td>
 </td>
         </tr><tr id="CapabilityDecl.resolver">
+            <td>6</td>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#ResolverDecl'>ResolverDecl</a></code>
@@ -4215,6 +4221,7 @@ until it is canceled.</p>
             <td>
 </td>
         </tr><tr id="CapabilityDecl.event">
+            <td>7</td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#EventDecl'>EventDecl</a></code>
@@ -4229,7 +4236,8 @@ until it is canceled.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ComponentResolver_Resolve_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ComponentResolver_Resolve_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ComponentResolver_Resolve_Response'>ComponentResolver_Resolve_Response</a></code>
@@ -4237,6 +4245,7 @@ until it is canceled.</p>
             <td>
 </td>
         </tr><tr id="ComponentResolver_Resolve_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ResolverError'>ResolverError</a></code>
@@ -4251,7 +4260,8 @@ until it is canceled.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CrashIntrospect_FindComponentByThreadKoid_Response'>CrashIntrospect_FindComponentByThreadKoid_Response</a></code>
@@ -4259,6 +4269,7 @@ until it is canceled.</p>
             <td>
 </td>
         </tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4274,7 +4285,8 @@ until it is canceled.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DebugRegistration.protocol">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DebugRegistration.protocol">
+            <td>1</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#DebugProtocolRegistration'>DebugProtocolRegistration</a></code>
@@ -4290,7 +4302,8 @@ until it is canceled.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventErrorPayload.capability_requested">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EventErrorPayload.capability_requested">
+            <td>1</td>
             <td><code>capability_requested</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRequestedError'>CapabilityRequestedError</a></code>
@@ -4299,6 +4312,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventErrorPayload.capability_routed">
+            <td>2</td>
             <td><code>capability_routed</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRoutedError'>CapabilityRoutedError</a></code>
@@ -4307,6 +4321,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventErrorPayload.purged">
+            <td>3</td>
             <td><code>purged</code></td>
             <td>
                 <code><a class='link' href='#PurgedError'>PurgedError</a></code>
@@ -4315,6 +4330,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventErrorPayload.directory_ready">
+            <td>4</td>
             <td><code>directory_ready</code></td>
             <td>
                 <code><a class='link' href='#DirectoryReadyError'>DirectoryReadyError</a></code>
@@ -4323,6 +4339,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventErrorPayload.discovered">
+            <td>5</td>
             <td><code>discovered</code></td>
             <td>
                 <code><a class='link' href='#DiscoveredError'>DiscoveredError</a></code>
@@ -4331,6 +4348,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventErrorPayload.destroyed">
+            <td>6</td>
             <td><code>destroyed</code></td>
             <td>
                 <code><a class='link' href='#DestroyedError'>DestroyedError</a></code>
@@ -4339,6 +4357,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventErrorPayload.resolved">
+            <td>7</td>
             <td><code>resolved</code></td>
             <td>
                 <code><a class='link' href='#ResolvedError'>ResolvedError</a></code>
@@ -4347,6 +4366,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventErrorPayload.running">
+            <td>8</td>
             <td><code>running</code></td>
             <td>
                 <code><a class='link' href='#RunningError'>RunningError</a></code>
@@ -4355,6 +4375,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventErrorPayload.started">
+            <td>9</td>
             <td><code>started</code></td>
             <td>
                 <code><a class='link' href='#StartedError'>StartedError</a></code>
@@ -4363,6 +4384,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventErrorPayload.stopped">
+            <td>10</td>
             <td><code>stopped</code></td>
             <td>
                 <code><a class='link' href='#StoppedError'>StoppedError</a></code>
@@ -4379,7 +4401,8 @@ until it is canceled.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.capability_requested">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.capability_requested">
+            <td>1</td>
             <td><code>capability_requested</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRequestedPayload'>CapabilityRequestedPayload</a></code>
@@ -4388,6 +4411,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventPayload.capability_routed">
+            <td>2</td>
             <td><code>capability_routed</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRoutedPayload'>CapabilityRoutedPayload</a></code>
@@ -4396,6 +4420,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventPayload.purged">
+            <td>3</td>
             <td><code>purged</code></td>
             <td>
                 <code><a class='link' href='#PurgedPayload'>PurgedPayload</a></code>
@@ -4404,6 +4429,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventPayload.directory_ready">
+            <td>4</td>
             <td><code>directory_ready</code></td>
             <td>
                 <code><a class='link' href='#DirectoryReadyPayload'>DirectoryReadyPayload</a></code>
@@ -4412,6 +4438,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventPayload.discovered">
+            <td>5</td>
             <td><code>discovered</code></td>
             <td>
                 <code><a class='link' href='#DiscoveredPayload'>DiscoveredPayload</a></code>
@@ -4420,6 +4447,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventPayload.destroyed">
+            <td>6</td>
             <td><code>destroyed</code></td>
             <td>
                 <code><a class='link' href='#DestroyedPayload'>DestroyedPayload</a></code>
@@ -4428,6 +4456,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventPayload.resolved">
+            <td>7</td>
             <td><code>resolved</code></td>
             <td>
                 <code><a class='link' href='#ResolvedPayload'>ResolvedPayload</a></code>
@@ -4436,6 +4465,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventPayload.running">
+            <td>8</td>
             <td><code>running</code></td>
             <td>
                 <code><a class='link' href='#RunningPayload'>RunningPayload</a></code>
@@ -4444,6 +4474,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventPayload.started">
+            <td>9</td>
             <td><code>started</code></td>
             <td>
                 <code><a class='link' href='#StartedPayload'>StartedPayload</a></code>
@@ -4452,6 +4483,7 @@ until it is canceled.</p>
 
 </td>
         </tr><tr id="EventPayload.stopped">
+            <td>10</td>
             <td><code>stopped</code></td>
             <td>
                 <code><a class='link' href='#StoppedPayload'>StoppedPayload</a></code>
@@ -4468,7 +4500,8 @@ until it is canceled.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventResult.payload">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EventResult.payload">
+            <td>1</td>
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#EventPayload'>EventPayload</a></code>
@@ -4478,6 +4511,7 @@ succeeds.</p>
 
 </td>
         </tr><tr id="EventResult.error">
+            <td>2</td>
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#EventError'>EventError</a></code>
@@ -4494,7 +4528,8 @@ fail.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventSource_Subscribe_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EventSource_Subscribe_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EventSource_Subscribe_Response'>EventSource_Subscribe_Response</a></code>
@@ -4502,6 +4537,7 @@ fail.</p>
             <td>
 </td>
         </tr><tr id="EventSource_Subscribe_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4516,7 +4552,8 @@ fail.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventSource_TakeStaticEventStream_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EventSource_TakeStaticEventStream_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EventSource_TakeStaticEventStream_Response'>EventSource_TakeStaticEventStream_Response</a></code>
@@ -4524,6 +4561,7 @@ fail.</p>
             <td>
 </td>
         </tr><tr id="EventSource_TakeStaticEventStream_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4540,7 +4578,8 @@ For example, a legacy service exposed by the component at runtime.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExposeDecl.service">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ExposeDecl.service">
+            <td>1</td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#ExposeServiceDecl'>ExposeServiceDecl</a></code>
@@ -4548,6 +4587,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="ExposeDecl.protocol">
+            <td>2</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ExposeProtocolDecl'>ExposeProtocolDecl</a></code>
@@ -4555,6 +4595,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="ExposeDecl.directory">
+            <td>3</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#ExposeDirectoryDecl'>ExposeDirectoryDecl</a></code>
@@ -4562,6 +4603,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="ExposeDecl.runner">
+            <td>4</td>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#ExposeRunnerDecl'>ExposeRunnerDecl</a></code>
@@ -4569,6 +4611,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="ExposeDecl.resolver">
+            <td>5</td>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#ExposeResolverDecl'>ExposeResolverDecl</a></code>
@@ -4583,7 +4626,8 @@ For example, a legacy service exposed by the component at runtime.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_Bind_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_Bind_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LifecycleController_Bind_Response'>LifecycleController_Bind_Response</a></code>
@@ -4591,6 +4635,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="LifecycleController_Bind_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4605,7 +4650,8 @@ For example, a legacy service exposed by the component at runtime.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_CreateChild_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_CreateChild_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LifecycleController_CreateChild_Response'>LifecycleController_CreateChild_Response</a></code>
@@ -4613,6 +4659,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="LifecycleController_CreateChild_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4627,7 +4674,8 @@ For example, a legacy service exposed by the component at runtime.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_DestroyChild_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_DestroyChild_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LifecycleController_DestroyChild_Response'>LifecycleController_DestroyChild_Response</a></code>
@@ -4635,6 +4683,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="LifecycleController_DestroyChild_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4649,7 +4698,8 @@ For example, a legacy service exposed by the component at runtime.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_Resolve_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_Resolve_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LifecycleController_Resolve_Response'>LifecycleController_Resolve_Response</a></code>
@@ -4657,6 +4707,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="LifecycleController_Resolve_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4671,7 +4722,8 @@ For example, a legacy service exposed by the component at runtime.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_Stop_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_Stop_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LifecycleController_Stop_Response'>LifecycleController_Stop_Response</a></code>
@@ -4679,6 +4731,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="LifecycleController_Stop_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4696,7 +4749,8 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OfferDecl.service">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OfferDecl.service">
+            <td>1</td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#OfferServiceDecl'>OfferServiceDecl</a></code>
@@ -4704,6 +4758,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="OfferDecl.protocol">
+            <td>2</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#OfferProtocolDecl'>OfferProtocolDecl</a></code>
@@ -4711,6 +4766,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="OfferDecl.directory">
+            <td>3</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#OfferDirectoryDecl'>OfferDirectoryDecl</a></code>
@@ -4718,6 +4774,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="OfferDecl.storage">
+            <td>4</td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#OfferStorageDecl'>OfferStorageDecl</a></code>
@@ -4725,6 +4782,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="OfferDecl.runner">
+            <td>5</td>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#OfferRunnerDecl'>OfferRunnerDecl</a></code>
@@ -4732,6 +4790,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="OfferDecl.resolver">
+            <td>6</td>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#OfferResolverDecl'>OfferResolverDecl</a></code>
@@ -4739,6 +4798,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="OfferDecl.event">
+            <td>7</td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#OfferEventDecl'>OfferEventDecl</a></code>
@@ -4753,7 +4813,8 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_CreateChild_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_CreateChild_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_CreateChild_Response'>Realm_CreateChild_Response</a></code>
@@ -4761,6 +4822,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Realm_CreateChild_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4775,7 +4837,8 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_DestroyChild_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_DestroyChild_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_DestroyChild_Response'>Realm_DestroyChild_Response</a></code>
@@ -4783,6 +4846,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Realm_DestroyChild_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4797,7 +4861,8 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_ListChildren_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ListChildren_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_ListChildren_Response'>Realm_ListChildren_Response</a></code>
@@ -4805,6 +4870,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Realm_ListChildren_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4819,7 +4885,8 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_OpenExposedDir_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_OpenExposedDir_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_OpenExposedDir_Response'>Realm_OpenExposedDir_Response</a></code>
@@ -4827,6 +4894,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Realm_OpenExposedDir_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4843,7 +4911,8 @@ component.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Ref.parent">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Ref.parent">
+            <td>1</td>
             <td><code>parent</code></td>
             <td>
                 <code><a class='link' href='#ParentRef'>ParentRef</a></code>
@@ -4851,6 +4920,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.self">
+            <td>2</td>
             <td><code>self</code></td>
             <td>
                 <code><a class='link' href='#SelfRef'>SelfRef</a></code>
@@ -4858,6 +4928,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.child">
+            <td>3</td>
             <td><code>child</code></td>
             <td>
                 <code><a class='link' href='#ChildRef'>ChildRef</a></code>
@@ -4865,6 +4936,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.collection">
+            <td>4</td>
             <td><code>collection</code></td>
             <td>
                 <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
@@ -4872,6 +4944,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.framework">
+            <td>5</td>
             <td><code>framework</code></td>
             <td>
                 <code><a class='link' href='#FrameworkRef'>FrameworkRef</a></code>
@@ -4879,6 +4952,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.capability">
+            <td>6</td>
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRef'>CapabilityRef</a></code>
@@ -4886,6 +4960,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.debug">
+            <td>7</td>
             <td><code>debug</code></td>
             <td>
                 <code><a class='link' href='#DebugRef'>DebugRef</a></code>
@@ -4901,7 +4976,8 @@ component.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Start.delay">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Start.delay">
+            <td>1</td>
             <td><code>delay</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -4910,6 +4986,7 @@ component.</p>
 
 </td>
         </tr><tr id="Start.monotonic_time">
+            <td>2</td>
             <td><code>monotonic_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -4926,7 +5003,8 @@ number of nanoseconds since the system was powered on.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StorageAdmin_DeleteComponentStorage_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StorageAdmin_DeleteComponentStorage_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StorageAdmin_DeleteComponentStorage_Response'>StorageAdmin_DeleteComponentStorage_Response</a></code>
@@ -4934,6 +5012,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="StorageAdmin_DeleteComponentStorage_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4948,7 +5027,8 @@ number of nanoseconds since the system was powered on.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StorageAdmin_ListStorageInRealm_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StorageAdmin_ListStorageInRealm_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StorageAdmin_ListStorageInRealm_Response'>StorageAdmin_ListStorageInRealm_Response</a></code>
@@ -4956,6 +5036,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="StorageAdmin_ListStorageInRealm_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4970,7 +5051,8 @@ number of nanoseconds since the system was powered on.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StorageAdmin_OpenComponentStorageById_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StorageAdmin_OpenComponentStorageById_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StorageAdmin_OpenComponentStorageById_Response'>StorageAdmin_OpenComponentStorageById_Response</a></code>
@@ -4978,6 +5060,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="StorageAdmin_OpenComponentStorageById_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -4993,7 +5076,8 @@ number of nanoseconds since the system was powered on.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UseDecl.service">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UseDecl.service">
+            <td>1</td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#UseServiceDecl'>UseServiceDecl</a></code>
@@ -5001,6 +5085,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="UseDecl.protocol">
+            <td>2</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#UseProtocolDecl'>UseProtocolDecl</a></code>
@@ -5008,6 +5093,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="UseDecl.directory">
+            <td>3</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#UseDirectoryDecl'>UseDirectoryDecl</a></code>
@@ -5015,6 +5101,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="UseDecl.storage">
+            <td>4</td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#UseStorageDecl'>UseStorageDecl</a></code>
@@ -5022,6 +5109,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="UseDecl.event">
+            <td>5</td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#UseEventDecl'>UseEventDecl</a></code>
@@ -5029,6 +5117,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="UseDecl.event_stream">
+            <td>6</td>
             <td><code>event_stream</code></td>
             <td>
                 <code><a class='link' href='#UseEventStreamDecl'>UseEventStreamDecl</a></code>
@@ -5043,7 +5132,8 @@ number of nanoseconds since the system was powered on.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WorkSchedulerControl_GetBatchPeriod_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WorkSchedulerControl_GetBatchPeriod_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#WorkSchedulerControl_GetBatchPeriod_Response'>WorkSchedulerControl_GetBatchPeriod_Response</a></code>
@@ -5051,6 +5141,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="WorkSchedulerControl_GetBatchPeriod_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -5065,7 +5156,8 @@ number of nanoseconds since the system was powered on.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WorkSchedulerControl_SetBatchPeriod_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WorkSchedulerControl_SetBatchPeriod_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#WorkSchedulerControl_SetBatchPeriod_Response'>WorkSchedulerControl_SetBatchPeriod_Response</a></code>
@@ -5073,6 +5165,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="WorkSchedulerControl_SetBatchPeriod_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -5087,7 +5180,8 @@ number of nanoseconds since the system was powered on.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WorkScheduler_CancelWork_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WorkScheduler_CancelWork_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#WorkScheduler_CancelWork_Response'>WorkScheduler_CancelWork_Response</a></code>
@@ -5095,6 +5189,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="WorkScheduler_CancelWork_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -5109,7 +5204,8 @@ number of nanoseconds since the system was powered on.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WorkScheduler_ScheduleWork_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WorkScheduler_ScheduleWork_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#WorkScheduler_ScheduleWork_Response'>WorkScheduler_ScheduleWork_Response</a></code>
@@ -5117,6 +5213,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="WorkScheduler_ScheduleWork_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -5131,7 +5228,8 @@ number of nanoseconds since the system was powered on.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Worker_DoWork_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Worker_DoWork_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Worker_DoWork_Response'>Worker_DoWork_Response</a></code>
@@ -5139,6 +5237,7 @@ number of nanoseconds since the system was powered on.</p>
             <td>
 </td>
         </tr><tr id="Worker_DoWork_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>

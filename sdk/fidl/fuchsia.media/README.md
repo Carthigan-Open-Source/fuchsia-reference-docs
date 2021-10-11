@@ -3431,7 +3431,7 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AacConstantBitRate.bit_rate">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AacConstantBitRate.bit_rate">
             <td><code>bit_rate</code></td>
             <td>
                 <code>uint32</code>
@@ -3450,7 +3450,7 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AacEncoderSettings.transport">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AacEncoderSettings.transport">
             <td><code>transport</code></td>
             <td>
                 <code><a class='link' href='#AacTransport'>AacTransport</a></code>
@@ -3502,7 +3502,7 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AacTransportLatm.mux_config_present">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AacTransportLatm.mux_config_present">
             <td><code>mux_config_present</code></td>
             <td>
                 <code>bool</code>
@@ -3546,7 +3546,7 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioDeviceInfo.name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioDeviceInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -3604,7 +3604,7 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioGainInfo.gain_db">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioGainInfo.gain_db">
             <td><code>gain_db</code></td>
             <td>
                 <code>float32</code>
@@ -3631,7 +3631,7 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioStreamType.sample_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioStreamType.sample_format">
             <td><code>sample_format</code></td>
             <td>
                 <code><a class='link' href='#AudioSampleFormat'>AudioSampleFormat</a></code>
@@ -3667,7 +3667,7 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Compression.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Compression.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#CompressionType'>CompressionType</a></code>
@@ -3702,7 +3702,7 @@ blocks followed by the number of clear data blocks.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncryptionPattern.clear_blocks">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncryptionPattern.clear_blocks">
             <td><code>clear_blocks</code></td>
             <td>
                 <code>uint32</code>
@@ -3728,7 +3728,7 @@ blocks followed by the number of clear data blocks.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metadata.properties">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metadata.properties">
             <td><code>properties</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Property'>Property</a>&gt;</code>
@@ -3750,7 +3750,7 @@ defining as many stream-specific parameter semantics as we can.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Parameter.scope">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Parameter.scope">
             <td><code>scope</code></td>
             <td>
                 <code>string</code>
@@ -3786,7 +3786,7 @@ defining as many stream-specific parameter semantics as we can.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PcmFormat.pcm_mode">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PcmFormat.pcm_mode">
             <td><code>pcm_mode</code></td>
             <td>
                 <code><a class='link' href='#AudioPcmMode'>AudioPcmMode</a></code>
@@ -3828,7 +3828,7 @@ defining as many stream-specific parameter semantics as we can.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Property.label">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Property.label">
             <td><code>label</code></td>
             <td>
                 <code>string</code>
@@ -3860,7 +3860,7 @@ zero-padded to make a full batch for encoding.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SbcEncoderSettings.sub_bands">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SbcEncoderSettings.sub_bands">
             <td><code>sub_bands</code></td>
             <td>
                 <code><a class='link' href='#SbcSubBands'>SbcSubBands</a></code>
@@ -3912,7 +3912,7 @@ zero-padded to make a full batch for encoding.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamPacket.pts">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamPacket.pts">
             <td><code>pts</code></td>
             <td>
                 <code>int64</code>
@@ -4006,7 +4006,7 @@ encoding) may differ from segment to segment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamType.medium_specific">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamType.medium_specific">
             <td><code>medium_specific</code></td>
             <td>
                 <code><a class='link' href='#MediumSpecificStreamType'>MediumSpecificStreamType</a></code>
@@ -4061,7 +4061,7 @@ each range in the subsample.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubsampleEntry.clear_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubsampleEntry.clear_bytes">
             <td><code>clear_bytes</code></td>
             <td>
                 <code>uint32</code>
@@ -4121,7 +4121,7 @@ playback rate.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimelineFunction.subject_time">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimelineFunction.subject_time">
             <td><code>subject_time</code></td>
             <td>
                 <code>int64</code>
@@ -4169,7 +4169,7 @@ Cannot be zero.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoStreamType.pixel_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoStreamType.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#PixelFormat'>PixelFormat</a></code>
@@ -4259,7 +4259,7 @@ displayed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoUncompressedFormat.image_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoUncompressedFormat.image_format">
             <td><code>image_format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a></code>
@@ -5081,7 +5081,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AudioConsumerStatus.error">
             <td>1</td>
             <td><code>error</code></td>
@@ -5144,7 +5144,7 @@ Currently, there is no additional format details for decrypted output.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DecryptedFormat.ignore_this_field">
             <td>1</td>
             <td><code>ignore_this_field</code></td>
@@ -5169,7 +5169,7 @@ changed, but not an error if the same value is repeated.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EncryptedFormat.">
             <td>1</td>
             <td><code>RESERVED</code></td>
@@ -5292,7 +5292,7 @@ a decryptor.</li>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FormatDetails.format_details_version_ordinal">
             <td>1</td>
             <td><code>format_details_version_ordinal</code></td>
@@ -5375,7 +5375,7 @@ needed or known to be acceptable to the client.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="H264EncoderSettings.bit_rate">
             <td>1</td>
             <td><code>bit_rate</code></td>
@@ -5467,7 +5467,7 @@ the requested bitrate.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="H264QuantizationParameters.i_base">
             <td>1</td>
             <td><code>i_base</code></td>
@@ -5534,7 +5534,7 @@ the requested bitrate.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="HevcEncoderSettings.bit_rate">
             <td>1</td>
             <td><code>bit_rate</code></td>
@@ -5576,7 +5576,7 @@ input device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputAudioCapturerConfiguration.usage">
             <td>1</td>
             <td><code>usage</code></td>
@@ -5598,7 +5598,7 @@ a system output.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### Packet  {#Packet data-text="Packet"}
@@ -5622,7 +5622,7 @@ and OnFreeInputPacket().</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Packet.header">
             <td>1</td>
             <td><code>header</code></td>
@@ -5802,7 +5802,7 @@ offset or length etc.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PacketHeader.buffer_lifetime_ordinal">
             <td>1</td>
             <td><code>buffer_lifetime_ordinal</code></td>
@@ -5861,7 +5861,7 @@ separate buffers (buffer-per-packet mode) are always a requirement.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamBufferConstraints.buffer_constraints_version_ordinal">
             <td>1</td>
             <td><code>buffer_constraints_version_ordinal</code></td>
@@ -5990,7 +5990,7 @@ stale, so there would be no benefit to disallowing even values).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamBufferPartialSettings.buffer_lifetime_ordinal">
             <td>1</td>
             <td><code>buffer_lifetime_ordinal</code></td>
@@ -6076,7 +6076,7 @@ StreamBufferPartialSettings instead.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamBufferSettings.buffer_lifetime_ordinal">
             <td>1</td>
             <td><code>buffer_lifetime_ordinal</code></td>
@@ -6138,7 +6138,7 @@ StreamBufferConstraints for the output and FormatDetails for the output.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamOutputConstraints.stream_lifetime_ordinal">
             <td>1</td>
             <td><code>stream_lifetime_ordinal</code></td>
@@ -6210,7 +6210,7 @@ deliver more output data until after output buffers have been configured
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamOutputFormat.stream_lifetime_ordinal">
             <td>1</td>
             <td><code>stream_lifetime_ordinal</code></td>
@@ -6303,7 +6303,7 @@ lower the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### UsageStateMuted  {#UsageStateMuted data-text="UsageStateMuted"}
@@ -6317,7 +6317,7 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### UsageStateUnadjusted  {#UsageStateUnadjusted data-text="UsageStateUnadjusted"}
@@ -6330,7 +6330,7 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 
@@ -6343,7 +6343,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AacBitRate.constant">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AacBitRate.constant">
+            <td>1</td>
             <td><code>constant</code></td>
             <td>
                 <code><a class='link' href='#AacConstantBitRate'>AacConstantBitRate</a></code>
@@ -6351,6 +6352,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AacBitRate.variable">
+            <td>2</td>
             <td><code>variable</code></td>
             <td>
                 <code><a class='link' href='#AacVariableBitRate'>AacVariableBitRate</a></code>
@@ -6365,7 +6367,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AacTransport.raw">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AacTransport.raw">
+            <td>1</td>
             <td><code>raw</code></td>
             <td>
                 <code><a class='link' href='#AacTransportRaw'>AacTransportRaw</a></code>
@@ -6373,6 +6376,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AacTransport.latm">
+            <td>2</td>
             <td><code>latm</code></td>
             <td>
                 <code><a class='link' href='#AacTransportLatm'>AacTransportLatm</a></code>
@@ -6380,6 +6384,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AacTransport.adts">
+            <td>3</td>
             <td><code>adts</code></td>
             <td>
                 <code><a class='link' href='#AacTransportAdts'>AacTransportAdts</a></code>
@@ -6395,7 +6400,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioCapturerConfiguration.loopback">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioCapturerConfiguration.loopback">
+            <td>1</td>
             <td><code>loopback</code></td>
             <td>
                 <code><a class='link' href='#LoopbackAudioCapturerConfiguration'>LoopbackAudioCapturerConfiguration</a></code>
@@ -6403,6 +6409,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AudioCapturerConfiguration.input">
+            <td>2</td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='#InputAudioCapturerConfiguration'>InputAudioCapturerConfiguration</a></code>
@@ -6417,7 +6424,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioCompressedFormat.aac">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioCompressedFormat.aac">
+            <td>1</td>
             <td><code>aac</code></td>
             <td>
                 <code><a class='link' href='#AudioCompressedFormatAac'>AudioCompressedFormatAac</a></code>
@@ -6425,6 +6433,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AudioCompressedFormat.sbc">
+            <td>2</td>
             <td><code>sbc</code></td>
             <td>
                 <code><a class='link' href='#AudioCompressedFormatSbc'>AudioCompressedFormatSbc</a></code>
@@ -6440,7 +6449,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioConsumerError.place_holder">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioConsumerError.place_holder">
+            <td>1</td>
             <td><code>place_holder</code></td>
             <td>
                 <code><a class='link' href='#Void'>Void</a></code>
@@ -6456,7 +6466,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioFormat.compressed">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioFormat.compressed">
+            <td>1</td>
             <td><code>compressed</code></td>
             <td>
                 <code><a class='link' href='#AudioCompressedFormat'>AudioCompressedFormat</a></code>
@@ -6464,6 +6475,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AudioFormat.uncompressed">
+            <td>2</td>
             <td><code>uncompressed</code></td>
             <td>
                 <code><a class='link' href='#AudioUncompressedFormat'>AudioUncompressedFormat</a></code>
@@ -6479,7 +6491,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioUncompressedFormat.pcm">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioUncompressedFormat.pcm">
+            <td>1</td>
             <td><code>pcm</code></td>
             <td>
                 <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
@@ -6496,7 +6509,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CryptoFormat.encrypted">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CryptoFormat.encrypted">
+            <td>1</td>
             <td><code>encrypted</code></td>
             <td>
                 <code><a class='link' href='#EncryptedFormat'>EncryptedFormat</a></code>
@@ -6504,6 +6518,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="CryptoFormat.decrypted">
+            <td>2</td>
             <td><code>decrypted</code></td>
             <td>
                 <code><a class='link' href='#DecryptedFormat'>DecryptedFormat</a></code>
@@ -6519,7 +6534,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DomainFormat.audio">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DomainFormat.audio">
+            <td>1</td>
             <td><code>audio</code></td>
             <td>
                 <code><a class='link' href='#AudioFormat'>AudioFormat</a></code>
@@ -6527,6 +6543,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="DomainFormat.video">
+            <td>2</td>
             <td><code>video</code></td>
             <td>
                 <code><a class='link' href='#VideoFormat'>VideoFormat</a></code>
@@ -6534,6 +6551,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="DomainFormat.crypto">
+            <td>3</td>
             <td><code>crypto</code></td>
             <td>
                 <code><a class='link' href='#CryptoFormat'>CryptoFormat</a></code>
@@ -6550,7 +6568,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EncoderSettings.sbc">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EncoderSettings.sbc">
+            <td>1</td>
             <td><code>sbc</code></td>
             <td>
                 <code><a class='link' href='#SbcEncoderSettings'>SbcEncoderSettings</a></code>
@@ -6558,6 +6577,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="EncoderSettings.aac">
+            <td>2</td>
             <td><code>aac</code></td>
             <td>
                 <code><a class='link' href='#AacEncoderSettings'>AacEncoderSettings</a></code>
@@ -6565,6 +6585,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="EncoderSettings.h264">
+            <td>3</td>
             <td><code>h264</code></td>
             <td>
                 <code><a class='link' href='#H264EncoderSettings'>H264EncoderSettings</a></code>
@@ -6572,6 +6593,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="EncoderSettings.hevc">
+            <td>4</td>
             <td><code>hevc</code></td>
             <td>
                 <code><a class='link' href='#HevcEncoderSettings'>HevcEncoderSettings</a></code>
@@ -6587,7 +6609,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MediumSpecificStreamType.audio">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MediumSpecificStreamType.audio">
+            <td>1</td>
             <td><code>audio</code></td>
             <td>
                 <code><a class='link' href='#AudioStreamType'>AudioStreamType</a></code>
@@ -6595,6 +6618,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="MediumSpecificStreamType.video">
+            <td>2</td>
             <td><code>video</code></td>
             <td>
                 <code><a class='link' href='#VideoStreamType'>VideoStreamType</a></code>
@@ -6602,6 +6626,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="MediumSpecificStreamType.text">
+            <td>3</td>
             <td><code>text</code></td>
             <td>
                 <code><a class='link' href='#TextStreamType'>TextStreamType</a></code>
@@ -6609,6 +6634,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="MediumSpecificStreamType.subpicture">
+            <td>4</td>
             <td><code>subpicture</code></td>
             <td>
                 <code><a class='link' href='#SubpictureStreamType'>SubpictureStreamType</a></code>
@@ -6623,7 +6649,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Usage.render_usage">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Usage.render_usage">
+            <td>1</td>
             <td><code>render_usage</code></td>
             <td>
                 <code><a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a></code>
@@ -6631,6 +6658,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="Usage.capture_usage">
+            <td>2</td>
             <td><code>capture_usage</code></td>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
@@ -6646,7 +6674,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UsageState.unadjusted">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UsageState.unadjusted">
+            <td>1</td>
             <td><code>unadjusted</code></td>
             <td>
                 <code><a class='link' href='#UsageStateUnadjusted'>UsageStateUnadjusted</a></code>
@@ -6654,6 +6683,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="UsageState.ducked">
+            <td>2</td>
             <td><code>ducked</code></td>
             <td>
                 <code><a class='link' href='#UsageStateDucked'>UsageStateDucked</a></code>
@@ -6661,6 +6691,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="UsageState.muted">
+            <td>3</td>
             <td><code>muted</code></td>
             <td>
                 <code><a class='link' href='#UsageStateMuted'>UsageStateMuted</a></code>
@@ -6677,7 +6708,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.bool_value">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.bool_value">
+            <td>1</td>
             <td><code>bool_value</code></td>
             <td>
                 <code>bool</code>
@@ -6685,6 +6717,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="Value.uint64_value">
+            <td>2</td>
             <td><code>uint64_value</code></td>
             <td>
                 <code>uint64</code>
@@ -6692,6 +6725,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="Value.int64_value">
+            <td>3</td>
             <td><code>int64_value</code></td>
             <td>
                 <code>int64</code>
@@ -6699,6 +6733,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="Value.string_value">
+            <td>4</td>
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
@@ -6706,6 +6741,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="Value.bytes_value">
+            <td>5</td>
             <td><code>bytes_value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -6722,7 +6758,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VideoCompressedFormat.temp_field_todo_remove">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VideoCompressedFormat.temp_field_todo_remove">
+            <td>1</td>
             <td><code>temp_field_todo_remove</code></td>
             <td>
                 <code>uint32</code>
@@ -6741,7 +6778,8 @@ permit fairly fast random access to image data.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VideoFormat.compressed">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VideoFormat.compressed">
+            <td>1</td>
             <td><code>compressed</code></td>
             <td>
                 <code><a class='link' href='#VideoCompressedFormat'>VideoCompressedFormat</a></code>
@@ -6749,6 +6787,7 @@ permit fairly fast random access to image data.</p>
             <td>
 </td>
         </tr><tr id="VideoFormat.uncompressed">
+            <td>2</td>
             <td><code>uncompressed</code></td>
             <td>
                 <code><a class='link' href='#VideoUncompressedFormat'>VideoUncompressedFormat</a></code>

@@ -196,7 +196,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GdcConfigInfo.config_vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GdcConfigInfo.config_vmo">
             <td><code>config_vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>

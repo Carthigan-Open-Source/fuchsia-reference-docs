@@ -389,7 +389,7 @@ and validate annotation entries based on their own conventions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
             <td><code>key</code></td>
             <td>
                 <code><a class='link' href='#AnnotationKey'>AnnotationKey</a></code>
@@ -417,7 +417,7 @@ and validate annotation entries based on their own conventions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AnnotationController_GetAnnotations_Response.annotations">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AnnotationController_GetAnnotations_Response.annotations">
             <td><code>annotations</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
@@ -444,7 +444,7 @@ and validate annotation entries based on their own conventions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AnnotationKey.namespace">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AnnotationKey.namespace">
             <td><code>namespace</code></td>
             <td>
                 <code>string[128]</code>
@@ -594,7 +594,7 @@ as a result of updating the annotations.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Spec.component_url">
             <td>1</td>
             <td><code>component_url</code></td>
@@ -634,7 +634,7 @@ as a result of updating the annotations.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ViewSpec.view_holder_token">
             <td>1</td>
             <td><code>view_holder_token</code></td>
@@ -682,7 +682,8 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AnnotationController_GetAnnotations_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationController_GetAnnotations_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_GetAnnotations_Response'>AnnotationController_GetAnnotations_Response</a></code>
@@ -690,6 +691,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
 </td>
         </tr><tr id="AnnotationController_GetAnnotations_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetAnnotationsError'>GetAnnotationsError</a></code>
@@ -704,7 +706,8 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AnnotationController_UpdateAnnotations_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationController_UpdateAnnotations_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_UpdateAnnotations_Response'>AnnotationController_UpdateAnnotations_Response</a></code>
@@ -712,6 +715,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
 </td>
         </tr><tr id="AnnotationController_UpdateAnnotations_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateAnnotationsError'>UpdateAnnotationsError</a></code>
@@ -728,7 +732,8 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AnnotationValue.text">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationValue.text">
+            <td>1</td>
             <td><code>text</code></td>
             <td>
                 <code>string</code>
@@ -736,6 +741,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
 </td>
         </tr><tr id="AnnotationValue.buffer">
+            <td>2</td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -750,7 +756,8 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="GraphicalPresenter_PresentView_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GraphicalPresenter_PresentView_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#GraphicalPresenter_PresentView_Response'>GraphicalPresenter_PresentView_Response</a></code>
@@ -758,6 +765,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
 </td>
         </tr><tr id="GraphicalPresenter_PresentView_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PresentViewError'>PresentViewError</a></code>
@@ -772,7 +780,8 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Manager_ProposeElement_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Manager_ProposeElement_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Manager_ProposeElement_Response'>Manager_ProposeElement_Response</a></code>
@@ -780,6 +789,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
 </td>
         </tr><tr id="Manager_ProposeElement_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ProposeElementError'>ProposeElementError</a></code>

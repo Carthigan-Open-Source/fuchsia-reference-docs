@@ -63,7 +63,7 @@ be returned. The variant of <code>destination</code> determines variant of
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="State_Resolve_Response.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="State_Resolve_Response.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Resolved'>Resolved</a></code>
@@ -95,7 +95,7 @@ meaningful in the context of a requested destination.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Destination.address">
             <td>1</td>
             <td><code>address</code></td>
@@ -145,7 +145,8 @@ link that requires a MAC address.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Resolved.direct">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Resolved.direct">
+            <td>1</td>
             <td><code>direct</code></td>
             <td>
                 <code><a class='link' href='#Destination'>Destination</a></code>
@@ -154,6 +155,7 @@ link that requires a MAC address.</p>
 
 </td>
         </tr><tr id="Resolved.gateway">
+            <td>2</td>
             <td><code>gateway</code></td>
             <td>
                 <code><a class='link' href='#Destination'>Destination</a></code>
@@ -170,7 +172,8 @@ the next hop is the gateway.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="State_Resolve_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="State_Resolve_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#State_Resolve_Response'>State_Resolve_Response</a></code>
@@ -178,6 +181,7 @@ the next hop is the gateway.</p>
             <td>
 </td>
         </tr><tr id="State_Resolve_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

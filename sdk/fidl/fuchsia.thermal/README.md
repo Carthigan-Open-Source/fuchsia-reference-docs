@@ -150,7 +150,7 @@ states.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TripPoint.deactivate_below">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TripPoint.deactivate_below">
             <td><code>deactivate_below</code></td>
             <td>
                 <code>uint32</code>
@@ -234,7 +234,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Subscribe_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Subscribe_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Subscribe_Response'>Controller_Subscribe_Response</a></code>
@@ -242,6 +243,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Controller_Subscribe_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

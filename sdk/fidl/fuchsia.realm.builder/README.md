@@ -327,7 +327,7 @@ offered to the realm's collection or will be accessed by the parent using
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameworkIntermediary_Commit_Response.root_component_url">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameworkIntermediary_Commit_Response.root_component_url">
             <td><code>root_component_url</code></td>
             <td>
                 <code>string[4096]</code>
@@ -345,7 +345,7 @@ offered to the realm's collection or will be accessed by the parent using
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameworkIntermediary_GetComponentDecl_Response.component_decl">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameworkIntermediary_GetComponentDecl_Response.component_decl">
             <td><code>component_decl</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#ComponentDecl'>ComponentDecl</a></code>
@@ -395,7 +395,7 @@ offered to the realm's collection or will be accessed by the parent using
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameworkIntermediary_SetMockComponent_Response.mock_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameworkIntermediary_SetMockComponent_Response.mock_id">
             <td><code>mock_id</code></td>
             <td>
                 <code>string[1000]</code>
@@ -558,7 +558,7 @@ to.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityRoute.capability">
             <td>1</td>
             <td><code>capability</code></td>
@@ -609,7 +609,7 @@ will not be modified.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DirectoryCapability.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -647,7 +647,7 @@ capabilities to the framework.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MockComponentStartInfo.ns">
             <td>1</td>
             <td><code>ns</code></td>
@@ -676,7 +676,7 @@ capabilities to the framework.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProtocolCapability.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -697,7 +697,7 @@ capabilities to the framework.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StorageCapability.name">
             <td>1</td>
             <td><code>name</code></td>
@@ -727,7 +727,8 @@ capabilities to the framework.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Capability.protocol">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Capability.protocol">
+            <td>1</td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ProtocolCapability'>ProtocolCapability</a></code>
@@ -735,6 +736,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Capability.directory">
+            <td>2</td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#DirectoryCapability'>DirectoryCapability</a></code>
@@ -742,6 +744,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Capability.storage">
+            <td>3</td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#StorageCapability'>StorageCapability</a></code>
@@ -759,7 +762,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Component.decl">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Component.decl">
+            <td>1</td>
             <td><code>decl</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#ComponentDecl'>ComponentDecl</a></code>
@@ -767,6 +771,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Component.url">
+            <td>2</td>
             <td><code>url</code></td>
             <td>
                 <code>string[4096]</code>
@@ -774,6 +779,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Component.legacy_url">
+            <td>3</td>
             <td><code>legacy_url</code></td>
             <td>
                 <code>string[4096]</code>
@@ -788,7 +794,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_Commit_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_Commit_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FrameworkIntermediary_Commit_Response'>FrameworkIntermediary_Commit_Response</a></code>
@@ -796,6 +803,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="FrameworkIntermediary_Commit_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -810,7 +818,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_GetComponentDecl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_GetComponentDecl_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FrameworkIntermediary_GetComponentDecl_Response'>FrameworkIntermediary_GetComponentDecl_Response</a></code>
@@ -818,6 +827,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="FrameworkIntermediary_GetComponentDecl_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -832,7 +842,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_Init_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_Init_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FrameworkIntermediary_Init_Response'>FrameworkIntermediary_Init_Response</a></code>
@@ -840,6 +851,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="FrameworkIntermediary_Init_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -854,7 +866,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_MarkAsEager_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_MarkAsEager_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FrameworkIntermediary_MarkAsEager_Response'>FrameworkIntermediary_MarkAsEager_Response</a></code>
@@ -862,6 +875,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="FrameworkIntermediary_MarkAsEager_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -876,7 +890,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_RouteCapability_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_RouteCapability_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FrameworkIntermediary_RouteCapability_Response'>FrameworkIntermediary_RouteCapability_Response</a></code>
@@ -884,6 +899,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="FrameworkIntermediary_RouteCapability_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -898,7 +914,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_SetComponent_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_SetComponent_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FrameworkIntermediary_SetComponent_Response'>FrameworkIntermediary_SetComponent_Response</a></code>
@@ -906,6 +923,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="FrameworkIntermediary_SetComponent_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -920,7 +938,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_SetMockComponent_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_SetMockComponent_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FrameworkIntermediary_SetMockComponent_Response'>FrameworkIntermediary_SetMockComponent_Response</a></code>
@@ -928,6 +947,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="FrameworkIntermediary_SetMockComponent_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -944,7 +964,8 @@ consumer of a capability.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RouteEndpoint.component">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RouteEndpoint.component">
+            <td>1</td>
             <td><code>component</code></td>
             <td>
                 <code>string[1024]</code>
@@ -952,6 +973,7 @@ consumer of a capability.</p>
             <td>
 </td>
         </tr><tr id="RouteEndpoint.above_root">
+            <td>2</td>
             <td><code>above_root</code></td>
             <td>
                 <code><a class='link' href='#AboveRoot'>AboveRoot</a></code>
@@ -959,6 +981,7 @@ consumer of a capability.</p>
             <td>
 </td>
         </tr><tr id="RouteEndpoint.debug">
+            <td>3</td>
             <td><code>debug</code></td>
             <td>
                 <code><a class='link' href='#Debug'>Debug</a></code>

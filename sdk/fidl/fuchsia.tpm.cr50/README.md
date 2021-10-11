@@ -164,7 +164,7 @@ sent, then CLOSED indicates that the PP check timed out.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CcdCapabilitySetting.capability">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CcdCapabilitySetting.capability">
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#CcdCapability'>CcdCapability</a></code>
@@ -198,7 +198,7 @@ sent, then CLOSED indicates that the PP check timed out.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CcdInfo.capabilities">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CcdInfo.capabilities">
             <td><code>capabilities</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#CcdCapabilitySetting'>CcdCapabilitySetting</a>&gt;[32]</code>
@@ -253,7 +253,7 @@ sent, then CLOSED indicates that the PP check timed out.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_CcdGetInfo_Response.rc">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_CcdGetInfo_Response.rc">
             <td><code>rc</code></td>
             <td>
                 <code><a class='link' href='#Cr50Rc'>Cr50Rc</a></code>
@@ -279,7 +279,7 @@ sent, then CLOSED indicates that the PP check timed out.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_CcdLock_Response.rc">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_CcdLock_Response.rc">
             <td><code>rc</code></td>
             <td>
                 <code><a class='link' href='#Cr50Rc'>Cr50Rc</a></code>
@@ -297,7 +297,7 @@ sent, then CLOSED indicates that the PP check timed out.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_CcdOpen_Response.rc">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_CcdOpen_Response.rc">
             <td><code>rc</code></td>
             <td>
                 <code><a class='link' href='#Cr50Rc'>Cr50Rc</a></code>
@@ -323,7 +323,7 @@ sent, then CLOSED indicates that the PP check timed out.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_CcdUnlock_Response.rc">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_CcdUnlock_Response.rc">
             <td><code>rc</code></td>
             <td>
                 <code><a class='link' href='#Cr50Rc'>Cr50Rc</a></code>
@@ -349,7 +349,7 @@ sent, then CLOSED indicates that the PP check timed out.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_WpGetState_Response.rc">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cr50_WpGetState_Response.rc">
             <td><code>rc</code></td>
             <td>
                 <code><a class='link' href='#Cr50Rc'>Cr50Rc</a></code>
@@ -717,7 +717,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Cr50Rc.tpm">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Cr50Rc.tpm">
+            <td>1</td>
             <td><code>tpm</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.tpm/'>fuchsia.tpm</a>/<a class='link' href='../fuchsia.tpm/#TpmRc'>TpmRc</a></code>
@@ -726,6 +727,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Cr50Rc.cr50">
+            <td>2</td>
             <td><code>cr50</code></td>
             <td>
                 <code><a class='link' href='#Cr50Status'>Cr50Status</a></code>
@@ -741,7 +743,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Cr50_CcdGetInfo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Cr50_CcdGetInfo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Cr50_CcdGetInfo_Response'>Cr50_CcdGetInfo_Response</a></code>
@@ -749,6 +752,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Cr50_CcdGetInfo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -763,7 +767,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Cr50_CcdLock_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Cr50_CcdLock_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Cr50_CcdLock_Response'>Cr50_CcdLock_Response</a></code>
@@ -771,6 +776,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Cr50_CcdLock_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -785,7 +791,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Cr50_CcdOpen_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Cr50_CcdOpen_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Cr50_CcdOpen_Response'>Cr50_CcdOpen_Response</a></code>
@@ -793,6 +800,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Cr50_CcdOpen_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -807,7 +815,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Cr50_CcdUnlock_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Cr50_CcdUnlock_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Cr50_CcdUnlock_Response'>Cr50_CcdUnlock_Response</a></code>
@@ -815,6 +824,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Cr50_CcdUnlock_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -829,7 +839,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Cr50_WpGetState_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Cr50_WpGetState_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Cr50_WpGetState_Response'>Cr50_WpGetState_Response</a></code>
@@ -837,6 +848,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Cr50_WpGetState_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -852,7 +864,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PhysicalPresenceEvent.err">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PhysicalPresenceEvent.err">
+            <td>1</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -861,6 +874,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="PhysicalPresenceEvent.state">
+            <td>2</td>
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#PhysicalPresenceState'>PhysicalPresenceState</a></code>

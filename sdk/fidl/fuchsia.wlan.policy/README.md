@@ -553,7 +553,7 @@ to distinguish between different network protection (or lack thereof) types.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetworkIdentifier.ssid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetworkIdentifier.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#Ssid'>Ssid</a></code>
@@ -581,7 +581,7 @@ to distinguish between different network protection (or lack thereof) types.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResultIterator_GetNext_Response.scan_results">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResultIterator_GetNext_Response.scan_results">
             <td><code>scan_results</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ScanResult'>ScanResult</a>&gt;</code>
@@ -945,7 +945,7 @@ information about any connected clients.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AccessPointState.state">
             <td>1</td>
             <td><code>state</code></td>
@@ -1012,7 +1012,7 @@ information about any connected clients.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Bss.bssid">
             <td>1</td>
             <td><code>bssid</code></td>
@@ -1064,7 +1064,7 @@ connections and active connection attempts and their outcomes.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ClientStateSummary.state">
             <td>1</td>
             <td><code>state</code></td>
@@ -1096,7 +1096,7 @@ connected clients.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectedClientInformation.count">
             <td>1</td>
             <td><code>count</code></td>
@@ -1118,7 +1118,7 @@ connected clients.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NetworkConfig.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -1149,7 +1149,7 @@ connected clients.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NetworkState.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -1191,7 +1191,7 @@ compatibility information.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ScanResult.id">
             <td>1</td>
             <td><code>id</code></td>
@@ -1232,7 +1232,8 @@ individual APs.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ClientController_RemoveNetwork_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ClientController_RemoveNetwork_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ClientController_RemoveNetwork_Response'>ClientController_RemoveNetwork_Response</a></code>
@@ -1240,6 +1241,7 @@ individual APs.</p>
             <td>
 </td>
         </tr><tr id="ClientController_RemoveNetwork_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NetworkConfigChangeError'>NetworkConfigChangeError</a></code>
@@ -1254,7 +1256,8 @@ individual APs.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ClientController_SaveNetwork_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ClientController_SaveNetwork_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ClientController_SaveNetwork_Response'>ClientController_SaveNetwork_Response</a></code>
@@ -1262,6 +1265,7 @@ individual APs.</p>
             <td>
 </td>
         </tr><tr id="ClientController_SaveNetwork_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NetworkConfigChangeError'>NetworkConfigChangeError</a></code>
@@ -1277,7 +1281,8 @@ individual APs.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Credential.none">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Credential.none">
+            <td>1</td>
             <td><code>none</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1286,6 +1291,7 @@ individual APs.</p>
 
 </td>
         </tr><tr id="Credential.password">
+            <td>2</td>
             <td><code>password</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1294,6 +1300,7 @@ individual APs.</p>
 
 </td>
         </tr><tr id="Credential.psk">
+            <td>3</td>
             <td><code>psk</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1309,7 +1316,8 @@ individual APs.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ScanResultIterator_GetNext_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ScanResultIterator_GetNext_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ScanResultIterator_GetNext_Response'>ScanResultIterator_GetNext_Response</a></code>
@@ -1317,6 +1325,7 @@ individual APs.</p>
             <td>
 </td>
         </tr><tr id="ScanResultIterator_GetNext_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ScanErrorCode'>ScanErrorCode</a></code>

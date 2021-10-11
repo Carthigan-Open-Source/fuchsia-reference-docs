@@ -349,7 +349,7 @@ protocol or to write to registers that don't really belong in the DSI IP block.<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DesignwareConfig.lp_escape_time">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DesignwareConfig.lp_escape_time">
             <td><code>lp_escape_time</code></td>
             <td>
                 <code>uint32</code>
@@ -417,7 +417,7 @@ This table is the top level structure used to populated all DSI configuration re
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplaySetting.lane_num">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplaySetting.lane_num">
             <td><code>lane_num</code></td>
             <td>
                 <code>uint32</code>
@@ -540,7 +540,7 @@ This table is the top level structure used to populated all DSI configuration re
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DsiConfig.display_setting">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DsiConfig.display_setting">
             <td><code>display_setting</code></td>
             <td>
                 <code><a class='link' href='#DisplaySetting'>DisplaySetting</a></code>
@@ -583,7 +583,7 @@ This table is the top level structure used to populated all DSI configuration re
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MipiDsiCmd.virt_chn_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MipiDsiCmd.virt_chn_id">
             <td><code>virt_chn_id</code></td>
             <td>
                 <code>uint8</code>

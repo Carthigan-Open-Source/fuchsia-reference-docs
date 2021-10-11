@@ -1097,7 +1097,7 @@ implementation.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseInitData.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseInitData.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#LicenseInitDataType'>LicenseInitDataType</a></code>
@@ -1128,7 +1128,7 @@ to the license server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseMessage.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseMessage.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#LicenseMessageType'>LicenseMessageType</a></code>
@@ -1156,7 +1156,7 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseServerMessage.message">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseServerMessage.message">
             <td><code>message</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -1200,7 +1200,7 @@ the provisioning server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningRequest.default_provisioning_server_url">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningRequest.default_provisioning_server_url">
             <td><code>default_provisioning_server_url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -1234,7 +1234,7 @@ ZX_RIGHT_TRANSFER</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningResponse.message">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningResponse.message">
             <td><code>message</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -1461,7 +1461,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DataStoreParams.data_directory">
             <td>1</td>
             <td><code>data_directory</code></td>
@@ -1505,7 +1505,7 @@ optional.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DecryptorParams.require_secure_mode">
             <td>1</td>
             <td><code>require_secure_mode</code></td>
@@ -1536,7 +1536,7 @@ to secure buffers.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyState.key_id">
             <td>1</td>
             <td><code>key_id</code></td>
@@ -1564,7 +1564,7 @@ to secure buffers.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeySystemProperties.features">
             <td>1</td>
             <td><code>features</code></td>
@@ -1628,7 +1628,8 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ContentDecryptionModule_SetServerCertificate_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ContentDecryptionModule_SetServerCertificate_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ContentDecryptionModule_SetServerCertificate_Response'>ContentDecryptionModule_SetServerCertificate_Response</a></code>
@@ -1636,6 +1637,7 @@ the list must not be empty.</p>
             <td>
 </td>
         </tr><tr id="ContentDecryptionModule_SetServerCertificate_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1650,7 +1652,8 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeySystem_AddDataStore_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="KeySystem_AddDataStore_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeySystem_AddDataStore_Response'>KeySystem_AddDataStore_Response</a></code>
@@ -1658,6 +1661,7 @@ the list must not be empty.</p>
             <td>
 </td>
         </tr><tr id="KeySystem_AddDataStore_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1672,7 +1676,8 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_GenerateLicenseRelease_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_GenerateLicenseRelease_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LicenseSession_GenerateLicenseRelease_Response'>LicenseSession_GenerateLicenseRelease_Response</a></code>
@@ -1680,6 +1685,7 @@ the list must not be empty.</p>
             <td>
 </td>
         </tr><tr id="LicenseSession_GenerateLicenseRelease_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1694,7 +1700,8 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_GenerateLicenseRequest_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_GenerateLicenseRequest_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LicenseSession_GenerateLicenseRequest_Response'>LicenseSession_GenerateLicenseRequest_Response</a></code>
@@ -1702,6 +1709,7 @@ the list must not be empty.</p>
             <td>
 </td>
         </tr><tr id="LicenseSession_GenerateLicenseRequest_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1716,7 +1724,8 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_ProcessLicenseResponse_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_ProcessLicenseResponse_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LicenseSession_ProcessLicenseResponse_Response'>LicenseSession_ProcessLicenseResponse_Response</a></code>
@@ -1724,6 +1733,7 @@ the list must not be empty.</p>
             <td>
 </td>
         </tr><tr id="LicenseSession_ProcessLicenseResponse_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

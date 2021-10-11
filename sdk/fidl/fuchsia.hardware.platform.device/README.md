@@ -195,7 +195,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PdevBoardInfo.vid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PdevBoardInfo.vid">
             <td><code>vid</code></td>
             <td>
                 <code>uint32</code>
@@ -242,7 +242,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PdevDeviceInfo.vid">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PdevDeviceInfo.vid">
             <td><code>vid</code></td>
             <td>
                 <code>uint32</code>
@@ -332,7 +332,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PdevMmio.offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PdevMmio.offset">
             <td><code>offset</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#off'>off</a></code>

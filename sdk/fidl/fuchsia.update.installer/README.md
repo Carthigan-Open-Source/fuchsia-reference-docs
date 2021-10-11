@@ -270,7 +270,7 @@ timing of the reboot, behaving as if the update attempt was not given a
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Installer_StartUpdate_Response.attempt_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Installer_StartUpdate_Response.attempt_id">
             <td><code>attempt_id</code></td>
             <td>
                 <code><a class='link' href='#AttemptId'>AttemptId</a></code>
@@ -400,7 +400,7 @@ made.  A new update attempt will not be started.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CompleteData.info">
             <td>1</td>
             <td><code>info</code></td>
@@ -429,7 +429,7 @@ made.  A new update attempt will not be started.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeferRebootData.info">
             <td>1</td>
             <td><code>info</code></td>
@@ -458,7 +458,7 @@ made.  A new update attempt will not be started.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FailFetchData.info">
             <td>1</td>
             <td><code>info</code></td>
@@ -495,7 +495,7 @@ made.  A new update attempt will not be started.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FailPrepareData.reason">
             <td>1</td>
             <td><code>reason</code></td>
@@ -516,7 +516,7 @@ made.  A new update attempt will not be started.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FailStageData.info">
             <td>1</td>
             <td><code>info</code></td>
@@ -545,7 +545,7 @@ made.  A new update attempt will not be started.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FetchData.info">
             <td>1</td>
             <td><code>info</code></td>
@@ -574,7 +574,7 @@ made.  A new update attempt will not be started.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallationProgress.fraction_completed">
             <td>1</td>
             <td><code>fraction_completed</code></td>
@@ -607,7 +607,7 @@ field is also present.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Options.initiator">
             <td>1</td>
             <td><code>initiator</code></td>
@@ -653,7 +653,7 @@ update is available.  Defaults to true.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
 ### RebootData  {#RebootData data-text="RebootData"}
@@ -666,7 +666,7 @@ update is available.  Defaults to true.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RebootData.info">
             <td>1</td>
             <td><code>info</code></td>
@@ -695,7 +695,7 @@ update is available.  Defaults to true.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StageData.info">
             <td>1</td>
             <td><code>info</code></td>
@@ -725,7 +725,7 @@ attempt, the value will not change.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UpdateInfo.download_size">
             <td>1</td>
             <td><code>download_size</code></td>
@@ -748,7 +748,7 @@ Optional, the installer may not be able to provide this value.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UpdateResult.attempt_id">
             <td>1</td>
             <td><code>attempt_id</code></td>
@@ -799,7 +799,7 @@ failed. None if the update succeeded.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="WaitToRebootData.info">
             <td>1</td>
             <td><code>info</code></td>
@@ -828,7 +828,8 @@ failed. None if the update succeeded.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Installer_StartUpdate_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Installer_StartUpdate_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Installer_StartUpdate_Response'>Installer_StartUpdate_Response</a></code>
@@ -836,6 +837,7 @@ failed. None if the update succeeded.</p>
             <td>
 </td>
         </tr><tr id="Installer_StartUpdate_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateNotStartedReason'>UpdateNotStartedReason</a></code>
@@ -882,7 +884,8 @@ out of them.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="State.prepare">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="State.prepare">
+            <td>1</td>
             <td><code>prepare</code></td>
             <td>
                 <code><a class='link' href='#PrepareData'>PrepareData</a></code>
@@ -897,6 +900,7 @@ state.</p>
 
 </td>
         </tr><tr id="State.fetch">
+            <td>2</td>
             <td><code>fetch</code></td>
             <td>
                 <code><a class='link' href='#FetchData'>FetchData</a></code>
@@ -910,6 +914,7 @@ state.</p>
 
 </td>
         </tr><tr id="State.stage">
+            <td>3</td>
             <td><code>stage</code></td>
             <td>
                 <code><a class='link' href='#StageData'>StageData</a></code>
@@ -924,6 +929,7 @@ state.</p>
 
 </td>
         </tr><tr id="State.wait_to_reboot">
+            <td>4</td>
             <td><code>wait_to_reboot</code></td>
             <td>
                 <code><a class='link' href='#WaitToRebootData'>WaitToRebootData</a></code>
@@ -938,6 +944,7 @@ installer is waiting for the trigger to reboot the system.</p>
 
 </td>
         </tr><tr id="State.reboot">
+            <td>5</td>
             <td><code>reboot</code></td>
             <td>
                 <code><a class='link' href='#RebootData'>RebootData</a></code>
@@ -947,6 +954,7 @@ installer is waiting for the trigger to reboot the system.</p>
 
 </td>
         </tr><tr id="State.defer_reboot">
+            <td>6</td>
             <td><code>defer_reboot</code></td>
             <td>
                 <code><a class='link' href='#DeferRebootData'>DeferRebootData</a></code>
@@ -957,6 +965,7 @@ still required to complete the update.</p>
 
 </td>
         </tr><tr id="State.complete">
+            <td>7</td>
             <td><code>complete</code></td>
             <td>
                 <code><a class='link' href='#CompleteData'>CompleteData</a></code>
@@ -966,6 +975,7 @@ still required to complete the update.</p>
 
 </td>
         </tr><tr id="State.fail_prepare">
+            <td>8</td>
             <td><code>fail_prepare</code></td>
             <td>
                 <code><a class='link' href='#FailPrepareData'>FailPrepareData</a></code>
@@ -975,6 +985,7 @@ still required to complete the update.</p>
 
 </td>
         </tr><tr id="State.fail_fetch">
+            <td>9</td>
             <td><code>fail_fetch</code></td>
             <td>
                 <code><a class='link' href='#FailFetchData'>FailFetchData</a></code>
@@ -984,6 +995,7 @@ still required to complete the update.</p>
 
 </td>
         </tr><tr id="State.fail_stage">
+            <td>10</td>
             <td><code>fail_stage</code></td>
             <td>
                 <code><a class='link' href='#FailStageData'>FailStageData</a></code>

@@ -278,7 +278,7 @@ from the given serial port.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.character_width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.character_width">
             <td><code>character_width</code></td>
             <td>
                 <code><a class='link' href='#CharacterWidth'>CharacterWidth</a></code>
@@ -328,7 +328,7 @@ from the given serial port.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NewDevice_Read_Response.data">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NewDevice_Read_Response.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -354,7 +354,7 @@ from the given serial port.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SerialPortInfo.serial_class">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SerialPortInfo.serial_class">
             <td><code>serial_class</code></td>
             <td>
                 <code>uint32</code>
@@ -539,7 +539,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NewDevice_Read_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NewDevice_Read_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NewDevice_Read_Response'>NewDevice_Read_Response</a></code>
@@ -547,6 +548,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="NewDevice_Read_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -561,7 +563,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NewDevice_Write_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NewDevice_Write_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NewDevice_Write_Response'>NewDevice_Write_Response</a></code>
@@ -569,6 +572,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="NewDevice_Write_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

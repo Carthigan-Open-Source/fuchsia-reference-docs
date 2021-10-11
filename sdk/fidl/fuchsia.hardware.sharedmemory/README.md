@@ -184,7 +184,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SharedVmoBuffer.vmo_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SharedVmoBuffer.vmo_id">
             <td><code>vmo_id</code></td>
             <td>
                 <code>uint32</code>
@@ -250,7 +250,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SharedVmoRegister_UnregisterVmo_Response.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SharedVmoRegister_UnregisterVmo_Response.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -275,7 +275,8 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SharedVmoIo_Exchange_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SharedVmoIo_Exchange_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SharedVmoIo_Exchange_Response'>SharedVmoIo_Exchange_Response</a></code>
@@ -283,6 +284,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
             <td>
 </td>
         </tr><tr id="SharedVmoIo_Exchange_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -297,7 +299,8 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SharedVmoIo_Receive_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SharedVmoIo_Receive_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SharedVmoIo_Receive_Response'>SharedVmoIo_Receive_Response</a></code>
@@ -305,6 +308,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
             <td>
 </td>
         </tr><tr id="SharedVmoIo_Receive_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -319,7 +323,8 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SharedVmoIo_Transmit_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SharedVmoIo_Transmit_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SharedVmoIo_Transmit_Response'>SharedVmoIo_Transmit_Response</a></code>
@@ -327,6 +332,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
             <td>
 </td>
         </tr><tr id="SharedVmoIo_Transmit_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -341,7 +347,8 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SharedVmoRegister_RegisterVmo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SharedVmoRegister_RegisterVmo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SharedVmoRegister_RegisterVmo_Response'>SharedVmoRegister_RegisterVmo_Response</a></code>
@@ -349,6 +356,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
             <td>
 </td>
         </tr><tr id="SharedVmoRegister_RegisterVmo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -363,7 +371,8 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SharedVmoRegister_UnregisterVmo_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SharedVmoRegister_UnregisterVmo_Result.response">
+            <td>1</td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SharedVmoRegister_UnregisterVmo_Response'>SharedVmoRegister_UnregisterVmo_Response</a></code>
@@ -371,6 +380,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
             <td>
 </td>
         </tr><tr id="SharedVmoRegister_UnregisterVmo_Result.err">
+            <td>2</td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
