@@ -9,9 +9,13 @@
 ## **PROTOCOLS**
 
 ## InputDeviceRegistry {#InputDeviceRegistry}
-*Defined in [fuchsia.input.injection/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.injection/input_device_registry.fidl;l=10)*
+*Defined in [fuchsia.input.injection/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.injection/input_device_registry.fidl;l=15)*
 
-<p>A protocol used to to inject input devices for testing.</p>
+<p>A TEST-ONLY protocol which injects <code>InputDevice</code>s into the
+input system.</p>
+<p>This protocol is not intended for production use; products
+<em>should</em> take measures to ensure this protocol is not
+routed to production components.</p>
 
 
 ### Register {#InputDeviceRegistry.Register}
