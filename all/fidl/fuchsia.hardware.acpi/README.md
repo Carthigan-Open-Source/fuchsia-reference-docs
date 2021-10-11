@@ -333,6 +333,41 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
             </td>
         </tr></table>
 
+### InstallNotifyHandler {#Device.InstallNotifyHandler}
+
+<p>Install a Device Object Notification handler for the given notification
+type. A device can only have a single notification handler at a time.
+Returns:
+BAD_PARAMETER - if &quot;mode&quot; is invalid.
+ALREADY_EXISTS - if a handler is already installed.</p>
+
+
+#### Request {#Device.InstallNotifyHandler_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#NotificationMode'>NotificationMode</a></code>
+            </td>
+        </tr><tr>
+            <td><code>handler</code></td>
+            <td>
+                <code><a class='link' href='#NotifyHandler'>NotifyHandler</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Device.InstallNotifyHandler_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_InstallNotifyHandler_Result'>Device_InstallNotifyHandler_Result</a></code>
+            </td>
+        </tr></table>
+
 ### MapInterrupt {#Device.MapInterrupt}
 
 <p>Get the &quot;index&quot;th interrupt for this device.</p>
@@ -358,6 +393,29 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
                 <code><a class='link' href='#Device_MapInterrupt_Result'>Device_MapInterrupt_Result</a></code>
             </td>
         </tr></table>
+
+## NotifyHandler {#NotifyHandler}
+*Defined in [fuchsia.hardware.acpi/notification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/notification.fidl;l=14)*
+
+
+
+### Handle {#NotifyHandler.Handle}
+
+
+
+#### Request {#NotifyHandler.Handle_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#NotifyHandler.Handle_Response}
+&lt;EMPTY&gt;
 
 
 
@@ -506,6 +564,14 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
             <td>No default</td>
         </tr>
 </table>
+
+### Device_InstallNotifyHandler_Response  {#Device_InstallNotifyHandler_Response data-text="Device_InstallNotifyHandler_Response"}
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=336)*
+
+
+
+
+&lt;EMPTY&gt;
 
 ### Device_MapInterrupt_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_MapInterrupt_Response data-text="Device_MapInterrupt_Response"}
 *Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=296)*
@@ -1455,6 +1521,28 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### Device_InstallNotifyHandler_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_InstallNotifyHandler_Result data-text="Device_InstallNotifyHandler_Result"}
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=336)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_InstallNotifyHandler_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_InstallNotifyHandler_Response'>Device_InstallNotifyHandler_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Device_InstallNotifyHandler_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Status'>Status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### Device_MapInterrupt_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_MapInterrupt_Result data-text="Device_MapInterrupt_Result"}
 *Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=296)*
 
@@ -1595,6 +1683,31 @@ fuchsia.hardware.acpi/Device.EvaluateMethod().</p>
         </tr></table>
 
 
+
+## **BITS**
+
+### NotificationMode [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NotificationMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.acpi/notification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/notification.fidl;l=7)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NotificationMode.SYSTEM">
+            <td>SYSTEM</td>
+            <td>1</td>
+            <td><p>Receive notifications with values 0x00-0x7f.</p>
+
+</td>
+        </tr><tr id="NotificationMode.DEVICE">
+            <td>DEVICE</td>
+            <td>2</td>
+            <td><p>Receive notifications with values 0x80-0xff.</p>
+
+</td>
+        </tr></table>
 
 
 
