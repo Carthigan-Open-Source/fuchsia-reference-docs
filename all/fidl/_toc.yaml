@@ -939,6 +939,8 @@ toc:
     path: /reference/fidl/fuchsia.driver.registrar
   - title: fuchsia.driver.test
     path: /reference/fidl/fuchsia.driver.test
+  - title: fuchsia.driver.test.logger
+    path: /reference/fidl/fuchsia.driver.test.logger
   - title: fuchsia.driverhost.test
     path: /reference/fidl/fuchsia.driverhost.test
   - title: fuchsia.element

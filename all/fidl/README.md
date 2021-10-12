@@ -1892,6 +1892,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.driver.test.logger/index">fuchsia.driver.test.logger</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.driverhost.test/index">fuchsia.driverhost.test</a></td>
     <td></td>
 </tr>
