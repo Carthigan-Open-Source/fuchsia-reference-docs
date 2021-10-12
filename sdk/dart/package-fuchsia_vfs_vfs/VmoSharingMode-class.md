@@ -16,7 +16,7 @@
 
 ## Constants
 
-##### noSharing const [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md)
+##### noSharing const [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode-class.md)
 
 
 
@@ -25,7 +25,7 @@
 
 
 
-##### shareDuplicate const [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md)
+##### shareDuplicate const [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode-class.md)
 
 
 
@@ -34,11 +34,12 @@
 
 
 
-##### values const List&lt;[VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md)>
+##### values const List&lt;[VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode-class.md)>
 
 
 
 <p>A constant List of the values in this enum, in order of their declaration.</p>   
+
 
 
 
