@@ -313,6 +313,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.driver.test.logger/index">fuchsia.driver.test.logger</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.element/index">fuchsia.element</a></td>
     <td></td>
 </tr>
