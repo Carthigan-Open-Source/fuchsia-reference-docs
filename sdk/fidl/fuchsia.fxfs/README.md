@@ -16,7 +16,7 @@
 ### CreateKey {#Crypt.CreateKey}
 
 <p>Creates a new key wrapped with the key identified by <code>wrapping_key_id</code>.  <code>owner</code> identifies
-the owner of the key and must be suppled to UnwrapKeys.</p>
+the owner of the key and must be supplied to <code>UnwrapKeys</code>.</p>
 
 
 #### Request {#Crypt.CreateKey_Request}
@@ -48,7 +48,7 @@ the owner of the key and must be suppled to UnwrapKeys.</p>
 ### UnwrapKeys {#Crypt.UnwrapKeys}
 
 <p>Unwraps keys that are wrapped by the key identified by <code>wrapping_key_id</code>.  <code>owner</code> must be
-the same as that passed to CreateKey.  This can fail due to permission reasons, but an
+the same as that passed to <code>CreateKey</code>.  This can fail due to permission reasons, but an
 incorrect key or owner will not fail; it will just return an unwrapped key that won't
 actually decrpyt the data.</p>
 
