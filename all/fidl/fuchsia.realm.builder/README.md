@@ -268,7 +268,7 @@ then it is replaced.</p>
 
 ### SetMockComponent {#FrameworkIntermediary.SetMockComponent}
 
-<p>Sets the component to be a mock component. A new ComponentDecl is
+<p>Sets the component to be a mock component. A new Component decl is
 generated for the component, and assigned a new mock id. This id is
 returned by this function, and when the mock component should start
 running a new OnMockRunRequest is issued with this same id.</p>
@@ -304,7 +304,7 @@ running a new OnMockRunRequest is issued with this same id.</p>
 
 <p>The capability route's endpoint exists above the constructed realm, and is
 offered to the realm's collection or will be accessed by the parent using
-<code>fuchsia.sys2#Realm</code>.</p>
+<code>fuchsia.component#Realm</code>.</p>
 
 
 
@@ -348,7 +348,7 @@ offered to the realm's collection or will be accessed by the parent using
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameworkIntermediary_GetComponentDecl_Response.component_decl">
             <td><code>component_decl</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#ComponentDecl'>ComponentDecl</a></code>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Component'>Component</a></code>
             </td>
             <td>
 </td>
@@ -766,7 +766,7 @@ be referenced in a child decl.</p>
             <td>1</td>
             <td><code>decl</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#ComponentDecl'>ComponentDecl</a></code>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Component'>Component</a></code>
             </td>
             <td>
 </td>
