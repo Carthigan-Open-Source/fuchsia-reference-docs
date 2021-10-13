@@ -19,7 +19,7 @@
 
 [AsyncProxy](../package-fidl_fidl/AsyncProxy/AsyncProxy.md) ([AsyncProxyController](../package-fidl_fidl/AsyncProxyController-class.md)&lt;T> ctrl)
 
-Creates a proxy object with the given <a href="../package-fidl_fidl/AsyncProxy/ctrl.md">ctrl</a>. [...](../package-fidl_fidl/AsyncProxy/AsyncProxy.md)   
+Creates a proxy object with the given <code>ctrl</code>. [...](../package-fidl_fidl/AsyncProxy/AsyncProxy.md)   
 
 
 ## Properties
