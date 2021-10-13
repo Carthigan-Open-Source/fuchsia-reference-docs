@@ -35,7 +35,7 @@ Create a new <a href="../package-fidl_fidl/FidlStateException-class.md">FidlStat
 
 ## Properties
 
-##### [code](../package-fidl_fidl/FidlError/code.md) &#8594; [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+##### [code](../package-fidl_fidl/FidlError/code.md) &#8594; [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
 
 

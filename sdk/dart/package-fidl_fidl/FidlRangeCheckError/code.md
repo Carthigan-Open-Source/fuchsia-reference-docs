@@ -10,7 +10,7 @@
 
 
 
-[FidlErrorCode](../../package-fidl_fidl/FidlErrorCode.md) code
+[FidlErrorCode](../../package-fidl_fidl/FidlErrorCode-class.md) code
   
 _override_
 
