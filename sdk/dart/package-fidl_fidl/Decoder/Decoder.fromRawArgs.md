@@ -9,7 +9,7 @@
 
 
 
-Decoder.fromRawArgs(ByteData data, List&lt;[HandleInfo](../../zircon/HandleInfo-class.md)> handleInfos, [WireFormat](../../package-fidl_fidl/WireFormat.md) wireFormat)
+Decoder.fromRawArgs(ByteData data, List&lt;[HandleInfo](../../zircon/HandleInfo-class.md)> handleInfos, [WireFormat](../../package-fidl_fidl/WireFormat-class.md) wireFormat)
 
 
 
