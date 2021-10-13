@@ -10,7 +10,7 @@
 
 
 
-[InterfaceState](../../package-fidl_fidl/InterfaceState.md) state
+[InterfaceState](../../package-fidl_fidl/InterfaceState-class.md) state
   
 _inherited_
 
@@ -30,7 +30,7 @@ InterfaceState get state => _currentState;
 
 
 state=
-([InterfaceState](../../package-fidl_fidl/InterfaceState.md) newState)  
+([InterfaceState](../../package-fidl_fidl/InterfaceState-class.md) newState)  
 _inherited_
 
 
