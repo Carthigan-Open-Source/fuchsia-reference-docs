@@ -20,7 +20,7 @@
 
     
 
-[Decoder.fromRawArgs](../package-fidl_fidl/Decoder/Decoder.fromRawArgs.md) (ByteData data, List&lt;[HandleInfo](../zircon/HandleInfo-class.md)> handleInfos, [WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat)
+[Decoder.fromRawArgs](../package-fidl_fidl/Decoder/Decoder.fromRawArgs.md) (ByteData data, List&lt;[HandleInfo](../zircon/HandleInfo-class.md)> handleInfos, [WireFormat](../package-fidl_fidl/WireFormat-class.md) wireFormat)
 
     
 
@@ -63,7 +63,7 @@ _read-only, inherited_
 
 
 
-##### [wireFormat](../package-fidl_fidl/Decoder/wireFormat.md) &#8596; [WireFormat](../package-fidl_fidl/WireFormat.md)
+##### [wireFormat](../package-fidl_fidl/Decoder/wireFormat.md) &#8596; [WireFormat](../package-fidl_fidl/WireFormat-class.md)
 
 
 
