@@ -1462,7 +1462,7 @@ toc:
       path: /reference/dart/package-fidl_fidl/XUnion/runtimeType.md
   - heading: Enums
   - title: EnvelopeContentLocation
-    path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation-class.md
+    path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation.md
     section:
     - heading: Methods
     - title: noSuchMethod
@@ -1477,7 +1477,7 @@ toc:
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/runtimeType.md
   - title: EnvelopePresence
-    path: /reference/dart/package-fidl_fidl/EnvelopePresence-class.md
+    path: /reference/dart/package-fidl_fidl/EnvelopePresence.md
     section:
     - heading: Methods
     - title: noSuchMethod
@@ -1492,7 +1492,7 @@ toc:
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/EnvelopePresence/runtimeType.md
   - title: FidlErrorCode
-    path: /reference/dart/package-fidl_fidl/FidlErrorCode-class.md
+    path: /reference/dart/package-fidl_fidl/FidlErrorCode.md
     section:
     - heading: Methods
     - title: noSuchMethod
@@ -1507,7 +1507,7 @@ toc:
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/FidlErrorCode/runtimeType.md
   - title: InterfaceState
-    path: /reference/dart/package-fidl_fidl/InterfaceState-class.md
+    path: /reference/dart/package-fidl_fidl/InterfaceState.md
     section:
     - heading: Methods
     - title: noSuchMethod
@@ -1522,7 +1522,7 @@ toc:
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/InterfaceState/runtimeType.md
   - title: WireFormat
-    path: /reference/dart/package-fidl_fidl/WireFormat-class.md
+    path: /reference/dart/package-fidl_fidl/WireFormat.md
     section:
     - heading: Methods
     - title: noSuchMethod
@@ -2146,6 +2146,13 @@ toc:
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - heading: fuchsia_modular
 - title: agent
   path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
@@ -2208,13 +2215,6 @@ toc:
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/runtimeType.md
 - title: logger
   path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
-  section:
-  - heading: Functions
-  - title: setupLogger
-    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
-  - heading: Top-level Properties
-  - title: log
-    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - title: module
   path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
   section:
@@ -2784,7 +2784,7 @@ toc:
       path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/runtimeType.md
   - heading: Enums
   - title: VmoSharingMode
-    path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode-class.md
+    path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode.md
     section:
     - heading: Methods
     - title: noSuchMethod
