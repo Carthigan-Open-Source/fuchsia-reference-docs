@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## DependencyInjection {#DependencyInjection}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=351)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=345)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_DEPENDENCY_INJECTION devices. It's used
 to inject dependencies on other services into the MSD. It can be used
@@ -188,7 +188,7 @@ order of preference.</p>
 
 
 ## PerformanceCounterAccess {#PerformanceCounterAccess}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=328)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=322)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
 
@@ -214,7 +214,7 @@ Primary.EnablePerformanceCounterAccess.</p>
         </tr></table>
 
 ## PerformanceCounterEvents {#PerformanceCounterEvents}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=336)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=330)*
 
 
 
@@ -257,7 +257,7 @@ when the reads are completed.</p>
         </tr></table>
 
 ## Primary {#Primary}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=160)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=154)*
 
 <p>If a system driver error occurs, the connection will be closed and a Status sent via epitaph.
 If negative, the Epitaph represents a Zircon error.</p>
@@ -305,7 +305,7 @@ before calling this method.</p>
         </tr><tr>
             <td><code>offsets</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BufferOffset'>BufferOffset</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#BufferRange'>BufferRange</a>&gt;[64]</code>
             </td>
         </tr></table>
 
@@ -497,7 +497,7 @@ been enabled using AccessPerformanceCounters before calling this method.</p>
         </tr><tr>
             <td><code>resources</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Resource'>Resource</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#BufferRange'>BufferRange</a>&gt;</code>
             </td>
         </tr><tr>
             <td><code>wait_semaphores</code></td>
@@ -770,14 +770,14 @@ Buffers will also be implicitly unmapped when released.</p>
 
 ## **STRUCTS**
 
-### BufferOffset  {#BufferOffset data-text="BufferOffset"}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=152)*
+### BufferRange  {#BufferRange data-text="BufferRange"}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=146)*
 
 
 
 
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferOffset.buffer_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferRange.buffer_id">
             <td><code>buffer_id</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -785,7 +785,7 @@ Buffers will also be implicitly unmapped when released.</p>
             <td>
 </td>
             <td>No default</td>
-        </tr><tr id="BufferOffset.offset">
+        </tr><tr id="BufferRange.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
@@ -793,7 +793,7 @@ Buffers will also be implicitly unmapped when released.</p>
             <td>
 </td>
             <td>No default</td>
-        </tr><tr id="BufferOffset.size">
+        </tr><tr id="BufferRange.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -805,7 +805,7 @@ Buffers will also be implicitly unmapped when released.</p>
 </table>
 
 ### CommandBuffer2  {#CommandBuffer2 data-text="CommandBuffer2"}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=131)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=125)*
 
 
 
@@ -870,40 +870,6 @@ Buffers will also be implicitly unmapped when released.</p>
             <td><code>buffer</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Resource  {#Resource data-text="Resource"}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=120)*
-
-
-
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Resource.buffer">
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="Resource.offset">
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr><tr id="Resource.length">
-            <td><code>length</code></td>
-            <td>
-                <code>uint64</code>
             </td>
             <td>
 </td>
@@ -1156,7 +1122,7 @@ Type: <code>uint32</code>
 ### CommandBufferFlags [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CommandBufferFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=126)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=120)*
 
 
 
@@ -1226,7 +1192,7 @@ Type: <code>uint64</code>
 ### ResultFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ResultFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=146)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=140)*
 
 
 
@@ -1274,7 +1240,7 @@ the GPU being in protected mode for part of the time.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PerfCountPoolId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=144">PerfCountPoolId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=138">PerfCountPoolId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>Performance counter pools contain byte ranges of buffers. Whenever a performance counter dump is

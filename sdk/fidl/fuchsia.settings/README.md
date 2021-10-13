@@ -542,6 +542,106 @@ will be closed.</p>
             </td>
         </tr></table>
 
+## Keyboard {#Keyboard}
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=35)*
+
+<p>The SetUI protocol for reading and modifying the keyboard settings.</p>
+
+
+### Set {#Keyboard.Set}
+
+<p>Setting protocol: if a field is left unset, it is not modified.
+To clear a field, set it to its type's &quot;zero&quot; value.</p>
+
+
+#### Request {#Keyboard.Set_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardSettings'>KeyboardSettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Keyboard.Set_Response}
+&lt;EMPTY&gt;
+
+### Watch {#Keyboard.Watch}
+
+<p>The Watch protocol is the same as in the other <code>fuchsia.settings.*</code> protocols.</p>
+<p>Returns immediately on first call; on subsequent calls it blocks until the settings
+change, and then returns following the &quot;hanging get&quot; pattern.</p>
+
+
+#### Request {#Keyboard.Watch_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Keyboard.Watch_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardSettings'>KeyboardSettings</a></code>
+            </td>
+        </tr></table>
+
+## KeyboardSet {#KeyboardSet}
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=14)*
+
+<p>The mutable API for modifying the keyboard settings.</p>
+
+
+### Set {#KeyboardSet.Set}
+
+<p>Setting protocol: if a field is left unset, it is not modified.
+To clear a field, set it to its type's &quot;zero&quot; value.</p>
+
+
+#### Request {#KeyboardSet.Set_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardSettings'>KeyboardSettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#KeyboardSet.Set_Response}
+&lt;EMPTY&gt;
+
+## KeyboardWatch {#KeyboardWatch}
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=23)*
+
+<p>The read-only API for monitoring the changes to the keyboard settings.</p>
+
+
+### Watch {#KeyboardWatch.Watch}
+
+<p>The Watch protocol is the same as in the other <code>fuchsia.settings.*</code> protocols.</p>
+<p>Returns immediately on first call; on subsequent calls it blocks until the settings
+change, and then returns following the &quot;hanging get&quot; pattern.</p>
+
+
+#### Request {#KeyboardWatch.Watch_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#KeyboardWatch.Watch_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardSettings'>KeyboardSettings</a></code>
+            </td>
+        </tr></table>
+
 ## Light {#Light}
 *Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=83)*
 
@@ -2033,6 +2133,27 @@ software state of an InputDevice.</p>
             </td>
             <td><p>The preferred hour cycle.</p>
 
+</td>
+        </tr></table>
+
+### KeyboardSettings  {#KeyboardSettings data-text="KeyboardSettings"}
+
+
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=9)*
+
+<p>The various keyboard settings.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="KeyboardSettings.keymap">
+            <td>1</td>
+            <td><code>keymap</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#KeymapId'>KeymapId</a></code>
+            </td>
+            <td>
 </td>
         </tr></table>
 
