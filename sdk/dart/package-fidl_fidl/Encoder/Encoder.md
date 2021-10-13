@@ -9,7 +9,7 @@
 
 
 
-Encoder([WireFormat](../../package-fidl_fidl/WireFormat.md) wireFormat)
+Encoder([WireFormat](../../package-fidl_fidl/WireFormat-class.md) wireFormat)
 
 
 
