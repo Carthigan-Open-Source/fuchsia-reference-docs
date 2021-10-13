@@ -94,7 +94,7 @@ _read-only, inherited_
 
 
 
-##### [wireFormat](../package-fidl_fidl/IncomingMessage/wireFormat.md) &#8594; [WireFormat](../package-fidl_fidl/WireFormat-class.md)
+##### [wireFormat](../package-fidl_fidl/IncomingMessage/wireFormat.md) &#8594; [WireFormat](../package-fidl_fidl/WireFormat.md)
 
 
 
