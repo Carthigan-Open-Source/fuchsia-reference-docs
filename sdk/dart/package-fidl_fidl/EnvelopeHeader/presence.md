@@ -8,7 +8,7 @@
 
 
 
-[EnvelopePresence](../../package-fidl_fidl/EnvelopePresence.md) presence
+[EnvelopePresence](../../package-fidl_fidl/EnvelopePresence-class.md) presence
   
 _read / write_
 
