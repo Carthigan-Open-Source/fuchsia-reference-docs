@@ -47,3 +47,7 @@ toc:
   path: /reference/tools/fx/source_tree
   section:
   - include: /reference/tools/fx/source_tree_toc.yaml
+- title: "Test commands"
+  path: /reference/tools/fx/test
+  section:
+  - include: /reference/tools/fx/test_toc.yaml

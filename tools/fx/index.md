@@ -109,6 +109,7 @@ Command | Category | Description
 [sync-to](cmd/sync-to.md) | [Source tree](source_tree) | Sync the local Fuchsia source tree to a given state
 [syslog](cmd/syslog.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! [deprecated] alias for fx log
 [test](cmd/test.md) | [Run, inspect and debug](run_inspect_and_debug) | Entry point for all Fuchsia tests (host, target and end-to-end)
+[testgen](cmd/testgen.md) | [Test](test) | Component integration test auto-generator
 [unset-device](cmd/unset-device.md) | [Device discovery](device_discovery) | unset the default device to interact with
 [update](cmd/update.md) | [Software delivery](software_delivery) | DEPRECATED! [deprecated] alias for fx ota
 [update-if-in-base](cmd/update-if-in-base.md) | [Software delivery](software_delivery) | check if packages are in base and update the device if needed
