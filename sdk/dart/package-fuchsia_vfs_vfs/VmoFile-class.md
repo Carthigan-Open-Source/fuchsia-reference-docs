@@ -17,7 +17,7 @@
 will obtain the same information unless the connection is closed between
 reads.
 A duplicate of the underlying VMO is exposed through <code>Node.Describe</code> when
-<a href="../package-fuchsia_vfs_vfs/VmoSharingMode-class.md">VmoSharingMode</a> is <code>shareDuplicate</code>.</p>
+<a href="../package-fuchsia_vfs_vfs/VmoSharingMode.md">VmoSharingMode</a> is <code>shareDuplicate</code>.</p>
 
 
 **Inheritance**
@@ -34,7 +34,7 @@ A duplicate of the underlying VMO is exposed through <code>Node.Describe</code> 
 
 ## Constructors
 
-[VmoFile.readOnly](../package-fuchsia_vfs_vfs/VmoFile/VmoFile.readOnly.md) ([Vmo](../zircon/Vmo-class.md) _vmo, [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode-class.md) _sharingMode)
+[VmoFile.readOnly](../package-fuchsia_vfs_vfs/VmoFile/VmoFile.readOnly.md) ([Vmo](../zircon/Vmo-class.md) _vmo, [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md) _sharingMode)
 
 Constructor for read-only <a href="../zircon/Vmo-class.md">Vmo</a>    
 
