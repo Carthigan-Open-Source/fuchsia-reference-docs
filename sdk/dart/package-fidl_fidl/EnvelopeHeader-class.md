@@ -16,14 +16,14 @@
 
 ## Constructors
 
-[EnvelopeHeader](../package-fidl_fidl/EnvelopeHeader/EnvelopeHeader.md) (int numBytes, int numHandles, [EnvelopePresence](../package-fidl_fidl/EnvelopePresence-class.md) presence, [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation-class.md) contentLocation)
+[EnvelopeHeader](../package-fidl_fidl/EnvelopeHeader/EnvelopeHeader.md) (int numBytes, int numHandles, [EnvelopePresence](../package-fidl_fidl/EnvelopePresence.md) presence, [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation.md) contentLocation)
 
     
 
 
 ## Properties
 
-##### [contentLocation](../package-fidl_fidl/EnvelopeHeader/contentLocation.md) &#8596; [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation-class.md)
+##### [contentLocation](../package-fidl_fidl/EnvelopeHeader/contentLocation.md) &#8596; [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation.md)
 
 
 
@@ -59,7 +59,7 @@ _read / write_
 
 
 
-##### [presence](../package-fidl_fidl/EnvelopeHeader/presence.md) &#8596; [EnvelopePresence](../package-fidl_fidl/EnvelopePresence-class.md)
+##### [presence](../package-fidl_fidl/EnvelopeHeader/presence.md) &#8596; [EnvelopePresence](../package-fidl_fidl/EnvelopePresence.md)
 
 
 
