@@ -2601,8 +2601,7 @@
 <tr>
     <td><a href="fuchsia.input.keymap/index">fuchsia.input.keymap</a></td>
     <td> This library contains the APIs used to manage and distribute user's
- preferences related to keymap choice.
-</td>
+ preferences related to keymap choice.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.input.report/index">fuchsia.input.report</a></td>

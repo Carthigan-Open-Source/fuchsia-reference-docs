@@ -691,6 +691,39 @@ Actual behavior varies by layout.</p>
 </td>
         </tr></table>
 
+### KeymapId [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#KeymapId}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.input/keymap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/keymap.fidl;l=10)*
+
+<p>Keymaps that should always be present and selectable.  The fallback keymaps
+may be useful on their own but are mainly here to ensure that at least some
+keymap is present if no other custom keymaps have been defined or in use.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeymapId.US_QWERTY">
+            <td><code>US_QWERTY</code></td>
+            <td><code>0</code></td>
+            <td><p>The US_QWERTY keymap.  This is also the default if no settings are
+ever applied.</p>
+
+</td>
+        </tr><tr id="KeymapId.FR_AZERTY">
+            <td><code>FR_AZERTY</code></td>
+            <td><code>1</code></td>
+            <td><p>The FR AZERTY keymap.</p>
+
+</td>
+        </tr><tr id="KeymapId.US_DVORAK">
+            <td><code>US_DVORAK</code></td>
+            <td><code>2</code></td>
+            <td><p>The US Dvorak keymap.</p>
+
+</td>
+        </tr></table>
+
 
 
 
