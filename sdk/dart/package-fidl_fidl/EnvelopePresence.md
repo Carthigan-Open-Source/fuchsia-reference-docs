@@ -14,7 +14,7 @@
 
 ## Constants
 
-##### absent const [EnvelopePresence](../package-fidl_fidl/EnvelopePresence-class.md)
+##### absent const [EnvelopePresence](../package-fidl_fidl/EnvelopePresence.md)
 
 
 
@@ -23,7 +23,7 @@
 
 
 
-##### present const [EnvelopePresence](../package-fidl_fidl/EnvelopePresence-class.md)
+##### present const [EnvelopePresence](../package-fidl_fidl/EnvelopePresence.md)
 
 
 
@@ -32,12 +32,11 @@
 
 
 
-##### values const List&lt;[EnvelopePresence](../package-fidl_fidl/EnvelopePresence-class.md)>
+##### values const List&lt;[EnvelopePresence](../package-fidl_fidl/EnvelopePresence.md)>
 
 
 
 <p>A constant List of the values in this enum, in order of their declaration.</p>   
-
 
 
 
