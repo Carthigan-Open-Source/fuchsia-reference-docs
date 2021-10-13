@@ -11,7 +11,7 @@
 
 
 int inlineSize
-([WireFormat](../../package-fidl_fidl/WireFormat-class.md) wireFormat)
+([WireFormat](../../package-fidl_fidl/WireFormat.md) wireFormat)
 
 
 
