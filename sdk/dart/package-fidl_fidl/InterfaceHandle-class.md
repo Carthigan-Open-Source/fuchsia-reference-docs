@@ -17,8 +17,8 @@ from the FIDL interface T. The channel held by an interface handle is not
 currently bound, which means messages cannot yet be exchanged with the
 channel's peer.</p>
 <p>To send messages over the channel, bind the interface handle to a <code>TProxy</code>
-object using use <code>ProxyController&lt;T&gt;.bind</code> method on the proxy's
-<code>Proxy&lt;T&gt;.ctrl</code> property.</p>
+object using use <a href="../package-fidl_fidl/ProxyController/bind.md">ProxyController&lt;T&gt;.bind</a> method on the proxy's
+<a href="../package-fidl_fidl/Proxy/ctrl.md">Proxy&lt;T&gt;.ctrl</a> property.</p>
 <p>Example:</p>
 <pre class="language-dart"><code class="language-dart">InterfaceHandle&lt;T&gt; fooHandle = [...]
 FooProxy foo = new FooProxy();
@@ -26,7 +26,7 @@ foo.ctrl.bind(fooHandle);
 foo.bar();
 </code></pre>
 <p>To obtain an interface handle to send over a channel, used the
-<code>Binding&lt;T&gt;.wrap</code> method on an object of type <code>TBinding</code>.</p>
+<a href="../package-fidl_fidl/Binding/wrap.md">Binding&lt;T&gt;.wrap</a> method on an object of type <code>TBinding</code>.</p>
 <p>Example:</p>
 <pre class="language-dart"><code class="language-dart">class FooImpl extends Foo {
   final FooBinding _binding = new FooBinding();
