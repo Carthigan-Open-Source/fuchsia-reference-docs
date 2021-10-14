@@ -1157,6 +1157,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.posix.socket.packet/index">fuchsia.posix.socket.packet</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.posix.socket.raw/index">fuchsia.posix.socket.raw</a></td>
     <td></td>
 </tr>
