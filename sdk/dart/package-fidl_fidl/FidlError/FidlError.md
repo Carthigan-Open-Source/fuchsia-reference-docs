@@ -9,7 +9,7 @@
 
 
 const
-FidlError(String message, [[FidlErrorCode](../../package-fidl_fidl/FidlErrorCode.md) code = FidlErrorCode.unknown])
+FidlError(String message, [[FidlErrorCode](../../package-fidl_fidl/FidlErrorCode-class.md) code = FidlErrorCode.unknown])
 
 
 

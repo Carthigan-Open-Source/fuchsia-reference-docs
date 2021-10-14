@@ -80,7 +80,7 @@ common operations that may be overwritten. [...](../package-fuchsia_vfs_vfs/Vnod
 
 ## Enums
 
-##### [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md)
+##### [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode-class.md)
 
 
 
