@@ -16,7 +16,7 @@
 
 ## Constructors
 
-[Encoder](../package-fidl_fidl/Encoder/Encoder.md) ([WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat)
+[Encoder](../package-fidl_fidl/Encoder/Encoder.md) ([WireFormat](../package-fidl_fidl/WireFormat-class.md) wireFormat)
 
     
 
@@ -59,7 +59,7 @@ _read-only, inherited_
 
 
 
-##### [wireFormat](../package-fidl_fidl/Encoder/wireFormat.md) &#8596; [WireFormat](../package-fidl_fidl/WireFormat.md)
+##### [wireFormat](../package-fidl_fidl/Encoder/wireFormat.md) &#8596; [WireFormat](../package-fidl_fidl/WireFormat-class.md)
 
 
 
