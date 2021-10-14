@@ -14,7 +14,7 @@ AsyncProxyController&lt;T>({String $serviceName, String $interfaceName})
 
 <p>Creates proxy controller.</p>
 <p>Proxy controllers are not typically created directly. Instead, you
-typically obtain an <a href="../../package-fidl_fidl/AsyncProxyController-class.md">AsyncProxyController&lt;T&gt;</a> object as the <a href="../../package-fidl_fidl/AsyncProxy/ctrl.md">AsyncProxy&lt;T&gt;.ctrl</a>
+typically obtain an <a href="../../package-fidl_fidl/AsyncProxyController-class.md">AsyncProxyController&lt;T&gt;</a> object as the <code>AsyncProxy&lt;T&gt;.ctrl</code>
 property of a <code>TProxy</code> object.</p>
 
 
