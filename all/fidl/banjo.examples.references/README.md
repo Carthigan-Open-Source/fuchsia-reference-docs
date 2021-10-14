@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## InOutProtocol {#InOutProtocol}
-*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=25)*
+*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=29)*
 
 
 
@@ -72,7 +72,7 @@
 ## **STRUCTS**
 
 ### MutableField  {#MutableField data-text="MutableField"}
-*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=17)*
+*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=21)*
 
 
 
@@ -140,6 +140,22 @@
             <td>No default</td>
         </tr><tr id="VectorFieldInStruct.the_other_vector">
             <td><code>the_other_vector</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SomeType'>SomeType</a>&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="VectorFieldInStruct.the_mutable_vector">
+            <td><code>the_mutable_vector</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SomeType'>SomeType</a>&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="VectorFieldInStruct.the_mutable_vector_of_boxes">
+            <td><code>the_mutable_vector_of_boxes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SomeType'>SomeType</a>&gt;</code>
             </td>
