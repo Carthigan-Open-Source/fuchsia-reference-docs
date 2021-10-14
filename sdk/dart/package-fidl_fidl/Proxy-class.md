@@ -19,7 +19,7 @@
 
 [Proxy](../package-fidl_fidl/Proxy/Proxy.md) ([ProxyController](../package-fidl_fidl/ProxyController-class.md)&lt;T> ctrl)
 
-Creates a proxy object with the given <a href="../package-fidl_fidl/Proxy/ctrl.md">ctrl</a>. [...](../package-fidl_fidl/Proxy/Proxy.md)   
+Creates a proxy object with the given <code>ctrl</code>. [...](../package-fidl_fidl/Proxy/Proxy.md)   
 
 
 ## Properties
