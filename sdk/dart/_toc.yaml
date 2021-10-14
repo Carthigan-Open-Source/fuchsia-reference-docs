@@ -1462,7 +1462,7 @@ toc:
       path: /reference/dart/package-fidl_fidl/XUnion/runtimeType.md
   - heading: Enums
   - title: EnvelopeContentLocation
-    path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation.md
+    path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation-class.md
     section:
     - heading: Methods
     - title: noSuchMethod
@@ -1477,7 +1477,7 @@ toc:
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/runtimeType.md
   - title: EnvelopePresence
-    path: /reference/dart/package-fidl_fidl/EnvelopePresence.md
+    path: /reference/dart/package-fidl_fidl/EnvelopePresence-class.md
     section:
     - heading: Methods
     - title: noSuchMethod
@@ -1492,7 +1492,7 @@ toc:
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/EnvelopePresence/runtimeType.md
   - title: FidlErrorCode
-    path: /reference/dart/package-fidl_fidl/FidlErrorCode.md
+    path: /reference/dart/package-fidl_fidl/FidlErrorCode-class.md
     section:
     - heading: Methods
     - title: noSuchMethod
@@ -1507,7 +1507,7 @@ toc:
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/FidlErrorCode/runtimeType.md
   - title: InterfaceState
-    path: /reference/dart/package-fidl_fidl/InterfaceState.md
+    path: /reference/dart/package-fidl_fidl/InterfaceState-class.md
     section:
     - heading: Methods
     - title: noSuchMethod
@@ -1522,7 +1522,7 @@ toc:
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/InterfaceState/runtimeType.md
   - title: WireFormat
-    path: /reference/dart/package-fidl_fidl/WireFormat.md
+    path: /reference/dart/package-fidl_fidl/WireFormat-class.md
     section:
     - heading: Methods
     - title: noSuchMethod
@@ -2784,7 +2784,7 @@ toc:
       path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/runtimeType.md
   - heading: Enums
   - title: VmoSharingMode
-    path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode.md
+    path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode-class.md
     section:
     - heading: Methods
     - title: noSuchMethod
