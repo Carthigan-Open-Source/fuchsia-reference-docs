@@ -87,7 +87,7 @@ output[k].buffer[output[k].latency_frames].</p>
 ### InputConfiguration [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InputConfiguration data-text="InputConfiguration"}
 
 
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=99)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=108)*
 
 <p>Configures a single input stream.</p>
 
@@ -121,7 +121,7 @@ enough space for <code>ProcessorConfiguration.max_frames_per_call</code>.</p>
 ### OutputConfiguration [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OutputConfiguration data-text="OutputConfiguration"}
 
 
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=112)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=121)*
 
 <p>Configures a single output stream.</p>
 
@@ -145,8 +145,10 @@ Required.</p>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
             </td>
-            <td><p>Buffer for this input stream. Must provide read access and must have
-enough space for <code>ProcessorConfiguration.max_frames_per_call</code>.</p>
+            <td><p>Buffer for this output stream. Must provide write access and must have
+enough space for <code>ProcessorConfiguration.max_frames_per_call</code>.
+Write access is needed so the audio system can write to the output
+buffer in error cases, such as when the Processor disconnects.</p>
 <p>If the effect supports in-place updates, this may refer to the same memory
 range as an input buffer.</p>
 <p>Required.</p>
@@ -204,12 +206,26 @@ should contain a sine wave with amplitude -5.0dB.</p>
 <p>If not specified, the applied gain is 0 dB for each input.</p>
 
 </td>
+        </tr><tr id="ProcessOptions.usage_mask_per_input">
+            <td>2</td>
+            <td><code>usage_mask_per_input</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;[8]</code>
+            </td>
+            <td><p>All fuchsia.media.AudioRenderUsages that contribute to each input
+stream. This is a bitmask of (1 &lt;&lt; r), for each AudioRenderUsage that
+contributes. For example, if an input stream contains BACKGROUND (== 0)
+and INTERRUPTION (== 2), the bitmask is ((1&lt;&lt;0)|(1&lt;&lt;2)) = 0x5.</p>
+<p>Note: this field may be removed once we have transitions to the new
+Fuchsia media APIs.</p>
+
+</td>
         </tr></table>
 
 ### ProcessorConfiguration [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessorConfiguration data-text="ProcessorConfiguration"}
 
 
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=64)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=73)*
 
 <p>Configures a Processor.</p>
 
