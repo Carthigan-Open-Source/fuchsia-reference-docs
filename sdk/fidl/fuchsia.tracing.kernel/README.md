@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=10)*
+*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=11)*
 
 
 
@@ -45,6 +45,11 @@
             <td>
                 <code>uint32</code>
             </td>
+        </tr><tr>
+            <td><code>buffering_mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.tracing.provider/'>fuchsia.tracing.provider</a>/<a class='link' href='../fuchsia.tracing.provider/#BufferingMode'>BufferingMode</a></code>
+            </td>
         </tr></table>
 
 
@@ -78,7 +83,7 @@
         </tr></table>
 
 ## Reader {#Reader}
-*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=32)*
+*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=34)*
 
 
 
@@ -162,7 +167,7 @@ and return <code>data</code> read upon success</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BUF">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=29">MAX_BUF</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=31">MAX_BUF</a></td>
             <td>
                     <code>8192</code>
                 </td>

@@ -227,6 +227,27 @@ enabled as a consequence of this call.</li>
             </td>
         </tr></table>
 
+### OnInterfaceRemoved {#Control.OnInterfaceRemoved}
+
+<p>Terminal event. Immediately precedes the closure of the server end of
+the protocol.</p>
+<ul>
+<li>response <code>reason</code> the removal reason.</li>
+</ul>
+
+
+
+
+#### Response {#Control.OnInterfaceRemoved_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>reason</code></td>
+            <td>
+                <code><a class='link' href='#InterfaceRemovedReason'>InterfaceRemovedReason</a></code>
+            </td>
+        </tr></table>
+
 ### RemoveAddress {#Control.RemoveAddress}
 
 <p>Removes an address from the interface.</p>
@@ -261,7 +282,7 @@ interface as a consequence of this call.</li>
         </tr></table>
 
 ## DeviceControl {#DeviceControl}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=121)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=145)*
 
 <p>Administrative control over an installed device on the network stack.</p>
 <p>An instance of <code>DeviceControl</code> maps to an instance of
@@ -317,7 +338,7 @@ interfaces created from it) no longer exists.</li>
 
 
 ## Installer {#Installer}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=88)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=112)*
 
 <p>Installs devices on the network stack.</p>
 
@@ -544,6 +565,44 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### InterfaceRemovedReason [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InterfaceRemovedReason}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=97)*
+
+<p>Possible errors observed by <a class='link' href='#Control.OnInterfaceRemoved'>Control.OnInterfaceRemoved</a>.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InterfaceRemovedReason.DUPLICATE_NAME">
+            <td><code>DUPLICATE_NAME</code></td>
+            <td><code>1</code></td>
+            <td><p>Interface failed to be instantiated because the requested name
+is in use.</p>
+
+</td>
+        </tr><tr id="InterfaceRemovedReason.PORT_ALREADY_BOUND">
+            <td><code>PORT_ALREADY_BOUND</code></td>
+            <td><code>2</code></td>
+            <td><p>The requested port is already bound to an interface.</p>
+
+</td>
+        </tr><tr id="InterfaceRemovedReason.BAD_PORT">
+            <td><code>BAD_PORT</code></td>
+            <td><code>3</code></td>
+            <td><p>The provided device port can't be made into an interface because
+of incompatible configuration.</p>
+
+</td>
+        </tr><tr id="InterfaceRemovedReason.PORT_CLOSED">
+            <td><code>PORT_CLOSED</code></td>
+            <td><code>4</code></td>
+            <td><p>The device port backing this interface has been closed.</p>
+
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -635,7 +694,7 @@ not expire.</p>
 ### Options  {#Options data-text="Options"}
 
 
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=129)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=153)*
 
 
 
