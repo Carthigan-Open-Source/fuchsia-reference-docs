@@ -202,6 +202,15 @@ type should be combined with a <code>Compression</code> struct.</p>
 
 </td>
             <td>No default</td>
+        </tr><tr id="VideoFormat.pixel_format_modifier">
+            <td><code>pixel_format_modifier</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Vendor-specific pixel format modifier.</p>
+
+</td>
+            <td>No default</td>
         </tr><tr id="VideoFormat.color_space">
             <td><code>color_space</code></td>
             <td>
@@ -289,7 +298,7 @@ Type: <code>uint32</code>
 ### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorSpace}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.mediastreams/video_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediastreams/video_format.fidl;l=58)*
+*Defined in [fuchsia.mediastreams/video_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediastreams/video_format.fidl;l=60)*
 
 <p>Expresses the color space used to interpret video pixel values.</p>
 
@@ -346,7 +355,7 @@ Type: <code>uint32</code>
 ### PixelFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PixelFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.mediastreams/video_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediastreams/video_format.fidl;l=38)*
+*Defined in [fuchsia.mediastreams/video_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediastreams/video_format.fidl;l=40)*
 
 <p>Expresses the manner in which video pixels are encoded.</p>
 
