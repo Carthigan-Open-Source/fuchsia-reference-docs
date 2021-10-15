@@ -11,7 +11,7 @@
 ## **STRUCTS**
 
 ### MyStruct2  {#MyStruct2 data-text="MyStruct2"}
-*Defined in [fuchsia.example.fostr2/fostr.test2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/public/lib/fostr/test/fuchsia.example.fostr2/fostr.test2.fidl;l=8)*
+*Defined in [fuchsia.example.fostr2/fostr.test2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fostr/test/fuchsia.example.fostr2/fostr.test2.fidl;l=8)*
 
 
 

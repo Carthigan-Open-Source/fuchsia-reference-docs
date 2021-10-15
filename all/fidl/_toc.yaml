@@ -1473,6 +1473,8 @@ toc:
     path: /reference/fidl/fuchsia.posix
   - title: fuchsia.posix.socket
     path: /reference/fidl/fuchsia.posix.socket
+  - title: fuchsia.posix.socket.packet
+    path: /reference/fidl/fuchsia.posix.socket.packet
   - title: fuchsia.posix.socket.raw
     path: /reference/fidl/fuchsia.posix.socket.raw
   - title: fuchsia.power

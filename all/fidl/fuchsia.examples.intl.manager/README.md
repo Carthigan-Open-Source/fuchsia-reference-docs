@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## PropertyManager {#PropertyManager}
-*Defined in [fuchsia.examples.intl.manager/manager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/examples/intl/manager/fidl/manager.test.fidl;l=16)*
+*Defined in [fuchsia.examples.intl.manager/manager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/intl/manager/fidl/manager.test.fidl;l=16)*
 
 <p>For toy examples, defines the setter counterpart to the getter in
 <code>fuchsia.intl.PropertyProvider</code>, allowing the internationalization <code>Profile</code> to be set via FIDL,

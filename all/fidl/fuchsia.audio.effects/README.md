@@ -32,11 +32,12 @@ should have the same presentation time as all other frames input[j].buffer[0].</
 <p>Output buffers with non-zero latency may be shifted relative to input buffers.
 For each output k, input frame 0 has the same presentation time as the frame at
 output[k].buffer[output[k].latency_frames].</p>
-<h2>Args</h2>
 <ul>
-<li><code>num_frames</code> the number of frames to process</li>
-<li><code>options</code> extra options</li>
-<li>error a zx.status value indicating success or failure</li>
+<li>request <code>num_frames</code> The number of frames to process.</li>
+<li>request <code>options</code> Extra options.</li>
+</ul>
+<ul>
+<li>error A zx.status value indicating success or failure.</li>
 </ul>
 
 
@@ -66,12 +67,72 @@ output[k].buffer[output[k].latency_frames].</p>
             </td>
         </tr></table>
 
+## ProcessorCreator {#ProcessorCreator}
+*Defined in [fuchsia.audio.effects/creator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/creator.fidl;l=10)*
+
+<p>A factory for creating processors.</p>
+
+
+### Create {#ProcessorCreator.Create}
+
+<p>Create a new Processor and return it's ProcessorConfiguration.</p>
+<ul>
+<li>request <code>name</code> A string naming the processor to create. The meaning of this
+name is up to the implementor.</li>
+</ul>
+<ul>
+<li>response <code>processor_configuration</code> Description of the new processor.</li>
+</ul>
+<ul>
+<li>error A zx.status value indicating success or failure.</li>
+</ul>
+
+
+#### Request {#ProcessorCreator.Create_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#ProcessorCreator.Create_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ProcessorCreator_Create_Result'>ProcessorCreator_Create_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
+### ProcessorCreator_Create_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessorCreator_Create_Response data-text="ProcessorCreator_Create_Response"}
+*Defined in [fuchsia.audio.effects/creator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/creator.fidl;l=19)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProcessorCreator_Create_Response.processor_configuration">
+            <td><code>processor_configuration</code></td>
+            <td>
+                <code><a class='link' href='#ProcessorConfiguration'>ProcessorConfiguration</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Processor_Process_Response  {#Processor_Process_Response data-text="Processor_Process_Response"}
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=47)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=45)*
 
 
 
@@ -87,7 +148,7 @@ output[k].buffer[output[k].latency_frames].</p>
 ### InputConfiguration [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InputConfiguration data-text="InputConfiguration"}
 
 
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=108)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=106)*
 
 <p>Configures a single input stream.</p>
 
@@ -121,7 +182,7 @@ enough space for <code>ProcessorConfiguration.max_frames_per_call</code>.</p>
 ### OutputConfiguration [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OutputConfiguration data-text="OutputConfiguration"}
 
 
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=121)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=119)*
 
 <p>Configures a single output stream.</p>
 
@@ -183,7 +244,7 @@ frames followed by infinite silence, the effect will produce up to N +
 ### ProcessOptions  {#ProcessOptions data-text="ProcessOptions"}
 
 
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=51)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=49)*
 
 <p>An extensible container of options for Processor.Process.</p>
 
@@ -225,7 +286,7 @@ Fuchsia media APIs.</p>
 ### ProcessorConfiguration [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessorConfiguration data-text="ProcessorConfiguration"}
 
 
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=73)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=71)*
 
 <p>Configures a Processor.</p>
 
@@ -299,8 +360,32 @@ allowed.</p>
 
 ## **UNIONS**
 
+### ProcessorCreator_Create_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessorCreator_Create_Result data-text="ProcessorCreator_Create_Result"}
+*Defined in [fuchsia.audio.effects/creator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/creator.fidl;l=19)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessorCreator_Create_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ProcessorCreator_Create_Response'>ProcessorCreator_Create_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ProcessorCreator_Create_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### Processor_Process_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Processor_Process_Result data-text="Processor_Process_Result"}
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=47)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=45)*
 
 
 

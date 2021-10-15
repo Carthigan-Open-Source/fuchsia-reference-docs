@@ -944,6 +944,70 @@ can be created.</p>
 
 
 
+### GetDbFromVolume {#AudioCore.GetDbFromVolume}
+
+<p>Query the decibal value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
+This is the same mapping as used by the VolumeControl from <code>BindUsageVolumeControl</code>.</p>
+
+
+#### Request {#AudioCore.GetDbFromVolume_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='#Usage'>Usage</a></code>
+            </td>
+        </tr><tr>
+            <td><code>volume</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#AudioCore.GetDbFromVolume_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>gain_db</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+### GetVolumeFromDb {#AudioCore.GetVolumeFromDb}
+
+<p>Query the volume percentage [0, 1] that maps to a <code>gain_db</code> value for a particular <code>usage</code>.
+This is the same mapping as used by the VolumeControl from <code>BindUsageVolumeControl</code>.</p>
+
+
+#### Request {#AudioCore.GetVolumeFromDb_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='#Usage'>Usage</a></code>
+            </td>
+        </tr><tr>
+            <td><code>gain_db</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#AudioCore.GetVolumeFromDb_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>volume</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
 ### LoadDefaults {#AudioCore.LoadDefaults}
 
 <p>Re-loads the platform policy configuration.  Falls back to a default config if the platform
@@ -4672,7 +4736,7 @@ Type: <code>uint32</code>
 ### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=221)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=241)*
 
 
 
