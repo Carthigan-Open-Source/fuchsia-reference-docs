@@ -116,7 +116,7 @@ _inherited_
 
 
 
-##### [requestInlineSize](../package-fidl_fidl/MethodType/requestInlineSize.md)([WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat) int
+##### [requestInlineSize](../package-fidl_fidl/MethodType/requestInlineSize.md)([WireFormat](../package-fidl_fidl/WireFormat-class.md) wireFormat) int
 
 
 
@@ -125,7 +125,7 @@ _inherited_
 
 
 
-##### [responseInlineSize](../package-fidl_fidl/MethodType/responseInlineSize.md)([WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat) int
+##### [responseInlineSize](../package-fidl_fidl/MethodType/responseInlineSize.md)([WireFormat](../package-fidl_fidl/WireFormat-class.md) wireFormat) int
 
 
 
