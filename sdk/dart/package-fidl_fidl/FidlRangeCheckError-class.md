@@ -31,7 +31,7 @@
 
 ## Properties
 
-##### [code](../package-fidl_fidl/FidlRangeCheckError/code.md) &#8594; [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+##### [code](../package-fidl_fidl/FidlRangeCheckError/code.md) &#8594; [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
 
