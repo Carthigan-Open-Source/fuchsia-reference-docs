@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## DependencyInjection {#DependencyInjection}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=345)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=374)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_DEPENDENCY_INJECTION devices. It's used
 to inject dependencies on other services into the MSD. It can be used
@@ -34,13 +34,21 @@ only by a privileged process.</p>
 
 
 ## Device {#Device}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=65)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=67)*
 
+<p>The Magma Device protocol allow clients to learn about the hardware by making queries, such as
+device and vendor IDs, and which client drivers are supported by the device's system driver.<br />
+To engage further with the device, clients may establish connections formed of channel pairs:
+a primary channel for making requests (see Primary protocol below), and a secondary channel
+for receiving notification messages.</p>
 
 
 ### Connect {#Device.Connect}
 
-<p>Get the magma ipc channels.</p>
+<p>Creates a connection to the device comprised of two IPC channels.
+The primary channel is for the Primary protocol (see below).  The notification channel is
+used for vendor-specific messages which are sent only in the reverse (server-client)
+direction, typically in response to client command completion.</p>
 
 
 #### Request {#Device.Connect_Request}
@@ -60,7 +68,7 @@ only by a privileged process.</p>
     <tr>
             <td><code>primary_channel</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code><a class='link' href='#Primary'>Primary</a></code>
             </td>
         </tr><tr>
             <td><code>notification_channel</code></td>
@@ -88,8 +96,8 @@ only by a privileged process.</p>
 
 ### GetIcdList {#Device.GetIcdList}
 
-<p>Gets a list of ICDs that can be used with this magma device. The list is sorted in descending
-order of preference.</p>
+<p>Returns a list of ICDs that can be used with this Magma device. The list is sorted in
+descending order of preference.</p>
 
 
 #### Request {#Device.GetIcdList_Request}
@@ -127,7 +135,7 @@ order of preference.</p>
 
 ### Query2 {#Device.Query2}
 
-<p>Returns a parameter, or an error.</p>
+<p>On success, returns a value given a QueryId; otherwise returns an error.</p>
 
 
 #### Request {#Device.Query2_Request}
@@ -153,7 +161,7 @@ order of preference.</p>
 
 ### QueryReturnsBuffer {#Device.QueryReturnsBuffer}
 
-<p>Returns a buffer, or an error.</p>
+<p>On success, returns a buffer given a QueryId; otherwise returns an error.</p>
 
 
 #### Request {#Device.QueryReturnsBuffer_Request}
@@ -188,7 +196,7 @@ order of preference.</p>
 
 
 ## PerformanceCounterAccess {#PerformanceCounterAccess}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=322)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=351)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
 
@@ -214,7 +222,7 @@ Primary.EnablePerformanceCounterAccess.</p>
         </tr></table>
 
 ## PerformanceCounterEvents {#PerformanceCounterEvents}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=330)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=359)*
 
 
 
@@ -257,7 +265,7 @@ when the reads are completed.</p>
         </tr></table>
 
 ## Primary {#Primary}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=154)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=179)*
 
 <p>If a system driver error occurs, the connection will be closed and a Status sent via epitaph.
 If negative, the Epitaph represents a Zircon error.</p>
@@ -313,7 +321,7 @@ before calling this method.</p>
 
 ### BufferRangeOp {#Primary.BufferRangeOp}
 
-<p>Perform an operation on a range of the buffer, starting at <code>start_bytes</code> and <code>length</code> bytes
+<p>Perform an operation on a range of the buffer, starting at <code>offset</code> and <code>length</code> bytes
 long.</p>
 
 
@@ -331,7 +339,7 @@ long.</p>
                 <code><a class='link' href='#BufferOp'>BufferOp</a></code>
             </td>
         </tr><tr>
-            <td><code>start_bytes</code></td>
+            <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -365,7 +373,8 @@ before calling this method.</p>
 
 ### CreateContext {#Primary.CreateContext}
 
-<p>Creates context <code>context_id</code>.</p>
+<p>Creates context <code>context_id</code> for use in command execution.  A context may be associated
+with hardware state.</p>
 
 
 #### Request {#Primary.CreateContext_Request}
@@ -478,7 +487,9 @@ been enabled using AccessPerformanceCounters before calling this method.</p>
 
 ### ExecuteCommandBufferWithResources2 {#Primary.ExecuteCommandBufferWithResources2}
 
-<p>Submits a command buffer for execution on the GPU, with associated resources.</p>
+<p>Submits a command buffer for execution on the GPU, with associated <code>resources</code>.
+<code>wait_semaphores</code> must all be signaled before execution begins, and <code>signal_semaphores</code>
+will be signaled after the command buffer is completed.</p>
 
 
 #### Request {#Primary.ExecuteCommandBufferWithResources2_Request}
@@ -515,7 +526,8 @@ been enabled using AccessPerformanceCounters before calling this method.</p>
 
 ### ExecuteImmediateCommands {#Primary.ExecuteImmediateCommands}
 
-<p>Submits a series of commands for execution on the GPU without using a command buffer.</p>
+<p>Submits a series of commands for execution on the GPU without using a command buffer.
+<code>semaphores</code> will be signaled after the commands are completed.</p>
 
 
 #### Request {#Primary.ExecuteImmediateCommands_Request}
@@ -584,8 +596,8 @@ been enabled using AccessPerformanceCounters before calling this method.</p>
 ### MapBufferGpu {#Primary.MapBufferGpu}
 
 <p>Maps <code>page_count</code> pages of <code>buffer</code> from <code>page_offset</code> onto the GPU in the connection's
-address space at <code>gpu_va</code>.  <code>flags</code> is a set of flags from <code>MAGMA_GPU_MAP_FLAGS</code> that
-specify how the GPU can access the buffer.</p>
+address space at <code>gpu_va</code>.  <code>flags</code> is a set of flags from MapFlags that specify how the
+GPU can access the buffer.</p>
 
 
 #### Request {#Primary.MapBufferGpu_Request}
@@ -624,7 +636,7 @@ specify how the GPU can access the buffer.</p>
 
 <p>Indicates the given number of buffer memory bytes were imported by the server.
 The caller should limit the amount of memory from inflight ImportBuffer messages:
-(bytes sent - server imported) &lt;= Max (see QueryId::MAXIMUM_INFLIGHT_PARAMS).
+(bytes sent - server imported) &lt;= MaxBytes (see QueryId::MAXIMUM_INFLIGHT_PARAMS).
 This is a soft limit designed to prevent excessive memory consumption, but for large
 messages the client may exceed the limit.
 Memory is imported by the server as quickly as possible, however this event
@@ -649,7 +661,7 @@ ImportBuffer message regardless of its size.</p>
 
 <p>Indicates the given number of messages were consumed by the server.
 The caller should limit the number of inflight messages:
-(messages sent - server consumed) &lt;= Max (see QueryId::MAXIMUM_INFLIGHT_PARAMS).
+(messages sent - server consumed) &lt;= MaxMessages (see QueryId::MAXIMUM_INFLIGHT_PARAMS).
 Messages are actually consumed by the server as quickly as possible, however this event
 is sent by the server only when the consumed count reaches half the maximum.</p>
 
@@ -745,7 +757,7 @@ AccessPerformanceCounters before calling this method.</p>
 
 ### UnmapBufferGpu {#Primary.UnmapBufferGpu}
 
-<p>Releases the mapping at <code>gpu_va</code> from the GPU.
+<p>Releases the mapping at <code>gpu_va</code> from the GPU for the given <code>buffer_id</code>.
 Buffers will also be implicitly unmapped when released.</p>
 
 
@@ -771,7 +783,7 @@ Buffers will also be implicitly unmapped when released.</p>
 ## **STRUCTS**
 
 ### BufferRange  {#BufferRange data-text="BufferRange"}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=146)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=171)*
 
 
 
@@ -805,14 +817,15 @@ Buffers will also be implicitly unmapped when released.</p>
 </table>
 
 ### CommandBuffer2  {#CommandBuffer2 data-text="CommandBuffer2"}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=125)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=148)*
 
+<p>A command buffer may be used to pass GPU instructions in a shared buffer (VMO).</p>
 
 
 
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CommandBuffer2.batch_buffer_resource_index">
-            <td><code>batch_buffer_resource_index</code></td>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CommandBuffer2.resource_index">
+            <td><code>resource_index</code></td>
             <td>
                 <code>uint32</code>
             </td>
@@ -820,8 +833,8 @@ Buffers will also be implicitly unmapped when released.</p>
 
 </td>
             <td>No default</td>
-        </tr><tr id="CommandBuffer2.batch_start_offset">
-            <td><code>batch_start_offset</code></td>
+        </tr><tr id="CommandBuffer2.start_offset">
+            <td><code>start_offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -842,7 +855,7 @@ Buffers will also be implicitly unmapped when released.</p>
 </table>
 
 ### Device_Query2_Response  {#Device_Query2_Response data-text="Device_Query2_Response"}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=69)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=71)*
 
 
 
@@ -860,7 +873,7 @@ Buffers will also be implicitly unmapped when released.</p>
 </table>
 
 ### Device_QueryReturnsBuffer_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_QueryReturnsBuffer_Response data-text="Device_QueryReturnsBuffer_Response"}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=76)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=78)*
 
 
 
@@ -884,7 +897,7 @@ Buffers will also be implicitly unmapped when released.</p>
 ### BufferOp [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BufferOp}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=40)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=118)*
 
 
 
@@ -893,9 +906,9 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferOp.POPULATE_TABLES">
             <td><code>POPULATE_TABLES</code></td>
             <td><code>1</code></td>
-            <td><p>Eagerly populate GPU page tables with the pages mapping in this range, committing pages as
-needed. This is not needed for MAGMA_GPU_MAP_FLAG_GROWABLE allocations, since the page
-tables will be populated on demand.</p>
+            <td><p>Populate the GPU page tables with the pages mapping in this range, committing pages as
+needed. This is not needed for allocations mapped GROWABLE, since the page tables will
+be populated on demand.</p>
 
 </td>
         </tr><tr id="BufferOp.DEPOPULATE_TABLES">
@@ -910,7 +923,7 @@ pages in that range, but the pages retain their contents.</p>
 ### ObjectType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ObjectType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=35)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=113)*
 
 
 
@@ -931,8 +944,15 @@ Type: <code>uint32</code>
 ### QueryId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#QueryId}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=10)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=21)*
 
+<p>Magma is the GPU driver design for Fuchsia.</p>
+<p>Magma has two driver components: a hardware-specific library loaded into each application’s
+address space (&quot;client driver&quot;, sometimes known as &quot;Installable client driver&quot; or &quot;ICD&quot;);
+and the Magma system driver that interfaces with the hardware.
+The communication protocols between the two driver pieces are defined here.</p>
+<p>Some names have a numeric suffix (eg, Query2); the number is a detail of how the protocols
+have evolved, and can be ignored.</p>
 
 
 
@@ -974,7 +994,7 @@ Type: <code>uint32</code>
 ### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=22)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=34)*
 
 
 
@@ -1023,8 +1043,7 @@ Type: <code>uint32</code>
         </tr><tr id="Status.BAD_STATE">
             <td><code>BAD_STATE</code></td>
             <td><code>9</code></td>
-            <td><p>An object was not in the right state for an operation on it.</p>
-
+            <td>
 </td>
         </tr></table>
 
@@ -1035,9 +1054,9 @@ Type: <code>uint32</code>
 ### IcdInfo  {#IcdInfo data-text="IcdInfo"}
 
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=57)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=54)*
 
-<p>Information about an ICD implementation that can be used with a magma device.</p>
+<p>Information about an ICD implementation that can be used with a Magma device.</p>
 
 
 
@@ -1068,7 +1087,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Device_Query2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_Query2_Result data-text="Device_Query2_Result"}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=69)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=71)*
 
 
 
@@ -1092,7 +1111,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_QueryReturnsBuffer_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_QueryReturnsBuffer_Result data-text="Device_QueryReturnsBuffer_Result"}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=76)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=78)*
 
 
 
@@ -1122,7 +1141,7 @@ Type: <code>uint32</code>
 ### CommandBufferFlags [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CommandBufferFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=120)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=142)*
 
 
 
@@ -1139,7 +1158,7 @@ Type: <code>uint64</code>
 ### IcdFlags [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#IcdFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=52)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=49)*
 
 
 
@@ -1155,7 +1174,7 @@ Type: <code>uint32</code>
 ### MapFlags [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MapFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=111)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=132)*
 
 
 
@@ -1192,7 +1211,7 @@ Type: <code>uint64</code>
 ### ResultFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ResultFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=140)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=165)*
 
 
 
@@ -1213,16 +1232,17 @@ the GPU being in protected mode for part of the time.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ICD_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=50">MAX_ICD_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=47">MAX_ICD_COUNT</a></td>
             <td>
                     <code>8</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td>
+            <td><p>The maximum number of ICDs supported by a Magma system driver.</p>
+
 </td>
         </tr>
     <tr id="MAX_IMMEDIATE_COMMANDS_DATA_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=109">MAX_IMMEDIATE_COMMANDS_DATA_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=130">MAX_IMMEDIATE_COMMANDS_DATA_SIZE</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -1240,7 +1260,7 @@ the GPU being in protected mode for part of the time.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PerfCountPoolId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=138">PerfCountPoolId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=163">PerfCountPoolId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>Performance counter pools contain byte ranges of buffers. Whenever a performance counter dump is
