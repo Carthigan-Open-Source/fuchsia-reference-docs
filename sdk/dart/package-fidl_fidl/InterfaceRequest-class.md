@@ -17,7 +17,7 @@ messages from the FIDL interface T. A channel held by an interface request
 is not currently bound, which means messages cannot yet be exchanged with
 the channel's peer.</p>
 <p>To receive messages sent over the channel, bind the interface handle using
-<code>Binding&lt;T&gt;.bind</code> on a <code>TBinding</code> object, which you typically hold as a
+<a href="../package-fidl_fidl/Binding/bind.md">Binding&lt;T&gt;.bind</a> on a <code>TBinding</code> object, which you typically hold as a
 private member variable in a class that implements <code>T</code>.</p>
 <p>Example:</p>
 <pre class="language-dart"><code class="language-dart">class FooImpl extends Foo {
@@ -34,7 +34,7 @@ private member variable in a class that implements <code>T</code>.</p>
 }
 </code></pre>
 <p>To obtain an interface request to send over a channel, used the
-<code>ProxyController&lt;T&gt;.request</code> method on the <code>Proxy&lt;T&gt;.ctrl</code> property of an
+<a href="../package-fidl_fidl/ProxyController/request.md">ProxyController&lt;T&gt;.request</a> method on the <a href="../package-fidl_fidl/Proxy/ctrl.md">Proxy&lt;T&gt;.ctrl</a> property of an
 object of type <code>TProxy</code>.</p>
 <p>Example:</p>
 <pre class="language-dart"><code class="language-dart">FooProxy foo = new FooProxy();
