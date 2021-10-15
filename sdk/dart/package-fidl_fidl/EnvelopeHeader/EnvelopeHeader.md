@@ -9,7 +9,7 @@
 
 
 
-EnvelopeHeader(int numBytes, int numHandles, [EnvelopePresence](../../package-fidl_fidl/EnvelopePresence-class.md) presence, [EnvelopeContentLocation](../../package-fidl_fidl/EnvelopeContentLocation-class.md) contentLocation)
+EnvelopeHeader(int numBytes, int numHandles, [EnvelopePresence](../../package-fidl_fidl/EnvelopePresence.md) presence, [EnvelopeContentLocation](../../package-fidl_fidl/EnvelopeContentLocation.md) contentLocation)
 
 
 
