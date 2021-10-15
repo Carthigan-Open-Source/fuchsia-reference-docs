@@ -14,7 +14,7 @@
 
 ## Constants
 
-##### v1 const [WireFormat](../package-fidl_fidl/WireFormat-class.md)
+##### v1 const [WireFormat](../package-fidl_fidl/WireFormat.md)
 
 
 
@@ -23,7 +23,7 @@
 
 
 
-##### v2 const [WireFormat](../package-fidl_fidl/WireFormat-class.md)
+##### v2 const [WireFormat](../package-fidl_fidl/WireFormat.md)
 
 
 
@@ -32,12 +32,11 @@
 
 
 
-##### values const List&lt;[WireFormat](../package-fidl_fidl/WireFormat-class.md)>
+##### values const List&lt;[WireFormat](../package-fidl_fidl/WireFormat.md)>
 
 
 
 <p>A constant List of the values in this enum, in order of their declaration.</p>   
-
 
 
 
