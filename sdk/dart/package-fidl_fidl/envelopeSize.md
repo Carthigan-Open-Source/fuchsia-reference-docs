@@ -13,7 +13,7 @@
 
 
 int envelopeSize
-([WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat)
+([WireFormat](../package-fidl_fidl/WireFormat-class.md) wireFormat)
 
 
 
