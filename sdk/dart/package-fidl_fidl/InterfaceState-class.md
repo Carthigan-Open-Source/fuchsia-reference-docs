@@ -15,7 +15,7 @@
 
 ## Constants
 
-##### bound const [InterfaceState](../package-fidl_fidl/InterfaceState.md)
+##### bound const [InterfaceState](../package-fidl_fidl/InterfaceState-class.md)
 
 
 
@@ -24,7 +24,7 @@
 
 
 
-##### closed const [InterfaceState](../package-fidl_fidl/InterfaceState.md)
+##### closed const [InterfaceState](../package-fidl_fidl/InterfaceState-class.md)
 
 
 
@@ -33,7 +33,7 @@
 
 
 
-##### unbound const [InterfaceState](../package-fidl_fidl/InterfaceState.md)
+##### unbound const [InterfaceState](../package-fidl_fidl/InterfaceState-class.md)
 
 
 
@@ -42,11 +42,12 @@
 
 
 
-##### values const List&lt;[InterfaceState](../package-fidl_fidl/InterfaceState.md)>
+##### values const List&lt;[InterfaceState](../package-fidl_fidl/InterfaceState-class.md)>
 
 
 
 <p>A constant List of the values in this enum, in order of their declaration.</p>   
+
 
 
 
