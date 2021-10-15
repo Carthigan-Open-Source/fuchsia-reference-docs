@@ -2082,6 +2082,30 @@ Returns 0 if no deadline profile was selected.</p>
             </td>
         </tr></table>
 
+### UnregisterHandler {#ProfileProvider.UnregisterHandler}
+
+<p>Reset a thread's scheduling profile to the default.</p>
+
+
+#### Request {#ProfileProvider.UnregisterHandler_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>thread_handle</code></td>
+            <td>
+                <code>handle&lt;thread&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#ProfileProvider.UnregisterHandler_Response}
+&lt;EMPTY&gt;
+
 ## SessionAudioConsumerFactory {#SessionAudioConsumerFactory}
 *Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=11)*
 

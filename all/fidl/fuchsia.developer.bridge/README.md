@@ -1471,7 +1471,7 @@ to handle potential timeouts here otherwise it will wait indefinitely.</p>
         </tr></table>
 
 ## Tracing {#Tracing}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=40)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=49)*
 
 
 
@@ -2057,7 +2057,7 @@ file.</p>
 </table>
 
 ### Tracing_StartRecording_Response  {#Tracing_StartRecording_Response data-text="Tracing_StartRecording_Response"}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=49)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=60)*
 
 
 
@@ -2065,7 +2065,7 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### Tracing_StopRecording_Response  {#Tracing_StopRecording_Response data-text="Tracing_StopRecording_Response"}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=55)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=66)*
 
 
 
@@ -2343,7 +2343,8 @@ trace recording errors).</p>
         </tr><tr id="RecordingError.RECORDING_ALREADY_STARTED">
             <td><code>RECORDING_ALREADY_STARTED</code></td>
             <td><code>2</code></td>
-            <td><p>An error encountered if a trace recording has already been started.</p>
+            <td><p>An error encountered if a trace recording has already been started
+for a given Fuchsia target.</p>
 
 </td>
         </tr><tr id="RecordingError.RECORDING_STOP">
@@ -2352,6 +2353,20 @@ trace recording errors).</p>
             <td><p>An error encountered when attempting to stop a trace. This causes an
 immediate termination of the client channel, so the user should not
 attempt to run <code>StopRecording</code> again.</p>
+
+</td>
+        </tr><tr id="RecordingError.DUPLICATE_TRACE_FILE">
+            <td><code>DUPLICATE_TRACE_FILE</code></td>
+            <td><code>4</code></td>
+            <td><p>Error for when a trace file is already being written to by the tracing
+service.</p>
+
+</td>
+        </tr><tr id="RecordingError.NO_SUCH_TRACE_FILE">
+            <td><code>NO_SUCH_TRACE_FILE</code></td>
+            <td><code>5</code></td>
+            <td><p>When attempting to stop a trace, there were no active traces found for
+the given file.</p>
 
 </td>
         </tr></table>
@@ -3046,7 +3061,7 @@ port number has been set.</p>
 ### TraceOptions  {#TraceOptions data-text="TraceOptions"}
 
 
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=28)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=37)*
 
 <p>Covers how a trace will be run when invoking <code>StartRecording</code>.</p>
 
@@ -3883,7 +3898,7 @@ for testing.</p>
         </tr></table>
 
 ### Tracing_StartRecording_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Tracing_StartRecording_Result data-text="Tracing_StartRecording_Result"}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=49)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=60)*
 
 
 
@@ -3907,7 +3922,7 @@ for testing.</p>
         </tr></table>
 
 ### Tracing_StopRecording_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Tracing_StopRecording_Result data-text="Tracing_StopRecording_Result"}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=55)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=66)*
 
 
 
