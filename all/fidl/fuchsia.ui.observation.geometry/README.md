@@ -13,9 +13,9 @@
 
 <p>A method of obtaining view tree snapshots for a particular view, the &quot;context
 view&quot;, and its child views, if any. The returned data is a sequence of
-snapshots during the period of observation, which starts at the prior
-Watch() call's <a class='link' href='#epoch_end'>epoch_end</a> (or zx.time 0), and ending at the current
-<a class='link' href='#epoch_end'>epoch_end</a>. The timebase is ZX_CLOCK_MONOTONIC.</p>
+snapshots during the period of observation, which starts at the client's
+prior Watch() call's <a class='link' href='#epoch_end'>epoch_end</a> (or zx.time 0), and ending at the
+current <a class='link' href='#epoch_end'>epoch_end</a>. The timebase is ZX_CLOCK_MONOTONIC.</p>
 <p>Usage note. With this protocol, a client can watch for changes to the view
 tree over which it has authority. For example, if a client owns view A, then
 A serves as the context view for A's subtree (i.e., a &quot;root view&quot;), where A
