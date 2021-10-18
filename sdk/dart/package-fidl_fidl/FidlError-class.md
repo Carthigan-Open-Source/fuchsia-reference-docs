@@ -25,14 +25,14 @@
 
 ## Constructors
 
-[FidlError](../package-fidl_fidl/FidlError/FidlError.md) (String message, [[FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md) code = FidlErrorCode.unknown])
+[FidlError](../package-fidl_fidl/FidlError/FidlError.md) (String message, [[FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md) code = FidlErrorCode.unknown])
 
    _const_ 
 
 
 ## Properties
 
-##### [code](../package-fidl_fidl/FidlError/code.md) &#8594; [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+##### [code](../package-fidl_fidl/FidlError/code.md) &#8594; [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
 
