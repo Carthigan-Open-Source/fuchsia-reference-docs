@@ -10,7 +10,7 @@
 
 
 
-[WireFormat](../package-fidl_fidl/WireFormat.md) const kWireFormatDefault
+[WireFormat](../package-fidl_fidl/WireFormat-class.md) const kWireFormatDefault
   
 
 
