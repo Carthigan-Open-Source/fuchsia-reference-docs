@@ -29,10 +29,25 @@ avoid blocking their calling thread.</p>
 ### Mexec {#Admin.Mexec}
 
 <p>Performs a kernel mexec.</p>
+<p>It is expected that the ZBI items specified by
+<code>zx_system_mexec_payload_get()</code> have not yet been appended to the
+provided data ZBI.</p>
 
 
 #### Request {#Admin.Mexec_Request}
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>kernel_zbi</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>data_zbi</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr></table>
 
 
 #### Response {#Admin.Mexec_Response}
@@ -166,7 +181,7 @@ avoid blocking their calling thread.</p>
         </tr></table>
 
 ## RebootMethodsWatcher {#RebootMethodsWatcher}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=96)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=103)*
 
 <p>Allows components to be notified when Reboot related methods are called. Watchers will be given
 'MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS' to return before the system power state is changed.
@@ -193,7 +208,7 @@ or the timeout expires, the channel will be closed by the client of RebootMethod
 &lt;EMPTY&gt;
 
 ## RebootMethodsWatcherRegister {#RebootMethodsWatcherRegister}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=81)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=88)*
 
 <p>Allows components to register a callback that will be executed when a Reboot method is called.
 The main purpose of this protocol is to be able to track reboot reasons. Consider relying on
@@ -225,7 +240,7 @@ the chance to respond.</p>
 ## **STRUCTS**
 
 ### Admin_Mexec_Response  {#Admin_Mexec_Response data-text="Admin_Mexec_Response"}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=71)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=78)*
 
 
 
@@ -273,7 +288,7 @@ the chance to respond.</p>
 &lt;EMPTY&gt;
 
 ### Admin_SuspendToRam_Response  {#Admin_SuspendToRam_Response data-text="Admin_SuspendToRam_Response"}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=73)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=80)*
 
 
 
@@ -400,7 +415,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Admin_Mexec_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Admin_Mexec_Result data-text="Admin_Mexec_Result"}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=71)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=78)*
 
 
 
@@ -544,7 +559,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Admin_SuspendToRam_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Admin_SuspendToRam_Result data-text="Admin_SuspendToRam_Result"}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=73)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=80)*
 
 
 

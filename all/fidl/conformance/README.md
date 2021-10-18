@@ -293,7 +293,7 @@
 </table>
 
 ### EnvelopeInliningTestUnionStruct [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EnvelopeInliningTestUnionStruct data-text="EnvelopeInliningTestUnionStruct"}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=60)*
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=69)*
 
 
 
@@ -1627,7 +1627,7 @@
 </table>
 
 ### MutualRecursionUnionStruct  {#MutualRecursionUnionStruct data-text="MutualRecursionUnionStruct"}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=50)*
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=59)*
 
 
 
@@ -3171,7 +3171,7 @@
 </table>
 
 ### RecursiveVectorUnionStruct  {#RecursiveVectorUnionStruct data-text="RecursiveVectorUnionStruct"}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=40)*
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=49)*
 
 
 
@@ -3703,7 +3703,7 @@
 </table>
 
 ### ReverseOrdinalUnionStruct  {#ReverseOrdinalUnionStruct data-text="ReverseOrdinalUnionStruct"}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=30)*
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=39)*
 
 
 
@@ -6166,6 +6166,24 @@
         </tr>
 </table>
 
+### Uint8UnionStruct  {#Uint8UnionStruct data-text="Uint8UnionStruct"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=27)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint8UnionStruct.u">
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#Uint8Union'>Uint8Union</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### UnionInlinePaddingStruct  {#UnionInlinePaddingStruct data-text="UnionInlinePaddingStruct"}
 *Defined in [conformance/padding.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/padding.test.fidl;l=225)*
 
@@ -8089,7 +8107,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### EnvelopeInliningTestUnion [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EnvelopeInliningTestUnion data-text="EnvelopeInliningTestUnion"}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=54)*
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=63)*
 
 
 
@@ -8225,7 +8243,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### MutualRecursionUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MutualRecursionUnion data-text="MutualRecursionUnion"}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=45)*
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=54)*
 
 
 
@@ -8273,7 +8291,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RecursiveVectorUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RecursiveVectorUnion data-text="RecursiveVectorUnion"}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=35)*
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=44)*
 
 
 
@@ -8313,7 +8331,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### ReverseOrdinalUnion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ReverseOrdinalUnion data-text="ReverseOrdinalUnion"}
-*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=23)*
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=32)*
 
 
 
@@ -8587,6 +8605,30 @@ Type: <code>uint32</code>
             <td><code>u8</code></td>
             <td>
                 <code>uint8</code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Uint8Union [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Uint8Union data-text="Uint8Union"}
+*Defined in [conformance/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/union.test.fidl;l=22)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Uint8Union.uint8_value">
+            <td>1</td>
+            <td><code>uint8_value</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Uint8Union.empty_struct">
+            <td>2</td>
+            <td><code>empty_struct</code></td>
+            <td>
+                <code><a class='link' href='#EmptyStruct'>EmptyStruct</a></code>
             </td>
             <td>
 </td>

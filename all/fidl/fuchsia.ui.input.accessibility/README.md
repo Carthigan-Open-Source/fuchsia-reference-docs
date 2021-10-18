@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## PointerEventListener {#PointerEventListener}
-*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl;l=63)*
+*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl;l=65)*
 
 <p>A PointerEventListener receives pointer events and decides to consume them
 or not.
@@ -91,6 +91,15 @@ now, only one listener is allowed and the first to register is honored.</p>
         </tr></table>
 
 
+#### Response {#PointerEventRegistry.Register_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>success</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
 
 
 
