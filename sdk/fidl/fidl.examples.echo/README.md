@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fidl.examples.echo/echo.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:garnet/examples/fidl/services/echo.test.fidl;l=12)*
+*Defined in [fidl.examples.echo/echo.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/legacy/services/echo.test.fidl;l=12)*
 
 
 
