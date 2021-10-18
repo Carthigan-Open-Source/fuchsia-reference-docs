@@ -2,14 +2,14 @@
 
 [TOC]
 
-# fuchsia.realm.builder
+# fuchsia.component.test
 
 
 
 ## **PROTOCOLS**
 
-## FrameworkIntermediary {#FrameworkIntermediary}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=171)*
+## RealmBuilder {#RealmBuilder}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=171)*
 
 <p>This stateful protocol can be used to construct a new component realm at
 runtime. This new realm is built iteratively by calling the methods on this
@@ -20,33 +20,33 @@ connection.</p>
 to produce a URL which can be used to create the component.</p>
 
 
-### Commit {#FrameworkIntermediary.Commit}
+### Commit {#RealmBuilder.Commit}
 
 <p>Assembles the realm being constructed and returns the URL for the root
 component in the realm, which may then be used to create a new component
 in any collection where fuchsia-test-component is properly set up.</p>
 
 
-#### Request {#FrameworkIntermediary.Commit_Request}
+#### Request {#RealmBuilder.Commit_Request}
 &lt;EMPTY&gt;
 
 
-#### Response {#FrameworkIntermediary.Commit_Response}
+#### Response {#RealmBuilder.Commit_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_Commit_Result'>FrameworkIntermediary_Commit_Result</a></code>
+                <code><a class='link' href='#RealmBuilder_Commit_Result'>RealmBuilder_Commit_Result</a></code>
             </td>
         </tr></table>
 
-### Contains {#FrameworkIntermediary.Contains}
+### Contains {#RealmBuilder.Contains}
 
 <p>Returns true if the component exists in this realm.</p>
 
 
-#### Request {#FrameworkIntermediary.Contains_Request}
+#### Request {#RealmBuilder.Contains_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -57,7 +57,7 @@ in any collection where fuchsia-test-component is properly set up.</p>
         </tr></table>
 
 
-#### Response {#FrameworkIntermediary.Contains_Response}
+#### Response {#RealmBuilder.Contains_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -67,7 +67,7 @@ in any collection where fuchsia-test-component is properly set up.</p>
             </td>
         </tr></table>
 
-### GetComponentDecl {#FrameworkIntermediary.GetComponentDecl}
+### GetComponentDecl {#RealmBuilder.GetComponentDecl}
 
 <p>Returns the current value of a component decl in the realm being
 constructed. Note that this cannot retrieve decls through external
@@ -76,7 +76,7 @@ and then <code>GetComponentDecl</code> is called with the same moniker, an error
 will be returned.</p>
 
 
-#### Request {#FrameworkIntermediary.GetComponentDecl_Request}
+#### Request {#RealmBuilder.GetComponentDecl_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -87,20 +87,20 @@ will be returned.</p>
         </tr></table>
 
 
-#### Response {#FrameworkIntermediary.GetComponentDecl_Response}
+#### Response {#RealmBuilder.GetComponentDecl_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_GetComponentDecl_Result'>FrameworkIntermediary_GetComponentDecl_Result</a></code>
+                <code><a class='link' href='#RealmBuilder_GetComponentDecl_Result'>RealmBuilder_GetComponentDecl_Result</a></code>
             </td>
         </tr></table>
 
-### Init {#FrameworkIntermediary.Init}
+### Init {#RealmBuilder.Init}
 
 <p>Initializes this connection to the framework intermediary. This function
-should be called at the stat of every new FrameworkIntermediary
+should be called at the stat of every new RealmBuilder
 connection, with the <code>pkg_dir_handle</code> argument providing a connection
 to the test's package with rx* permissions. Components that are added
 with a relative URL are loaded from this directory handle. If this call
@@ -108,7 +108,7 @@ is not made, any call to SetComponent with a relative URL will return an
 error.</p>
 
 
-#### Request {#FrameworkIntermediary.Init_Request}
+#### Request {#RealmBuilder.Init_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -119,23 +119,23 @@ error.</p>
         </tr></table>
 
 
-#### Response {#FrameworkIntermediary.Init_Response}
+#### Response {#RealmBuilder.Init_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_Init_Result'>FrameworkIntermediary_Init_Result</a></code>
+                <code><a class='link' href='#RealmBuilder_Init_Result'>RealmBuilder_Init_Result</a></code>
             </td>
         </tr></table>
 
-### MarkAsEager {#FrameworkIntermediary.MarkAsEager}
+### MarkAsEager {#RealmBuilder.MarkAsEager}
 
 <p>Marks the component and any ancestors of it as eager, ensuring that the
 component is started immediately once the realm is bound to.</p>
 
 
-#### Request {#FrameworkIntermediary.MarkAsEager_Request}
+#### Request {#RealmBuilder.MarkAsEager_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -146,17 +146,17 @@ component is started immediately once the realm is bound to.</p>
         </tr></table>
 
 
-#### Response {#FrameworkIntermediary.MarkAsEager_Response}
+#### Response {#RealmBuilder.MarkAsEager_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_MarkAsEager_Result'>FrameworkIntermediary_MarkAsEager_Result</a></code>
+                <code><a class='link' href='#RealmBuilder_MarkAsEager_Result'>RealmBuilder_MarkAsEager_Result</a></code>
             </td>
         </tr></table>
 
-### OnMockRunRequest {#FrameworkIntermediary.OnMockRunRequest}
+### OnMockRunRequest {#RealmBuilder.OnMockRunRequest}
 
 <p>The component framework is requesting that a mock component start
 running</p>
@@ -164,7 +164,7 @@ running</p>
 
 
 
-#### Response {#FrameworkIntermediary.OnMockRunRequest_Response}
+#### Response {#RealmBuilder.OnMockRunRequest_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -179,7 +179,7 @@ running</p>
             </td>
         </tr></table>
 
-### OnMockStopRequest {#FrameworkIntermediary.OnMockStopRequest}
+### OnMockStopRequest {#RealmBuilder.OnMockStopRequest}
 
 <p>The component framework is requesting that a mock component stop
 running</p>
@@ -187,7 +187,7 @@ running</p>
 
 
 
-#### Response {#FrameworkIntermediary.OnMockStopRequest_Response}
+#### Response {#RealmBuilder.OnMockStopRequest_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -197,7 +197,7 @@ running</p>
             </td>
         </tr></table>
 
-### RouteCapability {#FrameworkIntermediary.RouteCapability}
+### RouteCapability {#RealmBuilder.RouteCapability}
 
 <p>Adds a capability route to the realm being constructed, adding any
 necessary offers, exposes, uses, and capability declarations to any
@@ -208,7 +208,7 @@ returned some of the components in the route may have been updated while
 others were not.</p>
 
 
-#### Request {#FrameworkIntermediary.RouteCapability_Request}
+#### Request {#RealmBuilder.RouteCapability_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -219,17 +219,17 @@ others were not.</p>
         </tr></table>
 
 
-#### Response {#FrameworkIntermediary.RouteCapability_Response}
+#### Response {#RealmBuilder.RouteCapability_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_RouteCapability_Result'>FrameworkIntermediary_RouteCapability_Result</a></code>
+                <code><a class='link' href='#RealmBuilder_RouteCapability_Result'>RealmBuilder_RouteCapability_Result</a></code>
             </td>
         </tr></table>
 
-### SetComponent {#FrameworkIntermediary.SetComponent}
+### SetComponent {#RealmBuilder.SetComponent}
 
 <p>Sets the component to the provided component source. If the source is
 a <code>Component::decl</code> then a new node is added to the internal tree
@@ -240,7 +240,7 @@ added. If a different component already exists under this moniker,
 then it is replaced.</p>
 
 
-#### Request {#FrameworkIntermediary.SetComponent_Request}
+#### Request {#RealmBuilder.SetComponent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -256,17 +256,17 @@ then it is replaced.</p>
         </tr></table>
 
 
-#### Response {#FrameworkIntermediary.SetComponent_Response}
+#### Response {#RealmBuilder.SetComponent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_SetComponent_Result'>FrameworkIntermediary_SetComponent_Result</a></code>
+                <code><a class='link' href='#RealmBuilder_SetComponent_Result'>RealmBuilder_SetComponent_Result</a></code>
             </td>
         </tr></table>
 
-### SetMockComponent {#FrameworkIntermediary.SetMockComponent}
+### SetMockComponent {#RealmBuilder.SetMockComponent}
 
 <p>Sets the component to be a mock component. A new Component decl is
 generated for the component, and assigned a new mock id. This id is
@@ -274,7 +274,7 @@ returned by this function, and when the mock component should start
 running a new OnMockRunRequest is issued with this same id.</p>
 
 
-#### Request {#FrameworkIntermediary.SetMockComponent_Request}
+#### Request {#RealmBuilder.SetMockComponent_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -285,13 +285,13 @@ running a new OnMockRunRequest is issued with this same id.</p>
         </tr></table>
 
 
-#### Response {#FrameworkIntermediary.SetMockComponent_Response}
+#### Response {#RealmBuilder.SetMockComponent_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_SetMockComponent_Result'>FrameworkIntermediary_SetMockComponent_Result</a></code>
+                <code><a class='link' href='#RealmBuilder_SetMockComponent_Result'>RealmBuilder_SetMockComponent_Result</a></code>
             </td>
         </tr></table>
 
@@ -300,7 +300,7 @@ running a new OnMockRunRequest is issued with this same id.</p>
 ## **STRUCTS**
 
 ### AboveRoot  {#AboveRoot data-text="AboveRoot"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=156)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=156)*
 
 <p>The capability route's endpoint exists above the constructed realm, and is
 offered to the realm's collection or will be accessed by the parent using
@@ -311,7 +311,7 @@ offered to the realm's collection or will be accessed by the parent using
 &lt;EMPTY&gt;
 
 ### Debug  {#Debug data-text="Debug"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=160)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=160)*
 
 <p>The capability route's endpoint exists in the environment and is offered as
 &quot;debug&quot;.</p>
@@ -320,14 +320,14 @@ offered to the realm's collection or will be accessed by the parent using
 
 &lt;EMPTY&gt;
 
-### FrameworkIntermediary_Commit_Response  {#FrameworkIntermediary_Commit_Response data-text="FrameworkIntermediary_Commit_Response"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=243)*
+### RealmBuilder_Commit_Response  {#RealmBuilder_Commit_Response data-text="RealmBuilder_Commit_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=243)*
 
 
 
 
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameworkIntermediary_Commit_Response.root_component_url">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RealmBuilder_Commit_Response.root_component_url">
             <td><code>root_component_url</code></td>
             <td>
                 <code>string[4096]</code>
@@ -338,14 +338,14 @@ offered to the realm's collection or will be accessed by the parent using
         </tr>
 </table>
 
-### FrameworkIntermediary_GetComponentDecl_Response  {#FrameworkIntermediary_GetComponentDecl_Response data-text="FrameworkIntermediary_GetComponentDecl_Response"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=212)*
+### RealmBuilder_GetComponentDecl_Response  {#RealmBuilder_GetComponentDecl_Response data-text="RealmBuilder_GetComponentDecl_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=212)*
 
 
 
 
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameworkIntermediary_GetComponentDecl_Response.component_decl">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RealmBuilder_GetComponentDecl_Response.component_decl">
             <td><code>component_decl</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Component'>Component</a></code>
@@ -356,46 +356,46 @@ offered to the realm's collection or will be accessed by the parent using
         </tr>
 </table>
 
-### FrameworkIntermediary_Init_Response  {#FrameworkIntermediary_Init_Response data-text="FrameworkIntermediary_Init_Response"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=181)*
+### RealmBuilder_Init_Response  {#RealmBuilder_Init_Response data-text="RealmBuilder_Init_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=181)*
 
 
 
 
 &lt;EMPTY&gt;
 
-### FrameworkIntermediary_MarkAsEager_Response  {#FrameworkIntermediary_MarkAsEager_Response data-text="FrameworkIntermediary_MarkAsEager_Response"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=231)*
+### RealmBuilder_MarkAsEager_Response  {#RealmBuilder_MarkAsEager_Response data-text="RealmBuilder_MarkAsEager_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=231)*
 
 
 
 
 &lt;EMPTY&gt;
 
-### FrameworkIntermediary_RouteCapability_Response  {#FrameworkIntermediary_RouteCapability_Response data-text="FrameworkIntermediary_RouteCapability_Response"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=225)*
+### RealmBuilder_RouteCapability_Response  {#RealmBuilder_RouteCapability_Response data-text="RealmBuilder_RouteCapability_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=225)*
 
 
 
 
 &lt;EMPTY&gt;
 
-### FrameworkIntermediary_SetComponent_Response  {#FrameworkIntermediary_SetComponent_Response data-text="FrameworkIntermediary_SetComponent_Response"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=193)*
+### RealmBuilder_SetComponent_Response  {#RealmBuilder_SetComponent_Response data-text="RealmBuilder_SetComponent_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=193)*
 
 
 
 
 &lt;EMPTY&gt;
 
-### FrameworkIntermediary_SetMockComponent_Response  {#FrameworkIntermediary_SetMockComponent_Response data-text="FrameworkIntermediary_SetMockComponent_Response"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=201)*
+### RealmBuilder_SetMockComponent_Response  {#RealmBuilder_SetMockComponent_Response data-text="RealmBuilder_SetMockComponent_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=201)*
 
 
 
 
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameworkIntermediary_SetMockComponent_Response.mock_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RealmBuilder_SetMockComponent_Response.mock_id">
             <td><code>mock_id</code></td>
             <td>
                 <code>string[1000]</code>
@@ -413,7 +413,7 @@ offered to the realm's collection or will be accessed by the parent using
 ### RealmBuilderError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RealmBuilderError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=14)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=14)*
 
 
 
@@ -550,7 +550,7 @@ RealmBuilder.</p>
 ### CapabilityRoute  {#CapabilityRoute data-text="CapabilityRoute"}
 
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=104)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=104)*
 
 <p>A capability route, denoting where a capability comes from and where it goes
 to.</p>
@@ -602,7 +602,7 @@ will not be modified.</p>
 ### DirectoryCapability  {#DirectoryCapability data-text="DirectoryCapability"}
 
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=133)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=133)*
 
 <p>A directory capability</p>
 
@@ -639,7 +639,7 @@ will not be modified.</p>
 ### MockComponentStartInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MockComponentStartInfo data-text="MockComponentStartInfo"}
 
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=87)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=87)*
 
 <p>The handles a mock component uses to consume capabilities from and provide
 capabilities to the framework.</p>
@@ -669,7 +669,7 @@ capabilities to the framework.</p>
 ### ProtocolCapability  {#ProtocolCapability data-text="ProtocolCapability"}
 
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=128)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=128)*
 
 <p>A protocol capability</p>
 
@@ -690,7 +690,7 @@ capabilities to the framework.</p>
 ### StorageCapability  {#StorageCapability data-text="StorageCapability"}
 
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=140)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=140)*
 
 <p>A storage capability</p>
 
@@ -721,7 +721,7 @@ capabilities to the framework.</p>
 ## **UNIONS**
 
 ### Capability [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Capability data-text="Capability"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=121)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=121)*
 
 <p>A capability to be routed</p>
 
@@ -754,7 +754,7 @@ capabilities to the framework.</p>
         </tr></table>
 
 ### Component [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Component data-text="Component"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=96)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=96)*
 
 <p>A component to be added to the realm, which is either a component
 declaration that RealmBuilder should provide or an external URL that should
@@ -788,21 +788,21 @@ be referenced in a child decl.</p>
 </td>
         </tr></table>
 
-### FrameworkIntermediary_Commit_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FrameworkIntermediary_Commit_Result data-text="FrameworkIntermediary_Commit_Result"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=243)*
+### RealmBuilder_Commit_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_Commit_Result data-text="RealmBuilder_Commit_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=243)*
 
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_Commit_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_Commit_Result.response">
             <td>1</td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_Commit_Response'>FrameworkIntermediary_Commit_Response</a></code>
+                <code><a class='link' href='#RealmBuilder_Commit_Response'>RealmBuilder_Commit_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="FrameworkIntermediary_Commit_Result.err">
+        </tr><tr id="RealmBuilder_Commit_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
@@ -812,21 +812,21 @@ be referenced in a child decl.</p>
 </td>
         </tr></table>
 
-### FrameworkIntermediary_GetComponentDecl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FrameworkIntermediary_GetComponentDecl_Result data-text="FrameworkIntermediary_GetComponentDecl_Result"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=212)*
+### RealmBuilder_GetComponentDecl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_GetComponentDecl_Result data-text="RealmBuilder_GetComponentDecl_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=212)*
 
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_GetComponentDecl_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_GetComponentDecl_Result.response">
             <td>1</td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_GetComponentDecl_Response'>FrameworkIntermediary_GetComponentDecl_Response</a></code>
+                <code><a class='link' href='#RealmBuilder_GetComponentDecl_Response'>RealmBuilder_GetComponentDecl_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="FrameworkIntermediary_GetComponentDecl_Result.err">
+        </tr><tr id="RealmBuilder_GetComponentDecl_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
@@ -836,21 +836,21 @@ be referenced in a child decl.</p>
 </td>
         </tr></table>
 
-### FrameworkIntermediary_Init_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FrameworkIntermediary_Init_Result data-text="FrameworkIntermediary_Init_Result"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=181)*
+### RealmBuilder_Init_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_Init_Result data-text="RealmBuilder_Init_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=181)*
 
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_Init_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_Init_Result.response">
             <td>1</td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_Init_Response'>FrameworkIntermediary_Init_Response</a></code>
+                <code><a class='link' href='#RealmBuilder_Init_Response'>RealmBuilder_Init_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="FrameworkIntermediary_Init_Result.err">
+        </tr><tr id="RealmBuilder_Init_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
@@ -860,21 +860,21 @@ be referenced in a child decl.</p>
 </td>
         </tr></table>
 
-### FrameworkIntermediary_MarkAsEager_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FrameworkIntermediary_MarkAsEager_Result data-text="FrameworkIntermediary_MarkAsEager_Result"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=231)*
+### RealmBuilder_MarkAsEager_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_MarkAsEager_Result data-text="RealmBuilder_MarkAsEager_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=231)*
 
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_MarkAsEager_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_MarkAsEager_Result.response">
             <td>1</td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_MarkAsEager_Response'>FrameworkIntermediary_MarkAsEager_Response</a></code>
+                <code><a class='link' href='#RealmBuilder_MarkAsEager_Response'>RealmBuilder_MarkAsEager_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="FrameworkIntermediary_MarkAsEager_Result.err">
+        </tr><tr id="RealmBuilder_MarkAsEager_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
@@ -884,21 +884,21 @@ be referenced in a child decl.</p>
 </td>
         </tr></table>
 
-### FrameworkIntermediary_RouteCapability_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FrameworkIntermediary_RouteCapability_Result data-text="FrameworkIntermediary_RouteCapability_Result"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=225)*
+### RealmBuilder_RouteCapability_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_RouteCapability_Result data-text="RealmBuilder_RouteCapability_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=225)*
 
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_RouteCapability_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_RouteCapability_Result.response">
             <td>1</td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_RouteCapability_Response'>FrameworkIntermediary_RouteCapability_Response</a></code>
+                <code><a class='link' href='#RealmBuilder_RouteCapability_Response'>RealmBuilder_RouteCapability_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="FrameworkIntermediary_RouteCapability_Result.err">
+        </tr><tr id="RealmBuilder_RouteCapability_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
@@ -908,21 +908,21 @@ be referenced in a child decl.</p>
 </td>
         </tr></table>
 
-### FrameworkIntermediary_SetComponent_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FrameworkIntermediary_SetComponent_Result data-text="FrameworkIntermediary_SetComponent_Result"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=193)*
+### RealmBuilder_SetComponent_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_SetComponent_Result data-text="RealmBuilder_SetComponent_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=193)*
 
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_SetComponent_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_SetComponent_Result.response">
             <td>1</td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_SetComponent_Response'>FrameworkIntermediary_SetComponent_Response</a></code>
+                <code><a class='link' href='#RealmBuilder_SetComponent_Response'>RealmBuilder_SetComponent_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="FrameworkIntermediary_SetComponent_Result.err">
+        </tr><tr id="RealmBuilder_SetComponent_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
@@ -932,21 +932,21 @@ be referenced in a child decl.</p>
 </td>
         </tr></table>
 
-### FrameworkIntermediary_SetMockComponent_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FrameworkIntermediary_SetMockComponent_Result data-text="FrameworkIntermediary_SetMockComponent_Result"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=201)*
+### RealmBuilder_SetMockComponent_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_SetMockComponent_Result data-text="RealmBuilder_SetMockComponent_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=201)*
 
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FrameworkIntermediary_SetMockComponent_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_SetMockComponent_Result.response">
             <td>1</td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#FrameworkIntermediary_SetMockComponent_Response'>FrameworkIntermediary_SetMockComponent_Response</a></code>
+                <code><a class='link' href='#RealmBuilder_SetMockComponent_Response'>RealmBuilder_SetMockComponent_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="FrameworkIntermediary_SetMockComponent_Result.err">
+        </tr><tr id="RealmBuilder_SetMockComponent_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
@@ -957,7 +957,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### RouteEndpoint [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RouteEndpoint data-text="RouteEndpoint"}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=147)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=147)*
 
 <p>The endpoint of a capability route, describing either the provider or
 consumer of a capability.</p>
@@ -998,7 +998,7 @@ consumer of a capability.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_LEN_ROUTE_ENDPOINTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=83">MAX_LEN_ROUTE_ENDPOINTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=83">MAX_LEN_ROUTE_ENDPOINTS</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -1007,7 +1007,7 @@ consumer of a capability.</p>
 </td>
         </tr>
     <tr id="MAX_MOCK_ID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=82">MAX_MOCK_ID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=82">MAX_MOCK_ID_LENGTH</a></td>
             <td>
                     <code>1000</code>
                 </td>

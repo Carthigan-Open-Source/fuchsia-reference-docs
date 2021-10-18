@@ -224,6 +224,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.component.test/index">fuchsia.component.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.component.types/index">fuchsia.component.types</a></td>
     <td></td>
 </tr>
@@ -1182,10 +1186,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.process.lifecycle/index">fuchsia.process.lifecycle</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.realm.builder/index">fuchsia.realm.builder</a></td>
     <td></td>
 </tr>
 <tr>

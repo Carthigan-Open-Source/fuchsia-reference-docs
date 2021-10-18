@@ -107,6 +107,8 @@ toc:
     path: /reference/fidl/fuchsia.component.internal
   - title: fuchsia.component.runner
     path: /reference/fidl/fuchsia.component.runner
+  - title: fuchsia.component.test
+    path: /reference/fidl/fuchsia.component.test
   - title: fuchsia.component.types
     path: /reference/fidl/fuchsia.component.types
   - title: fuchsia.data
@@ -577,8 +579,6 @@ toc:
     path: /reference/fidl/fuchsia.process
   - title: fuchsia.process.lifecycle
     path: /reference/fidl/fuchsia.process.lifecycle
-  - title: fuchsia.realm.builder
-    path: /reference/fidl/fuchsia.realm.builder
   - title: fuchsia.recovery
     path: /reference/fidl/fuchsia.recovery
   - title: fuchsia.recovery.policy
