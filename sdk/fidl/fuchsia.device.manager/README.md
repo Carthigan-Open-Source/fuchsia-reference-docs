@@ -848,6 +848,36 @@ rebinds them once the Driver Host has restarted.</p>
 system state transition.</p>
 
 
+### SetMexecZbis {#SystemStateTransition.SetMexecZbis}
+
+
+
+#### Request {#SystemStateTransition.SetMexecZbis_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>kernel_zbi</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>data_zbi</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#SystemStateTransition.SetMexecZbis_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SystemStateTransition_SetMexecZbis_Result'>SystemStateTransition_SetMexecZbis_Result</a></code>
+            </td>
+        </tr></table>
+
 ### SetTerminationSystemState {#SystemStateTransition.SetTerminationSystemState}
 
 <p>Sets and updates the termination SystemPowerState of driver_manager.
@@ -1445,6 +1475,14 @@ Each time the api is called the termination state is updated and cached.</p>
         </tr>
 </table>
 
+### SystemStateTransition_SetMexecZbis_Response  {#SystemStateTransition_SetMexecZbis_Response data-text="SystemStateTransition_SetMexecZbis_Response"}
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/system-state-transition.fidl;l=46)*
+
+
+
+
+&lt;EMPTY&gt;
+
 ### SystemStateTransition_SetTerminationSystemState_Response  {#SystemStateTransition_SetTerminationSystemState_Response data-text="SystemStateTransition_SetTerminationSystemState_Response"}
 *Defined in [fuchsia.device.manager/system-state-transition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/system-state-transition.fidl;l=23)*
 
@@ -1873,6 +1911,30 @@ fragments will match the original composite creation request.</p>
             <td><code>bool_value</code></td>
             <td>
                 <code>bool</code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### SystemStateTransition_SetMexecZbis_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SystemStateTransition_SetMexecZbis_Result data-text="SystemStateTransition_SetMexecZbis_Result"}
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/system-state-transition.fidl;l=46)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SystemStateTransition_SetMexecZbis_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SystemStateTransition_SetMexecZbis_Response'>SystemStateTransition_SetMexecZbis_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="SystemStateTransition_SetMexecZbis_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td>
 </td>
