@@ -675,6 +675,10 @@ toc:
     path: /reference/fidl/fidl.test.enumstrictflexible
   - title: fidl.test.error
     path: /reference/fidl/fidl.test.error
+  - title: fidl.test.errorsyntax
+    path: /reference/fidl/fidl.test.errorsyntax
+  - title: fidl.test.errorsyntax.parent
+    path: /reference/fidl/fidl.test.errorsyntax.parent
   - title: fidl.test.escaping
     path: /reference/fidl/fidl.test.escaping
   - title: fidl.test.example.codingtables
