@@ -86,7 +86,7 @@ _read / write, inherited-getter_
 
 
 
-##### [wireFormat](../package-fidl_fidl/OutgoingMessage/wireFormat.md) &#8594; [WireFormat](../package-fidl_fidl/WireFormat.md)
+##### [wireFormat](../package-fidl_fidl/OutgoingMessage/wireFormat.md) &#8594; [WireFormat](../package-fidl_fidl/WireFormat-class.md)
 
 
 
