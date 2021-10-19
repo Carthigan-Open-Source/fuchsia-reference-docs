@@ -11,7 +11,7 @@
 
 
 
-<p>The object that <code>ProxyController&lt;T&gt;.error</code> completes with when there is
+<p>The object that <a href="../package-fidl_fidl/ProxyController/error.md">ProxyController&lt;T&gt;.error</a> completes with when there is
 an error.</p>
 
 
