@@ -3030,10 +3030,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.realm.builder/index">fuchsia.realm.builder</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.recovery/index">fuchsia.recovery</a></td>
     <td></td>
 </tr>

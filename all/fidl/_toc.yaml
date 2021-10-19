@@ -1495,8 +1495,6 @@ toc:
     path: /reference/fidl/fuchsia.process
   - title: fuchsia.process.lifecycle
     path: /reference/fidl/fuchsia.process.lifecycle
-  - title: fuchsia.realm.builder
-    path: /reference/fidl/fuchsia.realm.builder
   - title: fuchsia.recovery
     path: /reference/fidl/fuchsia.recovery
   - title: fuchsia.recovery.policy
