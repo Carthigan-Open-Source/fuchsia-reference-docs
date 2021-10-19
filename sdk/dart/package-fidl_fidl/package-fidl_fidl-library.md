@@ -311,7 +311,7 @@ The control plane for an interface proxy. [...](../package-fidl_fidl/ProxyContro
 
 
 
-The object that <code>ProxyController&lt;T&gt;.error</code> completes with when there is
+The object that <a href="../package-fidl_fidl/ProxyController/error.md">ProxyController&lt;T&gt;.error</a> completes with when there is
 an error. 
 
 
@@ -580,7 +580,7 @@ payload bytes followed directly by handles.
 
 
 
-##### [kWireFormatDefault](../package-fidl_fidl/kWireFormatDefault-constant.md) const [WireFormat](../package-fidl_fidl/WireFormat-class.md)
+##### [kWireFormatDefault](../package-fidl_fidl/kWireFormatDefault-constant.md) const [WireFormat](../package-fidl_fidl/WireFormat.md)
 
 
 
@@ -652,7 +652,7 @@ popped from a List<fidltype>.</fidltype>
 
 
 
-##### [envelopeSize](../package-fidl_fidl/envelopeSize.md)([WireFormat](../package-fidl_fidl/WireFormat-class.md) wireFormat) int
+##### [envelopeSize](../package-fidl_fidl/envelopeSize.md)([WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat) int
 
 
 
@@ -700,35 +700,35 @@ Wraps work with common try/catch behaviour and timeline events.
 
 ## Enums
 
-##### [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation-class.md)
+##### [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation.md)
 
 
 
  
 
 
-##### [EnvelopePresence](../package-fidl_fidl/EnvelopePresence-class.md)
+##### [EnvelopePresence](../package-fidl_fidl/EnvelopePresence.md)
 
 
 
  
 
 
-##### [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+##### [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
 
  
 
 
-##### [InterfaceState](../package-fidl_fidl/InterfaceState-class.md)
+##### [InterfaceState](../package-fidl_fidl/InterfaceState.md)
 
 
 
 The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md">AsyncBinding</a> or <a href="../package-fidl_fidl/AsyncProxy-class.md">AsyncProxy</a> can be in. 
 
 
-##### [WireFormat](../package-fidl_fidl/WireFormat-class.md)
+##### [WireFormat](../package-fidl_fidl/WireFormat.md)
 
 
 
