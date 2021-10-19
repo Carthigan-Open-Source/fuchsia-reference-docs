@@ -10,7 +10,7 @@
 
 
 
-Stream&lt;[InterfaceState](../../package-fidl_fidl/InterfaceState.md)> stateChanges
+Stream&lt;[InterfaceState](../../package-fidl_fidl/InterfaceState-class.md)> stateChanges
   
 _inherited_
 
