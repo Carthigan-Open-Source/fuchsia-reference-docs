@@ -14,7 +14,7 @@
 
 ## Constants
 
-##### inline const [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation-class.md)
+##### inline const [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation.md)
 
 
 
@@ -23,7 +23,7 @@
 
 
 
-##### outOfLine const [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation-class.md)
+##### outOfLine const [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation.md)
 
 
 
@@ -32,12 +32,11 @@
 
 
 
-##### values const List&lt;[EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation-class.md)>
+##### values const List&lt;[EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation.md)>
 
 
 
 <p>A constant List of the values in this enum, in order of their declaration.</p>   
-
 
 
 
