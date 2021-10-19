@@ -315,7 +315,7 @@ remain open until the <a class='link' href='#Context'>Context</a> is destroyed.<
 
 
 ## Frame {#Frame}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=109)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=142)*
 
 
 
@@ -708,6 +708,16 @@ is no JavaScript snippet identified by <code>id</code>.</p>
 
 
 
+### ResetContentAreaSettings {#Frame.ResetContentAreaSettings}
+
+<p>Reset the Frame's |ContentAreaSettings| to default values.</p>
+
+
+#### Request {#Frame.ResetContentAreaSettings_Request}
+&lt;EMPTY&gt;
+
+
+
 ### SetBlockMediaLoading {#Frame.SetBlockMediaLoading}
 
 <p>Sets whether to block all HTMLMediaElements in the frame from fetching and loading media
@@ -752,6 +762,27 @@ resets logging to use the default <a class='link' href='../fuchsia.logger/'>fuch
             <td><code>sink</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a>?</code>
+            </td>
+        </tr></table>
+
+
+
+### SetContentAreaSettings {#Frame.SetContentAreaSettings}
+
+<p>Sets various settings for how web content should be run in the Frame. May be called at any
+time, including after the URL has loaded. Each call to SetContentAreaSettings() changes
+only the specified fields, overwriting any prior value.</p>
+<p>This method will fail with <code>ZX_ERR_NOT_SUPPORTED</code> if any value in <a class='link' href='#ContentAreaSettings'>ContentAreaSettings</a>
+is not supported by the Frame.</p>
+
+
+#### Request {#Frame.SetContentAreaSettings_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#ContentAreaSettings'>ContentAreaSettings</a></code>
             </td>
         </tr></table>
 
@@ -894,7 +925,7 @@ product of the scale set with this method and the scale provided by Scenic (see
 resolution at which the view is rendered. Native (non-web) UI elements, such as default
 scroll bars and default mouse cursor, are not scaled. User may zoom the page further when
 pinch-zoom is enabled (see <a class='link' href='#InputTypes.GESTURE_PINCH'>InputTypes.GESTURE_PINCH</a>).</p>
-
+<p><b>DEPRECATED </b>- use fuchsia.web.SetContentAreaSettings instead</p>
 
 #### Request {#Frame.SetPageScale_Request}
 <table>
@@ -965,7 +996,7 @@ Valid inputs are <code>LIGHT</code>, <code>DARK</code>, and <code>DEFAULT</code>
 Specifying <code>DEFAULT</code> means using the system settings, and requires that the <a class='link' href='#Context'>Context</a> have
 the <a class='link' href='#fuchsia.settings.Display'>fuchsia.settings.Display</a> service. If the service is not available, the <a class='link' href='#Frame'>Frame</a>
 will disconnect with <code>ZX_ERR_INVALID_ARGS</code>.</p>
-
+<p><b>DEPRECATED </b>- use fuchsia.web.SetContentAreaSettings instead</p>
 
 #### Request {#Frame.SetPreferredTheme_Request}
 <table>
@@ -1007,7 +1038,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 &lt;EMPTY&gt;
 
 ## FrameHost {#FrameHost}
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=276)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=277)*
 
 <p>Used by <a class='link' href='#Context'>Context</a> clients to delegate <a class='link' href='#Frame'>Frame</a> hosting capabilities to selected peers.</p>
 
@@ -1035,7 +1066,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=434)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=484)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -1274,7 +1305,7 @@ received. The returned <a class='link' href='#NavigationDecision'>NavigationDeci
         </tr></table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=464)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=514)*
 
 
 
@@ -1327,7 +1358,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_AddBeforeLoadJavaScript_Response  {#Frame_AddBeforeLoadJavaScript_Response data-text="Frame_AddBeforeLoadJavaScript_Response"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=225)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=258)*
 
 
 
@@ -1335,7 +1366,7 @@ the acknowledgement callback is invoked.</p>
 &lt;EMPTY&gt;
 
 ### Frame_ExecuteJavaScriptNoResult_Response  {#Frame_ExecuteJavaScriptNoResult_Response data-text="Frame_ExecuteJavaScriptNoResult_Response"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=202)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=235)*
 
 
 
@@ -1343,7 +1374,7 @@ the acknowledgement callback is invoked.</p>
 &lt;EMPTY&gt;
 
 ### Frame_ExecuteJavaScript_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Frame_ExecuteJavaScript_Response data-text="Frame_ExecuteJavaScript_Response"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=193)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=226)*
 
 
 
@@ -1361,7 +1392,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_PostMessage_Response  {#Frame_PostMessage_Response data-text="Frame_PostMessage_Response"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=249)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=282)*
 
 
 
@@ -1369,7 +1400,7 @@ the acknowledgement callback is invoked.</p>
 &lt;EMPTY&gt;
 
 ### MessagePort_PostMessage_Response  {#MessagePort_PostMessage_Response data-text="MessagePort_PostMessage_Response"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=444)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=494)*
 
 
 
@@ -1423,7 +1454,7 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
 ### AutoplayPolicy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AutoplayPolicy}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=285)*
+*Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=286)*
 
 <p>Specifies the policy for automatic (non user-initiated) playback of video and audio content.</p>
 
@@ -1721,6 +1752,72 @@ Type: <code>int32</code>
 
 
 ## **TABLES**
+
+### ContentAreaSettings  {#ContentAreaSettings data-text="ContentAreaSettings"}
+
+
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=111)*
+
+<p>Settings for the web content in the Frame. Popup Frames created by the Frame will have their
+settings initialized to the Frame's current settings.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="ContentAreaSettings.hide_scrollbars">
+            <td>1</td>
+            <td><code>hide_scrollbars</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Specifies whether scrollbars are hidden for the Frame. If omitted, the default is false.</p>
+
+</td>
+        </tr><tr id="ContentAreaSettings.autoplay_policy">
+            <td>2</td>
+            <td><code>autoplay_policy</code></td>
+            <td>
+                <code><a class='link' href='#AutoplayPolicy'>AutoplayPolicy</a></code>
+            </td>
+            <td><p>Specifies the autoplay policy for the Frame. If omitted, the default policy is
+<code>REQUIRE_USER_ACTIVATION</code>.</p>
+
+</td>
+        </tr><tr id="ContentAreaSettings.theme">
+            <td>3</td>
+            <td><code>theme</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.settings/'>fuchsia.settings</a>/<a class='link' href='../fuchsia.settings/#ThemeType'>ThemeType</a></code>
+            </td>
+            <td><p>Specifies the color theme reported to web content via the <code>prefers-color-scheme</code> media
+query.
+Valid inputs are <code>LIGHT</code>, <code>DARK</code>, and <code>DEFAULT</code>. If omitted, the default is LIGHT theme.
+Specifying <code>DEFAULT</code> means using the system settings, and requires that the <a class='link' href='#Context'>Context</a> have
+the <a class='link' href='#fuchsia.settings.Display'>fuchsia.settings.Display</a> service. If the service is not available, the <a class='link' href='#Frame'>Frame</a>
+will disconnect with <code>ZX_ERR_INVALID_ARGS</code>.</p>
+
+</td>
+        </tr><tr id="ContentAreaSettings.page_scale">
+            <td>4</td>
+            <td><code>page_scale</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Sets scale factor (zoom level) that should be applied to web content rendered in this
+frame. Values above 1.0 make all web content (including text and images) larger, while
+values below 1.0 will make it smaller. In other words, values above 1.0 are used to zoom in
+and values below 1.0 zoom out. The overall ratio between physical pixel and CSS pixel is a
+product of the scale set with this method and the scale provided by Scenic (see
+<a class='link' href='#fuchsia.ui.gfx.Metrics'>fuchsia.ui.gfx.Metrics</a>). That product is visible to the web content as
+<code>window.devicePixelRatio</code>. If omitted, the default is 1.0.</p>
+<p>This setting does not have any effect on the size of the view on the screen and the
+resolution at which the view is rendered. Native (non-web) UI elements, such as default
+scroll bars and default mouse cursor, are not scaled. User may zoom the page further when
+pinch-zoom is enabled (see <a class='link' href='#InputTypes.GESTURE_PINCH'>InputTypes.GESTURE_PINCH</a>).</p>
+
+</td>
+        </tr></table>
 
 ### ContentDirectoryProvider [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ContentDirectoryProvider data-text="ContentDirectoryProvider"}
 
@@ -2063,7 +2160,7 @@ Popup Frames created by the Frame will have a name derived from the parent Frame
 <code>REQUIRE_USER_ACTIVATION</code>.
 <a class='link' href='#CreateFrame'>CreateFrame</a> will fail with <code>ZX_ERR_NOT_SUPPORTED</code> if the value specified is not
 supported by the <a class='link' href='#Context'>Context</a>.</p>
-
+<p><b>DEPRECATED </b>- use fuchsia.web.SetContentAreaSettings instead</p>
 </td>
         </tr><tr id="CreateFrameParams.explicit_sites_filter_error_page">
             <td>4</td>
@@ -2086,7 +2183,7 @@ If set and such filtering is not supported, the <a class='link' href='#Frame'>Fr
 ### CreateView2Args [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateView2Args data-text="CreateView2Args"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=482)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=532)*
 
 <p>Args for Frame.CreateView2(), see above.</p>
 
@@ -2334,7 +2431,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 ### PopupFrameCreationInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PopupFrameCreationInfo data-text="PopupFrameCreationInfo"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=455)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=505)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -2659,7 +2756,7 @@ Requests are allowed by default.</p>
 ### WebMessage [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WebMessage data-text="WebMessage"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=412)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=462)*
 
 
 
@@ -2724,7 +2821,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### Frame_AddBeforeLoadJavaScript_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Frame_AddBeforeLoadJavaScript_Result data-text="Frame_AddBeforeLoadJavaScript_Result"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=225)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=258)*
 
 
 
@@ -2748,7 +2845,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### Frame_ExecuteJavaScriptNoResult_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Frame_ExecuteJavaScriptNoResult_Result data-text="Frame_ExecuteJavaScriptNoResult_Result"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=202)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=235)*
 
 
 
@@ -2772,7 +2869,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### Frame_ExecuteJavaScript_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Frame_ExecuteJavaScript_Result data-text="Frame_ExecuteJavaScript_Result"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=193)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=226)*
 
 
 
@@ -2796,7 +2893,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### Frame_PostMessage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Frame_PostMessage_Result data-text="Frame_PostMessage_Result"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=249)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=282)*
 
 
 
@@ -2820,7 +2917,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### IncomingTransferable [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#IncomingTransferable data-text="IncomingTransferable"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=427)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=477)*
 
 
 
@@ -2836,7 +2933,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### MessagePort_PostMessage_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MessagePort_PostMessage_Result data-text="MessagePort_PostMessage_Result"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=444)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=494)*
 
 
 
@@ -2912,7 +3009,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### OutgoingTransferable [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OutgoingTransferable data-text="OutgoingTransferable"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=423)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=473)*
 
 
 
@@ -3147,7 +3244,7 @@ Type: <code>uint64</code>
 ### NavigationEventListenerFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#NavigationEventListenerFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=476)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=526)*
 
 <p>Flags clients can set when connecting a <a class='link' href='#NavigationEventListener'>NavigationEventListener</a> to indicates interest in
 optional features.</p>
