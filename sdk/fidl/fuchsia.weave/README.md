@@ -791,7 +791,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>1</td>
             <td><code>hostname</code></td>
             <td>
-                <code>string[255]</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Hostname'>Hostname</a></code>
             </td>
             <td>
 </td>

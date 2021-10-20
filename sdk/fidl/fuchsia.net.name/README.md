@@ -44,7 +44,7 @@ server end of the protocol to be closed.</p>
         </tr></table>
 
 ## Lookup {#Lookup}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=36)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=24)*
 
 <p>Provides name and address resolution.</p>
 
@@ -88,7 +88,7 @@ per RFC 3490.</p>
     <tr>
             <td><code>hostname</code></td>
             <td>
-                <code><a class='link' href='#Hostname'>Hostname</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Hostname'>Hostname</a></code>
             </td>
         </tr><tr>
             <td><code>options</code></td>
@@ -185,7 +185,7 @@ conditions above.</li>
 &lt;EMPTY&gt;
 
 ### Lookup_LookupHostname_Response  {#Lookup_LookupHostname_Response data-text="Lookup_LookupHostname_Response"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=76)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=64)*
 
 
 
@@ -194,7 +194,7 @@ conditions above.</li>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Lookup_LookupHostname_Response.hostname">
             <td><code>hostname</code></td>
             <td>
-                <code><a class='link' href='#Hostname'>Hostname</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Hostname'>Hostname</a></code>
             </td>
             <td>
 </td>
@@ -203,7 +203,7 @@ conditions above.</li>
 </table>
 
 ### Lookup_LookupIp_Response  {#Lookup_LookupIp_Response data-text="Lookup_LookupIp_Response"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=64)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=52)*
 
 
 
@@ -227,7 +227,7 @@ conditions above.</li>
 ### LookupError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LookupError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=21)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=9)*
 
 <p>Lookup operation errors.</p>
 
@@ -343,7 +343,7 @@ was not encoded correctly, or was too long).</p>
 ### LookupIpOptions  {#LookupIpOptions data-text="LookupIpOptions"}
 
 
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=43)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=31)*
 
 
 
@@ -388,7 +388,7 @@ selection described in
 ### LookupResult  {#LookupResult data-text="LookupResult"}
 
 
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=65)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=53)*
 
 
 
@@ -515,7 +515,7 @@ preference, most preferred destination address first.</p>
         </tr></table>
 
 ### Lookup_LookupHostname_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Lookup_LookupHostname_Result data-text="Lookup_LookupHostname_Result"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=76)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=64)*
 
 
 
@@ -539,7 +539,7 @@ preference, most preferred destination address first.</p>
         </tr></table>
 
 ### Lookup_LookupIp_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Lookup_LookupIp_Result data-text="Lookup_LookupIp_Result"}
-*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=64)*
+*Defined in [fuchsia.net.name/lookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=52)*
 
 
 
@@ -566,38 +566,5 @@ preference, most preferred destination address first.</p>
 
 
 
-## **CONSTANTS**
 
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_HOSTNAME_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=9">MAX_HOSTNAME_SIZE</a></td>
-            <td>
-                    <code>255</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>The maximum length of a hostname, as per <a href="https://tools.ietf.org/html/rfc1035#section-2.3.4">RFC 1035 section 2.3.4</a>.</p>
-
-</td>
-        </tr>
-    
-</table>
-
-
-
-## **TYPE ALIASES**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Hostname">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup.fidl;l=18">Hostname</a></td>
-            <td>
-                <code>string</code>[<code><a class='link' href='#MAX_HOSTNAME_SIZE'>MAX_HOSTNAME_SIZE</a></code>]</td>
-            <td><p>A hostname.</p>
-<p>Although the maximum length of a domain or hostname is 255 characters,
-each label within a name must not be longer than 63 characters as per
-<a href="https://tools.ietf.org/html/rfc1035#section-2.3.4">RFC 1035 section 2.3.4</a>.
-A label in a host name is the alphanumeric characters or hyphens, seperated
-by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
-
-</td>
-        </tr></table>
 
