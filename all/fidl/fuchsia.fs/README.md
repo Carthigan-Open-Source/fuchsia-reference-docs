@@ -60,23 +60,12 @@ files and directories.</p>
 
 <p>Queries the filesystem.</p>
 <ul>
-<li><code>query</code> specifies the fields in <code>FilesystemInfo</code> that the caller is
-interested in.</li>
-</ul>
-<ul>
 <li><code>info</code> see <a class='link' href='../fuchsia.fs/'>fuchsia.fs</a>/<a class='link' href='../fuchsia.fs/#FilesystemInfo'>FilesystemInfo</a> for details on the fields.</li>
 </ul>
 
 
 #### Request {#Query.GetInfo_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>query</code></td>
-            <td>
-                <code><a class='link' href='#FilesystemInfoQuery'>FilesystemInfoQuery</a></code>
-            </td>
-        </tr></table>
+&lt;EMPTY&gt;
 
 
 #### Response {#Query.GetInfo_Response}
@@ -121,7 +110,7 @@ representing a connection to that node.</p>
 ## **STRUCTS**
 
 ### Query_GetInfo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Query_GetInfo_Response data-text="Query_GetInfo_Response"}
-*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=21)*
+*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=17)*
 
 
 
@@ -145,7 +134,7 @@ representing a connection to that node.</p>
 ### FsType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FsType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=120)*
+*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=78)*
 
 <p>The type of the filesystem.</p>
 <p>This enum should be flexible, to accommodate future additions.</p>
@@ -197,7 +186,7 @@ Type: <code>uint32</code>
 ### FilesystemInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FilesystemInfo data-text="FilesystemInfo"}
 
 
-*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=38)*
+*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=34)*
 
 <p>Information about a filesystem.</p>
 <p>If a particular field is not applicable or not supported, implementations
@@ -316,7 +305,7 @@ volume manager. Note that this value may change in the mean time.</p>
 ## **UNIONS**
 
 ### Query_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Query_GetInfo_Result data-text="Query_GetInfo_Result"}
-*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=21)*
+*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=17)*
 
 
 
@@ -341,95 +330,13 @@ volume manager. Note that this value may change in the mean time.</p>
 
 
 
-## **BITS**
-
-### FilesystemInfoQuery [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FilesystemInfoQuery}
-Type: <code>uint64</code>
-
-*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=79)*
-
-<p>When calling <a class='link' href='#Query.GetInfo'>Query.GetInfo</a>, set the corresponding bit to one
-to query a particular field.
-The elements here correspond one-to-one with <a class='link' href='#FilesystemInfo'>FilesystemInfo</a>.</p>
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FilesystemInfoQuery.TOTAL_BYTES">
-            <td>TOTAL_BYTES</td>
-            <td>1</td>
-            <td><p>Requests <a class='link' href='#FilesystemInfoQuery.total_bytes'>FilesystemInfoQuery.total_bytes</a>.</p>
-
-</td>
-        </tr><tr id="FilesystemInfoQuery.USED_BYTES">
-            <td>USED_BYTES</td>
-            <td>2</td>
-            <td><p>Requests <a class='link' href='#FilesystemInfoQuery.used_bytes'>FilesystemInfoQuery.used_bytes</a>.</p>
-
-</td>
-        </tr><tr id="FilesystemInfoQuery.TOTAL_NODES">
-            <td>TOTAL_NODES</td>
-            <td>4</td>
-            <td><p>Requests <a class='link' href='#FilesystemInfoQuery.total_nodes'>FilesystemInfoQuery.total_nodes</a>.</p>
-
-</td>
-        </tr><tr id="FilesystemInfoQuery.USED_NODES">
-            <td>USED_NODES</td>
-            <td>8</td>
-            <td><p>Requests <a class='link' href='#FilesystemInfoQuery.used_nodes'>FilesystemInfoQuery.used_nodes</a>.</p>
-
-</td>
-        </tr><tr id="FilesystemInfoQuery.FREE_SHARED_POOL_BYTES">
-            <td>FREE_SHARED_POOL_BYTES</td>
-            <td>16</td>
-            <td><p>Requests <a class='link' href='#FilesystemInfoQuery.free_shared_pool_bytes'>FilesystemInfoQuery.free_shared_pool_bytes</a>.</p>
-
-</td>
-        </tr><tr id="FilesystemInfoQuery.FS_ID">
-            <td>FS_ID</td>
-            <td>32</td>
-            <td><p>Requests <a class='link' href='#FilesystemInfoQuery.fs_id'>FilesystemInfoQuery.fs_id</a>.</p>
-
-</td>
-        </tr><tr id="FilesystemInfoQuery.BLOCK_SIZE">
-            <td>BLOCK_SIZE</td>
-            <td>64</td>
-            <td><p>Requests <a class='link' href='#FilesystemInfoQuery.block_size'>FilesystemInfoQuery.block_size</a>.</p>
-
-</td>
-        </tr><tr id="FilesystemInfoQuery.MAX_NODE_NAME_SIZE">
-            <td>MAX_NODE_NAME_SIZE</td>
-            <td>128</td>
-            <td><p>Requests <a class='link' href='#FilesystemInfoQuery.max_node_name_size'>FilesystemInfoQuery.max_node_name_size</a>.</p>
-
-</td>
-        </tr><tr id="FilesystemInfoQuery.FS_TYPE">
-            <td>FS_TYPE</td>
-            <td>256</td>
-            <td><p>Requests <a class='link' href='#FilesystemInfoQuery.fs_type'>FilesystemInfoQuery.fs_type</a>.</p>
-
-</td>
-        </tr><tr id="FilesystemInfoQuery.NAME">
-            <td>NAME</td>
-            <td>512</td>
-            <td><p>Requests <a class='link' href='#FilesystemInfoQuery.name'>FilesystemInfoQuery.name</a>.</p>
-
-</td>
-        </tr><tr id="FilesystemInfoQuery.DEVICE_PATH">
-            <td>DEVICE_PATH</td>
-            <td>1024</td>
-            <td><p>Requests <a class='link' href='#FilesystemInfoQuery.device_path'>FilesystemInfoQuery.device_path</a>.</p>
-
-</td>
-        </tr></table>
-
 
 
 ## **CONSTANTS**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_FS_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=115">MAX_FS_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=73">MAX_FS_NAME_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>
