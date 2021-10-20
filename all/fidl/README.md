@@ -3409,10 +3409,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.ui.policy.accessibility/index">fuchsia.ui.policy.accessibility</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.ui.remotewidgets/index">fuchsia.ui.remotewidgets</a></td>
     <td></td>
 </tr>
