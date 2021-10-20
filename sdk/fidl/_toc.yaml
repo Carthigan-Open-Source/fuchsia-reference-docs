@@ -695,8 +695,6 @@ toc:
     path: /reference/fidl/fuchsia.ui.pointerinjector.configuration
   - title: fuchsia.ui.policy
     path: /reference/fidl/fuchsia.ui.policy
-  - title: fuchsia.ui.policy.accessibility
-    path: /reference/fidl/fuchsia.ui.policy.accessibility
   - title: fuchsia.ui.scenic
     path: /reference/fidl/fuchsia.ui.scenic
   - title: fuchsia.ui.scenic.internal
