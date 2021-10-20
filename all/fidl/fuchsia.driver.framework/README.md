@@ -48,7 +48,7 @@
 
 
 ## DriverIndex {#DriverIndex}
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=28)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=35)*
 
 <p>Protocol through which the driver index can be queried.</p>
 
@@ -195,7 +195,7 @@ appropriate driver to bind the child to.</p>
 ## **STRUCTS**
 
 ### DriverIndex_MatchDriver_Response  {#DriverIndex_MatchDriver_Response data-text="DriverIndex_MatchDriver_Response"}
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=32)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=39)*
 
 
 
@@ -213,7 +213,7 @@ appropriate driver to bind the child to.</p>
 </table>
 
 ### DriverIndex_MatchDriversV1_Response  {#DriverIndex_MatchDriversV1_Response data-text="DriverIndex_MatchDriversV1_Response"}
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=45)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=52)*
 
 
 
@@ -472,6 +472,25 @@ driver will be launched in a new driver host.</li>
             <td><p>Total number of nodes for a composite driver (optional).</p>
 
 </td>
+        </tr><tr id="MatchedDriver.composite_node_names">
+            <td>6</td>
+            <td><code>composite_node_names</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>A list of all the node names for this composite driver (optional).
+These are ordered according to index.</p>
+
+</td>
+        </tr><tr id="MatchedDriver.composite_name">
+            <td>5</td>
+            <td><code>composite_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The name of the composite device that is created (optional).</p>
+
+</td>
         </tr><tr id="MatchedDriver.driver_url">
             <td>4</td>
             <td><code>driver_url</code></td>
@@ -602,7 +621,7 @@ a driver host.</p>
 ## **UNIONS**
 
 ### DriverIndex_MatchDriver_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverIndex_MatchDriver_Result data-text="DriverIndex_MatchDriver_Result"}
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=32)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=39)*
 
 
 
@@ -626,7 +645,7 @@ a driver host.</p>
         </tr></table>
 
 ### DriverIndex_MatchDriversV1_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DriverIndex_MatchDriversV1_Result data-text="DriverIndex_MatchDriversV1_Result"}
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=45)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=52)*
 
 
 
