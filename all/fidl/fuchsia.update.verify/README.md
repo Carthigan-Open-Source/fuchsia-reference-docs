@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## BlobfsVerifier {#BlobfsVerifier}
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=28)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=31)*
 
 <p>An update verifier to determine if Blobfs is working as expected.</p>
 
@@ -23,7 +23,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 <li>request <code>options</code> the configuration to use when verifying.</li>
 </ul>
 <ul>
-<li>response a <a class='link' href='#VerifyError'>VerifyError</a> describing why the verification failed.</li>
+<li>error a value describing the cause of verification failure.</li>
 </ul>
 
 
@@ -67,7 +67,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 <li>request <code>options</code> the configuration to use when verifying.</li>
 </ul>
 <ul>
-<li>response a <a class='link' href='#VerifyError'>VerifyError</a> describing why the verification failed.</li>
+<li>error a value describing the cause of verification failure.</li>
 </ul>
 
 
@@ -111,9 +111,8 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 ### VerifyError [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VerifyError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=33)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=23)*
 
-<p>A problem occured when doing an update verification.</p>
 
 
 
@@ -121,7 +120,8 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VerifyError.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
-            <td>
+            <td><p>A problem occured when doing update verification.</p>
+
 </td>
         </tr></table>
 

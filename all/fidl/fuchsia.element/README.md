@@ -332,7 +332,7 @@ if <code>spec.additional_services</code>:
         </tr></table>
 
 ## ViewController {#ViewController}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=97)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=103)*
 
 <p>An interface that gives clients of <code>GraphicalPresenter</code> control over a view
 that was presented.</p>
@@ -641,7 +641,8 @@ as a result of updating the annotations.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
             </td>
-            <td><p>The view holder token for the presented view. Required.</p>
+            <td><p>The view holder token for the presented view. Either this field or |viewport_creation_token|
+is required. If both are set, error <code>PresentViewError.INVALID_ARGS</code> is thrown.</p>
 
 </td>
         </tr><tr id="ViewSpec.view_ref">
@@ -651,6 +652,17 @@ as a result of updating the annotations.</p>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
             <td><p>The <code>ViewRef</code> of the presented view. Required.</p>
+
+</td>
+        </tr><tr id="ViewSpec.viewport_creation_token">
+            <td>4</td>
+            <td><code>viewport_creation_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
+            </td>
+            <td><p>The viewport creation token for the presented Flatland view. Either this field or
+|view_holder_token| is required. If both are set, error <code>PresentViewError.INVALID_ARGS</code> is
+thrown.</p>
 
 </td>
         </tr><tr id="ViewSpec.annotations">
