@@ -385,31 +385,12 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 
 
 ## Connection {#Connection}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=92)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=91)*
 
 <p>Protocol that represents the connection to a peer. This can be used to interact with GATT
 services and establish L2CAP channels.</p>
 <p>This lifetime of this capability is tied to that of the LE connection it represents. Closing the
 channel results in a disconnection if no other clients hold a Connection to the same peer.</p>
-
-
-### RequestGattClient {#Connection.RequestGattClient}
-
-<p>The following epitaphs may be sent by the server on error:
-+ <code>ZX_ERR_ALREADY_BOUND</code>: A Client server has already been bound in this Connection
-protocol. The existing Client should be used.</p>
-
-
-#### Request {#Connection.RequestGattClient_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>client</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.bluetooth.gatt2/'>fuchsia.bluetooth.gatt2</a>/<a class='link' href='../fuchsia.bluetooth.gatt2/#Client'>Client</a>&gt;</code>
-            </td>
-        </tr></table>
-
 
 
 ## Peripheral {#Peripheral}
@@ -1350,7 +1331,7 @@ obtained using the &quot;Path Loss Reporting&quot; feature.</p>
 ### Peer  {#Peer data-text="Peer"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=43)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=42)*
 
 <p>Represents a Bluetooth Low Energy peer that may act in the broadcaster, peripheral, or central
 role. The peer's role depends on whether it is obtained from the Central or Peripheral protocol.</p>
@@ -1447,7 +1428,7 @@ was last updated (e.g. due to reception of an advertisement).</p>
 ### ScanData  {#ScanData data-text="ScanData"}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=11)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=10)*
 
 <p>Information obtained from advertising and scan response data broadcast by a peer.</p>
 
