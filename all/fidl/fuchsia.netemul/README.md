@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ManagedRealm {#ManagedRealm}
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=185)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=179)*
 
 <p><code>ManagedRealm</code> is a netemul-managed realm.</p>
 <p>A <code>ManagedRealm</code> is hermetic with respect to capabilities except for</p>
@@ -243,7 +243,7 @@ well-formed moniker.</li>
         </tr></table>
 
 ## Sandbox {#Sandbox}
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=36)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=27)*
 
 <p><code>Sandbox</code> is a hermetic container for network emulation testing.</p>
 <p>Every connection to <code>Sandbox</code> represents a self-contained context where
@@ -342,7 +342,7 @@ build the requested component topology.</li>
 &lt;EMPTY&gt;
 
 ### ManagedRealm_AddDevice_Response  {#ManagedRealm_AddDevice_Response data-text="ManagedRealm_AddDevice_Response"}
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=224)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=218)*
 
 
 
@@ -350,7 +350,7 @@ build the requested component topology.</li>
 &lt;EMPTY&gt;
 
 ### ManagedRealm_RemoveDevice_Response  {#ManagedRealm_RemoveDevice_Response data-text="ManagedRealm_RemoveDevice_Response"}
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=234)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=228)*
 
 
 
@@ -358,7 +358,7 @@ build the requested component topology.</li>
 &lt;EMPTY&gt;
 
 ### ManagedRealm_StopChildComponent_Response  {#ManagedRealm_StopChildComponent_Response data-text="ManagedRealm_StopChildComponent_Response"}
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=252)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=246)*
 
 
 
@@ -372,10 +372,8 @@ build the requested component topology.</li>
 ### StorageVariant [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StorageVariant}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=19)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=124)*
 
-<p>A storage capability variant specifying the type of storage the component
-has access to.</p>
 
 
 
@@ -395,7 +393,7 @@ has access to.</p>
 ### ChildDef  {#ChildDef data-text="ChildDef"}
 
 
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=61)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=52)*
 
 
 
@@ -471,7 +469,7 @@ realm is created.</p>
 ### ChildDep  {#ChildDep data-text="ChildDep"}
 
 
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=112)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=103)*
 
 
 
@@ -504,7 +502,7 @@ capability.</p>
 ### DevfsDep  {#DevfsDep data-text="DevfsDep"}
 
 
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=85)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=76)*
 
 
 
@@ -538,7 +536,7 @@ be visible to the component.</p>
 ### RealmOptions [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmOptions data-text="RealmOptions"}
 
 
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=49)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=40)*
 
 
 
@@ -573,7 +571,7 @@ components.</p>
 ### StorageDep  {#StorageDep data-text="StorageDep"}
 
 
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=129)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=120)*
 
 
 
@@ -608,7 +606,7 @@ offered.</p>
 ## **UNIONS**
 
 ### Capability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Capability data-text="Capability"}
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=82)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=73)*
 
 
 
@@ -678,7 +676,7 @@ netemul.</p>
         </tr></table>
 
 ### ChildUses [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ChildUses data-text="ChildUses"}
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=77)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=68)*
 
 
 
@@ -697,7 +695,7 @@ capabilities.</p>
         </tr></table>
 
 ### ExposedCapability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ExposedCapability data-text="ExposedCapability"}
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=121)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=112)*
 
 
 
@@ -714,7 +712,7 @@ capabilities.</p>
         </tr></table>
 
 ### ManagedRealm_AddDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ManagedRealm_AddDevice_Result data-text="ManagedRealm_AddDevice_Result"}
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=224)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=218)*
 
 
 
@@ -738,7 +736,7 @@ capabilities.</p>
         </tr></table>
 
 ### ManagedRealm_RemoveDevice_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ManagedRealm_RemoveDevice_Result data-text="ManagedRealm_RemoveDevice_Result"}
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=234)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=228)*
 
 
 
@@ -762,7 +760,7 @@ capabilities.</p>
         </tr></table>
 
 ### ManagedRealm_StopChildComponent_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ManagedRealm_StopChildComponent_Result data-text="ManagedRealm_StopChildComponent_Result"}
-*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=252)*
+*Defined in [fuchsia.netemul/netemul.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul-v2/fidl/netemul.fidl;l=246)*
 
 
 

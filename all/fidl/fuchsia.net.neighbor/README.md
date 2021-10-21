@@ -421,7 +421,7 @@ and optionally watching for state changes.</p>
 ### EntryState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EntryState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.neighbor/entry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/entry.fidl;l=40)*
+*Defined in [fuchsia.net.neighbor/entry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.neighbor/entry.fidl;l=38)*
 
 
 
@@ -535,9 +535,9 @@ always <a class='link' href='#EntryState.STATIC'>EntryState.STATIC</a>.</li>
             <td><p>IP address of the neighbor.</p>
 
 </td>
-        </tr><tr id="Entry.entry_state">
+        </tr><tr id="Entry.state">
             <td>3</td>
-            <td><code>entry_state</code></td>
+            <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#EntryState'>EntryState</a></code>
             </td>

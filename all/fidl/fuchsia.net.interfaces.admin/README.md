@@ -282,7 +282,7 @@ interface as a consequence of this call.</li>
         </tr></table>
 
 ## DeviceControl {#DeviceControl}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=145)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=140)*
 
 <p>Administrative control over an installed device on the network stack.</p>
 <p>An instance of <code>DeviceControl</code> maps to an instance of
@@ -338,7 +338,7 @@ interfaces created from it) no longer exists.</li>
 
 
 ## Installer {#Installer}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=112)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=107)*
 
 <p>Installs devices on the network stack.</p>
 
@@ -568,9 +568,8 @@ Type: <code>uint32</code>
 ### InterfaceRemovedReason [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InterfaceRemovedReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=97)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=90)*
 
-<p>Possible errors observed by <a class='link' href='#Control.OnInterfaceRemoved'>Control.OnInterfaceRemoved</a>.</p>
 
 
 
@@ -694,7 +693,7 @@ not expire.</p>
 ### Options  {#Options data-text="Options"}
 
 
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=153)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=148)*
 
 
 
