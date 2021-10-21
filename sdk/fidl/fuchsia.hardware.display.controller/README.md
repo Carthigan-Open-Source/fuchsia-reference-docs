@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## DisplayControllerImpl {#DisplayControllerImpl}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=370)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=414)*
 
 <p>The client guarantees that check_configuration and apply_configuration are always
 made from a single thread. The client makes no other threading guarantees.</p>
@@ -29,6 +29,9 @@ can either be turned off or set to display a blank screen, but for displays with
 layers there is a strong preference to display a blank screen instead of turn them off.
 In either case, the driver must drop all references to old images and invoke the vsync
 callback after doing so.</p>
+<p><code>config_stamp</code> is a non-zero unique stamp to identify each configuration.
+Callers must guarantee that <code>config_stamp</code> is unique for each <code>ApplyConfiguration()</code>
+call.</p>
 <p>The driver must not retain references to the configuration after this function returns.</p>
 
 
@@ -39,6 +42,11 @@ callback after doing so.</p>
             <td><code>display_config</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DisplayConfig'>DisplayConfig</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>config_stamp</code></td>
+            <td>
+                <code><a class='link' href='#ConfigStamp'>ConfigStamp</a></code>
             </td>
         </tr></table>
 
@@ -322,7 +330,7 @@ The driver must not retain references to the ELD after this function returns.</p
 &lt;EMPTY&gt;
 
 ## DisplayControllerInterface {#DisplayControllerInterface}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=122)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=131)*
 
 <p>The client will not make any <code>ZX_PROTOCOL_DISPLAY_CONTROLLER_IMPL</code> calls into the device
 during these callbacks.</p>
@@ -365,11 +373,19 @@ during these callbacks.</p>
 
 ### OnDisplayVsync {#DisplayControllerInterface.OnDisplayVsync}
 
+<p>[Deprecated]</p>
 <p>|timestamp| is the ZX_CLOCK_MONOTONIC timestamp at which the vsync occurred.
 |handles| points to an array of image handles of each framebuffer being
 displayed, in increasing z-order.</p>
-<p>The driver must call this function for all vsync events, even
-if the display has no images displayed.</p>
+<p>The driver must call this function (or <code>OnDisplayVsync2</code> function, as
+described in the following section) for all vsync events, even if the
+display has no images displayed.</p>
+<p>Note: This method is deprecated and new drivers should only use
+<code>OnDisplayVsync2()</code> which takes a <code>config_stamp</code> instead. A driver
+should only emit either <code>OnDisplayVsync</code> events or <code>OnDisplayVsync2</code>
+events.</p>
+<p>TODO(fxbug.dev/72588): Remove this function once we migrate all
+drivers to use <code>OnDisplayVsync2()</code>.</p>
 
 
 #### Request {#DisplayControllerInterface.OnDisplayVsync_Request}
@@ -394,6 +410,51 @@ if the display has no images displayed.</p>
 
 
 #### Response {#DisplayControllerInterface.OnDisplayVsync_Response}
+&lt;EMPTY&gt;
+
+### OnDisplayVsync2 {#DisplayControllerInterface.OnDisplayVsync2}
+
+<p>Events which are invoked when display vsync occurs.</p>
+<p>Arguments</p>
+<ul>
+<li>|timestamp|
+The ZX_CLOCK_MONOTONIC timestamp at which the vsync occurred.</li>
+<li>|config_stamp|
+The config stamp of the latest configuration that is currently
+fully applied to all the layers of the display with <code>display_id</code>.
+If none of the configurations are currently fully applied to
+this display, a null value will be passed to the driver.
+Note that an <code>ApplyConfiguration()</code> call may contain multiple
+configurations with a certain <code>config_stamp</code>; Only the application
+status of the configuration with ID <code>display_id</code> is related.</li>
+</ul>
+<p>The driver must call this function for all vsync events, even if the
+display has no images displayed.</p>
+<p>TODO(fxbug.dev/72588): Migrate all drivers to use <code>OnDisplayVsync2()</code>.</p>
+
+
+#### Request {#DisplayControllerInterface.OnDisplayVsync2_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>display_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr><tr>
+            <td><code>config_stamp</code></td>
+            <td>
+                <code><a class='link' href='#ConfigStamp'>ConfigStamp</a>?</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#DisplayControllerInterface.OnDisplayVsync2_Response}
 &lt;EMPTY&gt;
 
 ### OnDisplaysChanged {#DisplayControllerInterface.OnDisplaysChanged}
@@ -437,7 +498,7 @@ are present.</p>
 ## **STRUCTS**
 
 ### AddedDisplayArgs  {#AddedDisplayArgs data-text="AddedDisplayArgs"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=67)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=76)*
 
 <p>A structure containing information a connected display.</p>
 
@@ -502,7 +563,7 @@ should be valid at most times.</p>
 </table>
 
 ### AddedDisplayInfo  {#AddedDisplayInfo data-text="AddedDisplayInfo"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=96)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=105)*
 
 <p>Out parameters will be populated before on_displays_changed returns.</p>
 
@@ -590,7 +651,7 @@ length 3, all other strings may be empty.</p>
 </table>
 
 ### ColorLayer  {#ColorLayer data-text="ColorLayer"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=227)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=271)*
 
 
 
@@ -617,8 +678,30 @@ guaranteed to be of the appropriate size.</p>
         </tr>
 </table>
 
+### ConfigStamp  {#ConfigStamp data-text="ConfigStamp"}
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=47)*
+
+<p>A unique stamp representing a unique set of display configuration
+in ApplyConfiguration().</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConfigStamp.value">
+            <td><code>value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>For valid configurations, the value should not be equal to
+<code>INVALID_CONFIG_STAMP</code>.</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### CursorInfo  {#CursorInfo data-text="CursorInfo"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=52)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=61)*
 
 <p>Info about valid cursor configurations.</p>
 
@@ -654,7 +737,7 @@ guaranteed to be of the appropriate size.</p>
 </table>
 
 ### CursorLayer  {#CursorLayer data-text="CursorLayer"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=217)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=261)*
 
 
 
@@ -691,7 +774,7 @@ pixel of overlap with the display.</p>
 </table>
 
 ### DisplayConfig  {#DisplayConfig data-text="DisplayConfig"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=287)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=331)*
 
 
 
@@ -805,7 +888,7 @@ pixel of overlap with the display.</p>
 </table>
 
 ### DisplayMode  {#DisplayMode data-text="DisplayMode"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=264)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=308)*
 
 <p>The video parameters which specify the display mode.</p>
 
@@ -897,7 +980,7 @@ pixel of overlap with the display.</p>
 </table>
 
 ### DisplayParams  {#DisplayParams data-text="DisplayParams"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=45)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=54)*
 
 <p>A fallback structure to convey display information without an edid.</p>
 
@@ -932,7 +1015,7 @@ pixel of overlap with the display.</p>
 </table>
 
 ### Frame  {#Frame data-text="Frame"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=177)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=221)*
 
 
 
@@ -1033,7 +1116,7 @@ of the value through some mechanism outside the scope of this API.</p>
 </table>
 
 ### Layer  {#Layer data-text="Layer"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=247)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=291)*
 
 
 
@@ -1068,7 +1151,7 @@ of the value through some mechanism outside the scope of this API.</p>
 </table>
 
 ### PrimaryLayer  {#PrimaryLayer data-text="PrimaryLayer"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=186)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=230)*
 
 
 
@@ -1146,7 +1229,7 @@ within the composed output.</p>
 ### Alpha [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Alpha}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=159)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=203)*
 
 
 
@@ -1172,7 +1255,7 @@ Type: <code>uint8</code>
 ### Client [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Client}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=335)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=379)*
 
 
 
@@ -1246,7 +1329,7 @@ correction.</p>
 ### ColorConversion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorConversion}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=278)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=322)*
 
 
 
@@ -1275,7 +1358,7 @@ Type: <code>uint32</code>
 ### ConfigDisplay [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConfigDisplay}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=321)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=365)*
 
 
 
@@ -1309,7 +1392,7 @@ preferred pixel format.</p>
 ### FrameTransform [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FrameTransform}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=166)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=210)*
 
 <p>Rotations are applied counter-clockwise, and are applied before reflections.</p>
 
@@ -1384,7 +1467,7 @@ Type: <code>uint32</code>
 ### LayerType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LayerType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=235)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=279)*
 
 <p>Types of layers.</p>
 
@@ -1411,7 +1494,7 @@ Type: <code>uint32</code>
 ### ModeFlag [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ModeFlag}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=255)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=299)*
 
 <p>constants for display_config's mode_flags field</p>
 
@@ -1452,7 +1535,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### LayerConfig [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LayerConfig data-text="LayerConfig"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=241)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=285)*
 
 
 
@@ -1484,7 +1567,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Panel [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Panel data-text="Panel"}
-*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=59)*
+*Defined in [fuchsia.hardware.display.controller/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=68)*
 
 
 
@@ -1516,7 +1599,16 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INVALID_DISPLAY_ID">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INVALID_CONFIG_STAMP">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=43">INVALID_CONFIG_STAMP</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td>
+</td>
+        </tr>
+    <tr id="INVALID_DISPLAY_ID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.controller/display-controller.fidl;l=41">INVALID_DISPLAY_ID</a></td>
             <td>
                     <code>0</code>
