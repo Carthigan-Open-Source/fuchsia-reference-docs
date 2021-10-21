@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## DependencyInjection {#DependencyInjection}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=374)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=378)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_DEPENDENCY_INJECTION devices. It's used
 to inject dependencies on other services into the MSD. It can be used
@@ -196,7 +196,7 @@ descending order of preference.</p>
 
 
 ## PerformanceCounterAccess {#PerformanceCounterAccess}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=351)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=355)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
 
@@ -222,7 +222,7 @@ Primary.EnablePerformanceCounterAccess.</p>
         </tr></table>
 
 ## PerformanceCounterEvents {#PerformanceCounterEvents}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=359)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=363)*
 
 
 
@@ -552,6 +552,19 @@ will be signaled after the command buffer is completed.</p>
 
 
 
+### Flush {#Primary.Flush}
+
+<p>Incurs a round-trip to the system driver, used to ensure all previous messages have been
+observed, but not necessarily completed.</p>
+
+
+#### Request {#Primary.Flush_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Primary.Flush_Response}
+&lt;EMPTY&gt;
+
 ### ImportObject {#Primary.ImportObject}
 
 <p>Imports an object for use in the system driver.</p>
@@ -745,7 +758,7 @@ AccessPerformanceCounters before calling this method.</p>
 
 ### Sync {#Primary.Sync}
 
-<p>Incurs a round-trip to the system driver, used to ensure all previous messages are seen.</p>
+<p>Deprecated.</p>
 
 
 #### Request {#Primary.Sync_Request}
