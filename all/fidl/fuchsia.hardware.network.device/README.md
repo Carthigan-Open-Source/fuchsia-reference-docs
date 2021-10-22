@@ -250,7 +250,7 @@ data.</li>
 
 
 ## NetworkDeviceImpl {#NetworkDeviceImpl}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=519)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=517)*
 
 
 
@@ -800,7 +800,6 @@ is <code>rx_depth / 2</code>.</p>
             <td><p>Maximum total length of buffers. May be set to zero for no maximum.</p>
 <p>Devices that do not support scatter-gather DMA may set this to a value
 smaller than a page size to guarantee compatibility.</p>
-<p>Can't be larger than <code>MAX_PHYSICAL_PARTS</code> pages.</p>
 
 </td>
             <td>No default</td>
@@ -947,7 +946,7 @@ semantic acceleration features described by <code>TxAcceleration</code>. Positio
 </table>
 
 ### PortStatus  {#PortStatus data-text="PortStatus"}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=508)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=506)*
 
 <p>Dynamic port information.</p>
 <p><code>PortStatus</code> reflects the operational status of a port, changes to status are reported through
