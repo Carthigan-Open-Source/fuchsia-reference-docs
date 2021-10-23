@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=202)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=206)*
 
 <p>A packet socket provider.</p>
 
@@ -47,14 +47,16 @@
         </tr></table>
 
 ## Socket {#Socket}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=127)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=131)*
 
 <p>A packet socket.</p>
 <p>This interface is essentially POSIX.</p>
-<p>All methods on this type are nonblocking; their exact behaviors match their Linux counterparts.</p>
-<p><em>Warning:</em> This protocol is not yet ready for direct use by clients. Instead, clients should
-use the BSD sockets API to interact with sockets. We plan to change this protocol substantially
-and clients that couple directly to this protocol will make those changes more difficult.</p>
+<p>All methods on this type are nonblocking; their exact behaviors match their
+Linux counterparts.</p>
+<p><em>Warning:</em> This protocol is not yet ready for direct use by clients.
+Instead, clients should use the BSD sockets API to interact with sockets.
+We plan to change this protocol substantially and clients that couple
+directly to this protocol will make those changes more difficult.</p>
 
 
 ### Bind {#Socket.Bind}
@@ -703,8 +705,8 @@ buffer.</li>
 <li>response <code>packet_info</code> information about the packet, if requested.</li>
 <li>response <code>data</code> the message.</li>
 <li>response <code>control_data</code> control messages, if requested.</li>
-<li>response <code>truncated</code> indicates whether or not the returned message was
-truncated.</li>
+<li>response <code>truncated</code> indicates whether or not the returned message
+was truncated.</li>
 </ul>
 
 
@@ -1237,7 +1239,7 @@ the intent to update the corresponding attribute.</li>
 &lt;EMPTY&gt;
 
 ### InterfaceProperties  {#InterfaceProperties data-text="InterfaceProperties"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=99)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=101)*
 
 <p>An interface's properties.</p>
 
@@ -1275,7 +1277,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### PacketInfo  {#PacketInfo data-text="PacketInfo"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=111)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=113)*
 
 <p>Information about a packet.</p>
 
@@ -1310,7 +1312,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### Provider_Socket_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_Socket_Response data-text="Provider_Socket_Response"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=209)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=213)*
 
 
 
@@ -1328,7 +1330,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### RecvPacketInfo  {#RecvPacketInfo data-text="RecvPacketInfo"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=176)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=180)*
 
 
 
@@ -1362,7 +1364,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### Socket_Bind_Response  {#Socket_Bind_Response data-text="Socket_Bind_Response"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=140)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=144)*
 
 
 
@@ -1370,7 +1372,7 @@ the intent to update the corresponding attribute.</li>
 &lt;EMPTY&gt;
 
 ### Socket_GetInfo_Response  {#Socket_GetInfo_Response data-text="Socket_GetInfo_Response"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=148)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=152)*
 
 
 
@@ -1404,7 +1406,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### Socket_RecvMsg_Response  {#Socket_RecvMsg_Response data-text="Socket_RecvMsg_Response"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=175)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=179)*
 
 
 
@@ -1446,7 +1448,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### Socket_SendMsg_Response  {#Socket_SendMsg_Response data-text="Socket_SendMsg_Response"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=197)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=201)*
 
 
 
@@ -1460,7 +1462,7 @@ the intent to update the corresponding attribute.</li>
 ### HardwareType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HardwareType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=45)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=46)*
 
 <p>The type of a hardware.</p>
 
@@ -1517,7 +1519,7 @@ packet socket is of this kind.</p>
 ### PacketType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PacketType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=63)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=65)*
 
 <p>The type of a packet.</p>
 
@@ -1551,8 +1553,8 @@ Type: <code>uint32</code>
         </tr><tr id="PacketType.OUTGOING">
             <td><code>OUTGOING</code></td>
             <td><code>5</code></td>
-            <td><p>A packet that is being sent on a local interface, regardless of how
-it is being sent (unicasted, multicasted, broadcasted).</p>
+            <td><p>A packet that is being sent on a local interface, regardless of how it
+is being sent (unicasted, multicasted, broadcasted).</p>
 
 </td>
         </tr></table>
@@ -1564,7 +1566,7 @@ it is being sent (unicasted, multicasted, broadcasted).</p>
 ### RecvControlData  {#RecvControlData data-text="RecvControlData"}
 
 
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=182)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=186)*
 
 
 
@@ -1576,7 +1578,7 @@ it is being sent (unicasted, multicasted, broadcasted).</p>
 ### SendControlData  {#SendControlData data-text="SendControlData"}
 
 
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=195)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=199)*
 
 
 
@@ -1590,7 +1592,7 @@ it is being sent (unicasted, multicasted, broadcasted).</p>
 ## **UNIONS**
 
 ### BoundInterface [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BoundInterface data-text="BoundInterface"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=151)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=155)*
 
 
 
@@ -1614,7 +1616,7 @@ it is being sent (unicasted, multicasted, broadcasted).</p>
         </tr></table>
 
 ### BoundInterfaceId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#BoundInterfaceId data-text="BoundInterfaceId"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=136)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=140)*
 
 
 
@@ -1638,7 +1640,7 @@ it is being sent (unicasted, multicasted, broadcasted).</p>
         </tr></table>
 
 ### HardwareAddress [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#HardwareAddress data-text="HardwareAddress"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=88)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=90)*
 
 <p>A hardware address.</p>
 
@@ -1692,7 +1694,7 @@ it is being sent (unicasted, multicasted, broadcasted).</p>
         </tr></table>
 
 ### Provider_Socket_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_Socket_Result data-text="Provider_Socket_Result"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=209)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=213)*
 
 
 
@@ -1716,7 +1718,7 @@ it is being sent (unicasted, multicasted, broadcasted).</p>
         </tr></table>
 
 ### Socket_Bind_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_Bind_Result data-text="Socket_Bind_Result"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=140)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=144)*
 
 
 
@@ -1740,7 +1742,7 @@ it is being sent (unicasted, multicasted, broadcasted).</p>
         </tr></table>
 
 ### Socket_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_GetInfo_Result data-text="Socket_GetInfo_Result"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=148)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=152)*
 
 
 
@@ -1764,7 +1766,7 @@ it is being sent (unicasted, multicasted, broadcasted).</p>
         </tr></table>
 
 ### Socket_RecvMsg_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_RecvMsg_Result data-text="Socket_RecvMsg_Result"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=175)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=179)*
 
 
 
@@ -1788,7 +1790,7 @@ it is being sent (unicasted, multicasted, broadcasted).</p>
         </tr></table>
 
 ### Socket_SendMsg_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_SendMsg_Result data-text="Socket_SendMsg_Result"}
-*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=197)*
+*Defined in [fuchsia.posix.socket.packet/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.packet/socket.fidl;l=201)*
 
 
 

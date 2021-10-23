@@ -46,15 +46,18 @@
         </tr></table>
 
 ## Socket {#Socket}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=70)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=73)*
 
 <p>A raw network socket.</p>
-<p>Once a socket has been retrieved from a provider, this interface is then used to further
-configure and use the socket. This interface is essentially POSIX.</p>
-<p>All methods on this type are nonblocking; their exact behaviors match their Linux counterparts.</p>
-<p><em>Warning:</em> This protocol is not yet ready for direct use by clients. Instead, clients should
-use the BSD sockets API to interact with sockets. We plan to change this protocol substantially
-and clients that couple directly to this protocol will make those changes more difficult.</p>
+<p>Once a socket has been retrieved from a provider, this interface is then
+used to further configure and use the socket. This interface is essentially
+POSIX.</p>
+<p>All methods on this type are nonblocking; their exact behaviors match their
+Linux counterparts.</p>
+<p><em>Warning:</em> This protocol is not yet ready for direct use by clients.
+Instead, clients should use the BSD sockets API to interact with sockets.
+We plan to change this protocol substantially and clients that couple
+directly to this protocol will make those changes more difficult.</p>
 
 
 ### AddIpMembership {#Socket.AddIpMembership}
@@ -1952,19 +1955,20 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Receives a message from the socket.</p>
 <ul>
-<li>request <code>want_addr</code> request message's source address information to be
-returned.</li>
+<li>request <code>want_addr</code> request message's source address information to
+be returned.</li>
 <li>request <code>data_len</code> the maximum allowed length of the response data
 buffer.</li>
 <li>request <code>want_control</code> request ancillary data to be returned.</li>
 <li>request <code>flags</code> flags for the receive request.</li>
 </ul>
 <ul>
-<li>response <code>addr</code> the message's source address information, if requested.</li>
+<li>response <code>addr</code> the message's source address information, if
+requested.</li>
 <li>response <code>data</code> the message.</li>
 <li>response <code>control</code> control messages, if requested.</li>
-<li>response <code>truncated</code> indicates whether or not the returned message was
-truncated.</li>
+<li>response <code>truncated</code> indicates whether or not the returned message
+was truncated.</li>
 </ul>
 
 
@@ -2040,8 +2044,8 @@ independent seek offsets.</p>
 
 <p>Sends a message on the socket.</p>
 <ul>
-<li>request <code>addr</code> the address to send the message to. If unset, will send
-to the connected peer.</li>
+<li>request <code>addr</code> the address to send the message to. If unset, will
+send to the connected peer.</li>
 <li>request <code>data</code> the message.</li>
 <li>request <code>control</code> ancillary data.</li>
 <li>request <code>flags</code> flags for the send request.</li>
@@ -2936,7 +2940,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### Socket_GetInfo_Response  {#Socket_GetInfo_Response data-text="Socket_GetInfo_Response"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=116)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=120)*
 
 
 
@@ -2962,7 +2966,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### Socket_GetIpHeaderIncluded_Response  {#Socket_GetIpHeaderIncluded_Response data-text="Socket_GetIpHeaderIncluded_Response"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=126)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=130)*
 
 
 
@@ -2980,7 +2984,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### Socket_RecvMsg_Response  {#Socket_RecvMsg_Response data-text="Socket_RecvMsg_Response"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=91)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=95)*
 
 
 
@@ -3022,7 +3026,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### Socket_SendMsg_Response  {#Socket_SendMsg_Response data-text="Socket_SendMsg_Response"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=110)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=114)*
 
 
 
@@ -3030,7 +3034,7 @@ the intent to update the corresponding attribute.</li>
 &lt;EMPTY&gt;
 
 ### Socket_SetIpHeaderIncluded_Response  {#Socket_SetIpHeaderIncluded_Response data-text="Socket_SetIpHeaderIncluded_Response"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=124)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=128)*
 
 
 
@@ -3129,7 +3133,7 @@ protocol.</p>
         </tr></table>
 
 ### Socket_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_GetInfo_Result data-text="Socket_GetInfo_Result"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=116)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=120)*
 
 
 
@@ -3153,7 +3157,7 @@ protocol.</p>
         </tr></table>
 
 ### Socket_GetIpHeaderIncluded_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_GetIpHeaderIncluded_Result data-text="Socket_GetIpHeaderIncluded_Result"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=126)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=130)*
 
 
 
@@ -3177,7 +3181,7 @@ protocol.</p>
         </tr></table>
 
 ### Socket_RecvMsg_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_RecvMsg_Result data-text="Socket_RecvMsg_Result"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=91)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=95)*
 
 
 
@@ -3201,7 +3205,7 @@ protocol.</p>
         </tr></table>
 
 ### Socket_SendMsg_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_SendMsg_Result data-text="Socket_SendMsg_Result"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=110)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=114)*
 
 
 
@@ -3225,7 +3229,7 @@ protocol.</p>
         </tr></table>
 
 ### Socket_SetIpHeaderIncluded_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Socket_SetIpHeaderIncluded_Result data-text="Socket_SetIpHeaderIncluded_Result"}
-*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=124)*
+*Defined in [fuchsia.posix.socket.raw/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.posix.socket.raw/socket.fidl;l=128)*
 
 
 
