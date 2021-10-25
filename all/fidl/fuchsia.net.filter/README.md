@@ -309,7 +309,7 @@ generation number for the current rules.</li>
 &lt;EMPTY&gt;
 
 ### Filter_GetNatRules_Response  {#Filter_GetNatRules_Response data-text="Filter_GetNatRules_Response"}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=83)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=82)*
 
 
 
@@ -335,7 +335,7 @@ generation number for the current rules.</li>
 </table>
 
 ### Filter_GetRdrRules_Response  {#Filter_GetRdrRules_Response data-text="Filter_GetRdrRules_Response"}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=115)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=113)*
 
 
 
@@ -387,7 +387,7 @@ generation number for the current rules.</li>
 </table>
 
 ### Filter_UpdateNatRules_Response  {#Filter_UpdateNatRules_Response data-text="Filter_UpdateNatRules_Response"}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=105)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=103)*
 
 
 
@@ -395,7 +395,7 @@ generation number for the current rules.</li>
 &lt;EMPTY&gt;
 
 ### Filter_UpdateRdrRules_Response  {#Filter_UpdateRdrRules_Response data-text="Filter_UpdateRdrRules_Response"}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=137)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=134)*
 
 
 
@@ -403,7 +403,7 @@ generation number for the current rules.</li>
 &lt;EMPTY&gt;
 
 ### Filter_UpdateRules_Response  {#Filter_UpdateRules_Response data-text="Filter_UpdateRules_Response"}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=72)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=71)*
 
 
 
@@ -737,7 +737,7 @@ Type: <code>uint32</code>
 ### Filter_GetNatRules_Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Filter_GetNatRules_Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=86)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=85)*
 
 
 
@@ -753,7 +753,7 @@ Type: <code>uint32</code>
 ### Filter_GetRdrRules_Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Filter_GetRdrRules_Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=118)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=116)*
 
 
 
@@ -785,7 +785,7 @@ Type: <code>uint32</code>
 ### Filter_UpdateNatRules_Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Filter_UpdateNatRules_Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=105)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=103)*
 
 
 
@@ -801,7 +801,7 @@ Type: <code>uint32</code>
 ### Filter_UpdateRdrRules_Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Filter_UpdateRdrRules_Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=137)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=134)*
 
 
 
@@ -817,7 +817,7 @@ Type: <code>uint32</code>
 ### Filter_UpdateRules_Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Filter_UpdateRules_Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=72)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=71)*
 
 
 
@@ -931,7 +931,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Filter_GetNatRules_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Filter_GetNatRules_Result data-text="Filter_GetNatRules_Result"}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=83)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=82)*
 
 
 
@@ -955,7 +955,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Filter_GetRdrRules_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Filter_GetRdrRules_Result data-text="Filter_GetRdrRules_Result"}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=115)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=113)*
 
 
 
@@ -1003,7 +1003,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Filter_UpdateNatRules_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Filter_UpdateNatRules_Result data-text="Filter_UpdateNatRules_Result"}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=105)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=103)*
 
 
 
@@ -1027,7 +1027,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Filter_UpdateRdrRules_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Filter_UpdateRdrRules_Result data-text="Filter_UpdateRdrRules_Result"}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=137)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=134)*
 
 
 
@@ -1051,7 +1051,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Filter_UpdateRules_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Filter_UpdateRules_Result data-text="Filter_UpdateRules_Result"}
-*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=72)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=71)*
 
 
 
