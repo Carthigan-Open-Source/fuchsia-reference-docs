@@ -879,7 +879,32 @@ with scenic.  This matrix is required to have the form</p>
 [ 0    0    Sz   Tz ]
 [ 0    0    0    1  ]</p>
 <p>where Sx, Sy, and Sz are scale factors and Tx, Ty, Tz are the translation factors for
-the x, y, and z components</p>
+the x, y, and z components.</p>
+<p>TODO(fxb.dev/87181): Deprecate.</p>
+
+</td>
+        </tr><tr id="Node.node_to_container_transform">
+            <td>10</td>
+            <td><code>node_to_container_transform</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#mat4'>mat4</a></code>
+            </td>
+            <td><p>NOTE: We are deprecating <code>transform</code> in favor of <code>node_to_container_transform</code>. Clients
+must NOT set both fields.</p>
+<p>Transform from this node's coordinate space to its container's space. If the <code>container_id</code>
+field is set, then that id specifies the container node. Otherwise, this node's parent is
+the container node.</p>
+<p>Additionally, if <code>container_id</code> is set, the fuchsia accessibility manager will
+post-translate this node's coordinate space by its container's <code>location.min</code> after
+applying <code>node_to_container_transform</code> when converting to the container's coordinate space.
+If <code>container_id</code> is unset, this post-translation will NOT be applied.</p>
+<p>4x4 for compatibility with scenic.  This matrix is required to have the form:</p>
+<p>[ Sx   0    0    Tx ]
+[ 0    Sy   0    Ty ]
+[ 0    0    Sz   Tz ]
+[ 0    0    0    1  ]</p>
+<p>where Sx, Sy, and Sz are scale factors and Tx, Ty, Tz are the translation factors for
+the x, y, and z components.</p>
 
 </td>
         </tr><tr id="Node.container_id">
