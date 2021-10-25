@@ -240,7 +240,7 @@
 ## **STRUCTS**
 
 ### Coordinate  {#Coordinate data-text="Coordinate"}
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=30)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=32)*
 
 
 
@@ -313,6 +313,17 @@ Type: <code>int32</code>
 </td>
         </tr></table>
 
+### FlexibleEmptyEnum [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEmptyEnum}
+Type: <code>int32</code>
+
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=30)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr></table>
+
 ### StrictAnimal [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StrictAnimal}
 Type: <code>int32</code>
 
@@ -346,7 +357,7 @@ Type: <code>int32</code>
 ### ResourceRecord [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ResourceRecord data-text="ResourceRecord"}
 
 
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=60)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=62)*
 
 
 
@@ -374,7 +385,7 @@ Type: <code>int32</code>
 ### ValueRecord  {#ValueRecord data-text="ValueRecord"}
 
 
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=55)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=57)*
 
 
 
@@ -428,7 +439,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### FlexibleResourceThing [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FlexibleResourceThing data-text="FlexibleResourceThing"}
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=50)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=52)*
 
 
 
@@ -452,7 +463,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### FlexibleValueThing [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FlexibleValueThing data-text="FlexibleValueThing"}
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=40)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=42)*
 
 
 
@@ -476,7 +487,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### StrictResourceThing [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StrictResourceThing data-text="StrictResourceThing"}
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=45)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=47)*
 
 
 
@@ -500,7 +511,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### StrictValueThing [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#StrictValueThing data-text="StrictValueThing"}
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=35)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=37)*
 
 
 

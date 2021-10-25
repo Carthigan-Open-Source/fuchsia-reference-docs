@@ -46,7 +46,7 @@
 
 
 ## SimpleServer {#SimpleServer}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=279)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=281)*
 
 
 
@@ -881,7 +881,7 @@
 ## **STRUCTS**
 
 ### ChannelWithDefaultRights [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ChannelWithDefaultRights data-text="ChannelWithDefaultRights"}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=283)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=285)*
 
 
 
@@ -899,7 +899,7 @@
 </table>
 
 ### ChannelWithReducedRights [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ChannelWithReducedRights data-text="ChannelWithReducedRights"}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=287)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=289)*
 
 
 
@@ -1385,6 +1385,17 @@
 
 
 ## **ENUMS**
+
+### EmptyFlexibleEnum [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EmptyFlexibleEnum}
+Type: <code>int32</code>
+
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=267)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr></table>
 
 ### EnumOne [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EnumOne}
 Type: <code>uint32</code>
@@ -1960,7 +1971,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### UnionOne [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionOne data-text="UnionOne"}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=267)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=269)*
 
 
 
@@ -1992,7 +2003,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### UnionTwo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UnionTwo data-text="UnionTwo"}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=273)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=275)*
 
 
 

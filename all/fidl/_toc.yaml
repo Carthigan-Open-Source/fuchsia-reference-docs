@@ -177,6 +177,8 @@ toc:
     path: /reference/fidl/fidl.examples.echo
   - title: fidl.examples.routing.echo
     path: /reference/fidl/fidl.examples.routing.echo
+  - title: fidl.go.types
+    path: /reference/fidl/fidl.go.types
   - title: fidl.llcpp.buffersize.test
     path: /reference/fidl/fidl.llcpp.buffersize.test
   - title: fidl.llcpp.linearized.test

@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=147)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=149)*
 
 
 
@@ -233,7 +233,7 @@
 </table>
 
 ### VariousDefaults  {#VariousDefaults data-text="VariousDefaults"}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=139)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=141)*
 
 
 
@@ -285,6 +285,17 @@
 
 
 ## **ENUMS**
+
+### EmptyFlexibleEnum [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EmptyFlexibleEnum}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test.test.fidl;l=139)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr></table>
 
 ### FlexibleEnum [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FlexibleEnum}
 Type: <code>uint32</code>
