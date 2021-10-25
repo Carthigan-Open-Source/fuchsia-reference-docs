@@ -1006,6 +1006,10 @@
     <td> A library of protocols for routing media between devices.</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.media.tuning/index">fuchsia.media.tuning</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.mediacodec/index">fuchsia.mediacodec</a></td>
     <td></td>
 </tr>

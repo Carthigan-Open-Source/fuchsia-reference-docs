@@ -491,6 +491,8 @@ toc:
     path: /reference/fidl/fuchsia.media.sounds
   - title: fuchsia.media.target
     path: /reference/fidl/fuchsia.media.target
+  - title: fuchsia.media.tuning
+    path: /reference/fidl/fuchsia.media.tuning
   - title: fuchsia.mediacodec
     path: /reference/fidl/fuchsia.mediacodec
   - title: fuchsia.mediastreams
