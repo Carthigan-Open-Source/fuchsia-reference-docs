@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## WlanphyImpl {#WlanphyImpl}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=46)*
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=52)*
 
 
 
@@ -117,6 +117,31 @@ country directly from the firmware, where possible.</p>
             </td>
         </tr></table>
 
+### GetPsMode {#WlanphyImpl.GetPsMode}
+
+<p>Get current Power Save Mode from device. In most implementation this
+likely to be retrieved from Firmware.</p>
+
+
+#### Request {#WlanphyImpl.GetPsMode_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#WlanphyImpl.GetPsMode_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>ps_mode</code></td>
+            <td>
+                <code><a class='link' href='#WlanphyPsMode'>WlanphyPsMode</a></code>
+            </td>
+        </tr></table>
+
 ### Query {#WlanphyImpl.Query}
 
 <p>Get information about the capabilities of the physical device.</p>
@@ -167,12 +192,39 @@ country directly from the firmware, where possible.</p>
             </td>
         </tr></table>
 
+### SetPsMode {#WlanphyImpl.SetPsMode}
+
+<p>Set Power Save mode On/Off on device. In most implementations this
+likely to be set in Firmware.</p>
+
+
+#### Request {#WlanphyImpl.SetPsMode_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ps_mode</code></td>
+            <td>
+                <code><a class='link' href='#WlanphyPsMode'>WlanphyPsMode</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#WlanphyImpl.SetPsMode_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### WlanphyImplCreateIfaceReq [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WlanphyImplCreateIfaceReq data-text="WlanphyImplCreateIfaceReq"}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=11)*
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=12)*
 
 <p>Parameters to create an interface.</p>
 
@@ -220,7 +272,7 @@ but an interface is instantiated with a single role.</p>
 </table>
 
 ### WlanphyImplInfo  {#WlanphyImplInfo data-text="WlanphyImplInfo"}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=27)*
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=28)*
 
 <p>Info about this WLAN PHY.</p>
 
@@ -240,6 +292,24 @@ value.</p>
         </tr>
 </table>
 
+### WlanphyPsMode  {#WlanphyPsMode data-text="WlanphyPsMode"}
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=46)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanphyPsMode.ps_mode">
+            <td><code>ps_mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#PowerSaveType'>PowerSaveType</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 
@@ -249,7 +319,7 @@ value.</p>
 ## **UNIONS**
 
 ### WlanphyCountry [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WlanphyCountry data-text="WlanphyCountry"}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=36)*
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=37)*
 
 
 
@@ -283,7 +353,7 @@ requires more than two octets.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="WLANPHY_ALPHA2_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=33">WLANPHY_ALPHA2_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=34">WLANPHY_ALPHA2_LEN</a></td>
             <td>
                     <code>2</code>
                 </td>

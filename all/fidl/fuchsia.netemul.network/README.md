@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## DeviceProxy {#DeviceProxy}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=171)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=175)*
 
 <p>Simple interface to serve devices over fidl.</p>
 
@@ -33,7 +33,7 @@ The fulfilled requests's protocol is defined by the <code>Endpoint</code>'s <cod
 
 
 ## Endpoint {#Endpoint}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=191)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=195)*
 
 <p>Virtual ethernet endpoint.</p>
 
@@ -132,7 +132,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 &lt;EMPTY&gt;
 
 ## EndpointManager {#EndpointManager}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=95)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=96)*
 
 <p>Manages virtual endpoints.</p>
 
@@ -219,7 +219,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
         </tr></table>
 
 ## FakeEndpoint {#FakeEndpoint}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=117)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=118)*
 
 <p>Fake endpoint can be added to a network to snoop or inject packets.</p>
 
@@ -273,9 +273,45 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 &lt;EMPTY&gt;
 
 ## Network {#Network}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=137)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=138)*
 
 <p>Virtual network.</p>
+
+
+### AddDevice {#Network.AddDevice}
+
+<p>Add a device to the network.</p>
+<ul>
+<li>request <code>port_id</code> the netdevice port ID.</li>
+<li>request <code>device</code> the network device to be added.</li>
+<li>request <code>interface</code> provides control over the device. The protocol
+will be terminated with the epitaph <code>ZX_ERR_WRONG_TYPE</code> if the
+device could not be added to the network due to incompatibility,
+e.g. if the network is bridged and the device does not support
+the same L2 protocol as other devices on the bridge.</li>
+</ul>
+
+
+#### Request {#Network.AddDevice_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>port_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#port_id'>port_id</a></code>
+            </td>
+        </tr><tr>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a></code>
+            </td>
+        </tr><tr>
+            <td><code>interface</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.net.virtualization/'>fuchsia.net.virtualization</a>/<a class='link' href='../fuchsia.net.virtualization/#Interface'>Interface</a>&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ### AttachEndpoint {#Network.AttachEndpoint}
@@ -412,7 +448,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
         </tr></table>
 
 ## NetworkContext {#NetworkContext}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=242)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=246)*
 
 <p>Main entry point to manage virtual networks and endpoints.</p>
 
@@ -484,7 +520,7 @@ the created networks and endpoints.</p>
         </tr></table>
 
 ## NetworkManager {#NetworkManager}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=53)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=54)*
 
 <p>Manages virtual networks.</p>
 
@@ -571,7 +607,7 @@ the created networks and endpoints.</p>
         </tr></table>
 
 ## SetupHandle {#SetupHandle}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=238)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=242)*
 
 <p>Handle returned when using NetworkContext.Setup for quick network configuration.
 Networks and endpoints created by Setup are tied to the lifecycle of the SetupHandle's channel.</p>
@@ -582,7 +618,7 @@ Networks and endpoints created by Setup are tied to the lifecycle of the SetupHa
 ## **STRUCTS**
 
 ### EndpointConfig  {#EndpointConfig data-text="EndpointConfig"}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=84)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=85)*
 
 <p>Configuration used to create an endpoint.</p>
 
@@ -621,7 +657,7 @@ using endpoint name as seed.</p>
 </table>
 
 ### EndpointSetup  {#EndpointSetup data-text="EndpointSetup"}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=226)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=230)*
 
 <p>Convenience struct for creating endpoints along with network setup.</p>
 
@@ -660,7 +696,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 </table>
 
 ### LatencyConfig  {#LatencyConfig data-text="LatencyConfig"}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=19)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=20)*
 
 <p>Provides emulated latency configuration.</p>
 
@@ -689,7 +725,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 </table>
 
 ### NetworkSetup  {#NetworkSetup data-text="NetworkSetup"}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=216)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=220)*
 
 <p>Convenience struct for creating entire network setups.</p>
 
@@ -727,7 +763,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 </table>
 
 ### ReorderConfig  {#ReorderConfig data-text="ReorderConfig"}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=34)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=35)*
 
 <p>Provides emulated packet reordering configuration.</p>
 
@@ -763,7 +799,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 ### EndpointBacking [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EndpointBacking}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=75)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=76)*
 
 <p>Backing of an emulated endpoint.</p>
 
@@ -792,7 +828,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 ### NetworkConfig  {#NetworkConfig data-text="NetworkConfig"}
 
 
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=43)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=44)*
 
 <p>Used to configure a network with emulated adversity conditions.</p>
 
@@ -834,7 +870,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 ## **UNIONS**
 
 ### DeviceConnection [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceConnection data-text="DeviceConnection"}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=180)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=184)*
 
 <p>A connection to an endpoint's underlying protocol.</p>
 
@@ -861,7 +897,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
         </tr></table>
 
 ### LossConfig [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#LossConfig data-text="LossConfig"}
-*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=28)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=29)*
 
 <p>Provides emulated packet loss configuration.</p>
 
@@ -886,7 +922,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="PORT_ID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=16">PORT_ID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/network.fidl;l=17">PORT_ID</a></td>
             <td>
                     <code>0</code>
                 </td>

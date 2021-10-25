@@ -243,6 +243,32 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### PowerSaveType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PowerSaveType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=84)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PowerSaveType.PS_MODE_OFF">
+            <td><code>PS_MODE_OFF</code></td>
+            <td><code>0</code></td>
+            <td>
+</td>
+        </tr><tr id="PowerSaveType.FAST_PS_MODE">
+            <td><code>FAST_PS_MODE</code></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr><tr id="PowerSaveType.PS_POLL_MODE">
+            <td><code>PS_POLL_MODE</code></td>
+            <td><code>2</code></td>
+            <td>
+</td>
+        </tr></table>
+
 ### RequestStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RequestStatus}
 Type: <code>uint32</code>
 

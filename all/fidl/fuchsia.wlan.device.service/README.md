@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## DeviceMonitor {#DeviceMonitor}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=164)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=176)*
 
 
 
@@ -143,6 +143,31 @@
             </td>
         </tr></table>
 
+### GetPsMode {#DeviceMonitor.GetPsMode}
+
+
+
+#### Request {#DeviceMonitor.GetPsMode_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>phy_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#DeviceMonitor.GetPsMode_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DeviceMonitor_GetPsMode_Result'>DeviceMonitor_GetPsMode_Result</a></code>
+            </td>
+        </tr></table>
+
 ### GetSupportedMacRoles {#DeviceMonitor.GetSupportedMacRoles}
 
 
@@ -211,6 +236,31 @@
             </td>
         </tr></table>
 
+### SetPsMode {#DeviceMonitor.SetPsMode}
+
+
+
+#### Request {#DeviceMonitor.SetPsMode_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>req</code></td>
+            <td>
+                <code><a class='link' href='#SetPsModeRequest'>SetPsModeRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#DeviceMonitor.SetPsMode_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
 ### WatchDevices {#DeviceMonitor.WatchDevices}
 
 
@@ -228,7 +278,7 @@
 
 
 ## DeviceService {#DeviceService}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=107)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=119)*
 
 
 
@@ -496,7 +546,7 @@
         </tr></table>
 
 ## DeviceWatcher {#DeviceWatcher}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=91)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=103)*
 
 
 
@@ -569,7 +619,7 @@
 ## **STRUCTS**
 
 ### AddIfaceRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AddIfaceRequest data-text="AddIfaceRequest"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=81)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=93)*
 
 
 
@@ -603,7 +653,7 @@
 </table>
 
 ### AddIfaceResponse  {#AddIfaceResponse data-text="AddIfaceResponse"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=87)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=99)*
 
 
 
@@ -709,7 +759,7 @@
 </table>
 
 ### DeviceMonitor_GetCountry_Response  {#DeviceMonitor_GetCountry_Response data-text="DeviceMonitor_GetCountry_Response"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=184)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=196)*
 
 
 
@@ -719,6 +769,24 @@
             <td><code>resp</code></td>
             <td>
                 <code><a class='link' href='#GetCountryResponse'>GetCountryResponse</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DeviceMonitor_GetPsMode_Response  {#DeviceMonitor_GetPsMode_Response data-text="DeviceMonitor_GetPsMode_Response"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=216)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceMonitor_GetPsMode_Response.resp">
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#GetPsModeResponse'>GetPsModeResponse</a></code>
             </td>
             <td>
 </td>
@@ -739,6 +807,25 @@
                 <code>uint8[2]</code>
             </td>
             <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GetPsModeResponse  {#GetPsModeResponse data-text="GetPsModeResponse"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=88)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GetPsModeResponse.ps_mode">
+            <td><code>ps_mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#PowerSaveType'>PowerSaveType</a></code>
+            </td>
+            <td><p>Power Save Mode bit mask</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -950,6 +1037,34 @@
         </tr>
 </table>
 
+### SetPsModeRequest  {#SetPsModeRequest data-text="SetPsModeRequest"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=81)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetPsModeRequest.phy_id">
+            <td><code>phy_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Interface's PHY ID</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="SetPsModeRequest.ps_mode">
+            <td><code>ps_mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#PowerSaveType'>PowerSaveType</a></code>
+            </td>
+            <td><p>Power Save Mode bit mask</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 
@@ -959,7 +1074,7 @@
 ## **UNIONS**
 
 ### DeviceMonitor_GetCountry_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceMonitor_GetCountry_Result data-text="DeviceMonitor_GetCountry_Result"}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=184)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=196)*
 
 
 
@@ -973,6 +1088,30 @@
             <td>
 </td>
         </tr><tr id="DeviceMonitor_GetCountry_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### DeviceMonitor_GetPsMode_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DeviceMonitor_GetPsMode_Result data-text="DeviceMonitor_GetPsMode_Result"}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=216)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceMonitor_GetPsMode_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DeviceMonitor_GetPsMode_Response'>DeviceMonitor_GetPsMode_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="DeviceMonitor_GetPsMode_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
