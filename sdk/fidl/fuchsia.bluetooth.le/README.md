@@ -83,7 +83,10 @@ holds a valid <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.
 system if the connection to the peer is lost or an error occurs.</p>
 <p>The following epitaphs may be sent by the server on error:
 + <code>INVALID_ARGS</code>: Some of the parameters are invalid.
-+ <code>NOT_CONNECTED</code>: A connection could not be established.</p>
++ <code>ALREADY_BOUND</code>: A Connection to the peer already exists for this Central. The existing
+Connection should be used.
++ <code>NOT_CONNECTED</code>: A connection could not be established.
++ <code>CONNECTION_RESET</code>: The peer disconnected.</p>
 <ul>
 <li>request <code>id</code> Identifier of the peer to initiate a connection to.</li>
 <li>request <code>options</code> Options used to configure the connection.</li>
