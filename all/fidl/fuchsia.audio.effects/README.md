@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Processor {#Processor}
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=20)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=26)*
 
 <p>An audio effect processor. Consumes one or more input streams, producing one
 or more output streams. On creation, this protocol must be tied to a
@@ -35,6 +35,10 @@ output[k].buffer[output[k].latency_frames].</p>
 <ul>
 <li>request <code>num_frames</code> The number of frames to process.</li>
 <li>request <code>options</code> Extra options.</li>
+</ul>
+<ul>
+<li>response <code>per_stage_metrics </code>Metrics about this process call, possibly
+subdivided into multiple stages.</li>
 </ul>
 <ul>
 <li>error A zx.status value indicating success or failure.</li>
@@ -132,12 +136,22 @@ name is up to the implementor.</li>
 </table>
 
 ### Processor_Process_Response  {#Processor_Process_Response data-text="Processor_Process_Response"}
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=45)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=53)*
 
 
 
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Processor_Process_Response.per_stage_metrics">
+            <td><code>per_stage_metrics</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ProcessMetrics'>ProcessMetrics</a>&gt;[8]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 
@@ -148,7 +162,7 @@ name is up to the implementor.</li>
 ### InputConfiguration [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#InputConfiguration data-text="InputConfiguration"}
 
 
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=106)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=145)*
 
 <p>Configures a single input stream.</p>
 
@@ -182,7 +196,7 @@ enough space for <code>ProcessorConfiguration.max_frames_per_call</code>.</p>
 ### OutputConfiguration [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OutputConfiguration data-text="OutputConfiguration"}
 
 
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=119)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=158)*
 
 <p>Configures a single output stream.</p>
 
@@ -241,10 +255,85 @@ frames followed by infinite silence, the effect will produce up to N +
 </td>
         </tr></table>
 
+### ProcessMetrics  {#ProcessMetrics data-text="ProcessMetrics"}
+
+
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=82)*
+
+<p>An extensible container of metrics about a single Processor.Process call.
+All fields are optional.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="ProcessMetrics.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>Each process call may be (optionally) divided into multiple stages,
+each with their own ProcessMetrics. This field names the stage described
+by this table.</p>
+
+</td>
+        </tr><tr id="ProcessMetrics.wall_time">
+            <td>2</td>
+            <td><code>wall_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>Total wall-clock time from the moment the Process call is received to
+the moment a response is returned.</p>
+
+</td>
+        </tr><tr id="ProcessMetrics.cpu_time">
+            <td>3</td>
+            <td><code>cpu_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>Total amount of time spent running on the CPU.
+See zx_info_task_runtime.cpu_time.</p>
+
+</td>
+        </tr><tr id="ProcessMetrics.queue_time">
+            <td>4</td>
+            <td><code>queue_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>Total amount of time spent waiting to run. Only counts &quot;ready&quot; time.
+See zx_info_task_runtime.queue_time.</p>
+
+</td>
+        </tr><tr id="ProcessMetrics.page_fault_time">
+            <td>5</td>
+            <td><code>page_fault_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>Total amount of time spent handling page faults.
+See zx_info_task_runtime.page_fault_time.</p>
+
+</td>
+        </tr><tr id="ProcessMetrics.kernel_lock_contention_time">
+            <td>6</td>
+            <td><code>kernel_lock_contention_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>Total amount of time spent waiting on contended kernel locks.
+See zx_info_task_runtime.lock_contention_time.</p>
+
+</td>
+        </tr></table>
+
 ### ProcessOptions  {#ProcessOptions data-text="ProcessOptions"}
 
 
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=49)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=59)*
 
 <p>An extensible container of options for Processor.Process.</p>
 
@@ -286,7 +375,7 @@ Fuchsia media APIs.</p>
 ### ProcessorConfiguration [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessorConfiguration data-text="ProcessorConfiguration"}
 
 
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=71)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=110)*
 
 <p>Configures a Processor.</p>
 
@@ -385,7 +474,7 @@ allowed.</p>
         </tr></table>
 
 ### Processor_Process_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Processor_Process_Result data-text="Processor_Process_Result"}
-*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=45)*
+*Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=53)*
 
 
 
@@ -434,6 +523,26 @@ or 2 inputs and outputs in the vast majority of cases.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td>
+</td>
+        </tr>
+    <tr id="MAX_PROCESS_STAGES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=17">MAX_PROCESS_STAGES</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum size of the per_stage_metrics array.</p>
+
+</td>
+        </tr>
+    <tr id="MAX_PROCESS_STAGE_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=20">MAX_PROCESS_STAGE_NAME_LENGTH</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of the name of a process stage.</p>
+
 </td>
         </tr>
     
