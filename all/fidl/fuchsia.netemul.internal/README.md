@@ -209,30 +209,6 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetEventHandle {#NetworkDeviceInstance.GetEventHandle}
-
-<p>Get an event for monitoring device conditions (see <code>DEVICE_SIGNAL_*</code> constants)</p>
-
-
-#### Request {#NetworkDeviceInstance.GetEventHandle_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#NetworkDeviceInstance.GetEventHandle_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>event</code></td>
-            <td>
-                <code>handle&lt;event&gt;?</code>
-            </td>
-        </tr></table>
-
 ### GetMinDriverLogSeverity {#NetworkDeviceInstance.GetMinDriverLogSeverity}
 
 <p>Return the current logging flags for this device's driver</p>
