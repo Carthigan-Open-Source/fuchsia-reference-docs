@@ -3068,9 +3068,9 @@ connection speaks the <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a 
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="DeviceInfo.event">
+    <tr id="DeviceInfo.unused">
             <td>1</td>
-            <td><code>event</code></td>
+            <td><code>unused</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
