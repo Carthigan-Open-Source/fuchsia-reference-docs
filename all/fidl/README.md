@@ -3677,6 +3677,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="test.identity/index">test.identity</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="test.inspect.validate/index">test.inspect.validate</a></td>
     <td> The Inspect VMO Validator program starts and controls a "puppet" program to
  exercise each Inspect library. This file defines the protocol to exercise

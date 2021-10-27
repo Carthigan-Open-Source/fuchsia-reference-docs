@@ -1801,6 +1801,8 @@ toc:
     path: /reference/fidl/test.fidlcodec.sys
   - title: test.focus
     path: /reference/fidl/test.focus
+  - title: test.identity
+    path: /reference/fidl/test.identity
   - title: test.inspect.validate
     path: /reference/fidl/test.inspect.validate
   - title: test.mixer
