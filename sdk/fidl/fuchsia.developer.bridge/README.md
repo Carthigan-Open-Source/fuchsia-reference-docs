@@ -1479,7 +1479,8 @@ to handle potential timeouts here otherwise it will wait indefinitely.</p>
 
 <p>Starts a trace recording. If the target behind the query is already
 running a trace, or some trace is actively writing to the output file,
-this will</p>
+this will return a [RecordingAlreadyStarted] error.</p>
+<p>On success, returns the target on which the trace is running.</p>
 
 
 #### Request {#Tracing.StartRecording_Request}
@@ -1522,6 +1523,10 @@ this will</p>
 
 <p>Stops the trace recording, flushing the remaining contents to the output
 file.</p>
+<p>Returns:</p>
+<ul>
+<li>the resolved target for which the trace was running.</li>
+</ul>
 
 
 #### Request {#Tracing.StopRecording_Request}
@@ -2062,15 +2067,35 @@ file.</p>
 
 
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Tracing_StartRecording_Response.target">
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#Target'>Target</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Tracing_StopRecording_Response  {#Tracing_StopRecording_Response data-text="Tracing_StopRecording_Response"}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=66)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=71)*
 
 
 
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Tracing_StopRecording_Response.target">
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#Target'>Target</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Tunnel_ForwardPort_Response  {#Tunnel_ForwardPort_Response data-text="Tunnel_ForwardPort_Response"}
 *Defined in [fuchsia.developer.bridge/tunnel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tunnel.fidl;l=22)*
@@ -3922,7 +3947,7 @@ for testing.</p>
         </tr></table>
 
 ### Tracing_StopRecording_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Tracing_StopRecording_Result data-text="Tracing_StopRecording_Result"}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=66)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=71)*
 
 
 
