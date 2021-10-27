@@ -221,43 +221,6 @@ running the function to completion.</li>
             </td>
         </tr></table>
 
-### GetTarget {#Daemon.GetTarget}
-
-<p>Gets a target proxy for the given target.
-The target param expects an exact match with a target's
-nodename.</p>
-<p>If the target nodename is not included, this will return the target
-control instance for the target iff there is only one target in the
-cache, else will return an error. If there are no targets in the cache,
-will wait until the client chooses to time out.</p>
-
-
-#### Request {#Daemon.GetTarget_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>target</code></td>
-            <td>
-                <code>string[255]?</code>
-            </td>
-        </tr><tr>
-            <td><code>target_controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#TargetControl'>TargetControl</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Daemon.GetTarget_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Daemon_GetTarget_Result'>Daemon_GetTarget_Result</a></code>
-            </td>
-        </tr></table>
-
 ### GetVersionInfo {#Daemon.GetVersionInfo}
 
 
@@ -1666,7 +1629,7 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### Daemon_ConnectToService_Response  {#Daemon_ConnectToService_Response data-text="Daemon_ConnectToService_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=170)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=157)*
 
 
 
@@ -1698,14 +1661,6 @@ file.</p>
             <td>No default</td>
         </tr>
 </table>
-
-### Daemon_GetTarget_Response  {#Daemon_GetTarget_Response data-text="Daemon_GetTarget_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=155)*
-
-
-
-
-&lt;EMPTY&gt;
 
 ### Daemon_RemoveTarget_Response  {#Daemon_RemoveTarget_Response data-text="Daemon_RemoveTarget_Response"}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=116)*
@@ -3103,7 +3058,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
         </tr></table>
 
 ### Daemon_ConnectToService_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_ConnectToService_Result data-text="Daemon_ConnectToService_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=170)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=157)*
 
 
 
@@ -3165,30 +3120,6 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
             <td>
 </td>
         </tr><tr id="Daemon_GetSshAddress_Result.err">
-            <td>2</td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#DaemonError'>DaemonError</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
-### Daemon_GetTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_GetTarget_Result data-text="Daemon_GetTarget_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=155)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetTarget_Result.response">
-            <td>1</td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Daemon_GetTarget_Response'>Daemon_GetTarget_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Daemon_GetTarget_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
