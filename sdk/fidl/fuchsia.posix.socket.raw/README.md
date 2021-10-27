@@ -905,31 +905,6 @@ directly to this protocol will make those changes more difficult.</p>
             </td>
         </tr></table>
 
-### BaseSocketShutdown2 {#Socket.BaseSocketShutdown2}
-
-<p><b>DEPRECATED </b>- Use Shutdown instead</p>
-
-#### Request {#Socket.BaseSocketShutdown2_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#ShutdownMode'>ShutdownMode</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Socket.BaseSocketShutdown2_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_BaseSocketShutdown2_Result'>BaseNetworkSocket_BaseSocketShutdown2_Result</a></code>
-            </td>
-        </tr></table>
-
 ### Bind {#Socket.Bind}
 
 <p>Sets the local address used for the socket.</p>
@@ -2805,31 +2780,6 @@ send to the connected peer.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_Shutdown_Result'>BaseNetworkSocket_Shutdown_Result</a></code>
-            </td>
-        </tr></table>
-
-### Shutdown2 {#Socket.Shutdown2}
-
-<p><b>DEPRECATED </b>- Use Shutdown instead</p>
-
-#### Request {#Socket.Shutdown2_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#ShutdownMode'>ShutdownMode</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Socket.Shutdown2_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#BaseNetworkSocket_Shutdown2_Result'>BaseNetworkSocket_Shutdown2_Result</a></code>
             </td>
         </tr></table>
 
