@@ -8,33 +8,6 @@
 
 ## **PROTOCOLS**
 
-## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=143)*
-
-<p>A protocol to iterate over the list of children in a realm.</p>
-
-
-### Next {#ChildIterator.Next}
-
-<p>Advance the iterator and return the next batch of children.</p>
-<p>Returns a vector of <code>ChildRef</code>. Returns an empty vector when there are
-no more children.</p>
-
-
-#### Request {#ChildIterator.Next_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#ChildIterator.Next_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>children</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ChildRef'>ChildRef</a>&gt;</code>
-            </td>
-        </tr></table>
-
 ## ComponentResolver {#ComponentResolver}
 *Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=19)*
 
@@ -302,7 +275,7 @@ the protocol is scoped.</p>
         </tr><tr>
             <td><code>args</code></td>
             <td>
-                <code><a class='link' href='#CreateChildArgs'>CreateChildArgs</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#CreateChildArgs'>CreateChildArgs</a></code>
             </td>
         </tr></table>
 
@@ -412,193 +385,6 @@ operation fails.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#LifecycleController_Stop_Result'>LifecycleController_Stop_Result</a></code>
-            </td>
-        </tr></table>
-
-## Realm {#Realm}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=27)*
-
-<p>A protocol used by a component instance to manage its own realm, such as for
-binding to its children.</p>
-<p>Requests to this protocol are processed in the order they are received.
-Clients that wish to send requests in parallel should open multiple
-connections.</p>
-<p>The component framework provides this service to components that use
-<code>fuchsia.sys2.Realm</code>.</p>
-<p><b>DEPRECATED </b>- Use the SDK version of this protocol, fuchsia.component.Realm</p>
-
-### CreateChild {#Realm.CreateChild}
-
-<p>Creates a child component instance dynamically. When this function
-returns successfully, the instance exists, but it may not be running.</p>
-<p>The environment of the child instance is determined by the environment
-of the collection. <code>decl</code> must not set <code>environment</code>.</p>
-<p>Errors:</p>
-<ul>
-<li><code>INVALID_ARGUMENTS</code>: <code>collection</code> is not a valid reference or <code>child</code>
-is not a valid declaration.</li>
-<li><code>COLLECTION_NOT_FOUND</code>: <code>collection</code> does not exist.</li>
-<li><code>INSTANCE_ALREADY_EXISTS</code>: <code>decl.name</code> already exists in <code>collection</code>.</li>
-<li><code>INSTANCE_CANNOT_RESOLVE</code>: <code>child</code>'s component declaration failed to resolve
-in a <code>SingleRun</code> collection.</li>
-<li><code>NO_SPACE</code>: Could not allocate storage for the new instance.</li>
-<li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
-</ul>
-
-
-#### Request {#Realm.CreateChild_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>collection</code></td>
-            <td>
-                <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
-            </td>
-        </tr><tr>
-            <td><code>decl</code></td>
-            <td>
-                <code><a class='link' href='#ChildDecl'>ChildDecl</a></code>
-            </td>
-        </tr><tr>
-            <td><code>args</code></td>
-            <td>
-                <code><a class='link' href='#CreateChildArgs'>CreateChildArgs</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Realm.CreateChild_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Realm_CreateChild_Result'>Realm_CreateChild_Result</a></code>
-            </td>
-        </tr></table>
-
-### DestroyChild {#Realm.DestroyChild}
-
-<p>Destroys a dynamically-created component instance. When this function
-returns, the instance is destroyed and has stopped running.  However,
-cleanup of the component's resources (such as its isolated storage) may
-happen in the background after this function returns.</p>
-<p>Errors:</p>
-<ul>
-<li><code>INVALID_ARGUMENTS</code>: <code>child</code> is not a valid reference or does not refer
-to a dynamic instance.</li>
-<li><code>INSTANCE_NOT_FOUND</code>: <code>child</code> does not exist.</li>
-<li><code>COLLECTION_NOT_FOUND</code>: <code>collection</code> does not exist.</li>
-<li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
-</ul>
-
-
-#### Request {#Realm.DestroyChild_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>child</code></td>
-            <td>
-                <code><a class='link' href='#ChildRef'>ChildRef</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Realm.DestroyChild_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Realm_DestroyChild_Result'>Realm_DestroyChild_Result</a></code>
-            </td>
-        </tr></table>
-
-### ListChildren {#Realm.ListChildren}
-
-<p>Returns an iterator that lists all instances in a collection.</p>
-<p>NOTE: The results are not guaranteed to be consistent. Instances may be
-created or destroyed while the iterator is live, but those changes
-won't be observed by the iterator after this method returns.</p>
-<p>Errors:</p>
-<ul>
-<li><code>INVALID_ARGUMENTS</code>: <code>collection</code> is not a valid reference or <code>iter</code>
-does not have <code>ZX_RIGHT_WAIT</code>.</li>
-<li><code>COLLECTION_NOT_FOUND</code>: <code>collection</code> does not exist.</li>
-<li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
-<li>If <code>iter</code> does not have standard channel rights, this function may
-return <code>ACCESS_DENIED</code> or component manager may close <code>iter</code>.</li>
-</ul>
-
-
-#### Request {#Realm.ListChildren_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>collection</code></td>
-            <td>
-                <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
-            </td>
-        </tr><tr>
-            <td><code>iter</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ChildIterator'>ChildIterator</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Realm.ListChildren_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Realm_ListChildren_Result'>Realm_ListChildren_Result</a></code>
-            </td>
-        </tr></table>
-
-### OpenExposedDir {#Realm.OpenExposedDir}
-
-<p>Opens the exposed directory of a child component instance. When this
-function successfully returns, <code>exposed_dir</code> is bound to a directory
-that contains the capabilities which the child exposed to its realm
-via <code>ComponentDecl.exposes</code> (specified via &quot;expose&quot; declarations in
-the component's manifest). The child component will not start as a
-result of this call. Instead, starting will occur iff the parent binds
-to one of the capabilities contained within <code>exposed_dir</code>.</p>
-<p><code>exposed_dir</code> is open as long as <code>child</code> exists.</p>
-<p>Errors:</p>
-<ul>
-<li><code>INVALID_ARGUMENTS</code>: <code>child</code> is not a valid child reference.</li>
-<li><code>INSTANCE_NOT_FOUND</code>: <code>child</code> does not exist.</li>
-<li><code>INSTANCE_CANNOT_RESOLVE</code>: <code>child</code>'s component declaration failed to resolve.</li>
-<li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
-</ul>
-
-
-#### Request {#Realm.OpenExposedDir_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>child</code></td>
-            <td>
-                <code><a class='link' href='#ChildRef'>ChildRef</a></code>
-            </td>
-        </tr><tr>
-            <td><code>exposed_dir</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Realm.OpenExposedDir_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Realm_OpenExposedDir_Result'>Realm_OpenExposedDir_Result</a></code>
             </td>
         </tr></table>
 
@@ -1148,38 +934,6 @@ a component declaration. Optional.</p>
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=21)*
 
 <p>A reference to a component's parent instance.</p>
-
-
-
-&lt;EMPTY&gt;
-
-### Realm_CreateChild_Response  {#Realm_CreateChild_Response data-text="Realm_CreateChild_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=67)*
-
-
-
-
-&lt;EMPTY&gt;
-
-### Realm_DestroyChild_Response  {#Realm_DestroyChild_Response data-text="Realm_DestroyChild_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=82)*
-
-
-
-
-&lt;EMPTY&gt;
-
-### Realm_ListChildren_Response  {#Realm_ListChildren_Response data-text="Realm_ListChildren_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=100)*
-
-
-
-
-&lt;EMPTY&gt;
-
-### Realm_OpenExposedDir_Response  {#Realm_OpenExposedDir_Response data-text="Realm_OpenExposedDir_Response"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=46)*
-
 
 
 
@@ -2058,59 +1812,6 @@ runtime.</p>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
             </td>
             <td><p>Additional metadata about the component.</p>
-
-</td>
-        </tr></table>
-
-### CreateChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateChildArgs data-text="CreateChildArgs"}
-
-
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=103)*
-
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="CreateChildArgs.numbered_handles">
-            <td>1</td>
-            <td><code>numbered_handles</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#HandleInfo'>HandleInfo</a>&gt;[128]</code>
-            </td>
-            <td><p>The numbered handles to pass to the component instance.</p>
-<p>Only PA_FD and PA_USER* handles are valid arguments, and inclusion of any other
-handles will result in an error. This argument is only supported for components
-in a collection with <code>SingleRun</code> durability.</p>
-<p>If the runner for the component does not support the numbered handles it is
-expected to close the handles.</p>
-
-</td>
-        </tr><tr id="CreateChildArgs.dynamic_offers">
-            <td>2</td>
-            <td><code>dynamic_offers</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#OfferDecl'>OfferDecl</a>&gt;[128]</code>
-            </td>
-            <td><p>Dynamic offers that will target the component instance.</p>
-<p>Including <code>OfferDecl</code>s in this vector will cause additional capabilities
-to be offered to the newly created child, beyond the <code>OfferDecl</code>s in the
-parent's <code>ComponentDecl</code> that target the collection.</p>
-<p>Any kind of offer (e.g., protocol, directory) can be used as a dynamic
-offer. Any source that would be valid for a static offer is also valid
-for a dynamic offer. Additionally, unlike static offers, dynamic offers
-can use a &quot;sibling&quot; dynamic child component as a source by setting the
-source to a <code>ChildRef</code> that sets the <code>collection</code> field.</p>
-<p>Dynamic offers always target the newly created child component. As a
-result, <code>OfferDecl</code>s in <code>dynamic_offers</code> must not set the <code>target</code>
-field, as its value is implied.</p>
-<p>If either the source (that is, the component named in the <code>source</code> field
-of the <code>OfferDecl</code>) or the target of a dynamic offer is destroyed, the
-offer itself is destroyed simultaneously.</p>
-<p>In order to set this field to a non-empty value, the collection in which
-the child component is being created must specify
-<code>ComponentDecl.allowed_offers = STATIC_AND_DYNAMIC</code>.</p>
-<p>TODO(fxbug.dev/81109): Implementation is in progress.</p>
 
 </td>
         </tr></table>
@@ -4807,102 +4508,6 @@ itself, or one of its other children.</p>
 </td>
         </tr></table>
 
-### Realm_CreateChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_CreateChild_Result data-text="Realm_CreateChild_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=67)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_CreateChild_Result.response">
-            <td>1</td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Realm_CreateChild_Response'>Realm_CreateChild_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Realm_CreateChild_Result.err">
-            <td>2</td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
-### Realm_DestroyChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_DestroyChild_Result data-text="Realm_DestroyChild_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=82)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_DestroyChild_Result.response">
-            <td>1</td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Realm_DestroyChild_Response'>Realm_DestroyChild_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Realm_DestroyChild_Result.err">
-            <td>2</td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
-### Realm_ListChildren_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_ListChildren_Result data-text="Realm_ListChildren_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=100)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ListChildren_Result.response">
-            <td>1</td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Realm_ListChildren_Response'>Realm_ListChildren_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Realm_ListChildren_Result.err">
-            <td>2</td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
-### Realm_OpenExposedDir_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_OpenExposedDir_Result data-text="Realm_OpenExposedDir_Result"}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=46)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_OpenExposedDir_Result.response">
-            <td>1</td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Realm_OpenExposedDir_Response'>Realm_OpenExposedDir_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Realm_OpenExposedDir_Result.err">
-            <td>2</td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### Ref [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Ref data-text="Ref"}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=10)*
 
@@ -5264,16 +4869,6 @@ This value is currently set arbitrarily.</p>
 
 </td>
         </tr>
-    <tr id="MAX_DYNAMIC_OFFER_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=14">MAX_DYNAMIC_OFFER_COUNT</a></td>
-            <td>
-                    <code>128</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum number of dynamic offers that can target a created component.</p>
-
-</td>
-        </tr>
     <tr id="MAX_ERROR_DESCRIPTION_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=16">MAX_ERROR_DESCRIPTION_LENGTH</a></td>
             <td>
@@ -5281,16 +4876,6 @@ This value is currently set arbitrarily.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum string length of an error description.</p>
-
-</td>
-        </tr>
-    <tr id="MAX_HANDLE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=11">MAX_HANDLE_COUNT</a></td>
-            <td>
-                    <code>128</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum number of handles that can be passed to a created component.</p>
 
 </td>
         </tr>
