@@ -210,6 +210,24 @@
 #### Response {#WlanifImpl.JoinReq_Response}
 &lt;EMPTY&gt;
 
+### OnLinkStateChanged {#WlanifImpl.OnLinkStateChanged}
+
+
+
+#### Request {#WlanifImpl.OnLinkStateChanged_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>online</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#WlanifImpl.OnLinkStateChanged_Response}
+&lt;EMPTY&gt;
+
 ### Query {#WlanifImpl.Query}
 
 
