@@ -1196,6 +1196,28 @@ potential timeouts.</li>
             </td>
         </tr></table>
 
+### Identity {#TargetHandle.Identity}
+
+<p>Returns:</p>
+<ul>
+<li>As much information identifying the target as is currently available.</li>
+</ul>
+
+
+#### Request {#TargetHandle.Identity_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#TargetHandle.Identity_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target_info</code></td>
+            <td>
+                <code><a class='link' href='#Target'>Target</a></code>
+            </td>
+        </tr></table>
+
 ### OpenFastboot {#TargetHandle.OpenFastboot}
 
 <p>Opens a Fastboot controller for a given target.</p>
@@ -1753,7 +1775,7 @@ file.</p>
 &lt;EMPTY&gt;
 
 ### TargetHandle_Reboot_Response  {#TargetHandle_Reboot_Response data-text="TargetHandle_Reboot_Response"}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=196)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=202)*
 
 
 
@@ -3538,7 +3560,7 @@ for testing.</p>
         </tr></table>
 
 ### TargetHandle_Reboot_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetHandle_Reboot_Result data-text="TargetHandle_Reboot_Result"}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=196)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=202)*
 
 
 
