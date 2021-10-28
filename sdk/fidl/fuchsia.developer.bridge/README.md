@@ -21,32 +21,6 @@ FFX trace plugin.</p>
 
 
 
-### AddTarget {#Daemon.AddTarget}
-
-<p>Manually add a target that cannot be discovered via MDNS.</p>
-<p><b>DEPRECATED </b>- Use target collection service. See &#x60;target add&#x60; plugin.</p>
-
-#### Request {#Daemon.AddTarget_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>ip</code></td>
-            <td>
-                <code><a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Daemon.AddTarget_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Daemon_AddTarget_Result'>Daemon_AddTarget_Result</a></code>
-            </td>
-        </tr></table>
-
 ### ConnectToService {#Daemon.ConnectToService}
 
 <p>Connects to a deamon service.</p>
@@ -230,33 +204,6 @@ running the function to completion.</li>
             <td><code>success</code></td>
             <td>
                 <code>bool</code>
-            </td>
-        </tr></table>
-
-### RemoveTarget {#Daemon.RemoveTarget}
-
-<p>Manually remove a target from the target list.</p>
-<p>If target_id doesn't match a device name, the daemon will try to interpret it as an IP.</p>
-<p><b>DEPRECATED </b>- Use target collection service. See &#x60;target remove&#x60; plugin.</p>
-
-#### Request {#Daemon.RemoveTarget_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>target_id</code></td>
-            <td>
-                <code>string[255]</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Daemon.RemoveTarget_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Daemon_RemoveTarget_Result'>Daemon_RemoveTarget_Result</a></code>
             </td>
         </tr></table>
 
@@ -1583,16 +1530,8 @@ file.</p>
 
 ## **STRUCTS**
 
-### Daemon_AddTarget_Response  {#Daemon_AddTarget_Response data-text="Daemon_AddTarget_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=94)*
-
-
-
-
-&lt;EMPTY&gt;
-
 ### Daemon_ConnectToService_Response  {#Daemon_ConnectToService_Response data-text="Daemon_ConnectToService_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=143)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=127)*
 
 
 
@@ -1617,26 +1556,8 @@ file.</p>
         </tr>
 </table>
 
-### Daemon_RemoveTarget_Response  {#Daemon_RemoveTarget_Response data-text="Daemon_RemoveTarget_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=102)*
-
-
-
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_RemoveTarget_Response.removed">
-            <td><code>removed</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Daemon_StreamDiagnostics_Response  {#Daemon_StreamDiagnostics_Response data-text="Daemon_StreamDiagnostics_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=128)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=112)*
 
 
 
@@ -2988,32 +2909,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 
 ## **UNIONS**
 
-### Daemon_AddTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_AddTarget_Result data-text="Daemon_AddTarget_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=94)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_AddTarget_Result.response">
-            <td>1</td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Daemon_AddTarget_Response'>Daemon_AddTarget_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Daemon_AddTarget_Result.err">
-            <td>2</td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#DaemonError'>DaemonError</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### Daemon_ConnectToService_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_ConnectToService_Result data-text="Daemon_ConnectToService_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=143)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=127)*
 
 
 
@@ -3060,32 +2957,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 </td>
         </tr></table>
 
-### Daemon_RemoveTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_RemoveTarget_Result data-text="Daemon_RemoveTarget_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=102)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_RemoveTarget_Result.response">
-            <td>1</td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Daemon_RemoveTarget_Response'>Daemon_RemoveTarget_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Daemon_RemoveTarget_Result.err">
-            <td>2</td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#DaemonError'>DaemonError</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### Daemon_StreamDiagnostics_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_StreamDiagnostics_Result data-text="Daemon_StreamDiagnostics_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=128)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=112)*
 
 
 
