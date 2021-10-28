@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## MockPartition {#MockPartition}
-*Defined in [test.identity/block.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/bin/password_authenticator/block.test.fidl;l=13)*
+*Defined in [test.identity/block.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/bin/password_authenticator/block.test.fidl;l=14)*
 
 <p>A protocol that helps mock the behavior of devhost block devices,
 which have a hand-written method of protocol switching.
@@ -91,6 +91,34 @@ to acquire the given type of lock.</li>
             <td><code>vmoid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#VmoId'>VmoId</a>?</code>
+            </td>
+        </tr></table>
+
+### Bind {#MockPartition.Bind}
+
+<p>Attempt to bind the requested driver to this device. This should just be the name of the
+shared object for the driver e.g. &quot;fvm.so&quot;. A full path can be specified but this is
+deprecated.</p>
+
+
+#### Request {#MockPartition.Bind_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>driver</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#MockPartition.Bind_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#Controller_Bind_Result'>Controller_Bind_Result</a></code>
             </td>
         </tr></table>
 
@@ -189,6 +217,37 @@ however, the client will have no guarantee that the next invocation of
 
 
 #### Response {#MockPartition.CloseFifo_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### ConfigureAutoSuspend {#MockPartition.ConfigureAutoSuspend}
+
+<p>Configure autosuspend of device to this deepest sleep state.</p>
+
+
+#### Request {#MockPartition.ConfigureAutoSuspend_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>enable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>requested_deepest_sleep_state</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#DevicePowerState'>DevicePowerState</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#MockPartition.ConfigureAutoSuspend_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -400,6 +459,116 @@ requested access rights.</p>
             </td>
         </tr></table>
 
+### GetCurrentPerformanceState {#MockPartition.GetCurrentPerformanceState}
+
+<p>Gets the current performance state of the device.
+out_state is the state_id published via GetDevicePerformanceStates.
+If the device is in non-working state, this will be the performance
+state that the device will be in, after it is resumed.</p>
+
+
+#### Request {#MockPartition.GetCurrentPerformanceState_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#MockPartition.GetCurrentPerformanceState_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>out_state</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### GetDeviceName {#MockPartition.GetDeviceName}
+
+<p>Return the name of the device</p>
+
+
+#### Request {#MockPartition.GetDeviceName_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#MockPartition.GetDeviceName_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+        </tr></table>
+
+### GetDevicePerformanceStates {#MockPartition.GetDevicePerformanceStates}
+
+<p>Gets the device performance states. Used by the system wide power manager
+to manage power for this device.</p>
+
+
+#### Request {#MockPartition.GetDevicePerformanceStates_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#MockPartition.GetDevicePerformanceStates_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>states</code></td>
+            <td>
+                <code>[20]</code>
+            </td>
+        </tr><tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### GetDevicePowerCaps {#MockPartition.GetDevicePowerCaps}
+
+<p>Gets the device power capabilities. Used by the system wide power manager
+to manage power for this device.</p>
+
+
+#### Request {#MockPartition.GetDevicePowerCaps_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#MockPartition.GetDevicePowerCaps_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#Controller_GetDevicePowerCaps_Result'>Controller_GetDevicePowerCaps_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetDriverName {#MockPartition.GetDriverName}
+
+<p>Return the name of the driver managing this the device</p>
+
+
+#### Request {#MockPartition.GetDriverName_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#MockPartition.GetDriverName_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[32]?</code>
+            </td>
+        </tr></table>
+
 ### GetFifo {#MockPartition.GetFifo}
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
@@ -498,6 +667,30 @@ If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
             </td>
         </tr></table>
 
+### GetMinDriverLogSeverity {#MockPartition.GetMinDriverLogSeverity}
+
+<p>Return the current logging flags for this device's driver</p>
+
+
+#### Request {#MockPartition.GetMinDriverLogSeverity_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#MockPartition.GetMinDriverLogSeverity_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>severity</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
 ### GetName {#MockPartition.GetName}
 
 <p>Gets the name of the partition (if one exists).
@@ -520,6 +713,26 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
             <td><code>name</code></td>
             <td>
                 <code>string[128]?</code>
+            </td>
+        </tr></table>
+
+### GetPowerStateMapping {#MockPartition.GetPowerStateMapping}
+
+<p>Get the mapping between system power states to device power states. Used by the system
+wide power manager to manage power for this device.</p>
+
+
+#### Request {#MockPartition.GetPowerStateMapping_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#MockPartition.GetPowerStateMapping_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#Controller_GetPowerStateMapping_Result'>Controller_GetPowerStateMapping_Result</a></code>
             </td>
         </tr></table>
 
@@ -552,6 +765,25 @@ clears the counters.</p>
             <td><code>stats</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#BlockStats'>BlockStats</a>?</code>
+            </td>
+        </tr></table>
+
+### GetTopologicalPath {#MockPartition.GetTopologicalPath}
+
+<p>Return the topological path for this device</p>
+
+
+#### Request {#MockPartition.GetTopologicalPath_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#MockPartition.GetTopologicalPath_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#Controller_GetTopologicalPath_Result'>Controller_GetTopologicalPath_Result</a></code>
             </td>
         </tr></table>
 
@@ -865,6 +1097,35 @@ read access without actually reading anything, and return an empty
             </td>
         </tr></table>
 
+### Rebind {#MockPartition.Rebind}
+
+<p>This api will unbind all the children of this device and bind the
+requested driver. If the driver is empty, it will autobind.
+The Rebind will not return until the bind completes. The name is the same as for the Bind
+call.</p>
+
+
+#### Request {#MockPartition.Rebind_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>driver</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#MockPartition.Rebind_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#Controller_Rebind_Result'>Controller_Rebind_Result</a></code>
+            </td>
+        </tr></table>
+
 ### RebindDevice {#MockPartition.RebindDevice}
 
 <p>Rebinds the block device (if supported).</p>
@@ -946,6 +1207,96 @@ as if it was zeroed.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File_Resize_Result'>File_Resize_Result</a></code>
+            </td>
+        </tr></table>
+
+### Resume {#MockPartition.Resume}
+
+<p>Transition this device from a sleep state to a working state.
+out_power_state is the power state the device is currently in.
+out_perf_state is the performance state the device is currently in.</p>
+<p>Returns ZX_OK, if resume is successful. out_power_state will be DEVICE_POWER_STATE_D0
+out_perf_state will be the performance state that was previously set(if any) or
+DEVICE_PERFORMANCE_STATE_P0.</p>
+<p>Returns error, if the device is unable to resume successfully or unable to resume
+to a previously set performance state(if any).
+If out_power_state is DEVICE_POWER_STATE_D0, out_perf_state will have the actual
+performance state the device is in.</p>
+<p>Returns ZX_ERR_NOT_SUPPORTED if auto-suspend is configured/the resume hook is not
+provided by the driver. The out_power_state and out_perf_state do not mean anything
+in this case.</p>
+
+
+#### Request {#MockPartition.Resume_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#MockPartition.Resume_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>out_power_state</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#DevicePowerState'>DevicePowerState</a></code>
+            </td>
+        </tr><tr>
+            <td><code>out_perf_state</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### RunCompatibilityTests {#MockPartition.RunCompatibilityTests}
+
+<p>Runs compatibility tests for the driver that binds to this device.
+The <code>hook_wait_time</code> is the time that the driver expects to take for
+each device hook in nanoseconds.
+Returns whether the driver passed the compatibility check.</p>
+
+
+#### Request {#MockPartition.RunCompatibilityTests_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>hook_wait_time</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#MockPartition.RunCompatibilityTests_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### ScheduleUnbind {#MockPartition.ScheduleUnbind}
+
+<p>Disconnect this device and allow its parent to be bound again.
+This may not complete before it returns.</p>
+
+
+#### Request {#MockPartition.ScheduleUnbind_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#MockPartition.ScheduleUnbind_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#Controller_ScheduleUnbind_Result'>Controller_ScheduleUnbind_Result</a></code>
             </td>
         </tr></table>
 
@@ -1093,6 +1444,107 @@ Supported flags which can be turned on / off:</p>
             </td>
         </tr></table>
 
+### SetMinDriverLogSeverity {#MockPartition.SetMinDriverLogSeverity}
+
+<p>Set the logging flags for this device's driver.</p>
+
+
+#### Request {#MockPartition.SetMinDriverLogSeverity_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>severity</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#MockPartition.SetMinDriverLogSeverity_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetPerformanceState {#MockPartition.SetPerformanceState}
+
+<p>Set the performance state of this device to the requested performance state. This is only
+called for the current device and none of the descendants are aware of the state
+transition.
+Returns ZX_OK if the device is not in working state. When the device resumes
+from the non working state, it resumes to the requested performance state. out_state will
+be same as the requested state. If the device fails to resume to the performance state
+that was set, the resume will fail with an error.
+Returns ZX_OK, if the device is in a working state and the performance state is changed to
+requested_state successfully. out_state will be same as requested_state.
+Returns error status, if switching to the requested_state was unsuccessful. out_state
+is the state that the device is currently in.</p>
+
+
+#### Request {#MockPartition.SetPerformanceState_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>requested_state</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#MockPartition.SetPerformanceState_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>out_state</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### Suspend {#MockPartition.Suspend}
+
+<p>Transition this device from a working to a sleep state or from a sleep state to a deeper sleep
+state.
+On success, the out_state is same as requested_state.
+On failure, the out_state is the state the device is currently in.</p>
+
+
+#### Request {#MockPartition.Suspend_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>requested_state</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#DevicePowerState'>DevicePowerState</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#MockPartition.Suspend_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>out_state</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#DevicePowerState'>DevicePowerState</a></code>
+            </td>
+        </tr></table>
+
 ### Sync {#MockPartition.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
@@ -1166,6 +1618,26 @@ between operations.</p>
             </td>
         </tr></table>
 
+### UnbindChildren {#MockPartition.UnbindChildren}
+
+<p>This api will unbind all the children of this device synchronously.
+This will avoid watching for device removal by the clients.</p>
+
+
+#### Request {#MockPartition.UnbindChildren_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#MockPartition.UnbindChildren_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#Controller_UnbindChildren_Result'>Controller_UnbindChildren_Result</a></code>
+            </td>
+        </tr></table>
+
 ### UpdateAttributes {#MockPartition.UpdateAttributes}
 
 <p>Updates information about the node.</p>
@@ -1194,6 +1666,33 @@ the intent to update the corresponding attribute.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node_UpdateAttributes_Result'>Node_UpdateAttributes_Result</a></code>
+            </td>
+        </tr></table>
+
+### UpdatePowerStateMapping {#MockPartition.UpdatePowerStateMapping}
+
+<p>Updates the mapping between system power states to device power states. Used by the system
+wide power manager to manage power for this device</p>
+
+
+#### Request {#MockPartition.UpdatePowerStateMapping_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mapping</code></td>
+            <td>
+                <code>[7]</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#MockPartition.UpdatePowerStateMapping_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#Controller_UpdatePowerStateMapping_Result'>Controller_UpdatePowerStateMapping_Result</a></code>
             </td>
         </tr></table>
 

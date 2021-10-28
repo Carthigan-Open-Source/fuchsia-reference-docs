@@ -315,7 +315,7 @@ the layout of the child. The logical_size is also used as the default Content si
 subsequent changes to the logical_size will have no effect on the Content size.</p>
 <p>The logical_size must have positive X and Y components.</p>
 <p>Zero is not a valid ContentId. All other values are valid, assuming they are not already
-in use for another piece of Content (see <a class='link' href='#RemoveViewport'>RemoveViewport</a> for more details).</p>
+in use for another piece of Content (see <a class='link' href='#ReleaseViewport'>ReleaseViewport</a> for more details).</p>
 <p>Lifecycle note. The lifetime of the ChildViewWatcher channel is bound by the peer
 ViewCreationToken. When the ViewCreationToken dies, this ChildViewWatcher channel is
 destroyed.</p>
@@ -500,6 +500,15 @@ construct a new Transform).</p>
                 <code><a class='link' href='#TransformId'>TransformId</a></code>
             </td>
         </tr></table>
+
+
+
+### ReleaseView {#Flatland.ReleaseView}
+
+
+
+#### Request {#Flatland.ReleaseView_Request}
+&lt;EMPTY&gt;
 
 
 
@@ -866,7 +875,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=783)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=784)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
