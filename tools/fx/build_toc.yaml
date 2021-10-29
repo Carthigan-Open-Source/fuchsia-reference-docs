@@ -59,7 +59,5 @@ toc:
   path: /reference/tools/fx/cmd/compdb.md
 - title: "goma"
   path: /reference/tools/fx/cmd/goma.md
-- title: "smoke-test"
-  path: /reference/tools/fx/cmd/smoke-test.md
 - title: "symbol-index"
   path: /reference/tools/fx/cmd/symbol-index.md

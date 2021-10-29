@@ -13,7 +13,6 @@ Command | Description
 [netboot-remote](cmd/netboot-remote.md) | Remotely build, fetch and netboot
 [pave-remote](cmd/pave-remote.md) | Remotely build, fetch and pave
 [pave-zedboot-remote](cmd/pave-zedboot-remote.md) | Remotely build, fetch and pave zedboot
-[self-test](cmd/self-test.md) | run tests of fx and subcommands
 [serve-remote](cmd/serve-remote.md) | serve from a remote workstation
 [setup-macos](cmd/setup-macos.md) | register host tools at MacOS Application Firewall
 [setup-ufw](cmd/setup-ufw.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
@@ -24,7 +23,6 @@ Command | Description
 [bisect-rustc](cmd/bisect-rustc.md) | 
 [clippy](cmd/clippy.md) | Runs a Rust helper script inside the fx environment
 [component-surveyor](cmd/component-surveyor.md) | produce a dump of v1 components in CSV form.
-[exec-host-tests](cmd/exec-host-tests.md) | 
 [extract-zbi](cmd/extract-zbi.md) | 
 [ffx](cmd/ffx.md) | execute ffx - future fx
 [fidltags](cmd/fidltags.md) | generate tags for .fidl files
@@ -43,8 +41,6 @@ Command | Description
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
 [smoke-test](cmd/smoke-test.md) | Runs a Python helper script inside the fx environment
 [sniff.py](cmd/sniff.py.md) | 
-[test-stats](cmd/test-stats.md) | Query and calculate test stats.
-[test-stats.py](cmd/test-stats.py.md) | Query and calculate test stats.
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables
 [zbi_json_to_d3js.py](cmd/zbi_json_to_d3js.py.md) | 
 [zedmon](cmd/zedmon.md) | run zedmon client

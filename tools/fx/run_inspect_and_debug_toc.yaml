@@ -13,20 +13,12 @@ toc:
   path: /reference/tools/fx/cmd/log.md
 - title: "qemu"
   path: /reference/tools/fx/cmd/qemu.md
-- title: "DEPRECATED! run-host-tests"
-  path: /reference/tools/fx/cmd/run-host-tests.md
 - title: "run-netboot"
   path: /reference/tools/fx/cmd/run-netboot.md
-- title: "DEPRECATED! run-test"
-  path: /reference/tools/fx/cmd/run-test.md
-- title: "DEPRECATED! run-test-component"
-  path: /reference/tools/fx/cmd/run-test-component.md
 - title: "symbolize"
   path: /reference/tools/fx/cmd/symbolize.md
 - title: "DEPRECATED! syslog"
   path: /reference/tools/fx/cmd/syslog.md
-- title: "test"
-  path: /reference/tools/fx/cmd/test.md
 - title: "bindc"
   path: /reference/tools/fx/cmd/bindc.md
 - title: "binutils"
@@ -39,12 +31,8 @@ toc:
   path: /reference/tools/fx/cmd/codesize.md
 - title: "component-graph"
   path: /reference/tools/fx/cmd/component-graph.md
-- title: "core-tests"
-  path: /reference/tools/fx/cmd/core-tests.md
 - title: "cpu-stats"
   path: /reference/tools/fx/cmd/cpu-stats.md
-- title: "dart-remote-test"
-  path: /reference/tools/fx/cmd/dart-remote-test.md
 - title: "dart-tunnel"
   path: /reference/tools/fx/cmd/dart-tunnel.md
 - title: "debug"
@@ -65,8 +53,6 @@ toc:
   path: /reference/tools/fx/cmd/overnet.md
 - title: "run-dart-action"
   path: /reference/tools/fx/cmd/run-dart-action.md
-- title: "run-e2e-tests"
-  path: /reference/tools/fx/cmd/run-e2e-tests.md
 - title: "run-in-build"
   path: /reference/tools/fx/cmd/run-in-build.md
 - title: "run-recovery"

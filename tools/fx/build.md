@@ -32,5 +32,4 @@ Command | Description
 [check-deps](cmd/check-deps.md) | checks dependency graph in areas
 [compdb](cmd/compdb.md) | DEPRECATED
 [goma](cmd/goma.md) | manage Goma distributed compilation client
-[smoke-test](cmd/smoke-test.md) | Finds and runs tests affected by the current change.
 [symbol-index](cmd/symbol-index.md) | manipulate the symbol-index file

@@ -21,8 +21,6 @@ toc:
   path: /reference/tools/fx/cmd/pave-remote.md
 - title: "pave-zedboot-remote"
   path: /reference/tools/fx/cmd/pave-zedboot-remote.md
-- title: "self-test"
-  path: /reference/tools/fx/cmd/self-test.md
 - title: "serve-remote"
   path: /reference/tools/fx/cmd/serve-remote.md
 - title: "setup-macos"
@@ -43,8 +41,6 @@ toc:
   path: /reference/tools/fx/cmd/clippy.md
 - title: "component-surveyor"
   path: /reference/tools/fx/cmd/component-surveyor.md
-- title: "exec-host-tests"
-  path: /reference/tools/fx/cmd/exec-host-tests.md
 - title: "extract-zbi"
   path: /reference/tools/fx/cmd/extract-zbi.md
 - title: "ffx"
@@ -81,10 +77,6 @@ toc:
   path: /reference/tools/fx/cmd/smoke-test.md
 - title: "sniff.py"
   path: /reference/tools/fx/cmd/sniff.py.md
-- title: "test-stats"
-  path: /reference/tools/fx/cmd/test-stats.md
-- title: "test-stats.py"
-  path: /reference/tools/fx/cmd/test-stats.py.md
 - title: "wipe-partition-tables"
   path: /reference/tools/fx/cmd/wipe-partition-tables.md
 - title: "zbi_json_to_d3js.py"
