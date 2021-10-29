@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Driver {#Driver}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=67)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=50)*
 
 <p>Protocol through which a driver's lifecycle can be managed.</p>
 <p>Closing the protocol's channel is used to signal:</p>
@@ -20,7 +20,7 @@
 
 
 ## DriverHost {#DriverHost}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=71)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=54)*
 
 <p>Protocol through which a driver host can be managed.</p>
 
@@ -311,51 +311,10 @@ in its name.</p>
 
 ## **TABLES**
 
-### DriverCapabilities [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DriverCapabilities data-text="DriverCapabilities"}
-
-
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=16)*
-
-<p>Capabilities for a driver.</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="DriverCapabilities.node_name">
-            <td>1</td>
-            <td><code>node_name</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-            <td><p>Name of the node that provided |offers|.</p>
-
-</td>
-        </tr><tr id="DriverCapabilities.offers">
-            <td>2</td>
-            <td><code>offers</code></td>
-            <td>
-                <code>vector&lt;string&gt;[128]</code>
-            </td>
-            <td><p>Offers provided to a driver. These are names of FIDL protocols that can
-be accessed through |exposed_dir|.</p>
-
-</td>
-        </tr><tr id="DriverCapabilities.exposed_dir">
-            <td>3</td>
-            <td><code>exposed_dir</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
-            </td>
-            <td><p>Exposed directory through which |offers| can be accessed.</p>
-
-</td>
-        </tr></table>
-
 ### DriverStartArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DriverStartArgs data-text="DriverStartArgs"}
 
 
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=29)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=15)*
 
 <p>Arguments for starting a driver.</p>
 
@@ -427,15 +386,6 @@ driver will be launched in a new driver host.</li>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
             <td><p>Outgoing directory served by the driver.</p>
-
-</td>
-        </tr><tr id="DriverStartArgs.capabilities">
-            <td>7</td>
-            <td><code>capabilities</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#DriverCapabilities'>DriverCapabilities</a>&gt;[64]</code>
-            </td>
-            <td><p>Capabilities provided to the driver, for |node|.</p>
 
 </td>
         </tr></table>
@@ -771,7 +721,7 @@ a driver host.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CAPABILITY_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=13">MAX_CAPABILITY_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=12">MAX_CAPABILITY_COUNT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -780,7 +730,7 @@ a driver host.</p>
 </td>
         </tr>
     <tr id="MAX_NAMESPACE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=12">MAX_NAMESPACE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=11">MAX_NAMESPACE_COUNT</a></td>
             <td>
                     <code><a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#MAX_NAMESPACE_COUNT'>MAX_NAMESPACE_COUNT</a></code>
                 </td>
