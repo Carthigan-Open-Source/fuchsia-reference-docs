@@ -114,50 +114,6 @@ function directly, you should reconsider your actions.</p>
             </td>
         </tr></table>
 
-### GetSshAddress {#Daemon.GetSshAddress}
-
-<p>Attempts to get the SSH address for a given target.</p>
-<p>Waits for:
-1.) A target of the given nodename to appear (if it hasn't already).
-2.) For the target to have an SSH-friendly address.</p>
-<p>Returns:</p>
-<ul>
-<li>First address found for the target that satisfies step 2.</li>
-</ul>
-<p>Errors:</p>
-<ul>
-<li>Timeout error if steps 1 and 2 don't happen in time.</li>
-<li>Cache error if a target has appeared but suddenly disappears before
-running the function to completion.</li>
-</ul>
-<p><b>DEPRECATED </b>- Use target collection service. See get-ssh-address plugin.</p>
-
-#### Request {#Daemon.GetSshAddress_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>target</code></td>
-            <td>
-                <code>string[255]?</code>
-            </td>
-        </tr><tr>
-            <td><code>timeout</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Daemon.GetSshAddress_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Daemon_GetSshAddress_Result'>Daemon_GetSshAddress_Result</a></code>
-            </td>
-        </tr></table>
-
 ### GetVersionInfo {#Daemon.GetVersionInfo}
 
 
@@ -1553,33 +1509,15 @@ file.</p>
 ## **STRUCTS**
 
 ### Daemon_ConnectToService_Response  {#Daemon_ConnectToService_Response data-text="Daemon_ConnectToService_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=127)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=106)*
 
 
 
 
 &lt;EMPTY&gt;
 
-### Daemon_GetSshAddress_Response  {#Daemon_GetSshAddress_Response data-text="Daemon_GetSshAddress_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=81)*
-
-
-
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_GetSshAddress_Response.ip">
-            <td><code>ip</code></td>
-            <td>
-                <code><a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a></code>
-            </td>
-            <td>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Daemon_StreamDiagnostics_Response  {#Daemon_StreamDiagnostics_Response data-text="Daemon_StreamDiagnostics_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=112)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=91)*
 
 
 
@@ -2932,7 +2870,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 ## **UNIONS**
 
 ### Daemon_ConnectToService_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_ConnectToService_Result data-text="Daemon_ConnectToService_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=127)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=106)*
 
 
 
@@ -2955,32 +2893,8 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 </td>
         </tr></table>
 
-### Daemon_GetSshAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_GetSshAddress_Result data-text="Daemon_GetSshAddress_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=81)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetSshAddress_Result.response">
-            <td>1</td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Daemon_GetSshAddress_Response'>Daemon_GetSshAddress_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Daemon_GetSshAddress_Result.err">
-            <td>2</td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#DaemonError'>DaemonError</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### Daemon_StreamDiagnostics_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_StreamDiagnostics_Result data-text="Daemon_StreamDiagnostics_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=112)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=91)*
 
 
 
