@@ -3,7 +3,7 @@
 create markdown docs for fx subcommands
 
 ```none
-usage: fx helpdoc [OPTIONS] OUTPUT_DIR
+usage: fx helpdoc [OPTIONS] OUTPUT_PATH
 
 Create markdown documentation for fx and its subcommands, based on
 the same metadata that is used to create the output of `fx help`
@@ -18,6 +18,9 @@ the same metadata that is used to create the output of `fx help`
                                 parsing errors in fuchsia.dev.
     --no-deprecated           do not create docs for deprecated subcommands
     --no-contrib              do not create docs for contrib scripts in //tools/devshell/contrib/*
+    --archive                 creates a compressed archive at OUTPUT_PATH.
+                                If specified, output will be compressed
+                                and OUTPUT_PATH must end with .tgz or .tar.gz.
 ```
 
 [helpdoc source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/helpdoc)

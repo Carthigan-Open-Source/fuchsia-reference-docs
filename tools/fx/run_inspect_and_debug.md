@@ -30,7 +30,6 @@ Command | Description
 [disk-extract-serial-log](cmd/disk-extract-serial-log.md) | Extract disk image from serial logs.
 [extract_pprof](cmd/extract_pprof.md) | Extract pprof data from inspect.json
 [fidlcat](cmd/fidlcat.md) | run fidlcat on given target.
-[flutter-attach](cmd/flutter-attach.md) | attach to a running flutter module to enable hot reload and debugging
 [fuzz](cmd/fuzz.md) | run a fuzz test on target a device
 [gdb](cmd/gdb.md) | Run GDB, the GNU DeBugger.
 [gnu](cmd/gnu.md) | Provides a shortcut to the prebuilt GNU diagnostic tools

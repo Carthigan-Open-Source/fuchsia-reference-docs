@@ -55,8 +55,6 @@ toc:
   path: /reference/tools/fx/cmd/extract_pprof.md
 - title: "fidlcat"
   path: /reference/tools/fx/cmd/fidlcat.md
-- title: "flutter-attach"
-  path: /reference/tools/fx/cmd/flutter-attach.md
 - title: "fuzz"
   path: /reference/tools/fx/cmd/fuzz.md
 - title: "gdb"
