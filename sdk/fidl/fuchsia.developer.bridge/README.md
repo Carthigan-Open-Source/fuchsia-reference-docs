@@ -1306,6 +1306,25 @@ this will return a [RecordingAlreadyStarted] error.</p>
             </td>
         </tr></table>
 
+### Status {#Tracing.Status}
+
+<p>Reports the current status of all running traces.</p>
+
+
+#### Request {#Tracing.Status_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#TracingStatusIterator'>TracingStatusIterator</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Tracing.Status_Response}
+&lt;EMPTY&gt;
+
 ### StopRecording {#Tracing.StopRecording}
 
 <p>Stops the trace recording, flushing the remaining contents to the output
@@ -1334,6 +1353,30 @@ file.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Tracing_StopRecording_Result'>Tracing_StopRecording_Result</a></code>
+            </td>
+        </tr></table>
+
+## TracingStatusIterator {#TracingStatusIterator}
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=100)*
+
+
+
+### GetNext {#TracingStatusIterator.GetNext}
+
+<p>Gets the next block of trace info entries.</p>
+
+
+#### Request {#TracingStatusIterator.GetNext_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#TracingStatusIterator.GetNext_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TraceInfo'>TraceInfo</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -2799,6 +2842,65 @@ port number has been set.</p>
                 <code><a class='link' href='#FastbootInterface'>FastbootInterface</a></code>
             </td>
             <td>
+</td>
+        </tr></table>
+
+### TraceInfo  {#TraceInfo data-text="TraceInfo"}
+
+
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=81)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="TraceInfo.target">
+            <td>1</td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#Target'>Target</a></code>
+            </td>
+            <td><p>The target on which the trace is running.</p>
+
+</td>
+        </tr><tr id="TraceInfo.output_file">
+            <td>2</td>
+            <td><code>output_file</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+            <td><p>Path to the output file.</p>
+
+</td>
+        </tr><tr id="TraceInfo.duration">
+            <td>3</td>
+            <td><code>duration</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The total duration of the command in fractional seconds. This will not
+be set if the command is supposed to run indefinitely.</p>
+
+</td>
+        </tr><tr id="TraceInfo.remaining_runtime">
+            <td>4</td>
+            <td><code>remaining_runtime</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The amount of time remaining before the trace terminates. This will not
+be set if the command is supposed to run indefinitely.</p>
+
+</td>
+        </tr><tr id="TraceInfo.config">
+            <td>5</td>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.tracing.controller/'>fuchsia.tracing.controller</a>/<a class='link' href='../fuchsia.tracing.controller/#TraceConfig'>TraceConfig</a></code>
+            </td>
+            <td><p>The original config sent to the <code>StartRecording</code> command.</p>
+
 </td>
         </tr></table>
 
