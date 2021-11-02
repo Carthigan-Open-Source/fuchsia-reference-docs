@@ -111,7 +111,7 @@ Doing so will cause the server end of the protocol to be closed.</p>
         </tr></table>
 
 ## Control {#Control}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=22)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=20)*
 
 <p>Provides control over an interface.</p>
 <p>This protocol encodes the underlying interface's lifetime in both
@@ -374,7 +374,7 @@ interfaces created from it) no longer exists.</li>
 ## **STRUCTS**
 
 ### Control_Disable_Response  {#Control_Disable_Response data-text="Control_Disable_Response"}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=72)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=70)*
 
 
 
@@ -392,7 +392,7 @@ interfaces created from it) no longer exists.</li>
 </table>
 
 ### Control_Enable_Response  {#Control_Enable_Response data-text="Control_Enable_Response"}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=64)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=62)*
 
 
 
@@ -410,7 +410,7 @@ interfaces created from it) no longer exists.</li>
 </table>
 
 ### Control_RemoveAddress_Response  {#Control_RemoveAddress_Response data-text="Control_RemoveAddress_Response"}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=49)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=47)*
 
 
 
@@ -520,7 +520,7 @@ Type: <code>uint32</code>
 ### Control_Disable_Error [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Control_Disable_Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=74)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=72)*
 
 
 
@@ -531,7 +531,7 @@ Type: <code>uint32</code>
 ### Control_Enable_Error [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Control_Enable_Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=66)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=64)*
 
 
 
@@ -542,7 +542,7 @@ Type: <code>uint32</code>
 ### Control_RemoveAddress_Error [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Control_RemoveAddress_Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=51)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=49)*
 
 
 
@@ -553,7 +553,7 @@ Type: <code>uint32</code>
 ### InterfaceRemovedReason [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InterfaceRemovedReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=81)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=79)*
 
 
 
@@ -583,6 +583,12 @@ of incompatible configuration.</p>
             <td><code>PORT_CLOSED</code></td>
             <td><code>4</code></td>
             <td><p>The device port backing this interface has been closed.</p>
+
+</td>
+        </tr><tr id="InterfaceRemovedReason.USER">
+            <td><code>USER</code></td>
+            <td><code>5</code></td>
+            <td><p>Administrative user action removed the interface.</p>
 
 </td>
         </tr></table>
@@ -712,7 +718,7 @@ not expire.</p>
 ## **UNIONS**
 
 ### Control_Disable_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Control_Disable_Result data-text="Control_Disable_Result"}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=72)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=70)*
 
 
 
@@ -736,7 +742,7 @@ not expire.</p>
         </tr></table>
 
 ### Control_Enable_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Control_Enable_Result data-text="Control_Enable_Result"}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=64)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=62)*
 
 
 
@@ -760,7 +766,7 @@ not expire.</p>
         </tr></table>
 
 ### Control_RemoveAddress_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Control_RemoveAddress_Result data-text="Control_RemoveAddress_Result"}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=49)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=47)*
 
 
 

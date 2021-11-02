@@ -22,7 +22,8 @@ load-bearing code.</p>
 <ul>
 <li>request <code>id</code> identifies the interface to be controlled.</li>
 <li>request <code>control</code> grants the client administrative control over
-the interface.</li>
+the interface. Closed without a terminal event if <code>id</code> does not
+match an existing interface.</li>
 </ul>
 
 
