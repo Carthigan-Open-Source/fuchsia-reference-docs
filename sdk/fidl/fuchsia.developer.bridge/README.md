@@ -1552,7 +1552,7 @@ file.</p>
 ## **STRUCTS**
 
 ### Daemon_ConnectToService_Response  {#Daemon_ConnectToService_Response data-text="Daemon_ConnectToService_Response"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=106)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=108)*
 
 
 
@@ -1565,7 +1565,17 @@ file.</p>
 
 
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_StreamDiagnostics_Response.session">
+            <td><code>session</code></td>
+            <td>
+                <code><a class='link' href='#LogSession'>LogSession</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Fastboot_ContinueBoot_Response  {#Fastboot_ContinueBoot_Response data-text="Fastboot_ContinueBoot_Response"}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=81)*
@@ -1974,7 +1984,7 @@ rare.</p>
 ### DiagnosticsStreamError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DiagnosticsStreamError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=13)*
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=14)*
 
 
 
@@ -2008,6 +2018,11 @@ Type: <code>uint32</code>
         </tr><tr id="DiagnosticsStreamError.NO_MATCHING_OFFLINE_TARGETS">
             <td><code>NO_MATCHING_OFFLINE_TARGETS</code></td>
             <td><code>6</code></td>
+            <td>
+</td>
+        </tr><tr id="DiagnosticsStreamError.NO_MATCHING_OFFLINE_SESSIONS">
+            <td><code>NO_MATCHING_OFFLINE_SESSIONS</code></td>
+            <td><code>7</code></td>
             <td>
 </td>
         </tr></table>
@@ -2295,7 +2310,7 @@ and is available after a reboot.</p>
 ### StreamMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StreamMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=6)*
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=7)*
 
 
 
@@ -2474,7 +2489,7 @@ Type: <code>uint32</code>
 ### DaemonDiagnosticsStreamParameters  {#DaemonDiagnosticsStreamParameters data-text="DaemonDiagnosticsStreamParameters"}
 
 
-*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=33)*
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=43)*
 
 
 
@@ -2494,6 +2509,22 @@ Type: <code>uint32</code>
             <td><code>min_target_timestamp_nanos</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="DaemonDiagnosticsStreamParameters.session">
+            <td>3</td>
+            <td><code>session</code></td>
+            <td>
+                <code><a class='link' href='#SessionSpec'>SessionSpec</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="DaemonDiagnosticsStreamParameters.min_timestamp_nanos">
+            <td>4</td>
+            <td><code>min_timestamp_nanos</code></td>
+            <td>
+                <code><a class='link' href='#TimeBound'>TimeBound</a></code>
             </td>
             <td>
 </td>
@@ -2539,6 +2570,34 @@ Type: <code>uint32</code>
             </td>
             <td><p>File system path to the location of the repository.</p>
 
+</td>
+        </tr></table>
+
+### LogSession  {#LogSession data-text="LogSession"}
+
+
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=63)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="LogSession.target_identifier">
+            <td>1</td>
+            <td><code>target_identifier</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="LogSession.session_timestamp_nanos">
+            <td>2</td>
+            <td><code>session_timestamp_nanos</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td>
 </td>
         </tr></table>
 
@@ -2972,7 +3031,7 @@ using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
 ## **UNIONS**
 
 ### Daemon_ConnectToService_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Daemon_ConnectToService_Result data-text="Daemon_ConnectToService_Result"}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=106)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=108)*
 
 
 
@@ -3503,6 +3562,30 @@ for testing.</p>
 </td>
         </tr></table>
 
+### SessionSpec [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SessionSpec data-text="SessionSpec"}
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=54)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SessionSpec.timestamp_nanos">
+            <td>1</td>
+            <td><code>timestamp_nanos</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="SessionSpec.relative">
+            <td>2</td>
+            <td><code>relative</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### TargetAddrInfo [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TargetAddrInfo data-text="TargetAddrInfo"}
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=22)*
 
@@ -3594,6 +3677,30 @@ for testing.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetRebootError'>TargetRebootError</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### TimeBound [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TimeBound data-text="TimeBound"}
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=38)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TimeBound.absolute">
+            <td>1</td>
+            <td><code>absolute</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="TimeBound.monotonic">
+            <td>2</td>
+            <td><code>monotonic</code></td>
+            <td>
+                <code>uint64</code>
             </td>
             <td>
 </td>
