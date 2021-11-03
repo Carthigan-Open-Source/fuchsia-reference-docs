@@ -14,6 +14,26 @@
 <p>A Network Device.</p>
 
 
+### Clone {#Device.Clone}
+
+<p>Establishes a new connection to this device.</p>
+<ul>
+<li>request <code>device</code> the server end for the new connection.</li>
+</ul>
+
+
+#### Request {#Device.Clone_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### GetInfo {#Device.GetInfo}
 
 <p>Obtain information about device</p>
@@ -309,6 +329,46 @@ mode more restrictive than the one requested.</li>
 <p>A logical port belonging to a <a class='link' href='#Device'>Device</a>.</p>
 
 
+### Clone {#Port.Clone}
+
+<p>Establishes a new connection to this port.</p>
+<ul>
+<li>request <code>port</code> the server end for the new connection.</li>
+</ul>
+
+
+#### Request {#Port.Clone_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>port</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Port'>Port</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### GetDevice {#Port.GetDevice}
+
+<p>Connects to the <a class='link' href='#Device'>Device</a> this port belongs to.</p>
+<ul>
+<li>request <code>device</code> grants access to the parent device.</li>
+</ul>
+
+
+#### Request {#Port.GetDevice_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### GetInfo {#Port.GetInfo}
 
 <p>Obtain information about port.</p>
@@ -408,7 +468,7 @@ occur, the oldest samples will be dropped to make room for new ones.</li>
 
 
 ## PortWatcher {#PortWatcher}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=141)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=147)*
 
 <p>Provides iteration over and updates for ports attached to a device.</p>
 
@@ -630,7 +690,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 </table>
 
 ### Empty  {#Empty data-text="Empty"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=161)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=167)*
 
 
 
@@ -1275,7 +1335,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 ## **UNIONS**
 
 ### DevicePortEvent [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DevicePortEvent data-text="DevicePortEvent"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=166)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=172)*
 
 <p>Port creation and destruction events.</p>
 
