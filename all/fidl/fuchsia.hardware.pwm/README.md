@@ -108,7 +108,7 @@
         </tr></table>
 
 ## Pwm {#Pwm}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=14)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=17)*
 
 
 
@@ -414,11 +414,19 @@ struct mode_config_two_timer two_timer;
             <td>
 </td>
             <td>No default</td>
+        </tr><tr id="PwmConfig.mode_config">
+            <td><code>mode_config</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
         </tr>
 </table>
 
 ### Pwm_Disable_Response  {#Pwm_Disable_Response data-text="Pwm_Disable_Response"}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=24)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=27)*
 
 
 
@@ -426,7 +434,7 @@ struct mode_config_two_timer two_timer;
 &lt;EMPTY&gt;
 
 ### Pwm_Enable_Response  {#Pwm_Enable_Response data-text="Pwm_Enable_Response"}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=23)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=26)*
 
 
 
@@ -434,7 +442,7 @@ struct mode_config_two_timer two_timer;
 &lt;EMPTY&gt;
 
 ### Pwm_GetConfig_Response  {#Pwm_GetConfig_Response data-text="Pwm_GetConfig_Response"}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=15)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=18)*
 
 
 
@@ -452,7 +460,7 @@ struct mode_config_two_timer two_timer;
 </table>
 
 ### Pwm_SetConfig_Response  {#Pwm_SetConfig_Response data-text="Pwm_SetConfig_Response"}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=21)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=24)*
 
 
 
@@ -468,7 +476,7 @@ struct mode_config_two_timer two_timer;
 ## **UNIONS**
 
 ### Pwm_Disable_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Pwm_Disable_Result data-text="Pwm_Disable_Result"}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=24)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=27)*
 
 
 
@@ -492,7 +500,7 @@ struct mode_config_two_timer two_timer;
         </tr></table>
 
 ### Pwm_Enable_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Pwm_Enable_Result data-text="Pwm_Enable_Result"}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=23)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=26)*
 
 
 
@@ -516,7 +524,7 @@ struct mode_config_two_timer two_timer;
         </tr></table>
 
 ### Pwm_GetConfig_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Pwm_GetConfig_Result data-text="Pwm_GetConfig_Result"}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=15)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=18)*
 
 
 
@@ -540,7 +548,7 @@ struct mode_config_two_timer two_timer;
         </tr></table>
 
 ### Pwm_SetConfig_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Pwm_SetConfig_Result data-text="Pwm_SetConfig_Result"}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=21)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pwm/pwm.fidl;l=24)*
 
 
 
