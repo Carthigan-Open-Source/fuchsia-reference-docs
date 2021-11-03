@@ -44,7 +44,7 @@ any time.</p>
 
 
 ## Interface {#Interface}
-*Defined in [fuchsia.net.virtualization/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.virtualization/control.fidl;l=72)*
+*Defined in [fuchsia.net.virtualization/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.virtualization/control.fidl;l=70)*
 
 <p>Provides control over an interface.</p>
 <p>This protocol encodes the lifetime of the underlying interface in both
@@ -72,32 +72,26 @@ network itself have been destroyed.</li>
 </ul>
 
 
-### AddDevice {#Network.AddDevice}
+### AddPort {#Network.AddPort}
 
-<p>Add a device to the network.</p>
+<p>Adds a port to the network.</p>
 <ul>
-<li>request <code>port_id</code> the netdevice port ID.</li>
-<li>request <code>device</code> the network device to be added.</li>
-<li>request <code>interface</code> provides control over the device. The protocol
+<li>request <code>port</code> port to be added.</li>
+<li>request <code>interface</code> provides control over the interface. The protocol
 will be terminated with the epitaph <code>ZX_ERR_WRONG_TYPE</code> if the
-device could not be added to the network due to incompatibility,
-e.g. if the network is bridged and the device does not support
-the same L2 protocol as other devices on the bridge.</li>
+port could not be added to the network due to incompatibility,
+e.g. if the network is bridged and the port does not support
+the same L2 protocol as other ports on the bridge.</li>
 </ul>
 
 
-#### Request {#Network.AddDevice_Request}
+#### Request {#Network.AddPort_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>port_id</code></td>
+            <td><code>port</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#port_id'>port_id</a></code>
-            </td>
-        </tr><tr>
-            <td><code>device</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a></code>
+                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Port'>Port</a></code>
             </td>
         </tr><tr>
             <td><code>interface</code></td>
