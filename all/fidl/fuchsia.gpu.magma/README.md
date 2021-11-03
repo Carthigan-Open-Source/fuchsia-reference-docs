@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## DependencyInjection {#DependencyInjection}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=378)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=375)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_DEPENDENCY_INJECTION devices. It's used
 to inject dependencies on other services into the MSD. It can be used
@@ -196,7 +196,7 @@ descending order of preference.</p>
 
 
 ## PerformanceCounterAccess {#PerformanceCounterAccess}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=355)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=352)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
 
@@ -222,7 +222,7 @@ Primary.EnablePerformanceCounterAccess.</p>
         </tr></table>
 
 ## PerformanceCounterEvents {#PerformanceCounterEvents}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=363)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=360)*
 
 
 
@@ -755,18 +755,6 @@ AccessPerformanceCounters before calling this method.</p>
         </tr></table>
 
 
-
-### Sync {#Primary.Sync}
-
-<p>Deprecated.</p>
-
-
-#### Request {#Primary.Sync_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#Primary.Sync_Response}
-&lt;EMPTY&gt;
 
 ### UnmapBufferGpu {#Primary.UnmapBufferGpu}
 
