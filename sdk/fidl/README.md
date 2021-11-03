@@ -928,6 +928,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.lightsensor/index">fuchsia.lightsensor</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.location/index">fuchsia.location</a></td>
     <td> Types which are useful across multiple location libraries.
 </td>
