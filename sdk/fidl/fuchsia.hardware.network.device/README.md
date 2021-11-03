@@ -51,7 +51,7 @@ of its available <a class='link' href='#RxSpaceBuffers'>RxSpaceBuffers</a>, maki
 <code>NetworkDeviceIfc</code> through <a class='link' href='#NetworkDeviceIfc.CompleteRx'>NetworkDeviceIfc.CompleteRx</a>, which, in turn,
 sends that data over to applications.</li>
 </ul>
-<p>A receive buffer flows from <code>NetworkDeviceIfc</code> into <code>NetworkDeviceImpl</code>
+<p>A transmit buffer flows from <code>NetworkDeviceIfc</code> into <code>NetworkDeviceImpl</code>
 through the <a class='link' href='#NetworkDeviceImpl.QueueTx'>NetworkDeviceImpl.QueueTx</a> method, and it's returned to
 <a class='link' href='#NetworkDeviceIfc'>NetworkDeviceIfc</a> as a <a class='link' href='#TxResult'>TxResult</a>. The diagram below illustrates the
 mechanism:</p>
