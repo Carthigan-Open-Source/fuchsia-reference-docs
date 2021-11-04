@@ -88,6 +88,26 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
             </td>
         </tr></table>
 
+### GetHealthState {#Codec.GetHealthState}
+
+<p>Retrieves top level health state.
+A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
+
+
+#### Request {#Codec.GetHealthState_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Codec.GetHealthState_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#HealthState'>HealthState</a></code>
+            </td>
+        </tr></table>
+
 ### GetInfo {#Codec.GetInfo}
 
 <p>Retrieves textual information about the codec.</p>
@@ -437,6 +457,26 @@ the parameters in SupportedFormats may be supported.</p>
             </td>
         </tr></table>
 
+### GetHealthState {#Dai.GetHealthState}
+
+<p>Retrieves top level health state.
+A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
+
+
+#### Request {#Dai.GetHealthState_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Dai.GetHealthState_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#HealthState'>HealthState</a></code>
+            </td>
+        </tr></table>
+
 ### GetProperties {#Dai.GetProperties}
 
 <p>Retrieves top level static properties.</p>
@@ -541,6 +581,31 @@ protocol channel and retry.</p>
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='#StreamConfig'>StreamConfig</a></code>
+            </td>
+        </tr></table>
+
+## Health {#Health}
+*Defined in [fuchsia.hardware.audio/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/health.fidl;l=15)*
+
+
+
+### GetHealthState {#Health.GetHealthState}
+
+<p>Retrieves top level health state.
+A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
+
+
+#### Request {#Health.GetHealthState_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Health.GetHealthState_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#HealthState'>HealthState</a></code>
             </td>
         </tr></table>
 
@@ -758,6 +823,26 @@ operations in the process.</p>
 
 
 
+### GetHealthState {#StreamConfig.GetHealthState}
+
+<p>Retrieves top level health state.
+A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
+
+
+#### Request {#StreamConfig.GetHealthState_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#StreamConfig.GetHealthState_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#HealthState'>HealthState</a></code>
+            </td>
+        </tr></table>
+
 ### GetProperties {#StreamConfig.GetProperties}
 
 <p>Retrieves top level static properties.</p>
@@ -907,7 +992,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=127)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=130)*
 
 
 
@@ -925,7 +1010,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=136)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=139)*
 
 
 
@@ -1141,7 +1226,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetDaiFormats_Response  {#Dai_GetDaiFormats_Response data-text="Dai_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=42)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=44)*
 
 
 
@@ -1159,7 +1244,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetRingBufferFormats_Response  {#Dai_GetRingBufferFormats_Response data-text="Dai_GetRingBufferFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=50)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=52)*
 
 
 
@@ -1795,6 +1880,31 @@ Required.</p>
 </td>
         </tr></table>
 
+### HealthState  {#HealthState data-text="HealthState"}
+
+
+*Defined in [fuchsia.hardware.audio/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/health.fidl;l=6)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="HealthState.healthy">
+            <td>1</td>
+            <td><code>healthy</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Driver is currently healthy. Optional.
+No health information is provided if this field is not included.
+This allows drivers to signal their health state in scenarios where they have not enough
+capabilities or resources to recover on their own, for instance not able to power down the
+hardware via a GPIO or control over the power subsystem.</p>
+
+</td>
+        </tr></table>
+
 ### PcmSupportedFormats  {#PcmSupportedFormats data-text="PcmSupportedFormats"}
 
 
@@ -2136,7 +2246,7 @@ system wide entity. Required.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=127)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=130)*
 
 
 
@@ -2160,7 +2270,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=136)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=139)*
 
 
 
@@ -2211,7 +2321,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### Dai_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetDaiFormats_Result data-text="Dai_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=42)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=44)*
 
 
 
@@ -2235,7 +2345,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### Dai_GetRingBufferFormats_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetRingBufferFormats_Result data-text="Dai_GetRingBufferFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=50)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=52)*
 
 
 

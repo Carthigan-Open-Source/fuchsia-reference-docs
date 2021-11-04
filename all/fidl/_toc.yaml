@@ -1329,6 +1329,8 @@ toc:
     path: /reference/fidl/fuchsia.ldsvc
   - title: fuchsia.legacymetrics
     path: /reference/fidl/fuchsia.legacymetrics
+  - title: fuchsia.lightsensor
+    path: /reference/fidl/fuchsia.lightsensor
   - title: fuchsia.location
     path: /reference/fidl/fuchsia.location
   - title: fuchsia.location.namedplace
