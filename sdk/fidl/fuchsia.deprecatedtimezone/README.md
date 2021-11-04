@@ -1,0 +1,92 @@
+<link rel="stylesheet" href="../style.css" />
+
+[TOC]
+
+# fuchsia.deprecatedtimezone
+
+
+
+## **PROTOCOLS**
+
+## Timezone {#Timezone}
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=17)*
+
+
+
+### GetTimezoneOffsetMinutes {#Timezone.GetTimezoneOffsetMinutes}
+
+<p>Returns local timezone offset (in minutes from UTC. Can be negative) for
+the supplied number of milliseconds since the Unix epoch. Returns a
+non-zero DST offset when appropriate.</p>
+<p><b>DEPRECATED </b>- use the ICU library to compute the time zone offset</p>
+
+#### Request {#Timezone.GetTimezoneOffsetMinutes_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>milliseconds_since_epoch</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Timezone.GetTimezoneOffsetMinutes_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>local_offset_minutes</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr><tr>
+            <td><code>dst_offset_minutes</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+### SetTimezone {#Timezone.SetTimezone}
+
+<p>Sets the timezone for the machine based on an ICU ID.</p>
+<p>Do not introduce new uses: SetTimezone today exists only so it can
+support the one remaining use of <code>GetTimezoneOffsetMinutes</code>.  Use</p>
+<p><b>DEPRECATED </b>- use fuchsia.settings.Intl instead</p>
+
+#### Request {#Timezone.SetTimezone_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>timezone_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Timezone.SetTimezone_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+
+
+
+
+
+
+
+
+
+
+
+
