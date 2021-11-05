@@ -159,6 +159,18 @@ and enables updating address properties.</li>
 
 
 
+### Detach {#Control.Detach}
+
+<p>Detaches the client end from the interface's lifetime.</p>
+<p>After calling <code>Detach</code>, closing this client end no longer causes the
+interface to be removed.</p>
+
+
+#### Request {#Control.Detach_Request}
+&lt;EMPTY&gt;
+
+
+
 ### Disable {#Control.Disable}
 
 <p>Disables the interface.</p>
@@ -282,7 +294,7 @@ interface as a consequence of this call.</li>
         </tr></table>
 
 ## DeviceControl {#DeviceControl}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=131)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=137)*
 
 <p>Administrative control over an installed device on the network stack.</p>
 <p>An instance of <code>DeviceControl</code> maps to an instance of
@@ -337,8 +349,20 @@ interfaces created from it) no longer exists.</li>
 
 
 
+### Detach {#DeviceControl.Detach}
+
+<p>Detaches the client end from the device's lifetime.</p>
+<p>After calling <code>Detach</code>, closing this client end no longer causes the
+device or any of the interfaces created from it to be removed.</p>
+
+
+#### Request {#DeviceControl.Detach_Request}
+&lt;EMPTY&gt;
+
+
+
 ## Installer {#Installer}
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=98)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=104)*
 
 <p>Installs devices on the network stack.</p>
 
@@ -553,7 +577,7 @@ Type: <code>uint32</code>
 ### InterfaceRemovedReason [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InterfaceRemovedReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=79)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=85)*
 
 
 
@@ -684,7 +708,7 @@ not expire.</p>
 ### Options  {#Options data-text="Options"}
 
 
-*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=139)*
+*Defined in [fuchsia.net.interfaces.admin/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/control.fidl;l=145)*
 
 
 
