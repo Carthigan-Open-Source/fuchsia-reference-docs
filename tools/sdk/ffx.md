@@ -2080,40 +2080,8 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  remote            Start and manage Fuchsia emulators on a remote workstation
   shutdown          Shutdown running Fuchsia emulator.
   start             Starting Fuchsia Emulator
-
-```
-
-### remote
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx emu remote <host> [<args...>] [--dir <dir>] [--no-build] [--stream] [--no-emu] [--no-turn] [--no-open] [--display <display>] [--port <port>] [--sdk]
-
-Start and manage Fuchsia emulators on a remote workstation
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --dir             defaults to ~/fuchsia, the path to the FUCHSIA_DIR on <host>
-  --no-build        do not build, just pull artifacts already present
-  --stream          stream output from remote emulator using WebRTC instead of
-                    fetching artifacts
-  --no-emu          only tunnel, do not start remote emulator
-  --no-turn         do not use turn configuration for remote emulator
-  --no-open         do not open https://web-femu.appspot.com, just run remote
-                    emulator
-  --display         do not start remote virtual display, use DPY instead
-  --port            port used on local machine to connect with remote emulator
-                    over HTTP (default: 8080)
-  --sdk             running in fuchsia sdk (not inside the fuchsia code
-                    repository)
-  --help            display usage information
 
 ```
 
