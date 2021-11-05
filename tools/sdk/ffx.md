@@ -1390,7 +1390,6 @@ __Commands:__
   add               add a path to the symbol index
   remove            remove a path from the symbol index
   clean             remove all non-existent paths
-  generate          generate a <package_name>.symbol-index.json
 
 Notes:
   symbol-index is a global configuration used by debugging tools to locate
@@ -1421,8 +1420,6 @@ Notes:
     - A build-id directory, with an optional build directory.
     - An ids.txt file, with an optional build directory.
     - A file that ends with .symbol-index.json.
-    - A <package_name>.far file with a corresponding
-      <package_name>.symbol-index.json.
   
   Duplicated adding of the same path is a no-op, regardless of the optional
   build directory.
@@ -1448,35 +1445,6 @@ __Options:__
 Notes:
   Remove all non-existent paths from the symbol index, useful as a garbage
   collection.
-
-```
-
-#### generate
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx debug symbol-index generate -o <output> [--build-id-dir <build-id-dir...>] [--ids-txt <ids-txt...>] [--symbol-index-json <symbol-index-json...>] [--build-dir <build-dir>]
-
-generate a <package_name>.symbol-index.json
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      output filename
-  --build-id-dir    add a .build-id directory
-  --ids-txt         add an ids.txt file
-  --symbol-index-json
-                    add another symbol-index.json file
-  --build-dir       associated build_dir for all .build-id directories and
-                    ids.txt.
-  --help            display usage information
-
-Notes:
-  A helper that should be invoked by a build tool to generate a
-  <package_name>.symbol-index.json.
 
 ```
 
