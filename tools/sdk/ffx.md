@@ -2113,7 +2113,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [-H] [-N] [--gpu <gpu>] [--hidpi-scaling] [-u <upscript>] [-p <pointing-device>] [-w <window-width>] [-h <window-height>] [--ram-mb <ram-mb>] [--audio <audio>] [-s <image-size>] [-F <device-proto>] [--device-spec <device-spec>] [-e <aemu-path>] [--aemu-version <aemu-version>] [-d <vdl-path>] [--vdl-version <vdl-version>] [-x <grpcwebproxy>] [-X <grpcwebproxy-path>] [--grpcwebproxy-version <grpcwebproxy-version>] [-v <sdk-version>] [--gcs-bucket <gcs-bucket>] [--image-name <image-name>] [-l <emulator-log>] [--port-map <port-map>] [--vdl-output <vdl-output>] [-c <kernel-args>] [--nointeractive] [-i] [--debugger] [-m] [--emu-only] [--nopackageserver] [-P] [--packages-to-serve <packages-to-serve>] [--package-server-log <package-server-log>] [--amber-unpack-root <amber-unpack-root>] [--envs <envs...>] [--noacceleration] [--package-server-port <package-server-port>] [-a <amber-files>] [-f <fvm-image>] [-k <kernel-image>] [-z <zbi-image>] [-A <image-architecture>] [-V] [--dry-run] [--cpu-count <cpu-count>] [--sdk]
+Usage: ffx emu start [<product_bundle>] [-H] [-N] [--gpu <gpu>] [--hidpi-scaling] [-u <upscript>] [-p <pointing-device>] [-w <window-width>] [-h <window-height>] [--ram-mb <ram-mb>] [--audio <audio>] [-s <image-size>] [-F <device-proto>] [--device-spec <device-spec>] [-e <aemu-path>] [--aemu-version <aemu-version>] [-d <vdl-path>] [--vdl-version <vdl-version>] [-x <grpcwebproxy>] [-X <grpcwebproxy-path>] [--grpcwebproxy-version <grpcwebproxy-version>] [-v <sdk-version>] [--gcs-bucket <gcs-bucket>] [--image-name <image-name>] [-l <emulator-log>] [--port-map <port-map>] [--vdl-output <vdl-output>] [-c <kernel-args>] [--nointeractive] [-i] [--debugger] [-m] [--emu-only] [--envs <envs...>] [--noacceleration] [-a <amber-files>] [-f <fvm-image>] [-k <kernel-image>] [-z <zbi-image>] [-A <image-architecture>] [-V] [--dry-run] [--cpu-count <cpu-count>] [--sdk]
 
 Starting Fuchsia Emulator
 
@@ -2218,29 +2218,12 @@ __Options:__
   --emu-only        bool, launches user in femu serial console, this flag is
                     required for bringup image. No local services such as
                     package_server will be running in this mode.
-  --nopackageserver deprecated, does nothing, will soon be removed.
-  -P, --start-package-server
-                    bool, enables automatically launching package server.
-  --packages-to-serve
-                    comma separated string of fuchsia package urls, extra
-                    packages to serve after starting FEMU. Requires
-                    --start_package_server=true
-  --package-server-log
-                    file path to store package server log. Default is a stdout.
-                    Requires --start_package_server=true
-  --amber-unpack-root
-                    path to unpack archived_package downloaded from GCS. This
-                    only applies when fvdl is downloading images files from GCS
-                    (ex: --gcs-bucket, --sdk-version, --image-name flags are
-                    specified). If not specified, a temporary path will be used.
   --envs            environment variables for emulator. The argument can be
                     repeated for multiple times to add multiple arguments. If
                     not specified, only the default environment variables
                     (DISPLAY) will be set to run the emulator.
   --noacceleration  bool, disable acceleration using KVM on Linux and HVF on
                     macOS.
-  --package-server-port
-                    int, port to an existing package server running on the host.
   -a, --amber-files string, absolute path to amber-files location, path name
                     must end with 'amber-files'.
   -f, --fvm-image   string, absolute path to fvm image file location.
