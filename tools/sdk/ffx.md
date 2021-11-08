@@ -11361,9 +11361,12 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   batch-config      Allows WLAN credentials to be extracted and restored.
+  connect           Connect to the specified WLAN network
   listen            Listens for policy client connections updates
   list-saved-networks
                     Lists all networks saved by the WLAN policy layer.
+  remove-network    WLAN policy network storage container
+  save-network      WLAN policy network storage container
   scan              Scan for nearby WLAN networks.
   start             Allows wlancfg to automate WLAN client operation
   stop              Stops automated WLAN policy control of client interfaces
@@ -11485,6 +11488,38 @@ Notes:
 
 ```
 
+#### connect
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan client connect [--ssid <ssid>] [--security-type <security-type>]
+
+Connect to the specified WLAN network
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --ssid            WLAN network name
+  --security-type   one of None, WEP, WPA, WPA2, WPA3
+  --help            display usage information
+
+Examples:
+  To remove a WLAN network
+  
+      $ffx wlan client connect
+  
+          --ssid TestNetwork
+  
+          --security-type wpa2
+
+Notes:
+  Only one application at a time can interact with the WLAN policy layer.
+
+```
+
 #### destroys
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -11540,6 +11575,82 @@ Examples:
   To begin listening for client events
   
       $ ffx wlan client listen
+
+```
+
+#### remove-network
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan client remove-network [--ssid <ssid>] [--security-type <security-type>] [--credential-type <credential-type>] [--credential <credential>]
+
+WLAN policy network storage container
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --ssid            WLAN network name
+  --security-type   one of None, WEP, WPA, WPA2, WPA3
+  --credential-type one of None, PSK, Password
+  --credential      WLAN Password or PSK
+  --help            display usage information
+
+Examples:
+  To remove a WLAN network
+  
+      $ffx wlan client remove-network
+  
+          --ssid TestNetwork
+  
+          --security-type wpa2
+  
+          --credential-type password
+  
+          --credential "Your very secure password here"
+
+Notes:
+  Only one application at a time can interact with the WLAN policy layer.
+
+```
+
+#### save-network
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan client save-network [--ssid <ssid>] [--security-type <security-type>] [--credential-type <credential-type>] [--credential <credential>]
+
+WLAN policy network storage container
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --ssid            WLAN network name
+  --security-type   one of None, WEP, WPA, WPA2, WPA3
+  --credential-type one of None, PSK, Password
+  --credential      WLAN Password or PSK
+  --help            display usage information
+
+Examples:
+  To save a WLAN network
+  
+      $ffx wlan client save-network
+  
+          --ssid TestNetwork
+  
+          --security-type wpa2
+  
+          --credential-type password
+  
+          --credential "Your very secure password here"
+
+Notes:
+  Only one application at a time can interact with the WLAN policy layer.
 
 ```
 
