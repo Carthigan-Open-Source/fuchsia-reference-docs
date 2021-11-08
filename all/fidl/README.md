@@ -3222,10 +3222,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.test.workscheduler/index">fuchsia.test.workscheduler</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.testing/index">fuchsia.testing</a></td>
     <td></td>
 </tr>

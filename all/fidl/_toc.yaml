@@ -1591,8 +1591,6 @@ toc:
     path: /reference/fidl/fuchsia.test.manager
   - title: fuchsia.test.pwrbtn
     path: /reference/fidl/fuchsia.test.pwrbtn
-  - title: fuchsia.test.workscheduler
-    path: /reference/fidl/fuchsia.test.workscheduler
   - title: fuchsia.testing
     path: /reference/fidl/fuchsia.testing
   - title: fuchsia.testing.appmgr
