@@ -11334,7 +11334,163 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  ap                Controls WLAN AP policy API.
   client            Controls WLAN client policy API.
+  deprecated        Controls to-be-deleted WLAN functionality.
+
+```
+
+### ap
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan ap <command> [<args>]
+
+Controls WLAN AP policy API.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  listen            Listens for policy AP updates
+  start             Start an access point interface
+  stop              Stop an access point interface
+  stop-all          Stops all active APs
+
+```
+
+#### listen
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan ap listen
+
+Listens for policy AP updates
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To begin listening for AP events
+  
+      $ ffx wlan ap listen
+
+```
+
+#### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan ap start [--ssid <ssid>] [--security-type <security-type>] [--credential-type <credential-type>] [--credential <credential>]
+
+Start an access point interface
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --ssid            WLAN network name
+  --security-type   one of None, WEP, WPA, WPA2, WPA3
+  --credential-type one of None, PSK, Password
+  --credential      WLAN Password or PSK
+  --help            display usage information
+
+Examples:
+  To start an AP
+  
+      $ffx wlan ap start
+  
+          --ssid TestNetwork
+  
+          --security-type wpa2
+  
+          --credential-type password
+  
+          --credential "Your very secure password here"
+
+Notes:
+  Only one application at a time can interact with the WLAN policy layer.
+
+```
+
+#### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan ap stop [--ssid <ssid>] [--security-type <security-type>] [--credential-type <credential-type>] [--credential <credential>]
+
+Stop an access point interface
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --ssid            WLAN network name
+  --security-type   one of None, WEP, WPA, WPA2, WPA3
+  --credential-type one of None, PSK, Password
+  --credential      WLAN Password or PSK
+  --help            display usage information
+
+Examples:
+  To stop an AP
+  
+      $ffx wlan ap stop
+  
+          --ssid TestNetwork
+  
+          --security-type wpa2
+  
+          --credential-type password
+  
+          --credential "Your very secure password here"
+
+Notes:
+  Only one application at a time can interact with the WLAN policy layer.
+
+```
+
+#### stop-all
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan ap stop-all
+
+Stops all active APs
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To stop all APs
+  
+      $ ffx wlan ap stop-all
+
+Notes:
+  Only one application at a time can interact with the WLAN policy layer.
 
 ```
 
@@ -11733,6 +11889,64 @@ Examples:
 Notes:
   Only one application at a time can interact with the WLAN policy
   layer.
+
+```
+
+### deprecated
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan deprecated <command> [<args>]
+
+Controls to-be-deleted WLAN functionality.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  suggest-mac       Notifies WLAN policy of a MAC address that ought to be used
+                    when creating new AP interfaces
+
+```
+
+#### suggest-mac
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan deprecated suggest-mac <mac>
+
+Notifies WLAN policy of a MAC address that ought to be used when creating new AP interfaces
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To suggest an AP MAC address
+  
+      $ ffx wlan deprecated suggest-mac 01:02:03:04:05:06
+
+```
+
+#### when
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Unrecognized argument: when
 
 ```
 
