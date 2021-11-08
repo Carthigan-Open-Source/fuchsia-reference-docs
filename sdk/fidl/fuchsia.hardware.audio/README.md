@@ -9,39 +9,7 @@
 ## **PROTOCOLS**
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.audio/audio.fidl;l=9)*
-
-
-
-### Connect {#Codec.Connect}
-
-<p>This method connects a channel in order to serve FIDL over it outside the driver host
-control.</p>
-
-
-#### Request {#Codec.Connect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>channel</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Codec.Connect_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=76)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=79)*
 
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_codec">[Audio Codec Interface]</a>.</p>
@@ -365,39 +333,7 @@ connections.</p>
 
 
 ## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.audio/audio.fidl;l=20)*
-
-
-
-### Connect {#Dai.Connect}
-
-<p>This method connects a channel in order to serve FIDL over it outside the driver host
-control.</p>
-
-
-#### Request {#Dai.Connect_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>channel</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Dai.Connect_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=24)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=26)*
 
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_dai">Digital Audio Interface</a>.</p>
@@ -610,7 +546,7 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
         </tr></table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=88)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=90)*
 
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
@@ -992,7 +928,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=130)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=133)*
 
 
 
@@ -1010,7 +946,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=139)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=142)*
 
 
 
@@ -1226,7 +1162,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetDaiFormats_Response  {#Dai_GetDaiFormats_Response data-text="Dai_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=44)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=46)*
 
 
 
@@ -1244,7 +1180,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetRingBufferFormats_Response  {#Dai_GetRingBufferFormats_Response data-text="Dai_GetRingBufferFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=52)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=54)*
 
 
 
@@ -1334,7 +1270,7 @@ receiver.</p>
 </table>
 
 ### RingBufferPositionInfo  {#RingBufferPositionInfo data-text="RingBufferPositionInfo"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=66)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=68)*
 
 
 
@@ -1366,7 +1302,7 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Response data-text="RingBuffer_GetVmo_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=121)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=123)*
 
 
 
@@ -1392,7 +1328,7 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=169)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=171)*
 
 
 
@@ -1524,7 +1460,7 @@ Type: <code>uint8</code>
 ### GetVmoError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#GetVmoError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=78)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=80)*
 
 
 
@@ -1680,7 +1616,8 @@ Each element of the vector defines attributes of a single channel.</p>
             </td>
             <td><p>The driver's best estimate of the external delay (in nanoseconds) present in the pipeline
 for the chosen format. When precisely synchronizing presentation across multiple entities
-(e.g. devices), the external delay should be taken into account. Optional.</p>
+(e.g. devices), the external delay should be taken into account. Optional.
+If not included <code>external_delay</code> is unknown.</p>
 
 </td>
         </tr><tr id="CodecFormatInfo.turn_on_delay">
@@ -1693,7 +1630,8 @@ for the chosen format. When precisely synchronizing presentation across multiple
 actually start playback/capture after a <code>Start</code> command is issued.
 It may take some time for the hardware to get into fully operational mode, for example due
 a power state change. This delay must be taken into account if not getting the initial audio
-samples played or captured is not acceptable. Optional.</p>
+samples played or captured is not acceptable. Optional.
+If not included <code>turn_on_delay</code> is unknown.</p>
 
 </td>
         </tr><tr id="CodecFormatInfo.turn_off_delay">
@@ -1706,7 +1644,8 @@ samples played or captured is not acceptable. Optional.</p>
 actually stop playback/capture after a <code>Stop</code> command is issued.
 It may take some time for the hardware to get into fully stopped mode, for example due
 a power state change. This delay must be taken into account if playback/capture of samples
-after a 'Stop' command is not acceptable. Optional.</p>
+after a 'Stop' command is not acceptable. Optional.
+If not included <code>turn_off_delay</code> is unknown.</p>
 
 </td>
         </tr></table>
@@ -1736,7 +1675,8 @@ after a 'Stop' command is not acceptable. Optional.</p>
             <td>
                 <code>string[256]</code>
             </td>
-            <td><p>Name of the DAI interface provider manufacturer.</p>
+            <td><p>Name of the DAI interface provider manufacturer. If not included, the manufacturer is
+unspecified.</p>
 
 </td>
         </tr><tr id="DaiProperties.product_name">
@@ -1745,7 +1685,8 @@ after a 'Stop' command is not acceptable. Optional.</p>
             <td>
                 <code>string[256]</code>
             </td>
-            <td><p>Product name of the DAI interface provider.</p>
+            <td><p>Product name of the DAI interface provider. If not included, the product name is
+unspecified.</p>
 
 </td>
         </tr></table>
@@ -1788,7 +1729,7 @@ after a 'Stop' command is not acceptable. Optional.</p>
             <td>
                 <code><a class='link' href='#GainType'>GainType</a></code>
             </td>
-            <td><p>Specifies what the numbers for gain represent, e.g. a percentage.</p>
+            <td><p>Specifies what the numbers for gain represent, e.g. a percentage. Required.</p>
 
 </td>
         </tr><tr id="GainFormat.min_gain">
@@ -2025,7 +1966,8 @@ additional bits will be ignored. Required.</p>
             </td>
             <td><p>The driver's best estimate of the external delay present in the presentation pipeline for
 the chosen format. When precisely synchronizing presentation across multiple entities
-(e.g. devices), the external delay should be taken into account.</p>
+(e.g. devices), the external delay should be taken into account.
+If not included <code>external_delay</code> is unknown.</p>
 
 </td>
         </tr><tr id="RingBufferProperties.fifo_depth">
@@ -2035,14 +1977,14 @@ the chosen format. When precisely synchronizing presentation across multiple ent
                 <code>uint32</code>
             </td>
             <td><p>Size (in bytes) representing a temporary buffer used by the driver in order to consume or
-generate the ring buffer contents. The ring buffer contents must be produced and consumed
-at the rate specified with the <code>CreateRingBuffer</code> command, however some amount of buffering
-is required when the data is written into and read from the ring buffer. For playback the
-data is consumed by the driver by reading ahead up to <code>fifo_depth</code> bytes. For capture the
-data is produced by the driver holding up to <code>fifo_depth</code> bytes at the time before
-committing it to main system memory. Hence <code>fifo_depth</code> must be taken into account by the
-client when determining either the minimum lead time requirement (for playback) or the
-maximum capture delay (for capture).</p>
+generate the ring buffer contents. Required.
+The ring buffer contents must be produced and consumed at the rate specified with the
+<code>CreateRingBuffer</code> command, however some amount of buffering is required when the data is
+written into and read from the ring buffer. For playback the data is consumed by the driver
+by reading ahead up to <code>fifo_depth</code> bytes. For capture the data is produced by the driver
+holding up to <code>fifo_depth</code> bytes at the time before committing it to main system
+memory. Hence <code>fifo_depth</code> must be taken into account by the client when determining either
+the minimum lead time requirement (for playback) or the maximum capture delay (for capture).</p>
 <p>To convert <code>fifo_depth</code> to the corresponding number of audio frames, use the frame size
 returned by <code>CreateRingBuffer</code> in the <code>StreamConfig</code> protocol, note that the <code>fifo_depth</code>
 is not necessarily a multiple size of an audio frame.</p>
@@ -2070,7 +2012,7 @@ in this API.</p>
             </td>
             <td><p>When set to true, indicates that clients need to make sure that their data has been flushed
 all the way to physical memory (in the case of playback) or that their view of the ring
-buffer will need to be invalidated before read (in the case of capture).</p>
+buffer will need to be invalidated before read (in the case of capture). Required.</p>
 
 </td>
         </tr><tr id="RingBufferProperties.turn_on_delay">
@@ -2091,7 +2033,8 @@ It may take some time for the hardware to get into fully operational mode, for e
 a power state change or communication delays within the driver's multiple hardware entities
 as in a Bluetooth driver. This delay must be taken into account if not getting the initial
 audio samples played or captured is not acceptable. If not included, turn_on_delay is
-considered 0.</li>
+considered 0.
+If not included <code>turn_on_delay</code> is unknown.</li>
 </ol>
 
 </td>
@@ -2246,7 +2189,7 @@ system wide entity. Required.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=130)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=133)*
 
 
 
@@ -2270,7 +2213,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=139)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=142)*
 
 
 
@@ -2321,7 +2264,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### Dai_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetDaiFormats_Result data-text="Dai_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=44)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=46)*
 
 
 
@@ -2345,7 +2288,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### Dai_GetRingBufferFormats_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetRingBufferFormats_Result data-text="Dai_GetRingBufferFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=52)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=54)*
 
 
 
@@ -2369,7 +2312,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=121)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=123)*
 
 
 
@@ -2393,7 +2336,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=169)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=171)*
 
 
 
