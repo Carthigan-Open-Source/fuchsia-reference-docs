@@ -1,12 +1,11 @@
 # Component manifest (`.cml`) reference
 
-A `.cml` file contains a single json5 object with keys listed below.
-
-## String types
+A `.cml` file contains a single json5 object literal with the keys below.
 
 Where string values are expected, a list of valid values is generally documented.
-The following string value types are reused and are expected to follow specific
-rules.
+The following string value types are reused and must follow specific rules.
+
+## String types
 
 ### Names {#names}
 
@@ -21,9 +20,11 @@ A reference string takes the form of `#<name>`, where `<name>` refers to the nam
     `<name>`, or
 -   A [collection][doc-collections] whose name is `<name>`.
 
-## Fields
+## Top-level keys
 
 ### `include` {#include}
+
+_array of `strings` (optional)_
 
 The optional `include` property describes zero or more other component manifest
 files to be merged into this component manifest. For example:
@@ -50,6 +51,8 @@ fx cmc include {{ "<var>" }}cmx_file{{ "</var>" }} --includeroot $FUCHSIA_DIR --
 Includes can be recursive, meaning that shards can have their own includes.
 
 ### `program` {#program}
+
+_`object` (optional)_
 
 Components that are executable include a `program` section. The `program`
 section must set the `runner` property to select a [runner][doc-runners] to run
@@ -88,11 +91,12 @@ determine what keys it expects to receive, and how it interprets them.
 
 ### `children` {#children}
 
+_array of `objects` (optional)_
+
 The `children` section declares child component instances as described in
 [Child component instances][doc-children].
 
-`children` is an array of objects where each object has the following
-properties:
+Keys:
 
 -   `name`: The name of the child component instance, which is a string of one
     or more of the following characters: `a-z`, `0-9`, `_`, `.`, `-`. The name
@@ -142,11 +146,12 @@ children: [
 
 ### `collections` {#collections}
 
+_array of `objects` (optional)_
+
 The `collections` section declares collections as described in
 [Component collections][doc-collections].
 
-`collections` is an array of objects where each object has the following
-properties:
+Keys:
 
 -   `name`: The name of the component collection, which is a string of one or
     more of the following characters: `a-z`, `0-9`, `_`, `.`, `-`. The name
@@ -176,11 +181,12 @@ collections: [
 
 ### `environments` {#environments}
 
+_array of `objects` (optional)_
+
 The `environments` section declares environments as described in
 [Environments][doc-environments].
 
-`environments` is an array of objects where each object has the following
-properties:
+Keys:
 
 -   `name`: The name of the environment, which is a string of one or more of the
     following characters: `a-z`, `0-9`, `_`, `.`, `-`. The name identifies this
@@ -239,6 +245,8 @@ environments: [
 
 ### `capabilities` {#capabilities}
 
+_array of `objects` (optional)_
+
 The `capabilities` section defines capabilities that are provided by this component.
 Capabilities that are [offered](#offer) or [exposed](#expose) from `self` must be declared
 here.
@@ -246,7 +254,7 @@ here.
 These capabilities often map to a node in the
 [outgoing directory][glossary.outgoing directory].
 
-`capabilities` is an array of objects of any of the following types:
+Each entry in `capabilities` must conform to one of the following schemas:
 
 -   [`protocol`](#capability-protocol)
 -   [`directory`](#capability-directory)
@@ -328,13 +336,15 @@ A definition of a [resolver capability][doc-resolvers].
 
 ### `use` {#use}
 
+_array of `objects` (optional)_
+
 For executable components, declares capabilities that this
 component requires in its [namespace][glossary.namespace] at runtime.
 Capabilities are routed from the `parent` unless otherwise specified,
 and each capability must have a valid route through all components between
 this component and the capability's source.
 
-`use` is an array of objects with the following properties:
+Keys:
 
 -   A capability declaration, one of:
     -   `protocol`: The [name](#name) of a protocol capability, or
@@ -382,10 +392,12 @@ use: [
 
 ### `expose` {#expose}
 
+_array of `objects` (optional)_
+
 Declares the capabilities that are made available to the parent component or to the
 framework. It is valid to `expose` from `self` or from a child component.
 
-`expose` is an array of objects with the following properties:
+Keys:
 
 -   A [capability name](#name) or array of names, keyed to one of
     the following typenames:
@@ -440,10 +452,12 @@ expose: [
 
 ### `offer` {#offer}
 
+_array of `objects` (optional)_
+
 Declares the capabilities that are made available to a [child component][doc-children]
 instance or a [child collection][doc-collections].
 
-`offer` is an array of objects with the following properties:
+Keys:
 
 -   A [capability name](#name) or array of names, keyed to one of
     the following typenames:
@@ -529,7 +543,9 @@ offer: [
 
 ### `facets` {#facets}
 
-A JSON object containing metadata that components may interpret for their own purposes. The
-component framework enforces no schema for this section, but third parties may expect their
-facets to adhere to a particular schema.
+_`object` (optional)_
+
+Contains metadata that components may interpret for their own purposes. The component
+framework enforces no schema for this section, but third parties may expect their facets to
+adhere to a particular schema.
 
