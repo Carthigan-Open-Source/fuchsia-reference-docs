@@ -536,7 +536,14 @@ To clear a field, set it to its type's &quot;zero&quot; value.</p>
 
 
 #### Response {#Keyboard.Set_Response}
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardSet_Set_Result'>KeyboardSet_Set_Result</a></code>
+            </td>
+        </tr></table>
 
 ### Watch {#Keyboard.Watch}
 
@@ -583,7 +590,14 @@ To clear a field, set it to its type's &quot;zero&quot; value.</p>
 
 
 #### Response {#KeyboardSet.Set_Response}
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardSet_Set_Result'>KeyboardSet_Set_Result</a></code>
+            </td>
+        </tr></table>
 
 ## KeyboardWatch {#KeyboardWatch}
 *Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=23)*
@@ -985,6 +999,14 @@ will be closed.</p>
 
 ### Intl_Set_Response  {#Intl_Set_Response data-text="Intl_Set_Response"}
 *Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=29)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### KeyboardSet_Set_Response  {#KeyboardSet_Set_Response data-text="KeyboardSet_Set_Response"}
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=19)*
 
 
 
@@ -2602,6 +2624,30 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Intl_Set_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### KeyboardSet_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#KeyboardSet_Set_Result data-text="KeyboardSet_Set_Result"}
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=19)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="KeyboardSet_Set_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#KeyboardSet_Set_Response'>KeyboardSet_Set_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="KeyboardSet_Set_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
