@@ -20,6 +20,9 @@ A reference string takes the form of `#<name>`, where `<name>` refers to the nam
     `<name>`, or
 -   A [collection][doc-collections] whose name is `<name>`.
 
+[doc-static-children]: /docs/concepts/components/v2/realms.md#static-children
+[doc-collections]: /docs/concepts/components/v2/realms.md#collections
+
 ## Top-level keys
 
 ### `include` {#include}
@@ -78,7 +81,7 @@ program: {
 },
 ```
 
-For a complete list of properties, see: [ELF Runner](elf_runner.md)
+For a complete list of properties, see: [ELF Runner](/docs/concepts/components/v2/elf_runner.md)
 
 #### Other runners {#other-runners}
 
@@ -139,10 +142,10 @@ children: [
 ],
 ```
 
-[doc-children]: realms.md#child-component-instances
+[doc-children]: /docs/concepts/components/v2/realms.md#child-component-instances
 [component-url]: /docs/concepts/components/component_urls.md
-[doc-eager]: lifecycle.md#eager_binding
-[doc-reboot-on-terminate]: termination_policies.md#reboot-on-terminate
+[doc-eager]: /docs/concepts/components/v2/lifecycle.md#eager_binding
+[doc-reboot-on-terminate]: /docs/concepts/components/v2/termination_policies.md#reboot-on-terminate
 
 ### `collections` {#collections}
 
@@ -176,8 +179,6 @@ collections: [
     },
 ],
 ```
-
-[doc-collections]: realms.md#collections
 
 ### `environments` {#environments}
 
@@ -241,7 +242,7 @@ environments: [
 ],
 ```
 
-[doc-environments]: environments.md
+[doc-environments]: /docs/concepts/components/v2/environments.md
 
 ### `capabilities` {#capabilities}
 
@@ -388,7 +389,8 @@ use: [
 ],
 ```
 
-[fidl-environment-decl]: /sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl
+[fidl-environment-decl]: /reference/fidl/fuchsia.component.decl#Environment
+[glossary.namespace]: /docs/glossary/README.md#namespace
 
 ### `expose` {#expose}
 
