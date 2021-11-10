@@ -143,6 +143,24 @@ _inherited_
 
 
 
+##### [DISPOSITION_WRITE_DISABLED](../zircon/Socket/DISPOSITION_WRITE_DISABLED-constant.md) const int
+
+
+
+   
+
+
+
+
+##### [DISPOSITION_WRITE_ENABLED](../zircon/Socket/DISPOSITION_WRITE_ENABLED-constant.md) const int
+
+
+
+   
+
+
+
+
 ##### [PEER_CLOSED](../zircon/Socket/PEER_CLOSED-constant.md) const int
 
 
@@ -162,24 +180,6 @@ _inherited_
 
 
 ##### [READABLE](../zircon/Socket/READABLE-constant.md) const int
-
-
-
-   
-
-
-
-
-##### [SHUTDOWN_READ](../zircon/Socket/SHUTDOWN_READ-constant.md) const int
-
-
-
-   
-
-
-
-
-##### [SHUTDOWN_WRITE](../zircon/Socket/SHUTDOWN_WRITE-constant.md) const int
 
 
 

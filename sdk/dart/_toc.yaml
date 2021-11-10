@@ -3325,16 +3325,16 @@ toc:
     - heading: Constants
     - title: DATAGRAM
       path: /reference/dart/zircon/Socket/DATAGRAM-constant.md
+    - title: DISPOSITION_WRITE_DISABLED
+      path: /reference/dart/zircon/Socket/DISPOSITION_WRITE_DISABLED-constant.md
+    - title: DISPOSITION_WRITE_ENABLED
+      path: /reference/dart/zircon/Socket/DISPOSITION_WRITE_ENABLED-constant.md
     - title: PEER_CLOSED
       path: /reference/dart/zircon/Socket/PEER_CLOSED-constant.md
     - title: PEER_WRITE_DISABLED
       path: /reference/dart/zircon/Socket/PEER_WRITE_DISABLED-constant.md
     - title: READABLE
       path: /reference/dart/zircon/Socket/READABLE-constant.md
-    - title: SHUTDOWN_READ
-      path: /reference/dart/zircon/Socket/SHUTDOWN_READ-constant.md
-    - title: SHUTDOWN_WRITE
-      path: /reference/dart/zircon/Socket/SHUTDOWN_WRITE-constant.md
     - title: STREAM
       path: /reference/dart/zircon/Socket/STREAM-constant.md
     - title: WRITABLE
