@@ -1245,10 +1245,29 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  core              debug a minidump using zxdb
   fidl              uses fidlcat to automatically manage breakpoints to trace
                     the fidl messages and/or the syscalls
   symbol-index      manages symbol-index
-  zxdb              starts zxdb
+
+```
+
+### core
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx debug core <minidump> [--zxdb-args <zxdb-args...>]
+
+debug a minidump using zxdb
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --zxdb-args       extra arguments passed to zxdb
+  --help            display usage information
 
 ```
 
@@ -1496,24 +1515,6 @@ Notes:
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Unrecognized argument: the
-
-```
-
-### zxdb
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx debug zxdb
-
-starts zxdb
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
 
 ```
 
