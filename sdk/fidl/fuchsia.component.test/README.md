@@ -8,8 +8,421 @@
 
 ## **PROTOCOLS**
 
+## Builder {#Builder}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=329)*
+
+
+
+### Build {#Builder.Build}
+
+<p>Assembles the realm being constructed and returns the URL for the root
+component in the realm, which may then be used to create a new component
+in any collection where fuchsia-test-component is properly set up. Once
+this is called, any Realm channels for the realm will no longer be
+usable. The <code>runner</code> argument must be provided if the <code>AddLocalChild</code>
+function has been used in this realm, as this runner channel will be
+used to inform the client when to start and stop running any local
+component implementations.</p>
+<p>Errors:</p>
+<ul>
+<li><code>DUPLICATE_CHILD_DECLARATION_DURING_BUILD</code>: A component declaration's
+<code>children</code> field already contains children that the builder has been
+instructed to add.</li>
+<li><code>INVALID_COMPONENT_DECL</code>: A component declaration failed validaiton.</li>
+</ul>
+
+
+#### Request {#Builder.Build_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>runner</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentRunner'>ComponentRunner</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Builder.Build_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Builder_Build_Result'>Builder_Build_Result</a></code>
+            </td>
+        </tr></table>
+
+## Realm {#Realm}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=383)*
+
+
+
+### AddChild {#Realm.AddChild}
+
+<p>Adds a component to the realm.</p>
+<p>Errors:</p>
+<ul>
+<li><code>CHILD_ALREADY_EXISTS</code>: this realm already contains a child with the
+given name.</li>
+<li><code>INVALID_MANIFEST_EXTENSION</code>: <code>url</code> ends with <code>.cmx</code>, and thus should
+be used with <code>AddLegacyChild</code> instead of <code>AddChild</code>.</li>
+<li><code>DECL_NOT_FOUND</code>: The test package does not contain the component
+declaration referenced by a relative URL.</li>
+<li><code>DECL_READ_ERROR</code>: Encountered an I/O error when attempting to read a
+component declaration referenced by a relative URL from the test
+package.</li>
+</ul>
+
+
+#### Request {#Realm.AddChild_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+        </tr><tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ChildOptions'>ChildOptions</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Realm.AddChild_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddChild_Result'>Realm_AddChild_Result</a></code>
+            </td>
+        </tr></table>
+
+### AddChildFromDecl {#Realm.AddChildFromDecl}
+
+<p>Adds a component to this realm whose declaration is set to <code>decl</code>. When
+launched, the component will share the test package as its package
+directory, and may access any resources from it.</p>
+<p>Errors:</p>
+<ul>
+<li><code>CHILD_ALREADY_EXISTS</code>: this realm already contains a child with the
+given name.</li>
+<li><code>INVALID_COMPONENT_DECL</code>: <code>decl</code> failed validation.</li>
+</ul>
+
+
+#### Request {#Realm.AddChildFromDecl_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>decl</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Component'>Component</a></code>
+            </td>
+        </tr><tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ChildOptions'>ChildOptions</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Realm.AddChildFromDecl_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddChildFromDecl_Result'>Realm_AddChildFromDecl_Result</a></code>
+            </td>
+        </tr></table>
+
+### AddChildRealm {#Realm.AddChildRealm}
+
+<p>Adds a child realm which can be built with the client end of
+<code>child_realm</code>.</p>
+<p>Errors:</p>
+<ul>
+<li><code>CHILD_ALREADY_EXISTS</code>: this realm already contains a child with the
+given name.</li>
+</ul>
+
+
+#### Request {#Realm.AddChildRealm_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ChildOptions'>ChildOptions</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>child_realm</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Realm'>Realm</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Realm.AddChildRealm_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddChildRealm_Result'>Realm_AddChildRealm_Result</a></code>
+            </td>
+        </tr></table>
+
+### AddLegacyChild {#Realm.AddLegacyChild}
+
+<p>Adds a <a href="https://fuchsia.dev/fuchsia-src/concepts/components/v1">legacy
+component</a> to
+the realm. When the component is launched, RealmBuilder will reach out
+to appmgr to assist with launching the component, and the component will
+be able to utilize all of the features of the legacy component
+framework. Note that <em>only</em> protocol capabilities may be routed to this
+component. Capabilities of any other type (such as a directory) are
+unsupported for legacy components launched by RealmBuilder, and this
+legacy component should instead use the CMX features to access things
+such as storage.</p>
+<p>Errors:</p>
+<ul>
+<li><code>CHILD_ALREADY_EXISTS</code>: this realm already contains a child with the
+given name.</li>
+<li><code>INVALID_MANIFEST_EXTENSION</code>: <code>url</code> does not end with <code>.cmx</code>, and thus
+should be used with <code>AddChild</code> instead of <code>AddLegacyChild</code>.</li>
+</ul>
+
+
+#### Request {#Realm.AddLegacyChild_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>legacy_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+        </tr><tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ChildOptions'>ChildOptions</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Realm.AddLegacyChild_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddLegacyChild_Result'>Realm_AddLegacyChild_Result</a></code>
+            </td>
+        </tr></table>
+
+### AddLocalChild {#Realm.AddLocalChild}
+
+<p>Adds a component to the realm whose implementation will be provided by
+the client. When this component should be started, the runner channel
+passed into <code>Build</code> will receive a start request for a component whose
+<code>ProgramDecl</code> contains the relative moniker from the root of the
+constructed realm for the child that is to be run under the <code>program</code>
+key <code>LOCAL_COMPONENT_NAME</code>.</p>
+<p>Errors:</p>
+<ul>
+<li><code>CHILD_ALREADY_EXISTS</code>: this realm already contains a child with the
+given name.</li>
+</ul>
+
+
+#### Request {#Realm.AddLocalChild_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#ChildOptions'>ChildOptions</a>?</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Realm.AddLocalChild_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddLocalChild_Result'>Realm_AddLocalChild_Result</a></code>
+            </td>
+        </tr></table>
+
+### AddRoute {#Realm.AddRoute}
+
+<p>Mutates component manifests in the realm such that every component in
+<code>to</code> will have a valid capability route for each item in <code>capabilities</code>
+provided by <code>from</code>.</p>
+<p>Errors:</p>
+<ul>
+<li><code>NO_SUCH_SOURCE</code>: <code>from</code> references a non-existent child.</li>
+<li><code>NO_SUCH_TARGET</code>: <code>to</code> references a non-existent child.</li>
+<li><code>CAPABILITIES_EMPTY</code>: <code>capabilities</code> is empty.</li>
+<li><code>TARGETS_EMPTY</code>: <code>to</code> is empty.</li>
+<li><code>SOURCE_AND_TARGET_MATCH</code>: <code>from</code> is equal to one of the elements in
+<code>to</code>.</li>
+<li><code>INVALID_COMPONENT_DECL</code>: The requested route caused one of the
+involved manifests to fail validation.</li>
+</ul>
+
+
+#### Request {#Realm.AddRoute_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>capabilities</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Capability2'>Capability2</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>from</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Ref'>Ref</a></code>
+            </td>
+        </tr><tr>
+            <td><code>to</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Ref'>Ref</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Realm.AddRoute_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddRoute_Result'>Realm_AddRoute_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetComponentDecl {#Realm.GetComponentDecl}
+
+<p>Returns the component decl for the given component. <code>name</code> must refer to
+a component that is one of the following:</p>
+<ul>
+<li>A component with a local implementation</li>
+<li>A legacy component</li>
+<li>A component added with a relative URL</li>
+<li>An automatically generated realm (ex: the root)</li>
+</ul>
+<p>Errors:</p>
+<ul>
+<li><code>NO_SUCH_CHILD</code>: This realm does not contain a child with the given
+name.</li>
+<li><code>CHILD_DECL_NOT_VISIBLE</code>: The component decl cannot be fetched for
+the referenced child, because the child was added to the realm using
+an absolute (not-relative) and modern (not legacy) URL.</li>
+</ul>
+
+
+#### Request {#Realm.GetComponentDecl_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Realm.GetComponentDecl_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Realm_GetComponentDecl_Result'>Realm_GetComponentDecl_Result</a></code>
+            </td>
+        </tr></table>
+
+### ReplaceComponentDecl {#Realm.ReplaceComponentDecl}
+
+<p>Replaces the component decl for the given component. <code>name</code> must
+refer to a component that is one of the following:</p>
+<ul>
+<li>A component with a local implementation</li>
+<li>A legacy component</li>
+<li>A component added with a relative URL</li>
+<li>An automatically generated realm (ex: the root)</li>
+</ul>
+<p>Errors:</p>
+<ul>
+<li><code>NO_SUCH_CHILD</code>: This realm does not contain a child with the given
+name.</li>
+<li><code>CHILD_DECL_NOT_VISIBLE</code>: The component decl cannot be manipulated for
+the referenced child, because the child was added to the realm using
+an absolute (not relative) and modern (not legacy) URL.</li>
+</ul>
+
+
+#### Request {#Realm.ReplaceComponentDecl_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>component_decl</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Component'>Component</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Realm.ReplaceComponentDecl_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Realm_ReplaceComponentDecl_Result'>Realm_ReplaceComponentDecl_Result</a></code>
+            </td>
+        </tr></table>
+
 ## RealmBuilder {#RealmBuilder}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=170)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=171)*
 
 <p>This stateful protocol can be used to construct a new component realm at
 runtime. This new realm is built iteratively by calling the methods on this
@@ -295,12 +708,52 @@ running a new OnMockRunRequest is issued with this same id.</p>
             </td>
         </tr></table>
 
+## RealmBuilderFactory {#RealmBuilderFactory}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=264)*
+
+<p>This protocol can be used to instruct the Realm Builder Server to begin
+creating a new realm.</p>
+
+
+### Create {#RealmBuilderFactory.Create}
+
+<p>Creates a new RealmBuilder. The client end of <code>realm_server_end</code> can be
+used to mutate the realm that is being constructed, by doing things such
+as adding new children to the realm or adding capability routes between
+them. The client end of <code>builder_server_end</code> is used to finalize the
+realm, after which point it can be launched in a collection.</p>
+
+
+#### Request {#RealmBuilderFactory.Create_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>pkg_dir_handle</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+        </tr><tr>
+            <td><code>realm_server_end</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Realm'>Realm</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>builder_server_end</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Builder'>Builder</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#RealmBuilderFactory.Create_Response}
+&lt;EMPTY&gt;
+
 
 
 ## **STRUCTS**
 
 ### AboveRoot  {#AboveRoot data-text="AboveRoot"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=155)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=156)*
 
 <p>The capability route's endpoint exists above the constructed realm, and is
 offered to the realm's collection or will be accessed by the parent using
@@ -310,8 +763,26 @@ offered to the realm's collection or will be accessed by the parent using
 
 &lt;EMPTY&gt;
 
+### Builder_Build_Response  {#Builder_Build_Response data-text="Builder_Build_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=346)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Builder_Build_Response.root_component_url">
+            <td><code>root_component_url</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Debug  {#Debug data-text="Debug"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=159)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=160)*
 
 <p>The capability route's endpoint exists in the environment and is offered as
 &quot;debug&quot;.</p>
@@ -321,7 +792,7 @@ offered to the realm's collection or will be accessed by the parent using
 &lt;EMPTY&gt;
 
 ### RealmBuilder_Commit_Response  {#RealmBuilder_Commit_Response data-text="RealmBuilder_Commit_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=242)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=243)*
 
 
 
@@ -339,7 +810,7 @@ offered to the realm's collection or will be accessed by the parent using
 </table>
 
 ### RealmBuilder_GetComponentDecl_Response  {#RealmBuilder_GetComponentDecl_Response data-text="RealmBuilder_GetComponentDecl_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=211)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=212)*
 
 
 
@@ -357,7 +828,7 @@ offered to the realm's collection or will be accessed by the parent using
 </table>
 
 ### RealmBuilder_Init_Response  {#RealmBuilder_Init_Response data-text="RealmBuilder_Init_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=180)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=181)*
 
 
 
@@ -365,7 +836,7 @@ offered to the realm's collection or will be accessed by the parent using
 &lt;EMPTY&gt;
 
 ### RealmBuilder_MarkAsEager_Response  {#RealmBuilder_MarkAsEager_Response data-text="RealmBuilder_MarkAsEager_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=230)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=231)*
 
 
 
@@ -373,7 +844,7 @@ offered to the realm's collection or will be accessed by the parent using
 &lt;EMPTY&gt;
 
 ### RealmBuilder_RouteCapability_Response  {#RealmBuilder_RouteCapability_Response data-text="RealmBuilder_RouteCapability_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=224)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=225)*
 
 
 
@@ -381,7 +852,7 @@ offered to the realm's collection or will be accessed by the parent using
 &lt;EMPTY&gt;
 
 ### RealmBuilder_SetComponent_Response  {#RealmBuilder_SetComponent_Response data-text="RealmBuilder_SetComponent_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=192)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=193)*
 
 
 
@@ -389,7 +860,7 @@ offered to the realm's collection or will be accessed by the parent using
 &lt;EMPTY&gt;
 
 ### RealmBuilder_SetMockComponent_Response  {#RealmBuilder_SetMockComponent_Response data-text="RealmBuilder_SetMockComponent_Response"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=200)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=201)*
 
 
 
@@ -406,6 +877,80 @@ offered to the realm's collection or will be accessed by the parent using
         </tr>
 </table>
 
+### Realm_AddChildFromDecl_Response  {#Realm_AddChildFromDecl_Response data-text="Realm_AddChildFromDecl_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=451)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### Realm_AddChildRealm_Response  {#Realm_AddChildRealm_Response data-text="Realm_AddChildRealm_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=487)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### Realm_AddChild_Response  {#Realm_AddChild_Response data-text="Realm_AddChild_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=405)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### Realm_AddLegacyChild_Response  {#Realm_AddLegacyChild_Response data-text="Realm_AddLegacyChild_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=432)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### Realm_AddLocalChild_Response  {#Realm_AddLocalChild_Response data-text="Realm_AddLocalChild_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=469)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### Realm_AddRoute_Response  {#Realm_AddRoute_Response data-text="Realm_AddRoute_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=555)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### Realm_GetComponentDecl_Response  {#Realm_GetComponentDecl_Response data-text="Realm_GetComponentDecl_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=506)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Realm_GetComponentDecl_Response.component_decl">
+            <td><code>component_decl</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Component'>Component</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Realm_ReplaceComponentDecl_Response  {#Realm_ReplaceComponentDecl_Response data-text="Realm_ReplaceComponentDecl_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=531)*
+
+
+
+
+&lt;EMPTY&gt;
+
 
 
 ## **ENUMS**
@@ -413,7 +958,7 @@ offered to the realm's collection or will be accessed by the parent using
 ### RealmBuilderError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RealmBuilderError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=14)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=15)*
 
 
 
@@ -543,6 +1088,105 @@ RealmBuilder.</p>
 </td>
         </tr></table>
 
+### RealmBuilderError2 [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RealmBuilderError2}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=281)*
+
+<p>Errors that may be returned by the <code>Realm</code> and <code>Builder</code> protocols.</p>
+<p>Will be renamed to <code>RealmBuilderError</code> once the other definition under this
+name earlier in this file is removed.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RealmBuilderError2.CHILD_ALREADY_EXISTS">
+            <td><code>CHILD_ALREADY_EXISTS</code></td>
+            <td><code>0</code></td>
+            <td><p>Child cannot be added to the realm, as there is already a child in the
+realm with that name.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.INVALID_MANIFEST_EXTENSION">
+            <td><code>INVALID_MANIFEST_EXTENSION</code></td>
+            <td><code>1</code></td>
+            <td><p>A legacy component URL was given to <code>AddChild</code>, or a modern component
+url was given to <code>AddLegacyChild</code>.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.INVALID_COMPONENT_DECL">
+            <td><code>INVALID_COMPONENT_DECL</code></td>
+            <td><code>2</code></td>
+            <td><p>A component declaration failed validation.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.NO_SUCH_CHILD">
+            <td><code>NO_SUCH_CHILD</code></td>
+            <td><code>3</code></td>
+            <td><p>The referenced child does not exist.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.CHILD_DECL_NOT_VISIBLE">
+            <td><code>CHILD_DECL_NOT_VISIBLE</code></td>
+            <td><code>4</code></td>
+            <td><p>The component declaration for the referenced child cannot be viewed nor
+manipulated by RealmBuilder, because the child was added to the realm
+using an URL that was neither a relative nor a legacy URL.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.NO_SUCH_SOURCE">
+            <td><code>NO_SUCH_SOURCE</code></td>
+            <td><code>5</code></td>
+            <td><p>The source does not exist.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.NO_SUCH_TARGET">
+            <td><code>NO_SUCH_TARGET</code></td>
+            <td><code>6</code></td>
+            <td><p>A target does not exist.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.CAPABILITIES_EMPTY">
+            <td><code>CAPABILITIES_EMPTY</code></td>
+            <td><code>7</code></td>
+            <td><p>The <code>capabilities</code> field is empty.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.TARGETS_EMPTY">
+            <td><code>TARGETS_EMPTY</code></td>
+            <td><code>8</code></td>
+            <td><p>The <code>targets</code> field is empty.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.SOURCE_AND_TARGET_MATCH">
+            <td><code>SOURCE_AND_TARGET_MATCH</code></td>
+            <td><code>9</code></td>
+            <td><p>The <code>from</code> value is equal to one of the elements in <code>to</code>.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.DECL_NOT_FOUND">
+            <td><code>DECL_NOT_FOUND</code></td>
+            <td><code>10</code></td>
+            <td><p>The test package does not contain the component declaration referenced
+by a relative URL.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.DECL_READ_ERROR">
+            <td><code>DECL_READ_ERROR</code></td>
+            <td><code>11</code></td>
+            <td><p>Encountered an I/O error when attempting to read a component declaration
+referenced by a relative URL from the test package.</p>
+
+</td>
+        </tr><tr id="RealmBuilderError2.DUPLICATE_CHILD_DECLARATION_DURING_BUILD">
+            <td><code>DUPLICATE_CHILD_DECLARATION_DURING_BUILD</code></td>
+            <td><code>12</code></td>
+            <td><p>A component declaration's <code>children</code> field already contains children
+that the builder has been instructed to add.</p>
+
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -550,7 +1194,7 @@ RealmBuilder.</p>
 ### CapabilityRoute  {#CapabilityRoute data-text="CapabilityRoute"}
 
 
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=103)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=104)*
 
 <p>A capability route, denoting where a capability comes from and where it goes
 to.</p>
@@ -599,10 +1243,63 @@ will not be modified.</p>
 </td>
         </tr></table>
 
+### Directory  {#Directory data-text="Directory"}
+
+
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=368)*
+
+<p>A directory capability</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="Directory.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Directory.as">
+            <td>2</td>
+            <td><code>as</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Directory.type">
+            <td>3</td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#DependencyType'>DependencyType</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Directory.rights">
+            <td>4</td>
+            <td><code>rights</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Directory.subdir">
+            <td>5</td>
+            <td><code>subdir</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### DirectoryCapability  {#DirectoryCapability data-text="DirectoryCapability"}
 
 
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=132)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=133)*
 
 <p>A directory capability</p>
 
@@ -639,7 +1336,7 @@ will not be modified.</p>
 ### MockComponentStartInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MockComponentStartInfo data-text="MockComponentStartInfo"}
 
 
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=87)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=88)*
 
 <p>The handles a mock component uses to consume capabilities from and provide
 capabilities to the framework.</p>
@@ -666,10 +1363,47 @@ capabilities to the framework.</p>
 </td>
         </tr></table>
 
+### Protocol  {#Protocol data-text="Protocol"}
+
+
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=361)*
+
+<p>A protocol capability</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="Protocol.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Protocol.as">
+            <td>2</td>
+            <td><code>as</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Protocol.type">
+            <td>3</td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#DependencyType'>DependencyType</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### ProtocolCapability  {#ProtocolCapability data-text="ProtocolCapability"}
 
 
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=127)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=128)*
 
 <p>A protocol capability</p>
 
@@ -690,7 +1424,7 @@ capabilities to the framework.</p>
 ### StorageCapability  {#StorageCapability data-text="StorageCapability"}
 
 
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=139)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=140)*
 
 <p>A storage capability</p>
 
@@ -720,8 +1454,32 @@ capabilities to the framework.</p>
 
 ## **UNIONS**
 
+### Builder_Build_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Builder_Build_Result data-text="Builder_Build_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=346)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Builder_Build_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Builder_Build_Response'>Builder_Build_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Builder_Build_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### Capability [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Capability data-text="Capability"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=120)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=121)*
 
 <p>A capability to be routed</p>
 
@@ -753,8 +1511,68 @@ capabilities to the framework.</p>
 </td>
         </tr></table>
 
+### Capability2 [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Capability2 data-text="Capability2"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=355)*
+
+<p>A capability that can be routed around a realm using <code>AddRoute</code>.</p>
+<p>Will be renamed to <code>Capability</code> once the other definition under this name
+earlier in this file is removed.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Capability2.protocol">
+            <td>1</td>
+            <td><code>protocol</code></td>
+            <td>
+                <code><a class='link' href='#Protocol'>Protocol</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Capability2.directory">
+            <td>2</td>
+            <td><code>directory</code></td>
+            <td>
+                <code><a class='link' href='#Directory'>Directory</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### ChildOptions [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ChildOptions data-text="ChildOptions"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=377)*
+
+<p>Properties that may be set on a child when it is added to a realm</p>
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ChildOptions.startup">
+            <td>1</td>
+            <td><code>startup</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#StartupMode'>StartupMode</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ChildOptions.environment">
+            <td>2</td>
+            <td><code>environment</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ChildOptions.on_terminate">
+            <td>3</td>
+            <td><code>on_terminate</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#OnTerminate'>OnTerminate</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### Component [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Component data-text="Component"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=95)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=96)*
 
 <p>A component to be added to the realm, which is either a component
 declaration that RealmBuilder should provide or an external URL that should
@@ -789,7 +1607,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### RealmBuilder_Commit_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_Commit_Result data-text="RealmBuilder_Commit_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=242)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=243)*
 
 
 
@@ -813,7 +1631,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### RealmBuilder_GetComponentDecl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_GetComponentDecl_Result data-text="RealmBuilder_GetComponentDecl_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=211)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=212)*
 
 
 
@@ -837,7 +1655,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### RealmBuilder_Init_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_Init_Result data-text="RealmBuilder_Init_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=180)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=181)*
 
 
 
@@ -861,7 +1679,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### RealmBuilder_MarkAsEager_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_MarkAsEager_Result data-text="RealmBuilder_MarkAsEager_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=230)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=231)*
 
 
 
@@ -885,7 +1703,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### RealmBuilder_RouteCapability_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_RouteCapability_Result data-text="RealmBuilder_RouteCapability_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=224)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=225)*
 
 
 
@@ -909,7 +1727,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### RealmBuilder_SetComponent_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_SetComponent_Result data-text="RealmBuilder_SetComponent_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=192)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=193)*
 
 
 
@@ -933,7 +1751,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### RealmBuilder_SetMockComponent_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilder_SetMockComponent_Result data-text="RealmBuilder_SetMockComponent_Result"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=200)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=201)*
 
 
 
@@ -956,8 +1774,200 @@ be referenced in a child decl.</p>
 </td>
         </tr></table>
 
+### Realm_AddChildFromDecl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddChildFromDecl_Result data-text="Realm_AddChildFromDecl_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=451)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddChildFromDecl_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddChildFromDecl_Response'>Realm_AddChildFromDecl_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Realm_AddChildFromDecl_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Realm_AddChildRealm_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddChildRealm_Result data-text="Realm_AddChildRealm_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=487)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddChildRealm_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddChildRealm_Response'>Realm_AddChildRealm_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Realm_AddChildRealm_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Realm_AddChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddChild_Result data-text="Realm_AddChild_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=405)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddChild_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddChild_Response'>Realm_AddChild_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Realm_AddChild_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Realm_AddLegacyChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddLegacyChild_Result data-text="Realm_AddLegacyChild_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=432)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddLegacyChild_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddLegacyChild_Response'>Realm_AddLegacyChild_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Realm_AddLegacyChild_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Realm_AddLocalChild_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddLocalChild_Result data-text="Realm_AddLocalChild_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=469)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddLocalChild_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddLocalChild_Response'>Realm_AddLocalChild_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Realm_AddLocalChild_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Realm_AddRoute_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_AddRoute_Result data-text="Realm_AddRoute_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=555)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddRoute_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Realm_AddRoute_Response'>Realm_AddRoute_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Realm_AddRoute_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Realm_GetComponentDecl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_GetComponentDecl_Result data-text="Realm_GetComponentDecl_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=506)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_GetComponentDecl_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Realm_GetComponentDecl_Response'>Realm_GetComponentDecl_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Realm_GetComponentDecl_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### Realm_ReplaceComponentDecl_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_ReplaceComponentDecl_Result data-text="Realm_ReplaceComponentDecl_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=531)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ReplaceComponentDecl_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Realm_ReplaceComponentDecl_Response'>Realm_ReplaceComponentDecl_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Realm_ReplaceComponentDecl_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### RouteEndpoint [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RouteEndpoint data-text="RouteEndpoint"}
-*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=146)*
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=147)*
 
 <p>The endpoint of a capability route, describing either the provider or
 consumer of a capability.</p>
@@ -998,7 +2008,7 @@ consumer of a capability.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_LEN_ROUTE_ENDPOINTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=83">MAX_LEN_ROUTE_ENDPOINTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=84">MAX_LEN_ROUTE_ENDPOINTS</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -1007,7 +2017,7 @@ consumer of a capability.</p>
 </td>
         </tr>
     <tr id="MAX_MOCK_ID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=82">MAX_MOCK_ID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=83">MAX_MOCK_ID_LENGTH</a></td>
             <td>
                     <code>1000</code>
                 </td>
