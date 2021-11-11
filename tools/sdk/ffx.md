@@ -91,6 +91,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   image             perform the assembly of images
+  create-update     construct an UpdatePackage using images and package.
   config_data       Arguments for creating a new config data package based off
                     an existing one.
 
@@ -121,6 +122,43 @@ __Options:__
   --out-path        the filename to write the new config data meta.far to. if it
                     is a directory, meta.far will be written to the directory.
   --meta-far        the input config data package, in the form of a meta.far.
+  --help            display usage information
+
+```
+
+### create-update
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx assembly create-update [--packages <packages>] --partitions <partitions> [--system-a <system-a>] [--system-r <system-r>] --board-name <board-name> --version-file <version-file> --epoch <epoch> [--update-package-name <update-package-name>] --outdir <outdir> [--gendir <gendir>]
+
+construct an UpdatePackage using images and package.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --packages        path to a packages manifest, which specifies what packages
+                    to update.
+  --partitions      path to a partitions config, which specifies where in the
+                    partition table the images are put.
+  --system-a        path to an images manifest, which specifies images to put in
+                    slot A.
+  --system-r        path to an images manifest, which specifies images to put in
+                    slot R.
+  --board-name      name of the board. Fuchsia will reject an Update Package
+                    with a different board name.
+  --version-file    file containing the version of the Fuchsia system.
+  --epoch           backstop OTA version. Fuchsia will reject updates with a
+                    lower epoch.
+  --update-package-name
+                    name to give the Update Package. This is currently only used
+                    by OTA tests to allow publishing multiple update packages to
+                    the same amber repository without naming collisions.
+  --outdir          directory to write the UpdatePackage.
+  --gendir          directory to write intermediate files.
   --help            display usage information
 
 ```
