@@ -11376,6 +11376,7 @@ __Commands:__
   ap                Controls WLAN AP policy API.
   client            Controls WLAN client policy API.
   deprecated        Controls to-be-deleted WLAN functionality.
+  dev               Controls WLAN core.
 
 ```
 
@@ -11986,6 +11987,190 @@ Examples:
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Unrecognized argument: when
+
+```
+
+### dev
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev <command> [<args>]
+
+Controls WLAN core.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  phy               Configure WLAN PHY device.
+
+```
+
+#### phy
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev phy <command> [<args>]
+
+Configure WLAN PHY device.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  list              List WLAN PHYs
+  query             Query WLAN PHY properties by ID.
+  get-country       Query PHY country code by ID.
+  set-country       Set country code for target PHY.
+  clear-country     Clear country code on target PHY.
+  set-ps-mode       Sets the power save state of the target PHY.
+  get-ps-mode       Query power save mode of target PHY.
+
+```
+
+##### clear-country
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev phy clear-country <phy_id>
+
+Clear country code on target PHY.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### get-country
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev phy get-country <phy_id>
+
+Query PHY country code by ID.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### get-ps-mode
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev phy get-ps-mode <phy_id>
+
+Query power save mode of target PHY.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev phy list
+
+List WLAN PHYs
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### query
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev phy query <phy_id>
+
+Query WLAN PHY properties by ID.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### set-country
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev phy set-country <phy_id> <country>
+
+Set country code for target PHY.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### set-ps-mode
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev phy set-ps-mode <phy_id> <mode>
+
+Sets the power save state of the target PHY.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
