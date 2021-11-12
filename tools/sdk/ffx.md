@@ -2635,7 +2635,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net <command> [<args>]
+Usage: ffx net [--realm <realm>] <command> [<args>]
 
 View and manage target network configuration
 
@@ -2645,6 +2645,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --realm           a realm to target when sending commands. Defaults to the
+                    core network realm.
   --help            display usage information
 
 ```
