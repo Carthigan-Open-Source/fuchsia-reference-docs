@@ -111,6 +111,34 @@ FormattedDataHierarchies.</li>
             </td>
         </tr></table>
 
+## LogSettings {#LogSettings}
+*Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=22)*
+
+<p>This protocol allows clients to modify the logging behavior of components
+in the system.</p>
+
+
+### RegisterInterest {#LogSettings.RegisterInterest}
+
+<p>Requests a change in interest for the matched components.
+Sending new requests will apply the new interest to the matched
+components without undoing the previous request effects.
+TODO(fxbug.dev/88205): All effects of this method are reverted as soon as the protocol
+is closed.</p>
+
+
+#### Request {#LogSettings.RegisterInterest_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>selectors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LogInterestSelector'>LogInterestSelector</a>&gt;[64]</code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
@@ -128,6 +156,35 @@ FormattedDataHierarchies.</li>
                 <code>vector&lt;<a class='link' href='#FormattedContent'>FormattedContent</a>&gt;[64]</code>
             </td>
             <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### LogInterestSelector  {#LogInterestSelector data-text="LogInterestSelector"}
+*Defined in [fuchsia.diagnostics/log_settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=11)*
+
+<p>A specified Interest coupled with its designated target,</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogInterestSelector.selector">
+            <td><code>selector</code></td>
+            <td>
+                <code><a class='link' href='#ComponentSelector'>ComponentSelector</a></code>
+            </td>
+            <td><p>Matches the components for which the interest will be requested.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="LogInterestSelector.interest">
+            <td><code>interest</code></td>
+            <td>
+                <code><a class='link' href='#Interest'>Interest</a></code>
+            </td>
+            <td><p>The interest level that will be sent to components matching the selector.</p>
+
 </td>
             <td>No default</td>
         </tr>
@@ -839,6 +896,16 @@ canonical selectors we've ecountered.</p>
                 </td>
                 <td><code>uint16</code></td>
             <td>
+</td>
+        </tr>
+    <tr id="MAX_LOG_SELECTORS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/log_settings.fidl;l=8">MAX_LOG_SELECTORS</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>Max number of LogInterestSelectors that can be specified via a listener.</p>
+
 </td>
         </tr>
     <tr id="MAX_MONIKER_SEGMENTS">
