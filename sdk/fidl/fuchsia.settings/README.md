@@ -885,36 +885,6 @@ it is empty).</p>
             </td>
         </tr></table>
 
-### Set2 {#Setup.Set2}
-
-<p><b>DEPRECATED </b>- Changes network interfaces configuration with optional reboot</p>
-
-#### Request {#Setup.Set2_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#SetupSettings'>SetupSettings</a></code>
-            </td>
-        </tr><tr>
-            <td><code>reboot_device</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Setup.Set2_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Setup_Set2_Result'>Setup_Set2_Result</a></code>
-            </td>
-        </tr></table>
-
 ### Watch {#Setup.Watch}
 
 <p>Gets the current [SetupSettings]. Returns immediately on first call;
@@ -1031,14 +1001,6 @@ will be closed.</p>
 
 ### Privacy_Set_Response  {#Privacy_Set_Response data-text="Privacy_Set_Response"}
 *Defined in [fuchsia.settings/privacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/privacy.fidl;l=28)*
-
-
-
-
-&lt;EMPTY&gt;
-
-### Setup_Set2_Response  {#Setup_Set2_Response data-text="Setup_Set2_Response"}
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=35)*
 
 
 
@@ -2328,7 +2290,7 @@ metrics collection and crash reporting.</p>
 ### SetupSettings  {#SetupSettings data-text="SetupSettings"}
 
 
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=38)*
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=32)*
 
 
 
@@ -2772,30 +2734,6 @@ INVALID_VALUE.</p>
 </td>
         </tr></table>
 
-### Setup_Set2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Setup_Set2_Result data-text="Setup_Set2_Result"}
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=35)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Setup_Set2_Result.response">
-            <td>1</td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Setup_Set2_Response'>Setup_Set2_Response</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="Setup_Set2_Result.err">
-            <td>2</td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### Setup_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Setup_Set_Result data-text="Setup_Set_Result"}
 *Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=29)*
 
@@ -2827,7 +2765,7 @@ INVALID_VALUE.</p>
 ### ConfigurationInterfaces [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConfigurationInterfaces}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=44)*
+*Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=38)*
 
 
 
