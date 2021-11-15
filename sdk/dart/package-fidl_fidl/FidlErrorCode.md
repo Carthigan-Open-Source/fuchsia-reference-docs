@@ -14,6 +14,15 @@
 
 ## Constants
 
+##### fidlCountExceedsLimit const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+
+
+
+   
+
+
+
+
 ##### fidlExceededMaxOutOfLineDepth const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 

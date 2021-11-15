@@ -45,6 +45,12 @@ T decode(Decoder decoder, int offset, int depth) {
     return ctor({});
   }
 
+  // Size limit.
+  if (maxOrdinal < 0 || maxOrdinal > kMaxCount) {
+    throw FidlError('Size of table exceeds limit: $maxOrdinal',
+        FidlErrorCode.fidlCountExceedsLimit);
+  }
+
   // Offsets.
   int envelopeOffset = decoder.claimMemory(
       maxOrdinal * envelopeSize(decoder.wireFormat), depth);

@@ -535,6 +535,15 @@ payload bytes followed directly by handles.
 
 
 
+##### [kMaxCount](../package-fidl_fidl/kMaxCount-constant.md) const int
+
+
+
+   
+
+
+
+
 ##### [kMessageFlagOffset](../package-fidl_fidl/kMessageFlagOffset-constant.md) const int
 
 

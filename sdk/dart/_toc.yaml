@@ -1572,6 +1572,8 @@ toc:
     path: /reference/dart/package-fidl_fidl/kHandlePresent-constant.md
   - title: kMagicNumberInitial
     path: /reference/dart/package-fidl_fidl/kMagicNumberInitial-constant.md
+  - title: kMaxCount
+    path: /reference/dart/package-fidl_fidl/kMaxCount-constant.md
   - title: kMessageFlagOffset
     path: /reference/dart/package-fidl_fidl/kMessageFlagOffset-constant.md
   - title: kMessageHeaderSize
