@@ -2152,7 +2152,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--name <name>] [-H] [-N] [--gpu <gpu>] [--hidpi-scaling] [-l <log>] [--port-map <port-map>] [--debugger] [-m] [--console] [--envs <envs...>] [--noacceleration] [-V] [--dry-run]
+Usage: ffx emu start [<product_bundle>] [--name <name>] [--engine <engine>] [-H] [-N] [--gpu <gpu>] [--hidpi-scaling] [-l <log>] [--port-map <port-map>] [--debugger] [-m] [--console] [--envs <envs...>] [--noacceleration] [-V] [--dry-run]
 
 Starting Fuchsia Emulator
 
@@ -2164,6 +2164,8 @@ __Options:__
 
   --name            name of emulator instance. This is used to identify the
                     instance. Default is 'fuchsia-emulator'.
+  --engine          emulator engine to use for this instance.  Allowed values
+                    are  "femu", "qemu". Default is "femu".
   -H, --headless    run emulator in headless mode where there is no GUI.
   -N, --tuntap      run emulator with network in bridge mode via tun/tap. This
                     option is not supported on MacOS. TODO(fxbug.dev/88327):
