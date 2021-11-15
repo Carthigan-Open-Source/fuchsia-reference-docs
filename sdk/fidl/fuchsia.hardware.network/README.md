@@ -73,7 +73,7 @@ exists.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='#port_id'>port_id</a></code>
+                <code><a class='link' href='#PortId'>PortId</a></code>
             </td>
         </tr><tr>
             <td><code>port</code></td>
@@ -324,7 +324,7 @@ mode more restrictive than the one requested.</li>
         </tr></table>
 
 ## Port {#Port}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=103)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=115)*
 
 <p>A logical port belonging to a <a class='link' href='#Device'>Device</a>.</p>
 
@@ -553,7 +553,7 @@ port's supported frames.</li>
     <tr>
             <td><code>port</code></td>
             <td>
-                <code><a class='link' href='#port_id'>port_id</a></code>
+                <code><a class='link' href='#PortId'>PortId</a></code>
             </td>
         </tr><tr>
             <td><code>rx_frames</code></td>
@@ -610,7 +610,7 @@ the port.</li>
     <tr>
             <td><code>port</code></td>
             <td>
-                <code><a class='link' href='#port_id'>port_id</a></code>
+                <code><a class='link' href='#PortId'>PortId</a></code>
             </td>
         </tr></table>
 
@@ -626,7 +626,7 @@ the port.</li>
         </tr></table>
 
 ## StatusWatcher {#StatusWatcher}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=60)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=72)*
 
 <p>Provides a way to receive updates on port status changes.</p>
 
@@ -778,6 +778,37 @@ allowed.</p>
         </tr>
 </table>
 
+### PortId  {#PortId data-text="PortId"}
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=18)*
+
+<p>A device port identifier.</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortId.base">
+            <td><code>base</code></td>
+            <td>
+                <code><a class='link' href='#base_port_id'>base_port_id</a></code>
+            </td>
+            <td><p>The base identifier for the port.</p>
+<p>Generally identifies a port instance in hardware.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="PortId.salt">
+            <td><code>salt</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>An implementation-defined identifier that is guaranteed to change on
+every instantiation of the identified port.</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Session_Attach_Response  {#Session_Attach_Response data-text="Session_Attach_Response"}
 *Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=49)*
 
@@ -801,7 +832,7 @@ allowed.</p>
 ### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceClass}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=25)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=37)*
 
 <p>Network device class.</p>
 <p><em>Note</em>: Device implementers are encouraged to propose additions to this
@@ -1163,7 +1194,7 @@ semantic acceleration features described by <a class='link' href='#TxAcceleratio
 ### PortInfo  {#PortInfo data-text="PortInfo"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=78)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=90)*
 
 <p>Logical port information.</p>
 
@@ -1175,7 +1206,7 @@ semantic acceleration features described by <a class='link' href='#TxAcceleratio
             <td>1</td>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='#port_id'>port_id</a></code>
+                <code><a class='link' href='#PortId'>PortId</a></code>
             </td>
             <td><p>Port's identifier. Required.</p>
 
@@ -1222,7 +1253,7 @@ not any &quot;raw&quot; Ethernet frame.</p>
 ### PortStatus  {#PortStatus data-text="PortStatus"}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=49)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=61)*
 
 <p>Dynamic port information.</p>
 
@@ -1345,7 +1376,7 @@ in the range [0, <code>descriptor_count</code>).</p>
             <td>1</td>
             <td><code>existing</code></td>
             <td>
-                <code><a class='link' href='#port_id'>port_id</a></code>
+                <code><a class='link' href='#PortId'>PortId</a></code>
             </td>
             <td><p>Port existed when watcher was created.</p>
 
@@ -1354,7 +1385,7 @@ in the range [0, <code>descriptor_count</code>).</p>
             <td>2</td>
             <td><code>added</code></td>
             <td>
-                <code><a class='link' href='#port_id'>port_id</a></code>
+                <code><a class='link' href='#PortId'>PortId</a></code>
             </td>
             <td><p>New port was added to device.</p>
 
@@ -1363,7 +1394,7 @@ in the range [0, <code>descriptor_count</code>).</p>
             <td>3</td>
             <td><code>removed</code></td>
             <td>
-                <code><a class='link' href='#port_id'>port_id</a></code>
+                <code><a class='link' href='#PortId'>PortId</a></code>
             </td>
             <td><p>Port was removed from the device.</p>
 
@@ -1681,7 +1712,7 @@ receive an rx frame with the <code>RX_VALIDATION_ERROR</code> flag set.</p>
 ### StatusFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StatusFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=42)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=54)*
 
 <p>Port status bits, reported in <a class='link' href='#PortStatus.flags'>PortStatus.flags</a>.</p>
 
@@ -1928,17 +1959,18 @@ respective acceleration flags bitfield.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PortClass">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=39">PortClass</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=51">PortClass</a></td>
             <td>
                 <code>fuchsia.hardware.network/DeviceClass</code></td>
             <td><p>Network port class.</p>
 
 </td>
-        </tr><tr id="port_id">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=14">port_id</a></td>
+        </tr><tr id="base_port_id">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=15">base_port_id</a></td>
             <td>
                 <code>uint8</code></td>
-            <td><p>The identifier of a port within a device. Always less than <a class='link' href='#MAX_PORTS'>MAX_PORTS</a>.</p>
+            <td><p>The base identifier of a port within a device. Always less than
+<a class='link' href='#MAX_PORTS'>MAX_PORTS</a>.</p>
 
 </td>
         </tr></table>
