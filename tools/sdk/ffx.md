@@ -11915,6 +11915,217 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   phy               Configure WLAN PHY device.
+  iface             Create, destroy, and query the states of WLAN interfaces.
+
+```
+
+#### iface
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev iface <command> [<args>]
+
+Create, destroy, and query the states of WLAN interfaces.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  new               Create a new WLAN interface.
+  del               Destroy a WLAN interface.
+  list              Lists all interface IDs.
+  query             Query the properties of a WLAN interface.
+  stats             Query WLAN interface stats.
+  minstrel          Query interface minstrel stats.
+  status            Query status of the target interface.
+
+```
+
+##### del
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev iface del <iface_id>
+
+Destroy a WLAN interface.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev iface list
+
+Lists all interface IDs.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### minstrel
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev iface minstrel <command> [<args>]
+
+Query interface minstrel stats.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  list              List minstrel peers.
+  show              Show stats for minstrel peers.
+
+```
+
+###### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev iface minstrel list [<iface_id>]
+
+List minstrel peers.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+###### show
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev iface minstrel show [-i <iface>] [-p <peer>]
+
+Show stats for minstrel peers.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -i, --iface       interface ID to query, if no ID is provided, all interfaces
+                    are queried.
+  -p, --peer        target peer address, if none is provided, all will be shown.
+  --help            display usage information
+
+```
+
+##### new
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev iface new -p <phy> -r <role> [-m <sta-addr>]
+
+Create a new WLAN interface.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -p, --phy         PHY ID on which to create the interface.
+  -r, --role        MAC role for the new interface.
+  -m, --sta-addr    MAC address for the new interface.
+  --help            display usage information
+
+```
+
+##### query
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev iface query <iface_id>
+
+Query the properties of a WLAN interface.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### stats
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev iface stats [<iface_id>]
+
+Query WLAN interface stats.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### status
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev iface status [-i <iface>]
+
+Query status of the target interface.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -i, --iface       iface ID to query status on.
+  --help            display usage information
 
 ```
 
