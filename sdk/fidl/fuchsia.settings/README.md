@@ -513,7 +513,7 @@ will be closed.</p>
         </tr></table>
 
 ## Keyboard {#Keyboard}
-*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=35)*
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=45)*
 
 <p>The SetUI protocol for reading and modifying the keyboard settings.</p>
 
@@ -567,7 +567,7 @@ change, and then returns following the &quot;hanging get&quot; pattern.</p>
         </tr></table>
 
 ## KeyboardSet {#KeyboardSet}
-*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=14)*
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=24)*
 
 <p>The mutable API for modifying the keyboard settings.</p>
 
@@ -600,7 +600,7 @@ To clear a field, set it to its type's &quot;zero&quot; value.</p>
         </tr></table>
 
 ## KeyboardWatch {#KeyboardWatch}
-*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=23)*
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=33)*
 
 <p>The read-only API for monitoring the changes to the keyboard settings.</p>
 
@@ -927,6 +927,36 @@ will be closed.</p>
 
 &lt;EMPTY&gt;
 
+### Autorepeat  {#Autorepeat data-text="Autorepeat"}
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=13)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Autorepeat.delay">
+            <td><code>delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>The delay in milliseconds between key actuation and autorepeat actuation.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="Autorepeat.period">
+            <td><code>period</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>The period between two successive autorepeat actuations (1/rate). Rate is defined as
+once the autorepeat kicks in, the frequency at which repeated key actuations are
+generated per second.</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Display_Set_Response  {#Display_Set_Response data-text="Display_Set_Response"}
 *Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=39)*
 
@@ -976,7 +1006,7 @@ will be closed.</p>
 &lt;EMPTY&gt;
 
 ### KeyboardSet_Set_Response  {#KeyboardSet_Set_Response data-text="KeyboardSet_Set_Response"}
-*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=19)*
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=29)*
 
 
 
@@ -2093,7 +2123,7 @@ software state of an InputDevice.</p>
 ### KeyboardSettings  {#KeyboardSettings data-text="KeyboardSettings"}
 
 
-*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=9)*
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=10)*
 
 <p>The various keyboard settings.</p>
 
@@ -2106,6 +2136,14 @@ software state of an InputDevice.</p>
             <td><code>keymap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#KeymapId'>KeymapId</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="KeyboardSettings.autorepeat">
+            <td>2</td>
+            <td><code>autorepeat</code></td>
+            <td>
+                <code><a class='link' href='#Autorepeat'>Autorepeat</a></code>
             </td>
             <td>
 </td>
@@ -2596,7 +2634,7 @@ regardless of <code>level</code>.</p>
         </tr></table>
 
 ### KeyboardSet_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#KeyboardSet_Set_Result data-text="KeyboardSet_Set_Result"}
-*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=19)*
+*Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=29)*
 
 
 
