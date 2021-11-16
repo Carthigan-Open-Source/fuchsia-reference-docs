@@ -2152,7 +2152,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--name <name>] [--engine <engine>] [-H] [-N] [--gpu <gpu>] [--hidpi-scaling] [-l <log>] [--port-map <port-map>] [--debugger] [-m] [--console] [--envs <envs...>] [--noacceleration] [-V] [--dry-run]
+Usage: ffx emu start [<product_bundle>] [--name <name>] [--engine <engine>] [-H] [-N] [--gpu <gpu>] [--accel <accel>] [--hidpi-scaling] [-l <log>] [--port-map <port-map>] [--debugger] [-m] [--console] [--envs <envs...>] [-V] [--dry-run]
 
 Starting Fuchsia Emulator
 
@@ -2174,6 +2174,10 @@ __Options:__
                     values are "host", "guest", "swiftshader_indirect", or
                     "auto". Default is "auto". Note: This only affects FEMU
                     emulator.
+  --accel           virtualization acceleration. Valid choices are "none" to
+                    disable acceleration, "hyper" to use the host's hypervisor
+                    interface, KVM on Linux and HVF on macOS, "auto" to use the
+                    hypervisor if detected. The default value is "auto".
   --hidpi-scaling   enable pixel scaling on HiDPI devices (MacOS).
   -l, --log         file path to store emulator log.
   --port-map        host port mapping for user-networking mode.
@@ -2186,9 +2190,6 @@ __Options:__
                     repeated for multiple times to add multiple arguments. If
                     not specified, only the environment variable (DISPLAY) will
                     be set to run the emulator.
-  --noacceleration  disable acceleration using KVM on Linux and HVF on macOS.
-                    TODO(fxbug.dev/88633): change to support --accel
-                    [none|hyper|auto]
   -V, --verbose     enables extra logging for debugging
   --dry-run         terminates the plugin before executing the emulator command.
   --help            display usage information
