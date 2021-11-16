@@ -67,6 +67,16 @@ this connection.
 
 
 
+##### [requestFocusById](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState/requestFocusById.md)(int viewId) Future&lt;void>
+
+
+
+Requests that focus be transferred to the remote Scene by ViewId
+This method is indended for use by FuchsiaViewConnection only.   
+
+
+
+
 ##### [stream](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState/stream.md)() Stream&lt;bool>
 
 

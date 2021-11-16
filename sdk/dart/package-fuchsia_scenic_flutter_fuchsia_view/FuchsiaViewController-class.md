@@ -178,8 +178,19 @@ _inherited_
 
 
 
-Requests that focus be transferred to the remote Scene represented by
-this connection.   
+Requests that focus be transferred to the child view referred to by
+viewRef. Note that this method should only be used with Scenics legacy
+GFX API   
+
+
+
+
+##### [requestFocusById](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/requestFocusById.md)(int viewId) Future&lt;void>
+
+
+
+Requests that focus be transferred to the child view referred to by
+viewId. Note that this method should only be used with the Flatland API   
 
 
 

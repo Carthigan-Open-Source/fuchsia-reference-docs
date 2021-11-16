@@ -20,7 +20,10 @@ _override_
 
 
 <p>Requests that focus be transferred to the remote Scene represented by
-this connection.</p>
+this connection. This method is the point at which focus handling for
+flatland diverges. In Flatland, the Flutter engine holds the ViewRef
+and does not provide it to dart code, so we must refer to the child
+view by viewId instead</p>
 
 
 
@@ -30,7 +33,11 @@ this connection.</p>
 @override
 Future<void> requestFocus([int _ = 0]) async {
   assert(viewRef?.reference != null && _ == 0);
-  return super.requestFocus(viewRef!.reference.handle!.handle);
+  if (useFlatland) {
+    return super.requestFocusById(viewId);
+  } else {
+    return super.requestFocus(viewRef!.reference.handle!.handle);
+  }
 }
 ```
 

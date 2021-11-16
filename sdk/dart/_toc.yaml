@@ -2351,6 +2351,8 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/operator_equals.md
     - title: requestFocus
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/requestFocus.md
+    - title: requestFocusById
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/requestFocusById.md
     - title: stream
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/stream.md
     - title: toString
@@ -2408,6 +2410,8 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/hostViewRef.md
     - title: pointerInjector
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/pointerInjector.md
+    - title: useFlatland
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/useFlatland.md
     - title: usePointerInjection
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/usePointerInjection.md
     - title: viewHolderToken
@@ -2437,6 +2441,8 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/operator_equals.md
     - title: requestFocus
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/requestFocus.md
+    - title: requestFocusById
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/requestFocusById.md
     - title: toString
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/toString.md
     - title: update

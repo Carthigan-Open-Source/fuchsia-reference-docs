@@ -18,8 +18,9 @@ Future&lt;void> requestFocus
 
 
 
-<p>Requests that focus be transferred to the remote Scene represented by
-this connection.</p>
+<p>Requests that focus be transferred to the child view referred to by
+viewRef. Note that this method should only be used with Scenics legacy
+GFX API</p>
 
 
 

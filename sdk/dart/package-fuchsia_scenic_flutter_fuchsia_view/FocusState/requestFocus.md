@@ -30,7 +30,6 @@ Future<void> requestFocus(int viewRef) async {
   final args = <String, dynamic>{
     'viewRef': viewRef,
   };
-
   final result = await FuchsiaViewsService.instance.platformViewChannel
       .invokeMethod('View.focus.request', args);
   // Throw OSError if result is non-zero.
