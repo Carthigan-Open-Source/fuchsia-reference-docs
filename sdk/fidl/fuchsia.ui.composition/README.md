@@ -1356,8 +1356,8 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=14)*
 
-<p>The set of error codes returned in <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>. Everything except NO_ERROR, causes
-Flatland channel to be closed.</p>
+<p>The set of error codes returned in <a class='link' href='#OnError'>OnError</a>. Everything except NO_ERROR, causes Flatland
+channel to be closed.</p>
 
 
 
