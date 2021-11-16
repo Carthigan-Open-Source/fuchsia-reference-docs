@@ -5,5 +5,7 @@ toc:
   path: /reference/tools/fx/cmd/check-licenses.md
 - title: "fidldoc"
   path: /reference/tools/fx/cmd/fidldoc.md
+- title: "move-docs"
+  path: /reference/tools/fx/cmd/move-docs.md
 - title: "rustdoc"
   path: /reference/tools/fx/cmd/rustdoc.md

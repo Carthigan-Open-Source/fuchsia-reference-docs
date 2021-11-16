@@ -172,6 +172,7 @@ Command | Category | Description
 [lint](cmd/lint.md) | [Source tree](source_tree) | runs source linters on modified files
 [make-fuchsia-vol](cmd/make-fuchsia-vol.md) | [Other](other) | build a fuchsia persistent disk
 [mkinstaller](cmd/mkinstaller.md) | [Software delivery](software_delivery) | make a Fuchsia installer image
+[move-docs](cmd/move-docs.md) | [Documentation](documentation) | Helper tool to batch move docs from one location to another
 [overnet](cmd/overnet.md) | [Run, inspect and debug](run_inspect_and_debug) | start an overnet host-pipe to target device
 [pending-commits](cmd/pending-commits.md) | [Source tree](source_tree) | view commits not yet published to global integration
 [qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | [Other](other) | Generate CIPD files to download the current QEMU package.
