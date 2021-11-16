@@ -10122,7 +10122,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target flash [<manifest>] [-p <product>] [--oem-stage <oem-stage...>] [--ssh-key <ssh-key>] [--no-bootloader-reboot] [--skip-verify]
+Usage: ffx target flash [<manifest>] [-p <product>] [--oem-stage <oem-stage...>] [--ssh-key <ssh-key>] [--no-bootloader-reboot] [--skip-verify] [<command>] [<args>]
 
 Flash an image to a target device
 
@@ -10142,6 +10142,14 @@ __Options:__
   --skip-verify     skip hardware verification.  This is dangerous, please be
                     sure the images you are flashing match the device
   --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  lock              Fastboot lock a target
 
 Examples:
   To flash a specific image:
@@ -10172,6 +10180,24 @@ Notes:
   
   The format for the `--oem-stage` parameter is a comma separated pair:
   '<OEM_COMMAND>,<FILE_TO_STAGE>'
+
+```
+
+#### lock
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target flash lock
+
+Fastboot lock a target
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
