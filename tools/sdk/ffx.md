@@ -10149,7 +10149,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  lock              Fastboot lock a target
+  lock              Locks a fastboot target.
 
 Examples:
   To flash a specific image:
@@ -10189,7 +10189,7 @@ Notes:
 
 Usage: ffx target flash lock
 
-Fastboot lock a target
+Locks a fastboot target.
 
 ```
 
