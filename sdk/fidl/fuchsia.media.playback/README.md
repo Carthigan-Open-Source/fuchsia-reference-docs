@@ -321,6 +321,28 @@ changes thereafter.</p>
 
 
 
+### SetFileSourceWithOptions {#Player.SetFileSourceWithOptions}
+
+<p>Sets a file channel to read from.</p>
+
+
+#### Request {#Player.SetFileSourceWithOptions_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>file_channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#PlayerOptions'>PlayerOptions</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### SetPlaybackRate {#Player.SetPlaybackRate}
 
 <p>Sets the rate to be used when the player is playing. <code>rate</code> must be positive. The
@@ -635,7 +657,7 @@ transition.</p>
 ## **STRUCTS**
 
 ### PlayerStatus  {#PlayerStatus data-text="PlayerStatus"}
-*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/player.fidl;l=63)*
+*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/player.fidl;l=75)*
 
 <p>Player status information.</p>
 
@@ -905,6 +927,30 @@ indicates that the source is functioning as intended.</p>
 
 
 
+
+## **TABLES**
+
+### PlayerOptions  {#PlayerOptions data-text="PlayerOptions"}
+
+
+*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/player.fidl;l=69)*
+
+<p>Options used in <code>SetFileSourceWithOptions</code>.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="PlayerOptions.silent">
+            <td>1</td>
+            <td><code>silent</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>When set to true, suppresses audio rendering. Default value false.</p>
+
+</td>
+        </tr></table>
 
 
 
