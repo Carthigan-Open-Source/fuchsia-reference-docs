@@ -35,9 +35,9 @@ product-configured light sensor. It is only intended to be used internally.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>data</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Rgbc'>Rgbc</a></code>
+                <code><a class='link' href='#Calibrator_Calibrate_Result'>Calibrator_Calibrate_Result</a></code>
             </td>
         </tr></table>
 
@@ -72,7 +72,93 @@ subsequent calls return when the value changes.</p>
 
 ## **STRUCTS**
 
+### Calibrator_Calibrate_Response  {#Calibrator_Calibrate_Response data-text="Calibrator_Calibrate_Response"}
+*Defined in [fuchsia.lightsensor/calibrator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lightsensor/calibrator.fidl;l=13)*
 
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Calibrator_Calibrate_Response.data">
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#Rgbc'>Rgbc</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Rgbc  {#Rgbc data-text="Rgbc"}
+*Defined in [fuchsia.lightsensor/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lightsensor/types.fidl;l=7)*
+
+<p>The color intensities that can be returned from a light sensor.</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rgbc.red_intensity">
+            <td><code>red_intensity</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Intensity of red light measured by the light sensor.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="Rgbc.green_intensity">
+            <td><code>green_intensity</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Intensity of green light measured by the light sensor.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="Rgbc.blue_intensity">
+            <td><code>blue_intensity</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Intensity of blue light measured by the light sensor.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="Rgbc.clear_intensity">
+            <td><code>clear_intensity</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Intensity of clear light measured by the light sensor.</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **ENUMS**
+
+### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.lightsensor/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lightsensor/types.fidl;l=22)*
+
+<p>Possible error results from API calls.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INVALID_INPUT">
+            <td><code>INVALID_INPUT</code></td>
+            <td><code>1</code></td>
+            <td><p>The input provided to the API was outside of the valid range of input, or required
+parameters were missing from a table.</p>
+
+</td>
+        </tr></table>
 
 
 
@@ -117,56 +203,33 @@ subsequent calls return when the value changes.</p>
 </td>
         </tr></table>
 
-### Rgbc  {#Rgbc data-text="Rgbc"}
 
 
-*Defined in [fuchsia.lightsensor/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lightsensor/types.fidl;l=7)*
+## **UNIONS**
 
-<p>The color intensities that can be returned from a light sensor.</p>
+### Calibrator_Calibrate_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Calibrator_Calibrate_Result data-text="Calibrator_Calibrate_Result"}
+*Defined in [fuchsia.lightsensor/calibrator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lightsensor/calibrator.fidl;l=13)*
 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="Rgbc.red_intensity">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Calibrator_Calibrate_Result.response">
             <td>1</td>
-            <td><code>red_intensity</code></td>
+            <td><code>response</code></td>
             <td>
-                <code>float32</code>
+                <code><a class='link' href='#Calibrator_Calibrate_Response'>Calibrator_Calibrate_Response</a></code>
             </td>
-            <td><p>Intensity of red light measured by the light sensor.</p>
-
+            <td>
 </td>
-        </tr><tr id="Rgbc.green_intensity">
+        </tr><tr id="Calibrator_Calibrate_Result.err">
             <td>2</td>
-            <td><code>green_intensity</code></td>
+            <td><code>err</code></td>
             <td>
-                <code>float32</code>
+                <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td><p>Intensity of green light measured by the light sensor.</p>
-
-</td>
-        </tr><tr id="Rgbc.blue_intensity">
-            <td>3</td>
-            <td><code>blue_intensity</code></td>
             <td>
-                <code>float32</code>
-            </td>
-            <td><p>Intensity of blue light measured by the light sensor.</p>
-
-</td>
-        </tr><tr id="Rgbc.clear_intensity">
-            <td>4</td>
-            <td><code>clear_intensity</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Intensity of clear light measured by the light sensor.</p>
-
 </td>
         </tr></table>
-
-
 
 
 
