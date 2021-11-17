@@ -453,132 +453,181 @@ drivers_documentation:
   name: test_not_driver
   path: //src/devices/bin/driver_host2
   short_description: ''
-- areas: []
-  families: []
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: ahci
   path: //src/devices/block/drivers/ahci
-  short_description: ''
-- areas: []
+  short_description: PCI AHCI controller driver
+- areas:
+  - Block
   families: []
-  manufacturer: ''
+  manufacturer: AMLogic
   models: []
   name: aml-sdmmc
   path: //src/devices/block/drivers/aml-sdmmc
-  short_description: ''
-- areas: []
-  families: []
+  short_description: AMLogic SDMMC block driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: block-verity
   path: //src/devices/block/drivers/block-verity
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Block verifier driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: bootpart
   path: //src/devices/block/drivers/bootpart
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Partition map driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: block.core
   path: //src/devices/block/drivers/core
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Core block driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: ftl
   path: //src/devices/block/drivers/ftl
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Flash Translation Layer for NAND devices driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: gpt
   path: //src/devices/block/drivers/gpt
-  short_description: ''
-- areas: []
-  families: []
+  short_description: GUID Partition Table driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: mbr
   path: //src/devices/block/drivers/mbr
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Master Boot Record partitions manager driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: nvme
   path: //src/devices/block/drivers/nvme
-  short_description: ''
-- areas: []
-  families: []
+  short_description: NVMe controller driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: pci-sdhci
   path: //src/devices/block/drivers/pci-sdhci
-  short_description: ''
-- areas: []
-  families: []
+  short_description: PCI SDHCI driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: ramdisk
   path: //src/devices/block/drivers/ramdisk
-  short_description: ''
-- areas: []
-  families: []
+  short_description: RAM disk driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: sdhci
   path: //src/devices/block/drivers/sdhci
-  short_description: ''
-- areas: []
-  families: []
+  short_description: SDHCI driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: sdmmc
   path: //src/devices/block/drivers/sdmmc
-  short_description: ''
-- areas: []
-  families: []
+  short_description: SDMMC driver
+- areas:
+  - Block
+  - Usb
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: ums-function
   path: //src/devices/block/drivers/ums-function
-  short_description: ''
-- areas: []
-  families: []
+  short_description: USB Mass Storage function driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: usb-mass-storage
   path: //src/devices/block/drivers/usb-mass-storage
-  short_description: ''
-- areas: []
+  short_description: USB mass storage driver
+- areas:
+  - Block
   families: []
   manufacturer: ''
   models: []
   name: virtio_block
   path: //src/devices/block/drivers/virtio
-  short_description: ''
-- areas: []
+  short_description: Virtio emulation block driver
+- areas:
+  - Block
   families: []
   manufacturer: ''
   models: []
   name: virtio_scsi
   path: //src/devices/block/drivers/virtio
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Virtio emulation SCSI block driver
+- areas:
+  - Block
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: zxcrypt
   path: //src/devices/block/drivers/zxcrypt
-  short_description: ''
+  short_description: Encrypter block device filter driver
 - areas:
   - Board
   families: []
