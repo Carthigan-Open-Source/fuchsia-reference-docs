@@ -59,6 +59,15 @@
 
 
 
+##### fidlInvalidBoolean const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+
+
+
+   
+
+
+
+
 ##### fidlInvalidEnumValue const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
