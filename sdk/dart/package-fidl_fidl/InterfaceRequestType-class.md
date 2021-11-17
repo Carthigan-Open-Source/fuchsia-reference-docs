@@ -91,6 +91,15 @@ _inherited_
 
 
 
+##### [decodeObject](../package-fidl_fidl/FidlType/decodeObject.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int inlineSize, int depth) [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md)&lt;T>
+
+
+
+   
+_inherited_
+
+
+
 ##### [encode](../package-fidl_fidl/InterfaceRequestType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md)&lt;T> value, int offset, int depth) void
 
 

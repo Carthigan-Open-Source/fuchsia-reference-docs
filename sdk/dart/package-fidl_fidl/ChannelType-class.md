@@ -109,6 +109,15 @@ _inherited_
 
 
 
+##### [decodeObject](../package-fidl_fidl/FidlType/decodeObject.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int inlineSize, int depth) [Channel](../zircon/Channel-class.md)
+
+
+
+   
+_inherited_
+
+
+
 ##### [encode](../package-fidl_fidl/ChannelType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [Channel](../zircon/Channel-class.md) value, int offset, int depth) void
 
 

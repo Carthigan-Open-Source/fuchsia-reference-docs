@@ -31,10 +31,10 @@ T? decode(Decoder decoder, int offset, int depth) {
   if (data == kAllocAbsent) {
     return null;
   }
-  T? decoded = element.decode(
-      decoder,
-      decoder.claimMemory(element.inlineSize(decoder.wireFormat), depth),
-      depth + 1);
+  final int boxInlineSize = element.inlineSize(decoder.wireFormat);
+  final int boxOffset = decoder.claimMemory(boxInlineSize, depth);
+  T? decoded = element.decodeObject(
+      decoder, boxOffset, boxInlineSize, depth + 1);
   return decoded;
 }
 ```

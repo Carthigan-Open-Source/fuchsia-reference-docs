@@ -75,6 +75,15 @@ _read / write_
 
 ## Methods
 
+##### [checkPadding](../package-fidl_fidl/Decoder/checkPadding.md)(int offset, int padding) void
+
+
+
+   
+
+
+
+
 ##### [claimHandle](../package-fidl_fidl/Decoder/claimHandle.md)() [HandleInfo](../zircon/HandleInfo-class.md)
 
 

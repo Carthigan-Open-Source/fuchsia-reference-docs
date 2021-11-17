@@ -111,6 +111,15 @@ _inherited_
 
 
 
+##### [decodeObject](../package-fidl_fidl/FidlType/decodeObject.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int inlineSize, int depth) [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)
+
+
+
+   
+_inherited_
+
+
+
 ##### [encode](../package-fidl_fidl/UnknownRawDataType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md) value, int offset, int depth) void
 
 

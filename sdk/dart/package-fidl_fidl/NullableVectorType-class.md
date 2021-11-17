@@ -109,6 +109,15 @@ _inherited_
 
 
 
+##### [decodeObject](../package-fidl_fidl/FidlType/decodeObject.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int inlineSize, int depth) I
+
+
+
+   
+_inherited_
+
+
+
 ##### [encode](../package-fidl_fidl/NullableVectorType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;T> value, int offset, int depth) void
 
 

@@ -526,6 +526,15 @@ payload bytes followed directly by handles.
 
 
 
+##### [kInlineEnvelopeContentSize](../package-fidl_fidl/kInlineEnvelopeContentSize-constant.md) const int
+
+
+
+   
+
+
+
+
 ##### [kMagicNumberInitial](../package-fidl_fidl/kMagicNumberInitial-constant.md) const int
 
 
@@ -610,6 +619,15 @@ payload bytes followed directly by handles.
 
 
 ## Functions
+
+##### [align](../package-fidl_fidl/align.md)(int size) int
+
+
+
+   
+
+
+
 
 ##### [decodeMessage](../package-fidl_fidl/decodeMessage.md)&lt;T>([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message, int inlineSize, [MemberType](../package-fidl_fidl/MemberType-class.md) typ) T
 

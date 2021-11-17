@@ -90,6 +90,15 @@ _override_
 
 
 
+##### [decodeObject](../package-fidl_fidl/FidlType/decodeObject.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int inlineSize, int depth) double
+
+
+
+   
+_inherited_
+
+
+
 ##### [encode](../package-fidl_fidl/Float32Type/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, double value, int offset, int depth) void
 
 

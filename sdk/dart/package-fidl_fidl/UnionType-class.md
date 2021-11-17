@@ -127,6 +127,15 @@ _inherited_
 
 
 
+##### [decodeObject](../package-fidl_fidl/FidlType/decodeObject.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int inlineSize, int depth) T
+
+
+
+   
+_inherited_
+
+
+
 ##### [encode](../package-fidl_fidl/UnionType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, T value, int offset, int depth) void
 
 

@@ -100,6 +100,15 @@ _inherited_
 
 
 
+##### [decodeObject](../package-fidl_fidl/FidlType/decodeObject.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int inlineSize, int depth) String
+
+
+
+   
+_inherited_
+
+
+
 ##### [encode](../package-fidl_fidl/NullableStringType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, String value, int offset, int depth) void
 
 

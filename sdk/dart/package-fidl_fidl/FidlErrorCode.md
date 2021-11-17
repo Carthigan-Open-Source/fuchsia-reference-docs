@@ -113,6 +113,15 @@
 
 
 
+##### fidlInvalidPaddingByte const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+
+
+
+   
+
+
+
+
 ##### fidlInvalidPresenceIndicator const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 

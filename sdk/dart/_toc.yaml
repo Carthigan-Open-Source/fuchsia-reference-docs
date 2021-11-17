@@ -279,6 +279,8 @@ toc:
     - title: Decoder.fromRawArgs
       path: /reference/dart/package-fidl_fidl/Decoder/Decoder.fromRawArgs.md
     - heading: Methods
+    - title: checkPadding
+      path: /reference/dart/package-fidl_fidl/Decoder/checkPadding.md
     - title: claimHandle
       path: /reference/dart/package-fidl_fidl/Decoder/claimHandle.md
     - title: claimMemory
@@ -533,6 +535,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/FidlType/decode.md
     - title: decodeArray
       path: /reference/dart/package-fidl_fidl/FidlType/decodeArray.md
+    - title: decodeObject
+      path: /reference/dart/package-fidl_fidl/FidlType/decodeObject.md
     - title: encode
       path: /reference/dart/package-fidl_fidl/FidlType/encode.md
     - title: encodeArray
@@ -1537,6 +1541,8 @@ toc:
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/WireFormat/runtimeType.md
   - heading: Functions
+  - title: align
+    path: /reference/dart/package-fidl_fidl/align.md
   - title: decodeMessage
     path: /reference/dart/package-fidl_fidl/decodeMessage.md
   - title: decodeMessageWithCallback
@@ -1570,6 +1576,8 @@ toc:
     path: /reference/dart/package-fidl_fidl/kHandleAbsent-constant.md
   - title: kHandlePresent
     path: /reference/dart/package-fidl_fidl/kHandlePresent-constant.md
+  - title: kInlineEnvelopeContentSize
+    path: /reference/dart/package-fidl_fidl/kInlineEnvelopeContentSize-constant.md
   - title: kMagicNumberInitial
     path: /reference/dart/package-fidl_fidl/kMagicNumberInitial-constant.md
   - title: kMaxCount

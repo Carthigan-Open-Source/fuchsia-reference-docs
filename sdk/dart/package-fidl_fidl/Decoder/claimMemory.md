@@ -29,7 +29,7 @@ int claimMemory(int size, int nextOutOfLineDepth) {
         FidlErrorCode.fidlExceededMaxOutOfLineDepth);
   }
   final int result = _nextOffset;
-  _nextOffset += _align(size);
+  _nextOffset += align(size);
   if (_nextOffset > data.lengthInBytes) {
     throw FidlError('Cannot access out of range memory');
   }
