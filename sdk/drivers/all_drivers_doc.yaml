@@ -27,180 +27,210 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: aml_mipicsi
   path: //src/camera/drivers/bus/aml_mipicsi
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: sherlock-camera-controller_driver_component
   path: //src/camera/drivers/controller/sherlock
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: gdc
   path: //src/camera/drivers/hw_accel/gdc
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ge2d
   path: //src/camera/drivers/hw_accel/ge2d
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: imx227
   path: //src/camera/drivers/sensors/imx227
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bt-host
   path: //src/connectivity/bluetooth/core/bt-host
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bt-hci-emulator
   path: //src/connectivity/bluetooth/hci/emulator
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bt-hci-passthrough
   path: //src/connectivity/bluetooth/hci/passthrough
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bt-transport-uart
   path: //src/connectivity/bluetooth/hci/transport/uart
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bt-transport-usb
   path: //src/connectivity/bluetooth/hci/transport/usb
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bt-hci-atheros
   path: //src/connectivity/bluetooth/hci/vendor/atheros
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bt-hci-broadcom
   path: //src/connectivity/bluetooth/hci/vendor/broadcom
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bt-hci-intel
   path: //src/connectivity/bluetooth/hci/vendor/intel
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bt-hci-mediatek
   path: //src/connectivity/bluetooth/hci/vendor/mediatek
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-ethernet-s912
   path: //src/connectivity/ethernet/drivers/aml-ethernet-s912
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: asix-88179
   path: //src/connectivity/ethernet/drivers/asix-88179
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: fake-asix-88179
   path: //src/connectivity/ethernet/drivers/asix-88179
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: asix-88772b
   path: //src/connectivity/ethernet/drivers/asix-88772b
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: dwmac
   path: //src/connectivity/ethernet/drivers/dwmac
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ethernet
   path: //src/connectivity/ethernet/drivers/ethernet
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: netdevice-migration
   path: //src/connectivity/ethernet/drivers/ethernet/netdevice-migration
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ethertap
   path: //src/connectivity/ethernet/drivers/ethertap
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: realtek-8211f
   path: //src/connectivity/ethernet/drivers/realtek-8211f
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: rndis-function
   path: //src/connectivity/ethernet/drivers/rndis-function
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: rndis-host
   path: //src/connectivity/ethernet/drivers/rndis-host
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-cdc-ecm
   path: //src/connectivity/ethernet/drivers/usb-cdc-ecm
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-cdc-function
   path: //src/connectivity/ethernet/drivers/usb-cdc-function
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: virtio_ethernet
   path: //src/connectivity/ethernet/drivers/virtio
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: realtek-8111
   path: //src/connectivity/ethernet/drivers/realtek-8111
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: network-device
   path: //src/connectivity/network/drivers/network-device
   short_description: ''
 - areas:
@@ -209,6 +239,7 @@ drivers_documentation:
   manufacturer: Nordic Semiconductor
   models:
   - nRF52840
+  name: ot-radio-luis
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Luis OpenThread radio driver
 - areas:
@@ -217,6 +248,7 @@ drivers_documentation:
   manufacturer: Nordic Semiconductor
   models:
   - nRF52840
+  name: ot-radio-luis-mfg
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Luis factory OpenThread radio driver
 - areas:
@@ -225,6 +257,7 @@ drivers_documentation:
   manufacturer: Nordic Semiconductor
   models:
   - nRF52840
+  name: ot-radio-sherlock
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Sherlock OpenThread radio driver
 - areas:
@@ -233,6 +266,7 @@ drivers_documentation:
   manufacturer: Nordic Semiconductor
   models:
   - nRF52840
+  name: ot-radio-sherlock-mfg
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Sherlock factory OpenThread radio driver
 - areas:
@@ -241,264 +275,308 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: fake-ot-radio
   path: //src/connectivity/openthread/tests/fake-drivers/fake-ot-radio
   short_description: Fake OpenThread radio
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: qmi-fake-transport
   path: //src/connectivity/telephony/drivers/qmi-fake-transport
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: qmi-transport
   path: //src/connectivity/telephony/drivers/qmi-usb-transport
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: at-fake-transport
   path: //src/connectivity/telephony/tests/fake-drivers/at-fake-transport
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: qmi-function
   path: //src/connectivity/telephony/tests/fake-drivers/usb-qmi-function
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: wlanphy-testdev
   path: //src/connectivity/wlan/drivers/testing
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ath10k
   path: //src/connectivity/wlan/drivers/third_party/atheros/ath10k
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: brcmfmac
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: iwlwifi
   path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: wlan
   path: //src/connectivity/wlan/drivers/wlan
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: wlanif
   path: //src/connectivity/wlan/drivers/wlanif
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: wlanphy
   path: //src/connectivity/wlan/drivers/wlanphy
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: wlantap
   path: //src/connectivity/wlan/testing/wlantap-driver
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: brcmfmac-test
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: acpi-battery
   path: //src/devices/acpi/drivers/acpi-battery
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: acpi-pwrsrc
   path: //src/devices/acpi/drivers/acpi-pwrsrc
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: intel-thermal
   path: //src/devices/acpi/drivers/intel-thermal
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-bind-component
   path: //src/devices/bin/driver-index
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-bind2-component
   path: //src/devices/bin/driver-index
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: driver-host-restart-driver
   path: //src/devices/bin/driver_host
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: driver-host-test-child-driver
   path: //src/devices/bin/driver_host
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: driver-host-test-driver
   path: //src/devices/bin/driver_host
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: unit-test-fail
   path: //src/devices/bin/driver_host
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: unit-test-pass
   path: //src/devices/bin/driver_host
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test_driver
   path: //src/devices/bin/driver_host2
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test_not_driver
   path: //src/devices/bin/driver_host2
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ahci
   path: //src/devices/block/drivers/ahci
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-sdmmc
   path: //src/devices/block/drivers/aml-sdmmc
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: block-verity
   path: //src/devices/block/drivers/block-verity
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bootpart
   path: //src/devices/block/drivers/bootpart
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: block.core
   path: //src/devices/block/drivers/core
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ftl
   path: //src/devices/block/drivers/ftl
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: gpt
   path: //src/devices/block/drivers/gpt
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: mbr
   path: //src/devices/block/drivers/mbr
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: nvme
   path: //src/devices/block/drivers/nvme
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: pci-sdhci
   path: //src/devices/block/drivers/pci-sdhci
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ramdisk
   path: //src/devices/block/drivers/ramdisk
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: sdhci
   path: //src/devices/block/drivers/sdhci
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: sdmmc
   path: //src/devices/block/drivers/sdmmc
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ums-function
   path: //src/devices/block/drivers/ums-function
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-mass-storage
   path: //src/devices/block/drivers/usb-mass-storage
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: virtio_block
   path: //src/devices/block/drivers/virtio
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: virtio_scsi
   path: //src/devices/block/drivers/virtio
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: zxcrypt
   path: //src/devices/block/drivers/zxcrypt
   short_description: ''
 - areas:
@@ -506,6 +584,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: astro
   path: //src/devices/board/drivers/astro
   short_description: Astro board driver
 - areas:
@@ -514,6 +593,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: integration-test
   path: //src/devices/board/drivers/integration-test
   short_description: Integration test board driver
 - areas:
@@ -521,6 +601,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: machina
   path: //src/devices/board/drivers/machina
   short_description: Machina virtualization board driver
 - areas:
@@ -528,6 +609,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: nelson-module
   path: //src/devices/board/drivers/nelson
   short_description: Nelson board driver
 - areas:
@@ -536,6 +618,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: qemu-arm64
   path: //src/devices/board/drivers/qemu-arm64
   short_description: QEMU ARM64 board driver
 - areas:
@@ -543,6 +626,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: luis
   path: //src/devices/board/drivers/sherlock
   short_description: Luis board driver
 - areas:
@@ -550,6 +634,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: luis-factory
   path: //src/devices/board/drivers/sherlock
   short_description: Luis factory board driver
 - areas:
@@ -557,6 +642,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: luis-factory-rndis
   path: //src/devices/board/drivers/sherlock
   short_description: Luis factory RNDIS board driver
 - areas:
@@ -564,6 +650,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: sherlock
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock board driver
 - areas:
@@ -571,6 +658,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: sherlock-factory
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock factory board driver
 - areas:
@@ -578,6 +666,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: sherlock-factory-rndis
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock factory RNDIS board driver
 - areas:
@@ -585,6 +674,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: vim3
   path: //src/devices/board/drivers/vim3
   short_description: VIM3 board driver
 - areas:
@@ -592,168 +682,196 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: platform-bus-x86
   path: //src/devices/board/drivers/x86
   short_description: x86-64 platform bus board driver
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bus-pci
   path: //src/devices/bus/drivers/pci
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: pci_fake
   path: //src/devices/bus/drivers/pci/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: pci_protocol_test_driver
   path: //src/devices/bus/drivers/pci/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: platform-bus
   path: //src/devices/bus/drivers/platform
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: platform-bus.proxy
   path: //src/devices/bus/drivers/platform
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-board
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-bti
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-bti-board
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-child-1
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-child-2
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-child-2.proxy
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-child-3
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-clock
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-composite
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-goldfish-address-space
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-goldfish-pipe
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-goldfish-sync
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-gpio
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-i2c
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-parent
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-pci
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-power
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-power-sensor
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-pwm
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-rpmb
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-spi
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-vreg
   path: //src/devices/bus/drivers/platform/test
   short_description: ''
 - areas:
@@ -766,6 +884,7 @@ drivers_documentation:
   - sm1
   manufacturer: AMLogic
   models: []
+  name: amlogic-clk
   path: //src/devices/clock/drivers/amlogic-clk
   short_description: AMLogic clock subsystem driver
 - areas:
@@ -775,876 +894,1022 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: clock
   path: //src/devices/clock/drivers/clock
   short_description: Core clock driver
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-cpu
   path: //src/devices/cpu/drivers/aml-cpu
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-cpu-legacy
   path: //src/devices/cpu/drivers/aml-cpu-legacy
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-axg-gpio
   path: //src/devices/gpio/drivers/aml-axg-gpio
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: gpio
   path: //src/devices/gpio/drivers/gpio
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: gpio-test
   path: //src/devices/gpio/drivers/gpio-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-i2c
   path: //src/devices/i2c/drivers/aml-i2c
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: dw-i2c
   path: //src/devices/i2c/drivers/dw-i2c
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: i2c
   path: //src/devices/i2c/drivers/i2c
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: intel-i2c
   path: //src/devices/i2c/drivers/intel-i2c
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: fragment
   path: //src/devices/internal/drivers/fragment
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: fragment.proxy
   path: //src/devices/internal/drivers/fragment
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ams-light
   path: //src/devices/light-sensor/drivers/ams-light
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: lite-on
   path: //src/devices/light-sensor/drivers/lite-on
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: vim3-mcu
   path: //src/devices/mcu/drivers/vim3-mcu
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: builtin
   path: //src/devices/misc/drivers/builtin
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: chromeos-acpi
   path: //src/devices/misc/drivers/chromeos-acpi
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: compat_v1_create_test
   path: //src/devices/misc/drivers/compat
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: compat_v1_missing_test
   path: //src/devices/misc/drivers/compat
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: compat_v1_test
   path: //src/devices/misc/drivers/compat
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: cpu-trace
   path: //src/devices/misc/drivers/cpu-trace
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: packaged_driver
   path: //src/devices/misc/drivers/packaged
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test
   path: //src/devices/misc/drivers/test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-parent-sys
   path: //src/devices/misc/drivers/test-parent
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: virtio_rng
   path: //src/devices/misc/drivers/virtio-rng
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: virtio_socket
   path: //src/devices/misc/drivers/virtio-socket
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-nna
   path: //src/devices/ml/drivers/aml-nna
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-harriet
   path: //src/devices/ml/drivers/usb-harriet
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-rawnand
   path: //src/devices/nand/drivers/aml-rawnand
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: nand-broker
   path: //src/devices/nand/drivers/broker
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: intel-spi-flash
   path: //src/devices/nand/drivers/intel-spi-flash
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: nand
   path: //src/devices/nand/drivers/nand
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: nandpart
   path: //src/devices/nand/drivers/nandpart
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ram-nand
   path: //src/devices/nand/drivers/ram-nand
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: skip-block
   path: //src/devices/nand/drivers/skip-block
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-meson-power
   path: //src/devices/power/drivers/aml-meson-power
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-pwm-regulator
   path: //src/devices/power/drivers/aml-pwm-regulator
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: fusb302
   path: //src/devices/power/drivers/fusb302
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: nelson-brownout-protection
   path: //src/devices/power/drivers/nelson-brownout-protection
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: power
   path: //src/devices/power/drivers/power
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: sy-buck
   path: //src/devices/power/drivers/silergy
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ti-ina231
   path: //src/devices/power/drivers/ti-ina231
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-pwm
   path: //src/devices/pwm/drivers/aml-pwm
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-pwm-init
   path: //src/devices/pwm/drivers/aml-pwm-init
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: pwm
   path: //src/devices/pwm/drivers/pwm
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-ram
   path: //src/devices/ram/drivers/aml-ram
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: registers
   path: //src/devices/registers/drivers/registers
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: fallback
   path: //src/devices/rtc/drivers/fallback
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: nxp
   path: //src/devices/rtc/drivers/nxp
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: pl031-rtc
   path: //src/devices/rtc/drivers/pl031-rtc
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: intel-rtc
   path: //src/devices/rtc/drivers/intel-rtc
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-securemem
   path: //src/devices/securemem/drivers/aml-securemem
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-uart
   path: //src/devices/serial/drivers/aml-uart
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ftdi
   path: //src/devices/serial/drivers/ftdi
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ftdi-fake-usb
   path: //src/devices/serial/drivers/ftdi
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: serial
   path: //src/devices/serial/drivers/serial
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: serial-async
   path: //src/devices/serial/drivers/serial-async
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: uart16550
   path: //src/devices/serial/drivers/uart16550
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: fake-usb-cdc-acm
   path: //src/devices/serial/drivers/usb-cdc-acm
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-cdc-acm
   path: //src/devices/serial/drivers/usb-cdc-acm
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: virtio_console
   path: //src/devices/serial/drivers/virtio-console
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-spi
   path: //src/devices/spi/drivers/aml-spi
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: intel-gspi
   path: //src/devices/spi/drivers/intel-gspi
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: spi
   path: //src/devices/spi/drivers/spi
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: sysmem
   path: //src/devices/sysmem/drivers/sysmem
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: optee
   path: //src/devices/tee/drivers/optee
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: shtv3
   path: //src/devices/temperature/drivers/shtv3
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: tmp112
   path: //src/devices/temperature/drivers/tmp112
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-autobind
   path: //src/devices/tests/autobind
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bind-fail-test-driver
   path: //src/devices/tests/bind-fail-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: bind-test-v2-driver
   path: //src/devices/tests/bind-test-v2
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: composite-driver-v1
   path: //src/devices/tests/composite-driver-v1
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-root
   path: //src/devices/tests/composite-driver-v1/test-root
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-environment-test
   path: //src/devices/tests/ddk-environment-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-fallback-test
   path: //src/devices/tests/ddk-fallback-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-not-fallback-test
   path: //src/devices/tests/ddk-fallback-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-fallback-test-driver
   path: //src/devices/tests/ddk-fallback-test-v2
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: fidl-async-llcpp-driver
   path: //src/devices/tests/ddk-fidl-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: fidl-llcpp-driver
   path: //src/devices/tests/ddk-fidl-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-firmware-test-driver
   path: //src/devices/tests/ddk-firmware-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-instance-lifecycle-test-driver
   path: //src/devices/tests/ddk-instance-lifecycle-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-lifecycle-test
   path: //src/devices/tests/ddk-lifecycle
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-metadata-test-driver
   path: //src/devices/tests/ddk-metadata-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-power-test
   path: //src/devices/tests/ddk-power
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-power-test-child
   path: //src/devices/tests/ddk-power
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-runcompatibilityhook-test
   path: //src/devices/tests/ddk-runcompatibilityhook
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ddk-runcompatibilityhook-test-child
   path: //src/devices/tests/ddk-runcompatibilityhook
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: test-driver
   path: //src/devices/tests/device-watcher
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: inspect-test
   path: //src/devices/tests/driver-inspect-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: child
   path: //src/devices/tests/driver-runtime
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: parent
   path: //src/devices/tests/driver-runtime
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: child
   path: //src/devices/tests/fidl-protocol
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: parent
   path: //src/devices/tests/fidl-protocol
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: isolateddevmgr-test-driver
   path: //src/devices/tests/isolateddevmgr
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: mock-device
   path: //src/devices/tests/mock-device
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: string-bind-child
   path: //src/devices/tests/string-bind-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: string-bind-parent
   path: //src/devices/tests/string-bind-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: sysdev
   path: //src/devices/tests/sysdev
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-thermal-s905d2g
   path: //src/devices/thermal/drivers/aml-thermal-s905d2g
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-thermal-s905d2g-legacy
   path: //src/devices/thermal/drivers/aml-thermal-s905d2g-legacy
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: astro-thermistor
   path: //src/devices/thermal/drivers/aml-thermistor
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: cr50-spi-driver
   path: //src/devices/tpm/drivers/cr50-spi
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: tpm-driver
   path: //src/devices/tpm/drivers/tpm
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-usb-phy-v2
   path: //src/devices/usb/drivers/aml-usb-phy-v2
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: dwc2
   path: //src/devices/usb/drivers/dwc2
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: nelson-usb-phy
   path: //src/devices/usb/drivers/nelson-usb-phy
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-bus
   path: //src/devices/usb/drivers/usb-bus
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-composite
   path: //src/devices/usb/drivers/usb-composite
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-dfu
   path: //src/devices/usb/drivers/usb-dfu
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-hub
   path: //src/devices/usb/drivers/usb-hub
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-peripheral
   path: //src/devices/usb/drivers/usb-peripheral
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-peripheral-test
   path: //src/devices/usb/drivers/usb-peripheral-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-virtual-bus
   path: //src/devices/usb/drivers/usb-virtual-bus
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: virtual-bus-tester
   path: //src/devices/usb/drivers/usb-virtual-bus
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: virtual-bus-tester-function
   path: //src/devices/usb/drivers/usb-virtual-bus
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: xhci
   path: //src/devices/usb/drivers/xhci
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: usb-hci-test-driver
   path: //src/devices/usb/tests/usb-hci-test
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: log-test-driver
   path: //src/diagnostics/validator/logs/ddk/log-test-driver
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-canvas
   path: //src/graphics/display/drivers/aml-canvas
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-hdmi
   path: //src/graphics/display/drivers/aml-hdmi
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: amlogic-display
   path: //src/graphics/display/drivers/amlogic-display
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: display
   path: //src/graphics/display/drivers/display
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: dsi-dw
   path: //src/graphics/display/drivers/dsi-dw
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: fake-display
   path: //src/graphics/display/drivers/fake
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: goldfish-display
   path: //src/graphics/display/drivers/goldfish-display
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: intel-i915
   path: //src/graphics/display/drivers/intel-i915
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: simple.amd-kaveri
   path: //src/graphics/display/drivers/simple
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: simple.bochs
   path: //src/graphics/display/drivers/simple
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: simple.gga
   path: //src/graphics/display/drivers/simple
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: simple.intel
   path: //src/graphics/display/drivers/simple
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: simple.nv
   path: //src/graphics/display/drivers/simple
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: simple.vmware
   path: //src/graphics/display/drivers/simple
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: ssd1306_driver
   path: //src/graphics/display/drivers/ssd1306
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: aml-gpu
   path: //src/graphics/drivers/aml-gpu
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: goldfish
   path: //src/graphics/drivers/misc/goldfish
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: goldfish_address_space
   path: //src/graphics/drivers/misc/goldfish_address_space
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: goldfish_control
   path: //src/graphics/drivers/misc/goldfish_control
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: goldfish_sync
   path: //src/graphics/drivers/misc/goldfish_sync
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: libmsd_arm
   path: //src/graphics/drivers/msd-arm-mali
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: libmsd_arm_test
   path: //src/graphics/drivers/msd-arm-mali
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: libmsd_intel
   path: //src/graphics/drivers/msd-intel-gen
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: libmsd_intel_test
   path: //src/graphics/drivers/msd-intel-gen
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: libmsd_vsi
   path: //src/graphics/drivers/msd-vsi-vip
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: libmsd_vsi_test
   path: //src/graphics/drivers/msd-vsi-vip
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: virtio_gpu
   path: //src/graphics/drivers/virtio
   short_description: ''
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: crash-device
   path: //src/lib/isolated_devmgr
   short_description: ''
 - areas:
@@ -1657,6 +1922,7 @@ drivers_documentation:
   - S905D2
   - T931
   - S905D3
+  name: aml-g12-pdm
   path: //src/media/audio/drivers/aml-g12-pdm
   short_description: AMLogic g12 audio subsystem PDM driver
 - areas:
@@ -1669,6 +1935,7 @@ drivers_documentation:
   - S905D2
   - T931
   - S905D3
+  name: aml-g12-tdm
   path: //src/media/audio/drivers/aml-g12-tdm
   short_description: AMLogic g12 audio subsystem TDM driver
 - areas:
@@ -1681,6 +1948,7 @@ drivers_documentation:
   - S905D2
   - T931
   - S905D3
+  name: aml-g12-tdm-dai
   path: //src/media/audio/drivers/aml-g12-tdm
   short_description: AMLogic g12 audio subsystem DAI TDM driver
 - areas:
@@ -1690,6 +1958,7 @@ drivers_documentation:
   manufacturer: Realtek
   models:
   - Alc5514
+  name: alc5514
   path: //src/media/audio/drivers/codecs/alc5514
   short_description: Realtek Alc5514 audio hardware codec driver
 - areas:
@@ -1699,6 +1968,7 @@ drivers_documentation:
   manufacturer: Realtek
   models:
   - Alc5663
+  name: alc5663
   path: //src/media/audio/drivers/codecs/alc5663
   short_description: Realtek Alc5663 audio hardware codec driver
 - areas:
@@ -1708,6 +1978,7 @@ drivers_documentation:
   manufacturer: Maxim
   models:
   - Max98373
+  name: max98373
   path: //src/media/audio/drivers/codecs/max98373
   short_description: Maxim 98373 audio hardware codec driver
 - areas:
@@ -1717,6 +1988,7 @@ drivers_documentation:
   manufacturer: Maxim
   models:
   - Max98927
+  name: max98927
   path: //src/media/audio/drivers/codecs/max98927
   short_description: Maxim 98927 audio hardware codec driver
 - areas:
@@ -1727,6 +1999,7 @@ drivers_documentation:
   manufacturer: Texas Instruments
   models:
   - Tas2770
+  name: tas27xx
   path: //src/media/audio/drivers/codecs/tas27xx
   short_description: Texas Instruments 27xx audio hardware codec driver
 - areas:
@@ -1736,6 +2009,7 @@ drivers_documentation:
   manufacturer: Texas Instruments
   models:
   - Tas5720
+  name: tas5720
   path: //src/media/audio/drivers/codecs/tas5720
   short_description: Texas Instruments 5720 audio hardware codec driver
 - areas:
@@ -1745,6 +2019,7 @@ drivers_documentation:
   manufacturer: Texas Instruments
   models:
   - Tas5782
+  name: tas5782
   path: //src/media/audio/drivers/codecs/tas5782
   short_description: Texas Instruments 5782 audio hardware codec driver
 - areas:
@@ -1756,6 +2031,7 @@ drivers_documentation:
   models:
   - tas5805m
   - tas5825m
+  name: tas58xx
   path: //src/media/audio/drivers/codecs/tas58xx
   short_description: Texas Instruments 5720 audio hardware codec driver
 - areas:
@@ -1765,6 +2041,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: test-codec
   path: //src/media/audio/drivers/codecs/test
   short_description: Test driver is used for DriverTestRealm integration tests
 - areas:
@@ -1774,6 +2051,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: dai-test
   path: //src/media/audio/drivers/dai-test
   short_description: Example driver connects to a DAI driver and provides StreamConfig
 - areas:
@@ -1784,6 +2062,7 @@ drivers_documentation:
   manufacturer: Intel
   models:
   - generic
+  name: hdmi-audio-codec
   path: //src/media/audio/drivers/intel-hda/codecs/hdmi
   short_description: Intel HDMI HDA codec driver
 - areas:
@@ -1793,6 +2072,7 @@ drivers_documentation:
   - HDA
   manufacturer: ''
   models: []
+  name: qemu-audio-codec
   path: //src/media/audio/drivers/intel-hda/codecs/qemu
   short_description: QEMU HDA codec driver
 - areas:
@@ -1802,6 +2082,7 @@ drivers_documentation:
   - HDA
   manufacturer: Realtek
   models: []
+  name: realtek-audio-codec
   path: //src/media/audio/drivers/intel-hda/codecs/realtek
   short_description: Realtek HDA codec driver
 - areas:
@@ -1812,6 +2093,7 @@ drivers_documentation:
   manufacturer: Intel
   models:
   - generic
+  name: intel-hda
   path: //src/media/audio/drivers/intel-hda/controller
   short_description: Intel HDA controller driver
 - areas:
@@ -1823,6 +2105,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: usb-audio
   path: //src/media/audio/drivers/usb-audio
   short_description: USB audio driver
 - areas:
@@ -1832,12 +2115,14 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: virtual_audio_driver
   path: //src/media/audio/drivers/virtual_audio
   short_description: Virtual audio driver used for integration testing
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: fvm
   path: //src/storage/fvm/driver
   short_description: ''
 - areas:
@@ -1846,6 +2131,7 @@ drivers_documentation:
   manufacturer: SG Micro
   models:
   - Sgm37603a
+  name: sg-micro
   path: //src/ui/backlight/drivers/sg-micro
   short_description: SG Micro backlight driver
 - areas:
@@ -1854,6 +2140,7 @@ drivers_documentation:
   manufacturer: Texas Instruments
   models:
   - Lp8556
+  name: ti-lp8556
   path: //src/ui/backlight/drivers/ti-lp8556
   short_description: Texas Instruments Lp8556 backlight driver
 - areas:
@@ -1862,6 +2149,7 @@ drivers_documentation:
   manufacturer: Bosch
   models:
   - Bma253
+  name: bma253
   path: //src/ui/input/drivers/bma253
   short_description: Bosch Bma253 accelerometer driver
 - areas:
@@ -1870,6 +2158,7 @@ drivers_documentation:
   manufacturer: Cypress Semiconductor
   models:
   - Cy8cmbr3108
+  name: cypress
   path: //src/ui/input/drivers/cypress
   short_description: Cypress Semiconductor Cy8cmbr3108 touch controller driver
 - areas:
@@ -1880,6 +2169,7 @@ drivers_documentation:
   models:
   - Ft3x27
   - Ft6336
+  name: focaltech
   path: //src/ui/input/drivers/focaltech
   short_description: Focaltech Ft touch controller driver
 - areas:
@@ -1889,6 +2179,7 @@ drivers_documentation:
   manufacturer: Focaltech
   models:
   - Ft5726
+  name: focaltech-sherlock
   path: //src/ui/input/drivers/focaltech
   short_description: Focaltech Ft touch controller driver for Sherlock
 - areas:
@@ -1896,6 +2187,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: goldfish_sensor
   path: //src/ui/input/drivers/goldfish_sensor
   short_description: Goldfish emulator pipe sensor driver
 - areas:
@@ -1904,6 +2196,7 @@ drivers_documentation:
   - Gt92xx
   manufacturer: Goodix
   models: []
+  name: goodix
   path: //src/ui/input/drivers/goodix
   short_description: Goodix Gt92xx touch controller driver
 - areas:
@@ -1912,6 +2205,7 @@ drivers_documentation:
   manufacturer: Goodix
   models:
   - Gt6853
+  name: gt6853
   path: //src/ui/input/drivers/gt6853
   short_description: Goodix Gt6853 touch controller driver
 - areas:
@@ -1921,6 +2215,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: hid
   path: //src/ui/input/drivers/hid
   short_description: HID core driver
 - areas:
@@ -1930,6 +2225,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: hid-buttons
   path: //src/ui/input/drivers/hid-buttons
   short_description: Generic HID buttons driver
 - areas:
@@ -1939,6 +2235,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: hid-input-report
   path: //src/ui/input/drivers/hid-input-report
   short_description: HID input report driver
 - areas:
@@ -1948,6 +2245,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: hidctl
   path: //src/ui/input/drivers/hidctl
   short_description: HID Control test driver
 - areas:
@@ -1958,6 +2256,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: i2c-hid
   path: //src/ui/input/drivers/i2c-hid
   short_description: ACPI I2C HID driver
 - areas:
@@ -1968,6 +2267,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: usb-hid
   path: //src/ui/input/drivers/usb-hid
   short_description: USB HID driver
 - areas:
@@ -1979,6 +2279,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: usb-one-endpoint-hid-fake-usb
   path: //src/ui/input/drivers/usb-hid
   short_description: USB HID fake driver
 - areas:
@@ -1988,6 +2289,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: usb-two-endpoint-hid-fake-usb
   path: //src/ui/input/drivers/usb-hid
   short_description: USB HID fake driver
 - areas:
@@ -1996,6 +2298,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: virtio_input
   path: //src/ui/input/drivers/virtio
   short_description: Virtio input driver
 - areas:
@@ -2004,6 +2307,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - i8042
+  name: pc-ps2
   path: //src/ui/input/drivers/pc-ps2
   short_description: ACPI i8042 keyboard controller
 - areas:
@@ -2011,6 +2315,7 @@ drivers_documentation:
   families: []
   manufacturer: AMLogic
   models: []
+  name: aml-light
   path: //src/ui/light/drivers/aml-light
   short_description: AMLogic GPIO light driver
 - areas:
@@ -2021,6 +2326,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: gpio-light
   path: //src/ui/light/drivers/gpio-light
   short_description: GPIO lights core driver
 - areas:
@@ -2033,6 +2339,7 @@ drivers_documentation:
   - Lp5024
   - Lp5030
   - Lp5036
+  name: lp50xx-light
   path: //src/ui/light/drivers/lp50xx-light
   short_description: Texas Instruments Lp LED driver
 - areas:
@@ -2040,11 +2347,13 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: my-driver-cpp
   path: //tools/create/goldens/my-driver-cpp
   short_description: <Please add a description of this driver here>
 - areas: []
   families: []
   manufacturer: ''
   models: []
+  name: e1000
   path: //zircon/third_party/dev/ethernet/e1000
   short_description: ''
