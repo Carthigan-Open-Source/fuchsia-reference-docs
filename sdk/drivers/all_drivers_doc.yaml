@@ -1856,108 +1856,156 @@ drivers_documentation:
   - Lp8556
   path: //src/ui/backlight/drivers/ti-lp8556
   short_description: Texas Instruments Lp8556 backlight driver
-- areas: []
+- areas:
+  - Input
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Bosch
+  models:
+  - Bma253
   path: //src/ui/input/drivers/bma253
-  short_description: ''
-- areas: []
+  short_description: Bosch Bma253 accelerometer driver
+- areas:
+  - Input
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Cypress Semiconductor
+  models:
+  - Cy8cmbr3108
   path: //src/ui/input/drivers/cypress
-  short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
-  models: []
+  short_description: Cypress Semiconductor Cy8cmbr3108 touch controller driver
+- areas:
+  - Input
+  families:
+  - Ft
+  manufacturer: Focaltech
+  models:
+  - Ft3x27
+  - Ft6336
   path: //src/ui/input/drivers/focaltech
-  short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
-  models: []
+  short_description: Focaltech Ft touch controller driver
+- areas:
+  - Input
+  families:
+  - Ft
+  manufacturer: Focaltech
+  models:
+  - Ft5726
   path: //src/ui/input/drivers/focaltech
-  short_description: ''
-- areas: []
+  short_description: Focaltech Ft touch controller driver for Sherlock
+- areas:
+  - Input
   families: []
   manufacturer: ''
   models: []
   path: //src/ui/input/drivers/goldfish_sensor
-  short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
+  short_description: Goldfish emulator pipe sensor driver
+- areas:
+  - Input
+  families:
+  - Gt92xx
+  manufacturer: Goodix
   models: []
   path: //src/ui/input/drivers/goodix
-  short_description: ''
-- areas: []
+  short_description: Goodix Gt92xx touch controller driver
+- areas:
+  - Input
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Goodix
+  models:
+  - Gt6853
   path: //src/ui/input/drivers/gt6853
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Goodix Gt6853 touch controller driver
+- areas:
+  - Input
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   path: //src/ui/input/drivers/hid
-  short_description: ''
-- areas: []
-  families: []
+  short_description: HID core driver
+- areas:
+  - Input
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   path: //src/ui/input/drivers/hid-buttons
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Generic HID buttons driver
+- areas:
+  - Input
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   path: //src/ui/input/drivers/hid-input-report
-  short_description: ''
-- areas: []
-  families: []
+  short_description: HID input report driver
+- areas:
+  - Test
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   path: //src/ui/input/drivers/hidctl
-  short_description: ''
-- areas: []
-  families: []
+  short_description: HID Control test driver
+- areas:
+  - Input
+  - I2c
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   path: //src/ui/input/drivers/i2c-hid
-  short_description: ''
-- areas: []
+  short_description: ACPI I2C HID driver
+- areas:
+  - Input
+  - Usb
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  path: //src/ui/input/drivers/usb-hid
+  short_description: USB HID driver
+- areas:
+  - Input
+  - Test
+  - Usb
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  path: //src/ui/input/drivers/usb-hid
+  short_description: USB HID fake driver
+- areas:
+  - Input
+  - Test
+  - Usb
   families: []
   manufacturer: ''
   models: []
   path: //src/ui/input/drivers/usb-hid
-  short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
-  models: []
-  path: //src/ui/input/drivers/usb-hid
-  short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
-  models: []
-  path: //src/ui/input/drivers/usb-hid
-  short_description: ''
-- areas: []
+  short_description: USB HID fake driver
+- areas:
+  - Input
+  - Test
   families: []
   manufacturer: ''
   models: []
   path: //src/ui/input/drivers/virtio
-  short_description: ''
-- areas: []
+  short_description: Virtio input driver
+- areas:
+  - Input
   families: []
   manufacturer: ''
-  models: []
+  models:
+  - i8042
   path: //src/ui/input/drivers/pc-ps2
-  short_description: ''
+  short_description: ACPI i8042 keyboard controller
 - areas:
   - Light
   families: []
