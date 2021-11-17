@@ -1821,90 +1821,118 @@ drivers_documentation:
   name: ssd1306_driver
   path: //src/graphics/display/drivers/ssd1306
   short_description: ''
-- areas: []
+- areas:
+  - Graphics
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - S912
+  - S905d2
+  - S905d3
+  - T931
+  - A311d
   name: aml-gpu
   path: //src/graphics/drivers/aml-gpu
-  short_description: ''
-- areas: []
+  short_description: AMLogic Mali driver
+- areas:
+  - Graphics
   families: []
   manufacturer: ''
   models: []
   name: goldfish
   path: //src/graphics/drivers/misc/goldfish
-  short_description: ''
-- areas: []
+  short_description: ACPI Goldfish emulator pipe driver
+- areas:
+  - Graphics
   families: []
   manufacturer: ''
   models: []
   name: goldfish_address_space
   path: //src/graphics/drivers/misc/goldfish_address_space
-  short_description: ''
-- areas: []
+  short_description: PCI Goldfish emulator address space driver
+- areas:
+  - Graphics
   families: []
   manufacturer: ''
   models: []
   name: goldfish_control
   path: //src/graphics/drivers/misc/goldfish_control
-  short_description: ''
-- areas: []
+  short_description: Goldfish emulator control driver
+- areas:
+  - Graphics
   families: []
   manufacturer: ''
   models: []
   name: goldfish_sync
   path: //src/graphics/drivers/misc/goldfish_sync
-  short_description: ''
-- areas: []
+  short_description: ACPI Goldfish emulator control driver
+- areas:
+  - Graphics
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: ARM
+  models:
+  - generic
   name: libmsd_arm
   path: //src/graphics/drivers/msd-arm-mali
-  short_description: ''
-- areas: []
+  short_description: Magma Service Driver for ARM Mali
+- areas:
+  - Graphics
+  - Test
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: ARM
+  models:
+  - generic
   name: libmsd_arm_test
   path: //src/graphics/drivers/msd-arm-mali
-  short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
-  models: []
+  short_description: Test Magma Service Driver for ARM Mali
+- areas:
+  - Graphics
+  families:
+  - HD/Iris Graphics 5xx
+  - HD/Iris Graphics 6xx
+  manufacturer: Intel
+  models:
+  - generic
   name: libmsd_intel
   path: //src/graphics/drivers/msd-intel-gen
-  short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
-  models: []
+  short_description: Magma Service Driver for the Intel Gen series GPUs
+- areas:
+  - Graphics
+  - Test
+  families:
+  - HD/Iris Graphics 5xx
+  - HD/Iris Graphics 6xx
+  manufacturer: Intel
+  models:
+  - generic
   name: libmsd_intel_test
   path: //src/graphics/drivers/msd-intel-gen
-  short_description: ''
-- areas: []
+  short_description: Test Magma Service Driver for the Intel Gen series GPUs
+- areas:
+  - Graphics
   families: []
-  manufacturer: ''
+  manufacturer: Verisilicon
   models: []
   name: libmsd_vsi
   path: //src/graphics/drivers/msd-vsi-vip
-  short_description: ''
-- areas: []
+  short_description: Magma Service Driver for Verisilicon
+- areas:
+  - Graphics
+  - Test
   families: []
-  manufacturer: ''
+  manufacturer: Verisilicon
   models: []
   name: libmsd_vsi_test
   path: //src/graphics/drivers/msd-vsi-vip
-  short_description: ''
-- areas: []
+  short_description: Test Magma Service Driver for Verisilicon
+- areas:
+  - Graphics
   families: []
   manufacturer: ''
   models: []
   name: virtio_gpu
   path: //src/graphics/drivers/virtio
-  short_description: ''
+  short_description: Virtio emulation GPU driver
 - areas: []
   families: []
   manufacturer: ''
