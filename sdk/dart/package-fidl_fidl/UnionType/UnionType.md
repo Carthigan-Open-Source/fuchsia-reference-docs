@@ -1,7 +1,7 @@
 
 
 
-# UnionType&lt;T extends XUnion> constructor
+# UnionType&lt;T extends Union> constructor
 
 
 
@@ -9,7 +9,7 @@
 
 
 const
-UnionType&lt;T extends XUnion>({dynamic members, dynamic ctor, dynamic flexible, dynamic resource})
+UnionType&lt;T extends Union>({dynamic members, dynamic ctor, dynamic flexible, dynamic resource})
 
 
 

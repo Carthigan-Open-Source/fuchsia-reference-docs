@@ -44,7 +44,7 @@ either both be true, or both be false.</p>
 so whether two objects are equal should only change
 if at least one of the objects was modified.</p>
 <p>If a subclass overrides the equality operator, it should override
-the <a href="../../package-fidl_fidl/XUnion/hashCode.md">hashCode</a> method as well to maintain consistency.</p>
+the <a href="../../package-fidl_fidl/Union/hashCode.md">hashCode</a> method as well to maintain consistency.</p>
 
 
 
@@ -59,7 +59,7 @@ bool operator ==(dynamic other) {
   if (runtimeType != other.runtimeType) {
     return false;
   }
-  final XUnion otherUnion = other;
+  final Union otherUnion = other;
   if ($ordinal != otherUnion.$ordinal) {
     return false;
   }

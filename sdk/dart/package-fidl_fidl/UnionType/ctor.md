@@ -8,7 +8,7 @@
 
 
 
-[XUnionFactory](../../package-fidl_fidl/XUnionFactory.md)&lt;T> ctor
+[UnionFactory](../../package-fidl_fidl/UnionFactory.md)&lt;T> ctor
   
 _final_
 
@@ -20,7 +20,7 @@ _final_
 ## Implementation
 
 ```dart
-final XUnionFactory<T> ctor;
+final UnionFactory<T> ctor;
 
 
 ```

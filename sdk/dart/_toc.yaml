@@ -1342,6 +1342,28 @@ toc:
       path: /reference/dart/package-fidl_fidl/Uint8Type/encode.md
     - title: encodeArray
       path: /reference/dart/package-fidl_fidl/Uint8Type/encodeArray.md
+  - title: Union
+    path: /reference/dart/package-fidl_fidl/Union-class.md
+    section:
+    - heading: Constructors
+    - title: Union
+      path: /reference/dart/package-fidl_fidl/Union/Union.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/Union/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/Union/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/Union/toString.md
+    - heading: Properties
+    - title: $data
+      path: /reference/dart/package-fidl_fidl/Union/$data.md
+    - title: $ordinal
+      path: /reference/dart/package-fidl_fidl/Union/$ordinal.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/Union/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/Union/runtimeType.md
   - title: UnionType
     path: /reference/dart/package-fidl_fidl/UnionType-class.md
     section:
@@ -1438,28 +1460,6 @@ toc:
       path: /reference/dart/package-fidl_fidl/VmoType/objectType.md
     - title: rights
       path: /reference/dart/package-fidl_fidl/VmoType/rights.md
-  - title: XUnion
-    path: /reference/dart/package-fidl_fidl/XUnion-class.md
-    section:
-    - heading: Constructors
-    - title: XUnion
-      path: /reference/dart/package-fidl_fidl/XUnion/XUnion.md
-    - heading: Methods
-    - title: noSuchMethod
-      path: /reference/dart/package-fidl_fidl/XUnion/noSuchMethod.md
-    - title: operator ==
-      path: /reference/dart/package-fidl_fidl/XUnion/operator_equals.md
-    - title: toString
-      path: /reference/dart/package-fidl_fidl/XUnion/toString.md
-    - heading: Properties
-    - title: $data
-      path: /reference/dart/package-fidl_fidl/XUnion/$data.md
-    - title: $ordinal
-      path: /reference/dart/package-fidl_fidl/XUnion/$ordinal.md
-    - title: hashCode
-      path: /reference/dart/package-fidl_fidl/XUnion/hashCode.md
-    - title: runtimeType
-      path: /reference/dart/package-fidl_fidl/XUnion/runtimeType.md
   - heading: Enums
   - title: EnvelopeContentLocation
     path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation.md
@@ -1603,8 +1603,8 @@ toc:
     path: /reference/dart/package-fidl_fidl/StructDecode.md
   - title: TableFactory
     path: /reference/dart/package-fidl_fidl/TableFactory.md
-  - title: XUnionFactory
-    path: /reference/dart/package-fidl_fidl/XUnionFactory.md
+  - title: UnionFactory
+    path: /reference/dart/package-fidl_fidl/UnionFactory.md
 - heading: fuchsia
 - title: fuchsia
   path: /reference/dart/package-fuchsia_fuchsia/package-fuchsia_fuchsia-library.md

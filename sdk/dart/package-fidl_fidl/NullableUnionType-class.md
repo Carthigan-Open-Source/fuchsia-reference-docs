@@ -1,7 +1,7 @@
 
 
 
-# NullableUnionType&lt;T extends XUnion> class
+# NullableUnionType&lt;T extends Union> class
 
 
 
@@ -34,7 +34,7 @@
 
 ## Properties
 
-##### [ctor](../package-fidl_fidl/NullableUnionType/ctor.md) &#8594; [XUnionFactory](../package-fidl_fidl/XUnionFactory.md)&lt;T>
+##### [ctor](../package-fidl_fidl/NullableUnionType/ctor.md) &#8594; [UnionFactory](../package-fidl_fidl/UnionFactory.md)&lt;T>
 
 
 

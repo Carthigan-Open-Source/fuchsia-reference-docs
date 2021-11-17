@@ -1,7 +1,7 @@
 
 
 
-# XUnion constructor
+# Union constructor
 
 
 
@@ -9,7 +9,7 @@
 
 
 const
-XUnion()
+Union()
 
 
 
@@ -18,7 +18,7 @@ XUnion()
 ## Implementation
 
 ```dart
-const XUnion();
+const Union();
 ```
 
 

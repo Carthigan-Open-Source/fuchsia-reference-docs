@@ -149,7 +149,7 @@
 
 
 
-##### fidlStrictXUnionUnknownField const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+##### fidlStrictUnionUnknownField const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
 

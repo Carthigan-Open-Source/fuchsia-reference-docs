@@ -265,7 +265,7 @@ A channel over which messages from interface T can be received. [...](../package
  
 
 
-##### [NullableUnionType](../package-fidl_fidl/NullableUnionType-class.md)&lt;T extends [XUnion](../package-fidl_fidl/XUnion-class.md)>
+##### [NullableUnionType](../package-fidl_fidl/NullableUnionType-class.md)&lt;T extends [Union](../package-fidl_fidl/Union-class.md)>
 
 
 
@@ -413,7 +413,14 @@ Exposes the ability to get a hold of the service runtime name and bindings.
  
 
 
-##### [UnionType](../package-fidl_fidl/UnionType-class.md)&lt;T extends [XUnion](../package-fidl_fidl/XUnion-class.md)>
+##### [Union](../package-fidl_fidl/Union-class.md)
+
+
+
+ 
+
+
+##### [UnionType](../package-fidl_fidl/UnionType-class.md)&lt;T extends [Union](../package-fidl_fidl/Union-class.md)>
 
 
 
@@ -445,13 +452,6 @@ payload bytes followed directly by handles.
 
 
 ##### [VmoType](../package-fidl_fidl/VmoType-class.md)
-
-
-
- 
-
-
-##### [XUnion](../package-fidl_fidl/XUnion-class.md)
 
 
 
@@ -818,7 +818,7 @@ The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md
 
 
 
-    ##### [XUnionFactory](../package-fidl_fidl/XUnionFactory.md)&lt;{T}> = T Function(int index, Object data)
+    ##### [UnionFactory](../package-fidl_fidl/UnionFactory.md)&lt;{T}> = T Function(int index, Object data)
     
 
 
