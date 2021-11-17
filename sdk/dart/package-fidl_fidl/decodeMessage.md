@@ -25,11 +25,9 @@ T decodeMessage
 
 ```dart
 T decodeMessage<T>(IncomingMessage message, int inlineSize, MemberType typ) {
-  final Decoder decoder = Decoder(message)
-    ..claimMemory(kMessageHeaderSize + inlineSize, 0);
-  T decoded = typ.decode(decoder, kMessageHeaderSize, 1);
-  _validateDecoding(decoder);
-  return decoded;
+  return decodeMessageWithCallback(message, inlineSize, (Decoder decoder) {
+    return typ.decode(decoder, kMessageHeaderSize, 1);
+  });
 }
 ```
 
