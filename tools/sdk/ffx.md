@@ -2152,7 +2152,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--name <name>] [--engine <engine>] [-H] [-N] [--gpu <gpu>] [--accel <accel>] [--hidpi-scaling] [-l <log>] [--port-map <port-map>] [--debugger] [-m] [--console] [--envs <envs...>] [-V] [--dry-run]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--envs <envs...>] --gpu <gpu> [-H] [--hidpi-scaling] [-l <log>] [-m] [--name <name>] [--port-map <port-map>] [-N] [-V]
 
 Starting Fuchsia Emulator
 
@@ -2162,36 +2162,36 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --name            name of emulator instance. This is used to identify the
-                    instance. Default is 'fuchsia-emulator'.
-  --engine          emulator engine to use for this instance.  Allowed values
-                    are  "femu", "qemu". Default is "femu".
-  -H, --headless    run emulator in headless mode where there is no GUI.
-  -N, --tuntap      run emulator with network in bridge mode via tun/tap. This
-                    option is not supported on MacOS. TODO(fxbug.dev/88327):
-                    Support SLIRP and No network.
-  --gpu             configure GPU acceleration to run the emulator. Allowed
-                    values are "host", "guest", "swiftshader_indirect", or
-                    "auto". Default is "auto". Note: This only affects FEMU
-                    emulator.
   --accel           virtualization acceleration. Valid choices are "none" to
                     disable acceleration, "hyper" to use the host's hypervisor
                     interface, KVM on Linux and HVF on macOS, "auto" to use the
                     hypervisor if detected. The default value is "auto".
-  --hidpi-scaling   enable pixel scaling on HiDPI devices (MacOS).
-  -l, --log         file path to store emulator log.
-  --port-map        host port mapping for user-networking mode.
-                    TODO(fxbug.dev/88327): enable SLIRP.
+  --console         launches user in femu serial console.
   --debugger        pause on launch and wait for a debugger process to attach
                     before resuming.
-  -m, --monitor     launches emulator in qemu console.
-  --console         launches user in femu serial console.
+  --dry-run         terminates the plugin before executing the emulator command.
+  --engine          emulator engine to use for this instance.  Allowed values
+                    are  "femu", "qemu". Default is "femu".
   --envs            environment variables for emulator. The argument can be
                     repeated for multiple times to add multiple arguments. If
                     not specified, only the environment variable (DISPLAY) will
                     be set to run the emulator.
+  --gpu             configure GPU acceleration to run the emulator. Allowed
+                    values are "host", "guest", "swiftshader_indirect", or
+                    "auto". Default is "auto". Note: This only affects FEMU
+                    emulator.
+  -H, --headless    run emulator in headless mode where there is no GUI.
+  --hidpi-scaling   enable pixel scaling on HiDPI devices (MacOS).
+  -l, --log         file path to store emulator log.
+  -m, --monitor     launches emulator in qemu console.
+  --name            name of emulator instance. This is used to identify the
+                    instance. Default is 'fuchsia-emulator'.
+  --port-map        host port mapping for user-networking mode.
+                    TODO(fxbug.dev/88327): enable SLIRP.
+  -N, --tuntap      run emulator with network in bridge mode via tun/tap. This
+                    option is not supported on MacOS. TODO(fxbug.dev/88327):
+                    Support SLIRP and No network.
   -V, --verbose     enables extra logging for debugging
-  --dry-run         terminates the plugin before executing the emulator command.
   --help            display usage information
 
 ```
