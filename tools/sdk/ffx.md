@@ -10150,6 +10150,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   lock              Locks a fastboot target.
+  unlock            Locks a fastboot target.
 
 Examples:
   To flash a specific image:
@@ -10197,6 +10198,26 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --help            display usage information
+
+```
+
+#### unlock
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target flash unlock [-c <cred>] [--force]
+
+Locks a fastboot target.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -c, --cred        optional path to credential file to use to unlock the device
+  --force           skips the warning message that this command is dangerous
   --help            display usage information
 
 ```
