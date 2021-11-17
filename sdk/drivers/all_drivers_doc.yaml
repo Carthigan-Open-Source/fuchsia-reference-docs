@@ -1716,111 +1716,136 @@ drivers_documentation:
   name: log-test-driver
   path: //src/diagnostics/validator/logs/ddk/log-test-driver
   short_description: ''
-- areas: []
+- areas:
+  - Display
   families: []
-  manufacturer: ''
+  manufacturer: AMLogic
   models: []
   name: aml-canvas
   path: //src/graphics/display/drivers/aml-canvas
-  short_description: ''
-- areas: []
+  short_description: AMLogic display canvas driver
+- areas:
+  - Display
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - A311d
   name: aml-hdmi
   path: //src/graphics/display/drivers/aml-hdmi
-  short_description: ''
-- areas: []
+  short_description: AMLogic HDMI display driver
+- areas:
+  - Display
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - S905d2
+  - A311d
   name: amlogic-display
   path: //src/graphics/display/drivers/amlogic-display
-  short_description: ''
-- areas: []
-  families: []
+  short_description: AMLogic display driver
+- areas:
+  - Display
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: display
   path: //src/graphics/display/drivers/display
-  short_description: ''
-- areas: []
+  short_description: Core display controller interface driver
+- areas:
+  - Display
   families: []
-  manufacturer: ''
+  manufacturer: Designware
   models: []
   name: dsi-dw
   path: //src/graphics/display/drivers/dsi-dw
-  short_description: ''
-- areas: []
+  short_description: Designware DSI driver
+- areas:
+  - Display
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: fake-display
   path: //src/graphics/display/drivers/fake
-  short_description: ''
-- areas: []
+  short_description: Fake display driver
+- areas:
+  - Display
   families: []
   manufacturer: ''
   models: []
   name: goldfish-display
   path: //src/graphics/display/drivers/goldfish-display
-  short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
+  short_description: Goldfish emulation display driver
+- areas:
+  - Display
+  families:
+  - Kaby Lake
+  - Sky Lake
+  manufacturer: Intel
   models: []
   name: intel-i915
   path: //src/graphics/display/drivers/intel-i915
-  short_description: ''
-- areas: []
+  short_description: PCI Intel display and GPU core driver
+- areas:
+  - Display
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMD
+  models:
+  - Kaveri R7
   name: simple.amd-kaveri
   path: //src/graphics/display/drivers/simple
-  short_description: ''
-- areas: []
+  short_description: Simple PCI AMD display driver
+- areas:
+  - Display
   families: []
   manufacturer: ''
   models: []
   name: simple.bochs
   path: //src/graphics/display/drivers/simple
-  short_description: ''
-- areas: []
+  short_description: Simple PCI Bochs display driver
+- areas:
+  - Display
   families: []
-  manufacturer: ''
+  manufacturer: Google
   models: []
   name: simple.gga
   path: //src/graphics/display/drivers/simple
-  short_description: ''
-- areas: []
+  short_description: Simple PCI Google Graphics adapter display driver
+- areas:
+  - Display
   families: []
-  manufacturer: ''
+  manufacturer: Intel
   models: []
   name: simple.intel
   path: //src/graphics/display/drivers/simple
-  short_description: ''
-- areas: []
+  short_description: Simple PCI Intel display driver
+- areas:
+  - Display
   families: []
-  manufacturer: ''
+  manufacturer: Nvidia
   models: []
   name: simple.nv
   path: //src/graphics/display/drivers/simple
-  short_description: ''
-- areas: []
+  short_description: Simple PCI Nvidia display driver
+- areas:
+  - Display
   families: []
-  manufacturer: ''
+  manufacturer: Vmware
   models: []
   name: simple.vmware
   path: //src/graphics/display/drivers/simple
-  short_description: ''
-- areas: []
+  short_description: Simple PCI Vmware display driver
+- areas:
+  - Display
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Solomon Systech Semiconductor
+  models:
+  - Ssd1306
   name: ssd1306_driver
   path: //src/graphics/display/drivers/ssd1306
-  short_description: ''
+  short_description: Solomon Systech Semiconductor dotmatrix display driver
 - areas:
   - Graphics
   families: []
