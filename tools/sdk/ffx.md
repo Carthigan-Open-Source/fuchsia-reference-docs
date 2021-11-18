@@ -11328,7 +11328,25 @@ __Commands:__
   ap                Controls WLAN AP policy API.
   client            Controls WLAN client policy API.
   deprecated        Controls to-be-deleted WLAN functionality.
-  dev               Controls WLAN core.
+  dev               Warning: this tool may cause state mismatches between layers
+                    of the WLAN
+subsystem. It is intended for use by WLAN
+                    developers only. Please reach out
+to the WLAN team if your
+                    use case relies on it.
+
+To disable the WLAN policy
+                    layer:
+
+ffx wlan client stop
+ffx wlan ap stop-all
+
+To enable
+                    WLAN policy layer and begin automated WLAN behavior:
+
+ffx
+                    wlan client start
+ffx wlan ap start --ssid <SSID_HERE>
 
 ```
 
@@ -11948,7 +11966,19 @@ Unrecognized argument: when
 
 Usage: ffx wlan dev <command> [<args>]
 
-Controls WLAN core.
+Warning: this tool may cause state mismatches between layers of the WLAN
+subsystem. It is intended for use by WLAN developers only. Please reach out
+to the WLAN team if your use case relies on it.
+
+To disable the WLAN policy layer:
+
+ffx wlan client stop
+ffx wlan ap stop-all
+
+To enable WLAN policy layer and begin automated WLAN behavior:
+
+ffx wlan client start
+ffx wlan ap start --ssid <SSID_HERE>
 
 ```
 
@@ -12062,8 +12092,35 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  connect           Connects to the target network.
+  scan              Scans for nearby networks.
   disconnect        Causes client to disconnect.
   wmm_status        Queries client WMM status.
+
+```
+
+##### connect
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev client connect <ssid> [-i <iface>] [-p <password>] [--hash <hash>] [-y <phy>] [-w <cbw>] [-s <scan-type>]
+
+Connects to the target network.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -i, --iface       iface ID to connect on.
+  -p, --password    WPA2 PSK
+  --hash            WPA2 PSK as hex string
+  -y, --phy         PHY rate upper bound
+  -w, --cbw         CBW upper bound
+  -s, --scan-type   determines the type of scan performed on non-DFS channels
+                    when connecting.
+  --help            display usage information
 
 ```
 
@@ -12082,6 +12139,27 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -i, --iface       iface ID to disconnect.
+  --help            display usage information
+
+```
+
+##### scan
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev client scan [-i <iface>] [-s <scan-type>]
+
+Scans for nearby networks.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -i, --iface       iface ID to scan on.
+  -s, --scan-type   experimental. Default scan type on each channel. Behavior
+                    may differ on DFS channel
   --help            display usage information
 
 ```
@@ -12557,6 +12635,46 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --help            display usage information
+
+```
+
+### developers
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Unrecognized argument: developers
+
+```
+
+### of
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Unrecognized argument: of
+
+```
+
+### subsystem.
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Unrecognized argument: subsystem.
+
+```
+
+### to
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Unrecognized argument: to
+
+```
+
+### use
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Unrecognized argument: use
 
 ```
 
