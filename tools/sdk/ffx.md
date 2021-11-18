@@ -2152,7 +2152,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--envs <envs...>] --gpu <gpu> [-H] [--hidpi-scaling] [-l <log>] [-m] [--name <name>] [--port-map <port-map>] [-N] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--envs <envs...>] [--gpu <gpu>] [-H] [--hidpi-scaling] [-l <log>] [-m] [--name <name>] [--port-map <port-map>] [-N] [-V]
 
 Starting Fuchsia Emulator
 
