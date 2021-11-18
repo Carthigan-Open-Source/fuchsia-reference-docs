@@ -123,12 +123,10 @@ platform's exception handling and crash reporting.</p>
 ### Upsert {#CrashReportingProductRegister.Upsert}
 
 <p>Upserts, i.e. updates or inserts, a crash reporting product for a given component URL.</p>
-<p>Upsert() may be called multiple times for the same <code>component_url</code>, e.g., once for each
-launch of the component, in which case only the most recent call's product information
-will be used in crash reports.</p>
-<p>UpsertWithAck should be preferred if the client manually files crash reports because a
-fire-and-forget is racy and client cannot know if their crash reports will successfully be
-attributed to the product they specify.</p>
+<p>A subsequent call to Upsert() for the same component URL overwrites the
+<code>CrashReportingProduct</code> for that component.</p>
+<p>Prefer UpsertWithAck() if the component also files crash reports itself, to avoid race
+conditions and mis-attribution.</p>
 
 
 #### Request {#CrashReportingProductRegister.Upsert_Request}
@@ -150,10 +148,10 @@ attributed to the product they specify.</p>
 
 ### UpsertWithAck {#CrashReportingProductRegister.UpsertWithAck}
 
-<p>Upsert and notify the client when the operation is complete.</p>
+<p>Upserts (see above) and notifies the client when the operation is complete.</p>
 <p>This allows clients to prevent races between filing crash reports and calls to Upsert.
 Otherwise if a crash report is filed before the upsert completes, the crash report will be
-attriburted to the wrong product, leading to potentially incorrect crash data.</p>
+attributed to the wrong product, leading to potentially incorrect crash data.</p>
 
 
 #### Request {#CrashReportingProductRegister.UpsertWithAck_Request}
@@ -795,9 +793,9 @@ each corresponding to the field being set to true, set to false, or not set resp
 ### CrashReportingProduct  {#CrashReportingProduct data-text="CrashReportingProduct"}
 
 
-*Defined in [fuchsia.feedback/crash_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_register.fidl;l=43)*
+*Defined in [fuchsia.feedback/crash_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_register.fidl;l=41)*
 
-<p>Product release information to report to the crash server.</p>
+<p>Product information to report to the crash server.</p>
 
 
 
