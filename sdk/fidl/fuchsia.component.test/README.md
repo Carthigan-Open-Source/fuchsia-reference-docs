@@ -88,7 +88,7 @@ package.</li>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
         </tr><tr>
-            <td><code>properties</code></td>
+            <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#ChildOptions'>ChildOptions</a></code>
             </td>
@@ -132,7 +132,7 @@ given name.</li>
                 <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Component'>Component</a></code>
             </td>
         </tr><tr>
-            <td><code>properties</code></td>
+            <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#ChildOptions'>ChildOptions</a></code>
             </td>
@@ -169,7 +169,7 @@ given name.</li>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
         </tr><tr>
-            <td><code>properties</code></td>
+            <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#ChildOptions'>ChildOptions</a></code>
             </td>
@@ -226,7 +226,7 @@ should be used with <code>AddChild</code> instead of <code>AddLegacyChild</code>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
         </tr><tr>
-            <td><code>properties</code></td>
+            <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#ChildOptions'>ChildOptions</a></code>
             </td>
@@ -267,7 +267,7 @@ given name.</li>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
         </tr><tr>
-            <td><code>properties</code></td>
+            <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#ChildOptions'>ChildOptions</a></code>
             </td>
