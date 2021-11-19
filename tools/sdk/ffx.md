@@ -11223,7 +11223,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx trace start [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background]
+Usage: ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background]
 
 Record a trace
 
@@ -11233,6 +11233,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --buffering-mode  the buffering to use on the trace. Defaults to "oneshot".
+                    Accepted values are "oneshot," "circular," and "streaming."
   --buffer-size     size of per-provider trace buffer in MB.  Defaults to 4.
   --categories      comma-separated list of categories to enable.  Defaults to
                     "app,audio,benchmark,blobfs,gfx,input,kernel:meta,
