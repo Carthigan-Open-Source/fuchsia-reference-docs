@@ -43,11 +43,16 @@ BufferCollection as their backing memory.</p>
         </tr></table>
 
 ## ChildViewWatcher {#ChildViewWatcher}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=112)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=121)*
 
-<p>A protocol that provides information about a particular View to the parent client. Flatland
-instances may contain any number of ChildViewWatchers, each of which may or may not be attached
-to a transform. Each ChildViewWatcher has its own protocol instance.</p>
+<p>A protocol that provides information about a particular child View which is attached to the
+Viewport owned by the parent client; connections to this protocol are estabished in
+<a class='link' href='#CreateViewport'>CreateViewport</a>.  Since a Flatland instance may contain any number of Viewports, each of
+which may or may not be attached to a transform, the client can maintain connections to an
+equal number of ChildViewWatcher instances.</p>
+<p>Each ChildViewWatcher instance will remain connected as long as the corresponding child View
+exists; the connection will also be closed if the child's ViewCreationToken is dropped without
+using it to create a View.</p>
 
 
 ### GetStatus {#ChildViewWatcher.GetStatus}
@@ -107,7 +112,7 @@ closed.</p>
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=343)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=352)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -936,7 +941,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=814)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=823)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
@@ -964,14 +969,16 @@ be attached underneath.  Only one FlatlandDisplay client connection is allowed a
 
 
 ## ParentViewportWatcher {#ParentViewportWatcher}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=67)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=70)*
 
-<p>A protocol that provides information about a particular Viewport to the child client. Each
-Flatland instance may only specify a single root transform, so each object in this scene graph
-can only be the child of at most one Viewport. However, more than one ParentViewportWatcher
-protocol may be active at a time for a particular Flatland instance. Specifically, when a
-Flatland instance is transitioning from using one Viewport to another, each Viewport will have a
-separate protocol instance, and more than one protocol may receive certain updates.</p>
+<p>A protocol that provides information about the parent Viewport attached to a Flatland instance's
+sole View.  Although Flatland instances can have at most one view, it is possible to have
+multiple ParentViewportWatchers during the brief transition period when replacing the instance's
+View with another, e.g. via <a class='link' href='#CreateView'>CreateView</a>.  During this period, certain updates may be
+duplicated and sent to each ParentViewportWatcher connection.</p>
+<p>A ParentViewportWatcher will remain connected as long as the corresponding parent Viewport
+exists; the connection will also be closed if the parents's ViewportCreationToken is dropped
+without using it to create a Viewport.</p>
 
 
 ### GetLayout {#ParentViewportWatcher.GetLayout}
@@ -1226,7 +1233,7 @@ collection.</p>
 </table>
 
 ### ContentId  {#ContentId data-text="ContentId"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=170)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=179)*
 
 <p>A user-defined identifier for a particular piece of Content. See Content creation functions
 (e.g. <a class='link' href='#CreateViewport'>CreateViewport</a>, <a class='link' href='#CreateImage'>CreateImage</a>) for more information.</p>
@@ -1246,7 +1253,7 @@ collection.</p>
 </table>
 
 ### HitRegion  {#HitRegion data-text="HitRegion"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=321)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=330)*
 
 <p>An interactive area of a View, placed in the coordinate space of a specific Transform.</p>
 
@@ -1301,7 +1308,7 @@ To specify &quot;no interaction at all&quot;, remove this hit region from the ow
 &lt;EMPTY&gt;
 
 ### TransformId  {#TransformId data-text="TransformId"}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=164)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=173)*
 
 <p>A user-defined identifier for a particular transform. See <a class='link' href='#CreateTransform'>CreateTransform</a> and
 <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more information.</p>
@@ -1327,7 +1334,7 @@ To specify &quot;no interaction at all&quot;, remove this hit region from the ow
 ### ChildViewStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ChildViewStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=99)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=102)*
 
 
 
@@ -1380,7 +1387,7 @@ queued more <a class='link' href='#Present'>Present</a>s than allowed.</p>
 ### HitTestInteraction [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HitTestInteraction}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=309)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=318)*
 
 <p>The kind of hit test interaction expected for a hit region.</p>
 
@@ -1628,7 +1635,7 @@ BufferCollection.</p>
 ### ImageProperties  {#ImageProperties data-text="ImageProperties"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=157)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=166)*
 
 <p>The properties of an Image as defined by the client. These properties determine how an Image
 uses the backing BufferCollection. See <a class='link' href='#CreateImage'>CreateImage</a> for more information.</p>
@@ -1689,7 +1696,7 @@ when this value changes.</p>
 ### OnNextFrameBeginValues  {#OnNextFrameBeginValues data-text="OnNextFrameBeginValues"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=271)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=280)*
 
 <p>Fields that a client needs in order to produce its next frame, returned in
 <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a>. Each field is guaranteed to be  set and contain valid information.</p>
@@ -1724,7 +1731,7 @@ precise scheduling behavior.</p>
 ### PresentArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PresentArgs data-text="PresentArgs"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=181)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=190)*
 
 <p>Arguments passed into <a class='link' href='#Present'>Present</a>. All arguments are optional, and if an
 argument is omitted Flatland will use a reasonable default, specified below.</p>
@@ -1954,7 +1961,7 @@ no rotation.</p>
 ### ViewBoundProtocols [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewBoundProtocols data-text="ViewBoundProtocols"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=283)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=292)*
 
 <p>The protocol endpoints bound to a Flatland ViewCreationToken. These protocols operate on the
 View that ViewCreationToken created in the Flatland session.</p>
@@ -2010,7 +2017,7 @@ used in View creation as the &quot;requestor&quot; ViewRef.</p>
 ### ViewportProperties  {#ViewportProperties data-text="ViewportProperties"}
 
 
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=149)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=158)*
 
 <p>The properties of a Viewport as defined by the parent. This data, along with the set of attached
 Transforms, will be used to compute the LayoutInfo for the View of the Viewport.</p>
@@ -2139,7 +2146,7 @@ LayoutInfo.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=177">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=186">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -2148,7 +2155,7 @@ LayoutInfo.</p>
 </td>
         </tr>
     <tr id="MAX_HIT_REGION_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=306">MAX_HIT_REGION_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=315">MAX_HIT_REGION_COUNT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -2158,7 +2165,7 @@ LayoutInfo.</p>
 </td>
         </tr>
     <tr id="MAX_PRESENT_ARGS_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=175">MAX_PRESENT_ARGS_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=184">MAX_PRESENT_ARGS_FENCE_COUNT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -2175,7 +2182,7 @@ LayoutInfo.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FuturePresentationInfos">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=267">FuturePresentationInfos</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=276">FuturePresentationInfos</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>A user-defined identifier for future presentation info. A maximum of 8
