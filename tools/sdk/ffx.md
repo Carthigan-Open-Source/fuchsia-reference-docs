@@ -1829,7 +1829,7 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver list [-v]
+Usage: ffx driver list [-v] [--loaded]
 
 List drivers
 
@@ -1839,13 +1839,18 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -v, --verbose     list all driver properties.
+  -v, --verbose     list all driver properties
+  --loaded          only list loaded drivers
   --help            display usage information
 
 Examples:
   To list all drivers with properties:
   
       $ ffx driver list -v
+  
+  To list only loaded drivers:
+  
+      $ ffx driver list --loaded
 
 Error codes:
   1 Failed to connect to the driver development service
