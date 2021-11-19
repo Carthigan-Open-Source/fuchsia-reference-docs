@@ -185,7 +185,25 @@
 
 
 
+##### fidlTooFewBytes const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+
+
+
+   
+
+
+
+
 ##### fidlTooFewHandles const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+
+
+
+   
+
+
+
+
+##### fidlTooManyBytes const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
 

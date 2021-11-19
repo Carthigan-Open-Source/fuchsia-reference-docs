@@ -120,6 +120,15 @@ _read / write_
 
 
 
+##### [countUnclaimedMemory](../package-fidl_fidl/Decoder/countUnclaimedMemory.md)() int
+
+
+
+   
+
+
+
+
 ##### [decodeBool](../package-fidl_fidl/Decoder/decodeBool.md)(int offset) bool
 
 
