@@ -1636,9 +1636,8 @@ __Commands:__
   register          Informs the driver manager that a new driver package is
                     available. The driver manager will cache a copy of the
                     driver
-  restart           Restart all Driver Hosts containing the driver specified by
-                    driver path. ZX_ERR_NOT_FOUND indicates that there is no
-                    driver matching the given path
+  restart           Restart all driver hosts containing the driver specified by
+                    driver_path.
 
 ```
 
@@ -1787,19 +1786,11 @@ Unrecognized argument: driver
 
 ```
 
-### driver
+### driver_path.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Unrecognized argument: driver
-
-```
-
-### driver
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: driver
+Unrecognized argument: driver_path.
 
 ```
 
@@ -2018,7 +2009,7 @@ Error codes:
 
 Usage: ffx driver restart <driver_path>
 
-Restart all Driver Hosts containing the driver specified by driver path. ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path
+Restart all driver hosts containing the driver specified by driver_path.
 
 ```
 
@@ -2031,7 +2022,7 @@ __Options:__
 Examples:
   To restart a driver:
   
-      $ ffx driver restart '/boot/driver/e1000.so'
+      $ ffx driver restart fuchsia-boot:///#driver/e1000.so
 
 Error codes:
   1 Failed to connect to the driver manager service
