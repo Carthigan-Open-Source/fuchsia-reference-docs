@@ -52,7 +52,7 @@ T decode(Decoder decoder, int offset, int depth) {
   }
 
   // Offsets.
-  int envelopeOffset = decoder.claimMemory(
+  int envelopeOffset = decoder.claimBytes(
       maxOrdinal * envelopeSize(decoder.wireFormat), depth);
 
   // Envelopes, and fields.

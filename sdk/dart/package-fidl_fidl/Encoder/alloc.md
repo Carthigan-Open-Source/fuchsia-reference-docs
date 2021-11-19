@@ -29,7 +29,7 @@ int alloc(int size, int nextOutOfLineDepth) {
         FidlErrorCode.fidlExceededMaxOutOfLineDepth);
   }
   int offset = _extent;
-  _claimMemory(align(size));
+  _claimBytes(align(size));
   return offset;
 }
 ```

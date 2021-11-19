@@ -1,7 +1,7 @@
 
 
 
-# claimMemory method
+# claimBytes method
 
 
 
@@ -10,7 +10,7 @@
 
 
 
-int claimMemory
+int claimBytes
 (int size, int nextOutOfLineDepth)
 
 
@@ -23,7 +23,7 @@ int claimMemory
 ## Implementation
 
 ```dart
-int claimMemory(int size, int nextOutOfLineDepth) {
+int claimBytes(int size, int nextOutOfLineDepth) {
   if (nextOutOfLineDepth > _maxOutOfLineDepth) {
     throw FidlError('Exceeded maxOutOfLineDepth',
         FidlErrorCode.fidlExceededMaxOutOfLineDepth);

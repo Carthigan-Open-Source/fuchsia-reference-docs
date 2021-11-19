@@ -281,16 +281,16 @@ toc:
     - heading: Methods
     - title: checkPadding
       path: /reference/dart/package-fidl_fidl/Decoder/checkPadding.md
+    - title: claimBytes
+      path: /reference/dart/package-fidl_fidl/Decoder/claimBytes.md
     - title: claimHandle
       path: /reference/dart/package-fidl_fidl/Decoder/claimHandle.md
-    - title: claimMemory
-      path: /reference/dart/package-fidl_fidl/Decoder/claimMemory.md
     - title: countClaimedHandles
       path: /reference/dart/package-fidl_fidl/Decoder/countClaimedHandles.md
+    - title: countUnclaimedBytes
+      path: /reference/dart/package-fidl_fidl/Decoder/countUnclaimedBytes.md
     - title: countUnclaimedHandles
       path: /reference/dart/package-fidl_fidl/Decoder/countUnclaimedHandles.md
-    - title: countUnclaimedMemory
-      path: /reference/dart/package-fidl_fidl/Decoder/countUnclaimedMemory.md
     - title: decodeBool
       path: /reference/dart/package-fidl_fidl/Decoder/decodeBool.md
     - title: decodeFloat32

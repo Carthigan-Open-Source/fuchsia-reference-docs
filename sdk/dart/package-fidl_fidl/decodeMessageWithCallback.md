@@ -36,7 +36,7 @@ these multiple values into a bespoke, properly typed class.</fidltype></p>
 A decodeMessageWithCallback<A>(
     IncomingMessage message, int inlineSize, A Function(Decoder decoder) f) {
   final int size = kMessageHeaderSize + inlineSize;
-  final Decoder decoder = Decoder(message)..claimMemory(size, 0);
+  final Decoder decoder = Decoder(message)..claimBytes(size, 0);
   A out = f(decoder);
   final int padding = align(size) - size;
   decoder.checkPadding(size, padding);

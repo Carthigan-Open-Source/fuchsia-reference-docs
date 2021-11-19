@@ -84,7 +84,7 @@ _read / write_
 
 
 
-##### [claimHandle](../package-fidl_fidl/Decoder/claimHandle.md)() [HandleInfo](../zircon/HandleInfo-class.md)
+##### [claimBytes](../package-fidl_fidl/Decoder/claimBytes.md)(int size, int nextOutOfLineDepth) int
 
 
 
@@ -93,7 +93,7 @@ _read / write_
 
 
 
-##### [claimMemory](../package-fidl_fidl/Decoder/claimMemory.md)(int size, int nextOutOfLineDepth) int
+##### [claimHandle](../package-fidl_fidl/Decoder/claimHandle.md)() [HandleInfo](../zircon/HandleInfo-class.md)
 
 
 
@@ -111,7 +111,7 @@ _read / write_
 
 
 
-##### [countUnclaimedHandles](../package-fidl_fidl/Decoder/countUnclaimedHandles.md)() int
+##### [countUnclaimedBytes](../package-fidl_fidl/Decoder/countUnclaimedBytes.md)() int
 
 
 
@@ -120,7 +120,7 @@ _read / write_
 
 
 
-##### [countUnclaimedMemory](../package-fidl_fidl/Decoder/countUnclaimedMemory.md)() int
+##### [countUnclaimedHandles](../package-fidl_fidl/Decoder/countUnclaimedHandles.md)() int
 
 
 

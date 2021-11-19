@@ -1,7 +1,7 @@
 
 
 
-# countUnclaimedMemory method
+# countUnclaimedBytes method
 
 
 
@@ -10,7 +10,7 @@
 
 
 
-int countUnclaimedMemory
+int countUnclaimedBytes
 ()
 
 
@@ -23,7 +23,7 @@ int countUnclaimedMemory
 ## Implementation
 
 ```dart
-int countUnclaimedMemory() {
+int countUnclaimedBytes() {
   return data.lengthInBytes - _nextOffset;
 }
 ```
