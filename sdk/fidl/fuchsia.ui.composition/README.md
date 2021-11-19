@@ -752,6 +752,29 @@ to determines the size and location of where the content is rendered on the disp
 
 
 
+### SetImageOpacity {#Flatland.SetImageOpacity}
+
+<p>Sets an opacity in linear space to be applied to a flatland image. Opacity values must
+be in the range [0.0, 1.0].</p>
+
+
+#### Request {#Flatland.SetImageOpacity_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>val</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+
 ### SetImageSampleRegion {#Flatland.SetImageSampleRegion}
 
 <p>This function is used to determine the region (in texel space) of an image that will be used
@@ -776,35 +799,6 @@ image_height) or if any of the values are negative, this will result in an error
             <td><code>rect</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a></code>
-            </td>
-        </tr></table>
-
-
-
-### SetOpacity {#Flatland.SetOpacity}
-
-<p>Sets an opacity in linear space to be applied to a transform and its descendents,
-which include other transforms and content. This is meant to support &quot;group opacity&quot;,
-which allows multiple images to be rendered as a unit with the same opacity value
-applied over the whole.</p>
-<p>TODO (fxbug.dev/44255): The implementation for group opacity is not complete, so at
-the moment <a class='link' href='#SetOpacity'>SetOpacity</a> is only valid when called on a leaf transform. Flatland will
-report an error if the opacity is changed to be anything other than 1.0 on a non-leaf
-node, or if a child is added to an existing leaf node with an opacity value &lt; 1.0.</p>
-
-
-#### Request {#Flatland.SetOpacity_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>transform_id</code></td>
-            <td>
-                <code><a class='link' href='#TransformId'>TransformId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>val</code></td>
-            <td>
-                <code>float32</code>
             </td>
         </tr></table>
 
@@ -942,7 +936,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=821)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=814)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
