@@ -1580,6 +1580,20 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: leaf
+  path: //src/devices/tests/dynamic_offers
+  short_description: ''
+- areas: []
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/dynamic_offers
+  short_description: ''
+- areas: []
+  families: []
+  manufacturer: ''
+  models: []
   name: child
   path: //src/devices/tests/fidl-protocol
   short_description: ''
