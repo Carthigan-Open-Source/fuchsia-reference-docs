@@ -11084,7 +11084,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx test run [<test_args...>] [-t <timeout>] [--test-file <test-file>] [--test-filter <test-filter...>] [--run-disabled] [--filter-ansi] [--continue-on-timeout] [--parallel <parallel>] [--count <count>] [--min-severity-logs <min-severity-logs>] [--max-severity-logs <max-severity-logs>] [--output-directory <output-directory>] [--disable-output-directory]
+Usage: ffx test run [<test_args...>] [-t <timeout>] [--test-file <test-file>] [--test-filter <test-filter...>] [--run-disabled] [--filter-ansi] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--parallel <parallel>] [--count <count>] [--min-severity-logs <min-severity-logs>] [--max-severity-logs <max-severity-logs>] [--output-directory <output-directory>] [--disable-output-directory]
 
 Entry point for executing tests
 
@@ -11115,6 +11115,10 @@ __Options:__
                     default, unfinished suites are immediately terminated if a
                     suite times out. This option is only relevant when multiple
                     suites are run.
+  --stop-after-failures
+                    stop running unfinished suites after the number of provided
+                    failures has occurred. By default, all suites are run to
+                    completion if a suite fails.
   --parallel        run tests in parallel, up to the number provided.
   --count           number of times to run the test. By default run 1 time. If
                     an iteration of the test times out, no further iterations
