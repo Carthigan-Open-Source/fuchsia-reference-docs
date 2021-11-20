@@ -149,6 +149,15 @@
 
 
 
+##### fidlNonEmptyVectorWithNullBody const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+
+
+
+   
+
+
+
+
 ##### fidlNonNullableTypeWithNullValue const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
