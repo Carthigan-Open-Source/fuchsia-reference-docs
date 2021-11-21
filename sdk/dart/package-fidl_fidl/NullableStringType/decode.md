@@ -28,7 +28,8 @@ _override_
 String? decode(Decoder decoder, int offset, int depth) {
   String? value = _decodeString(decoder, offset, depth);
   if (value != null) {
-    _throwIfExceedsLimit(value.length, maybeElementCount);
+    _throwIfExceedsLimit(
+        value.length, maybeElementCount, FidlErrorCode.fidlStringTooLong);
   }
   return value;
 }

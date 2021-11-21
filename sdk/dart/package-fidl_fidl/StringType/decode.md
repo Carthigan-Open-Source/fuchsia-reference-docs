@@ -30,7 +30,8 @@ String decode(Decoder decoder, int offset, int depth) {
   if (value == null) {
     throw _notNullable;
   }
-  _throwIfExceedsLimit(value.length, maybeElementCount);
+  _throwIfExceedsLimit(
+      value.length, maybeElementCount, FidlErrorCode.fidlStringTooLong);
   return value;
 }
 ```
