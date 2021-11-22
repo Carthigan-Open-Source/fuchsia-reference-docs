@@ -1592,6 +1592,13 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: root
+  path: //src/devices/tests/devfs_exporter
+  short_description: ''
+- areas: []
+  families: []
+  manufacturer: ''
+  models: []
   name: test-driver
   path: //src/devices/tests/device-watcher
   short_description: ''
