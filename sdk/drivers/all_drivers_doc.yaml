@@ -32,41 +32,50 @@ drivers_areas:
 - Usb
 - Wlan
 drivers_documentation:
-- areas: []
+- areas:
+  - Camera
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - T931
   name: aml_mipicsi
   path: //src/camera/drivers/bus/aml_mipicsi
-  short_description: ''
-- areas: []
+  short_description: AMLogic camera MIPI CSI driver
+- areas:
+  - Camera
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - T931
   name: sherlock-camera-controller_driver_component
   path: //src/camera/drivers/controller/sherlock
-  short_description: ''
-- areas: []
+  short_description: AMLogic camera controller for Sherlock
+- areas:
+  - Camera
   families: []
-  manufacturer: ''
+  manufacturer: ARM
   models: []
   name: gdc
   path: //src/camera/drivers/hw_accel/gdc
-  short_description: ''
-- areas: []
+  short_description: ARM Mali IV010 GDC driver
+- areas:
+  - Camera
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - T931
   name: ge2d
   path: //src/camera/drivers/hw_accel/ge2d
-  short_description: ''
-- areas: []
+  short_description: AMLogic GE2D driver
+- areas:
+  - Camera
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Sony
+  models:
+  - IMX227
   name: imx227
   path: //src/camera/drivers/sensors/imx227
-  short_description: ''
+  short_description: Sony IMX227 image sensor driver
 - areas: []
   families: []
   manufacturer: ''
@@ -287,34 +296,43 @@ drivers_documentation:
   name: fake-ot-radio
   path: //src/connectivity/openthread/tests/fake-drivers/fake-ot-radio
   short_description: Fake OpenThread radio
-- areas: []
+- areas:
+  - Telephony
+  - Test
   families: []
-  manufacturer: ''
+  manufacturer: Qualcomm
   models: []
   name: qmi-fake-transport
   path: //src/connectivity/telephony/drivers/qmi-fake-transport
-  short_description: ''
-- areas: []
+  short_description: Qualcomm QMI telephony fake driver
+- areas:
+  - Telephony
+  - Usb
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Qualcomm
+  models:
+  - EM7565
   name: qmi-transport
   path: //src/connectivity/telephony/drivers/qmi-usb-transport
-  short_description: ''
-- areas: []
+  short_description: USB QMI telephony driver
+- areas:
+  - Telephony
+  - Test
   families: []
-  manufacturer: ''
+  manufacturer: Sierra Wireless
   models: []
   name: at-fake-transport
   path: //src/connectivity/telephony/tests/fake-drivers/at-fake-transport
-  short_description: ''
-- areas: []
+  short_description: Sierra Wireless fake telephony driver
+- areas:
+  - Telephony
+  - Test
   families: []
-  manufacturer: ''
+  manufacturer: Qualcomm
   models: []
   name: qmi-function
   path: //src/connectivity/telephony/tests/fake-drivers/usb-qmi-function
-  short_description: ''
+  short_description: Qualcomm QMI fake telephony driver
 - areas: []
   families: []
   manufacturer: ''
@@ -2030,13 +2048,14 @@ drivers_documentation:
   name: virtio_gpu
   path: //src/graphics/drivers/virtio
   short_description: Virtio emulation GPU driver
-- areas: []
+- areas:
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: crash-device
   path: //src/lib/isolated_devmgr
-  short_description: ''
+  short_description: Driver SDK isolated-devmgr crash test driver
 - areas:
   - Media
   - Audio
