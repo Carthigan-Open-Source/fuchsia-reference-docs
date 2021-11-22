@@ -2115,8 +2115,27 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  list              List running Fuchsia emulator.
   shutdown          Shutdown running Fuchsia emulator.
   start             Starting Fuchsia Emulator
+
+```
+
+### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx emu list
+
+List running Fuchsia emulator.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
