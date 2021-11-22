@@ -1,10 +1,15 @@
 drivers_areas:
+- Acpi
 - Audio
 - Block
+- Bluetooth
 - Board
+- Camera
+- Connectivity
 - Clock
 - Display
 - Dma
+- Ethernet
 - Firmware
 - Gpio
 - Graphics
@@ -16,12 +21,16 @@ drivers_areas:
 - Misc
 - Nand
 - Openthread
+- Pci
+- Platform
 - Power
 - Spi
+- Telephony
 - Test
 - Thermal
 - Uart
 - Usb
+- Wlan
 drivers_documentation:
 - areas: []
   families: []
