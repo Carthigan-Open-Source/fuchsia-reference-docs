@@ -406,13 +406,16 @@ drivers_documentation:
   name: acpi-battery
   path: //src/devices/acpi/drivers/acpi-battery
   short_description: ACPI battery driver
-- areas: []
-  families: []
+- areas:
+  - Acpi
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: acpi-pwrsrc
   path: //src/devices/acpi/drivers/acpi-pwrsrc
-  short_description: ''
+  short_description: ACPI power driver
 - areas:
   - Acpi
   families: []
