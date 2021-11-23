@@ -4,6 +4,7 @@ drivers_areas:
 - Block
 - Bluetooth
 - Board
+- Bus
 - Camera
 - Connectivity
 - Clock
@@ -22,7 +23,7 @@ drivers_areas:
 - Nand
 - Networking
 - Openthread
-- Pci
+- PCI
 - Platform
 - Power
 - Spi
@@ -302,7 +303,7 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  - Pci
+  - PCI
   families:
   - generic
   manufacturer: ''
@@ -315,7 +316,7 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  - Pci
+  - PCI
   families: []
   manufacturer: Realtek
   models:
@@ -860,195 +861,275 @@ drivers_documentation:
   name: platform-bus-x86
   path: //src/devices/board/drivers/x86
   short_description: x86-64 platform bus board driver
-- areas: []
-  families: []
+- areas:
+  - Bus
+  - PCI
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: bus-pci
   path: //src/devices/bus/drivers/pci
-  short_description: ''
-- areas: []
+  short_description: PCI bus driver
+- areas:
+  - Bus
+  - PCI
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: pci_fake
   path: //src/devices/bus/drivers/pci/test
-  short_description: ''
-- areas: []
+  short_description: PCI fake test driver
+- areas:
+  - Bus
+  - PCI
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: pci_protocol_test_driver
   path: //src/devices/bus/drivers/pci/test
-  short_description: ''
-- areas: []
+  short_description: PCI protocol test driver
+- areas:
+  - Bus
+  - Platform
   families: []
   manufacturer: ''
   models: []
   name: platform-bus
   path: //src/devices/bus/drivers/platform
-  short_description: ''
-- areas: []
+  short_description: Platform bus driver
+- areas:
+  - Bus
+  - Platform
   families: []
   manufacturer: ''
   models: []
   name: platform-bus.proxy
   path: //src/devices/bus/drivers/platform
-  short_description: ''
-- areas: []
+  short_description: Platform bus proxy driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-board
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-bti
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-bti-board
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-child-1
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-child-2
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-child-2.proxy
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-child-3
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-clock
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-composite
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-goldfish-address-space
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-goldfish-pipe
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-goldfish-sync
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-gpio
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-i2c
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-parent
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-pci
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-power
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-power-sensor
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-pwm
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-rpmb
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-spi
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
-- areas: []
+  short_description: Platform bus test driver
+- areas:
+  - Bus
+  - Platform
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-vreg
   path: //src/devices/bus/drivers/platform/test
-  short_description: ''
+  short_description: Platform bus test driver
 - areas:
   - Clock
   families:
