@@ -580,6 +580,247 @@ runtime.</p>
             <td><p>Additional metadata about the component.</p>
 
 </td>
+        </tr><tr id="Component.config">
+            <td>10</td>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#Config'>Config</a></code>
+            </td>
+            <td><p>The declaration of the component's configuration interface.</p>
+
+</td>
+        </tr></table>
+
+### Config  {#Config data-text="Config"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=18)*
+
+<p>The declaration of a component's configuration interface.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="Config.fields">
+            <td>1</td>
+            <td><code>fields</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ConfigField'>ConfigField</a>&gt;</code>
+            </td>
+            <td><p>Ordered fields of the component's configuration interface.</p>
+
+</td>
+        </tr><tr id="Config.declaration_checksum">
+            <td>2</td>
+            <td><code>declaration_checksum</code></td>
+            <td>
+                <code><a class='link' href='#ConfigChecksum'>ConfigChecksum</a></code>
+            </td>
+            <td><p>Checksum over the config declaration.</p>
+
+</td>
+        </tr></table>
+
+### ConfigBooleanType  {#ConfigBooleanType data-text="ConfigBooleanType"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=53)*
+
+<p>This is an empty table for the boolean type</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ConfigField  {#ConfigField data-text="ConfigField"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=27)*
+
+<p>Declares a single config field (key + value type)</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="ConfigField.key">
+            <td>1</td>
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#ConfigKey'>ConfigKey</a></code>
+            </td>
+            <td><p>The identifier for this config field.
+This key will be used to match overrides.</p>
+
+</td>
+        </tr><tr id="ConfigField.value_type">
+            <td>2</td>
+            <td><code>value_type</code></td>
+            <td>
+                <code><a class='link' href='#ConfigValueType'>ConfigValueType</a></code>
+            </td>
+            <td><p>The value type for this config field. Config values are verified
+against this type during build time and run time.</p>
+
+</td>
+        </tr></table>
+
+### ConfigSigned16Type  {#ConfigSigned16Type data-text="ConfigSigned16Type"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=71)*
+
+<p>This is an empty table for the int16 type</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ConfigSigned32Type  {#ConfigSigned32Type data-text="ConfigSigned32Type"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=74)*
+
+<p>This is an empty table for the int32 type</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ConfigSigned64Type  {#ConfigSigned64Type data-text="ConfigSigned64Type"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=77)*
+
+<p>This is an empty table for the int64 type</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ConfigSigned8Type  {#ConfigSigned8Type data-text="ConfigSigned8Type"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=68)*
+
+<p>This is an empty table for the int8 type</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ConfigStringType  {#ConfigStringType data-text="ConfigStringType"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=79)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="ConfigStringType.max_size">
+            <td>1</td>
+            <td><code>max_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Maximum size of the string</p>
+
+</td>
+        </tr></table>
+
+### ConfigUnsigned16Type  {#ConfigUnsigned16Type data-text="ConfigUnsigned16Type"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=59)*
+
+<p>This is an empty table for the uint16 type</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ConfigUnsigned32Type  {#ConfigUnsigned32Type data-text="ConfigUnsigned32Type"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=62)*
+
+<p>This is an empty table for the uint32 type</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ConfigUnsigned64Type  {#ConfigUnsigned64Type data-text="ConfigUnsigned64Type"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=65)*
+
+<p>This is an empty table for the uint64 type</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ConfigUnsigned8Type  {#ConfigUnsigned8Type data-text="ConfigUnsigned8Type"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=56)*
+
+<p>This is an empty table for the uint8 type</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ConfigVectorType  {#ConfigVectorType data-text="ConfigVectorType"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=84)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="ConfigVectorType.max_count">
+            <td>1</td>
+            <td><code>max_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Maximum number of elements allowed in the vector</p>
+
+</td>
+        </tr><tr id="ConfigVectorType.element_type">
+            <td>2</td>
+            <td><code>element_type</code></td>
+            <td>
+                <code><a class='link' href='#ConfigVectorElementType'>ConfigVectorElementType</a></code>
+            </td>
+            <td><p>Type of elements stored in the vector</p>
+
+</td>
         </tr></table>
 
 ### DebugProtocolRegistration  {#DebugProtocolRegistration data-text="DebugProtocolRegistration"}
@@ -2244,6 +2485,193 @@ namespace.</p>
 </td>
         </tr></table>
 
+### ConfigValueType [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ConfigValueType data-text="ConfigValueType"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=38)*
+
+<p>Defines valid types for a config value</p>
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigValueType.bool">
+            <td>1</td>
+            <td><code>bool</code></td>
+            <td>
+                <code><a class='link' href='#ConfigBooleanType'>ConfigBooleanType</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigValueType.uint8">
+            <td>2</td>
+            <td><code>uint8</code></td>
+            <td>
+                <code><a class='link' href='#ConfigUnsigned8Type'>ConfigUnsigned8Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigValueType.uint16">
+            <td>3</td>
+            <td><code>uint16</code></td>
+            <td>
+                <code><a class='link' href='#ConfigUnsigned16Type'>ConfigUnsigned16Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigValueType.uint32">
+            <td>4</td>
+            <td><code>uint32</code></td>
+            <td>
+                <code><a class='link' href='#ConfigUnsigned32Type'>ConfigUnsigned32Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigValueType.uint64">
+            <td>5</td>
+            <td><code>uint64</code></td>
+            <td>
+                <code><a class='link' href='#ConfigUnsigned64Type'>ConfigUnsigned64Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigValueType.int8">
+            <td>6</td>
+            <td><code>int8</code></td>
+            <td>
+                <code><a class='link' href='#ConfigSigned8Type'>ConfigSigned8Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigValueType.int16">
+            <td>7</td>
+            <td><code>int16</code></td>
+            <td>
+                <code><a class='link' href='#ConfigSigned16Type'>ConfigSigned16Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigValueType.int32">
+            <td>8</td>
+            <td><code>int32</code></td>
+            <td>
+                <code><a class='link' href='#ConfigSigned32Type'>ConfigSigned32Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigValueType.int64">
+            <td>9</td>
+            <td><code>int64</code></td>
+            <td>
+                <code><a class='link' href='#ConfigSigned64Type'>ConfigSigned64Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigValueType.string">
+            <td>10</td>
+            <td><code>string</code></td>
+            <td>
+                <code><a class='link' href='#ConfigStringType'>ConfigStringType</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigValueType.vector">
+            <td>11</td>
+            <td><code>vector</code></td>
+            <td>
+                <code><a class='link' href='#ConfigVectorType'>ConfigVectorType</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### ConfigVectorElementType [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ConfigVectorElementType data-text="ConfigVectorElementType"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=94)*
+
+<p>Defines valid types for elements stored in a vector.
+This is different from <code>ConfigValueType</code> because vectors cannot store vectors.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigVectorElementType.bool">
+            <td>1</td>
+            <td><code>bool</code></td>
+            <td>
+                <code><a class='link' href='#ConfigBooleanType'>ConfigBooleanType</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigVectorElementType.uint8">
+            <td>2</td>
+            <td><code>uint8</code></td>
+            <td>
+                <code><a class='link' href='#ConfigUnsigned8Type'>ConfigUnsigned8Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigVectorElementType.uint16">
+            <td>3</td>
+            <td><code>uint16</code></td>
+            <td>
+                <code><a class='link' href='#ConfigUnsigned16Type'>ConfigUnsigned16Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigVectorElementType.uint32">
+            <td>4</td>
+            <td><code>uint32</code></td>
+            <td>
+                <code><a class='link' href='#ConfigUnsigned32Type'>ConfigUnsigned32Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigVectorElementType.uint64">
+            <td>5</td>
+            <td><code>uint64</code></td>
+            <td>
+                <code><a class='link' href='#ConfigUnsigned64Type'>ConfigUnsigned64Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigVectorElementType.int8">
+            <td>6</td>
+            <td><code>int8</code></td>
+            <td>
+                <code><a class='link' href='#ConfigSigned8Type'>ConfigSigned8Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigVectorElementType.int16">
+            <td>7</td>
+            <td><code>int16</code></td>
+            <td>
+                <code><a class='link' href='#ConfigSigned16Type'>ConfigSigned16Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigVectorElementType.int32">
+            <td>8</td>
+            <td><code>int32</code></td>
+            <td>
+                <code><a class='link' href='#ConfigSigned32Type'>ConfigSigned32Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigVectorElementType.int64">
+            <td>9</td>
+            <td><code>int64</code></td>
+            <td>
+                <code><a class='link' href='#ConfigSigned64Type'>ConfigSigned64Type</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="ConfigVectorElementType.string">
+            <td>10</td>
+            <td><code>string</code></td>
+            <td>
+                <code><a class='link' href='#ConfigStringType'>ConfigStringType</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### DebugRegistration [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DebugRegistration data-text="DebugRegistration"}
 *Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=79)*
 
@@ -2508,7 +2936,17 @@ component.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MONIKER_LENGTH">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CONFIG_KEY_MAX_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=15">CONFIG_KEY_MAX_SIZE</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Config keys can only consist of these many characters</p>
+
+</td>
+        </tr>
+    <tr id="MAX_MONIKER_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=8">MAX_MONIKER_LENGTH</a></td>
             <td>
                     <code>4096</code>
@@ -2562,7 +3000,22 @@ component.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="name">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConfigChecksum">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=12">ConfigChecksum</a></td>
+            <td>
+                <code>vector</code>[<code>32</code>]</td>
+            <td><p>A SHA-256 hash produced over a component's config interface.
+NOTE: 32 bytes is enough to encode a SHA-256 hash, max can be grown ABI-compatibly</p>
+
+</td>
+        </tr><tr id="ConfigKey">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=8">ConfigKey</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#CONFIG_KEY_MAX_SIZE'>CONFIG_KEY_MAX_SIZE</a></code>]</td>
+            <td><p>The string identifier for a config field.</p>
+
+</td>
+        </tr><tr id="name">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=10">name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NAME_LENGTH'>MAX_NAME_LENGTH</a></code>]</td>
