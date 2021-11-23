@@ -9,7 +9,7 @@ drivers_areas:
 - Connectivity
 - Clock
 - Display
-- Dma
+- DriverFramework
 - Ethernet
 - Firmware
 - Gpio
@@ -509,77 +509,86 @@ drivers_documentation:
   path: //src/devices/acpi/drivers/intel-thermal
   short_description: ACPI Intel thermal driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: test-bind-component
   path: //src/devices/bin/driver-index
-  short_description: Driver SDK driver-index test driver
+  short_description: Driver Framework driver-index test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: test-bind2-component
   path: //src/devices/bin/driver-index
-  short_description: Driver SDK driver-index test driver
+  short_description: Driver Framework driver-index test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: driver-host-restart-driver
   path: //src/devices/bin/driver_host
-  short_description: Driver SDK driver-host test driver
+  short_description: Driver Framework driver-host test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: driver-host-test-child-driver
   path: //src/devices/bin/driver_host
-  short_description: Driver SDK driver-host test driver
+  short_description: Driver Framework driver-host test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: driver-host-test-driver
   path: //src/devices/bin/driver_host
-  short_description: Driver SDK driver-host test driver
+  short_description: Driver Framework driver-host test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: unit-test-fail
   path: //src/devices/bin/driver_host
-  short_description: Driver SDK driver-host test driver
+  short_description: Driver Framework driver-host test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: unit-test-pass
   path: //src/devices/bin/driver_host
-  short_description: Driver SDK driver-host test driver
+  short_description: Driver Framework driver-host test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: test_driver
   path: //src/devices/bin/driver_host2
-  short_description: Driver SDK driver-host test driver
+  short_description: Driver Framework driver-host test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: test_not_driver
   path: //src/devices/bin/driver_host2
-  short_description: Driver SDK driver-host test driver
+  short_description: Driver Framework driver-host test driver
 - areas:
   - Block
   families:
@@ -1217,21 +1226,21 @@ drivers_documentation:
   path: //src/devices/i2c/drivers/intel-i2c
   short_description: ''
 - areas:
-  - Misc
+  - DriverFramework
   families: []
   manufacturer: ''
   models: []
   name: fragment
   path: //src/devices/internal/drivers/fragment
-  short_description: Driver SDK fragment driver
+  short_description: Driver Framework fragment driver
 - areas:
-  - Misc
+  - DriverFramework
   families: []
   manufacturer: ''
   models: []
   name: fragment.proxy
   path: //src/devices/internal/drivers/fragment
-  short_description: Driver SDK fragment proxy driver
+  short_description: Driver Framework fragment proxy driver
 - areas: []
   families: []
   manufacturer: ''
@@ -1632,157 +1641,176 @@ drivers_documentation:
   path: //src/devices/temperature/drivers/tmp112
   short_description: ''
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: test-autobind
   path: //src/devices/tests/autobind
-  short_description: Driver SDK autobind test driver
+  short_description: Driver Framework autobind test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: bind-fail-test-driver
   path: //src/devices/tests/bind-fail-test
-  short_description: Driver SDK bind test driver
+  short_description: Driver Framework bind test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: bind-test-v2-driver
   path: //src/devices/tests/bind-test-v2
-  short_description: Driver SDK Bind test driver
+  short_description: Driver Framework Bind test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: composite-driver-v1
   path: //src/devices/tests/composite-driver-v1
-  short_description: Driver SDK composite driver V1 test driver
+  short_description: Driver Framework composite driver V1 test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: test-root
   path: //src/devices/tests/composite-driver-v1/test-root
-  short_description: Driver SDK composite driver V1 test driver
+  short_description: Driver Framework composite driver V1 test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-environment-test
   path: //src/devices/tests/ddk-environment-test
-  short_description: Driver SDK environment test driver
+  short_description: Driver Framework environment test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-fallback-test
   path: //src/devices/tests/ddk-fallback-test
-  short_description: Driver SDK fallback test driver
+  short_description: Driver Framework fallback test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-not-fallback-test
   path: //src/devices/tests/ddk-fallback-test
-  short_description: Driver SDK fallback test driver
+  short_description: Driver Framework fallback test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-fallback-test-driver
   path: //src/devices/tests/ddk-fallback-test-v2
-  short_description: Driver SDK fallback test driver
+  short_description: Driver Framework fallback test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: fidl-async-llcpp-driver
   path: //src/devices/tests/ddk-fidl-test
-  short_description: Driver SDK FIDL test driver
+  short_description: Driver Framework FIDL test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: fidl-llcpp-driver
   path: //src/devices/tests/ddk-fidl-test
-  short_description: Driver SDK FIDL test driver
+  short_description: Driver Framework FIDL test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-firmware-test-driver
   path: //src/devices/tests/ddk-firmware-test
-  short_description: Driver SDK firmware test driver
+  short_description: Driver Framework firmware test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-instance-lifecycle-test-driver
   path: //src/devices/tests/ddk-instance-lifecycle-test
-  short_description: Driver SDK instance lifecycle test driver
+  short_description: Driver Framework instance lifecycle test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-lifecycle-test
   path: //src/devices/tests/ddk-lifecycle
-  short_description: Driver SDK lifecycle test driver
+  short_description: Driver Framework lifecycle test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-metadata-test-driver
   path: //src/devices/tests/ddk-metadata-test
-  short_description: Driver SDK metadata test driver
+  short_description: Driver Framework metadata test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-power-test
   path: //src/devices/tests/ddk-power
-  short_description: Driver SDK power test driver
+  short_description: Driver Framework power test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-power-test-child
   path: //src/devices/tests/ddk-power
-  short_description: Driver SDK power test driver
+  short_description: Driver Framework power test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-runcompatibilityhook-test
   path: //src/devices/tests/ddk-runcompatibilityhook
-  short_description: Driver SDK run compatibility test driver
+  short_description: Driver Framework run compatibility test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: ddk-runcompatibilityhook-test-child
   path: //src/devices/tests/ddk-runcompatibilityhook
-  short_description: Driver SDK run compatibility test driver
+  short_description: Driver Framework run compatibility test driver
 - areas: []
   families: []
   manufacturer: ''
@@ -1791,37 +1819,41 @@ drivers_documentation:
   path: //src/devices/tests/devfs_exporter
   short_description: ''
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: test-driver
   path: //src/devices/tests/device-watcher
-  short_description: Driver SDK device watcher test driver
+  short_description: Driver Framework device watcher test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: inspect-test
   path: //src/devices/tests/driver-inspect-test
-  short_description: Driver SDK inspect test driver
+  short_description: Driver Framework inspect test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: child
   path: //src/devices/tests/driver-runtime
-  short_description: Driver SDK driver runtime test driver
+  short_description: Driver Framework driver runtime test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: parent
   path: //src/devices/tests/driver-runtime
-  short_description: Driver SDK driver runtime test driver
+  short_description: Driver Framework driver runtime test driver
 - areas: []
   families: []
   manufacturer: ''
@@ -1837,61 +1869,68 @@ drivers_documentation:
   path: //src/devices/tests/dynamic_offers
   short_description: ''
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: child
   path: //src/devices/tests/fidl-protocol
-  short_description: Driver SDK FIDL test driver
+  short_description: Driver Framework FIDL test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: parent
   path: //src/devices/tests/fidl-protocol
-  short_description: Driver SDK FIDL test driver
+  short_description: Driver Framework FIDL test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: isolateddevmgr-test-driver
   path: //src/devices/tests/isolateddevmgr
-  short_description: Driver SDK isolated device manager test driver
+  short_description: Driver Framework isolated device manager test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: mock-device
   path: //src/devices/tests/mock-device
-  short_description: Driver SDK mock device test driver
+  short_description: Driver Framework mock device test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: string-bind-child
   path: //src/devices/tests/string-bind-test
-  short_description: Driver SDK bind test driver
+  short_description: Driver Framework bind test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: string-bind-parent
   path: //src/devices/tests/string-bind-test
-  short_description: Driver SDK bind test driver
+  short_description: Driver Framework bind test driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: sysdev
   path: //src/devices/tests/sysdev
-  short_description: Driver SDK sysdev test driver
+  short_description: Driver Framework sysdev test driver
 - areas: []
   families: []
   manufacturer: ''
@@ -2275,13 +2314,14 @@ drivers_documentation:
   path: //src/graphics/drivers/virtio
   short_description: Virtio emulation GPU driver
 - areas:
+  - DriverFramework
   - Test
   families: []
   manufacturer: ''
   models: []
   name: crash-device
   path: //src/lib/isolated_devmgr
-  short_description: Driver SDK isolated-devmgr crash test driver
+  short_description: Driver Framework isolated-devmgr crash test driver
 - areas:
   - Media
   - Audio
