@@ -20,6 +20,7 @@ drivers_areas:
 - Media
 - Misc
 - Nand
+- Networking
 - Openthread
 - Pci
 - Platform
@@ -139,118 +140,200 @@ drivers_documentation:
   name: bt-hci-mediatek
   path: //src/connectivity/bluetooth/hci/vendor/mediatek
   short_description: ''
-- areas: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - S912
   name: aml-ethernet-s912
   path: //src/connectivity/ethernet/drivers/aml-ethernet-s912
-  short_description: ''
-- areas: []
+  short_description: AMLogic S912 ethernet driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  - Usb
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: ASIX
+  models:
+  - AX88179
   name: asix-88179
   path: //src/connectivity/ethernet/drivers/asix-88179
-  short_description: ''
-- areas: []
+  short_description: USB ASIX AX88179 ethernet driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  - Test
+  - Usb
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: ASIX
+  models:
+  - AX88179
   name: fake-asix-88179
   path: //src/connectivity/ethernet/drivers/asix-88179
-  short_description: ''
-- areas: []
+  short_description: USB ASIX AX88179 ethernet test driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  - Usb
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: ASIX
+  models:
+  - 88772b
   name: asix-88772b
   path: //src/connectivity/ethernet/drivers/asix-88772b
-  short_description: ''
-- areas: []
+  short_description: USB ASIX 88772b ethernet adapter driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
   families: []
-  manufacturer: ''
+  manufacturer: Designware
   models: []
   name: dwmac
   path: //src/connectivity/ethernet/drivers/dwmac
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Designware ethernet MAC driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: ethernet
   path: //src/connectivity/ethernet/drivers/ethernet
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Ethernet implementation core driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: netdevice-migration
   path: //src/connectivity/ethernet/drivers/ethernet/netdevice-migration
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Shim driver for migration from core ethernet to core network
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  - Test
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: ethertap
   path: //src/connectivity/ethernet/drivers/ethertap
-  short_description: ''
-- areas: []
+  short_description: Ethernet TAP test driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Realtek
+  models:
+  - 8211f
   name: realtek-8211f
   path: //src/connectivity/ethernet/drivers/realtek-8211f
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Realtek 8211f ethernet driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  - Usb
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: rndis-function
   path: //src/connectivity/ethernet/drivers/rndis-function
-  short_description: ''
-- areas: []
-  families: []
+  short_description: USB RNDIS ethernet driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  - Usb
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: rndis-host
   path: //src/connectivity/ethernet/drivers/rndis-host
-  short_description: ''
-- areas: []
-  families: []
+  short_description: USB RNDIS miscellaneous ethernet driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  - Usb
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: usb-cdc-ecm
   path: //src/connectivity/ethernet/drivers/usb-cdc-ecm
-  short_description: ''
-- areas: []
-  families: []
+  short_description: USB CDC ECM ethernet driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  - Usb
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: usb-cdc-function
   path: //src/connectivity/ethernet/drivers/usb-cdc-function
-  short_description: ''
-- areas: []
-  families: []
+  short_description: USB CDC function ethernet driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  - Pci
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: virtio_ethernet
   path: //src/connectivity/ethernet/drivers/virtio
-  short_description: ''
-- areas: []
+  short_description: PCI Virtio ethernet driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  - Pci
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Realtek
+  models:
+  - RTL8111
   name: realtek-8111
   path: //src/connectivity/ethernet/drivers/realtek-8111
-  short_description: ''
-- areas: []
-  families: []
+  short_description: PCI Realtek RTL8111 ethernet driver
+- areas:
+  - Connectivity
+  - Networking
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: network-device
   path: //src/connectivity/network/drivers/network-device
-  short_description: ''
+  short_description: Core network device driver
 - areas:
   - Openthread
   families: []
@@ -2524,10 +2607,13 @@ drivers_documentation:
   name: my-driver-cpp
   path: //tools/create/goldens/my-driver-cpp
   short_description: <Please add a description of this driver here>
-- areas: []
+- areas:
+  - Connectivity
+  - Ethernet
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Intel
+  models:
+  - e1000
   name: e1000
   path: //zircon/third_party/dev/ethernet/e1000
-  short_description: ''
+  short_description: FreeBSD Intel ethernet driver
