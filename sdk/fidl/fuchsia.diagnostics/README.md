@@ -120,11 +120,17 @@ in the system.</p>
 
 ### RegisterInterest {#LogSettings.RegisterInterest}
 
-<p>Requests a change in interest for the matched components.
-Sending new requests will apply the new interest to the matched
-components without undoing the previous request effects.
-TODO(fxbug.dev/88205): All effects of this method are reverted as soon as the protocol
-is closed.</p>
+<p>Requests a change in interest for the matched components.</p>
+<p>Each component holds a set of requested interests.</p>
+<p>When a new request on LogSettings#RegisterInterest is received,
+the sets for matched components receive the new minimum interest.
+If the interest is less than the previous minimum interest, then a
+<code>RegisterInterest</code> request is sent with the new minimum interest.</p>
+<p>If a connection to <code>LogSettings</code> sends another <code>RegisterInterest</code>
+request, its previous interest request will be undone.</p>
+<p>When the connection to <code>LogSettings</code> is finished, the interests are
+undone. Each matched component minimum interest is updated with the
+new minimum interest in the set.</p>
 
 
 #### Request {#LogSettings.RegisterInterest_Request}
