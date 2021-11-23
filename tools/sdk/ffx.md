@@ -2143,7 +2143,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu shutdown [-d <vdl-path>] [--launched-proto <launched-proto>] [--sdk]
+Usage: ffx emu shutdown [<name>] [--all]
 
 Shutdown running Fuchsia emulator.
 
@@ -2153,12 +2153,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -d, --vdl-path    device_launcher binary location. Defaults to looking in
-                    prebuilt/vdl/device_launcher
-  --launched-proto  required, file containing device_launcher process artifact
-                    location.
-  --sdk             running in fuchsia sdk (not inside the fuchsia code
-                    repository)
+  --all             shutdown and clean up all emulator instances running on the
+                    device.
   --help            display usage information
 
 ```
