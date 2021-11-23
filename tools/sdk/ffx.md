@@ -1631,6 +1631,7 @@ __Commands:__
   list              List drivers
   list-devices      List devices
   list-hosts        List driver hosts and drivers loaded within them
+  lsblk             Prints out block device info
   lspci             Prints out pci device info
   lsusb             Print the device tree of the target to stdout
   register          Informs the driver manager that a new driver package is
@@ -1909,6 +1910,32 @@ Examples:
 
 Error codes:
   1 Failed to connect to the driver development service
+
+```
+
+### lsblk
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver lsblk
+
+Prints out block device info
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To show the all block devices:
+  
+      $ ffx driver lsblk
+
+Error codes:
+  1 Failed to connect to the device manager service
 
 ```
 
