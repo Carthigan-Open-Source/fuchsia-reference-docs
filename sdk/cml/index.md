@@ -551,3 +551,29 @@ Contains metadata that components may interpret for their own purposes. The comp
 framework enforces no schema for this section, but third parties may expect their facets to
 adhere to a particular schema.
 
+### `config` {#config}
+
+_`object` (optional)_
+
+A JSON object containing all configuration fields for this component. Each field must have
+a key and a value type.
+
+Example:
+
+```json5
+config: {
+    debug_mode: {
+        type: "bool"
+    },
+    tags: {
+        type: "vector",
+        max_count: 10,
+        element: {
+            type: "string",
+            max_size: 20
+        }
+    }
+}
+```
+TODO(87560): Write detailed syntax for the `config` section
+
