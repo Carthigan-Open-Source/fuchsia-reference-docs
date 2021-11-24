@@ -1116,16 +1116,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: test-rpmb
-  path: //src/devices/bus/drivers/platform/test
-  short_description: Platform bus test driver
-- areas:
-  - Bus
-  - Platform
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: test-spi
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
