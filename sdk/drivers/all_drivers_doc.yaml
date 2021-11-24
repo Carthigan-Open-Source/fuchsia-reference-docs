@@ -1259,6 +1259,13 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: chromiumos-ec-core
+  path: //src/devices/mcu/drivers/chromiumos-ec-core
+  short_description: ''
+- areas: []
+  families: []
+  manufacturer: ''
+  models: []
   name: chromiumos-ec-lpc
   path: //src/devices/mcu/drivers/chromiumos-ec-lpc
   short_description: ''
