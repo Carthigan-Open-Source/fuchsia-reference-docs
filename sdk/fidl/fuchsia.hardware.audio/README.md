@@ -114,6 +114,25 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
             </td>
         </tr></table>
 
+### GetProcessingElements {#Codec.GetProcessingElements}
+
+<p>Returns a vector of supported Processing Elements.</p>
+
+
+#### Request {#Codec.GetProcessingElements_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Codec.GetProcessingElements_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_GetProcessingElements_Result'>SignalProcessing_GetProcessingElements_Result</a></code>
+            </td>
+        </tr></table>
+
 ### IsBridgeable {#Codec.IsBridgeable}
 
 <p>Retrieves bridgeable mode from a codec.</p>
@@ -410,6 +429,25 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#HealthState'>HealthState</a></code>
+            </td>
+        </tr></table>
+
+### GetProcessingElements {#Dai.GetProcessingElements}
+
+<p>Returns a vector of supported Processing Elements.</p>
+
+
+#### Request {#Dai.GetProcessingElements_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Dai.GetProcessingElements_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_GetProcessingElements_Result'>SignalProcessing_GetProcessingElements_Result</a></code>
             </td>
         </tr></table>
 
@@ -725,6 +763,32 @@ Must be delivered with timestamps that are monotonically increasing.</p>
             </td>
         </tr></table>
 
+## SignalProcessing {#SignalProcessing}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=14)*
+
+<p>For an overview see
+<a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/signal_processing">[Signal Processing Interface]</a>.</p>
+
+
+### GetProcessingElements {#SignalProcessing.GetProcessingElements}
+
+<p>Returns a vector of supported Processing Elements.</p>
+
+
+#### Request {#SignalProcessing.GetProcessingElements_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#SignalProcessing.GetProcessingElements_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_GetProcessingElements_Result'>SignalProcessing_GetProcessingElements_Result</a></code>
+            </td>
+        </tr></table>
+
 ## StreamConfig {#StreamConfig}
 *Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=205)*
 
@@ -776,6 +840,25 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#HealthState'>HealthState</a></code>
+            </td>
+        </tr></table>
+
+### GetProcessingElements {#StreamConfig.GetProcessingElements}
+
+<p>Returns a vector of supported Processing Elements.</p>
+
+
+#### Request {#StreamConfig.GetProcessingElements_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#StreamConfig.GetProcessingElements_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_GetProcessingElements_Result'>SignalProcessing_GetProcessingElements_Result</a></code>
             </td>
         </tr></table>
 
@@ -928,7 +1011,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=133)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=136)*
 
 
 
@@ -946,7 +1029,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=142)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=145)*
 
 
 
@@ -1162,7 +1245,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetDaiFormats_Response  {#Dai_GetDaiFormats_Response data-text="Dai_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=46)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=49)*
 
 
 
@@ -1180,7 +1263,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetRingBufferFormats_Response  {#Dai_GetRingBufferFormats_Response data-text="Dai_GetRingBufferFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=54)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=57)*
 
 
 
@@ -1338,6 +1421,24 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
             <td><code>set_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SignalProcessing_GetProcessingElements_Response  {#SignalProcessing_GetProcessingElements_Response data-text="SignalProcessing_GetProcessingElements_Response"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=16)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SignalProcessing_GetProcessingElements_Response.processing_elements">
+            <td><code>processing_elements</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ProcessingElement'>ProcessingElement</a>&gt;[64]</code>
             </td>
             <td>
 </td>
@@ -1947,6 +2048,18 @@ additional bits will be ignored. Required.</p>
 </td>
         </tr></table>
 
+### ProcessingElement  {#ProcessingElement data-text="ProcessingElement"}
+
+
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=10)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
 ### RingBufferProperties  {#RingBufferProperties data-text="RingBufferProperties"}
 
 
@@ -2189,7 +2302,7 @@ system wide entity. Required.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=133)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=136)*
 
 
 
@@ -2213,7 +2326,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=142)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=145)*
 
 
 
@@ -2264,7 +2377,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### Dai_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetDaiFormats_Result data-text="Dai_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=46)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=49)*
 
 
 
@@ -2288,7 +2401,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### Dai_GetRingBufferFormats_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetRingBufferFormats_Result data-text="Dai_GetRingBufferFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=54)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=57)*
 
 
 
@@ -2350,6 +2463,30 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="RingBuffer_SetActiveChannels_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### SignalProcessing_GetProcessingElements_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_GetProcessingElements_Result data-text="SignalProcessing_GetProcessingElements_Result"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=16)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SignalProcessing_GetProcessingElements_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_GetProcessingElements_Response'>SignalProcessing_GetProcessingElements_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="SignalProcessing_GetProcessingElements_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
@@ -2476,6 +2613,15 @@ system wide entity. Required.</p>
         </tr>
     <tr id="MAX_COUNT_FORMATS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=18">MAX_COUNT_FORMATS</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td>
+</td>
+        </tr>
+    <tr id="MAX_COUNT_PROCESSING_ELEMENTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=8">MAX_COUNT_PROCESSING_ELEMENTS</a></td>
             <td>
                     <code>64</code>
                 </td>
