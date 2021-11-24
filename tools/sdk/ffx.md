@@ -10207,7 +10207,8 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   lock              Locks a fastboot target.
-  unlock            Locks a fastboot target.
+  unlock            Unlocks a fastboot target.
+  boot              RAM boots a fastboot target.
 
 Examples:
   To flash a specific image:
@@ -10241,6 +10242,29 @@ Notes:
 
 ```
 
+#### boot
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target flash boot [-z <zbi>] [-v <vbmeta>] [-s <slot>]
+
+RAM boots a fastboot target.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -z, --zbi         optional zbi image file path to use
+  -v, --vbmeta      optional vbmeta image file path to use
+  -s, --slot        slot corresponding to partitions in the flash manifest -
+                    
+only used if zbi and vbmeta files are not present
+  --help            display usage information
+
+```
+
 #### lock
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -10265,7 +10289,7 @@ __Options:__
 
 Usage: ffx target flash unlock [-c <cred>] [--force]
 
-Locks a fastboot target.
+Unlocks a fastboot target.
 
 ```
 
