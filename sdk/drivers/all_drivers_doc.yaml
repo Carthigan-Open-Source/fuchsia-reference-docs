@@ -1322,27 +1322,30 @@ drivers_documentation:
   name: lite-on
   path: //src/devices/light-sensor/drivers/lite-on
   short_description: ''
-- areas: []
+- areas:
+  - Misc
   families: []
   manufacturer: ''
   models: []
   name: chromiumos-ec-core
   path: //src/devices/mcu/drivers/chromiumos-ec-core
-  short_description: ''
-- areas: []
+  short_description: Chromium OS Embedded Controller transport independent driver
+- areas:
+  - Misc
   families: []
   manufacturer: ''
   models: []
   name: chromiumos-ec-lpc
   path: //src/devices/mcu/drivers/chromiumos-ec-lpc
-  short_description: ''
-- areas: []
+  short_description: Chromium OS Embedded Controller LPC bus driver
+- areas:
+  - Misc
   families: []
-  manufacturer: ''
+  manufacturer: Khadas
   models: []
   name: vim3-mcu
   path: //src/devices/mcu/drivers/vim3-mcu
-  short_description: ''
+  short_description: Khadas VIM3 MCU driver
 - areas: []
   families: []
   manufacturer: ''
@@ -1618,13 +1621,16 @@ drivers_documentation:
   name: intel-rtc
   path: //src/devices/rtc/drivers/intel-rtc
   short_description: ''
-- areas: []
+- areas:
+  - Misc
   families: []
   manufacturer: ''
-  models: []
+  models:
+  - S950D2
+  - T931
   name: aml-securemem
   path: //src/devices/securemem/drivers/aml-securemem
-  short_description: ''
+  short_description: AMLogic secure memory driver
 - areas: []
   families: []
   manufacturer: ''
@@ -1709,20 +1715,26 @@ drivers_documentation:
   name: spi
   path: //src/devices/spi/drivers/spi
   short_description: ''
-- areas: []
-  families: []
+- areas:
+  - Misc
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: sysmem
   path: //src/devices/sysmem/drivers/sysmem
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Sysmem shared memory driver
+- areas:
+  - Misc
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: optee
   path: //src/devices/tee/drivers/optee
-  short_description: ''
+  short_description: Optee driver
 - areas: []
   families: []
   manufacturer: ''
@@ -1908,13 +1920,15 @@ drivers_documentation:
   name: ddk-runcompatibilityhook-test-child
   path: //src/devices/tests/ddk-runcompatibilityhook
   short_description: Driver Framework run compatibility test driver
-- areas: []
+- areas:
+  - DriverFramework
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: root
   path: //src/devices/tests/devfs_exporter
-  short_description: ''
+  short_description: Driver Framework devfs exporter integration test driver
 - areas:
   - DriverFramework
   - Test
@@ -1951,20 +1965,24 @@ drivers_documentation:
   name: parent
   path: //src/devices/tests/driver-runtime
   short_description: Driver Framework driver runtime test driver
-- areas: []
+- areas:
+  - DriverFramework
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: leaf
   path: //src/devices/tests/dynamic_offers
-  short_description: ''
-- areas: []
+  short_description: Driver Framework leaf dynamic offers integration test driver
+- areas:
+  - DriverFramework
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: root
   path: //src/devices/tests/dynamic_offers
-  short_description: ''
+  short_description: Driver Framework root dynamic offers integration test driver
 - areas:
   - DriverFramework
   - Test
@@ -2049,20 +2067,25 @@ drivers_documentation:
   name: astro-thermistor
   path: //src/devices/thermal/drivers/aml-thermistor
   short_description: ''
-- areas: []
+- areas:
+  - Misc
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Google
+  models:
+  - cr50
   name: cr50-spi-driver
   path: //src/devices/tpm/drivers/cr50-spi
-  short_description: ''
-- areas: []
-  families: []
+  short_description: cr50 security chip driver
+- areas:
+  - Misc
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: tpm-driver
   path: //src/devices/tpm/drivers/tpm
-  short_description: ''
+  short_description: TPM core driver
 - areas:
   - USB
   families: []
@@ -2194,13 +2217,14 @@ drivers_documentation:
   name: usb-hci-test-driver
   path: //src/devices/usb/tests/usb-hci-test
   short_description: USB HCI test driver
-- areas: []
+- areas:
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: log-test-driver
   path: //src/diagnostics/validator/logs/ddk/log-test-driver
-  short_description: ''
+  short_description: Logging test driver
 - areas:
   - Display
   families: []
