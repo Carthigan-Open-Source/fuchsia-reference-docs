@@ -20,13 +20,14 @@ drivers_areas:
 - Kernel
 - Media
 - Misc
-- Nand
+- NAND
 - Networking
 - Openthread
 - PCI
 - Platform
 - Power
 - Spi
+- Storage
 - Telephony
 - Test
 - Thermal
@@ -582,6 +583,7 @@ drivers_documentation:
   short_description: Driver Framework driver-host test driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -592,6 +594,7 @@ drivers_documentation:
   short_description: PCI AHCI controller driver
 - areas:
   - Block
+  - Storage
   families: []
   manufacturer: AMLogic
   models: []
@@ -600,6 +603,7 @@ drivers_documentation:
   short_description: AMLogic SDMMC block driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -610,6 +614,7 @@ drivers_documentation:
   short_description: Block verifier driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -620,6 +625,7 @@ drivers_documentation:
   short_description: Partition map driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -630,6 +636,7 @@ drivers_documentation:
   short_description: Core block driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -640,6 +647,7 @@ drivers_documentation:
   short_description: Flash Translation Layer for NAND devices driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -650,6 +658,7 @@ drivers_documentation:
   short_description: GUID Partition Table driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -660,6 +669,7 @@ drivers_documentation:
   short_description: Master Boot Record partitions manager driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -670,6 +680,7 @@ drivers_documentation:
   short_description: NVMe controller driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -680,6 +691,7 @@ drivers_documentation:
   short_description: PCI SDHCI driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -690,6 +702,7 @@ drivers_documentation:
   short_description: RAM disk driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -700,6 +713,7 @@ drivers_documentation:
   short_description: SDHCI driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -710,6 +724,7 @@ drivers_documentation:
   short_description: SDMMC driver
 - areas:
   - Block
+  - Storage
   - USB
   families:
   - generic
@@ -721,6 +736,7 @@ drivers_documentation:
   short_description: USB Mass Storage function driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -731,6 +747,7 @@ drivers_documentation:
   short_description: USB mass storage driver
 - areas:
   - Block
+  - Storage
   families: []
   manufacturer: ''
   models: []
@@ -739,6 +756,7 @@ drivers_documentation:
   short_description: Virtio emulation block driver
 - areas:
   - Block
+  - Storage
   families: []
   manufacturer: ''
   models: []
@@ -747,6 +765,7 @@ drivers_documentation:
   short_description: Virtio emulation SCSI block driver
 - areas:
   - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
@@ -1348,55 +1367,78 @@ drivers_documentation:
   name: usb-harriet
   path: //src/devices/ml/drivers/usb-harriet
   short_description: ''
-- areas: []
+- areas:
+  - NAND
+  - Storage
   families: []
-  manufacturer: ''
+  manufacturer: AMLogic
   models: []
   name: aml-rawnand
   path: //src/devices/nand/drivers/aml-rawnand
-  short_description: ''
-- areas: []
-  families: []
+  short_description: AMLogic raw NAND device driver
+- areas:
+  - NAND
+  - Storage
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: nand-broker
   path: //src/devices/nand/drivers/broker
-  short_description: ''
-- areas: []
+  short_description: NAND broker serializer driver
+- areas:
+  - NAND
+  - Storage
   families: []
-  manufacturer: ''
+  manufacturer: Intel
   models: []
   name: intel-spi-flash
   path: //src/devices/nand/drivers/intel-spi-flash
-  short_description: ''
-- areas: []
-  families: []
+  short_description: PCI Intel SPI flash driver
+- areas:
+  - NAND
+  - Storage
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: nand
   path: //src/devices/nand/drivers/nand
-  short_description: ''
-- areas: []
-  families: []
+  short_description: NAND core driver
+- areas:
+  - NAND
+  - Storage
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: nandpart
   path: //src/devices/nand/drivers/nandpart
-  short_description: ''
-- areas: []
-  families: []
+  short_description: NAND low-level partitioning driver
+- areas:
+  - Storage
+  - Test
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: ram-nand
   path: //src/devices/nand/drivers/ram-nand
-  short_description: ''
-- areas: []
-  families: []
+  short_description: RAM based testing raw NAND driver
+- areas:
+  - Storage
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: skip-block
   path: //src/devices/nand/drivers/skip-block
-  short_description: ''
+  short_description: NAND skip bad blocks driver
 - areas: []
   families: []
   manufacturer: ''
@@ -2549,13 +2591,16 @@ drivers_documentation:
   name: virtual_audio_driver
   path: //src/media/audio/drivers/virtual_audio
   short_description: Virtual audio driver used for integration testing
-- areas: []
-  families: []
+- areas:
+  - Storage
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: fvm
   path: //src/storage/fvm/driver
-  short_description: ''
+  short_description: Driver for the Fuchsia Volume Manager
 - areas:
   - Display
   families: []
