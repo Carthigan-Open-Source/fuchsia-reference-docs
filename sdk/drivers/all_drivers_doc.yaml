@@ -79,69 +79,99 @@ drivers_documentation:
   name: imx227
   path: //src/camera/drivers/sensors/imx227
   short_description: Sony IMX227 image sensor driver
-- areas: []
-  families: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: bt-host
   path: //src/connectivity/bluetooth/core/bt-host
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Bluetooth HCI driver
+- areas:
+  - Bluetooth
+  - Connectivity
+  - Test
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: bt-hci-emulator
   path: //src/connectivity/bluetooth/hci/emulator
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Bluetooth HCI controller emulator driver for integration tests
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: bt-hci-passthrough
   path: //src/connectivity/bluetooth/hci/passthrough
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Bluetooth HCI transport passthrough driver
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: bt-transport-uart
   path: //src/connectivity/bluetooth/hci/transport/uart
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Bluetooth HCI UART driver
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: bt-transport-usb
   path: //src/connectivity/bluetooth/hci/transport/usb
-  short_description: ''
-- areas: []
+  short_description: Bluetooth HCI USB driver
+- areas:
+  - Bluetooth
+  - Connectivity
   families: []
-  manufacturer: ''
+  manufacturer: Atheros
   models: []
   name: bt-hci-atheros
   path: //src/connectivity/bluetooth/hci/vendor/atheros
-  short_description: ''
-- areas: []
+  short_description: Atheros Bluetooth USB HCI driver
+- areas:
+  - Bluetooth
+  - Connectivity
   families: []
-  manufacturer: ''
+  manufacturer: Broadcom
   models: []
   name: bt-hci-broadcom
   path: //src/connectivity/bluetooth/hci/vendor/broadcom
-  short_description: ''
-- areas: []
+  short_description: Broadcom Bluetooth HCI driver
+- areas:
+  - Bluetooth
+  - Connectivity
   families: []
-  manufacturer: ''
+  manufacturer: Intel
   models: []
   name: bt-hci-intel
   path: //src/connectivity/bluetooth/hci/vendor/intel
-  short_description: ''
-- areas: []
+  short_description: Intel Bluetooth USB HCI driver
+- areas:
+  - Bluetooth
+  - Connectivity
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Mediatek
+  models:
+  - MT7668
   name: bt-hci-mediatek
   path: //src/connectivity/bluetooth/hci/vendor/mediatek
-  short_description: ''
+  short_description: Mediatek Bluetooth HCI driver
 - areas:
   - Connectivity
   - Ethernet
@@ -409,69 +439,107 @@ drivers_documentation:
   name: qmi-function
   path: //src/connectivity/telephony/tests/fake-drivers/usb-qmi-function
   short_description: Qualcomm QMI fake telephony driver
-- areas: []
-  families: []
+- areas:
+  - Connectivity
+  - Test
+  - Wlan
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: wlanphy-testdev
   path: //src/connectivity/wlan/drivers/testing
-  short_description: ''
-- areas: []
+  short_description: WLAN PHY layer testing driver
+- areas:
+  - Connectivity
+  - Wlan
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Qualcomm
+  models:
+  - ath10k
   name: ath10k
   path: //src/connectivity/wlan/drivers/third_party/atheros/ath10k
-  short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
-  models: []
+  short_description: Qualcomm Atheros ath10k WLAN driver
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - brcmfmac
+  manufacturer: Broadcom
+  models:
+  - BCM4329
   name: brcmfmac
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
-  short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
-  models: []
+  short_description: Broadcom BCM43xx FullMAC WLAN driver
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - iwlwifi
+  manufacturer: Intel
+  models:
+  - '7265'
+  - '8265'
+  - '9260'
   name: iwlwifi
   path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Intel WLAN SoftMAC driver
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: wlan
   path: //src/connectivity/wlan/drivers/wlan
-  short_description: ''
-- areas: []
-  families: []
+  short_description: WLAN SoftMAC driver
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: wlanif
   path: //src/connectivity/wlan/drivers/wlanif
-  short_description: ''
-- areas: []
-  families: []
+  short_description: WLAN FullMAC driver
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: wlanphy
   path: //src/connectivity/wlan/drivers/wlanphy
-  short_description: ''
-- areas: []
-  families: []
+  short_description: WLAN PHY layer driver
+- areas:
+  - Connectivity
+  - Test
+  - Wlan
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: wlantap
   path: //src/connectivity/wlan/testing/wlantap-driver
-  short_description: ''
-- areas: []
+  short_description: WLAN TAP testing driver
+- areas:
+  - Connectivity
+  - Test
+  - Wlan
   families: []
-  manufacturer: ''
+  manufacturer: Broadcom
   models: []
   name: brcmfmac-test
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
-  short_description: ''
+  short_description: Broadcom BCM43xx FullMAC WLAN testing driver
 - areas:
   - Acpi
   families:
@@ -809,7 +877,6 @@ drivers_documentation:
   short_description: Nelson board driver
 - areas:
   - Board
-  - Test
   families: []
   manufacturer: ''
   models: []
@@ -2768,7 +2835,6 @@ drivers_documentation:
   short_description: USB HID fake driver
 - areas:
   - Input
-  - Test
   families: []
   manufacturer: ''
   models: []
