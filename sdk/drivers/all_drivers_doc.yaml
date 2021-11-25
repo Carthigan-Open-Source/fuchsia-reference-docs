@@ -31,7 +31,7 @@ drivers_areas:
 - Test
 - Thermal
 - Uart
-- Usb
+- USB
 - Wlan
 drivers_documentation:
 - areas:
@@ -156,7 +156,6 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  - Usb
   families: []
   manufacturer: ASIX
   models:
@@ -169,7 +168,6 @@ drivers_documentation:
   - Ethernet
   - Networking
   - Test
-  - Usb
   families: []
   manufacturer: ASIX
   models:
@@ -181,7 +179,6 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  - Usb
   families: []
   manufacturer: ASIX
   models:
@@ -251,7 +248,6 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  - Usb
   families:
   - generic
   manufacturer: ''
@@ -264,7 +260,6 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  - Usb
   families:
   - generic
   manufacturer: ''
@@ -277,7 +272,6 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  - Usb
   families:
   - generic
   manufacturer: ''
@@ -290,7 +284,6 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  - Usb
   families:
   - generic
   manufacturer: ''
@@ -303,7 +296,6 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  - PCI
   families:
   - generic
   manufacturer: ''
@@ -391,7 +383,6 @@ drivers_documentation:
   short_description: Qualcomm QMI telephony fake driver
 - areas:
   - Telephony
-  - Usb
   families: []
   manufacturer: Qualcomm
   models:
@@ -719,7 +710,7 @@ drivers_documentation:
   short_description: SDMMC driver
 - areas:
   - Block
-  - Usb
+  - USB
   families:
   - generic
   manufacturer: ''
@@ -1963,104 +1954,137 @@ drivers_documentation:
   name: tpm-driver
   path: //src/devices/tpm/drivers/tpm
   short_description: ''
-- areas: []
+- areas:
+  - USB
   families: []
-  manufacturer: ''
+  manufacturer: AMLogic
   models: []
   name: aml-usb-phy-v2
   path: //src/devices/usb/drivers/aml-usb-phy-v2
-  short_description: ''
-- areas: []
+  short_description: AMLogic USB PHY driver
+- areas:
+  - USB
   families: []
-  manufacturer: ''
+  manufacturer: Designware
   models: []
   name: dwc2
   path: //src/devices/usb/drivers/dwc2
-  short_description: ''
-- areas: []
+  short_description: Designware USB DCI driver
+- areas:
+  - USB
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - S905D3
   name: nelson-usb-phy
   path: //src/devices/usb/drivers/nelson-usb-phy
-  short_description: ''
-- areas: []
-  families: []
+  short_description: AMLogic USB PHY driver for Nelson
+- areas:
+  - USB
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: usb-bus
   path: //src/devices/usb/drivers/usb-bus
-  short_description: ''
-- areas: []
-  families: []
+  short_description: USB bus core driver
+- areas:
+  - USB
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: usb-composite
   path: //src/devices/usb/drivers/usb-composite
-  short_description: ''
-- areas: []
-  families: []
+  short_description: USB composite core driver
+- areas:
+  - USB
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: usb-dfu
   path: //src/devices/usb/drivers/usb-dfu
-  short_description: ''
-- areas: []
-  families: []
+  short_description: USB Device Firmware Upgrade standard driver
+- areas:
+  - USB
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: usb-hub
   path: //src/devices/usb/drivers/usb-hub
-  short_description: ''
-- areas: []
-  families: []
+  short_description: USB hub driver
+- areas:
+  - USB
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: usb-peripheral
   path: //src/devices/usb/drivers/usb-peripheral
-  short_description: ''
-- areas: []
+  short_description: USB peripheral driver
+- areas:
+  - USB
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: usb-peripheral-test
   path: //src/devices/usb/drivers/usb-peripheral-test
-  short_description: ''
-- areas: []
-  families: []
+  short_description: USB peripheral test driver
+- areas:
+  - USB
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: usb-virtual-bus
   path: //src/devices/usb/drivers/usb-virtual-bus
-  short_description: ''
-- areas: []
+  short_description: USB virtual bus driver
+- areas:
+  - USB
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: virtual-bus-tester
   path: //src/devices/usb/drivers/usb-virtual-bus
-  short_description: ''
-- areas: []
+  short_description: USB virtual test driver
+- areas:
+  - USB
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: virtual-bus-tester-function
   path: //src/devices/usb/drivers/usb-virtual-bus
-  short_description: ''
-- areas: []
-  families: []
+  short_description: USB virtual test driver
+- areas:
+  - USB
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: xhci
   path: //src/devices/usb/drivers/xhci
-  short_description: ''
-- areas: []
+  short_description: USB XHCI driver
+- areas:
+  - USB
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: usb-hci-test-driver
   path: //src/devices/usb/tests/usb-hci-test
-  short_description: ''
+  short_description: USB HCI test driver
 - areas: []
   families: []
   manufacturer: ''
@@ -2506,7 +2530,7 @@ drivers_documentation:
 - areas:
   - Media
   - Audio
-  - Usb
+  - USB
   families:
   - generic
   manufacturer: ''
@@ -2668,7 +2692,7 @@ drivers_documentation:
   short_description: ACPI I2C HID driver
 - areas:
   - Input
-  - Usb
+  - USB
   families:
   - generic
   manufacturer: ''
@@ -2680,19 +2704,17 @@ drivers_documentation:
 - areas:
   - Input
   - Test
-  - Usb
-  families:
-  - generic
+  - USB
+  families: []
   manufacturer: ''
-  models:
-  - generic
+  models: []
   name: usb-one-endpoint-hid-fake-usb
   path: //src/ui/input/drivers/usb-hid
   short_description: USB HID fake driver
 - areas:
   - Input
   - Test
-  - Usb
+  - USB
   families: []
   manufacturer: ''
   models: []
