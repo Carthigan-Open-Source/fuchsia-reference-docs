@@ -33,7 +33,7 @@ drivers_areas:
 - Telephony
 - Test
 - Thermal
-- Uart
+- UART
 - USB
 - Wlan
 drivers_documentation:
@@ -1688,69 +1688,87 @@ drivers_documentation:
   name: aml-securemem
   path: //src/devices/securemem/drivers/aml-securemem
   short_description: AMLogic secure memory driver
-- areas: []
+- areas:
+  - UART
   families: []
-  manufacturer: ''
+  manufacturer: AMLogic
   models: []
   name: aml-uart
   path: //src/devices/serial/drivers/aml-uart
-  short_description: ''
-- areas: []
+  short_description: AMLogic serial driver
+- areas:
+  - Misc
   families: []
   manufacturer: ''
   models: []
   name: ftdi
   path: //src/devices/serial/drivers/ftdi
-  short_description: ''
-- areas: []
+  short_description: FTDI driver
+- areas:
+  - Misc
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: ftdi-fake-usb
   path: //src/devices/serial/drivers/ftdi
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Fake USB FTDI driver
+- areas:
+  - UART
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: serial
   path: //src/devices/serial/drivers/serial
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Serial core driver
+- areas:
+  - UART
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: serial-async
   path: //src/devices/serial/drivers/serial-async
-  short_description: ''
-- areas: []
+  short_description: Serial async core driver
+- areas:
+  - UART
   families: []
   manufacturer: ''
-  models: []
+  models:
+  - '16550'
   name: uart16550
   path: //src/devices/serial/drivers/uart16550
-  short_description: ''
-- areas: []
+  short_description: UART 16550 driver
+- areas:
+  - UART
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: fake-usb-cdc-acm
   path: //src/devices/serial/drivers/usb-cdc-acm
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Fake USB Serial CDC-ACM driver
+- areas:
+  - UART
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: usb-cdc-acm
   path: //src/devices/serial/drivers/usb-cdc-acm
-  short_description: ''
-- areas: []
+  short_description: USB Serial CDC-ACM driver
+- areas:
+  - UART
   families: []
   manufacturer: ''
   models: []
   name: virtio_console
   path: //src/devices/serial/drivers/virtio-console
-  short_description: ''
+  short_description: Virtio emulation console driver
 - areas:
   - SPI
   families: []
