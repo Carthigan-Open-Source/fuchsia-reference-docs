@@ -1296,14 +1296,6 @@ drivers_documentation:
   short_description: AMLogic I2C driver
 - areas:
   - I2C
-  families: []
-  manufacturer: Designware
-  models: []
-  name: dw-i2c
-  path: //src/devices/i2c/drivers/dw-i2c
-  short_description: Designware I2C driver
-- areas:
-  - I2C
   families:
   - generic
   manufacturer: ''
@@ -2983,19 +2975,6 @@ drivers_documentation:
   name: gpio-light
   path: //src/ui/light/drivers/gpio-light
   short_description: GPIO lights core driver
-- areas:
-  - Light
-  families:
-  - Lp
-  manufacturer: Texas Instruments
-  models:
-  - Lp5018
-  - Lp5024
-  - Lp5030
-  - Lp5036
-  name: lp50xx-light
-  path: //src/ui/light/drivers/lp50xx-light
-  short_description: Texas Instruments Lp LED driver
 - areas:
   - Connectivity
   - Ethernet
