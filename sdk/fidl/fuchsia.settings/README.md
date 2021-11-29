@@ -344,17 +344,21 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Set {#Input.Set}
 
-<p>Sets |InputDeviceSettings|. Any field not explicitly set in the table
-performs a no-op, and will not make any changes.</p>
+<p>Requests software input devices to set their software state. May
+not necessarily change the overall state of the device, depending on
+the hardware state. Will modify the software state of the existing
+device if a known device_name and device_type are passed. Otherwise
+it will add a new input device. Devices not included in the SetStates
+call will not be modified.</p>
 
 
 #### Request {#Input.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>settings</code></td>
+            <td><code>input_states</code></td>
             <td>
-                <code><a class='link' href='#InputDeviceSettings'>InputDeviceSettings</a></code>
+                <code>vector&lt;<a class='link' href='#InputState'>InputState</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -402,8 +406,17 @@ call will not be modified.</p>
 
 ### Watch {#Input.Watch}
 
-<p>Gets the current |InputDeviceSettings|. Returns immediately on first call;
+<p>Gets the current |InputSettings|. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
+<p>When any of the input devices' states change, this will return the
+full [InputSettings] object, containing the states for all the
+available input devices on the target device.</p>
+<p>To find the state of a specific input device, the devices vector
+contained in settings can be iterated through to find a specific
+[DeviceType]. If there are multiple devices of the same [DeviceType],
+the [InputDevice]'s device_name can be examined in conjunction with
+the [DeviceType] to find the desired input device. Together, the
+device_name and [DeviceType] uniquely identify an [InputDevice].</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
@@ -418,7 +431,7 @@ will be closed.</p>
     <tr>
             <td><code>settings</code></td>
             <td>
-                <code><a class='link' href='#InputDeviceSettings'>InputDeviceSettings</a></code>
+                <code><a class='link' href='#InputSettings'>InputSettings</a></code>
             </td>
         </tr></table>
 
@@ -982,7 +995,7 @@ generated per second.</p>
 &lt;EMPTY&gt;
 
 ### Input_SetStates_Response  {#Input_SetStates_Response data-text="Input_SetStates_Response"}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=59)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=74)*
 
 
 
@@ -990,7 +1003,7 @@ generated per second.</p>
 &lt;EMPTY&gt;
 
 ### Input_Set_Response  {#Input_Set_Response data-text="Input_Set_Response"}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=27)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=42)*
 
 
 
@@ -1174,7 +1187,7 @@ light.</p>
 ### DeviceStateSource [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceStateSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=81)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=96)*
 
 
 
@@ -1195,7 +1208,7 @@ Type: <code>uint32</code>
 ### DeviceType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=76)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=91)*
 
 
 
@@ -1757,7 +1770,7 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 ### DeviceState  {#DeviceState data-text="DeviceState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=114)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=129)*
 
 <p>Holds the state for an |InputDevice|.</p>
 
@@ -1929,7 +1942,7 @@ When false, that functionality is disabled.</p>
 ### InputDevice  {#InputDevice data-text="InputDevice"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=99)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=114)*
 
 <p>Contains the information for an input device. The device is uniquely identified
 by the combination of device_name and device_type.</p>
@@ -1986,31 +1999,10 @@ of the source states.</p>
 </td>
         </tr></table>
 
-### InputDeviceSettings  {#InputDeviceSettings data-text="InputDeviceSettings"}
-
-
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=138)*
-
-<p>Settings related to audio input. Replacement for fuchsia.settings.AudioSettings.input.</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="InputDeviceSettings.microphone">
-            <td>1</td>
-            <td><code>microphone</code></td>
-            <td>
-                <code><a class='link' href='#Microphone'>Microphone</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### InputSettings  {#InputSettings data-text="InputSettings"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=93)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=108)*
 
 <p>Settings related to device input. New format for InputDeviceSettings.</p>
 <p>InputSettings contains a list of input devices, e.g. Microphone and Camera
@@ -2036,7 +2028,7 @@ DeviceType::Microphone -&gt; &quot;microphone&quot;.</p>
 ### InputState  {#InputState data-text="InputState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=127)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=142)*
 
 <p>A subset of |DeviceState|'s properties that clients may pass to change the
 software state of an InputDevice.</p>
@@ -2254,33 +2246,6 @@ visible until the light group is back on.</p>
 </td>
         </tr></table>
 
-### Microphone  {#Microphone data-text="Microphone"}
-
-
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=143)*
-
-<p>Settings related to the microphone.</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="Microphone.muted">
-            <td>1</td>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether the microphone is muted.</p>
-<p>This is only tracking the software mute state. The service will pick up the hardware state
-and combine the two states to find the overall state. If either software or hardware is
-muted, the overall state is muted. The two may be different if the device should not
-listen regardless of hardware state, or if the software state is unmuted and the user
-turns the microphone off.</p>
-
-</td>
-        </tr></table>
-
 ### NightModeSettings  {#NightModeSettings data-text="NightModeSettings"}
 
 
@@ -2350,7 +2315,7 @@ over during setup.</p>
 ### SourceState  {#SourceState data-text="SourceState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=120)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=135)*
 
 <p>Describes what the |source|'s |state| is.</p>
 
@@ -2562,7 +2527,7 @@ regardless of <code>level</code>.</p>
         </tr></table>
 
 ### Input_SetStates_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Input_SetStates_Result data-text="Input_SetStates_Result"}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=59)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=74)*
 
 
 
@@ -2586,7 +2551,7 @@ regardless of <code>level</code>.</p>
         </tr></table>
 
 ### Input_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Input_Set_Result data-text="Input_Set_Result"}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=27)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=42)*
 
 
 
@@ -2841,7 +2806,7 @@ Type: <code>uint32</code>
 ### ToggleStateFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ToggleStateFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=63)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=78)*
 
 <p>A series of flags determining the state of an input device mute toggle.</p>
 
