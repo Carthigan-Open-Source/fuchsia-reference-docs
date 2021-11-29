@@ -12,7 +12,7 @@ drivers_areas:
 - DriverFramework
 - Ethernet
 - Firmware
-- Gpio
+- GPIO
 - Graphics
 - I2c
 - Input
@@ -26,7 +26,8 @@ drivers_areas:
 - PCI
 - Platform
 - Power
-- Spi
+- RTC
+- SPI
 - Storage
 - Telephony
 - Test
@@ -1243,27 +1244,41 @@ drivers_documentation:
   name: aml-cpu-legacy
   path: //src/devices/cpu/drivers/aml-cpu-legacy
   short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
-  models: []
+- areas:
+  - GPIO
+  families:
+  - axg
+  manufacturer: AMLogic
+  models:
+  - A113
+  - S905D2
+  - T931
+  - S905D3
+  - A311D
   name: aml-axg-gpio
   path: //src/devices/gpio/drivers/aml-axg-gpio
-  short_description: ''
-- areas: []
-  families: []
+  short_description: AMLogic GPIO driver
+- areas:
+  - GPIO
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: gpio
   path: //src/devices/gpio/drivers/gpio
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Core GPIO driver
+- areas:
+  - GPIO
+  - Test
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: gpio-test
   path: //src/devices/gpio/drivers/gpio-test
-  short_description: ''
+  short_description: Core GPIO test driver
 - areas: []
   families: []
   manufacturer: ''
@@ -1346,13 +1361,16 @@ drivers_documentation:
   name: vim3-mcu
   path: //src/devices/mcu/drivers/vim3-mcu
   short_description: Khadas VIM3 MCU driver
-- areas: []
-  families: []
+- areas:
+  - Misc
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: builtin
   path: //src/devices/misc/drivers/builtin
-  short_description: ''
+  short_description: Fuchsia built-in devices driver
 - areas:
   - ACPI
   families:
@@ -1363,27 +1381,33 @@ drivers_documentation:
   name: chromeos-acpi
   path: //src/devices/misc/drivers/chromeos-acpi
   short_description: ChromeOS ACPI table driver
-- areas: []
+- areas:
+  - DriverFramework
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: compat_v1_create_test
   path: //src/devices/misc/drivers/compat
-  short_description: ''
-- areas: []
+  short_description: Driver Framework DFv1 CompatLoader test driver
+- areas:
+  - DriverFramework
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: compat_v1_missing_test
   path: //src/devices/misc/drivers/compat
-  short_description: ''
-- areas: []
+  short_description: Driver Framework DFv1 CompatLoader test driver
+- areas:
+  - DriverFramework
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: compat_v1_test
   path: //src/devices/misc/drivers/compat
-  short_description: ''
+  short_description: Driver Framework DFv1 CompatLoader test driver
 - areas: []
   families: []
   manufacturer: ''
@@ -1391,27 +1415,32 @@ drivers_documentation:
   name: cpu-trace
   path: //src/devices/misc/drivers/cpu-trace
   short_description: ''
-- areas: []
+- areas:
+  - DriverFramework
   families: []
   manufacturer: ''
   models: []
   name: packaged_driver
   path: //src/devices/misc/drivers/packaged
-  short_description: ''
-- areas: []
+  short_description: Driver Framework example of a packaged driver
+- areas:
+  - DriverFramework
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test
   path: //src/devices/misc/drivers/test
-  short_description: ''
-- areas: []
+  short_description: Driver Framework test driver
+- areas:
+  - DriverFramework
+  - Test
   families: []
   manufacturer: ''
   models: []
   name: test-parent-sys
   path: //src/devices/misc/drivers/test-parent
-  short_description: ''
+  short_description: Driver Framework test driver
 - areas: []
   families: []
   manufacturer: ''
@@ -1596,34 +1625,42 @@ drivers_documentation:
   name: registers
   path: //src/devices/registers/drivers/registers
   short_description: ''
-- areas: []
-  families: []
+- areas:
+  - RTC
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: fallback
   path: //src/devices/rtc/drivers/fallback
-  short_description: ''
-- areas: []
+  short_description: RTC fallback driver
+- areas:
+  - RTC
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: NXP
+  models:
+  - PCF8563
   name: nxp
   path: //src/devices/rtc/drivers/nxp
-  short_description: ''
-- areas: []
+  short_description: NXP PCF8563 real-time clock driver
+- areas:
+  - RTC
   families: []
   manufacturer: ''
-  models: []
+  models:
+  - PL031
   name: pl031-rtc
   path: //src/devices/rtc/drivers/pl031-rtc
-  short_description: ''
-- areas: []
+  short_description: ARM PrimeCell Real Time Clock PL031 driver
+- areas:
+  - RTC
   families: []
-  manufacturer: ''
+  manufacturer: Intel
   models: []
   name: intel-rtc
   path: //src/devices/rtc/drivers/intel-rtc
-  short_description: ''
+  short_description: Intel RTC driver
 - areas:
   - Misc
   families: []
@@ -1697,27 +1734,34 @@ drivers_documentation:
   name: virtio_console
   path: //src/devices/serial/drivers/virtio-console
   short_description: ''
-- areas: []
+- areas:
+  - SPI
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - T931
+  - S905D3
   name: aml-spi
   path: //src/devices/spi/drivers/aml-spi
-  short_description: ''
-- areas: []
+  short_description: AMLogic SPI driver
+- areas:
+  - SPI
   families: []
-  manufacturer: ''
+  manufacturer: Intel
   models: []
   name: intel-gspi
   path: //src/devices/spi/drivers/intel-gspi
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Intel SPI driver
+- areas:
+  - SPI
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: spi
   path: //src/devices/spi/drivers/spi
-  short_description: ''
+  short_description: Core SPI driver
 - areas:
   - Misc
   families:
@@ -2886,7 +2930,7 @@ drivers_documentation:
   path: //src/ui/light/drivers/aml-light
   short_description: AMLogic GPIO light driver
 - areas:
-  - Gpio
+  - GPIO
   - Light
   families:
   - generic
