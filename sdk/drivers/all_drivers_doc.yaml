@@ -2971,14 +2971,6 @@ drivers_documentation:
   path: //src/ui/light/drivers/lp50xx-light
   short_description: Texas Instruments Lp LED driver
 - areas:
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: my-driver-cpp
-  path: //tools/create/goldens/my-driver-cpp
-  short_description: <Please add a description of this driver here>
-- areas:
   - Connectivity
   - Ethernet
   families: []
