@@ -156,6 +156,26 @@ not contain BGRA data if <code>success</code> is false.</p>
             </td>
         </tr></table>
 
+### UsesFlatland {#Scenic.UsesFlatland}
+
+<p>Returns whether the clients should use <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland'>Flatland</a> protocol to
+interact with Scenic instead.</p>
+
+
+#### Request {#Scenic.UsesFlatland_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Scenic.UsesFlatland_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flatland_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ## Session {#Session}
 *Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=53)*
 
@@ -765,7 +785,7 @@ Optional.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="displayNotOwnedSignal">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=107">displayNotOwnedSignal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=115">displayNotOwnedSignal</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -774,7 +794,7 @@ Optional.</p>
 </td>
         </tr>
     <tr id="displayOwnedSignal">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=106">displayOwnedSignal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=114">displayOwnedSignal</a></td>
             <td>
                     <code>33554432</code>
                 </td>

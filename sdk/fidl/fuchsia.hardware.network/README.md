@@ -122,6 +122,8 @@ session's data exchange.</li>
 frame types or descriptors set up.</li>
 <li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>session_info</code> is missing fields or
 contains invalid information.</li>
+<li>error <code>ZX_ERR_INTERNAL</code> if the data VMO is rejected by the underlying
+device.</li>
 </ul>
 
 
@@ -468,7 +470,7 @@ occur, the oldest samples will be dropped to make room for new ones.</li>
 
 
 ## PortWatcher {#PortWatcher}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=147)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=149)*
 
 <p>Provides iteration over and updates for ports attached to a device.</p>
 
@@ -664,7 +666,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 ## **STRUCTS**
 
 ### Device_OpenSession_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_OpenSession_Response data-text="Device_OpenSession_Response"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=117)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=119)*
 
 
 
@@ -690,7 +692,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 </table>
 
 ### Empty  {#Empty data-text="Empty"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=168)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=170)*
 
 
 
@@ -1366,7 +1368,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 ## **UNIONS**
 
 ### DevicePortEvent [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DevicePortEvent data-text="DevicePortEvent"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=173)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=175)*
 
 <p>Port creation and destruction events.</p>
 
@@ -1411,7 +1413,7 @@ in the range [0, <code>descriptor_count</code>).</p>
         </tr></table>
 
 ### Device_OpenSession_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_OpenSession_Result data-text="Device_OpenSession_Result"}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=117)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=119)*
 
 
 
