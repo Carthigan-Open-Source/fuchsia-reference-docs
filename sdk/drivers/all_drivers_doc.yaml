@@ -2344,7 +2344,7 @@ drivers_documentation:
   families: []
   manufacturer: AMLogic
   models:
-  - A311d
+  - A311D
   name: aml-hdmi
   path: //src/graphics/display/drivers/aml-hdmi
   short_description: AMLogic HDMI display driver
@@ -2353,8 +2353,8 @@ drivers_documentation:
   families: []
   manufacturer: AMLogic
   models:
-  - S905d2
-  - A311d
+  - S905D2
+  - A311D
   name: amlogic-display
   path: //src/graphics/display/drivers/amlogic-display
   short_description: AMLogic display driver
@@ -2467,10 +2467,10 @@ drivers_documentation:
   manufacturer: AMLogic
   models:
   - S912
-  - S905d2
-  - S905d3
+  - S905D2
+  - S905D3
   - T931
-  - A311d
+  - A311D
   name: aml-gpu
   path: //src/graphics/drivers/aml-gpu
   short_description: AMLogic Mali driver
@@ -2550,21 +2550,23 @@ drivers_documentation:
   short_description: Test Magma Service Driver for the Intel Gen series GPUs
 - areas:
   - Graphics
+  - ML
   families: []
   manufacturer: Verisilicon
   models: []
   name: libmsd_vsi
   path: //src/graphics/drivers/msd-vsi-vip
-  short_description: Magma Service Driver for Verisilicon
+  short_description: Magma Service Driver for Verisilicon ML
 - areas:
   - Graphics
+  - ML
   - Test
   families: []
   manufacturer: Verisilicon
   models: []
   name: libmsd_vsi_test
   path: //src/graphics/drivers/msd-vsi-vip
-  short_description: Test Magma Service Driver for Verisilicon
+  short_description: Test Magma Service Driver for Verisilicon ML
 - areas:
   - Graphics
   families: []
