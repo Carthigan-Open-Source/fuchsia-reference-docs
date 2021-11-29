@@ -1406,13 +1406,16 @@ drivers_documentation:
   name: compat_v1_test
   path: //src/devices/misc/drivers/compat
   short_description: Driver Framework DFv1 CompatLoader test driver
-- areas: []
-  families: []
+- areas:
+  - Misc
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: cpu-trace
   path: //src/devices/misc/drivers/cpu-trace
-  short_description: ''
+  short_description: CPU tracing driver
 - areas:
   - DriverFramework
   families: []
