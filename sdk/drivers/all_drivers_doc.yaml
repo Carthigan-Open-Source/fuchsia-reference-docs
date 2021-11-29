@@ -27,6 +27,7 @@ drivers_areas:
 - PCI
 - Platform
 - Power
+- PWM
 - RTC
 - SPI
 - Storage
@@ -1551,76 +1552,106 @@ drivers_documentation:
   name: skip-block
   path: //src/devices/nand/drivers/skip-block
   short_description: NAND skip bad blocks driver
-- areas: []
+- areas:
+  - Power
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - A311D
+  - S905D2
+  - T931
   name: aml-meson-power
   path: //src/devices/power/drivers/aml-meson-power
-  short_description: ''
-- areas: []
+  short_description: AMLogic power driver
+- areas:
+  - Power
   families: []
-  manufacturer: ''
+  manufacturer: AMLogic
   models: []
   name: aml-pwm-regulator
   path: //src/devices/power/drivers/aml-pwm-regulator
-  short_description: ''
-- areas: []
+  short_description: AMLogic PWM regulator driver
+- areas:
+  - Power
+  - USB
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: ON Semiconductor
+  models:
+  - FUSB302
   name: fusb302
   path: //src/devices/power/drivers/fusb302
-  short_description: ''
-- areas: []
+  short_description: ON Semiconductor FUSB302 USB connector driver
+- areas:
+  - Misc
   families: []
   manufacturer: ''
   models: []
   name: nelson-brownout-protection
   path: //src/devices/power/drivers/nelson-brownout-protection
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Nelson brownout protection driver
+- areas:
+  - Power
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: power
   path: //src/devices/power/drivers/power
-  short_description: ''
-- areas: []
+  short_description: Core power driver
+- areas:
+  - Power
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Silergy
+  models:
+  - sy8827n
   name: sy-buck
   path: //src/devices/power/drivers/silergy
-  short_description: ''
-- areas: []
+  short_description: Silergy Buck converter driver
+- areas:
+  - Power
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Texas Instruments
+  models:
+  - INA231
   name: ti-ina231
   path: //src/devices/power/drivers/ti-ina231
-  short_description: ''
-- areas: []
+  short_description: Texas Instruments INA231 power sensor driver
+- areas:
+  - PWM
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - A113
+  - S905D2
+  - T931
+  - S905D3
+  - A311D
   name: aml-pwm
   path: //src/devices/pwm/drivers/aml-pwm
-  short_description: ''
-- areas: []
+  short_description: AMLogic PWM driver
+- areas:
+  - Power
+  - PWM
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - S905D2
+  - T931
+  - S905D3
   name: aml-pwm-init
   path: //src/devices/pwm/drivers/aml-pwm-init
-  short_description: ''
-- areas: []
-  families: []
+  short_description: AMLogic PWM initialization driver
+- areas:
+  - PWM
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: pwm
   path: //src/devices/pwm/drivers/pwm
-  short_description: ''
+  short_description: PWM core driver
 - areas: []
   families: []
   manufacturer: ''
