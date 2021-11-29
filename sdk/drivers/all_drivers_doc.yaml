@@ -1,5 +1,5 @@
 drivers_areas:
-- Acpi
+- ACPI
 - Audio
 - Block
 - Bluetooth
@@ -541,7 +541,7 @@ drivers_documentation:
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
   short_description: Broadcom BCM43xx FullMAC WLAN testing driver
 - areas:
-  - Acpi
+  - ACPI
   families:
   - generic
   manufacturer: ''
@@ -551,7 +551,7 @@ drivers_documentation:
   path: //src/devices/acpi/drivers/acpi-battery
   short_description: ACPI battery driver
 - areas:
-  - Acpi
+  - ACPI
   families:
   - generic
   manufacturer: ''
@@ -561,7 +561,7 @@ drivers_documentation:
   path: //src/devices/acpi/drivers/acpi-pwrsrc
   short_description: ACPI power driver
 - areas:
-  - Acpi
+  - ACPI
   families: []
   manufacturer: Intel
   models: []
@@ -1353,13 +1353,16 @@ drivers_documentation:
   name: builtin
   path: //src/devices/misc/drivers/builtin
   short_description: ''
-- areas: []
-  families: []
+- areas:
+  - ACPI
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: chromeos-acpi
   path: //src/devices/misc/drivers/chromeos-acpi
-  short_description: ''
+  short_description: ChromeOS ACPI table driver
 - areas: []
   families: []
   manufacturer: ''
