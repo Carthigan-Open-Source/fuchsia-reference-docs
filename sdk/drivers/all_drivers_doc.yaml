@@ -1342,13 +1342,6 @@ drivers_documentation:
   name: ams-light
   path: //src/devices/light-sensor/drivers/ams-light
   short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
-  models: []
-  name: lite-on
-  path: //src/devices/light-sensor/drivers/lite-on
-  short_description: ''
 - areas:
   - Misc
   families: []
@@ -2777,30 +2770,12 @@ drivers_documentation:
 - areas:
   - Display
   families: []
-  manufacturer: SG Micro
-  models:
-  - Sgm37603a
-  name: sg-micro
-  path: //src/ui/backlight/drivers/sg-micro
-  short_description: SG Micro backlight driver
-- areas:
-  - Display
-  families: []
   manufacturer: Texas Instruments
   models:
   - Lp8556
   name: ti-lp8556
   path: //src/ui/backlight/drivers/ti-lp8556
   short_description: Texas Instruments Lp8556 backlight driver
-- areas:
-  - Input
-  families: []
-  manufacturer: Bosch
-  models:
-  - Bma253
-  name: bma253
-  path: //src/ui/input/drivers/bma253
-  short_description: Bosch Bma253 accelerometer driver
 - areas:
   - Input
   families: []
