@@ -2631,6 +2631,14 @@ insufficiently-defined combos).</p>
             <td><p>2100 YCbCr (not RGB, not ICtCp)</p>
 
 </td>
+        </tr><tr id="ColorSpaceType.PASS_THROUGH">
+            <td><code>PASS_THROUGH</code></td>
+            <td><code>9</code></td>
+            <td><p>Either the pixel format doesn't represent a color, or it's in an
+application-specific colorspace that isn't describable by another entry
+in this enum.</p>
+
+</td>
         </tr></table>
 
 ### HeapType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HeapType}
