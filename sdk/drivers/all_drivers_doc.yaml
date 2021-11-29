@@ -14,7 +14,7 @@ drivers_areas:
 - Firmware
 - GPIO
 - Graphics
-- I2c
+- I2C
 - Input
 - Light
 - Kernel
@@ -1280,34 +1280,45 @@ drivers_documentation:
   name: gpio-test
   path: //src/devices/gpio/drivers/gpio-test
   short_description: Core GPIO test driver
-- areas: []
+- areas:
+  - I2C
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - A113
+  - S905D2
+  - T931
+  - S905D3
+  - A311D
   name: aml-i2c
   path: //src/devices/i2c/drivers/aml-i2c
-  short_description: ''
-- areas: []
+  short_description: AMLogic I2C driver
+- areas:
+  - I2C
   families: []
-  manufacturer: ''
+  manufacturer: Designware
   models: []
   name: dw-i2c
   path: //src/devices/i2c/drivers/dw-i2c
-  short_description: ''
-- areas: []
-  families: []
+  short_description: Designware I2C driver
+- areas:
+  - I2C
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: i2c
   path: //src/devices/i2c/drivers/i2c
-  short_description: ''
-- areas: []
+  short_description: Core I2C driver
+- areas:
+  - I2C
   families: []
-  manufacturer: ''
+  manufacturer: Intel
   models: []
   name: intel-i2c
   path: //src/devices/i2c/drivers/intel-i2c
-  short_description: ''
+  short_description: Intel I2C driver
 - areas:
   - DriverFramework
   families: []
@@ -2870,7 +2881,7 @@ drivers_documentation:
   short_description: HID Control test driver
 - areas:
   - Input
-  - I2c
+  - I2C
   families:
   - generic
   manufacturer: ''
