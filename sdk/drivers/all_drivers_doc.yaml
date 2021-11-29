@@ -20,6 +20,7 @@ drivers_areas:
 - Kernel
 - Media
 - Misc
+- ML
 - NAND
 - Networking
 - Openthread
@@ -1455,20 +1456,25 @@ drivers_documentation:
   name: virtio_socket
   path: //src/devices/misc/drivers/virtio-socket
   short_description: ''
-- areas: []
+- areas:
+  - ML
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - T931
+  - S905D3
+  - A311D
   name: aml-nna
   path: //src/devices/ml/drivers/aml-nna
-  short_description: ''
-- areas: []
+  short_description: AMLogic NNA driver
+- areas:
+  - ML
   families: []
-  manufacturer: ''
+  manufacturer: Harriet
   models: []
   name: usb-harriet
   path: //src/devices/ml/drivers/usb-harriet
-  short_description: ''
+  short_description: USB Harriet driver
 - areas:
   - NAND
   - Storage
