@@ -39,8 +39,8 @@ toc:
   path: /reference/tools/fx/cmd/debug.md
 - title: "disk-extract-serial-log"
   path: /reference/tools/fx/cmd/disk-extract-serial-log.md
-- title: "extract_pprof"
-  path: /reference/tools/fx/cmd/extract_pprof.md
+- title: "extract-pprof"
+  path: /reference/tools/fx/cmd/extract-pprof.md
 - title: "fidlcat"
   path: /reference/tools/fx/cmd/fidlcat.md
 - title: "fuzz"

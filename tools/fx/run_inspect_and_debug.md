@@ -22,7 +22,7 @@ Command | Description
 [dart-tunnel](cmd/dart-tunnel.md) | forward local ports to Dart VMs on the device.
 [debug](cmd/debug.md) | run the debug agent on target and connect to it with zxdb
 [disk-extract-serial-log](cmd/disk-extract-serial-log.md) | Extract disk image from serial logs.
-[extract_pprof](cmd/extract_pprof.md) | Extract pprof data from inspect.json
+[extract-pprof](cmd/extract-pprof.md) | Extract pprof data from inspect.json
 [fidlcat](cmd/fidlcat.md) | run fidlcat on given target.
 [fuzz](cmd/fuzz.md) | run a fuzz test on target a device
 [gdb](cmd/gdb.md) | Run GDB, the GNU DeBugger.

@@ -150,7 +150,7 @@ Command | Category | Description
 [dis](cmd/dis.md) | [Diagnostic](diagnostic) | Dumps disassembly for binaries from the build.
 [disk-extract-serial-log](cmd/disk-extract-serial-log.md) | [Run, inspect and debug](run_inspect_and_debug) | Extract disk image from serial logs.
 [exec-host-tests](cmd/exec-host-tests.md) | [Test](test) | 
-[extract_pprof](cmd/extract_pprof.md) | [Run, inspect and debug](run_inspect_and_debug) | Extract pprof data from inspect.json
+[extract-pprof](cmd/extract-pprof.md) | [Run, inspect and debug](run_inspect_and_debug) | Extract pprof data from inspect.json
 [extract-zbi](cmd/extract-zbi.md) | [Other](other) | 
 [ffx](cmd/ffx.md) | [Other](other) | execute ffx - future fx
 [fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug) | run fidlcat on given target.
