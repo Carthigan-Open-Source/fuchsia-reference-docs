@@ -119,8 +119,8 @@ Options
       Prints the version.
 
  --debug-adapter-port=<port>
-      Uses this port number to serve debug adapter protocol. By default 15678 is used.
-      
+      Uses this port number to serve debug adapter protocol.
+      By default 15678 is used.
 
  --enable-debug-adapter
       Starts the debug adapter that serves debug adapter protocol.

@@ -1286,6 +1286,7 @@ __Commands:__
   core              debug a minidump using zxdb
   fidl              uses fidlcat to automatically manage breakpoints to trace
                     the fidl messages and/or the syscalls
+  run               start a debugging session
   symbol-index      manages symbol-index
 
 ```
@@ -1313,7 +1314,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug fidl [--from <from>] [--to <to>] [--format <format>] [--with <with...>] [--with-process-info] [--stack <stack>] [--syscalls <syscalls...>] [--exclude-syscalls <exclude-syscalls...>] [--messages <messages...>] [--exclude-messages <exclude-messages...>] [--trigger <trigger...>] [--thread <thread...>] [--dump-messages] [--remote-pid <remote-pid...>] [--remote-name <remote-name...>] [--extra-name <extra-name...>] [--remote-job-id <remote-job-id...>] [--remote-job-name <remote-job-name...>]
+Usage: ffx debug fidl [--from <from>] [--to <to>] [--format <format>] [--with <with...>] [--with-process-info] [--stack <stack>] [--syscalls <syscalls...>] [--exclude-syscalls <exclude-syscalls...>] [--messages <messages...>] [--exclude-messages <exclude-messages...>] [--trigger <trigger...>] [--thread <thread...>] [--dump-messages] [--remote-pid <remote-pid...>] [-f <remote-name...>] [--extra-name <extra-name...>] [--remote-job-id <remote-job-id...>] [--remote-job-name <remote-job-name...>]
 
 uses fidlcat to automatically manage breakpoints to trace the fidl messages and/or the syscalls
 
@@ -1398,7 +1399,7 @@ __Options:__
   --dump-messages   always does a hexadecimal dump of the messages even if we
                     can decode them.
   --remote-pid      the koid of the remote process to trace.
-  --remote-name     the <name> of a process. Fidlcat will monitor all existing
+  -f, --remote-name the <name> of a process. Fidlcat will monitor all existing
                     and future processes whose names includes <name> (<name> is
                     a substring of the process name). This option can be
                     specified multiple times. When used with --remote-job-id or
@@ -1417,6 +1418,25 @@ __Options:__
                     the processes. All the jobs which contain <name> in their
                     name are used. Only jobs created before fidlcat is launched
                     are monitored. This option can be specified multiple times.
+  --help            display usage information
+
+```
+
+### run
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx debug run [--zxdb-args <zxdb-args...>]
+
+start a debugging session
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --zxdb-args       extra arguments passed to zxdb
   --help            display usage information
 
 ```
