@@ -1852,20 +1852,23 @@ drivers_documentation:
   name: optee
   path: //src/devices/tee/drivers/optee
   short_description: Optee driver
-- areas: []
+- areas:
+  - Thermal
   families: []
-  manufacturer: ''
+  manufacturer: Sensirion
   models: []
   name: shtv3
   path: //src/devices/temperature/drivers/shtv3
-  short_description: ''
-- areas: []
+  short_description: Sensirion SHTV3 digital humidity and temperature sensor driver
+- areas:
+  - Thermal
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: Texas Instruments
+  models:
+  - TMP112
   name: tmp112
   path: //src/devices/temperature/drivers/tmp112
-  short_description: ''
+  short_description: Texas Instruments TMP112 digital temperature sensor driver
 - areas:
   - DriverFramework
   - Test
@@ -2163,27 +2166,36 @@ drivers_documentation:
   name: sysdev
   path: //src/devices/tests/sysdev
   short_description: Driver Framework sysdev test driver
-- areas: []
+- areas:
+  - Thermal
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - A311D
+  - S905D2G
+  - T931
   name: aml-thermal-s905d2g
   path: //src/devices/thermal/drivers/aml-thermal-s905d2g
-  short_description: ''
-- areas: []
+  short_description: AMLogic S905D2G thermal driver
+- areas:
+  - Thermal
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - T931
+  - S905D3
   name: aml-thermal-s905d2g-legacy
   path: //src/devices/thermal/drivers/aml-thermal-s905d2g-legacy
-  short_description: ''
-- areas: []
-  families: []
-  manufacturer: ''
+  short_description: AMLogic T931 and S905D3 legacy thermal driver
+- areas:
+  - Thermal
+  families:
+  - g12
+  manufacturer: AMLogic
   models: []
   name: astro-thermistor
   path: //src/devices/thermal/drivers/aml-thermistor
-  short_description: ''
+  short_description: AMLogic thermistor driver
 - areas:
   - Misc
   families: []
