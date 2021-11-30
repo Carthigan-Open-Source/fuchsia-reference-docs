@@ -1232,20 +1232,27 @@ drivers_documentation:
   name: clock
   path: //src/devices/clock/drivers/clock
   short_description: Core clock driver
-- areas: []
+- areas:
+  - Misc
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - S905D2
+  - T931
+  - S905D3
+  - A311D
   name: aml-cpu
   path: //src/devices/cpu/drivers/aml-cpu
-  short_description: ''
-- areas: []
+  short_description: AMLogic cpu frequency scaling driver
+- areas:
+  - Misc
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - T931
   name: aml-cpu-legacy
   path: //src/devices/cpu/drivers/aml-cpu-legacy
-  short_description: ''
+  short_description: AMLogic cpu frequency scaling driver for Sherlock
 - areas:
   - GPIO
   families:
@@ -1328,13 +1335,15 @@ drivers_documentation:
   name: fragment.proxy
   path: //src/devices/internal/drivers/fragment
   short_description: Driver Framework fragment proxy driver
-- areas: []
+- areas:
+  - Light
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMS
+  models:
+  - TCS3400
   name: ams-light
   path: //src/devices/light-sensor/drivers/ams-light
-  short_description: ''
+  short_description: AMS TCS3400 ambient light sensor driver
 - areas:
   - Misc
   families: []
@@ -1647,20 +1656,27 @@ drivers_documentation:
   name: pwm
   path: //src/devices/pwm/drivers/pwm
   short_description: PWM core driver
-- areas: []
+- areas:
+  - Misc
   families: []
-  manufacturer: ''
-  models: []
+  manufacturer: AMLogic
+  models:
+  - S905D2
+  - T931
+  - S905D3
   name: aml-ram
   path: //src/devices/ram/drivers/aml-ram
-  short_description: ''
-- areas: []
-  families: []
+  short_description: AMLogic RAM performance counters driver
+- areas:
+  - Misc
+  families:
+  - generic
   manufacturer: ''
-  models: []
+  models:
+  - generic
   name: registers
   path: //src/devices/registers/drivers/registers
-  short_description: ''
+  short_description: Core registers driver
 - areas:
   - RTC
   families:
