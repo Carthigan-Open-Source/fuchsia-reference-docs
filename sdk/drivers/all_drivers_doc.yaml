@@ -1451,20 +1451,22 @@ drivers_documentation:
   name: test-parent-sys
   path: //src/devices/misc/drivers/test-parent
   short_description: Driver Framework test driver
-- areas: []
+- areas:
+  - Misc
   families: []
   manufacturer: ''
   models: []
   name: virtio_rng
   path: //src/devices/misc/drivers/virtio-rng
-  short_description: ''
-- areas: []
+  short_description: Virtio emulation entropy driver
+- areas:
+  - Misc
   families: []
   manufacturer: ''
   models: []
   name: virtio_socket
   path: //src/devices/misc/drivers/virtio-socket
-  short_description: ''
+  short_description: Virtio emulation socket driver
 - areas:
   - ML
   families: []
