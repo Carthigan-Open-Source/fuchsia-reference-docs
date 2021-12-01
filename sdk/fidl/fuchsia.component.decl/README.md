@@ -269,7 +269,7 @@ to handle it.</p>
 ### OnTerminate [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OnTerminate}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=54)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=53)*
 
 <p>Describes the action to take if this component instance terminates
 unexpectedly.</p>
@@ -296,7 +296,7 @@ security policy.</p>
 ### StartupMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StartupMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=43)*
+*Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=42)*
 
 <p>Describes under what conditions the component may be started.</p>
 
@@ -399,9 +399,8 @@ following characters: [a-z0-9-_.].</p>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>The environment assigned to this child.</p>
-<p>Must be non-empty, reference an environment defined in the containing
-<code>ComponentDecl</code>, and contain only the following characters:
-[a-z0-9-_.].</p>
+<p>Must reference an environment defined in the <code>ComponentDecl</code>.
+Contains only the following characters: [a-z0-9-_.].</p>
 
 </td>
         </tr><tr id="Child.on_terminate">
