@@ -9738,7 +9738,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx self-test [--timeout <timeout>] [--case-timeout <case-timeout>] [--include-target <include-target>] [--ssh-key-path <ssh-key-path>] [<command>] [<args>]
+Usage: ffx self-test [--timeout <timeout>] [--case-timeout <case-timeout>] [--include-target <include-target>] [<command>] [<args>]
 
 Execute the ffx self-test (e2e) suite
 
@@ -9751,16 +9751,6 @@ __Options:__
   --timeout         maximum runtime of entire test suite in seconds
   --case-timeout    maximum run time of a single test case in seconds
   --include-target  include target interaction tests
-  --ssh-key-path    the path to find an ssh key for host/target communication.
-                    This command creates an isolated environment for each test.
-                    It is designed to work within the CQ infrastructure where
-                    certain environment variables are set related to the
-                    location of temp directories as well as the FUCHSIA_SSH_KEY
-                    variable. If you are running this command locally and wish
-                    to run tests where `include_target` is true, then you must
-                    also provide a way to find an ssh key. This argument is one
-                    way to do that. The other is to emulate the CQ environment
-                    and set FUCHSIA_SSH_KEY.
   --help            display usage information
 
 ```
