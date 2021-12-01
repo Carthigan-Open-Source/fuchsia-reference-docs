@@ -2491,7 +2491,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--no-color] [--show-metadata] [--clock <clock>] [--no-symbols] [<command>] [<args>]
+Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--no-color] [--show-metadata] [--clock <clock>] [--no-symbols] [--select <select...>] [<command>] [<args>]
 
 Display logs from a target device
 
@@ -2525,6 +2525,23 @@ __Options:__
                     or "monotonic" (i.e. nanos since target boot). Default is
                     monotonic.
   --no-symbols      if provided, logs will not be symbolized
+  --select          specify the runtime log level for components as 'component
+                    interest' using the form <component>#<interest> where
+                    component is the component selector (a component moniker
+                    that may include wildcards or a recursive glob in its last
+                    segment) and interest is the specified selection criteria,
+                    e.g. 'log-level' as one of
+                    FATAL|ERROR|WARN|INFO|DEBUG|TRACE. Example: --select
+                    core/audio#DEBUG --select core/session-*/my_component#WARN
+                    Note 1: This flag changes the settings with which logs are
+                    emitted on the component/producer side. Note 2: In the event
+                    that multiple log listeners provide selector arguments via
+                    --select, the minimum severity provided across all active
+                    clients will be used. When a client disconnects, the new
+                    minimum severity across the remaining clients will be used.
+                    See
+                    https://fuchsia.dev/reference/fidl/fuchsia.diagnostics?hl=en#LogSettings
+                    for a full explanation of the semantics.
   --help            display usage information
 
 ```
