@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Realm {#Realm}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=30)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=70)*
 
 <p>This protocol is for the DriverTestRealm. It is an integration test
 framework for drivers.</p>
@@ -48,8 +48,34 @@ Calling <code>Start</code> while the realm is already started will return ZX_ERR
 
 ## **STRUCTS**
 
+### DriverLog  {#DriverLog data-text="DriverLog"}
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=15)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverLog.name">
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#DriverName'>DriverName</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="DriverLog.log_level">
+            <td><code>log_level</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Severity'>Severity</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Realm_Start_Response  {#Realm_Start_Response data-text="Realm_Start_Response"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=37)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=77)*
 
 
 
@@ -65,7 +91,7 @@ Calling <code>Start</code> while the realm is already started will return ZX_ERR
 ### RealmArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RealmArgs data-text="RealmArgs"}
 
 
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=11)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=21)*
 
 <p>A list of arguments that can be used to configure DriverTestRealm.</p>
 
@@ -105,6 +131,72 @@ be included in your package to work correctly.</p>
 Default: false</p>
 
 </td>
+        </tr><tr id="RealmArgs.driver_tests_enable_all">
+            <td>4</td>
+            <td><code>driver_tests_enable_all</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If this is true, then DriverManager will enable the unit tests
+for each driver that is loaded.
+Default: false</p>
+
+</td>
+        </tr><tr id="RealmArgs.driver_tests_enable">
+            <td>5</td>
+            <td><code>driver_tests_enable</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>If this is true, then DriverManager will enable the unit tests
+for each driver in this vector.
+Default: empty</p>
+
+</td>
+        </tr><tr id="RealmArgs.driver_tests_disable">
+            <td>6</td>
+            <td><code>driver_tests_disable</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>If this is true, then DriverManager will disable the unit tests
+for each driver in this vector. This overrides both a specific
+request for enabling a test and the 'driver_tests_enable_all'
+parameter.
+Default: empty</p>
+
+</td>
+        </tr><tr id="RealmArgs.driver_log_level">
+            <td>7</td>
+            <td><code>driver_log_level</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DriverLog'>DriverLog</a>&gt;</code>
+            </td>
+            <td><p>Set a log level for the specific driver.
+Default: Log levels are set to INFO</p>
+
+</td>
+        </tr><tr id="RealmArgs.driver_disable">
+            <td>8</td>
+            <td><code>driver_disable</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>Disable specific drivers. These drivers will not be bound or loaded.
+Default: empty</p>
+
+</td>
+        </tr><tr id="RealmArgs.driver_bind_eager">
+            <td>9</td>
+            <td><code>driver_bind_eager</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>Specify drivers to bind 'eagerly'. This turns a driver that normally
+binds as a fallback driver into a driver that will be bound normally.
+Default: empty</p>
+
+</td>
         </tr></table>
 
 
@@ -112,7 +204,7 @@ Default: false</p>
 ## **UNIONS**
 
 ### Realm_Start_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_Start_Result data-text="Realm_Start_Result"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=37)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=77)*
 
 
 
@@ -140,4 +232,17 @@ Default: false</p>
 
 
 
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DriverName">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=13">DriverName</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX'>MAX</a></code>]</td>
+            <td><p>A driver name is the name defined in ZIRCON_DRIVER_BEGIN begin macro
+for a specific driver.</p>
+
+</td>
+        </tr></table>
 
