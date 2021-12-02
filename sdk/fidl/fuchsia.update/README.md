@@ -8,6 +8,46 @@
 
 ## **PROTOCOLS**
 
+## AttemptsMonitor {#AttemptsMonitor}
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=104)*
+
+<p>Monitors update attempts as they start.</p>
+<p>Clients interested in receiving progress information for an update check
+should implement this protocol and provide the client end to
+<a class='link' href='#Manager.MonitorAllUpdateChecks'>Manager.MonitorAllUpdateChecks</a>.
+The Manager will close the client end of the AttemptsMonitor if there are
+more than 2 outstanding requests.</p>
+
+
+### OnStart {#AttemptsMonitor.OnStart}
+
+<p>Called when a new update attempt has started.</p>
+<p>Arguments:</p>
+<ul>
+<li>|options| Options for how this request should be performed.</li>
+<li>|monitor| A protocol on which to receive progress updates.</li>
+</ul>
+
+
+#### Request {#AttemptsMonitor.OnStart_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#AttemptOptions'>AttemptOptions</a></code>
+            </td>
+        </tr><tr>
+            <td><code>monitor</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Monitor'>Monitor</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#AttemptsMonitor.OnStart_Response}
+&lt;EMPTY&gt;
+
 ## CommitStatusProvider {#CommitStatusProvider}
 *Defined in [fuchsia.update/commit.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/commit.fidl;l=19)*
 
@@ -119,6 +159,29 @@ The <a class='link' href='#Monitor'>Monitor</a>, if provided, will not receive a
             </td>
         </tr></table>
 
+### MonitorAllUpdateChecks {#Manager.MonitorAllUpdateChecks}
+
+<p>Monitor all update attempts as they start, as well as an in-progress attempt, if there is
+one.</p>
+<p>Arguments:</p>
+<ul>
+<li>|attempts_monitor| A protocol on which to receive |Monitor| instances as update attempts
+start.</li>
+</ul>
+
+
+#### Request {#Manager.MonitorAllUpdateChecks_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>attempts_monitor</code></td>
+            <td>
+                <code><a class='link' href='#AttemptsMonitor'>AttemptsMonitor</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### PerformPendingReboot {#Manager.PerformPendingReboot}
 
 <p>Performs any pending reboot of the system into an updated OS, if an
@@ -155,7 +218,7 @@ update was pending reboot.</li>
         </tr></table>
 
 ## Monitor {#Monitor}
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=92)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=128)*
 
 <p>Monitors a single update check.</p>
 <p>Clients interested in receiving progress information for an update check
@@ -219,7 +282,7 @@ the <code>OnState()</code> requests in a timely manner.</p>
 ### CheckNotStartedReason [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CheckNotStartedReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=258)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=294)*
 
 <p>This is the set of values that are returned by an request to immediately
 check for an update.</p>
@@ -267,7 +330,7 @@ them.</p>
 ### Initiator [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Initiator}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=75)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=85)*
 
 <p>Who or what initiated the update check.</p>
 
@@ -295,7 +358,7 @@ of the system.</p>
 ### InstallationDeferralReason [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InstallationDeferralReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=288)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=324)*
 
 <p>This is the set of values that are provided when an update installation
 is deferred.</p>
@@ -318,10 +381,33 @@ be installed.</p>
 
 ## **TABLES**
 
+### AttemptOptions  {#AttemptOptions data-text="AttemptOptions"}
+
+
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=117)*
+
+<p>Details for an update attempt monitor.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="AttemptOptions.initiator">
+            <td>1</td>
+            <td><code>initiator</code></td>
+            <td>
+                <code><a class='link' href='#Initiator'>Initiator</a></code>
+            </td>
+            <td><p>Who or what initiated this update attempt.  This may influence how the
+update check is performed.</p>
+
+</td>
+        </tr></table>
+
 ### CheckOptions  {#CheckOptions data-text="CheckOptions"}
 
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=59)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=69)*
 
 <p>Configuration options for an update check.</p>
 
@@ -358,7 +444,7 @@ cases.</p>
 ### CheckingForUpdatesData  {#CheckingForUpdatesData data-text="CheckingForUpdatesData"}
 
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=201)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=237)*
 
 <p>This is the set of data associated with <code>checking_for_updates</code>.
 (currently none)</p>
@@ -372,7 +458,7 @@ cases.</p>
 ### ErrorCheckingForUpdateData  {#ErrorCheckingForUpdateData data-text="ErrorCheckingForUpdateData"}
 
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=206)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=242)*
 
 <p>This is the set of data associated with the <code>error_checking_for_update</code>
 state.
@@ -387,7 +473,7 @@ state.
 ### InstallationDeferredData  {#InstallationDeferredData data-text="InstallationDeferredData"}
 
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=214)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=250)*
 
 <p>This is the set of data associated with the
 <code>installation_deferred_by_policy</code> state.</p>
@@ -417,7 +503,7 @@ state.
 ### InstallationErrorData  {#InstallationErrorData data-text="InstallationErrorData"}
 
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=230)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=266)*
 
 <p>This is the set of data associated with the <code>installation_error</code> state.
 (currently none)</p>
@@ -447,7 +533,7 @@ state.
 ### InstallationProgress  {#InstallationProgress data-text="InstallationProgress"}
 
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=251)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=287)*
 
 <p>This describes the progress installing the update that has been made so far.</p>
 
@@ -469,7 +555,7 @@ state.
 ### InstallingData  {#InstallingData data-text="InstallingData"}
 
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=223)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=259)*
 
 <p>This is the set of data associated with the states involved with installing
 an update:</p>
@@ -503,7 +589,7 @@ an update:</p>
 ### NoUpdateAvailableData  {#NoUpdateAvailableData data-text="NoUpdateAvailableData"}
 
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=210)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=246)*
 
 <p>This is the set of data associated with the <code>no_update_available</code> state.
 (currently none)</p>
@@ -517,7 +603,7 @@ an update:</p>
 ### UpdateInfo  {#UpdateInfo data-text="UpdateInfo"}
 
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=236)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=272)*
 
 <p>This describes the update that is available to be installed.</p>
 
@@ -576,7 +662,7 @@ not attempt to inspect this value, it is for display purposes only.</p>
         </tr></table>
 
 ### State [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#State data-text="State"}
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=146)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=182)*
 
 <p>The set of states that a <a class='link' href='#Monitor'>Monitor</a> can receive during an update check.</p>
 <p>An update check ends when it enters a terminal state, denoted below as the
@@ -701,7 +787,7 @@ this time due to policy restrictions.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_VERSION_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=248">MAX_VERSION_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=284">MAX_VERSION_STRING_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>
