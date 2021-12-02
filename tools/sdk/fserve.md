@@ -44,7 +44,7 @@ Usage: fserve [options]
   -repo-dir string
     	Specify the path to the package repository.
   -server-mode string
-    	Specify the server mode 'pm' or 'ffx' (default "pm")
+    	Specify the server mode 'pm' or 'ffx'.
   -server-port string
     	Port number to use when serving the packages.
   -sshconfig string
