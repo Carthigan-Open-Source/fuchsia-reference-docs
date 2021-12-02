@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Realm {#Realm}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=70)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=74)*
 
 <p>This protocol is for the DriverTestRealm. It is an integration test
 framework for drivers.</p>
@@ -75,7 +75,7 @@ Calling <code>Start</code> while the realm is already started will return ZX_ERR
 </table>
 
 ### Realm_Start_Response  {#Realm_Start_Response data-text="Realm_Start_Response"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=77)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=81)*
 
 
 
@@ -197,6 +197,16 @@ binds as a fallback driver into a driver that will be bound normally.
 Default: empty</p>
 
 </td>
+        </tr><tr id="RealmArgs.board_name">
+            <td>10</td>
+            <td><code>board_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Specify the board name that drivers are aware of.
+Default: driver-integration-test</p>
+
+</td>
         </tr></table>
 
 
@@ -204,7 +214,7 @@ Default: empty</p>
 ## **UNIONS**
 
 ### Realm_Start_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Realm_Start_Result data-text="Realm_Start_Result"}
-*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=77)*
+*Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=81)*
 
 
 
