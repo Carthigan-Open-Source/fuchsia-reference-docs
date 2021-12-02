@@ -342,7 +342,6 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  - PCI
   families: []
   manufacturer: Realtek
   models:
