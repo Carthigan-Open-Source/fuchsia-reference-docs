@@ -2540,7 +2540,7 @@ __Options:__
                     clients will be used. When a client disconnects, the new
                     minimum severity across the remaining clients will be used.
                     See
-                    https://fuchsia.dev/reference/fidl/fuchsia.diagnostics?hl=en#LogSettings
+                    https://fuchsia.dev/reference/fidl/fuchsia.diagnostics#LogSettings
                     for a full explanation of the semantics.
   --help            display usage information
 
