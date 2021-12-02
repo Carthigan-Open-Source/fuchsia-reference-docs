@@ -1289,6 +1289,15 @@ drivers_documentation:
   path: //src/devices/gpio/drivers/gpio-test
   short_description: Core GPIO test driver
 - areas:
+  - GPIO
+  families: []
+  manufacturer: Texas Instruments
+  models:
+  - TCA6408a
+  name: ti-tca6408a
+  path: //src/devices/gpio/drivers/ti-tca6408a
+  short_description: Texas Instruments TCA6408a GPIO expander driver
+- areas:
   - I2C
   families: []
   manufacturer: AMLogic
