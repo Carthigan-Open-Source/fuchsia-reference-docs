@@ -2103,7 +2103,7 @@ drivers_documentation:
   models: []
   name: leaf
   path: //src/devices/tests/dynamic_offers
-  short_description: Driver Framework leaf dynamic offers integration test driver
+  short_description: Driver Framework dynamic offers integration test leaf driver
 - areas:
   - DriverFramework
   - Test
@@ -2112,7 +2112,7 @@ drivers_documentation:
   models: []
   name: root
   path: //src/devices/tests/dynamic_offers
-  short_description: Driver Framework root dynamic offers integration test driver
+  short_description: Driver Framework dynamic offers integration test root driver
 - areas:
   - DriverFramework
   - Test
