@@ -234,7 +234,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 </table>
 
 ### TimeZones_AbsoluteToCivilTime_Response  {#TimeZones_AbsoluteToCivilTime_Response data-text="TimeZones_AbsoluteToCivilTime_Response"}
-*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=74)*
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=75)*
 
 
 
@@ -252,7 +252,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 </table>
 
 ### TimeZones_CivilToAbsoluteTime_Response  {#TimeZones_CivilToAbsoluteTime_Response data-text="TimeZones_CivilToAbsoluteTime_Response"}
-*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=88)*
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=89)*
 
 
 
@@ -270,7 +270,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 </table>
 
 ### TimeZones_GetTimeZoneInfo_Response  {#TimeZones_GetTimeZoneInfo_Response data-text="TimeZones_GetTimeZoneInfo_Response"}
-*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=98)*
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=100)*
 
 
 
@@ -522,7 +522,7 @@ Type: <code>int32</code>
 ### CivilTime  {#CivilTime data-text="CivilTime"}
 
 
-*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=106)*
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=108)*
 
 <p>Describes a time on a civil calendar (Gregorian), with nanosecond precision. This is roughly
 equivalent to the <code>tm</code> struct in <code>time.h</code> in the C standard library, and is intended as a
@@ -755,7 +755,7 @@ used.</p>
 ### TimeZoneInfo  {#TimeZoneInfo data-text="TimeZoneInfo"}
 
 
-*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=134)*
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=136)*
 
 <p>Describes a Time Zone's properties at a particular moment in time.</p>
 <p>TODO(fxbug.dev/81902): Additional fields with a breakdown of offsets and DST status.</p>
@@ -791,7 +791,7 @@ positive value; if behind UTC, a negative value.</p>
 ## **UNIONS**
 
 ### TimeZones_AbsoluteToCivilTime_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TimeZones_AbsoluteToCivilTime_Result data-text="TimeZones_AbsoluteToCivilTime_Result"}
-*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=74)*
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=75)*
 
 
 
@@ -815,7 +815,7 @@ positive value; if behind UTC, a negative value.</p>
         </tr></table>
 
 ### TimeZones_CivilToAbsoluteTime_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TimeZones_CivilToAbsoluteTime_Result data-text="TimeZones_CivilToAbsoluteTime_Result"}
-*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=88)*
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=89)*
 
 
 
@@ -839,7 +839,7 @@ positive value; if behind UTC, a negative value.</p>
         </tr></table>
 
 ### TimeZones_GetTimeZoneInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#TimeZones_GetTimeZoneInfo_Result data-text="TimeZones_GetTimeZoneInfo_Result"}
-*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=98)*
+*Defined in [fuchsia.intl/time_zones.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.intl/time_zones.fidl;l=100)*
 
 
 
