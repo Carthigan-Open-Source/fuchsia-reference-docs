@@ -10,7 +10,7 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-2021/12/04 07:11:17 Could not initialize SDK: Error initializing global properties environment: [config env set /home/swarming/.fuchsia/global_ffx_props.json --level global] BUG: An internal command error occurred.
+2021/12/04 07:58:05 Could not initialize SDK: Error initializing global properties environment: [config env set /home/swarming/.fuchsia/global_ffx_props.json --level global] BUG: An internal command error occurred.
 No such file or directory (os error 2)
 : exit status 1
 ```
