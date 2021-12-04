@@ -345,6 +345,20 @@ through the autorepeat mechanism, this property is set and is
 incremented by one for each successive generated key event.</p>
 
 </td>
+        </tr><tr id="KeyEvent.lock_state">
+            <td>7</td>
+            <td><code>lock_state</code></td>
+            <td>
+                <code><a class='link' href='#LockState'>LockState</a></code>
+            </td>
+            <td><p>The lock state in effect at the time of the event.</p>
+<p>For example, if CapsLock effect is turned on (pressing 'a' results in
+the effect 'A'), the corresponding bit in the lock state is set.</p>
+<p>NOTE: <code>LockState</code> is different from whether the CapsLock modifier key
+is actuated or not. <code>LockState.CAPS_LOCK</code> can be active even if the
+Caps Lock key is not currently actuated.</p>
+
+</td>
         </tr></table>
 
 
@@ -392,11 +406,16 @@ is otherwise unprintable.</p>
 ### LockState [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LockState}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=26)*
+*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=70)*
 
+<p>A bit field of lock states which are currently active.</p>
 <p>Lock state reports whether the lock is active for the keys which have a lock
 state (need to be pressed once to activate, and one more time to deactivate).
 A set bit denotes active lock state.</p>
+<p>For example, when Caps Lock is active, i.e. pressing 'a' produces the effect
+of 'A' appearing on the screen, the <code>CAPS_LOCK</code> bit will be active.</p>
+<p>The bit values in <code>LockState</code> are chosen to correspond to the values in
+<code>Modifiers</code>, to the extent that this is doable in the long run.</p>
 
 
 
@@ -427,17 +446,33 @@ current use too.</p>
             <td><p>Applies when the <code>SCROLL_LOCK</code> modifier is locked.</p>
 
 </td>
+        </tr><tr id="LockState.FUNCTION_LOCK">
+            <td>FUNCTION_LOCK</td>
+            <td>8</td>
+            <td><p>Applies when the <code>FUNCTION</code> modifier is locked.</p>
+
+</td>
+        </tr><tr id="LockState.SYMBOL_LOCK">
+            <td>SYMBOL_LOCK</td>
+            <td>16</td>
+            <td><p>Applies when the <code>SYMBOL</code> modifier is locked.</p>
+
+</td>
         </tr></table>
 
 ### Modifiers [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Modifiers}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=10)*
+*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=16)*
 
+<p>Declares all the modifiers supported by Fuchsia's input subsystem.</p>
 <p>Modifiers are special keys that modify the purpose or the function
 of other keys when used in combination with them.  In the Modifiers type,
 a bit is set if the specific modifier key is actuated (held down),
-irrespective of whether the modifier is has an associated lock state or not.</p>
+irrespective of whether the modifier has an associated lock state or not.</p>
+<p>Somewhat specially, and as a convenience for the users, the modifiers that
+have &quot;left&quot; and &quot;right&quot; flavors have special bit values which can be used
+if the distinction between sides does not matter.</p>
 
 
 
@@ -458,6 +493,99 @@ irrespective of whether the modifier is has an associated lock state or not.</p>
             <td>SCROLL_LOCK</td>
             <td>4</td>
             <td><p>Applies when the <code>SCROLL_LOCK</code> modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.FUNCTION">
+            <td>FUNCTION</td>
+            <td>8</td>
+            <td><p>Applies when the <code>FUNCTION</code> modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.SYMBOL">
+            <td>SYMBOL</td>
+            <td>16</td>
+            <td><p>Applies when the <code>SYMBOL</code> modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.LEFT_SHIFT">
+            <td>LEFT_SHIFT</td>
+            <td>32</td>
+            <td><p>Applies when the left SHIFT modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.RIGHT_SHIFT">
+            <td>RIGHT_SHIFT</td>
+            <td>64</td>
+            <td><p>Applies when the right SHIFT modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.SHIFT">
+            <td>SHIFT</td>
+            <td>128</td>
+            <td><p>Applies when either <code>LEFT_SHIFT</code> or <code>RIGHT_SHIFT</code> modifier is actuated.</p>
+<p>This bit mask a convenience to test for either <code>LEFT_SHIFT</code>
+or <code>RIGHT_SHIFT</code>.</p>
+
+</td>
+        </tr><tr id="Modifiers.LEFT_ALT">
+            <td>LEFT_ALT</td>
+            <td>256</td>
+            <td><p>Applies when the left <code>ALT</code> modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.RIGHT_ALT">
+            <td>RIGHT_ALT</td>
+            <td>512</td>
+            <td><p>Applies when the right <code>ALT</code> modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.ALT">
+            <td>ALT</td>
+            <td>1024</td>
+            <td><p>Applies when either the left <code>ALT</code> or the right <code>ALT</code> modifier
+is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.ALT_GRAPH">
+            <td>ALT_GRAPH</td>
+            <td>2048</td>
+            <td><p>Applies when the <code>ALT_GRAPH</code> modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.LEFT_META">
+            <td>LEFT_META</td>
+            <td>4096</td>
+            <td><p>Applies when the <code>LEFT_META</code> modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.RIGHT_META">
+            <td>RIGHT_META</td>
+            <td>8192</td>
+            <td><p>Applies when the <code>RIGHT_META</code> modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.META">
+            <td>META</td>
+            <td>16384</td>
+            <td><p>Applies when either <code>LEFT_META</code> or <code>RIGHT_META</code> modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.LEFT_CTRL">
+            <td>LEFT_CTRL</td>
+            <td>32768</td>
+            <td><p>Applies when the <code>LEFT_CTRL</code> modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.RIGHT_CTRL">
+            <td>RIGHT_CTRL</td>
+            <td>65536</td>
+            <td><p>Applies when the <code>RIGHT_CTRL</code> modifier is actuated.</p>
+
+</td>
+        </tr><tr id="Modifiers.CTRL">
+            <td>CTRL</td>
+            <td>131072</td>
+            <td><p>Applies when either <code>LEFT_CTRL</code> or <code>RIGHT_CTRL</code> modifier is actuated.</p>
 
 </td>
         </tr></table>
