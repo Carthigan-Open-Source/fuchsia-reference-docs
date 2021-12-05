@@ -2137,6 +2137,33 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: leaf
+  path: //src/devices/tests/interop
+  short_description: Driver Framework interop integration test leaf driver
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/interop
+  short_description: Driver Framework interop integration test root driver
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: v1
+  path: //src/devices/tests/interop
+  short_description: Driver Framework interop integration test v1 driver
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: isolateddevmgr-test-driver
   path: //src/devices/tests/isolateddevmgr
   short_description: Driver Framework isolated device manager test driver
