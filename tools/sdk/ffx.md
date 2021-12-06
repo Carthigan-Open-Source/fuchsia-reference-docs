@@ -10230,6 +10230,7 @@ __Commands:__
   lock              Locks a fastboot target.
   unlock            Unlocks a fastboot target.
   boot              RAM boots a fastboot target.
+  info              Prints fastboot variables for target.
 
 Examples:
   To flash a specific image:
@@ -10282,6 +10283,24 @@ __Options:__
   -s, --slot        slot corresponding to partitions in the flash manifest -
                     
 only used if zbi and vbmeta files are not present
+  --help            display usage information
+
+```
+
+#### info
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target flash info
+
+Prints fastboot variables for target.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
