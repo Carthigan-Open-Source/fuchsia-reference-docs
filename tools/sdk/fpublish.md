@@ -10,16 +10,8 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: fpublish <far-file>
-  -data-path string
-    	Specifies the data path for SDK tools. Defaults to $HOME/.fuchsia.
-  -device-name string
-    	Specifies the device name to use to look up configuration information regarding the package repo location. If not specified, the default device configured using fconfig is used.
-  -help
-    	Show the usage message
-  -repo-dir string
-    	Specify the path to the package repository. If not specified, the default device configured using fconfig is used.
-  -verbose
-    	Print informational messages.
+Could not initialize SDK Error initializing global properties environment: [config env set /home/swarming/.fuchsia/global_ffx_props.json --level global] BUG: An internal command error occurred.
+No such file or directory (os error 2)
+: exit status 1
 ```
 
