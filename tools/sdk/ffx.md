@@ -9809,7 +9809,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx session add <url>
+Usage: ffx session add <url> [<args...>]
 
 Add an element to the current session
 
@@ -9820,6 +9820,17 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --help            display usage information
+
+Examples:
+  To add the bouncing_ball.cm component as an element:
+  
+      $ ffx session add fuchsia-pkg://fuchsia.com/bouncing_ball#meta/bouncing_ball.cm
+  
+  To pass arguments to a legacy (cmx) component, specify them after the component URL:
+  
+      $ ffx session add fuchsia-pkg://fuchsia.com/spinning-square-rs#meta/spinning-square-rs.cmx foo --bar=baz
+  
+  Arguments are not supported for modern (cm) components.
 
 ```
 
