@@ -10211,7 +10211,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target flash [<manifest>] [-p <product>] [--oem-stage <oem-stage...>] [--ssh-key <ssh-key>] [--no-bootloader-reboot] [--skip-verify] [<command>] [<args>]
+Usage: ffx target flash [<manifest>] [-p <product>] [-b <product-bundle>] [--oem-stage <oem-stage...>] [--ssh-key <ssh-key>] [--no-bootloader-reboot] [--skip-verify] [<command>] [<args>]
 
 Flash an image to a target device
 
@@ -10222,6 +10222,8 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -p, --product     product entry in manifest - defaults to `fuchsia`
+  -b, --product-bundle
+                    optional product bundle name
   --oem-stage       oem staged file - can be supplied multiple times
   --ssh-key         path to ssh key - will default to the `ssh.pub` key in ffx
                     config
