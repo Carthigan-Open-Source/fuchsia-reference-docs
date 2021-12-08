@@ -1929,7 +1929,7 @@ Unrecognized argument: driver_path.
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver dump [-v] [-g]
+Usage: ffx driver dump [-v] [-g] [-s]
 
 Dump device tree
 
@@ -1941,6 +1941,8 @@ __Options:__
 
   -v, --verbose     list all device properties.
   -g, --graph       output device graph in dot language so that it may be viewed
+  -s, --select      if this exists, the user will be prompted for a component to
+                    select.
   --help            display usage information
 
 Examples:
@@ -9991,6 +9993,51 @@ __Commands:__
 
   version           Retrieve the version of the current SDK
   set               Set sdk-related configuration options
+  list              List various metadata about the SDK
+
+```
+
+### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx sdk list <command> [<args>]
+
+List various metadata about the SDK
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  product-bundles   List product bundles located in the SDK
+
+```
+
+#### product-bundles
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx sdk list product-bundles
+
+List product bundles located in the SDK
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
