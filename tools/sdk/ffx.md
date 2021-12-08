@@ -9984,6 +9984,7 @@ __Commands:__
 
   add               Make the daemon aware of a specific target
   default           Manage the default target
+  echo              run echo test against the target
   flash             Flash an image to a target device
   forward           Forward ports from a target
   get-ssh-address   Get the target's ssh address
@@ -10184,6 +10185,24 @@ Examples:
 Notes:
   Clears the `target.default` configuration key. By default clears the
   'User Configuration'. Returns a warning if the key is already empty.
+
+```
+
+### echo
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target echo [<text>]
+
+run echo test against the target
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
