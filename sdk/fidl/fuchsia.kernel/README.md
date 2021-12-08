@@ -297,6 +297,32 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
             </td>
         </tr></table>
 
+## PowerResource {#PowerResource}
+*Defined in [fuchsia.kernel/power-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/power-resource.fidl;l=12)*
+
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_POWER_BASE</code>.</p>
+
+
+### Get {#PowerResource.Get}
+
+<p>Get a power resource handle as <code>power_resource</code>.</p>
+
+
+#### Request {#PowerResource.Get_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#PowerResource.Get_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>power_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
 ## RootJob {#RootJob}
 *Defined in [fuchsia.kernel/root-job.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/root-job.fidl;l=13)*
 
