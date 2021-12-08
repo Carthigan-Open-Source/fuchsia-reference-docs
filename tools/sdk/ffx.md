@@ -113,6 +113,9 @@ Usage: ffx assembly config_data [<changes...>] --out-path <out-path> --meta-far 
 
 Arguments for creating a new config data package based off an existing one.
 
+Positional Arguments:
+  changes           changes to the config data package, in JSON format.
+
 ```
 
 __Options:__
@@ -237,6 +240,9 @@ Usage: ffx component bind <moniker>
 
 Binds to a component instance, causing it to start
 
+Positional Arguments:
+  moniker           A moniker to a component instance
+
 ```
 
 __Options:__
@@ -270,6 +276,12 @@ Unrecognized argument: component
 Usage: ffx component create <moniker> <url>
 
 Creates a component instance, adding it to the component topology
+
+Positional Arguments:
+  moniker           A moniker to a (currently non-existent) component instance
+                    in a collection. The component instance will be created at
+                    this moniker if the command succeeds.
+  url               url of component to run
 
 ```
 
@@ -337,6 +349,10 @@ Usage: ffx component data copy <source_path> <destination_path>
 
 Copy files to/from a component's persistent data storage. If the file already exists at the destination it is overwritten.
 
+Positional Arguments:
+  source_path       the source path of the file to be copied
+  destination_path  the destination path of the file to be copied
+
 ```
 
 __Options:__
@@ -364,6 +380,9 @@ Examples:
 Usage: ffx component data list <path>
 
 List the contents of a component's persistent data storage.
+
+Positional Arguments:
+  path              a path to a remote directory
 
 ```
 
@@ -396,6 +415,9 @@ Examples:
 Usage: ffx component data make-directory <path>
 
 Create a new directory in a component's persistent data storage. If the directory already exists, this operation is a no-op.
+
+Positional Arguments:
+  path              a path to a non-existent remote directory
 
 ```
 
@@ -449,6 +471,11 @@ Usage: ffx component destroy <moniker>
 
 Destroys a component instance, removing it from the component topology
 
+Positional Arguments:
+  moniker           A moniker to a component instance in a collection. This
+                    component instance will be removed from the topology if this
+                    command succeeds.
+
 ```
 
 __Options:__
@@ -474,6 +501,9 @@ Notes:
 Usage: ffx component knock <selector>
 
 Connects to a capability described by a given selector
+
+Positional Arguments:
+  selector
 
 ```
 
@@ -552,6 +582,9 @@ Usage: ffx component resolve <moniker>
 
 Resolves a component instance
 
+Positional Arguments:
+  moniker           A moniker to a component instance
+
 ```
 
 __Options:__
@@ -574,6 +607,9 @@ Examples:
 Usage: ffx component run <url> [-n <name>] [-r]
 
 Creates and binds to a component instance
+
+Positional Arguments:
+  url               url of component to run
 
 ```
 
@@ -610,6 +646,10 @@ Notes:
 Usage: ffx component run-legacy <url> [<args...>] [-b]
 
 Runs a legacy (CMX) component instance on the target
+
+Positional Arguments:
+  url               url of component to run
+  args              args for the component
 
 ```
 
@@ -697,6 +737,9 @@ Usage: ffx component select capability <capability>
 
 subcommand capability
 
+Positional Arguments:
+  capability        output all components that expose the capability
+
 ```
 
 __Options:__
@@ -715,6 +758,9 @@ Usage: ffx component select moniker <moniker>
 
 subcommand moniker
 
+Positional Arguments:
+  moniker           output services exposed/used/offered by the moniker
+
 ```
 
 __Options:__
@@ -732,6 +778,10 @@ __Options:__
 Usage: ffx component show <filter>
 
 Shows detailed information about a component instance
+
+Positional Arguments:
+  filter            URL or moniker of component instance. Partial matches
+                    allowed.
 
 ```
 
@@ -762,6 +812,9 @@ Notes:
 Usage: ffx component stop <moniker> [-r]
 
 Stops a component instance
+
+Positional Arguments:
+  moniker           A moniker to a component instance
 
 ```
 
@@ -828,6 +881,10 @@ __Commands:__
 Usage: ffx config add <name> <value> [-l <level>] [-b <build-dir>]
 
 add config value the end of an array
+
+Positional Arguments:
+  name              name of the property to set
+  value             value to add to name
 
 ```
 
@@ -963,6 +1020,9 @@ Usage: ffx config env get [<level>]
 
 list environment for a given level
 
+Positional Arguments:
+  level             config level. Possible values are "user", "build", "global".
+
 ```
 
 __Options:__
@@ -980,6 +1040,9 @@ __Options:__
 Usage: ffx config env set <file> [-l <level>] [-b <build-dir>]
 
 set environment settings
+
+Positional Arguments:
+  file              path to the config file for the configruation level provided
 
 ```
 
@@ -1002,6 +1065,9 @@ __Options:__
 Usage: ffx config get [<name>] [-p <process>] [-s <select>] [-b <build-dir>]
 
 display config values
+
+Positional Arguments:
+  name              name of the config property
 
 ```
 
@@ -1035,6 +1101,9 @@ Usage: ffx config remove <name> [-l <level>] [-b <build-dir>]
 
 remove config for a given level
 
+Positional Arguments:
+  name              name of the config property
+
 ```
 
 __Options:__
@@ -1059,6 +1128,10 @@ Notes:
 Usage: ffx config set <name> <value> [-l <level>] [-b <build-dir>]
 
 set config settings
+
+Positional Arguments:
+  name              name of the property to set
+  value             value to associate with name
 
 ```
 
@@ -1176,6 +1249,9 @@ __Options:__
 Usage: ffx daemon echo [<text>]
 
 run echo test against the daemon
+
+Positional Arguments:
+  text              text string to echo back and forth
 
 ```
 
@@ -1298,6 +1374,9 @@ __Commands:__
 Usage: ffx debug core <minidump> [--zxdb-args <zxdb-args...>]
 
 debug a minidump using zxdb
+
+Positional Arguments:
+  minidump          minidump.dmp file to open
 
 ```
 
@@ -1482,6 +1561,9 @@ Usage: ffx debug symbol-index add <path> [--build-dir <build-dir>]
 
 add a path to the symbol index
 
+Positional Arguments:
+  path              the path to add
+
 ```
 
 __Options:__
@@ -1551,6 +1633,9 @@ __Options:__
 Usage: ffx debug symbol-index remove <path>
 
 remove a path from the symbol index
+
+Positional Arguments:
+  path              the path to remove
 
 ```
 
@@ -1678,6 +1763,13 @@ Usage: ffx driver debug-bind <driver_path> <device_path> [-p] [-i]
 
 Allows you to debug bind decisions.
 
+Positional Arguments:
+  driver_path       the path of the driver to debug, e.g.
+                    "/system/driver/usb_video.so"
+  device_path       the path of the device to debug, relative to the /dev
+                    directory. E.g. "sys/platform/pci/00:1f.6" or
+                    "class/usb-device/000"
+
 ```
 
 __Options:__
@@ -1745,6 +1837,13 @@ Usage: ffx driver device bind <driver_path> <device_path>
 
 Binds the driver specified to the specified device.
 
+Positional Arguments:
+  driver_path       the path of the driver to debug, e.g.
+                    "/system/driver/usb_video.so"
+  device_path       the path of the device to unbind, relative to the /dev
+                    directory. E.g. "sys/platform/pci/00:1f.6" or
+                    "class/usb-device/000"
+
 ```
 
 __Options:__
@@ -1762,6 +1861,12 @@ __Options:__
 Usage: ffx driver device log-level <device_path> [<log_level>]
 
 Sets or prints the log level for the specified device. If log_level is not specified, will print current log level.
+
+Positional Arguments:
+  device_path       the path of the device to unbind, relative to the /dev
+                    directory. E.g. "sys/platform/pci/00:1f.6" or
+                    "class/usb-device/000"
+  log_level         the log level to set
 
 ```
 
@@ -1788,6 +1893,11 @@ Unrecognized argument: log_level
 Usage: ffx driver device unbind <device_path>
 
 Unbinds the driver bound to the specified device.
+
+Positional Arguments:
+  device_path       the path of the device to unbind, relative to the /dev
+                    directory. E.g. "sys/platform/pci/00:1f.6" or
+                    "class/usb-device/000"
 
 ```
 
@@ -1886,6 +1996,9 @@ Usage: ffx driver list-devices [<device>] [-s] [-v]
 
 List devices
 
+Positional Arguments:
+  device            specific device to list information about.
+
 ```
 
 __Options:__
@@ -1967,6 +2080,9 @@ Usage: ffx driver lspci [<service>] [-v] [-q] [-x] [-n] [-N] [-s <filter>]
 
 Prints out pci device info
 
+Positional Arguments:
+  service           path to the fuchsia.hardware.pci service
+
 ```
 
 __Options:__
@@ -2037,6 +2153,9 @@ Usage: ffx driver register <url>
 
 Informs the driver manager that a new driver package is available. The driver manager will cache a copy of the driver
 
+Positional Arguments:
+  url               component URL of the driver to be registered.
+
 ```
 
 __Options:__
@@ -2062,6 +2181,9 @@ Error codes:
 Usage: ffx driver restart <driver_path>
 
 Restart all driver hosts containing the driver specified by driver_path.
+
+Positional Arguments:
+  driver_path       path of the driver to be restarted.
 
 ```
 
@@ -2195,6 +2317,11 @@ Usage: ffx emu show [<name>]
 
 Show Fuchsia emulator details.
 
+Positional Arguments:
+  name              name of the instance to show, as specified to the start
+                    command. See a list of available instances by running `ffx
+                    emu list`.
+
 ```
 
 __Options:__
@@ -2212,6 +2339,11 @@ __Options:__
 Usage: ffx emu shutdown [<name>] [--all]
 
 Shutdown running Fuchsia emulator.
+
+Positional Arguments:
+  name              name of the instance to shutdown, as specified to the start
+                    command. See a list of available instances by running `ffx
+                    emu list`.
 
 ```
 
@@ -2232,6 +2364,12 @@ __Options:__
 Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--envs <envs...>] [--gpu <gpu>] [-H] [--hidpi-scaling] [-l <log>] [-m] [--name <name>] [--port-map <port-map>] [-N] [-V]
 
 Starting Fuchsia Emulator
+
+Positional Arguments:
+  product_bundle    use named product information from Product Bundle Metadata
+                    (PBM). If no product bundle is specified and there is an
+                    obvious choice, that will be used (e.g. if there is only one
+                    PBM available).
 
 ```
 
@@ -2410,6 +2548,9 @@ Usage: ffx inspect list-accessors [<paths...>]
 
 List ArchiveAccessor files.
 
+Positional Arguments:
+  paths             paths from where to list files.
+
 ```
 
 __Options:__
@@ -2434,6 +2575,13 @@ Notes:
 Usage: ffx inspect selectors [<selectors...>] [--manifest <manifest>] [--accessor-path <accessor-path>]
 
 List available selectors
+
+Positional Arguments:
+  selectors         selectors for which the selectors should be queried. If no
+                    selectors are provided, inspect data for the whole system
+                    will be returned. If `--manifest` is provided then the
+                    selectors should be tree selectors, otherwise component
+                    selectors or full selectors.
 
 ```
 
@@ -2465,6 +2613,13 @@ Notes:
 Usage: ffx inspect show [<selectors...>] [--manifest <manifest>] [--accessor-path <accessor-path>]
 
 Print inspect hierarchies
+
+Positional Arguments:
+  selectors         selectors for which the selectors should be queried. If no
+                    selectors are provided, inspect data for the whole system
+                    will be returned. If `--manifest` is provided then the
+                    selectors should be tree selectors, otherwise component
+                    selectors or full selectors.
 
 ```
 
@@ -2586,6 +2741,12 @@ Usage: ffx log dump [<session>]
 
 Dumps all log from a given target's session.
 
+Positional Arguments:
+  session           A specifier indicating which session you'd like to retrieve
+                    logs for. For example, providing ~1 retrieves the
+                    most-recent session, ~2 the second-most-recent, and so on.
+                    Defaults to the most recent session.
+
 ```
 
 __Options:__
@@ -2694,6 +2855,9 @@ Usage: ffx net dhcp start <id>
 
 starts a dhcp client on the interface
 
+Positional Arguments:
+  id
+
 ```
 
 __Options:__
@@ -2711,6 +2875,9 @@ __Options:__
 Usage: ffx net dhcp stop <id>
 
 stops the dhcp client on the interface
+
+Positional Arguments:
+  id
 
 ```
 
@@ -4875,6 +5042,15 @@ __Options:__
 Usage: ffx net dhcpd get parameter bound-device-names [<names...>]
 
 The names of the network devices on which the server will listen.
+
+Positional Arguments:
+  names             the names of the network devices on which the server will
+                    listen. If this vector is empty, the server will listen on
+                    all devices and will process incoming DHCP messages
+                    regardless of the device on which they arrive. If this
+                    vector is not empty, then the server will only listen for
+                    incoming DHCP messages on the named network devices
+                    contained by this vector.
 
 ```
 
@@ -7284,6 +7460,15 @@ Usage: ffx net dhcpd set parameter bound-device-names [<names...>]
 
 The names of the network devices on which the server will listen.
 
+Positional Arguments:
+  names             the names of the network devices on which the server will
+                    listen. If this vector is empty, the server will listen on
+                    all devices and will process incoming DHCP messages
+                    regardless of the device on which they arrive. If this
+                    vector is not empty, then the server will only listen for
+                    incoming DHCP messages on the named network devices
+                    contained by this vector.
+
 ```
 
 __Options:__
@@ -7590,6 +7775,9 @@ Usage: ffx net filter set-nat-rules <rules>
 
 sets nat rules (see the netfilter::parser library for the NAT rules format)
 
+Positional Arguments:
+  rules
+
 ```
 
 __Options:__
@@ -7608,6 +7796,9 @@ Usage: ffx net filter set-rdr-rules <rules>
 
 sets rdr rules (see the netfilter::parser library for the RDR rules format)
 
+Positional Arguments:
+  rules
+
 ```
 
 __Options:__
@@ -7625,6 +7816,9 @@ __Options:__
 Usage: ffx net filter set-rules <rules>
 
 sets filter rules (see the netfilter::parser library for the rules format)
+
+Positional Arguments:
+  rules
 
 ```
 
@@ -7673,6 +7867,11 @@ Usage: ffx net fwd add-device <id> <addr> <prefix>
 
 adds a forwarding table entry to route to a device
 
+Positional Arguments:
+  id
+  addr
+  prefix
+
 ```
 
 __Options:__
@@ -7691,6 +7890,11 @@ Usage: ffx net fwd add-hop <next_hop> <addr> <prefix>
 
 adds a forwarding table entry to route to a IP address
 
+Positional Arguments:
+  next_hop
+  addr
+  prefix
+
 ```
 
 __Options:__
@@ -7708,6 +7912,10 @@ __Options:__
 Usage: ffx net fwd del <addr> <prefix>
 
 deletes a forwarding table entry
+
+Positional Arguments:
+  addr
+  prefix
 
 ```
 
@@ -7779,6 +7987,9 @@ Usage: ffx net if add <path>
 
 adds a network interface by path
 
+Positional Arguments:
+  path
+
 ```
 
 __Options:__
@@ -7824,6 +8035,11 @@ Usage: ffx net if addr add <id> <addr> <prefix>
 
 adds an address to the network interface
 
+Positional Arguments:
+  id
+  addr
+  prefix
+
 ```
 
 __Options:__
@@ -7841,6 +8057,11 @@ __Options:__
 Usage: ffx net if addr del <id> <addr> [<prefix>]
 
 deletes an address from the network interface
+
+Positional Arguments:
+  id
+  addr
+  prefix
 
 ```
 
@@ -7860,6 +8081,9 @@ Usage: ffx net if bridge [<ids...>]
 
 creates a bridge between network interfaces
 
+Positional Arguments:
+  ids
+
 ```
 
 __Options:__
@@ -7877,6 +8101,9 @@ __Options:__
 Usage: ffx net if del <id>
 
 removes a network interface
+
+Positional Arguments:
+  id
 
 ```
 
@@ -7896,6 +8123,9 @@ Usage: ffx net if disable <id>
 
 disables a network interface
 
+Positional Arguments:
+  id
+
 ```
 
 __Options:__
@@ -7914,6 +8144,9 @@ Usage: ffx net if enable <id>
 
 enables a network interface
 
+Positional Arguments:
+  id
+
 ```
 
 __Options:__
@@ -7931,6 +8164,9 @@ __Options:__
 Usage: ffx net if get <id>
 
 queries a network interface
+
+Positional Arguments:
+  id
 
 ```
 
@@ -7977,6 +8213,11 @@ Usage: ffx net if ip-forward set <id> <ip_version> <enable>
 
 set IP forwarding for an interface
 
+Positional Arguments:
+  id
+  ip_version
+  enable
+
 ```
 
 __Options:__
@@ -7995,6 +8236,10 @@ Usage: ffx net if ip-forward show <id> <ip_version>
 
 get IP forwarding for an interface
 
+Positional Arguments:
+  id
+  ip_version
+
 ```
 
 __Options:__
@@ -8012,6 +8257,9 @@ __Options:__
 Usage: ffx net if list [<name_pattern>]
 
 lists network interfaces
+
+Positional Arguments:
+  name_pattern
 
 ```
 
@@ -8120,6 +8368,9 @@ Usage: ffx net log set-packets <enabled>
 
 log packets to stdout
 
+Positional Arguments:
+  enabled
+
 ```
 
 __Options:__
@@ -8163,6 +8414,10 @@ __Commands:__
 Usage: ffx net metric set <id> <metric>
 
 assigns a route metric to the network interface
+
+Positional Arguments:
+  id
+  metric
 
 ```
 
@@ -8215,6 +8470,11 @@ Usage: ffx net neigh add <interface> <ip> <mac>
 
 adds an entry to the neighbor table
 
+Positional Arguments:
+  interface
+  ip
+  mac
+
 ```
 
 __Options:__
@@ -8232,6 +8492,10 @@ __Options:__
 Usage: ffx net neigh clear <interface> <ip_version>
 
 removes all entries associated with a network interface from the neighbor table
+
+Positional Arguments:
+  interface
+  ip_version
 
 ```
 
@@ -8280,6 +8544,10 @@ Usage: ffx net neigh config get <interface> <ip_version>
 
 returns the current NUD configuration options for the provided interface
 
+Positional Arguments:
+  interface
+  ip_version
+
 ```
 
 __Options:__
@@ -8313,6 +8581,10 @@ Unrecognized argument: provided
 Usage: ffx net neigh config update <interface> <ip_version> [--base-reachable-time <base-reachable-time>] [--learn-base-reachable-time <learn-base-reachable-time>] [--min-random-factor <min-random-factor>] [--max-random-factor <max-random-factor>] [--retransmit-timer <retransmit-timer>] [--learn-retransmit-timer <learn-retransmit-timer>] [--delay-first-probe-time <delay-first-probe-time>] [--max-multicast-probes <max-multicast-probes>] [--max-unicast-probes <max-unicast-probes>] [--max-anycast-delay-time <max-anycast-delay-time>] [--max-reachability-confirmations <max-reachability-confirmations>]
 
 updates the current NUD configuration options for the provided interface
+
+Positional Arguments:
+  interface
+  ip_version
 
 ```
 
@@ -8378,6 +8650,10 @@ Unrecognized argument: configuration
 Usage: ffx net neigh del <interface> <ip>
 
 removes an entry from the neighbor table
+
+Positional Arguments:
+  interface
+  ip
 
 ```
 
@@ -8608,6 +8884,10 @@ Usage: ffx overnet list-links <nodes>
 
 List links on a particular peer
 
+Positional Arguments:
+  nodes             list of nodes to display links for, or 'all' to display
+                    links from all nodes
+
 ```
 
 __Options:__
@@ -8697,6 +8977,11 @@ Usage: ffx package download <tuf_url> <blob_url> <target_path> [-o <output-path>
 
 download Package from TUF package server.
 
+Positional Arguments:
+  tuf_url           URL of TUF repository
+  blob_url          URL of Blobs Server
+  target_path       target_path
+
 ```
 
 __Options:__
@@ -8716,6 +9001,9 @@ Usage: ffx package export <package> -o <output>
 
 export a package archive
 
+Positional Arguments:
+  package           package to export
+
 ```
 
 __Options:__
@@ -8734,6 +9022,9 @@ __Options:__
 Usage: ffx package import <archive>
 
 import a package archive
+
+Positional Arguments:
+  archive           archive to import
 
 ```
 
@@ -8983,7 +9274,7 @@ __Commands:__
   default           Manage the default repository
   list              List all repositories
   package           List the packages inside a repository
-  remove            
+  remove
 
 ```
 
@@ -8994,6 +9285,9 @@ __Commands:__
 Usage: ffx repository add-from-pm <pm_repo_path> [-r <repository>]
 
 Make the daemon aware of a specific pm-built repository
+
+Positional Arguments:
+  pm_repo_path      path to the pm-built package repository.
 
 ```
 
@@ -9077,6 +9371,9 @@ Notes:
 Usage: ffx repository default set <name> [-l <level>] [-b <build-dir>]
 
 Set the default repository
+
+Positional Arguments:
+  name              name of the repository
 
 ```
 
@@ -9225,6 +9522,9 @@ Usage: ffx repository package show <package> [-r <repository>] [--full-hash]
 
 Inspect content of a package
 
+Positional Arguments:
+  package           list this package's contents.
+
 ```
 
 __Options:__
@@ -9245,6 +9545,9 @@ __Options:__
 Usage: ffx repository remove <name>
 
 
+
+Positional Arguments:
+  name              name of the repository to remove.
 
 ```
 
@@ -9340,6 +9643,10 @@ Usage: ffx scrutiny extract blobfs <input> <output>
 
 Extracts a Blobfs block file
 
+Positional Arguments:
+  input
+  output
+
 ```
 
 __Options:__
@@ -9365,6 +9672,10 @@ Notes:
 Usage: ffx scrutiny extract fvm <input> <output>
 
 Extracts a FVM file
+
+Positional Arguments:
+  input
+  output
 
 ```
 
@@ -9392,6 +9703,10 @@ Usage: ffx scrutiny extract package <url> <output>
 
 Extracts a Fuchsia package from a Url
 
+Positional Arguments:
+  url
+  output
+
 ```
 
 __Options:__
@@ -9417,6 +9732,10 @@ Notes:
 Usage: ffx scrutiny extract zbi <input> <output>
 
 Extracts the Zircon Boot Image
+
+Positional Arguments:
+  input
+  output
 
 ```
 
@@ -9498,6 +9817,9 @@ Usage: ffx scrutiny list package <url>
 
 Lists all the files in a package
 
+Positional Arguments:
+  url
+
 ```
 
 __Options:__
@@ -9549,6 +9871,9 @@ Notes:
 Usage: ffx scrutiny shell [<command>] [-b <build>] [-s <script>] [-m <model>] [-l <log>] [-p <port>] [-v <verbosity>]
 
 Launch the scrutiny shell
+
+Positional Arguments:
+  command
 
 ```
 
@@ -9618,6 +9943,9 @@ __Commands:__
 Usage: ffx scrutiny verify routes [<capability>]
 
 Verifies protocol and directory routes in Fuchsia
+
+Positional Arguments:
+  capability
 
 ```
 
@@ -9699,6 +10027,9 @@ __Commands:__
 Usage: ffx sdk set root <path>
 
 Sets the path to the root of the preferred SDK
+
+Positional Arguments:
+  path              path to the sdk root
 
 ```
 
@@ -9812,6 +10143,10 @@ Usage: ffx session add <url> [<args...>]
 
 Add an element to the current session
 
+Positional Arguments:
+  url               component URL for the element to add
+  args              arguments passed to the element
+
 ```
 
 __Options:__
@@ -9840,6 +10175,9 @@ Examples:
 Usage: ffx session launch <url>
 
 Launch a session
+
+Positional Arguments:
+  url
 
 ```
 
@@ -9945,6 +10283,9 @@ Usage: ffx starnix start <url>
 
 Start a component inside starnix
 
+Positional Arguments:
+  url
+
 ```
 
 __Options:__
@@ -10018,6 +10359,9 @@ Notes:
 Usage: ffx target add <addr>
 
 Make the daemon aware of a specific target
+
+Positional Arguments:
+  addr              IP of the target.
 
 ```
 
@@ -10118,6 +10462,9 @@ Usage: ffx target default set <nodename> [-l <level>] [-b <build-dir>]
 
 Set the default target
 
+Positional Arguments:
+  nodename          node name of the target
+
 ```
 
 __Options:__
@@ -10196,6 +10543,9 @@ Usage: ffx target echo [<text>]
 
 run echo test against the target
 
+Positional Arguments:
+  text              text string to echo back and forth
+
 ```
 
 __Options:__
@@ -10213,6 +10563,10 @@ __Options:__
 Usage: ffx target flash [<manifest>] [-p <product>] [-b <product-bundle>] [--oem-stage <oem-stage...>] [--ssh-key <ssh-key>] [--no-bootloader-reboot] [--skip-verify] [<command>] [<args>]
 
 Flash an image to a target device
+
+Positional Arguments:
+  manifest          path to flashing manifest or zip file containing images and
+                    manifest
 
 ```
 
@@ -10389,6 +10743,10 @@ Usage: ffx target forward tcp <host_address> <target_address>
 
 Forward a TCP port from the target to the host
 
+Positional Arguments:
+  host_address
+  target_address
+
 ```
 
 __Options:__
@@ -10436,6 +10794,9 @@ Error codes:
 Usage: ffx target list [<nodename>] [-f <format>]
 
 List all targets
+
+Positional Arguments:
+  nodename
 
 ```
 
@@ -10558,6 +10919,9 @@ Error codes:
 Usage: ffx target remove <id>
 
 Make the daemon forget a specific target
+
+Positional Arguments:
+  id                name or IP of the target.
 
 ```
 
@@ -10899,6 +11263,9 @@ Usage: ffx target update channel set <channel>
 
 Sets the update channel
 
+Positional Arguments:
+  channel
+
 ```
 
 __Options:__
@@ -10975,6 +11342,10 @@ Notes:
 Usage: ffx target update force-install <update_pkg_url> [--reboot <reboot>]
 
 Trigger the system updater manually
+
+Positional Arguments:
+  update_pkg_url    the url of the update package describing the update to
+                    install
 
 ```
 
@@ -11070,6 +11441,9 @@ Notes:
 Usage: ffx test list-cases <test_url>
 
 List test suite cases
+
+Positional Arguments:
+  test_url          test url
 
 ```
 
@@ -11224,6 +11598,11 @@ Notes:
 Usage: ffx test run [<test_args...>] [-t <timeout>] [--test-file <test-file>] [--test-filter <test-filter...>] [--run-disabled] [--filter-ansi] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--parallel <parallel>] [--count <count>] [--min-severity-logs <min-severity-logs>] [--max-severity-logs <max-severity-logs>] [--output-directory <output-directory>] [--disable-output-directory]
 
 Entry point for executing tests
+
+Positional Arguments:
+  test_args         test url, and any arguments passed to tests, following `--`.
+                    When --test-file is specified test_args should not be
+                    specified.
 
 ```
 
@@ -11775,6 +12154,9 @@ Usage: ffx wlan client batch-config restore <serialized_config>
 
 Injects a structure representation of WLAN credentials into a device.
 
+Positional Arguments:
+  serialized_config structured representation of WLAN credentials.
+
 ```
 
 __Options:__
@@ -12076,6 +12458,9 @@ Usage: ffx wlan deprecated suggest-mac <mac>
 
 Notifies WLAN policy of a MAC address that ought to be used when creating new AP interfaces
 
+Positional Arguments:
+  mac               WLAN MAC address
+
 ```
 
 __Options:__
@@ -12246,6 +12631,11 @@ Usage: ffx wlan dev client connect <ssid> [-i <iface>] [-p <password>] [--hash <
 
 Connects to the target network.
 
+Positional Arguments:
+  ssid              SSID of the target network. Connecting via only an SSID is
+                    deprecated and will be removed; use `ffx wlan client`
+                    instead.
+
 ```
 
 __Options:__
@@ -12362,6 +12752,9 @@ Usage: ffx wlan dev iface del <iface_id>
 
 Destroy a WLAN interface.
 
+Positional Arguments:
+  iface_id          interface ID to destroy.
+
 ```
 
 __Options:__
@@ -12425,6 +12818,10 @@ Usage: ffx wlan dev iface minstrel list [<iface_id>]
 
 List minstrel peers.
 
+Positional Arguments:
+  iface_id          interface ID to query, if no ID is provided, all interfaces
+                    are queried.
+
 ```
 
 __Options:__
@@ -12485,6 +12882,9 @@ Usage: ffx wlan dev iface query <iface_id>
 
 Query the properties of a WLAN interface.
 
+Positional Arguments:
+  iface_id          interface ID to query.
+
 ```
 
 __Options:__
@@ -12502,6 +12902,10 @@ __Options:__
 Usage: ffx wlan dev iface stats [<iface_id>]
 
 Query WLAN interface stats.
+
+Positional Arguments:
+  iface_id          interface ID to display stats from, if no ID is provided,
+                    all interfaces are queried.
 
 ```
 
@@ -12659,6 +13063,9 @@ Usage: ffx wlan dev phy clear-country <phy_id>
 
 Clear country code on target PHY.
 
+Positional Arguments:
+  phy_id            PHY ID where country code should be cleared.
+
 ```
 
 __Options:__
@@ -12677,6 +13084,9 @@ Usage: ffx wlan dev phy get-country <phy_id>
 
 Query PHY country code by ID.
 
+Positional Arguments:
+  phy_id            PHY ID to query
+
 ```
 
 __Options:__
@@ -12694,6 +13104,9 @@ __Options:__
 Usage: ffx wlan dev phy get-ps-mode <phy_id>
 
 Query power save mode of target PHY.
+
+Positional Arguments:
+  phy_id            PHY ID on which power save mode should be set.
 
 ```
 
@@ -12731,6 +13144,9 @@ Usage: ffx wlan dev phy query <phy_id>
 
 Query WLAN PHY properties by ID.
 
+Positional Arguments:
+  phy_id            PHY ID to query
+
 ```
 
 __Options:__
@@ -12749,6 +13165,10 @@ Usage: ffx wlan dev phy set-country <phy_id> <country>
 
 Set country code for target PHY.
 
+Positional Arguments:
+  phy_id            PHY ID on which country code should be set.
+  country           two-character country code to apply to target PHY.
+
 ```
 
 __Options:__
@@ -12766,6 +13186,10 @@ __Options:__
 Usage: ffx wlan dev phy set-ps-mode <phy_id> <mode>
 
 Sets the power save state of the target PHY.
+
+Positional Arguments:
+  phy_id            PHY ID on which power save mode should be set.
+  mode              desired power save mode.
 
 ```
 
