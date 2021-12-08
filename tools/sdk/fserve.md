@@ -10,8 +10,46 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-2021/12/08 20:18:27 Could not initialize SDK: Error initializing global properties environment: [config env set /home/swarming/.fuchsia/global_ffx_props.json --level global] BUG: An internal command error occurred.
-No such file or directory (os error 2)
-: exit status 1
+Usage: fserve [options]
+  -bucket string
+    	Specify the GCS bucket for the prebuilt packages.
+  -clean
+    	Cleans the package repository first.
+  -data-path string
+    	Specifies the data path for SDK tools. Defaults to $HOME/.fuchsia.
+  -device-ip string
+    	Serves packages to a device with the given device ip address. Cannot be used with --device-name."
+    		  If neither --device-name nor --device-ip are specified, the device-name configured using fconfig is used.
+  -device-name string
+    	Serves packages to a device with the given device hostname. Cannot be used with --device-ip."
+    		  If neither --device-name nor --device-ip are specified, the device-name configured using fconfig is used.
+  -help
+    	Show the usage message
+  -image string
+    	Specify the GCS file name for prebuild packages.
+  -kill
+    	Kills any existing package manager server.
+  -level value
+    	Output verbosity, can be fatal, error, warning, info, debug or trace. (default info)
+  -name string
+    	Name is used as the update channel identifier, as reported by fuchsia.update.channel.Provider. (default "devhost")
+  -package-archive string
+    	Specify the source package archive in .tgz or directory format. If specified, no packages are downloaded from GCS.
+  -persist
+    	Persist repository metadata to allow serving resolved packages across reboot.
+  -prepare
+    	Downloads any dependencies but does not start the package server.
+  -private-key string
+    	Uses additional private key when using ssh to access the device.
+  -repo-dir string
+    	Specify the path to the package repository.
+  -server-mode string
+    	Specify the server mode 'pm' or 'ffx'.
+  -server-port string
+    	Port number to use when serving the packages.
+  -sshconfig string
+    	Use the specified sshconfig file instead of fssh's version.
+  -version string
+    	SDK Version to use for prebuilt packages.
 ```
 
