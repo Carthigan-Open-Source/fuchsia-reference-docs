@@ -1962,7 +1962,7 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver list [-v] [--loaded]
+Usage: ffx driver list [-v] [--loaded] [-s]
 
 List drivers
 
@@ -1974,6 +1974,8 @@ __Options:__
 
   -v, --verbose     list all driver properties
   --loaded          only list loaded drivers
+  -s, --select      if this exists, the user will be prompted for a component to
+                    select.
   --help            display usage information
 
 Examples:
