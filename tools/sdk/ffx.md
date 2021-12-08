@@ -9798,7 +9798,6 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   add               Add an element to the current session
-  keyboard          Modify keyboard settings
   launch            Launch a session
   restart           Restart the current session
   show              Show information about the current session
@@ -9831,25 +9830,6 @@ Examples:
       $ ffx session add fuchsia-pkg://fuchsia.com/spinning-square-rs#meta/spinning-square-rs.cmx foo --bar=baz
   
   Arguments are not supported for modern (cm) components.
-
-```
-
-### keyboard
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx session keyboard --keymap <keymap>
-
-Modify keyboard settings
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --keymap          the keymap to use, one of US_QWERTY,FR_AZERTY,US_DVORAK
-  --help            display usage information
 
 ```
 
