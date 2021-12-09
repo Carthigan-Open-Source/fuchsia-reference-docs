@@ -50,6 +50,14 @@ A <a href="../package-fuchsia_vfs_vfs/PseudoVmoFile-class.md">PseudoVmoFile</a> 
 from a <a href="../zircon/Vmo-class.md">Vmo</a> dynamically produced by a supplied callback. [...](../package-fuchsia_vfs_vfs/PseudoVmoFile-class.md)
 
 
+##### [RemoteDir](../package-fuchsia_vfs_vfs/RemoteDir-class.md)
+
+
+
+A <a href="../package-fuchsia_vfs_vfs/RemoteDir-class.md">RemoteDir</a> is a directory-like object which holds a channel to a remotely
+hosted directory to which requests are delegated when opened. [...](../package-fuchsia_vfs_vfs/RemoteDir-class.md)
+
+
 ##### [Service](../package-fuchsia_vfs_vfs/Service-class.md)&lt;T>
 
 

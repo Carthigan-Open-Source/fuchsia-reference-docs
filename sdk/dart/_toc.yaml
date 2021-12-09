@@ -2742,6 +2742,23 @@ toc:
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe.md
     - title: describe2
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe2.md
+  - title: RemoteDir
+    path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir-class.md
+    section:
+    - heading: Constructors
+    - title: RemoteDir
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/RemoteDir.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/close.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/connect.md
+    - title: inodeNumber
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/inodeNumber.md
+    - title: open
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/open.md
+    - title: type
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/type.md
   - title: Service
     path: /reference/dart/package-fuchsia_vfs_vfs/Service-class.md
     section:

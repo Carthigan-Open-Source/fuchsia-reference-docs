@@ -24,6 +24,7 @@ common operations that may be overwritten.</p>
 
 - [PseudoDir](../package-fuchsia_vfs_vfs/PseudoDir-class.md)
 - [PseudoFile](../package-fuchsia_vfs_vfs/PseudoFile-class.md)
+- [RemoteDir](../package-fuchsia_vfs_vfs/RemoteDir-class.md)
 - [Service](../package-fuchsia_vfs_vfs/Service-class.md)
 
 
