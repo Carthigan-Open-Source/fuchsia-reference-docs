@@ -9183,6 +9183,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   cpu               Query CPU-related information
+  temperature       Access temperature-related information
 
 ```
 
@@ -9249,6 +9250,114 @@ Notes:
   The valid range for each CPU load is [0-100]%. The "Total" value represents the summation
   of the load percentages of all CPU cores and is valid in the range [0-100*[NUM_CPU]]%
   
+
+```
+
+### temperature
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile temperature <command> [<args>]
+
+Access temperature-related information
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  logger            Controls the temperature-logger component
+
+```
+
+#### logger
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile temperature logger <command> [<args>]
+
+Controls the temperature-logger component
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start logging on the target
+  stop              Stop logging on the target
+
+Examples:
+  To log temperatures every 100ms for 30 seconds:
+  
+      $ ffx profile temperature logger start --interval 100ms --duration 30s
+  
+  To log temperatures every 1s indefinitely:
+  
+      $ ffx profile temperature logger start --interval 1s
+
+Notes:
+  Logged temperatures are not output by this command directly; rather, they will be available via
+  iquery under core/temperature-logger and via tracing in the temperature_logger category.
+  
+  If the temperature-logger component is not available to the target, then this command will not work
+  properly.
+
+```
+
+##### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile temperature logger start -i <interval> [-d <duration>]
+
+Start logging on the target
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -i, --interval    interval between temperature samples
+  -d, --duration    duration for which to log; if omitted, logging will continue
+                    indefinitely
+  --help            display usage information
+
+```
+
+##### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile temperature logger stop
+
+Stop logging on the target
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
