@@ -2182,6 +2182,15 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: root
+  path: //src/devices/tests/services
+  short_description: Driver Framework services integration test driver
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: string-bind-child
   path: //src/devices/tests/string-bind-test
   short_description: Driver Framework bind test driver
