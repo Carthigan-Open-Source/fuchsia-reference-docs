@@ -216,11 +216,11 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   bind              Binds to a component instance, causing it to start
-  create            Creates a component instance, adding it to the component
-                    topology
+  create            Creates a dynamic component instance, adding it to the
+                    collection designated by <moniker>
   data              Manages persistent data storage of components
-  destroy           Destroys a component instance, removing it from the
-                    component topology
+  destroy           Destroys a dynamic component instance, removing it from the
+                    collection designated by <moniker>
   knock             Connects to a capability described by a given selector
   list              Lists all components in the component topology
   resolve           Resolves a component instance
@@ -261,11 +261,19 @@ Notes:
 
 ```
 
-### component
+### collection
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Unrecognized argument: component
+Unrecognized argument: collection
+
+```
+
+### collection
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Unrecognized argument: collection
 
 ```
 
@@ -275,13 +283,13 @@ Unrecognized argument: component
 
 Usage: ffx component create <moniker> <url>
 
-Creates a component instance, adding it to the component topology
+Creates a dynamic component instance, adding it to the collection designated by <moniker>
 
 Positional Arguments:
-  moniker           A moniker to a (currently non-existent) component instance
-                    in a collection. The component instance will be created at
-                    this moniker if the command succeeds.
-  url               url of component to run
+  moniker           moniker of a component instance in an existing collection.
+                    The component instance will be added to the collection if
+                    the command succeeds.
+  url               url of the component to create.
 
 ```
 
@@ -469,12 +477,12 @@ Unrecognized argument: the
 
 Usage: ffx component destroy <moniker>
 
-Destroys a component instance, removing it from the component topology
+Destroys a dynamic component instance, removing it from the collection designated by <moniker>
 
 Positional Arguments:
-  moniker           A moniker to a component instance in a collection. This
-                    component instance will be removed from the topology if this
-                    command succeeds.
+  moniker           moniker of an existing component instance in a collection.
+                    This component instance will be removed from the collection
+                    if this command succeeds.
 
 ```
 
@@ -609,7 +617,7 @@ Usage: ffx component run <url> [-n <name>] [-r]
 Creates and binds to a component instance
 
 Positional Arguments:
-  url               url of component to run
+  url               url of the component to run.
 
 ```
 
@@ -832,14 +840,6 @@ Examples:
 
 Notes:
   To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
-
-```
-
-### topology
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: topology
 
 ```
 
