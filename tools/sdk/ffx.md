@@ -11897,7 +11897,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background]
+Usage: ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background] [--trigger <trigger...>]
 
 Record a trace
 
@@ -11919,6 +11919,16 @@ __Options:__
   --output          name of output trace file.  Defaults to trace.fxt.
   --background      whether to run the trace in the background. Defaults to
                     false, which means the trace will run in "interactive" mode.
+  --trigger         a trigger consists of an alert leading to an action. An
+                    alert is written into the code being traced, and an action
+                    here is what to do when the alert has happened. The list of
+                    supported actions are: 'terminate'. The expected format is
+                    "<alert>:<action>" ex:   -trigger "my_alert:terminate" This
+                    can be used with a duration, but keep in mind that this
+                    introduces a race between whether the alert leads to an
+                    action, and when the trace stops from the duration being
+                    reached. Triggers can only be used in the background outside
+                    of interactive mode.
   --help            display usage information
 
 ```
