@@ -7935,7 +7935,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net fwd list
+Usage: ffx net fwd list [--json]
 
 lists forwarding table entries
 
@@ -7945,6 +7945,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --json            format output as JSON
   --help            display usage information
 
 ```
@@ -8258,7 +8259,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if list [<name_pattern>]
+Usage: ffx net if list [<name_pattern>] [--json]
 
 lists network interfaces
 
@@ -8271,6 +8272,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --json            format output as JSON
   --help            display usage information
 
 ```
@@ -8673,7 +8675,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net neigh list
+Usage: ffx net neigh list [--json]
 
 lists neighbor table entries
 
@@ -8683,6 +8685,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --json            format output as JSON
   --help            display usage information
 
 ```
@@ -8699,7 +8702,7 @@ Unrecognized argument: the
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net neigh watch
+Usage: ffx net neigh watch [--json-lines]
 
 watches neighbor table entries for state changes
 
@@ -8709,6 +8712,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --json-lines      format output as newline-delimited JSON
   --help            display usage information
 
 ```
@@ -8791,7 +8795,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net route list
+Usage: ffx net route list [--json]
 
 lists devices
 
@@ -8801,6 +8805,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --json            format output as JSON
   --help            display usage information
 
 ```
