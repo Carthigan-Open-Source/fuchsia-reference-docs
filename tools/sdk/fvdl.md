@@ -127,9 +127,8 @@ __Options:__
   --device-spec     path to fuchsia virtual device configuration as a JSON
                     manifest
   -e, --aemu-path   path to aemu location. When running in fuchsia repo,
-                    defaults to looking in
-                    prebuilt/third_party/android/aemu/release/PLATFORM. When
-                    running in fuchsia sdk, defaults to looking in
+                    defaults to looking in prebuilt/third_party/aemu/PLATFORM.
+                    When running in fuchsia sdk, defaults to looking in
                     $HOME/.fuchsia/femu.
   --aemu-version    label used to download AEMU from CIPD. Default is
                     "integration". Download only happens if aemu binary cannot
