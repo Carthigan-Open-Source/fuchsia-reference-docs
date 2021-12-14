@@ -227,7 +227,8 @@ latch, mouse events are delivered to that latched client; other clients
 do not receive hover events in the latch duration.</p>
 <p>Note: It's possible for no client to latch, if the hit test fails to
 hit any surface in any sub-view of |Target|.
-Note: Each client will have its own copy of the viewport, placed</p>
+Note: Each client will have its own copy of the viewport, placed
+accordingly in its own coordinate system.</p>
 
 </td>
         </tr></table>
