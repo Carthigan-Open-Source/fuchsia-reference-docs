@@ -7566,7 +7566,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net route add --destination <destination> --netmask <netmask> [--gateway <gateway>] --nicid <nicid> --metric <metric>
+Usage: ffx net route add --destination <destination> --netmask <netmask or prefix length> [--gateway <gateway>] --nicid <nicid> --metric <metric>
 
 adds a route to the route table
 
@@ -7577,7 +7577,7 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --destination     the network id of the destination network
-  --netmask         the netmask corresponding to destination
+  --netmask         the netmask or prefix length corresponding to destination
   --gateway         the ip address of the first hop router
   --nicid           the outgoing network interface id of the route
   --metric          the metric for the route
@@ -7589,7 +7589,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net route del --destination <destination> --netmask <netmask> [--gateway <gateway>] --nicid <nicid> --metric <metric>
+Usage: ffx net route del --destination <destination> --netmask <netmask or prefix length> [--gateway <gateway>] --nicid <nicid> --metric <metric>
 
 deletes a route from the route table
 
@@ -7600,7 +7600,7 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --destination     the network id of the destination network
-  --netmask         the netmask corresponding to destination
+  --netmask         the netmask or prefix length corresponding to destination
   --gateway         the ip address of the first hop router
   --nicid           the outgoing network interface id of the route
   --metric          the metric for the route
