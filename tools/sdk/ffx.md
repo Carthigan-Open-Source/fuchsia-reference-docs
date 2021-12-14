@@ -98,14 +98,6 @@ __Commands:__
 
 ```
 
-### an
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: an
-
-```
-
 ### config_data
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -262,22 +254,6 @@ Notes:
 
 ```
 
-### collection
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: collection
-
-```
-
-### collection
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: collection
-
-```
-
 ### create
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -339,14 +315,6 @@ __Commands:__
   make-directory    Create a new directory in a component's persistent data
                     storage. If the directory already exists, this operation is
                     a no-op.
-
-```
-
-#### a
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: a
 
 ```
 
@@ -445,30 +413,6 @@ Examples:
   the component whose persistent data storage is being accessed.
   
   To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
-
-```
-
-#### overwritten.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: overwritten.
-
-```
-
-#### storage.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: storage.
-
-```
-
-#### the
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: the
 
 ```
 
@@ -1654,14 +1598,6 @@ Notes:
 
 ```
 
-### the
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: the
-
-```
-
 ## doctor
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -1745,14 +1681,6 @@ __Commands:__
                     driver
   restart           Restart all driver hosts containing the driver specified by
                     driver_path.
-
-```
-
-### available.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: available.
 
 ```
 
@@ -1879,14 +1807,6 @@ __Options:__
 
 ```
 
-#### log_level
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: log_level
-
-```
-
 #### unbind
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -1907,22 +1827,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --help            display usage information
-
-```
-
-### driver
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: driver
-
-```
-
-### driver_path.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: driver_path.
 
 ```
 
@@ -2235,14 +2139,6 @@ __Commands:__
 
 ```
 
-### EFI/BOOT/BOOTX64.EFI,
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: EFI/BOOT/BOOTX64.EFI,
-
-```
-
 ### create
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -2444,14 +2340,6 @@ __Commands:__
 Notes:
   The `flutter` subcommand is an entry workflow and contains various subcommands
   for flutter component management and interaction.
-
-```
-
-### dart
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: dart
 
 ```
 
@@ -2759,14 +2647,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --help            display usage information
-
-```
-
-### sub-command
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: sub-command
 
 ```
 
@@ -3118,278 +2998,6 @@ __Commands:__
 
 ```
 
-###### Default
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Default
-
-```
-
-###### Default
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Default
-
-```
-
-###### Default
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Default
-
-```
-
-###### Destination
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Destination
-
-```
-
-###### Domain
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Domain
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### IEEE
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: IEEE
-
-```
-
-###### Interval
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Interval
-
-```
-
-###### Maximum
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Maximum
-
-```
-
-###### Maximum
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Maximum
-
-```
-
-###### Mobile
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Mobile
-
-```
-
-###### Name
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Name
-
-```
-
-###### NetBIOS
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: NetBIOS
-
-```
-
-###### NetBIOS
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: NetBIOS
-
-```
-
-###### NetBIOS
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: NetBIOS
-
-```
-
-###### Network
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Network
-
-```
-
-###### Network
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Network
-
-```
-
-###### Network
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Network
-
-```
-
-###### Network
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Network
-
-```
-
-###### Option
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Option
-
-```
-
-###### RFC
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: RFC
-
-```
-
-###### StreetTalk
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: StreetTalk
-
-```
-
-###### Table
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Table
-
-```
-
-###### The
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: The
-
-```
-
-###### Time
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Time
-
-```
-
-###### Time
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Time
-
-```
-
-###### Timeout
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Timeout
-
-```
-
-###### X
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: X
-
-```
-
-###### X
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: X
-
-```
-
 ###### all-subnets-local
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -3486,38 +3094,6 @@ __Options:__
   --addr            the broadcast address of the client's subnet. Legal values
                     are defined in RFC 1122.
   --help            display usage information
-
-```
-
-###### cache.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: cache.
-
-```
-
-###### client.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: client.
-
-```
-
-###### client.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: client.
-
-```
-
-###### client.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: client.
 
 ```
 
@@ -3785,14 +3361,6 @@ __Options:__
 
 ```
 
-###### keepalive
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: keepalive
-
-```
-
 ###### log-server
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -3830,22 +3398,6 @@ __Options:__
   --lpr-servers     a list of RFC 1179 Line Printer servers available to the
                     client, in order of preference.
   --help            display usage information
-
-```
-
-###### mask
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: mask
-
-```
-
-###### mask
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: mask
 
 ```
 
@@ -3906,14 +3458,6 @@ __Options:__
   --path            the path name to the client's core dump in the event the
                     client crashes.
   --help            display usage information
-
-```
-
-###### messages
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: messages
 
 ```
 
@@ -4237,14 +3781,6 @@ __Options:__
 
 ```
 
-###### non-local
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: non-local
-
-```
-
 ###### non-local-source-routing
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -4262,14 +3798,6 @@ __Options:__
   --enabled         a flag which will enable forwarding of IP packets with
                     non-local source routes.
   --help            display usage information
-
-```
-
-###### of
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: of
 
 ```
 
@@ -4391,14 +3919,6 @@ __Options:__
   --pop3-servers    a list of Post Office Protocol (POP3) server addresses
                     available to the client, listed in order of preference.
   --help            display usage information
-
-```
-
-###### reassemble.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: reassemble.
 
 ```
 
@@ -4753,22 +4273,6 @@ __Options:__
 
 ```
 
-###### the
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: the
-
-```
-
-###### the
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: the
-
-```
-
 ###### time-offset
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -4830,46 +4334,6 @@ __Options:__
 
 ```
 
-###### transitions
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: transitions
-
-```
-
-###### transitions
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: transitions
-
-```
-
-###### using
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: using
-
-```
-
-###### vendor-extension
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: vendor-extension
-
-```
-
-###### vendor-extension
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: vendor-extension
-
-```
-
 ###### vendor-specific-information
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -4887,14 +4351,6 @@ __Options:__
   --data            an opaque object of octets for exchanging vendor-specific
                     information.
   --help            display usage information
-
-```
-
-###### willing
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: willing
 
 ```
 
@@ -4978,22 +4434,6 @@ __Commands:__
 
 ```
 
-###### Addresses
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Addresses
-
-```
-
-###### The
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: The
-
-```
-
 ###### address-pool
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -5067,14 +4507,6 @@ __Options:__
 
 ```
 
-###### hosts
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: hosts
-
-```
-
 ###### ip-addrs
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -5118,22 +4550,6 @@ __Options:__
 
 ```
 
-###### listen.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: listen.
-
-```
-
-###### pair
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: pair
-
-```
-
 ###### permitted-macs
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -5155,22 +4571,6 @@ __Options:__
                     non-zero length then the server will only respond to lease
                     requests from clients with a MAC in the list.
   --help            display usage information
-
-```
-
-###### prior
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: prior
-
-```
-
-###### specified
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: specified
 
 ```
 
@@ -5196,14 +4596,6 @@ __Options:__
                     should always have the same IP address, such as network
                     printers.
   --help            display usage information
-
-```
-
-###### to.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: to.
 
 ```
 
@@ -5330,38 +4722,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --help            display usage information
-
-```
-
-#### server
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: server
-
-```
-
-#### server
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: server
-
-```
-
-#### server
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: server
-
-```
-
-#### server
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: server
 
 ```
 
@@ -5535,278 +4895,6 @@ __Commands:__
 
 ```
 
-###### Default
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Default
-
-```
-
-###### Default
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Default
-
-```
-
-###### Default
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Default
-
-```
-
-###### Destination
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Destination
-
-```
-
-###### Domain
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Domain
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### Flag
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Flag
-
-```
-
-###### IEEE
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: IEEE
-
-```
-
-###### Interval
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Interval
-
-```
-
-###### Maximum
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Maximum
-
-```
-
-###### Maximum
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Maximum
-
-```
-
-###### Mobile
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Mobile
-
-```
-
-###### Name
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Name
-
-```
-
-###### NetBIOS
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: NetBIOS
-
-```
-
-###### NetBIOS
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: NetBIOS
-
-```
-
-###### NetBIOS
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: NetBIOS
-
-```
-
-###### Network
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Network
-
-```
-
-###### Network
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Network
-
-```
-
-###### Network
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Network
-
-```
-
-###### Network
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Network
-
-```
-
-###### Option
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Option
-
-```
-
-###### RFC
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: RFC
-
-```
-
-###### StreetTalk
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: StreetTalk
-
-```
-
-###### Table
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Table
-
-```
-
-###### The
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: The
-
-```
-
-###### Time
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Time
-
-```
-
-###### Time
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Time
-
-```
-
-###### Timeout
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Timeout
-
-```
-
-###### X
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: X
-
-```
-
-###### X
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: X
-
-```
-
 ###### all-subnets-local
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -5903,38 +4991,6 @@ __Options:__
   --addr            the broadcast address of the client's subnet. Legal values
                     are defined in RFC 1122.
   --help            display usage information
-
-```
-
-###### cache.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: cache.
-
-```
-
-###### client.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: client.
-
-```
-
-###### client.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: client.
-
-```
-
-###### client.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: client.
 
 ```
 
@@ -6202,14 +5258,6 @@ __Options:__
 
 ```
 
-###### keepalive
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: keepalive
-
-```
-
 ###### log-server
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -6247,22 +5295,6 @@ __Options:__
   --lpr-servers     a list of RFC 1179 Line Printer servers available to the
                     client, in order of preference.
   --help            display usage information
-
-```
-
-###### mask
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: mask
-
-```
-
-###### mask
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: mask
 
 ```
 
@@ -6323,14 +5355,6 @@ __Options:__
   --path            the path name to the client's core dump in the event the
                     client crashes.
   --help            display usage information
-
-```
-
-###### messages
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: messages
 
 ```
 
@@ -6654,14 +5678,6 @@ __Options:__
 
 ```
 
-###### non-local
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: non-local
-
-```
-
 ###### non-local-source-routing
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -6679,14 +5695,6 @@ __Options:__
   --enabled         a flag which will enable forwarding of IP packets with
                     non-local source routes.
   --help            display usage information
-
-```
-
-###### of
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: of
 
 ```
 
@@ -6808,14 +5816,6 @@ __Options:__
   --pop3-servers    a list of Post Office Protocol (POP3) server addresses
                     available to the client, listed in order of preference.
   --help            display usage information
-
-```
-
-###### reassemble.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: reassemble.
 
 ```
 
@@ -7170,22 +6170,6 @@ __Options:__
 
 ```
 
-###### the
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: the
-
-```
-
-###### the
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: the
-
-```
-
 ###### time-offset
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -7247,46 +6231,6 @@ __Options:__
 
 ```
 
-###### transitions
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: transitions
-
-```
-
-###### transitions
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: transitions
-
-```
-
-###### using
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: using
-
-```
-
-###### vendor-extension
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: vendor-extension
-
-```
-
-###### vendor-extension
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: vendor-extension
-
-```
-
 ###### vendor-specific-information
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -7304,14 +6248,6 @@ __Options:__
   --data            an opaque object of octets for exchanging vendor-specific
                     information.
   --help            display usage information
-
-```
-
-###### willing
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: willing
 
 ```
 
@@ -7395,22 +6331,6 @@ __Commands:__
 
 ```
 
-###### Addresses
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Addresses
-
-```
-
-###### The
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: The
-
-```
-
 ###### address-pool
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -7484,14 +6404,6 @@ __Options:__
 
 ```
 
-###### hosts
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: hosts
-
-```
-
 ###### ip-addrs
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -7535,22 +6447,6 @@ __Options:__
 
 ```
 
-###### listen.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: listen.
-
-```
-
-###### pair
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: pair
-
-```
-
 ###### permitted-macs
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -7572,22 +6468,6 @@ __Options:__
                     non-zero length then the server will only respond to lease
                     requests from clients with a MAC in the list.
   --help            display usage information
-
-```
-
-###### prior
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: prior
-
-```
-
-###### specified
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: specified
 
 ```
 
@@ -7613,14 +6493,6 @@ __Options:__
                     should always have the same IP address, such as network
                     printers.
   --help            display usage information
-
-```
-
-###### to.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: to.
 
 ```
 
@@ -7694,22 +6566,6 @@ __Commands:__
 
 ```
 
-#### NAT
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: NAT
-
-```
-
-#### RDR
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: RDR
-
-```
-
 #### get-nat-rules
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -7761,14 +6617,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --help            display usage information
-
-```
-
-#### rules
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: rules
 
 ```
 
@@ -8565,22 +7413,6 @@ __Options:__
 
 ```
 
-##### provided
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: provided
-
-```
-
-##### provided
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: provided
-
-```
-
 ##### update
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -8642,14 +7474,6 @@ __Options:__
 
 ```
 
-#### configuration
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: configuration
-
-```
-
 #### del
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -8688,14 +7512,6 @@ __Options:__
 
   --json            format output as JSON
   --help            display usage information
-
-```
-
-#### the
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: the
 
 ```
 
@@ -8838,14 +7654,6 @@ __Commands:__
   host-pipe         Use stdin/stdout as a link to another overnet instance
   full-map          Construct a detailed graphviz map of the Overnet mesh -
                     experts only!
-
-```
-
-### experts
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: experts
 
 ```
 
@@ -12233,22 +11041,6 @@ destroys all client interfaces.
 
 ```
 
-#### Lists
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: Lists
-
-```
-
-#### and
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: and
-
-```
-
 #### batch-config
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -12275,22 +11067,6 @@ __Commands:__
                     WLAN credentials.
   restore           Injects a structure representation of WLAN credentials into
                     a device.
-
-```
-
-##### WLAN
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: WLAN
-
-```
-
-##### a
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: a
 
 ```
 
@@ -12378,14 +11154,6 @@ Examples:
 
 Notes:
   Only one application at a time can interact with the WLAN policy layer.
-
-```
-
-#### destroys
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: destroys
 
 ```
 
@@ -12647,14 +11415,6 @@ Examples:
   To suggest an AP MAC address
   
       $ ffx wlan deprecated suggest-mac 01:02:03:04:05:06
-
-```
-
-#### when
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: when
 
 ```
 
@@ -13372,46 +12132,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --help            display usage information
-
-```
-
-### developers
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: developers
-
-```
-
-### of
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: of
-
-```
-
-### subsystem.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: subsystem.
-
-```
-
-### to
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: to
-
-```
-
-### use
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: use
 
 ```
 
