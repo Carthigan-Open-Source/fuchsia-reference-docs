@@ -922,6 +922,14 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: sherlock-dai-test
+  path: //src/devices/board/drivers/sherlock
+  short_description: Sherlock BT Diagnostic board driver
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
   name: sherlock-factory
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock factory board driver
