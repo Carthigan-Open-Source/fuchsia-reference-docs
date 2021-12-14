@@ -95,6 +95,8 @@ __Commands:__
   create-update     construct an UpdatePackage using images and package.
   config_data       Arguments for creating a new config data package based off
                     an existing one.
+  product           Arguments for performing a high-level product assembly
+                    operation.
 
 ```
 
@@ -182,6 +184,24 @@ __Options:__
                     assembled.
   --outdir          the directory to write assembled outputs to.
   --gendir          the directory to write generated intermediate files to.
+  --help            display usage information
+
+```
+
+### product
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx assembly product
+
+Arguments for performing a high-level product assembly operation.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
