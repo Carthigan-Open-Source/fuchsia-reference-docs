@@ -20,8 +20,9 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -c, --config      override default configuration
-  -e, --env         override default environment settings
+  -c, --config      override configuration values (key=value or json)
+  -e, --env         override the path to the environment configuration file
+                    (file path)
   --machine         produce output for a machine in the specified format;
                     available formats: "json"
   -t, --target      apply operations across single or multiple targets
