@@ -139,7 +139,7 @@ link that requires a MAC address.</p>
 
 ## **UNIONS**
 
-### Resolved [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Resolved data-text="Resolved"}
+### Resolved [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Resolved data-text="Resolved"}
 *Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=47)*
 
 
@@ -166,7 +166,7 @@ the next hop is the gateway.</p>
 </td>
         </tr></table>
 
-### State_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#State_Resolve_Result data-text="State_Resolve_Result"}
+### State_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#State_Resolve_Result data-text="State_Resolve_Result"}
 *Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=41)*
 
 

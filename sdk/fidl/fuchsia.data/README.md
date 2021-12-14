@@ -69,7 +69,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 ## **UNIONS**
 
-### DictionaryValue [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DictionaryValue data-text="DictionaryValue"}
+### DictionaryValue [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DictionaryValue data-text="DictionaryValue"}
 *Defined in [fuchsia.data/data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=31)*
 
 <p>A dictionary's value is a string, or a list of strings.</p>

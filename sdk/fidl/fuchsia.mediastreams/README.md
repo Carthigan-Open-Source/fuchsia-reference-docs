@@ -258,7 +258,7 @@ be displayed.</p>
 
 ## **ENUMS**
 
-### AudioSampleFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioSampleFormat}
+### AudioSampleFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioSampleFormat}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.mediastreams/audio_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediastreams/audio_format.fidl;l=27)*
@@ -295,7 +295,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorSpace}
+### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.mediastreams/video_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediastreams/video_format.fidl;l=60)*
@@ -352,7 +352,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### PixelFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PixelFormat}
+### PixelFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PixelFormat}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.mediastreams/video_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediastreams/video_format.fidl;l=40)*
@@ -450,7 +450,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### AudioChannelLayout [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AudioChannelLayout data-text="AudioChannelLayout"}
+### AudioChannelLayout [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioChannelLayout data-text="AudioChannelLayout"}
 *Defined in [fuchsia.mediastreams/audio_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediastreams/audio_format.fidl;l=35)*
 
 
@@ -466,7 +466,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### MediaFormat [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MediaFormat data-text="MediaFormat"}
+### MediaFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MediaFormat data-text="MediaFormat"}
 *Defined in [fuchsia.mediastreams/media_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediastreams/media_format.fidl;l=8)*
 
 <p>Describes a format used for elementary streams</p>

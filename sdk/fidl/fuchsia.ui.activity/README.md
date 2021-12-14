@@ -167,7 +167,7 @@ passed to EndOngoingActivity.
 
 ## **ENUMS**
 
-### State [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#State}
+### State [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#State}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.activity/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/state.fidl;l=7)*
@@ -234,7 +234,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 
 ## **UNIONS**
 
-### DiscreteActivity [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DiscreteActivity data-text="DiscreteActivity"}
+### DiscreteActivity [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DiscreteActivity data-text="DiscreteActivity"}
 *Defined in [fuchsia.ui.activity/activity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/activity.fidl;l=7)*
 
 <p>DiscreteActivity is an activity which occurs at a point in time.</p>
@@ -252,7 +252,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 </td>
         </tr></table>
 
-### OngoingActivity [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#OngoingActivity data-text="OngoingActivity"}
+### OngoingActivity [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#OngoingActivity data-text="OngoingActivity"}
 *Defined in [fuchsia.ui.activity/activity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/activity.fidl;l=13)*
 
 <p>OngoingActivity is an activity which has a definite start and end time.</p>

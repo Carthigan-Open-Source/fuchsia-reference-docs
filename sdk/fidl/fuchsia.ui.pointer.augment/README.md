@@ -329,7 +329,7 @@ the coordinate space for <code>local_viewref_koid</code>.</p>
 
 ## **ENUMS**
 
-### ErrorReason [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ErrorReason}
+### ErrorReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ErrorReason}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=44)*

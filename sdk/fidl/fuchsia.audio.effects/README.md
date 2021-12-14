@@ -449,7 +449,7 @@ allowed.</p>
 
 ## **UNIONS**
 
-### ProcessorCreator_Create_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessorCreator_Create_Result data-text="ProcessorCreator_Create_Result"}
+### ProcessorCreator_Create_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessorCreator_Create_Result data-text="ProcessorCreator_Create_Result"}
 *Defined in [fuchsia.audio.effects/creator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/creator.fidl;l=19)*
 
 
@@ -473,7 +473,7 @@ allowed.</p>
 </td>
         </tr></table>
 
-### Processor_Process_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Processor_Process_Result data-text="Processor_Process_Result"}
+### Processor_Process_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Processor_Process_Result data-text="Processor_Process_Result"}
 *Defined in [fuchsia.audio.effects/processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/processor.fidl;l=53)*
 
 

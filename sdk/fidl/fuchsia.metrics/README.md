@@ -396,7 +396,7 @@ dimensions.</p>
 
 ## **ENUMS**
 
-### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
+### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=36)*
@@ -484,7 +484,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
 
 ## **UNIONS**
 
-### MetricEventPayload [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MetricEventPayload data-text="MetricEventPayload"}
+### MetricEventPayload [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventPayload data-text="MetricEventPayload"}
 *Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=197)*
 
 <p>The variadic part of a MetricEvent.</p>
@@ -530,7 +530,7 @@ LogIntegerHistogram().</p>
 </td>
         </tr></table>
 
-### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
+### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
 *Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=222)*
 
 <p>A custom event value that may be a string, int, double, or index.</p>

@@ -44,7 +44,7 @@ by |session_id|.</p>
 
 ## **ENUMS**
 
-### Interaction [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Interaction}
+### Interaction [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Interaction}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=6)*

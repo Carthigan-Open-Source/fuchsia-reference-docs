@@ -299,7 +299,7 @@ the chance to respond.</p>
 
 ## **ENUMS**
 
-### RebootReason [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RebootReason}
+### RebootReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.power.statecontrol/reboot_reason.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/reboot_reason.fidl;l=8)*
@@ -362,7 +362,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### SystemPowerState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SystemPowerState}
+### SystemPowerState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SystemPowerState}
 Type: <code>uint8</code>
 
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=11)*
@@ -414,7 +414,7 @@ Type: <code>uint8</code>
 
 ## **UNIONS**
 
-### Admin_Mexec_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Admin_Mexec_Result data-text="Admin_Mexec_Result"}
+### Admin_Mexec_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Admin_Mexec_Result data-text="Admin_Mexec_Result"}
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=68)*
 
 
@@ -438,7 +438,7 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### Admin_PowerFullyOn_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Admin_PowerFullyOn_Result data-text="Admin_PowerFullyOn_Result"}
+### Admin_PowerFullyOn_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Admin_PowerFullyOn_Result data-text="Admin_PowerFullyOn_Result"}
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=44)*
 
 
@@ -462,7 +462,7 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### Admin_Poweroff_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Admin_Poweroff_Result data-text="Admin_Poweroff_Result"}
+### Admin_Poweroff_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Admin_Poweroff_Result data-text="Admin_Poweroff_Result"}
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=58)*
 
 
@@ -486,7 +486,7 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### Admin_RebootToBootloader_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Admin_RebootToBootloader_Result data-text="Admin_RebootToBootloader_Result"}
+### Admin_RebootToBootloader_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Admin_RebootToBootloader_Result data-text="Admin_RebootToBootloader_Result"}
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=52)*
 
 
@@ -510,7 +510,7 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### Admin_RebootToRecovery_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Admin_RebootToRecovery_Result data-text="Admin_RebootToRecovery_Result"}
+### Admin_RebootToRecovery_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Admin_RebootToRecovery_Result data-text="Admin_RebootToRecovery_Result"}
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=55)*
 
 
@@ -534,7 +534,7 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### Admin_Reboot_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Admin_Reboot_Result data-text="Admin_Reboot_Result"}
+### Admin_Reboot_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Admin_Reboot_Result data-text="Admin_Reboot_Result"}
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=49)*
 
 
@@ -558,7 +558,7 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### Admin_SuspendToRam_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Admin_SuspendToRam_Result data-text="Admin_SuspendToRam_Result"}
+### Admin_SuspendToRam_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Admin_SuspendToRam_Result data-text="Admin_SuspendToRam_Result"}
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=70)*
 
 

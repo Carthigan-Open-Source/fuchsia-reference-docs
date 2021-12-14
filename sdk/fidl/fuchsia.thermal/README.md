@@ -175,7 +175,7 @@ states.</p>
 
 ## **ENUMS**
 
-### ActorType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ActorType}
+### ActorType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ActorType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=8)*
@@ -198,7 +198,7 @@ leverage this extra information to thermally limit only specific subsystems as n
 </td>
         </tr></table>
 
-### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=14)*
@@ -228,7 +228,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Controller_Subscribe_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Controller_Subscribe_Result data-text="Controller_Subscribe_Result"}
+### Controller_Subscribe_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_Subscribe_Result data-text="Controller_Subscribe_Result"}
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=76)*
 
 

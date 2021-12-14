@@ -422,7 +422,7 @@ used as an unclonable object with peer.</p>
 
 ## **ENUMS**
 
-### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=7)*
@@ -440,7 +440,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ViewRefInstalledError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ViewRefInstalledError}
+### ViewRefInstalledError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ViewRefInstalledError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=7)*
@@ -489,7 +489,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Command [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Command data-text="Command"}
+### Command [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Command data-text="Command"}
 *Defined in [fuchsia.ui.views/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/commands.fidl;l=9)*
 
 <p>DO NOT USE - Retained for ABI stability in fuchsia.ui.scenic.Command</p>
@@ -507,7 +507,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Focuser_RequestFocus_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Focuser_RequestFocus_Result data-text="Focuser_RequestFocus_Result"}
+### Focuser_RequestFocus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Focuser_RequestFocus_Result data-text="Focuser_RequestFocus_Result"}
 *Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=38)*
 
 
@@ -531,7 +531,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ViewRefInstalled_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ViewRefInstalled_Watch_Result data-text="ViewRefInstalled_Watch_Result"}
+### ViewRefInstalled_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ViewRefInstalled_Watch_Result data-text="ViewRefInstalled_Watch_Result"}
 *Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=42)*
 
 

@@ -4169,7 +4169,7 @@ corresponding ViewHolder after the View's first frame render request.</p>
 
 ## **ENUMS**
 
-### HitTestBehavior [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#HitTestBehavior}
+### HitTestBehavior [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HitTestBehavior}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=169)*
@@ -4193,7 +4193,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ImportSpec [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ImportSpec}
+### ImportSpec [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ImportSpec}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=357)*
@@ -4213,7 +4213,7 @@ expanded to express concepts like &quot;meshes with a particular vertex format&q
 </td>
         </tr></table>
 
-### MeshIndexFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MeshIndexFormat}
+### MeshIndexFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MeshIndexFormat}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=643)*
@@ -4255,7 +4255,7 @@ kVector3, kNone and kVector2, then:</p>
 </td>
         </tr></table>
 
-### RenderFrequency [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RenderFrequency}
+### RenderFrequency [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RenderFrequency}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=32)*
@@ -4276,7 +4276,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ShadowTechnique [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ShadowTechnique}
+### ShadowTechnique [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ShadowTechnique}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=18)*
@@ -4319,7 +4319,7 @@ the scene.</p>
 </td>
         </tr></table>
 
-### ValueType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ValueType}
+### ValueType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ValueType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=155)*
@@ -4386,7 +4386,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Command [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Command data-text="Command"}
+### Command [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Command data-text="Command"}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=10)*
 
 <p>Commands that are used to modify the state of a <code>Session</code>.</p>
@@ -4870,7 +4870,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Event [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
+### Event [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
 *Defined in [fuchsia.ui.gfx/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/events.fidl;l=13)*
 
 <p>These are all of the types of events which can be reported by a <code>Session</code>.
@@ -4970,7 +4970,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </td>
         </tr></table>
 
-### RendererParam [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RendererParam data-text="RendererParam"}
+### RendererParam [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RendererParam data-text="RendererParam"}
 *Defined in [fuchsia.ui.gfx/renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/renderer.fidl;l=8)*
 
 <p>These are all of the types of parameters that can be set to configure a
@@ -5004,7 +5004,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </td>
         </tr></table>
 
-### ResourceArgs [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ResourceArgs data-text="ResourceArgs"}
+### ResourceArgs [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ResourceArgs data-text="ResourceArgs"}
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=13)*
 
 <p>These are all of the types of resources that can be created within a
@@ -5286,7 +5286,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </td>
         </tr></table>
 
-### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
+### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
 *Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=66)*
 
 

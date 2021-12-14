@@ -419,7 +419,7 @@ E.g: Nanometers would have type METERS and exponent -9.</p>
 
 ## **ENUMS**
 
-### ConsumerControlButton [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ConsumerControlButton}
+### ConsumerControlButton [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConsumerControlButton}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=12)*
@@ -474,7 +474,7 @@ the host's configuration.</p>
 </td>
         </tr></table>
 
-### DeviceType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DeviceType}
+### DeviceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=11)*
@@ -511,7 +511,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### LedType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LedType}
+### LedType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LedType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input.report/led.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/led.fidl;l=10)*
@@ -563,7 +563,7 @@ Corresponds to USB HID page 0x0008 usage 0x0005</p>
 </td>
         </tr></table>
 
-### SensorReportingState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SensorReportingState}
+### SensorReportingState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorReportingState}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=57)*
@@ -594,7 +594,7 @@ frequency can be set by <code>report_interval</code>.</p>
 </td>
         </tr></table>
 
-### SensorType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SensorType}
+### SensorType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=12)*
@@ -685,7 +685,7 @@ value is measuring in the world.</p>
 </td>
         </tr></table>
 
-### TouchType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TouchType}
+### TouchType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=12)*
@@ -709,7 +709,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### UnitType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#UnitType}
+### UnitType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnitType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=12)*
@@ -802,7 +802,7 @@ System of Units).</p>
 </td>
         </tr></table>
 
-### VendorGoogleProductId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VendorGoogleProductId}
+### VendorGoogleProductId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VendorGoogleProductId}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input.report/device_ids.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device_ids.fidl;l=19)*
@@ -843,7 +843,7 @@ will be greater than 0xFFFF, which is the max HID ProductId.</p>
 </td>
         </tr></table>
 
-### VendorId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VendorId}
+### VendorId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VendorId}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input.report/device_ids.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device_ids.fidl;l=10)*
@@ -1926,7 +1926,7 @@ to the device.</p>
 
 ## **UNIONS**
 
-### InputDevice_GetFeatureReport_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_GetFeatureReport_Result data-text="InputDevice_GetFeatureReport_Result"}
+### InputDevice_GetFeatureReport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_GetFeatureReport_Result data-text="InputDevice_GetFeatureReport_Result"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=59)*
 
 
@@ -1950,7 +1950,7 @@ to the device.</p>
 </td>
         </tr></table>
 
-### InputDevice_GetInputReport_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_GetInputReport_Result data-text="InputDevice_GetInputReport_Result"}
+### InputDevice_GetInputReport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_GetInputReport_Result data-text="InputDevice_GetInputReport_Result"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=76)*
 
 
@@ -1974,7 +1974,7 @@ to the device.</p>
 </td>
         </tr></table>
 
-### InputDevice_SendOutputReport_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_SendOutputReport_Result data-text="InputDevice_SendOutputReport_Result"}
+### InputDevice_SendOutputReport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_SendOutputReport_Result data-text="InputDevice_SendOutputReport_Result"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=55)*
 
 
@@ -1998,7 +1998,7 @@ to the device.</p>
 </td>
         </tr></table>
 
-### InputDevice_SetFeatureReport_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_SetFeatureReport_Result data-text="InputDevice_SetFeatureReport_Result"}
+### InputDevice_SetFeatureReport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_SetFeatureReport_Result data-text="InputDevice_SetFeatureReport_Result"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=67)*
 
 
@@ -2022,7 +2022,7 @@ to the device.</p>
 </td>
         </tr></table>
 
-### InputReportsReader_ReadInputReports_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InputReportsReader_ReadInputReports_Result data-text="InputReportsReader_ReadInputReports_Result"}
+### InputReportsReader_ReadInputReports_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InputReportsReader_ReadInputReports_Result data-text="InputReportsReader_ReadInputReports_Result"}
 *Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=29)*
 
 

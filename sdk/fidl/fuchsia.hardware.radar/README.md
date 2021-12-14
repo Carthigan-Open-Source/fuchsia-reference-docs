@@ -393,7 +393,7 @@ provided server channel.
 
 ## **ENUMS**
 
-### StatusCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StatusCode}
+### StatusCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StatusCode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=12)*
@@ -492,7 +492,7 @@ permissions.</p>
 
 ## **UNIONS**
 
-### RadarBurstReaderProvider_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RadarBurstReaderProvider_Connect_Result data-text="RadarBurstReaderProvider_Connect_Result"}
+### RadarBurstReaderProvider_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RadarBurstReaderProvider_Connect_Result data-text="RadarBurstReaderProvider_Connect_Result"}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=171)*
 
 
@@ -516,7 +516,7 @@ permissions.</p>
 </td>
         </tr></table>
 
-### RadarBurstReader_OnBurst_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RadarBurstReader_OnBurst_Result data-text="RadarBurstReader_OnBurst_Result"}
+### RadarBurstReader_OnBurst_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RadarBurstReader_OnBurst_Result data-text="RadarBurstReader_OnBurst_Result"}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=145)*
 
 
@@ -540,7 +540,7 @@ permissions.</p>
 </td>
         </tr></table>
 
-### RadarBurstReader_RegisterVmos_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#RadarBurstReader_RegisterVmos_Result data-text="RadarBurstReader_RegisterVmos_Result"}
+### RadarBurstReader_RegisterVmos_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RadarBurstReader_RegisterVmos_Result data-text="RadarBurstReader_RegisterVmos_Result"}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=91)*
 
 
@@ -564,7 +564,7 @@ permissions.</p>
 </td>
         </tr></table>
 
-### RadarBurstReader_UnregisterVmos_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RadarBurstReader_UnregisterVmos_Result data-text="RadarBurstReader_UnregisterVmos_Result"}
+### RadarBurstReader_UnregisterVmos_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RadarBurstReader_UnregisterVmos_Result data-text="RadarBurstReader_UnregisterVmos_Result"}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=108)*
 
 

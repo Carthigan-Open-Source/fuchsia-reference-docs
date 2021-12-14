@@ -237,7 +237,7 @@ For Ipv6, prefix_len must be in the range [0, 128].</p>
 
 ## **ENUMS**
 
-### IpVersion [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#IpVersion}
+### IpVersion [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#IpVersion}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=24)*
@@ -265,7 +265,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### InterfaceAddress [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#InterfaceAddress data-text="InterfaceAddress"}
+### InterfaceAddress [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InterfaceAddress data-text="InterfaceAddress"}
 *Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=80)*
 
 <p>An address that can be assigned to a network interface.</p>
@@ -297,7 +297,7 @@ through NDP messages.</p>
 </td>
         </tr></table>
 
-### IpAddress [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#IpAddress data-text="IpAddress"}
+### IpAddress [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IpAddress data-text="IpAddress"}
 *Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=42)*
 
 <p>Represents an IP address that may be either v4 or v6.</p>
@@ -322,7 +322,7 @@ through NDP messages.</p>
 </td>
         </tr></table>
 
-### SocketAddress [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#SocketAddress data-text="SocketAddress"}
+### SocketAddress [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SocketAddress data-text="SocketAddress"}
 *Defined in [fuchsia.net/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/socket.fidl;l=43)*
 
 <p>Represents an IP socket address that may be either v4 or v6.</p>

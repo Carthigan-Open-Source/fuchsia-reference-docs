@@ -524,7 +524,7 @@ call manager or an ongoing call is transferred to the headset.
 
 ## **ENUMS**
 
-### CallDirection [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CallDirection}
+### CallDirection [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CallDirection}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=266)*
@@ -548,7 +548,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### CallState [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CallState}
+### CallState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CallState}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=241)*
@@ -613,7 +613,7 @@ tracking its state.</p>
 </td>
         </tr></table>
 
-### DtmfCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DtmfCode}
+### DtmfCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DtmfCode}
 Type: <code>uint8</code>
 
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=291)*
@@ -721,7 +721,7 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### SignalStrength [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SignalStrength}
+### SignalStrength [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SignalStrength}
 Type: <code>int8</code>
 
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=19)*
@@ -870,7 +870,7 @@ This field is required.</p>
 
 ## **UNIONS**
 
-### CallAction [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CallAction data-text="CallAction"}
+### CallAction [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CallAction data-text="CallAction"}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=43)*
 
 <p>A command from the HF with a value representing what number to dial.</p>
@@ -921,7 +921,7 @@ place. See HFP v1.8 Section 4.16.</p>
 </td>
         </tr></table>
 
-### Call_SendDtmfCode_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Call_SendDtmfCode_Result data-text="Call_SendDtmfCode_Result"}
+### Call_SendDtmfCode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Call_SendDtmfCode_Result data-text="Call_SendDtmfCode_Result"}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=357)*
 
 
@@ -945,7 +945,7 @@ place. See HFP v1.8 Section 4.16.</p>
 </td>
         </tr></table>
 
-### PeerHandler_RequestOutgoingCall_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerHandler_RequestOutgoingCall_Result data-text="PeerHandler_RequestOutgoingCall_Result"}
+### PeerHandler_RequestOutgoingCall_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PeerHandler_RequestOutgoingCall_Result data-text="PeerHandler_RequestOutgoingCall_Result"}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=139)*
 
 
@@ -969,7 +969,7 @@ place. See HFP v1.8 Section 4.16.</p>
 </td>
         </tr></table>
 
-### PeerHandler_SetNrecMode_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#PeerHandler_SetNrecMode_Result data-text="PeerHandler_SetNrecMode_Result"}
+### PeerHandler_SetNrecMode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PeerHandler_SetNrecMode_Result data-text="PeerHandler_SetNrecMode_Result"}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=162)*
 
 

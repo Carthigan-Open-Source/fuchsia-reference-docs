@@ -60,7 +60,7 @@ available at startup.</p>
 
 ## **ENUMS**
 
-### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ErrorCode}
+### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ErrorCode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=7)*
@@ -129,7 +129,7 @@ the command is accepted and consumed by the device.</p>
 
 ## **UNIONS**
 
-### Provider_GetSystemInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Provider_GetSystemInfo_Result data-text="Provider_GetSystemInfo_Result"}
+### Provider_GetSystemInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Provider_GetSystemInfo_Result data-text="Provider_GetSystemInfo_Result"}
 *Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=34)*
 
 

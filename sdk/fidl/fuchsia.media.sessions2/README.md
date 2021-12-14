@@ -888,7 +888,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
 
 ## **ENUMS**
 
-### ContentType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ContentType}
+### ContentType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ContentType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=97)*
@@ -937,7 +937,7 @@ applicable value.</p>
 </td>
         </tr></table>
 
-### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=184)*
@@ -953,7 +953,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### InterruptionBehavior [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InterruptionBehavior}
+### InterruptionBehavior [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InterruptionBehavior}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=251)*
@@ -983,7 +983,7 @@ does not miss any content.</p>
 </td>
         </tr></table>
 
-### MediaImageType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MediaImageType}
+### MediaImageType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MediaImageType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media.sessions2/images.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/images.fidl;l=8)*
@@ -1007,7 +1007,7 @@ streaming service).</p>
 </td>
         </tr></table>
 
-### PlayerState [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PlayerState}
+### PlayerState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlayerState}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=166)*
@@ -1049,7 +1049,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### RepeatMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RepeatMode}
+### RepeatMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RepeatMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=189)*
@@ -1476,7 +1476,7 @@ session is not active.</p>
 
 ## **BITS**
 
-### PlayerCapabilityFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PlayerCapabilityFlags}
+### PlayerCapabilityFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlayerCapabilityFlags}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media.sessions2/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=200)*

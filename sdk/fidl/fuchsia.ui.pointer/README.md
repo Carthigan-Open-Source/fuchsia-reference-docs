@@ -389,7 +389,7 @@ coordinate system to its position in the view's coordinate system.</p>
 
 ## **ENUMS**
 
-### EventPhase [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EventPhase}
+### EventPhase [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EventPhase}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.pointer/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/state.fidl;l=32)*
@@ -445,7 +445,7 @@ interactions, as fingers engage and disengage with the display.</p>
 </td>
         </tr></table>
 
-### MouseViewStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#MouseViewStatus}
+### MouseViewStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MouseViewStatus}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=142)*
@@ -469,7 +469,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### TouchInteractionStatus [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TouchInteractionStatus}
+### TouchInteractionStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchInteractionStatus}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=192)*
@@ -493,7 +493,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### TouchResponseType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TouchResponseType}
+### TouchResponseType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchResponseType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=220)*

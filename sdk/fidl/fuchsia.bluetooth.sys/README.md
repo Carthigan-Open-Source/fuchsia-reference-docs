@@ -869,7 +869,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 
 ## **ENUMS**
 
-### BondableMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BondableMode}
+### BondableMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BondableMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl;l=19)*
@@ -894,7 +894,7 @@ As described in Core Spec v5.2 | Vol 3, Part C, Sec 4.3</p>
 </td>
         </tr></table>
 
-### BootstrapError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BootstrapError}
+### BootstrapError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BootstrapError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl;l=6)*
@@ -915,7 +915,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=8)*
@@ -968,7 +968,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### InputCapability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InputCapability}
+### InputCapability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InputCapability}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=10)*
@@ -996,7 +996,7 @@ See Volume 3, Part C, Table 5.3 and 5.4</p>
 </td>
         </tr></table>
 
-### LeSecurityMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LeSecurityMode}
+### LeSecurityMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LeSecurityMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/security_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/security_mode.fidl;l=10)*
@@ -1029,7 +1029,7 @@ communication; it merely enforces stricter policies on all encrypted communicati
 </td>
         </tr></table>
 
-### OutputCapability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OutputCapability}
+### OutputCapability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OutputCapability}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=16)*
@@ -1050,7 +1050,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### PairingKeypress [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PairingKeypress}
+### PairingKeypress [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PairingKeypress}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=40)*
@@ -1085,7 +1085,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### PairingMethod [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PairingMethod}
+### PairingMethod [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PairingMethod}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=23)*
@@ -1125,7 +1125,7 @@ the passkeys match.</p>
 </td>
         </tr></table>
 
-### PairingSecurityLevel [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PairingSecurityLevel}
+### PairingSecurityLevel [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PairingSecurityLevel}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl;l=8)*
@@ -1151,7 +1151,7 @@ fully protect against passive eavesdroppers</p>
 </td>
         </tr></table>
 
-### TechnologyType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TechnologyType}
+### TechnologyType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TechnologyType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.sys/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/peer.fidl;l=8)*
@@ -1783,7 +1783,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 ## **UNIONS**
 
-### Access_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_Connect_Result data-text="Access_Connect_Result"}
+### Access_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_Connect_Result data-text="Access_Connect_Result"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=127)*
 
 
@@ -1807,7 +1807,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </td>
         </tr></table>
 
-### Access_Disconnect_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_Disconnect_Result data-text="Access_Disconnect_Result"}
+### Access_Disconnect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_Disconnect_Result data-text="Access_Disconnect_Result"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=137)*
 
 
@@ -1831,7 +1831,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </td>
         </tr></table>
 
-### Access_Forget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_Forget_Result data-text="Access_Forget_Result"}
+### Access_Forget_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_Forget_Result data-text="Access_Forget_Result"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=169)*
 
 
@@ -1855,7 +1855,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </td>
         </tr></table>
 
-### Access_MakeDiscoverable_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_MakeDiscoverable_Result data-text="Access_MakeDiscoverable_Result"}
+### Access_MakeDiscoverable_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_MakeDiscoverable_Result data-text="Access_MakeDiscoverable_Result"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=89)*
 
 
@@ -1879,7 +1879,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </td>
         </tr></table>
 
-### Access_Pair_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_Pair_Result data-text="Access_Pair_Result"}
+### Access_Pair_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_Pair_Result data-text="Access_Pair_Result"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=160)*
 
 
@@ -1903,7 +1903,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </td>
         </tr></table>
 
-### Access_StartDiscovery_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Access_StartDiscovery_Result data-text="Access_StartDiscovery_Result"}
+### Access_StartDiscovery_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_StartDiscovery_Result data-text="Access_StartDiscovery_Result"}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/access.fidl;l=101)*
 
 
@@ -1927,7 +1927,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </td>
         </tr></table>
 
-### Bootstrap_Commit_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Bootstrap_Commit_Result data-text="Bootstrap_Commit_Result"}
+### Bootstrap_Commit_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Bootstrap_Commit_Result data-text="Bootstrap_Commit_Result"}
 *Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl;l=37)*
 
 
@@ -1951,7 +1951,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </td>
         </tr></table>
 
-### HostWatcher_SetActive_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#HostWatcher_SetActive_Result data-text="HostWatcher_SetActive_Result"}
+### HostWatcher_SetActive_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#HostWatcher_SetActive_Result data-text="HostWatcher_SetActive_Result"}
 *Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=58)*
 
 

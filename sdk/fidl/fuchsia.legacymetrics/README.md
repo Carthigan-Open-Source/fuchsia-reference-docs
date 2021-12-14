@@ -208,7 +208,7 @@ https://cs.chromium.org/chromium/src/base/time/time.h</p>
 
 ## **UNIONS**
 
-### Event [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
+### Event [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
 *Defined in [fuchsia.legacymetrics/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.legacymetrics/event.fidl;l=9)*
 
 <p>A single metric event to be recorded and sent to the UMA backend.</p>

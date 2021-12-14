@@ -51,7 +51,7 @@ the channel.</p>
 
 ## **ENUMS**
 
-### Role [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Role}
+### Role [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Role}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=8)*

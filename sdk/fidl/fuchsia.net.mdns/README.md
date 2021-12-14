@@ -664,7 +664,7 @@ channel being closed.</p>
 
 ## **ENUMS**
 
-### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=148)*
@@ -701,7 +701,7 @@ a conflicting instance.</p>
 </td>
         </tr></table>
 
-### PublicationCause [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PublicationCause}
+### PublicationCause [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PublicationCause}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=315)*
@@ -733,7 +733,7 @@ unicast response.</p>
 </td>
         </tr></table>
 
-### ResourceType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ResourceType}
+### ResourceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ResourceType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=219)*
@@ -939,7 +939,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Publisher_PublishServiceInstance2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Publisher_PublishServiceInstance2_Result data-text="Publisher_PublishServiceInstance2_Result"}
+### Publisher_PublishServiceInstance2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Publisher_PublishServiceInstance2_Result data-text="Publisher_PublishServiceInstance2_Result"}
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=135)*
 
 
@@ -963,7 +963,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Publisher_PublishServiceInstance_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Publisher_PublishServiceInstance_Result data-text="Publisher_PublishServiceInstance_Result"}
+### Publisher_PublishServiceInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Publisher_PublishServiceInstance_Result data-text="Publisher_PublishServiceInstance_Result"}
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=114)*
 
 
@@ -991,7 +991,7 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### Media [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Media}
+### Media [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Media}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=139)*

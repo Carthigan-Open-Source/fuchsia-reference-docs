@@ -873,7 +873,7 @@ drivers.</p>
 
 ## **ENUMS**
 
-### AddressSpaceChildDriverType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AddressSpaceChildDriverType}
+### AddressSpaceChildDriverType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddressSpaceChildDriverType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=9)*
@@ -891,7 +891,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### BufferHandleType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#BufferHandleType}
+### BufferHandleType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#BufferHandleType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl;l=8)*
@@ -917,7 +917,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ColorBufferFormatType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorBufferFormatType}
+### ColorBufferFormatType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorBufferFormatType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl;l=19)*
@@ -1132,7 +1132,7 @@ bit, this argument is ignored.</p>
 
 ## **UNIONS**
 
-### ControlDevice_CreateBuffer2_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ControlDevice_CreateBuffer2_Result data-text="ControlDevice_CreateBuffer2_Result"}
+### ControlDevice_CreateBuffer2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ControlDevice_CreateBuffer2_Result data-text="ControlDevice_CreateBuffer2_Result"}
 *Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl;l=184)*
 
 
@@ -1156,7 +1156,7 @@ bit, this argument is ignored.</p>
 </td>
         </tr></table>
 
-### ControlDevice_CreateSyncFence_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ControlDevice_CreateSyncFence_Result data-text="ControlDevice_CreateSyncFence_Result"}
+### ControlDevice_CreateSyncFence_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ControlDevice_CreateSyncFence_Result data-text="ControlDevice_CreateSyncFence_Result"}
 *Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl;l=227)*
 
 
@@ -1180,7 +1180,7 @@ bit, this argument is ignored.</p>
 </td>
         </tr></table>
 
-### ControlDevice_GetBufferHandleInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ControlDevice_GetBufferHandleInfo_Result data-text="ControlDevice_GetBufferHandleInfo_Result"}
+### ControlDevice_GetBufferHandleInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ControlDevice_GetBufferHandleInfo_Result data-text="ControlDevice_GetBufferHandleInfo_Result"}
 *Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl;l=213)*
 
 

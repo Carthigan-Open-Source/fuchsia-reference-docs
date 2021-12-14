@@ -678,7 +678,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 
 ## **ENUMS**
 
-### Orientation [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Orientation}
+### Orientation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Orientation}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/stream.fidl;l=202)*
@@ -885,7 +885,7 @@ reflecting the native resolution specified by |image_format|.</p>
 
 ## **UNIONS**
 
-### WatchDevicesEvent [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#WatchDevicesEvent data-text="WatchDevicesEvent"}
+### WatchDevicesEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WatchDevicesEvent data-text="WatchDevicesEvent"}
 *Defined in [fuchsia.camera3/device_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera3/device_watcher.fidl;l=43)*
 
 

@@ -142,7 +142,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 
 ## **UNIONS**
 
-### Iovar_Get_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Iovar_Get_Result data-text="Iovar_Get_Result"}
+### Iovar_Get_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Iovar_Get_Result data-text="Iovar_Get_Result"}
 *Defined in [fuchsia.factory.wlan/iovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=23)*
 
 
@@ -166,7 +166,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 </td>
         </tr></table>
 
-### Iovar_Set_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Iovar_Set_Result data-text="Iovar_Set_Result"}
+### Iovar_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Iovar_Set_Result data-text="Iovar_Set_Result"}
 *Defined in [fuchsia.factory.wlan/iovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=35)*
 
 

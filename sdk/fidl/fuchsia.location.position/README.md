@@ -143,7 +143,7 @@ motion compensation.</p>
 
 ## **UNIONS**
 
-### EmergencyProvider_GetCurrent_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EmergencyProvider_GetCurrent_Result data-text="EmergencyProvider_GetCurrent_Result"}
+### EmergencyProvider_GetCurrent_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EmergencyProvider_GetCurrent_Result data-text="EmergencyProvider_GetCurrent_Result"}
 *Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=43)*
 
 

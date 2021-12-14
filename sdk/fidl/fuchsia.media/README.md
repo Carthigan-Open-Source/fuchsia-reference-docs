@@ -4522,7 +4522,7 @@ displayed.</p>
 
 ## **ENUMS**
 
-### AacAudioObjectType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AacAudioObjectType}
+### AacAudioObjectType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AacAudioObjectType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=547)*
@@ -4545,7 +4545,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### AacChannelMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AacChannelMode}
+### AacChannelMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AacChannelMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=520)*
@@ -4566,7 +4566,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### AacVariableBitRate [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AacVariableBitRate}
+### AacVariableBitRate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AacVariableBitRate}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=534)*
@@ -4605,7 +4605,7 @@ varies based on input signal and other encoding settings.</p>
 </td>
         </tr></table>
 
-### AudioBitrateMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioBitrateMode}
+### AudioBitrateMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioBitrateMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=87)*
@@ -4631,7 +4631,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### AudioCaptureUsage [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioCaptureUsage}
+### AudioCaptureUsage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioCaptureUsage}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=39)*
@@ -4678,7 +4678,7 @@ communication. Voice/Video chat should use this.</p>
 </td>
         </tr></table>
 
-### AudioChannelId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioChannelId}
+### AudioChannelId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioChannelId}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=129)*
@@ -4757,7 +4757,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy}
+### AudioOutputRoutingPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioOutputRoutingPolicy}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=241)*
@@ -4778,7 +4778,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### AudioPcmMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioPcmMode}
+### AudioPcmMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioPcmMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=105)*
@@ -4805,7 +4805,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### AudioRenderUsage [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioRenderUsage}
+### AudioRenderUsage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioRenderUsage}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=12)*
@@ -4856,7 +4856,7 @@ communication. Voice/Video chat should use this.</p>
 </td>
         </tr></table>
 
-### AudioSampleFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioSampleFormat}
+### AudioSampleFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioSampleFormat}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=90)*
@@ -4892,7 +4892,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Behavior [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Behavior}
+### Behavior [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Behavior}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=64)*
@@ -4922,7 +4922,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ColorSpace}
+### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=132)*
@@ -4958,7 +4958,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### SbcAllocation [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SbcAllocation}
+### SbcAllocation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcAllocation}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=474)*
@@ -4979,7 +4979,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### SbcBlockCount [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SbcBlockCount}
+### SbcBlockCount [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcBlockCount}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=467)*
@@ -5010,7 +5010,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### SbcChannelMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SbcChannelMode}
+### SbcChannelMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcChannelMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=479)*
@@ -5041,7 +5041,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### SbcSubBands [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#SbcSubBands}
+### SbcSubBands [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SbcSubBands}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=462)*
@@ -5062,7 +5062,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### StreamError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StreamError}
+### StreamError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StreamError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=47)*
@@ -5138,7 +5138,7 @@ client may try again later if that key becomes available.</p>
 </td>
         </tr></table>
 
-### VideoColorSpace [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#VideoColorSpace}
+### VideoColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VideoColorSpace}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=226)*
@@ -6425,7 +6425,7 @@ mute the volume of all streams with this usage.</p>
 
 ## **UNIONS**
 
-### AacBitRate [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AacBitRate data-text="AacBitRate"}
+### AacBitRate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AacBitRate data-text="AacBitRate"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=542)*
 
 
@@ -6449,7 +6449,7 @@ mute the volume of all streams with this usage.</p>
 </td>
         </tr></table>
 
-### AacTransport [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AacTransport data-text="AacTransport"}
+### AacTransport [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AacTransport data-text="AacTransport"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=514)*
 
 
@@ -6481,7 +6481,7 @@ mute the volume of all streams with this usage.</p>
 </td>
         </tr></table>
 
-### AudioCapturerConfiguration [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AudioCapturerConfiguration data-text="AudioCapturerConfiguration"}
+### AudioCapturerConfiguration [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioCapturerConfiguration data-text="AudioCapturerConfiguration"}
 *Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=20)*
 
 <p>Configuration for an audio Capturer.</p>
@@ -6506,7 +6506,7 @@ mute the volume of all streams with this usage.</p>
 </td>
         </tr></table>
 
-### AudioCompressedFormat [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AudioCompressedFormat data-text="AudioCompressedFormat"}
+### AudioCompressedFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioCompressedFormat data-text="AudioCompressedFormat"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=82)*
 
 
@@ -6530,7 +6530,7 @@ mute the volume of all streams with this usage.</p>
 </td>
         </tr></table>
 
-### AudioConsumerError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AudioConsumerError data-text="AudioConsumerError"}
+### AudioConsumerError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioConsumerError data-text="AudioConsumerError"}
 *Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=152)*
 
 <p>Represents a <code>AudioConsumer</code> error condition.</p>
@@ -6547,7 +6547,7 @@ mute the volume of all streams with this usage.</p>
 </td>
         </tr></table>
 
-### AudioFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AudioFormat data-text="AudioFormat"}
+### AudioFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioFormat data-text="AudioFormat"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=205)*
 
 <p>AudioFormat</p>
@@ -6572,7 +6572,7 @@ mute the volume of all streams with this usage.</p>
 </td>
         </tr></table>
 
-### AudioUncompressedFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#AudioUncompressedFormat data-text="AudioUncompressedFormat"}
+### AudioUncompressedFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioUncompressedFormat data-text="AudioUncompressedFormat"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=198)*
 
 <p>AudioUncompressedFormat</p>
@@ -6589,7 +6589,7 @@ mute the volume of all streams with this usage.</p>
 </td>
         </tr></table>
 
-### CryptoFormat [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CryptoFormat data-text="CryptoFormat"}
+### CryptoFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CryptoFormat data-text="CryptoFormat"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=446)*
 
 <p>CryptoFormat</p>
@@ -6615,7 +6615,7 @@ mute the volume of all streams with this usage.</p>
 </td>
         </tr></table>
 
-### DomainFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DomainFormat data-text="DomainFormat"}
+### DomainFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DomainFormat data-text="DomainFormat"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=454)*
 
 <p>DomainFormat</p>
@@ -6648,7 +6648,7 @@ mute the volume of all streams with this usage.</p>
 </td>
         </tr></table>
 
-### EncoderSettings [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EncoderSettings data-text="EncoderSettings"}
+### EncoderSettings [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EncoderSettings data-text="EncoderSettings"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=624)*
 
 <p>Settings for encoders that tell them how to encode raw
@@ -6690,7 +6690,7 @@ formats.</p>
 </td>
         </tr></table>
 
-### MediumSpecificStreamType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#MediumSpecificStreamType data-text="MediumSpecificStreamType"}
+### MediumSpecificStreamType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MediumSpecificStreamType data-text="MediumSpecificStreamType"}
 *Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=30)*
 
 <p>A union of all medium-specific stream type structs.</p>
@@ -6731,7 +6731,7 @@ formats.</p>
 </td>
         </tr></table>
 
-### Usage [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Usage data-text="Usage"}
+### Usage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Usage data-text="Usage"}
 *Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=75)*
 
 
@@ -6755,7 +6755,7 @@ formats.</p>
 </td>
         </tr></table>
 
-### UsageState [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#UsageState data-text="UsageState"}
+### UsageState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#UsageState data-text="UsageState"}
 *Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=20)*
 
 <p>The state of audio policy enforcement on a stream or set of streams.</p>
@@ -6788,7 +6788,7 @@ formats.</p>
 </td>
         </tr></table>
 
-### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
+### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=15)*
 
 <p>Value</p>
@@ -6838,7 +6838,7 @@ formats.</p>
 </td>
         </tr></table>
 
-### VideoCompressedFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#VideoCompressedFormat data-text="VideoCompressedFormat"}
+### VideoCompressedFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VideoCompressedFormat data-text="VideoCompressedFormat"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=217)*
 
 <p>VideoCompressedFormat</p>
@@ -6856,7 +6856,7 @@ formats.</p>
 </td>
         </tr></table>
 
-### VideoFormat [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#VideoFormat data-text="VideoFormat"}
+### VideoFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#VideoFormat data-text="VideoFormat"}
 *Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=336)*
 
 <p>VideoFormat</p>
@@ -6888,7 +6888,7 @@ permit fairly fast random access to image data.</p>
 
 ## **BITS**
 
-### AudioConsumerStartFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioConsumerStartFlags}
+### AudioConsumerStartFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioConsumerStartFlags}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=110)*
@@ -6915,7 +6915,7 @@ flag is not set, packets arrive on demand.</p>
 </td>
         </tr></table>
 
-### AudioGainInfoFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioGainInfoFlags}
+### AudioGainInfoFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioGainInfoFlags}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=8)*
@@ -6941,7 +6941,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### AudioGainValidFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AudioGainValidFlags}
+### AudioGainValidFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioGainValidFlags}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=32)*

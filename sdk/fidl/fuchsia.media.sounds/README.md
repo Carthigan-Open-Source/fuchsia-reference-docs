@@ -193,7 +193,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 
 ## **ENUMS**
 
-### PlaySoundError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#PlaySoundError}
+### PlaySoundError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlaySoundError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=74)*
@@ -229,7 +229,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Player_AddSoundFromFile_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Player_AddSoundFromFile_Result data-text="Player_AddSoundFromFile_Result"}
+### Player_AddSoundFromFile_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Player_AddSoundFromFile_Result data-text="Player_AddSoundFromFile_Result"}
 *Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=23)*
 
 
@@ -253,7 +253,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Player_PlaySound_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Player_PlaySound_Result data-text="Player_PlaySound_Result"}
+### Player_PlaySound_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Player_PlaySound_Result data-text="Player_PlaySound_Result"}
 *Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=61)*
 
 

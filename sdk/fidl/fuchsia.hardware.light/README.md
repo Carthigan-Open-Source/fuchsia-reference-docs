@@ -795,7 +795,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 ## **ENUMS**
 
-### Capability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Capability}
+### Capability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Capability}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=8)*
@@ -825,7 +825,7 @@ If this capability is not supported, the light only supports off and on state.</
 </td>
         </tr></table>
 
-### LightError [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#LightError}
+### LightError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LightError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=35)*
@@ -862,7 +862,7 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Light_GetCurrentBrightnessValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetCurrentBrightnessValue_Result data-text="Light_GetCurrentBrightnessValue_Result"}
+### Light_GetCurrentBrightnessValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_GetCurrentBrightnessValue_Result data-text="Light_GetCurrentBrightnessValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=94)*
 
 
@@ -886,7 +886,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_GetCurrentRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetCurrentRgbValue_Result data-text="Light_GetCurrentRgbValue_Result"}
+### Light_GetCurrentRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_GetCurrentRgbValue_Result data-text="Light_GetCurrentRgbValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=114)*
 
 
@@ -910,7 +910,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_GetCurrentSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetCurrentSimpleValue_Result data-text="Light_GetCurrentSimpleValue_Result"}
+### Light_GetCurrentSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_GetCurrentSimpleValue_Result data-text="Light_GetCurrentSimpleValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=73)*
 
 
@@ -934,7 +934,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_GetGroupCurrentBrightnessValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupCurrentBrightnessValue_Result data-text="Light_GetGroupCurrentBrightnessValue_Result"}
+### Light_GetGroupCurrentBrightnessValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupCurrentBrightnessValue_Result data-text="Light_GetGroupCurrentBrightnessValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=166)*
 
 
@@ -958,7 +958,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_GetGroupCurrentRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupCurrentRgbValue_Result data-text="Light_GetGroupCurrentRgbValue_Result"}
+### Light_GetGroupCurrentRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupCurrentRgbValue_Result data-text="Light_GetGroupCurrentRgbValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=188)*
 
 
@@ -982,7 +982,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_GetGroupCurrentSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupCurrentSimpleValue_Result data-text="Light_GetGroupCurrentSimpleValue_Result"}
+### Light_GetGroupCurrentSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupCurrentSimpleValue_Result data-text="Light_GetGroupCurrentSimpleValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=143)*
 
 
@@ -1006,7 +1006,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_GetGroupInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupInfo_Result data-text="Light_GetGroupInfo_Result"}
+### Light_GetGroupInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_GetGroupInfo_Result data-text="Light_GetGroupInfo_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=131)*
 
 
@@ -1030,7 +1030,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_GetInfo_Result data-text="Light_GetInfo_Result"}
+### Light_GetInfo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_GetInfo_Result data-text="Light_GetInfo_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=62)*
 
 
@@ -1054,7 +1054,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_SetBrightnessValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetBrightnessValue_Result data-text="Light_SetBrightnessValue_Result"}
+### Light_SetBrightnessValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_SetBrightnessValue_Result data-text="Light_SetBrightnessValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=106)*
 
 
@@ -1078,7 +1078,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_SetGroupBrightnessValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetGroupBrightnessValue_Result data-text="Light_SetGroupBrightnessValue_Result"}
+### Light_SetGroupBrightnessValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_SetGroupBrightnessValue_Result data-text="Light_SetGroupBrightnessValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=179)*
 
 
@@ -1102,7 +1102,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_SetGroupRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetGroupRgbValue_Result data-text="Light_SetGroupRgbValue_Result"}
+### Light_SetGroupRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_SetGroupRgbValue_Result data-text="Light_SetGroupRgbValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=200)*
 
 
@@ -1126,7 +1126,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_SetGroupSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetGroupSimpleValue_Result data-text="Light_SetGroupSimpleValue_Result"}
+### Light_SetGroupSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_SetGroupSimpleValue_Result data-text="Light_SetGroupSimpleValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=156)*
 
 
@@ -1150,7 +1150,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_SetRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetRgbValue_Result data-text="Light_SetRgbValue_Result"}
+### Light_SetRgbValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_SetRgbValue_Result data-text="Light_SetRgbValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=125)*
 
 
@@ -1174,7 +1174,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Light_SetSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Light_SetSimpleValue_Result data-text="Light_SetSimpleValue_Result"}
+### Light_SetSimpleValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_SetSimpleValue_Result data-text="Light_SetSimpleValue_Result"}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=85)*
 
 

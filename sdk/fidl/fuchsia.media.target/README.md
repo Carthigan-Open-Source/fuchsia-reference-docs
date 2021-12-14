@@ -621,7 +621,7 @@ is rendered on the target.</p>
 
 ## **ENUMS**
 
-### Error [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=194)*
@@ -784,7 +784,7 @@ notified.</p>
 
 ## **UNIONS**
 
-### GroupEditor_AddTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#GroupEditor_AddTarget_Result data-text="GroupEditor_AddTarget_Result"}
+### GroupEditor_AddTarget_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#GroupEditor_AddTarget_Result data-text="GroupEditor_AddTarget_Result"}
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=89)*
 
 
@@ -808,7 +808,7 @@ notified.</p>
 </td>
         </tr></table>
 
-### GroupEditor_RemoveTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#GroupEditor_RemoveTarget_Result data-text="GroupEditor_RemoveTarget_Result"}
+### GroupEditor_RemoveTarget_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#GroupEditor_RemoveTarget_Result data-text="GroupEditor_RemoveTarget_Result"}
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=97)*
 
 
@@ -832,7 +832,7 @@ notified.</p>
 </td>
         </tr></table>
 
-### Selector_BindGroupTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Selector_BindGroupTarget_Result data-text="Selector_BindGroupTarget_Result"}
+### Selector_BindGroupTarget_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Selector_BindGroupTarget_Result data-text="Selector_BindGroupTarget_Result"}
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=189)*
 
 
@@ -856,7 +856,7 @@ notified.</p>
 </td>
         </tr></table>
 
-### Selector_BindTarget_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Selector_BindTarget_Result data-text="Selector_BindTarget_Result"}
+### Selector_BindTarget_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Selector_BindTarget_Result data-text="Selector_BindTarget_Result"}
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=177)*
 
 
@@ -884,7 +884,7 @@ notified.</p>
 
 ## **BITS**
 
-### CapabilityFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CapabilityFlags}
+### CapabilityFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CapabilityFlags}
 Type: <code>uint64</code>
 
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=155)*

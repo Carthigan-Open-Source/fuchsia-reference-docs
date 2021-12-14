@@ -121,7 +121,7 @@ a component declaration. Optional.</p>
 
 ## **ENUMS**
 
-### AllowedOffers [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#AllowedOffers}
+### AllowedOffers [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AllowedOffers}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=43)*
@@ -151,7 +151,7 @@ that are passed to <code>CreateChild</code> at runtime.</p>
 </td>
         </tr></table>
 
-### DependencyType [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#DependencyType}
+### DependencyType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DependencyType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=23)*
@@ -184,7 +184,7 @@ migrated v1 components.</p>
 </td>
         </tr></table>
 
-### Durability [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Durability}
+### Durability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Durability}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=31)*
@@ -216,7 +216,7 @@ it stops.</p>
 </td>
         </tr></table>
 
-### EnvironmentExtends [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EnvironmentExtends}
+### EnvironmentExtends [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EnvironmentExtends}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=40)*
@@ -241,7 +241,7 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 </td>
         </tr></table>
 
-### EventMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#EventMode}
+### EventMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EventMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.decl/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/events.fidl;l=10)*
@@ -266,7 +266,7 @@ to handle it.</p>
 </td>
         </tr></table>
 
-### OnTerminate [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#OnTerminate}
+### OnTerminate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OnTerminate}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=53)*
@@ -293,7 +293,7 @@ security policy.</p>
 </td>
         </tr></table>
 
-### StartupMode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StartupMode}
+### StartupMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StartupMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.decl/child.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/child.fidl;l=42)*
@@ -319,7 +319,7 @@ started by binding to it.</p>
 </td>
         </tr></table>
 
-### StorageId [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#StorageId}
+### StorageId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StorageId}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=82)*
@@ -2419,7 +2419,7 @@ namespace.</p>
 
 ## **UNIONS**
 
-### Capability [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Capability data-text="Capability"}
+### Capability [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capability data-text="Capability"}
 *Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=9)*
 
 <p>Declares a capability defined by this component.</p>
@@ -2484,7 +2484,7 @@ namespace.</p>
 </td>
         </tr></table>
 
-### ConfigValueType [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ConfigValueType data-text="ConfigValueType"}
+### ConfigValueType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigValueType data-text="ConfigValueType"}
 *Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=38)*
 
 <p>Defines valid types for a config value</p>
@@ -2581,7 +2581,7 @@ namespace.</p>
 </td>
         </tr></table>
 
-### ConfigVectorElementType [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#ConfigVectorElementType data-text="ConfigVectorElementType"}
+### ConfigVectorElementType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigVectorElementType data-text="ConfigVectorElementType"}
 *Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=94)*
 
 <p>Defines valid types for elements stored in a vector.
@@ -2671,7 +2671,7 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
 </td>
         </tr></table>
 
-### DebugRegistration [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#DebugRegistration data-text="DebugRegistration"}
+### DebugRegistration [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugRegistration data-text="DebugRegistration"}
 *Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=79)*
 
 <p>Declares a capability registered in the debug section of an environment.</p>
@@ -2688,7 +2688,7 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
 </td>
         </tr></table>
 
-### Expose [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Expose data-text="Expose"}
+### Expose [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Expose data-text="Expose"}
 *Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=10)*
 
 <p>Declares a capability exposed to either a component's containing realm or to the framework.
@@ -2738,7 +2738,7 @@ For example, a legacy service exposed by the component at runtime.</p>
 </td>
         </tr></table>
 
-### Offer [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Offer data-text="Offer"}
+### Offer [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Offer data-text="Offer"}
 *Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=12)*
 
 <p>Declares a capability offered by a component to one of its children, which
@@ -2805,7 +2805,7 @@ itself, or one of its other children.</p>
 </td>
         </tr></table>
 
-### Ref [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Ref data-text="Ref"}
+### Ref [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Ref data-text="Ref"}
 *Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=8)*
 
 <p>A reference to a capability source or destination relative to this
@@ -2871,7 +2871,7 @@ component.</p>
 </td>
         </tr></table>
 
-### Use [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Use data-text="Use"}
+### Use [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Use data-text="Use"}
 *Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=10)*
 
 <p>Declares a capability used by a component, which was offered to it.</p>

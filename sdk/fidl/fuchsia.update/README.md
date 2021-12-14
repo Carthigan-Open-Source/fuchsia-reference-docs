@@ -279,7 +279,7 @@ the <code>OnState()</code> requests in a timely manner.</p>
 
 ## **ENUMS**
 
-### CheckNotStartedReason [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CheckNotStartedReason}
+### CheckNotStartedReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CheckNotStartedReason}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=294)*
@@ -327,7 +327,7 @@ them.</p>
 </td>
         </tr></table>
 
-### Initiator [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Initiator}
+### Initiator [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Initiator}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=85)*
@@ -355,7 +355,7 @@ of the system.</p>
 </td>
         </tr></table>
 
-### InstallationDeferralReason [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#InstallationDeferralReason}
+### InstallationDeferralReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InstallationDeferralReason}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=324)*
@@ -637,7 +637,7 @@ not attempt to inspect this value, it is for display purposes only.</p>
 
 ## **UNIONS**
 
-### Manager_CheckNow_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Manager_CheckNow_Result data-text="Manager_CheckNow_Result"}
+### Manager_CheckNow_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_CheckNow_Result data-text="Manager_CheckNow_Result"}
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=33)*
 
 
@@ -661,7 +661,7 @@ not attempt to inspect this value, it is for display purposes only.</p>
 </td>
         </tr></table>
 
-### State [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#State data-text="State"}
+### State [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#State data-text="State"}
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=182)*
 
 <p>The set of states that a <a class='link' href='#Monitor'>Monitor</a> can receive during an update check.</p>

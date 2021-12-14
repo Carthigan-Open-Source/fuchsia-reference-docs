@@ -136,7 +136,7 @@
 
 ## **UNIONS**
 
-### Device_GetNormalizedSample_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetNormalizedSample_Result data-text="Device_GetNormalizedSample_Result"}
+### Device_GetNormalizedSample_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetNormalizedSample_Result data-text="Device_GetNormalizedSample_Result"}
 *Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=19)*
 
 
@@ -160,7 +160,7 @@
 </td>
         </tr></table>
 
-### Device_GetResolution_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetResolution_Result data-text="Device_GetResolution_Result"}
+### Device_GetResolution_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetResolution_Result data-text="Device_GetResolution_Result"}
 *Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=9)*
 
 
@@ -184,7 +184,7 @@
 </td>
         </tr></table>
 
-### Device_GetSample_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Device_GetSample_Result data-text="Device_GetSample_Result"}
+### Device_GetSample_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetSample_Result data-text="Device_GetSample_Result"}
 *Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=14)*
 
 

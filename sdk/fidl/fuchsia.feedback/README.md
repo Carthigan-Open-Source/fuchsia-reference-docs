@@ -448,7 +448,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 
 ## **ENUMS**
 
-### ImageEncoding [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ImageEncoding}
+### ImageEncoding [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ImageEncoding}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=119)*
@@ -467,7 +467,7 @@ returned in other encodings if need arises.</p>
 </td>
         </tr></table>
 
-### RebootReason [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#RebootReason}
+### RebootReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason}
 Type: <code>uint16</code>
 
 *Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=39)*
@@ -1097,7 +1097,7 @@ separately to index or augment them so we provide them separately as well.</p>
 
 ## **UNIONS**
 
-### CrashReporter_File_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#CrashReporter_File_Result data-text="CrashReporter_File_Result"}
+### CrashReporter_File_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CrashReporter_File_Result data-text="CrashReporter_File_Result"}
 *Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=18)*
 
 
@@ -1121,7 +1121,7 @@ separately to index or augment them so we provide them separately as well.</p>
 </td>
         </tr></table>
 
-### SpecificCrashReport [flexible](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SpecificCrashReport data-text="SpecificCrashReport"}
+### SpecificCrashReport [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SpecificCrashReport data-text="SpecificCrashReport"}
 *Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=100)*
 
 <p>Represents a specific crash report.</p>

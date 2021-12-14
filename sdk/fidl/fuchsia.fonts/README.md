@@ -408,7 +408,7 @@ See <code>Style2</code>.</p>
 
 ## **ENUMS**
 
-### CacheMissPolicy [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#CacheMissPolicy}
+### CacheMissPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CacheMissPolicy}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=43)*
@@ -448,7 +448,7 @@ downloaded asynchronously to be available for future requests.</p>
 </td>
         </tr></table>
 
-### FallbackGroup [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#FallbackGroup}
+### FallbackGroup [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FallbackGroup}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=11)*
@@ -490,7 +490,7 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### GenericFontFamily [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#GenericFontFamily}
+### GenericFontFamily [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GenericFontFamily}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.fonts/styles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=90)*
@@ -576,7 +576,7 @@ Government documents.</p>
 </td>
         </tr></table>
 
-### Slant [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Slant}
+### Slant [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Slant}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.fonts/styles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=20)*
@@ -607,7 +607,7 @@ rather than a custom-designed variant.</p>
 </td>
         </tr></table>
 
-### Width [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Width}
+### Width [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Width}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.fonts/styles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/styles.fidl;l=33)*
@@ -942,7 +942,7 @@ contain more than one typeface per file, e.g. TTC (TrueType Collection).</p>
 
 ## **BITS**
 
-### TypefaceRequestFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#TypefaceRequestFlags}
+### TypefaceRequestFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TypefaceRequestFlags}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=30)*

@@ -597,7 +597,7 @@ code should be sufficient for pairing.</p>
 
 ## **ENUMS**
 
-### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ErrorCode}
+### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ErrorCode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.weave/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/common.fidl;l=6)*
@@ -708,7 +708,7 @@ has been completed as expected as specified in the configuration.</p>
 
 ## **UNIONS**
 
-### Bootstrap_ImportWeaveConfig_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Bootstrap_ImportWeaveConfig_Result data-text="Bootstrap_ImportWeaveConfig_Result"}
+### Bootstrap_ImportWeaveConfig_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Bootstrap_ImportWeaveConfig_Result data-text="Bootstrap_ImportWeaveConfig_Result"}
 *Defined in [fuchsia.weave/bootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/bootstrap.fidl;l=22)*
 
 
@@ -732,7 +732,7 @@ has been completed as expected as specified in the configuration.</p>
 </td>
         </tr></table>
 
-### FactoryDataManager_GetPairingCode_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#FactoryDataManager_GetPairingCode_Result data-text="FactoryDataManager_GetPairingCode_Result"}
+### FactoryDataManager_GetPairingCode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#FactoryDataManager_GetPairingCode_Result data-text="FactoryDataManager_GetPairingCode_Result"}
 *Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=76)*
 
 
@@ -756,7 +756,7 @@ has been completed as expected as specified in the configuration.</p>
 </td>
         </tr></table>
 
-### FactoryDataManager_GetWeaveCertificate_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FactoryDataManager_GetWeaveCertificate_Result data-text="FactoryDataManager_GetWeaveCertificate_Result"}
+### FactoryDataManager_GetWeaveCertificate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FactoryDataManager_GetWeaveCertificate_Result data-text="FactoryDataManager_GetWeaveCertificate_Result"}
 *Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=81)*
 
 
@@ -780,7 +780,7 @@ has been completed as expected as specified in the configuration.</p>
 </td>
         </tr></table>
 
-### Host [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Host data-text="Host"}
+### Host [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Host data-text="Host"}
 *Defined in [fuchsia.weave/weavestack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/weavestack.fidl;l=60)*
 
 <p>Representation of a host either in the form of a hostname or IP address.</p>
@@ -805,7 +805,7 @@ has been completed as expected as specified in the configuration.</p>
 </td>
         </tr></table>
 
-### Provisioner_GenerateKeyPair_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Provisioner_GenerateKeyPair_Result data-text="Provisioner_GenerateKeyPair_Result"}
+### Provisioner_GenerateKeyPair_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Provisioner_GenerateKeyPair_Result data-text="Provisioner_GenerateKeyPair_Result"}
 *Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=37)*
 
 
@@ -829,7 +829,7 @@ has been completed as expected as specified in the configuration.</p>
 </td>
         </tr></table>
 
-### Signer_SignHashWithPrivateKey_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Signer_SignHashWithPrivateKey_Result data-text="Signer_SignHashWithPrivateKey_Result"}
+### Signer_SignHashWithPrivateKey_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Signer_SignHashWithPrivateKey_Result data-text="Signer_SignHashWithPrivateKey_Result"}
 *Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=66)*
 
 
@@ -853,7 +853,7 @@ has been completed as expected as specified in the configuration.</p>
 </td>
         </tr></table>
 
-### Signer_SignHash_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Signer_SignHash_Result data-text="Signer_SignHash_Result"}
+### Signer_SignHash_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Signer_SignHash_Result data-text="Signer_SignHash_Result"}
 *Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=53)*
 
 
@@ -877,7 +877,7 @@ has been completed as expected as specified in the configuration.</p>
 </td>
         </tr></table>
 
-### Stack_GetQrCode_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Stack_GetQrCode_Result data-text="Stack_GetQrCode_Result"}
+### Stack_GetQrCode_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Stack_GetQrCode_Result data-text="Stack_GetQrCode_Result"}
 *Defined in [fuchsia.weave/weavestack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/weavestack.fidl;l=135)*
 
 
@@ -901,7 +901,7 @@ has been completed as expected as specified in the configuration.</p>
 </td>
         </tr></table>
 
-### Stack_ResetConfig_Result [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Stack_ResetConfig_Result data-text="Stack_ResetConfig_Result"}
+### Stack_ResetConfig_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Stack_ResetConfig_Result data-text="Stack_ResetConfig_Result"}
 *Defined in [fuchsia.weave/weavestack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/weavestack.fidl;l=141)*
 
 
@@ -929,7 +929,7 @@ has been completed as expected as specified in the configuration.</p>
 
 ## **BITS**
 
-### ResetConfigFlags [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#ResetConfigFlags}
+### ResetConfigFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ResetConfigFlags}
 Type: <code>uint16</code>
 
 *Defined in [fuchsia.weave/weavestack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/weavestack.fidl;l=38)*

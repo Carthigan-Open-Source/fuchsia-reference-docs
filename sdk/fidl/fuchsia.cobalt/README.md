@@ -2163,7 +2163,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
 
 ## **ENUMS**
 
-### Status [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Status}
+### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=62)*
@@ -2303,7 +2303,7 @@ with any realm.</p>
 
 ## **UNIONS**
 
-### EventPayload [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#EventPayload data-text="EventPayload"}
+### EventPayload [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EventPayload data-text="EventPayload"}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=460)*
 
 <p>The variadic part of a CobaltEvent.</p>
@@ -2374,7 +2374,7 @@ with any realm.</p>
 </td>
         </tr></table>
 
-### Value [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
+### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=426)*
 
 <p>A value that may be a string, int, double, or index.</p>

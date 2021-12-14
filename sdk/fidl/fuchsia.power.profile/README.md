@@ -46,7 +46,7 @@ errors are considered fatal and will result in the channel being closed.</p>
 
 ## **ENUMS**
 
-### Profile [strict](/fuchsia-src/reference/fidl/language/language#strict-vs-flexible){:.fidl-attribute} {#Profile}
+### Profile [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Profile}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.power.profile/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.profile/profile.fidl;l=7)*
