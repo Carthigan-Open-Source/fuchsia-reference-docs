@@ -101,17 +101,13 @@ cmc-compile
 compile a CML file
 
 USAGE:
-    cmc compile [FLAGS] [OPTIONS] <FILE>
+    cmc compile [OPTIONS] <FILE>
 
 FLAGS:
-        --experimental-sdk-output    
-            Compile manifest into `fuchsia.component.decl.Component` decl type.
-            
-            This option is EXPERIMENTAL and subject to removal without warning.
-    -h, --help                       
+    -h, --help       
             Prints help information
 
-    -V, --version                    
+    -V, --version    
             Prints version information
 
 
