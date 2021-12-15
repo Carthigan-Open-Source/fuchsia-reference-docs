@@ -51,8 +51,8 @@ Command | Category | Description
 [host-tool](cmd/host-tool.md) | [Run, inspect and debug](run_inspect_and_debug) | run a host tool produced by the build
 [is-package-server-running](cmd/is-package-server-running.md) | [Software delivery](software_delivery) | check if the package server is running
 [jiri](cmd/jiri.md) | [Source tree](source_tree) | multi-purpose tool for multi-repo development.
-[jq5](cmd/jq5.md) | [Build](build) | Extends the functionality of jq to json5 objects.
 [jq](cmd/jq.md) | [Other](other) | jq is a utility for manipulating JSON on the command-line.
+[jq5](cmd/jq5.md) | [Build](build) | Extends the functionality of jq to json5 objects.
 [klog](cmd/klog.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for kernel logs
 [list-boards](cmd/list-boards.md) | [Build](build) | list boards available for building
 [list-build-artifacts](cmd/list-build-artifacts.md) | [Internal api](internal_api) | Builds and returns a list of a desired set of build artifacts
@@ -184,8 +184,8 @@ Command | Category | Description
 [run-in-build](cmd/run-in-build.md) | [Run, inspect and debug](run_inspect_and_debug) | Run a command in the build directory
 [run-recovery](cmd/run-recovery.md) | [Run, inspect and debug](run_inspect_and_debug) | start Fuchsia System Recovery in qemu
 [run-zbi-test](cmd/run-zbi-test.md) | [Run, inspect and debug](run_inspect_and_debug) | Run a ZBI test
-[run-zbi-test.py](cmd/run-zbi-test.py.md) | [Other](other) | 
 [run-zbi-test-remote](cmd/run-zbi-test-remote.md) | [Run, inspect and debug](run_inspect_and_debug) | Remotely build a ZBI test, fetch and run it
+[run-zbi-test.py](cmd/run-zbi-test.py.md) | [Other](other) | 
 [rustdoc](cmd/rustdoc.md) | [Other](other) | Runs a Rust helper script inside the fx environment
 [rustdoc](cmd/rustdoc.md) | [Documentation](documentation) | generate documentation for Rust code
 [rustfmt](cmd/rustfmt.md) | [Other](other) | Runs a Rust helper script inside the fx environment
