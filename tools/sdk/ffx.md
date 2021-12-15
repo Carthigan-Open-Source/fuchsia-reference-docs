@@ -194,7 +194,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly product
+Usage: ffx assembly product --product <product> --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir>
 
 Arguments for performing a high-level product assembly operation.
 
@@ -204,6 +204,13 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --product         the configuration file that describes the product assembly
+                    to perform.
+  --outdir          the directory to write assembled outputs to.
+  --gendir          the directory to write generated intermediate files to.
+  --input-bundles-dir
+                    the directory in which to find the platform assembly input
+                    bundles
   --help            display usage information
 
 ```
