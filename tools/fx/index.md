@@ -156,6 +156,7 @@ Command | Category | Description
 [fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug) | run fidlcat on given target.
 [fidldoc](cmd/fidldoc.md) | [Documentation](documentation) | generate documentation for FIDL
 [fidltags](cmd/fidltags.md) | [Other](other) | generate tags for .fidl files
+[force-ota-from-devhost](cmd/force-ota-from-devhost.md) | [Software delivery](software_delivery) | force an Over The Air system update from devhost (reboots!)
 [format-code](cmd/format-code.md) | [Source tree](source_tree) | runs source formatters on modified files
 [fuzz](cmd/fuzz.md) | [Run, inspect and debug](run_inspect_and_debug) | run a fuzz test on target a device
 [gc](cmd/gc.md) | [Software delivery](software_delivery) | garbage collect packages on the target (reboots!)
