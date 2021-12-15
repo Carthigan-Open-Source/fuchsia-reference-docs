@@ -43,6 +43,7 @@ __Commands:__
   daemon            Interact with/control the ffx daemon
   debug             Start a debugging session.
   doctor            Run common checks for the ffx tool and host environment
+  doctor-new        Run common checks for the ffx tool and host environment
   driver            Support driver development workflows
   efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators
@@ -165,7 +166,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly image [--product <product...>] --board <board> --outdir <outdir> [--gendir <gendir>]
+Usage: ffx assembly image [--product <product...>] --board <board> [--log-commands] --outdir <outdir> [--gendir <gendir>]
 
 perform the assembly of images
 
@@ -182,6 +183,7 @@ __Options:__
   --board           the configuration file that specifies the packages,
                     binaries, and settings specific to the board being
                     assembled.
+  --log-commands    log the external commands to gendir as `commands_log.json`.
   --outdir          the directory to write assembled outputs to.
   --gendir          the directory to write generated intermediate files to.
   --help            display usage information
@@ -1660,6 +1662,54 @@ Notes:
   interaction issues and provides useful diagnostic information to the user.
   
   By default, running `ffx doctor` attempts to establish a connection with
+  the daemon, and restarts the daemon if there is no connection. The default
+  `retry_count` is '3' and the default 'retry_delay` is '2000' milliseconds.
+
+```
+
+## doctor-new
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx doctor-new [--record] [--no-config] [--retry-count <retry-count>] [--retry-delay <retry-delay>] [--restart-daemon] [-v] [--output-dir <output-dir>]
+
+Run common checks for the ffx tool and host environment
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --record          generates an output zip file with logs
+  --no-config       do not include the ffx configuration file
+  --retry-count     number of times to retry failed connection attempts
+  --retry-delay     timeout delay in ms during connection attempt
+  --restart-daemon  force restart the daemon, even if the connection is working
+  -v, --verbose     verbose, display all steps
+  --output-dir      override the default output directory for doctor records
+  --help            display usage information
+
+Examples:
+  To run diagnostics:
+  
+      $ ffx doctor-new
+  
+  To capture the output and additional logs:
+  
+      $ ffx doctor-new --record
+  
+  By default, this outputs the zip in the current directory.
+  
+  To override output dir:
+  
+      $ ffx doctor-new --record --output-dir /tmp/ffx
+
+Notes:
+  The `doctor-new` subcommand automatically attempts to repair common target
+  interaction issues and provides useful diagnostic information to the user.
+  
+  By default, running `ffx doctor-new` attempts to establish a connection with
   the daemon, and restarts the daemon if there is no connection. The default
   `retry_count` is '3' and the default 'retry_delay` is '2000' milliseconds.
 
