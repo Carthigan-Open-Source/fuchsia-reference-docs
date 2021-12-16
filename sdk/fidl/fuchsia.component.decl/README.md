@@ -619,12 +619,21 @@ runtime.</p>
             <td><p>Checksum over the config declaration.</p>
 
 </td>
+        </tr><tr id="Config.value_source">
+            <td>3</td>
+            <td><code>value_source</code></td>
+            <td>
+                <code><a class='link' href='#ConfigValueSource'>ConfigValueSource</a></code>
+            </td>
+            <td><p>Strategy used to resolve config values.</p>
+
+</td>
         </tr></table>
 
 ### ConfigBooleanType  {#ConfigBooleanType data-text="ConfigBooleanType"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=53)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=62)*
 
 <p>This is an empty table for the boolean type</p>
 
@@ -637,7 +646,7 @@ runtime.</p>
 ### ConfigField  {#ConfigField data-text="ConfigField"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=27)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=36)*
 
 <p>Declares a single config field (key + value type)</p>
 
@@ -670,7 +679,7 @@ against this type during build time and run time.</p>
 ### ConfigSigned16Type  {#ConfigSigned16Type data-text="ConfigSigned16Type"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=71)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=80)*
 
 <p>This is an empty table for the int16 type</p>
 
@@ -683,7 +692,7 @@ against this type during build time and run time.</p>
 ### ConfigSigned32Type  {#ConfigSigned32Type data-text="ConfigSigned32Type"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=74)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=83)*
 
 <p>This is an empty table for the int32 type</p>
 
@@ -696,7 +705,7 @@ against this type during build time and run time.</p>
 ### ConfigSigned64Type  {#ConfigSigned64Type data-text="ConfigSigned64Type"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=77)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=86)*
 
 <p>This is an empty table for the int64 type</p>
 
@@ -709,7 +718,7 @@ against this type during build time and run time.</p>
 ### ConfigSigned8Type  {#ConfigSigned8Type data-text="ConfigSigned8Type"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=68)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=77)*
 
 <p>This is an empty table for the int8 type</p>
 
@@ -722,7 +731,7 @@ against this type during build time and run time.</p>
 ### ConfigStringType  {#ConfigStringType data-text="ConfigStringType"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=79)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=88)*
 
 
 
@@ -743,7 +752,7 @@ against this type during build time and run time.</p>
 ### ConfigUnsigned16Type  {#ConfigUnsigned16Type data-text="ConfigUnsigned16Type"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=59)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=68)*
 
 <p>This is an empty table for the uint16 type</p>
 
@@ -756,7 +765,7 @@ against this type during build time and run time.</p>
 ### ConfigUnsigned32Type  {#ConfigUnsigned32Type data-text="ConfigUnsigned32Type"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=62)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=71)*
 
 <p>This is an empty table for the uint32 type</p>
 
@@ -769,7 +778,7 @@ against this type during build time and run time.</p>
 ### ConfigUnsigned64Type  {#ConfigUnsigned64Type data-text="ConfigUnsigned64Type"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=65)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=74)*
 
 <p>This is an empty table for the uint64 type</p>
 
@@ -782,7 +791,7 @@ against this type during build time and run time.</p>
 ### ConfigUnsigned8Type  {#ConfigUnsigned8Type data-text="ConfigUnsigned8Type"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=56)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=65)*
 
 <p>This is an empty table for the uint8 type</p>
 
@@ -795,7 +804,7 @@ against this type during build time and run time.</p>
 ### ConfigVectorType  {#ConfigVectorType data-text="ConfigVectorType"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=84)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=93)*
 
 
 
@@ -2484,8 +2493,26 @@ namespace.</p>
 </td>
         </tr></table>
 
+### ConfigValueSource [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigValueSource data-text="ConfigValueSource"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=30)*
+
+<p>Strategies available for resolving configuration values.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigValueSource.package_path">
+            <td>1</td>
+            <td><code>package_path</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The path within the component's package at which to find config value files.</p>
+
+</td>
+        </tr></table>
+
 ### ConfigValueType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigValueType data-text="ConfigValueType"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=38)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=47)*
 
 <p>Defines valid types for a config value</p>
 
@@ -2582,7 +2609,7 @@ namespace.</p>
         </tr></table>
 
 ### ConfigVectorElementType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigVectorElementType data-text="ConfigVectorElementType"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=94)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=103)*
 
 <p>Defines valid types for elements stored in a vector.
 This is different from <code>ConfigValueType</code> because vectors cannot store vectors.</p>
