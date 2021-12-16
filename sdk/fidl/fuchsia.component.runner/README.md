@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=155)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=168)*
 
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
@@ -117,7 +117,7 @@ Stopped and the component's namespace will be torn down.</p>
 
 
 ## ComponentRunner {#ComponentRunner}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=24)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=25)*
 
 <p>A protocol used for running components.</p>
 <p>This protocol is implemented by components which provide a runtime
@@ -167,7 +167,7 @@ resources are cleaned up.</p>
 ### ComponentNamespaceEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentNamespaceEntry data-text="ComponentNamespaceEntry"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=45)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=46)*
 
 <p>A single component namespace entry, which describes a namespace mount point
 (<code>path</code>) and the directory backing it (<code>directory</code>). This type is usually
@@ -201,7 +201,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 ### ComponentStartInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentStartInfo data-text="ComponentStartInfo"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=55)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=56)*
 
 <p>Parameters for starting a new component instance.</p>
 
@@ -286,6 +286,22 @@ the component.</p>
 to close the handles.</p>
 
 </td>
+        </tr><tr id="ComponentStartInfo.encoded_config">
+            <td>7</td>
+            <td><code>encoded_config</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Data'>Data</a></code>
+            </td>
+            <td><p>Binary representation of the component's configuration.</p>
+<h1>Layout</h1>
+<p>The first 2 bytes of the data should be interpreted as an unsigned 16-bit
+little-endian integer which denotes the number of bytes following it that
+contain the configuration checksum. After the checksum, all the remaining
+bytes are a persistent FIDL message of a top-level struct. The struct's
+fields match the configuration fields of the component's compiled manifest
+in the same order.</p>
+
+</td>
         </tr></table>
 
 
@@ -298,7 +314,7 @@ to close the handles.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_HANDLE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=14">MAX_HANDLE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=15">MAX_HANDLE_COUNT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -307,7 +323,7 @@ to close the handles.</p>
 </td>
         </tr>
     <tr id="MAX_NAMESPACE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=13">MAX_NAMESPACE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=14">MAX_NAMESPACE_COUNT</a></td>
             <td>
                     <code>32</code>
                 </td>
