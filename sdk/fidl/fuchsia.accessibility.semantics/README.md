@@ -293,7 +293,7 @@ want to skip 30 seconds each step change.</p>
 ### CheckedState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CheckedState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=251)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=257)*
 
 <p>Represents the state of a UI checkbox.</p>
 
@@ -556,7 +556,7 @@ the html tag <th>.</p>
 ### ToggledState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ToggledState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=263)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=269)*
 
 <p>Represents the state of a UI toggle switch.</p>
 
@@ -615,7 +615,7 @@ sparingly.</p>
 ### Attributes  {#Attributes data-text="Attributes"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=202)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=208)*
 
 <p>An attribute is an essential property to describe an element. Unlike states, attributes do not
 change over the life of an element.
@@ -789,7 +789,7 @@ node_id will not be filled when there is no hit.</p>
 ### Node  {#Node data-text="Node"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=323)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=329)*
 
 <p>The Node represents a semantic element on an interface. This may
 be a button, a text field, a checkbox or any element that has a relevant
@@ -1005,7 +1005,7 @@ name attribute are part of the same set.</p>
 ### States  {#States data-text="States"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=275)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=281)*
 
 <p>A state is a dynamic property of an element that may change in response to
 user action or automated processes. Thus, they are different from attributes
@@ -1162,12 +1162,30 @@ undetermined if more than one node sets this value to 'true'.</p>
             <td><p>Number of columns in this table.</p>
 
 </td>
+        </tr><tr id="TableAttributes.column_header_ids">
+            <td>5</td>
+            <td><code>column_header_ids</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;[100]</code>
+            </td>
+            <td><p>Node ids of the table's column headers.</p>
+
+</td>
+        </tr><tr id="TableAttributes.row_header_ids">
+            <td>6</td>
+            <td><code>row_header_ids</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;[100]</code>
+            </td>
+            <td><p>Node ids of the table's row headers.</p>
+
+</td>
         </tr></table>
 
 ### TableCellAttributes  {#TableCellAttributes data-text="TableCellAttributes"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=184)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=190)*
 
 <p>Attributes that control how a table cell is interpreted.</p>
 
@@ -1216,7 +1234,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 ### TableRowAttributes  {#TableRowAttributes data-text="TableRowAttributes"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=178)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=184)*
 
 <p>Attributes that control how a table row node is interpreted.</p>
 
