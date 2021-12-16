@@ -161,12 +161,12 @@ The <a class='link' href='#Monitor'>Monitor</a>, if provided, will not receive a
 
 ### MonitorAllUpdateChecks {#Manager.MonitorAllUpdateChecks}
 
-<p>Monitor all update attempts as they start, as well as an in-progress attempt, if there is
-one.</p>
+<p>Monitor all update attempts as they start, as well as an in-progress
+attempt, if there is one.</p>
 <p>Arguments:</p>
 <ul>
-<li>|attempts_monitor| A protocol on which to receive |Monitor| instances as update attempts
-start.</li>
+<li>|attempts_monitor| A protocol on which to receive |Monitor| instances
+as update attempts start.</li>
 </ul>
 
 
@@ -282,7 +282,7 @@ the <code>OnState()</code> requests in a timely manner.</p>
 ### CheckNotStartedReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CheckNotStartedReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=294)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=297)*
 
 <p>This is the set of values that are returned by an request to immediately
 check for an update.</p>
@@ -358,7 +358,7 @@ of the system.</p>
 ### InstallationDeferralReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InstallationDeferralReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=324)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=327)*
 
 <p>This is the set of values that are provided when an update installation
 is deferred.</p>
@@ -533,7 +533,7 @@ state.
 ### InstallationProgress  {#InstallationProgress data-text="InstallationProgress"}
 
 
-*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=287)*
+*Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=290)*
 
 <p>This describes the progress installing the update that has been made so far.</p>
 
@@ -629,6 +629,15 @@ not attempt to inspect this value, it is for display purposes only.</p>
                 <code>uint64</code>
             </td>
             <td><p>The total number of bytes that may be downloaded to apply this update.</p>
+
+</td>
+        </tr><tr id="UpdateInfo.urgent">
+            <td>3</td>
+            <td><code>urgent</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the update was marked as urgent. Default is false.</p>
 
 </td>
         </tr></table>
@@ -787,7 +796,7 @@ this time due to policy restrictions.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_VERSION_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=284">MAX_VERSION_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=287">MAX_VERSION_STRING_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>
