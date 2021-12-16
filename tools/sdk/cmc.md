@@ -117,6 +117,9 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+        --config-package-path <config_package_path>
+            path within the component's package at which its configuration will be available
+
     -d, --depfile <depfile>                                        
             depfile for includes
             
