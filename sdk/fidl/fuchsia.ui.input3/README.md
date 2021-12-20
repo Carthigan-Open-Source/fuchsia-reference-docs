@@ -219,11 +219,15 @@ Client should not handle this as a key release.</p>
 ### NonPrintableKey [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NonPrintableKey}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=32)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=37)*
 
 <p>NonPrintableKey represents the meaning of a non-symbolic key on a keyboard.</p>
 <p>The definition of each key is derived from W3C named values of a key attribute:
 https://www.w3.org/TR/uievents-key/#named-key-attribute-values</p>
+<p>The space of the arrow keys is subdivided roughly to correspond to the
+subsections of section 3 of that document.  The choice for the section
+values is arbitrary, so long as blocks of values are allocated at once, and
+the keys with similar purpose are kept together.</p>
 
 
 
@@ -248,6 +252,54 @@ This key value is also used for the Return (Macintosh numpad) key.</p>
 character to the left for LTR languages).</p>
 
 </td>
+        </tr><tr id="NonPrintableKey.DOWN">
+            <td><code>DOWN</code></td>
+            <td><code>97</code></td>
+            <td><p>The down arrow navigation key.</p>
+
+</td>
+        </tr><tr id="NonPrintableKey.LEFT">
+            <td><code>LEFT</code></td>
+            <td><code>98</code></td>
+            <td><p>The left arrow navigation key.</p>
+
+</td>
+        </tr><tr id="NonPrintableKey.RIGHT">
+            <td><code>RIGHT</code></td>
+            <td><code>99</code></td>
+            <td><p>The right arrow navigation key.</p>
+
+</td>
+        </tr><tr id="NonPrintableKey.UP">
+            <td><code>UP</code></td>
+            <td><code>100</code></td>
+            <td><p>The up arrow navigation key.</p>
+
+</td>
+        </tr><tr id="NonPrintableKey.END">
+            <td><code>END</code></td>
+            <td><code>101</code></td>
+            <td><p>The &quot;End&quot; key.</p>
+
+</td>
+        </tr><tr id="NonPrintableKey.HOME">
+            <td><code>HOME</code></td>
+            <td><code>102</code></td>
+            <td><p>The &quot;Home&quot; key.</p>
+
+</td>
+        </tr><tr id="NonPrintableKey.PAGE_DOWN">
+            <td><code>PAGE_DOWN</code></td>
+            <td><code>103</code></td>
+            <td><p>The &quot;Page Down&quot; key.</p>
+
+</td>
+        </tr><tr id="NonPrintableKey.PAGE_UP">
+            <td><code>PAGE_UP</code></td>
+            <td><code>104</code></td>
+            <td><p>The &quot;Page Up&quot; key.</p>
+
+</td>
         </tr></table>
 
 
@@ -257,7 +309,7 @@ character to the left for LTR languages).</p>
 ### KeyEvent  {#KeyEvent data-text="KeyEvent"}
 
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=67)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=101)*
 
 <p>A Keyboard event generated to reflect key input. <code>timestamp</code> and <code>type</code> are required.
 At least one of <code>key</code> and <code>key_meaning</code>  must be set for a valid event.</p>
@@ -366,7 +418,7 @@ Caps Lock key is not currently actuated.</p>
 ## **UNIONS**
 
 ### KeyMeaning [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#KeyMeaning data-text="KeyMeaning"}
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=54)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=88)*
 
 <p>The meaning of the key press. This is typically the Unicode codepoint inserted
 by this event, or an enum representing a key that corresponds to whitespace or
