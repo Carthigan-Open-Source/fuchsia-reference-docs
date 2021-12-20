@@ -9403,6 +9403,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   add               Make the daemon aware of a specific target
+  bootloader        Communicates with the bootloader
   default           Manage the default target
   echo              run echo test against the target
   flash             Flash an image to a target device
@@ -9466,6 +9467,121 @@ Notes:
   Typically, the daemon automatically discovers targets as they come online.
   However, manually adding a target allows for specifying a port number or
   address, often used for remote workflows.
+
+```
+
+### bootloader
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target bootloader [-m <manifest>] [-p <product>] [-b <product-bundle>] [--skip-verify] <command> [<args>]
+
+Communicates with the bootloader
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -m, --manifest    path to flashing manifest or zip file containing images and
+                    manifest
+  -p, --product     product entry in manifest - defaults to `fuchsia`
+  -b, --product-bundle
+                    optional product bundle name
+  --skip-verify     skip hardware verification.  This is dangerous, please be
+                    sure the images you are using match the device
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  lock              Locks a fastboot target.
+  unlock            Unlocks a fastboot target.
+  boot              RAM boots a fastboot target.
+  info              Prints fastboot variables for target.
+
+```
+
+#### boot
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target bootloader boot [-z <zbi>] [-v <vbmeta>] [-s <slot>]
+
+RAM boots a fastboot target.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -z, --zbi         optional zbi image file path to use
+  -v, --vbmeta      optional vbmeta image file path to use
+  -s, --slot        slot corresponding to partitions in the flash manifest -
+                    
+only used if zbi and vbmeta files are not present
+  --help            display usage information
+
+```
+
+#### info
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target bootloader info
+
+Prints fastboot variables for target.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### lock
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target bootloader lock
+
+Locks a fastboot target.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### unlock
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target bootloader unlock [-c <cred>] [--force]
+
+Unlocks a fastboot target.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -c, --cred        optional path to credential file to use to unlock the device
+  --force           skips the warning message that this command is dangerous
+  --help            display usage information
 
 ```
 
@@ -9639,7 +9755,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target flash [<manifest>] [-p <product>] [-b <product-bundle>] [--oem-stage <oem-stage...>] [--ssh-key <ssh-key>] [--no-bootloader-reboot] [--skip-verify] [<command>] [<args>]
+Usage: ffx target flash [<manifest>] [-p <product>] [-b <product-bundle>] [--oem-stage <oem-stage...>] [--ssh-key <ssh-key>] [--no-bootloader-reboot] [--skip-verify]
 
 Flash an image to a target device
 
@@ -9665,17 +9781,6 @@ __Options:__
   --skip-verify     skip hardware verification.  This is dangerous, please be
                     sure the images you are flashing match the device
   --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  lock              Locks a fastboot target.
-  unlock            Unlocks a fastboot target.
-  boot              RAM boots a fastboot target.
-  info              Prints fastboot variables for target.
 
 Examples:
   To flash a specific image:
@@ -9706,85 +9811,6 @@ Notes:
   
   The format for the `--oem-stage` parameter is a comma separated pair:
   '<OEM_COMMAND>,<FILE_TO_STAGE>'
-
-```
-
-#### boot
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx target flash boot [-z <zbi>] [-v <vbmeta>] [-s <slot>]
-
-RAM boots a fastboot target.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -z, --zbi         optional zbi image file path to use
-  -v, --vbmeta      optional vbmeta image file path to use
-  -s, --slot        slot corresponding to partitions in the flash manifest -
-                    
-only used if zbi and vbmeta files are not present
-  --help            display usage information
-
-```
-
-#### info
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx target flash info
-
-Prints fastboot variables for target.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-#### lock
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx target flash lock
-
-Locks a fastboot target.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-#### unlock
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx target flash unlock [-c <cred>] [--force]
-
-Unlocks a fastboot target.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -c, --cred        optional path to credential file to use to unlock the device
-  --force           skips the warning message that this command is dangerous
-  --help            display usage information
 
 ```
 
