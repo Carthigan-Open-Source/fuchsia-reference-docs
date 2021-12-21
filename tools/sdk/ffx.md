@@ -1363,12 +1363,11 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  core              debug a minidump using zxdb
-  fidl              uses fidlcat to automatically manage breakpoints to trace
-                    the fidl messages and/or the syscalls
-  run               start a debugging session
-  symbol-index      manages symbol-index
-  symbolize         symbolize a log
+  core              start the debugger and open a minidump
+  fidl              monitor FIDL traffic on the target
+  run               start the debugger and connect to the target
+  symbol-index      manage symbol sources used by other debug commands
+  symbolize         symbolize backtraces in markup format
 
 ```
 
@@ -1376,12 +1375,14 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug core <minidump> [--zxdb-args <zxdb-args...>]
+Usage: ffx debug core <minidump> [<zxdb_args...>]
 
-debug a minidump using zxdb
+start the debugger and open a minidump
 
 Positional Arguments:
   minidump          minidump.dmp file to open
+  zxdb_args         extra arguments passed to zxdb. Any arguments starting with
+                    "-" must be after a "--" separator.
 
 ```
 
@@ -1389,7 +1390,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --zxdb-args       extra arguments passed to zxdb
   --help            display usage information
 
 ```
@@ -1398,9 +1398,13 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug fidl [--from <from>] [--to <to>] [--format <format>] [--with <with...>] [--with-process-info] [--stack <stack>] [--syscalls <syscalls...>] [--exclude-syscalls <exclude-syscalls...>] [--messages <messages...>] [--exclude-messages <exclude-messages...>] [--trigger <trigger...>] [--thread <thread...>] [--dump-messages] [--remote-pid <remote-pid...>] [-f <remote-name...>] [--extra-name <extra-name...>] [--remote-job-id <remote-job-id...>] [--remote-job-name <remote-job-name...>]
+Usage: ffx debug fidl [<extra_args...>] [--from <from>] [--to <to>] [--format <format>] [--with <with...>] [--with-process-info] [--stack <stack>] [--syscalls <syscalls...>] [--exclude-syscalls <exclude-syscalls...>] [--messages <messages...>] [--exclude-messages <exclude-messages...>] [--trigger <trigger...>] [--thread <thread...>] [--dump-messages] [--remote-pid <remote-pid...>] [-f <remote-name...>] [--extra-name <extra-name...>] [--remote-job-id <remote-job-id...>] [--remote-job-name <remote-job-name...>]
 
-uses fidlcat to automatically manage breakpoints to trace the fidl messages and/or the syscalls
+monitor FIDL traffic on the target
+
+Positional Arguments:
+  extra_args        extra arguments passed to fidlcat. Any arguments starting
+                    with "-" must be after a "--" separator.
 
 ```
 
@@ -1510,9 +1514,13 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug run [--zxdb-args <zxdb-args...>]
+Usage: ffx debug run [<zxdb_args...>]
 
-start a debugging session
+start the debugger and connect to the target
+
+Positional Arguments:
+  zxdb_args         extra arguments passed to zxdb. Any arguments starting with
+                    "-" must be after a "--" separator.
 
 ```
 
@@ -1520,7 +1528,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --zxdb-args       extra arguments passed to zxdb
   --help            display usage information
 
 ```
@@ -1531,7 +1538,7 @@ __Options:__
 
 Usage: ffx debug symbol-index <command> [<args>]
 
-manages symbol-index
+manage symbol sources used by other debug commands
 
 ```
 
@@ -1664,7 +1671,7 @@ Notes:
 
 Usage: ffx debug symbolize [<symbolizer_args...>]
 
-symbolize a log
+symbolize backtraces in markup format
 
 Positional Arguments:
   symbolizer_args   extra arguments passed to the symbolizer. Any arguments
