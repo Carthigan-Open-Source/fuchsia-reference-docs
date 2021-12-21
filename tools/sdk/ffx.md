@@ -1368,6 +1368,7 @@ __Commands:__
                     the fidl messages and/or the syscalls
   run               start a debugging session
   symbol-index      manages symbol-index
+  symbolize         symbolize a log
 
 ```
 
@@ -1654,6 +1655,28 @@ Notes:
     - A build-id directory.
     - An ids.txt file.
     - A file that ends with .symbol-index.json.
+
+```
+
+### symbolize
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx debug symbolize [<symbolizer_args...>]
+
+symbolize a log
+
+Positional Arguments:
+  symbolizer_args   extra arguments passed to the symbolizer. Any arguments
+                    starting with "-" must be after a "--" separator.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
