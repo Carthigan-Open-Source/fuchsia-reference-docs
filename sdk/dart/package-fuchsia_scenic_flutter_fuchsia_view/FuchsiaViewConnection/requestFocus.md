@@ -32,10 +32,10 @@ view by viewId instead</p>
 ```dart
 @override
 Future<void> requestFocus([int _ = 0]) async {
-  assert(viewRef?.reference != null && _ == 0);
   if (useFlatland) {
     return super.requestFocusById(viewId);
   } else {
+    assert(viewRef?.reference != null && _ == 0);
     return super.requestFocus(viewRef!.reference.handle!.handle);
   }
 }
