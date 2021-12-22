@@ -22,7 +22,7 @@ Command | Category | Description
 [build](cmd/build.md) | [Build](build) | Run Ninja to build Fuchsia
 [build-push](cmd/build-push.md) | [Software delivery](software_delivery) | DEPRECATED! build Fuchsia and push to device
 [cipd](cmd/cipd.md) | [Source tree](source_tree) | run the cipd command line tool
-[clean](cmd/clean.md) | [Build](build) | clean the current Fuchsia and Zircon build artifacts
+[clean](cmd/clean.md) | [Build](build) | clean the current Fuchsia build artifacts
 [clean-build](cmd/clean-build.md) | [Build](build) | Clean the build directory and then perform a full build
 [cleandead](cmd/cleandead.md) | [Build](build) | Delete stale generated files in the build output directory.
 [cleandead-build](cmd/cleandead-build.md) | [Build](build) | Delete stale generated files and then perform a full build.
@@ -167,7 +167,7 @@ Command | Category | Description
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review) | Submits chains of CLs to Gerrit
 [gnu](cmd/gnu.md) | [Run, inspect and debug](run_inspect_and_debug) | Provides a shortcut to the prebuilt GNU diagnostic tools
 [goma](cmd/goma.md) | [Build](build) | manage Goma distributed compilation client
-[grep](cmd/grep.md) | [Source tree](source_tree) | print lines in the Fuchsia and Zircon sources matching the given pattern
+[grep](cmd/grep.md) | [Source tree](source_tree) | print lines in the Fuchsia sources matching the given pattern
 [init-partition-tables](cmd/init-partition-tables.md) | [Other](other) | run bootserver for initializing partition tables
 [iquery](cmd/iquery.md) | [Other](other) | 
 [lint](cmd/lint.md) | [Source tree](source_tree) | runs source linters on modified files

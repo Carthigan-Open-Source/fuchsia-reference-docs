@@ -9,7 +9,7 @@ Command | Description
 [clang-tidy](cmd/clang-tidy.md) | runs clang-tidy on specified files
 [format-code](cmd/format-code.md) | runs source formatters on modified files
 [gen-cargo](cmd/gen-cargo.md) | generate symlinks to Rust Cargo.toml output files
-[grep](cmd/grep.md) | print lines in the Fuchsia and Zircon sources matching the given pattern
+[grep](cmd/grep.md) | print lines in the Fuchsia sources matching the given pattern
 [lint](cmd/lint.md) | runs source linters on modified files
 [pending-commits](cmd/pending-commits.md) | view commits not yet published to global integration
 [regen-goldens](cmd/regen-goldens.md) | regenerates golden files in the source tree

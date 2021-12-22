@@ -4,7 +4,7 @@ Command | Description
 ------- | -----------
 [args](cmd/args.md) | manually edit args.gn for the current build directory
 [build](cmd/build.md) | Run Ninja to build Fuchsia
-[clean](cmd/clean.md) | clean the current Fuchsia and Zircon build artifacts
+[clean](cmd/clean.md) | clean the current Fuchsia build artifacts
 [clean-build](cmd/clean-build.md) | Clean the build directory and then perform a full build
 [cleandead](cmd/cleandead.md) | Delete stale generated files in the build output directory.
 [cleandead-build](cmd/cleandead-build.md) | Delete stale generated files and then perform a full build.
