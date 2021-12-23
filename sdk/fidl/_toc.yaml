@@ -63,8 +63,6 @@ toc:
     path: /reference/fidl/fuchsia.component.types
   - title: fuchsia.data
     path: /reference/fidl/fuchsia.data
-  - title: fuchsia.deprecatedtimezone
-    path: /reference/fidl/fuchsia.deprecatedtimezone
   - title: fuchsia.developer.tiles
     path: /reference/fidl/fuchsia.developer.tiles
   - title: fuchsia.diagnostics
