@@ -135,6 +135,240 @@ since the last call to WatchServices().</li>
             </td>
         </tr></table>
 
+## LocalService {#LocalService}
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=42)*
+
+<p>Interface for serving a local GATT service.</p>
+
+
+### CharacteristicConfiguration {#LocalService.CharacteristicConfiguration}
+
+<p>This notifies the current configuration of a particular characteristic/descriptor for a
+particular peer. It will be called when the peer GATT client changes the configuration.</p>
+<p>The Bluetooth stack maintains the state of each peer's configuration across reconnections.
+As such, this method will also be called when a peer connects for each characteristic with
+the initial, persisted state of the newly-connected peer's configuration. However, clients
+should not rely on this state being persisted indefinitely by the Bluetooth stack.</p>
+<ul>
+<li>request <code>peer_id</code> The PeerId of the GATT client associated with this particular CCC.</li>
+<li>request <code>handle</code> The handle of the characteristic associated with the <code>notify</code> and
+<code>indicate</code> parameters.</li>
+<li>request <code>notify</code> True if the client has enabled notifications, false otherwise.</li>
+<li>request <code>indicate</code> True if the client has enabled indications, false otherwise.</li>
+</ul>
+<ul>
+<li>response empty Returns nothing to acknowledge the characteristic configuration.</li>
+</ul>
+
+
+#### Request {#LocalService.CharacteristicConfiguration_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>peer_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#Handle'>Handle</a></code>
+            </td>
+        </tr><tr>
+            <td><code>notify</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>indicate</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#LocalService.CharacteristicConfiguration_Response}
+&lt;EMPTY&gt;
+
+### OnIndicateValue {#LocalService.OnIndicateValue}
+
+<p>This event is used to send an indication to a peer. Indications should be used instead of
+notifications when the service <em>does</em> require peer confirmation of the update.</p>
+<p>Indications should not be sent to peers which have not enabled indications on a particular
+characteristic - if they are sent, they will not be propagated. The Bluetooth stack will
+track this configuration for the lifetime of the service.</p>
+<p>LocalServices must keep track of available credit provided by the <code>ValueChangedCredit</code>
+method and send at most that many <code>OnNotifyValue</code> and <code>OnIndicateValue</code> events. If more
+events are sent than available credits, the protocol will be closed.</p>
+<p>If any of the peers in <code>update.peer_ids</code> fails to confirm the indication within the ATT
+transaction timeout (30 seconds per Bluetooth 5.2 Vol. 4 Part G 3.3.3), the link between
+the peer and the local adapter will be closed.</p>
+<ul>
+<li>request <code>update</code> The parameters associated with the changed characteristic.</li>
+<li>request <code>confirmation</code> When all the peers listed in <code>update.peer_ids</code> have confirmed
+the indication, <code>confirmation</code> is signalled with ZX_USER_SIGNAL_0. If the implementation
+wishes to receive indication confirmations on a per-peer basis, they should send this
+event with a single PeerId in <code>update.peer_ids</code>.</li>
+</ul>
+
+
+
+
+#### Response {#LocalService.OnIndicateValue_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>update</code></td>
+            <td>
+                <code><a class='link' href='#ValueChangedParameters'>ValueChangedParameters</a></code>
+            </td>
+        </tr><tr>
+            <td><code>confirmation</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr></table>
+
+### OnNotifyValue {#LocalService.OnNotifyValue}
+
+<p>This event is used to send a notification to a peer. Notifications should be used instead of
+indications when the service does <em>not</em> require peer confirmation of the update.</p>
+<p>Notifications should not be sent to peers which have not enabled notifications on a
+particular characteristic - if they are sent, they will not be propagated. The Bluetooth
+stack will track this configuration for the lifetime of the service.</p>
+<p>LocalServices must keep track of available credit provided by the <code>ValueChangedCredit</code>
+method and send at most that many <code>OnNotifyValue</code> and <code>OnIndicateValue</code> events. If more
+events are sent than available credits, the protocol will be closed.</p>
+
+
+
+
+#### Response {#LocalService.OnNotifyValue_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>update</code></td>
+            <td>
+                <code><a class='link' href='#ValueChangedParameters'>ValueChangedParameters</a></code>
+            </td>
+        </tr></table>
+
+### OnSupressDiscovery {#LocalService.OnSupressDiscovery}
+
+<p>After this event, new peers will no longer be able to discover the service, although open
+connections to existing peer GATT clients will not be closed. This should be sent once per
+service lifetime; sending more than once will close the protocol.</p>
+
+
+
+
+#### Response {#LocalService.OnSupressDiscovery_Response}
+&lt;EMPTY&gt;
+
+### ReadValue {#LocalService.ReadValue}
+
+<p>Called when a peer requests to read the value of a characteristic or descriptor. It is
+guaranteed that the peer satisfies the permssions associated with this attribute.</p>
+<ul>
+<li>request <code>peer_id</code> The PeerId of the GATT client making the read request.</li>
+<li>request <code>handle</code> The handle of the requested descriptor/characteristic.</li>
+<li>request <code>offset</code> The offset at which to start reading the requested value.</li>
+</ul>
+<ul>
+<li>response <code>value</code> The value of the characteristic.</li>
+</ul>
+<ul>
+<li>error See <code>gatt2.Error</code> documentation for possible errors.</li>
+</ul>
+
+
+#### Request {#LocalService.ReadValue_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>peer_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#Handle'>Handle</a></code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#LocalService.ReadValue_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#LocalService_ReadValue_Result'>LocalService_ReadValue_Result</a></code>
+            </td>
+        </tr></table>
+
+### ValueChangedCredit {#LocalService.ValueChangedCredit}
+
+<p>Add credit for sending indications and notifications.  Implementors must keep track of the
+available credit they have.  For each credit the implementor can send exactly one
+OnNotifyValue or OnIndicateValue event.</p>
+
+
+#### Request {#LocalService.ValueChangedCredit_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>additional_credit</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+
+
+### WriteValue {#LocalService.WriteValue}
+
+<p>Called when a peer issues a request to write the value of a characteristic or descriptor. It
+is guaranteed that the peer satisfies the permissions associated with this attribute.</p>
+<ul>
+<li>request <code>params</code> The parameters of the write.</li>
+</ul>
+<ul>
+<li>response  The implementation must send an empty response once the value has been updated
+as confirmation.</li>
+</ul>
+<ul>
+<li>error See <code>gatt2.Error</code> documentation for possible errors.</li>
+</ul>
+
+
+#### Request {#LocalService.WriteValue_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='#WriteValueParameters'>WriteValueParameters</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#LocalService.WriteValue_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#LocalService_WriteValue_Result'>LocalService_WriteValue_Result</a></code>
+            </td>
+        </tr></table>
+
 ## RemoteService {#RemoteService}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=44)*
 
@@ -469,12 +703,62 @@ rejects the write with a reason.</li>
             </td>
         </tr></table>
 
+## Server {#Server}
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=151)*
+
+
+
+### PublishService {#Server.PublishService}
+
+<p>Publishes the given <code>service</code> so that it is available to all remote peers.</p>
+<p>The caller must assign distinct handles to the characteristics and descriptors listed in
+<code>info</code>. These identifiers will be used in requests sent to <code>service</code>.</p>
+<ul>
+<li>request <code>info</code> Defines the structure of the GATT service, including characteristics and
+descriptors that will be made available to peers.</li>
+<li>request <code>service</code> Provides the implementation of the service per the documented behavior
+of a <code>LocalService</code>.</li>
+</ul>
+<ul>
+<li>response empty Returns nothing upon successful service publication.</li>
+</ul>
+<ul>
+<li>error See <code>gatt2.PublishServiceError</code> for possible failure modes.</li>
+</ul>
+
+
+#### Request {#Server.PublishService_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInfo'>ServiceInfo</a></code>
+            </td>
+        </tr><tr>
+            <td><code>service</code></td>
+            <td>
+                <code><a class='link' href='#LocalService'>LocalService</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Server.PublishService_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Server_PublishService_Result'>Server_PublishService_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### Handle  {#Handle data-text="Handle"}
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=47)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=149)*
 
 
 
@@ -490,6 +774,32 @@ rejects the write with a reason.</li>
             <td>No default</td>
         </tr>
 </table>
+
+### LocalService_ReadValue_Response  {#LocalService_ReadValue_Response data-text="LocalService_ReadValue_Response"}
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=76)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LocalService_ReadValue_Response.value">
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[512]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### LocalService_WriteValue_Response  {#LocalService_WriteValue_Response data-text="LocalService_WriteValue_Response"}
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=91)*
+
+
+
+
+&lt;EMPTY&gt;
 
 ### RemoteService_ReadByType_Response  {#RemoteService_ReadByType_Response data-text="RemoteService_ReadByType_Response"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=70)*
@@ -569,8 +879,16 @@ rejects the write with a reason.</li>
 
 &lt;EMPTY&gt;
 
+### Server_PublishService_Response  {#Server_PublishService_Response data-text="Server_PublishService_Response"}
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=166)*
+
+
+
+
+&lt;EMPTY&gt;
+
 ### ShortReadOptions  {#ShortReadOptions data-text="ShortReadOptions"}
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=197)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=299)*
 
 <p>Represents the options for reading a short characteristic or descriptor
 value from a server. Short values are those that fit in a single message,
@@ -588,37 +906,43 @@ are no options.</p>
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=9)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=18)*
 
-<p>Errors that are returned by bluetooth.gatt2 methods.</p>
+<p>Errors that are returned by bluetooth.gatt2.* methods.</p>
+<p>The values correspond with those in Bluetooth 5.2 Vol. 3 Part G Table 3.4,
+and Supplement to the Bluetooth Core Specification v9 Part B Table 1.1,
+but this is for ease of reference only.  Clients should <em>not</em> rely on these
+values remaining constant.  Omitted values from the spec are handled
+internally and will not be returned to clients.</p>
+<p>Only certain errors can be returned by LocalService methods.  Those are noted
+in comments.</p>
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.FAILURE">
-            <td><code>FAILURE</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INVALID_HANDLE">
+            <td><code>INVALID_HANDLE</code></td>
             <td><code>1</code></td>
-            <td><p>A general error occurred that can not be classified as one of the more
-specific errors.</p>
+            <td><p>The attribute indicated by the handle is invalid. It may have been removed.</p>
+<p>This may be returned by a LocalService method.</p>
 
 </td>
-        </tr><tr id="Error.INVALID_RESPONSE">
-            <td><code>INVALID_RESPONSE</code></td>
+        </tr><tr id="Error.READ_NOT_PERMITTED">
+            <td><code>READ_NOT_PERMITTED</code></td>
             <td><code>2</code></td>
-            <td><p>Indicates that the response received from the server was invalid.</p>
+            <td><p>This attribute is not readable.</p>
 
 </td>
-        </tr><tr id="Error.TOO_MANY_RESULTS">
-            <td><code>TOO_MANY_RESULTS</code></td>
+        </tr><tr id="Error.WRITE_NOT_PERMITTED">
+            <td><code>WRITE_NOT_PERMITTED</code></td>
             <td><code>3</code></td>
-            <td><p>Indicates that more results were read than can fit in a FIDL response.
-Consider reading attributes individually.</p>
+            <td><p>This attribute is not writable.</p>
 
 </td>
-        </tr><tr id="Error.INSUFFICIENT_AUTHORIZATION">
-            <td><code>INSUFFICIENT_AUTHORIZATION</code></td>
+        </tr><tr id="Error.INVALID_PDU">
+            <td><code>INVALID_PDU</code></td>
             <td><code>4</code></td>
-            <td><p>This attribute requires authorization, but the client is not authorized.</p>
+            <td><p>Indicates that the response received from the server was invalid.</p>
 
 </td>
         </tr><tr id="Error.INSUFFICIENT_AUTHENTICATION">
@@ -627,40 +951,286 @@ Consider reading attributes individually.</p>
             <td><p>This attribute requires authentication, but the client is not authenticated.</p>
 
 </td>
+        </tr><tr id="Error.INVALID_OFFSET">
+            <td><code>INVALID_OFFSET</code></td>
+            <td><code>7</code></td>
+            <td><p>Indicates that the offset used in a read or write request exceeds the
+bounds of the value.</p>
+<p>This may be returned by a LocalService method.</p>
+
+</td>
+        </tr><tr id="Error.INSUFFICIENT_AUTHORIZATION">
+            <td><code>INSUFFICIENT_AUTHORIZATION</code></td>
+            <td><code>8</code></td>
+            <td><p>This attribute requires authorization, but the client is not authorized.</p>
+
+</td>
         </tr><tr id="Error.INSUFFICIENT_ENCRYPTION_KEY_SIZE">
             <td><code>INSUFFICIENT_ENCRYPTION_KEY_SIZE</code></td>
-            <td><code>6</code></td>
+            <td><code>12</code></td>
             <td><p>This attribute requires a connection encrypted by a larger encryption key.</p>
+
+</td>
+        </tr><tr id="Error.INVALID_ATTRIBUTE_VALUE_LENGTH">
+            <td><code>INVALID_ATTRIBUTE_VALUE_LENGTH</code></td>
+            <td><code>13</code></td>
+            <td><p>Indicates that the value given in a write request would exceed the maximum
+length allowed for the destionation characteristic or descriptor.</p>
+<p>This may be returned by a LocalService method.</p>
+
+</td>
+        </tr><tr id="Error.UNLIKELY_ERROR">
+            <td><code>UNLIKELY_ERROR</code></td>
+            <td><code>14</code></td>
+            <td><p>A general error occurred that can not be classified as one of the more
+specific errors.</p>
+<p>This may be returned by a LocalService method.</p>
 
 </td>
         </tr><tr id="Error.INSUFFICIENT_ENCRYPTION">
             <td><code>INSUFFICIENT_ENCRYPTION</code></td>
-            <td><code>7</code></td>
+            <td><code>15</code></td>
             <td><p>This attribute requires encryption, but the connection is not encrypted.</p>
 
 </td>
-        </tr><tr id="Error.READ_NOT_PERMITTED">
-            <td><code>READ_NOT_PERMITTED</code></td>
-            <td><code>8</code></td>
-            <td><p>This attribute is not readable.</p>
+        </tr><tr id="Error.INSUFFICIENT_RESOURCES">
+            <td><code>INSUFFICIENT_RESOURCES</code></td>
+            <td><code>17</code></td>
+            <td><p>The server had insufficient resources to complete the task.</p>
+<p>This may be returned by a LocalService method.</p>
 
 </td>
-        </tr><tr id="Error.WRITE_NOT_PERMITTED">
-            <td><code>WRITE_NOT_PERMITTED</code></td>
-            <td><code>9</code></td>
-            <td><p>This attribute is not writable.</p>
+        </tr><tr id="Error.VALUE_NOT_ALLOWED">
+            <td><code>VALUE_NOT_ALLOWED</code></td>
+            <td><code>19</code></td>
+            <td><p>The value was not allowed.</p>
+<p>This may be returned by a LocalService method.</p>
+
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_80">
+            <td><code>APPLICATION_ERROR_80</code></td>
+            <td><code>128</code></td>
+            <td><p>Application Errors.  The uses of these are specified at the application
+level.</p>
+<p>These may all be returned by a LocalService method.</p>
+
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_81">
+            <td><code>APPLICATION_ERROR_81</code></td>
+            <td><code>129</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_82">
+            <td><code>APPLICATION_ERROR_82</code></td>
+            <td><code>130</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_83">
+            <td><code>APPLICATION_ERROR_83</code></td>
+            <td><code>131</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_84">
+            <td><code>APPLICATION_ERROR_84</code></td>
+            <td><code>132</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_85">
+            <td><code>APPLICATION_ERROR_85</code></td>
+            <td><code>133</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_86">
+            <td><code>APPLICATION_ERROR_86</code></td>
+            <td><code>134</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_87">
+            <td><code>APPLICATION_ERROR_87</code></td>
+            <td><code>135</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_88">
+            <td><code>APPLICATION_ERROR_88</code></td>
+            <td><code>136</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_89">
+            <td><code>APPLICATION_ERROR_89</code></td>
+            <td><code>137</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8A">
+            <td><code>APPLICATION_ERROR_8A</code></td>
+            <td><code>138</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8B">
+            <td><code>APPLICATION_ERROR_8B</code></td>
+            <td><code>139</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8C">
+            <td><code>APPLICATION_ERROR_8C</code></td>
+            <td><code>140</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8D">
+            <td><code>APPLICATION_ERROR_8D</code></td>
+            <td><code>141</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8E">
+            <td><code>APPLICATION_ERROR_8E</code></td>
+            <td><code>142</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8F">
+            <td><code>APPLICATION_ERROR_8F</code></td>
+            <td><code>143</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_90">
+            <td><code>APPLICATION_ERROR_90</code></td>
+            <td><code>144</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_91">
+            <td><code>APPLICATION_ERROR_91</code></td>
+            <td><code>145</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_92">
+            <td><code>APPLICATION_ERROR_92</code></td>
+            <td><code>146</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_93">
+            <td><code>APPLICATION_ERROR_93</code></td>
+            <td><code>147</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_94">
+            <td><code>APPLICATION_ERROR_94</code></td>
+            <td><code>148</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_95">
+            <td><code>APPLICATION_ERROR_95</code></td>
+            <td><code>149</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_96">
+            <td><code>APPLICATION_ERROR_96</code></td>
+            <td><code>150</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_97">
+            <td><code>APPLICATION_ERROR_97</code></td>
+            <td><code>151</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_98">
+            <td><code>APPLICATION_ERROR_98</code></td>
+            <td><code>152</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_99">
+            <td><code>APPLICATION_ERROR_99</code></td>
+            <td><code>153</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9A">
+            <td><code>APPLICATION_ERROR_9A</code></td>
+            <td><code>154</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9B">
+            <td><code>APPLICATION_ERROR_9B</code></td>
+            <td><code>155</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9C">
+            <td><code>APPLICATION_ERROR_9C</code></td>
+            <td><code>156</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9D">
+            <td><code>APPLICATION_ERROR_9D</code></td>
+            <td><code>157</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9E">
+            <td><code>APPLICATION_ERROR_9E</code></td>
+            <td><code>158</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9F">
+            <td><code>APPLICATION_ERROR_9F</code></td>
+            <td><code>159</code></td>
+            <td>
+</td>
+        </tr><tr id="Error.WRITE_REQUEST_REJECTED">
+            <td><code>WRITE_REQUEST_REJECTED</code></td>
+            <td><code>252</code></td>
+            <td><p>Write request was rejected at the profile or service level.</p>
+
+</td>
+        </tr><tr id="Error.CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED">
+            <td><code>CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED</code></td>
+            <td><code>253</code></td>
+            <td><p>The Client Characteristic Configuration Descriptor was improperly
+configured.</p>
+
+</td>
+        </tr><tr id="Error.PROCEDURE_ALREADY_IN_PROGRESS">
+            <td><code>PROCEDURE_ALREADY_IN_PROGRESS</code></td>
+            <td><code>254</code></td>
+            <td><p>Profile or service procedure already in progress.</p>
+
+</td>
+        </tr><tr id="Error.OUT_OF_RANGE">
+            <td><code>OUT_OF_RANGE</code></td>
+            <td><code>255</code></td>
+            <td><p>A value was out of range at the profile or service level.</p>
 
 </td>
         </tr><tr id="Error.INVALID_PARAMETERS">
             <td><code>INVALID_PARAMETERS</code></td>
-            <td><code>10</code></td>
-            <td><p>One or more of the parameters are invalid. See the parameter documentation.</p>
+            <td><code>257</code></td>
+            <td><p>One or more of the FIDL call parameters are invalid. See the parameter
+documentation.</p>
 
 </td>
-        </tr><tr id="Error.INVALID_HANDLE">
-            <td><code>INVALID_HANDLE</code></td>
-            <td><code>11</code></td>
-            <td><p>The attribute indicated by the handle is invalid. It may have been removed.</p>
+        </tr><tr id="Error.TOO_MANY_RESULTS">
+            <td><code>TOO_MANY_RESULTS</code></td>
+            <td><code>258</code></td>
+            <td><p>Indicates that more results were read than can fit in a FIDL response.
+Consider reading attributes individually.</p>
+
+</td>
+        </tr></table>
+
+### PublishServiceError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PublishServiceError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=141)*
+
+<p>Errors that can occur during service publication.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PublishServiceError.INVALID_LOCAL_SERVICE">
+            <td><code>INVALID_LOCAL_SERVICE</code></td>
+            <td><code>1</code></td>
+            <td><p>The provided LocalService client_end was not a valid instance of the protocol.</p>
+
+</td>
+        </tr><tr id="PublishServiceError.INVALID_UUID">
+            <td><code>INVALID_UUID</code></td>
+            <td><code>2</code></td>
+            <td><p>Invalid service UUID provided.</p>
 
 </td>
         </tr></table>
@@ -668,7 +1238,7 @@ Consider reading attributes individually.</p>
 ### WriteMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WriteMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=214)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=316)*
 
 <p>Represents the supported write modes for writing characteristics &amp;
 descriptors to the server.</p>
@@ -714,7 +1284,7 @@ Only supported for characteristics.</p>
 ### AttributePermissions  {#AttributePermissions data-text="AttributePermissions"}
 
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=67)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=169)*
 
 <p>Specifies the access permissions for a specific attribute value.</p>
 
@@ -764,7 +1334,7 @@ must be left as null.</p>
 ### Characteristic  {#Characteristic data-text="Characteristic"}
 
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=129)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=231)*
 
 <p>Represents a local or remote GATT characteristic.</p>
 
@@ -832,7 +1402,7 @@ Present only if non-empty. Optional for local characteristics.</p>
 ### Descriptor  {#Descriptor data-text="Descriptor"}
 
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=159)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=261)*
 
 <p>Represents a local or remote GATT characteristic descriptor.</p>
 
@@ -879,7 +1449,7 @@ discovered via read and write requests.</p>
 ### LongReadOptions  {#LongReadOptions data-text="LongReadOptions"}
 
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=182)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=284)*
 
 <p>Represents the supported options to read a long characteristic or descriptor
 value from a server. Long values are those that may not fit in a single
@@ -999,7 +1569,7 @@ Always present.</p>
 ### SecurityRequirements  {#SecurityRequirements data-text="SecurityRequirements"}
 
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=53)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=155)*
 
 <p>Represents encryption, authentication, and authorization permissions that can
 be assigned to a specific access permission.</p>
@@ -1042,7 +1612,7 @@ attribute.</p>
 ### ServiceInfo  {#ServiceInfo data-text="ServiceInfo"}
 
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=104)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=206)*
 
 <p>Represents a local or remote GATT service.</p>
 
@@ -1104,10 +1674,54 @@ Optional for local services. Never present for remote services.</p>
 </td>
         </tr></table>
 
+### ValueChangedParameters  {#ValueChangedParameters data-text="ValueChangedParameters"}
+
+
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=28)*
+
+<p>The parameters used to signal a characteristic value change from a LocalService to a peer.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="ValueChangedParameters.peer_ids">
+            <td>1</td>
+            <td><code>peer_ids</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a>&gt;</code>
+            </td>
+            <td><p>The PeerIds of the peers to signal. The LocalService should respect the Characteristic
+Configuration associated with a peer+handle when deciding whether to signal it.
+If empty/not present, all peers are signalled.</p>
+
+</td>
+        </tr><tr id="ValueChangedParameters.handle">
+            <td>2</td>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#Handle'>Handle</a></code>
+            </td>
+            <td><p>The handle of the characteristic value being signalled.
+Mandatory.</p>
+
+</td>
+        </tr><tr id="ValueChangedParameters.value">
+            <td>3</td>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[512]</code>
+            </td>
+            <td><p>The updated value of the characteristic.
+Mandatory.</p>
+
+</td>
+        </tr></table>
+
 ### WriteOptions  {#WriteOptions data-text="WriteOptions"}
 
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=236)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=338)*
 
 <p>Represents the supported options to write a characteristic/descriptor value
 to a server.</p>
@@ -1142,12 +1756,115 @@ Default: 0</p>
 </td>
         </tr></table>
 
+### WriteValueParameters  {#WriteValueParameters data-text="WriteValueParameters"}
+
+
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=10)*
+
+<p>Parameters for the LocalService.WriteValue method</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="WriteValueParameters.peer_id">
+            <td>1</td>
+            <td><code>peer_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+            <td><p>The PeerId of the GATT client making the write request.
+Always present.</p>
+
+</td>
+        </tr><tr id="WriteValueParameters.handle">
+            <td>2</td>
+            <td><code>handle</code></td>
+            <td>
+                <code><a class='link' href='#Handle'>Handle</a></code>
+            </td>
+            <td><p>The handle of the requested descriptor/characteristic.
+Always present.</p>
+
+</td>
+        </tr><tr id="WriteValueParameters.offset">
+            <td>3</td>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The offset at which to start writing the requested value. If the offset is 0, any existing
+value should be overwritten by the new value. Otherwise, the existing value between
+offset:(offset + len(value)) should be changed to <code>value</code>.
+Always present.</p>
+
+</td>
+        </tr><tr id="WriteValueParameters.value">
+            <td>4</td>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[512]</code>
+            </td>
+            <td><p>The new value for the descriptor/characteristic.
+Always present. May be the empty string.</p>
+
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
+### LocalService_ReadValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LocalService_ReadValue_Result data-text="LocalService_ReadValue_Result"}
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=76)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LocalService_ReadValue_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LocalService_ReadValue_Response'>LocalService_ReadValue_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="LocalService_ReadValue_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### LocalService_WriteValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LocalService_WriteValue_Result data-text="LocalService_WriteValue_Result"}
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=91)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LocalService_WriteValue_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LocalService_WriteValue_Response'>LocalService_WriteValue_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="LocalService_WriteValue_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### ReadOptions [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ReadOptions data-text="ReadOptions"}
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=201)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=303)*
 
 <p>Represents the supported options to read a characteristic or descriptor
 value from a server.</p>
@@ -1322,6 +2039,30 @@ Default: A short read will be performed.</p>
 </td>
         </tr></table>
 
+### Server_PublishService_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Server_PublishService_Result data-text="Server_PublishService_Result"}
+*Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=166)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_PublishService_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Server_PublishService_Response'>Server_PublishService_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Server_PublishService_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#PublishServiceError'>PublishServiceError</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 
 
 ## **BITS**
@@ -1329,7 +2070,7 @@ Default: A short read will be performed.</p>
 ### CharacteristicPropertyBits [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CharacteristicPropertyBits}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=91)*
+*Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=193)*
 
 <p>Possible values for the characteristic properties bitfield. These specify the
 GATT procedures that are allowed for a particular characteristic.</p>
