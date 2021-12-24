@@ -9172,7 +9172,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx self-test [--timeout <timeout>] [--case-timeout <case-timeout>] [--include-target <include-target>] [<command>] [<args>]
+Usage: ffx self-test [--timeout <timeout>] [--case-timeout <case-timeout>] [--include-target <include-target>] [--filter <filter>] [<command>] [<args>]
 
 Execute the ffx self-test (e2e) suite
 
@@ -9185,6 +9185,7 @@ __Options:__
   --timeout         maximum runtime of entire test suite in seconds
   --case-timeout    maximum run time of a single test case in seconds
   --include-target  include target interaction tests
+  --filter          filter test cases
   --help            display usage information
 
 ```
