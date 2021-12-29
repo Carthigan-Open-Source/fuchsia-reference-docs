@@ -243,6 +243,7 @@ __Commands:__
   data              Manages persistent data storage of components
   destroy           Destroys a dynamic component instance, removing it from the
                     collection designated by <moniker>
+  graph             Outputs a Graphviz dot graph for the component topology
   knock             Connects to a capability described by a given selector
   list              Lists all components in the component topology
   resolve           Resolves a component instance
@@ -474,6 +475,47 @@ Examples:
 
 Notes:
   To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
+
+```
+
+### graph
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component graph [-o <only>]
+
+Outputs a Graphviz dot graph for the component topology
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --only        output only cmx/cml/running/stopped components depending on
+                    the flag.
+  --help            display usage information
+
+Examples:
+  To graph all components in the topology:
+  
+      $ ffx component graph
+  
+      To graph all cmx components in the topology:
+  
+      $ ffx component graph --only cmx
+  
+      To graph all cml components in the topology:
+  
+      $ ffx component graph --only cml
+  
+      To graph all running components in the topology:
+  
+      $ ffx component graph --only running
+  
+      To graph all stopped components in the topology:
+  
+      $ ffx component graph --only stopped
 
 ```
 
