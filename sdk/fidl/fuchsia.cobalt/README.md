@@ -1904,42 +1904,12 @@ method.</p>
         </tr></table>
 
 ## SystemDataUpdater {#SystemDataUpdater}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=650)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=642)*
 
 <p>The SystemDataUpdater interface allows callers to update the state of
-the System Data in Cobalt. This includes the SystemProfile and experiment
-state. The changes are global and affect all loggers running on the device.</p>
+the SystemProfile in Cobalt. The changes are global and affect all loggers
+running on the device.</p>
 
-
-### SetExperimentState {#SystemDataUpdater.SetExperimentState}
-
-<p>Resets Cobalt's view of the system-wide experiment state and replaces it
-with the given values.</p>
-<p><code>experiments</code>  All experiments the device has a notion of and the arms
-the device belongs to for each of them. These are the only experiments
-the device can collect data for.</p>
-
-
-#### Request {#SystemDataUpdater.SetExperimentState_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>experiments</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Experiment'>Experiment</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#SystemDataUpdater.SetExperimentState_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
 
 ### SetSoftwareDistributionInfo {#SystemDataUpdater.SetSoftwareDistributionInfo}
 
@@ -2098,35 +2068,6 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
 
 &lt;EMPTY&gt;
 
-### Experiment  {#Experiment data-text="Experiment"}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=627)*
-
-<p>The state of a single experiment on a device or binary.</p>
-
-
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Experiment.experiment_id">
-            <td><code>experiment_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The id of the experiment as defined by the A/B Experiment framework.</p>
-
-</td>
-            <td>No default</td>
-        </tr><tr id="Experiment.arm_id">
-            <td><code>arm_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The id of the experiment arm as defined by the A/B Experiment framework.</p>
-
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### HistogramBucket  {#HistogramBucket data-text="HistogramBucket"}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=435)*
 
@@ -2267,7 +2208,7 @@ Events at this time. Try again later. This condition should be rare</p>
 ### SoftwareDistributionInfo  {#SoftwareDistributionInfo data-text="SoftwareDistributionInfo"}
 
 
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=635)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=627)*
 
 <p>A collection of fields describing a system's software distribution.</p>
 
