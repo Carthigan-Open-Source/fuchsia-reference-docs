@@ -176,7 +176,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 ## **STRUCTS**
 
 ### MouseEventStreamInfo  {#MouseEventStreamInfo data-text="MouseEventStreamInfo"}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=133)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=149)*
 
 <p>The status of a mouse event stream, sent from server to client.</p>
 <p>Invariant: a client's mouse events are bracketed by
@@ -448,7 +448,7 @@ interactions, as fingers engage and disengage with the display.</p>
 ### MouseViewStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MouseViewStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=142)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=158)*
 
 <p>A description of mouse event stream's relationship to this view.</p>
 
@@ -598,7 +598,7 @@ priority over lower-priority &quot;yes&quot; claims.</p>
 ### MouseDeviceInfo  {#MouseDeviceInfo data-text="MouseDeviceInfo"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=93)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=97)*
 
 <p>Information about a device that issues a mouse event stream.</p>
 
@@ -614,6 +614,15 @@ priority over lower-priority &quot;yes&quot; claims.</p>
             </td>
             <td><p>An identifier for the mouse device that issues a mouse event stream.
 Required.</p>
+
+</td>
+        </tr><tr id="MouseDeviceInfo.relative_motion_range">
+            <td>5</td>
+            <td><code>relative_motion_range</code></td>
+            <td>
+                <code><a class='link' href='#RelativeMotionRange'>RelativeMotionRange</a></code>
+            </td>
+            <td><p>Range of relative movement values issued by the device.</p>
 
 </td>
         </tr><tr id="MouseDeviceInfo.scroll_v_range">
@@ -736,7 +745,7 @@ component boundaries or abstraction layers.</p>
 ### MousePointerSample  {#MousePointerSample data-text="MousePointerSample"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=109)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=121)*
 
 <p>A description of each sampled data point in a mouse event stream.</p>
 
@@ -762,6 +771,16 @@ Required.</p>
             </td>
             <td><p>The position of this event, in the viewport's coordinate system.
 Required.</p>
+
+</td>
+        </tr><tr id="MousePointerSample.relative_motion">
+            <td>6</td>
+            <td><code>relative_motion</code></td>
+            <td>
+                <code><a class='link' href='#RelativeMotion'>RelativeMotion</a></code>
+            </td>
+            <td><p>The relative movement performed, independent of the viewport's
+coordinate system.</p>
 
 </td>
         </tr><tr id="MousePointerSample.scroll_v">
@@ -1032,6 +1051,27 @@ component boundaries or abstraction layers.</p>
             <td><p>A floating-point two-dimensional point.</p>
 <ul>
 <li>The values are placed in (x, y) order.</li>
+</ul>
+
+</td>
+        </tr><tr id="RelativeMotion">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=118">RelativeMotion</a></td>
+            <td>
+                <code>array</code>[<code>2</code>]</td>
+            <td><p>The relative motion performed by a mouse device.</p>
+<ul>
+<li>The valid range is defined in <a class='link' href='#MouseDeviceInfo.RelativeMotionRange'>MouseDeviceInfo.RelativeMotionRange</a>.</li>
+<li>The values are placed in (x, y) order.</li>
+</ul>
+
+</td>
+        </tr><tr id="RelativeMotionRange">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=94">RelativeMotionRange</a></td>
+            <td>
+                <code>array</code>[<code>2</code>]</td>
+            <td><p>The valid values of relative motion for a mouse device.</p>
+<ul>
+<li>The ranges are placed in (x, y) order.</li>
 </ul>
 
 </td>
