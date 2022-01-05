@@ -230,6 +230,41 @@ then the function may return an error status.</p>
 
 
 
+### SetProcessingElement {#Codec.SetProcessingElement}
+
+<p>Controls a processing element using a unique id returned by <code>GetProcessingElements</code>.
+Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
+by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
+match the <code>ProcessingElementType</code> of the processing element returned by
+<code>GetProcessingElements</code> for this id.</p>
+
+
+#### Request {#Codec.SetProcessingElement_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>processing_element_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>control</code></td>
+            <td>
+                <code><a class='link' href='#ProcessingElementControl'>ProcessingElementControl</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Codec.SetProcessingElement_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Start {#Codec.Start}
 
 <p>Start/Re-start the codec operation.
@@ -508,6 +543,41 @@ protocol channel and retry.</p>
 #### Response {#Dai.Reset_Response}
 &lt;EMPTY&gt;
 
+### SetProcessingElement {#Dai.SetProcessingElement}
+
+<p>Controls a processing element using a unique id returned by <code>GetProcessingElements</code>.
+Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
+by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
+match the <code>ProcessingElementType</code> of the processing element returned by
+<code>GetProcessingElements</code> for this id.</p>
+
+
+#### Request {#Dai.SetProcessingElement_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>processing_element_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>control</code></td>
+            <td>
+                <code><a class='link' href='#ProcessingElementControl'>ProcessingElementControl</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Dai.SetProcessingElement_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
+            </td>
+        </tr></table>
+
 ## DaiConnect {#DaiConnect}
 *Defined in [fuchsia.hardware.audio/dai_connect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_connect.fidl;l=8)*
 
@@ -764,10 +834,10 @@ Must be delivered with timestamps that are monotonically increasing.</p>
         </tr></table>
 
 ## SignalProcessing {#SignalProcessing}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=14)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=118)*
 
 <p>For an overview see
-<a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/signal_processing">[Signal Processing Interface]</a>.</p>
+<a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
 
 
 ### GetProcessingElements {#SignalProcessing.GetProcessingElements}
@@ -786,6 +856,41 @@ Must be delivered with timestamps that are monotonically increasing.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#SignalProcessing_GetProcessingElements_Result'>SignalProcessing_GetProcessingElements_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetProcessingElement {#SignalProcessing.SetProcessingElement}
+
+<p>Controls a processing element using a unique id returned by <code>GetProcessingElements</code>.
+Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
+by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
+match the <code>ProcessingElementType</code> of the processing element returned by
+<code>GetProcessingElements</code> for this id.</p>
+
+
+#### Request {#SignalProcessing.SetProcessingElement_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>processing_element_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>control</code></td>
+            <td>
+                <code><a class='link' href='#ProcessingElementControl'>ProcessingElementControl</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#SignalProcessing.SetProcessingElement_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
             </td>
         </tr></table>
 
@@ -924,6 +1029,41 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
         </tr></table>
 
 
+
+### SetProcessingElement {#StreamConfig.SetProcessingElement}
+
+<p>Controls a processing element using a unique id returned by <code>GetProcessingElements</code>.
+Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
+by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
+match the <code>ProcessingElementType</code> of the processing element returned by
+<code>GetProcessingElements</code> for this id.</p>
+
+
+#### Request {#StreamConfig.SetProcessingElement_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>processing_element_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>control</code></td>
+            <td>
+                <code><a class='link' href='#ProcessingElementControl'>ProcessingElementControl</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response {#StreamConfig.SetProcessingElement_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
+            </td>
+        </tr></table>
 
 ### WatchGainState {#StreamConfig.WatchGainState}
 
@@ -1429,7 +1569,7 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
 </table>
 
 ### SignalProcessing_GetProcessingElements_Response  {#SignalProcessing_GetProcessingElements_Response data-text="SignalProcessing_GetProcessingElements_Response"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=16)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=120)*
 
 
 
@@ -1445,6 +1585,14 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
             <td>No default</td>
         </tr>
 </table>
+
+### SignalProcessing_SetProcessingElement_Response  {#SignalProcessing_SetProcessingElement_Response data-text="SignalProcessing_SetProcessingElement_Response"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=132)*
+
+
+
+
+&lt;EMPTY&gt;
 
 
 
@@ -1600,6 +1748,88 @@ Type: <code>uint32</code>
             <td><code>CAN_ASYNC_NOTIFY</code></td>
             <td><code>1</code></td>
             <td><p>Stream is able to asynchronously notify of plug state changes.</p>
+
+</td>
+        </tr></table>
+
+### ProcessingElementType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProcessingElementType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=13)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProcessingElementType.VENDOR_SPECIFIC">
+            <td><code>VENDOR_SPECIFIC</code></td>
+            <td><code>1</code></td>
+            <td><p>Vendor Specific. A type of processing element not covered by any subsequent type definition.</p>
+
+</td>
+        </tr><tr id="ProcessingElementType.END_POINT">
+            <td><code>END_POINT</code></td>
+            <td><code>2</code></td>
+            <td><p>Define pipelines start/end.</p>
+
+</td>
+        </tr><tr id="ProcessingElementType.CONNECTION_POINT">
+            <td><code>CONNECTION_POINT</code></td>
+            <td><code>3</code></td>
+            <td><p>Controls pipelines channel mixing and routing.</p>
+
+</td>
+        </tr><tr id="ProcessingElementType.GAIN">
+            <td><code>GAIN</code></td>
+            <td><code>4</code></td>
+            <td><p>Gain control, a.k.a. Volume control.</p>
+
+</td>
+        </tr><tr id="ProcessingElementType.AUTOMATIC_GAIN_CONTROL">
+            <td><code>AUTOMATIC_GAIN_CONTROL</code></td>
+            <td><code>5</code></td>
+            <td><p>Automatic Gain Control.
+Automatically maintains a suitable signal level regardless of varitation of its input.</p>
+
+</td>
+        </tr><tr id="ProcessingElementType.AUTOMATIC_GAIN_LIMITER">
+            <td><code>AUTOMATIC_GAIN_LIMITER</code></td>
+            <td><code>6</code></td>
+            <td><p>Automatic Gain Limiter.
+Automatically maintains a signal level below a level specified.
+Input below the level is unaffected, and peaks above the level are attenuated.</p>
+
+</td>
+        </tr><tr id="ProcessingElementType.DYNAMIC_RANGE_COMPRESSION">
+            <td><code>DYNAMIC_RANGE_COMPRESSION</code></td>
+            <td><code>7</code></td>
+            <td><p>Dynamic Range Compression.
+Reduces the dynamic range by lowering higher signal levels and increasing lower signal
+levels.</p>
+
+</td>
+        </tr><tr id="ProcessingElementType.MUTE">
+            <td><code>MUTE</code></td>
+            <td><code>8</code></td>
+            <td><p>Mute.</p>
+
+</td>
+        </tr><tr id="ProcessingElementType.DELAY">
+            <td><code>DELAY</code></td>
+            <td><code>9</code></td>
+            <td><p>Delay.</p>
+
+</td>
+        </tr><tr id="ProcessingElementType.EQUALIZER">
+            <td><code>EQUALIZER</code></td>
+            <td><code>10</code></td>
+            <td><p>Equalizer.</p>
+
+</td>
+        </tr><tr id="ProcessingElementType.SAMPLE_RATE_CONVERSION">
+            <td><code>SAMPLE_RATE_CONVERSION</code></td>
+            <td><code>11</code></td>
+            <td><p>Sample Rate Conversion.</p>
 
 </td>
         </tr></table>
@@ -2051,14 +2281,113 @@ additional bits will be ignored. Required.</p>
 ### ProcessingElement  {#ProcessingElement data-text="ProcessingElement"}
 
 
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=10)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=68)*
 
 
 
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    </table>
+    <tr id="ProcessingElement.id">
+            <td>1</td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Unique ID for this element. The scope of this id is only within the <code>SignalProcessing</code>
+protocol lifespan, i.e. until the channel associated with the protocol is closed.
+Required.</p>
+
+</td>
+        </tr><tr id="ProcessingElement.type">
+            <td>2</td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#ProcessingElementType'>ProcessingElementType</a></code>
+            </td>
+            <td><p>Processing Element Type. Required.</p>
+
+</td>
+        </tr><tr id="ProcessingElement.parameters">
+            <td>3</td>
+            <td><code>parameters</code></td>
+            <td>
+                <code><a class='link' href='#ProcessingElementParameters'>ProcessingElementParameters</a></code>
+            </td>
+            <td><p>If included, parameters for the processing element.</p>
+
+</td>
+        </tr><tr id="ProcessingElement.is_enabled">
+            <td>4</td>
+            <td><code>is_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If included and true, the processing element is enabled.
+If not included or false, the processing element is disabled.</p>
+
+</td>
+        </tr><tr id="ProcessingElement.can_disable">
+            <td>5</td>
+            <td><code>can_disable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If included and true, the processing element can be disabled via <code>ProcessingElementControl</code>.
+If not included or false, the processing element is always enabled.</p>
+
+</td>
+        </tr><tr id="ProcessingElement.latency">
+            <td>6</td>
+            <td><code>latency</code></td>
+            <td>
+                <code><a class='link' href='#Latency'>Latency</a></code>
+            </td>
+            <td><p>If included, how much latency is added to the pipeline.</p>
+
+</td>
+        </tr><tr id="ProcessingElement.description">
+            <td>7</td>
+            <td><code>description</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td><p>If included, a textual description of the processing element.</p>
+
+</td>
+        </tr></table>
+
+### ProcessingElementControl  {#ProcessingElementControl data-text="ProcessingElementControl"}
+
+
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=106)*
+
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="ProcessingElementControl.control">
+            <td>1</td>
+            <td><code>control</code></td>
+            <td>
+                <code><a class='link' href='#ProcessingElementControlParameters'>ProcessingElementControlParameters</a></code>
+            </td>
+            <td><p>Control for the processing element. Required.</p>
+
+</td>
+        </tr><tr id="ProcessingElementControl.enabled">
+            <td>2</td>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Enable/disable the process element. If the corresponding <code>ProcessingElement</code> returned
+<code>can_disable</code> equals to <code>false</code>, then this field has to be <code>true</code>.
+Required.</p>
+
+</td>
+        </tr></table>
 
 ### RingBufferProperties  {#RingBufferProperties data-text="RingBufferProperties"}
 
@@ -2297,6 +2626,32 @@ system wide entity. Required.</p>
 </td>
         </tr></table>
 
+### VendorSpecificControl  {#VendorSpecificControl data-text="VendorSpecificControl"}
+
+
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=96)*
+
+<p>Control for a <code>ProcessingElement</code> with <code>type</code> equal to <code>VENDOR_SPECIFIC</code>.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### VendorSpecificParameters  {#VendorSpecificParameters data-text="VendorSpecificParameters"}
+
+
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=54)*
+
+<p>Parameters for a <code>ProcessingElement</code> with <code>type</code> equal to <code>VENDOR_SPECIFIC</code>.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    </table>
+
 
 
 ## **UNIONS**
@@ -2424,6 +2779,68 @@ system wide entity. Required.</p>
 </td>
         </tr></table>
 
+### Latency [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Latency data-text="Latency"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=60)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Latency.latency_time">
+            <td>1</td>
+            <td><code>latency_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>Latency added to the pipeline as a zx.duration.</p>
+
+</td>
+        </tr><tr id="Latency.latency_frames">
+            <td>2</td>
+            <td><code>latency_frames</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Latency added to the pipeline as a number of frames.</p>
+
+</td>
+        </tr></table>
+
+### ProcessingElementControlParameters [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProcessingElementControlParameters data-text="ProcessingElementControlParameters"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=102)*
+
+<p>Processing element control parameters.
+The type of processing element control is defined by the type of parameters provided in this
+union. Must match the type returned in the corresponding <code>ProcessingElementType</code> entry in the
+corresponding <code>ProcessingElement</code>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessingElementControlParameters.vendor_specific_control">
+            <td>1</td>
+            <td><code>vendor_specific_control</code></td>
+            <td>
+                <code><a class='link' href='#VendorSpecificControl'>VendorSpecificControl</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### ProcessingElementParameters [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProcessingElementParameters data-text="ProcessingElementParameters"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=56)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessingElementParameters.vendor_specific_parameters">
+            <td>1</td>
+            <td><code>vendor_specific_parameters</code></td>
+            <td>
+                <code><a class='link' href='#VendorSpecificParameters'>VendorSpecificParameters</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
 *Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=123)*
 
@@ -2473,7 +2890,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### SignalProcessing_GetProcessingElements_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_GetProcessingElements_Result data-text="SignalProcessing_GetProcessingElements_Result"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=16)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=120)*
 
 
 
@@ -2487,6 +2904,30 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="SignalProcessing_GetProcessingElements_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### SignalProcessing_SetProcessingElement_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetProcessingElement_Result data-text="SignalProcessing_SetProcessingElement_Result"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=132)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SignalProcessing_SetProcessingElement_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_SetProcessingElement_Response'>SignalProcessing_SetProcessingElement_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="SignalProcessing_SetProcessingElement_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
@@ -2621,7 +3062,7 @@ system wide entity. Required.</p>
 </td>
         </tr>
     <tr id="MAX_COUNT_PROCESSING_ELEMENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=8">MAX_COUNT_PROCESSING_ELEMENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=10">MAX_COUNT_PROCESSING_ELEMENTS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -2676,6 +3117,15 @@ system wide entity. Required.</p>
         </tr>
     <tr id="MAX_DAI_UI_STRING_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=8">MAX_DAI_UI_STRING_SIZE</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td>
+</td>
+        </tr>
+    <tr id="MAX_STRING_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=11">MAX_STRING_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
