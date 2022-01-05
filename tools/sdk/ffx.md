@@ -2441,7 +2441,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--envs <envs...>] [--gpu <gpu>] [-H] [--hidpi-scaling] [-l <log>] [-m] [--name <name>] [--port-map <port-map>] [-N] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--envs <envs...>] [--gpu <gpu>] [-H] [--hidpi-scaling] [-l <log>] [-m] [--name <name>] [--port-map <port-map>] [--start-up-args-template <start-up-args-template>] [-N] [-V]
 
 Starting Fuchsia Emulator
 
@@ -2483,6 +2483,12 @@ __Options:__
                     instance. Default is 'fuchsia-emulator'.
   --port-map        host port mapping for user-networking mode.
                     TODO(fxbug.dev/88327): enable SLIRP.
+  --start-up-args-template
+                    specify a template file to populate the command line flags
+                    for the emulator. Defaults to a Handlebars template
+                    specified in the Product Bundle manifest.
+                    TODO(fxbug.dev/90948): Make this non-optional once the
+                    template file is included in the SDK.
   -N, --tuntap      run emulator with network in bridge mode via tun/tap. This
                     option is not supported on MacOS. TODO(fxbug.dev/88327):
                     Support SLIRP and No network.
