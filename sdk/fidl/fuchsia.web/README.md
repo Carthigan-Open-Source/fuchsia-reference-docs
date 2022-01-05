@@ -3100,8 +3100,8 @@ in the service directory provided during context initialization. See
             <td>1</td>
             <td><p>Enables network access. Requires the following services:</p>
 <ul>
-<li><a class='link' href='#fuchsia.net.name.Lookup'>fuchsia.net.name.Lookup</a></li>
 <li><a class='link' href='../fuchsia.net.interfaces/'>fuchsia.net.interfaces</a>/<a class='link' href='../fuchsia.net.interfaces/#State'>State</a></li>
+<li><a class='link' href='../fuchsia.net.name/'>fuchsia.net.name</a>/<a class='link' href='../fuchsia.net.name/#Lookup'>Lookup</a></li>
 <li><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#Provider'>Provider</a></li>
 </ul>
 
