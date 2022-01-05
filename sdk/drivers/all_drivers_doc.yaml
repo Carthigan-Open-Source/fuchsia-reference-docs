@@ -342,6 +342,18 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: virtio_netdevice
+  path: //src/connectivity/ethernet/drivers/virtio
+  short_description: PCI Virtio ethernet driver
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
   families: []
   manufacturer: Realtek
   models:
