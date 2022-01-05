@@ -38,14 +38,6 @@ __Commands:__
 
 ```
 
-## console.
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: console.
-
-```
-
 ## kill
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -67,22 +59,6 @@ __Options:__
   --sdk             running in fuchsia sdk (not inside the fuchsia code
                     repository)
   --help            display usage information
-
-```
-
-## mode
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: mode
-
-```
-
-## on
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Unrecognized argument: on
 
 ```
 

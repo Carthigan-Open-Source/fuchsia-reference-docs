@@ -178,18 +178,6 @@ ARGS:
     <FILE>    file to format
 ```
 
-## help
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-error: The subcommand '--help' wasn't recognized
-
-USAGE:
-	cmc help <subcommands>...
-
-For more information try --help
-```
-
 ## include
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
