@@ -2441,7 +2441,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--envs <envs...>] [--gpu <gpu>] [-H] [--hidpi-scaling] [-l <log>] [-m] [--name <name>] [--port-map <port-map>] [--start-up-args-template <start-up-args-template>] [-N] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--envs <envs...>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-l <log>] [-m] [--name <name>] [--port-map <port-map>] [--start-up-args-template <start-up-args-template>] [-N] [-V]
 
 Starting Fuchsia Emulator
 
@@ -2476,7 +2476,8 @@ __Options:__
                     "auto". Default is "auto". Note: This only affects FEMU
                     emulator.
   -H, --headless    run emulator in headless mode where there is no GUI.
-  --hidpi-scaling   enable pixel scaling on HiDPI devices (MacOS).
+  --hidpi-scaling   enable pixel scaling on HiDPI devices. Defaults to true for
+                    MacOS, false otherwise.
   -l, --log         file path to store emulator log.
   -m, --monitor     launches emulator in qemu console.
   --name            name of emulator instance. This is used to identify the
