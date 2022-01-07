@@ -674,7 +674,7 @@ directory contents by triggering name conflicts during file creation.</p>
             </td>
         </tr></table>
 
-### Rename2 {#Directory.Rename2}
+### Rename {#Directory.Rename}
 
 <p>Renames a node named <code>src</code> to the name <code>dst</code>, in a directory represented
 by <code>dst_parent_token</code>.</p>
@@ -695,7 +695,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 </ul>
 
 
-#### Request {#Directory.Rename2_Request}
+#### Request {#Directory.Rename_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -716,13 +716,13 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
         </tr></table>
 
 
-#### Response {#Directory.Rename2_Response}
+#### Response {#Directory.Rename_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Directory_Rename2_Result'>Directory_Rename2_Result</a></code>
+                <code><a class='link' href='#Directory_Rename_Result'>Directory_Rename_Result</a></code>
             </td>
         </tr></table>
 
@@ -2660,7 +2660,7 @@ the intent to update the corresponding attribute.</li>
 
 &lt;EMPTY&gt;
 
-### Directory_Rename2_Response  {#Directory_Rename2_Response data-text="Directory_Rename2_Response"}
+### Directory_Rename_Response  {#Directory_Rename_Response data-text="Directory_Rename_Response"}
 *Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=433)*
 
 
@@ -3873,21 +3873,21 @@ node connection.</p>
 
 ## **UNIONS**
 
-### Directory_Rename2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename2_Result data-text="Directory_Rename2_Result"}
+### Directory_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory_Rename_Result data-text="Directory_Rename_Result"}
 *Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=433)*
 
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Directory_Rename2_Result.response">
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Directory_Rename_Result.response">
             <td>1</td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Directory_Rename2_Response'>Directory_Rename2_Response</a></code>
+                <code><a class='link' href='#Directory_Rename_Response'>Directory_Rename_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="Directory_Rename2_Result.err">
+        </tr><tr id="Directory_Rename_Result.err">
             <td>2</td>
             <td><code>err</code></td>
             <td>
