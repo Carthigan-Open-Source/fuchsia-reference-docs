@@ -146,9 +146,7 @@ Extracted items use the file names shown below:
     KERNEL_DRIVER        001.zbi                    001.bin
     ACPI_RSDP            001.zbi                    001.bin
     SMBIOS               001.zbi                    001.bin
-    EFI_MEMORY_MAP       001.zbi                    001.bin
     EFI_SYSTEM_TABLE     001.zbi                    001.bin
-    E820_TABLE           001.zbi                    001.bin
     FRAMEBUFFER          001.zbi                    001.bin
     DRV_MAC_ADDRESS      001.zbi                    001.bin
     DRV_PARTITION_MAP    001.zbi                    001.bin
