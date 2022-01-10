@@ -623,6 +623,30 @@ what is allowed.</li>
 
 
 
+### QueryFilesystem {#Directory.QueryFilesystem}
+
+<p>Query the filesystem for filesystem-specific information.</p>
+
+
+#### Request {#Directory.QueryFilesystem_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Directory.QueryFilesystem_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#FilesystemInfo'>FilesystemInfo</a>?</code>
+            </td>
+        </tr></table>
+
 ### ReadDirents {#Directory.ReadDirents}
 
 <p>Reads a collection of variably sized dirents into a buffer.
@@ -1496,6 +1520,30 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
+### QueryFilesystem {#File.QueryFilesystem}
+
+<p>Query the filesystem for filesystem-specific information.</p>
+
+
+#### Request {#File.QueryFilesystem_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#File.QueryFilesystem_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#FilesystemInfo'>FilesystemInfo</a>?</code>
+            </td>
+        </tr></table>
+
 ### Read {#File.Read}
 
 <p>Reads up to <code>count</code> bytes at the seek offset.
@@ -2139,7 +2187,7 @@ ensuring write access without mutating the file.</li>
         </tr></table>
 
 ## Node {#Node}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=107)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=151)*
 
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
@@ -2464,6 +2512,30 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#NodeInfo'>NodeInfo</a>?</code>
+            </td>
+        </tr></table>
+
+### QueryFilesystem {#Node.QueryFilesystem}
+
+<p>Query the filesystem for filesystem-specific information.</p>
+
+
+#### Request {#Node.QueryFilesystem_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Node.QueryFilesystem_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#FilesystemInfo'>FilesystemInfo</a>?</code>
             </td>
         </tr></table>
 
@@ -2825,6 +2897,119 @@ connection that does not have the capability to read.</p>
         </tr>
 </table>
 
+### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=108)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FilesystemInfo.total_bytes">
+            <td><code>total_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of data bytes which may be stored in a filesystem. This does not count
+metadata or other filesystem overhead like block rounding.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="FilesystemInfo.used_bytes">
+            <td><code>used_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of data bytes which are in use by the filesystem. This does not count
+metadata or other filesystem overhead like block rounding.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="FilesystemInfo.total_nodes">
+            <td><code>total_nodes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of nodes which may be stored in the filesystem.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="FilesystemInfo.used_nodes">
+            <td><code>used_nodes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of nodes used by the filesystem.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="FilesystemInfo.free_shared_pool_bytes">
+            <td><code>free_shared_pool_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The amount of additional space which may be allocated from the underlying volume manager.
+If unsupported or there is no space for the filesystem to grow, this will be zero.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="FilesystemInfo.fs_id">
+            <td><code>fs_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>A unique identifier for this filesystem instance. Will not be preserved across reboots.</p>
+<p>Implementors should create a kernel object (normally an event) and use its koid for the
+filesystem ID. This koid guarantees uniqueness in the system.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="FilesystemInfo.block_size">
+            <td><code>block_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The size in bytes of a single filesystem block.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="FilesystemInfo.max_filename_size">
+            <td><code>max_filename_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The maximum length of a filesystem name.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="FilesystemInfo.fs_type">
+            <td><code>fs_type</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>A unique identifier for the type of the underlying filesystem. These constants are the
+VFS_TYPE_* constants defined in zircon/device/vfs.h.</p>
+
+</td>
+            <td>No default</td>
+        </tr><tr id="FilesystemInfo.padding">
+            <td><code>padding</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="FilesystemInfo.name">
+            <td><code>name</code></td>
+            <td>
+                <code>int8[32]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### NodeAttributes  {#NodeAttributes data-text="NodeAttributes"}
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=89)*
 
@@ -2900,7 +3085,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### Node_Close2_Response  {#Node_Close2_Response data-text="Node_Close2_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=174)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=218)*
 
 
 
@@ -2908,7 +3093,7 @@ connection that does not have the capability to read.</p>
 &lt;EMPTY&gt;
 
 ### Node_GetAttributes_Response  {#Node_GetAttributes_Response data-text="Node_GetAttributes_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=276)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=320)*
 
 
 
@@ -2926,7 +3111,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### Node_Sync2_Response  {#Node_Sync2_Response data-text="Node_Sync2_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=251)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=295)*
 
 
 
@@ -2934,7 +3119,7 @@ connection that does not have the capability to read.</p>
 &lt;EMPTY&gt;
 
 ### Node_UpdateAttributes_Response  {#Node_UpdateAttributes_Response data-text="Node_UpdateAttributes_Response"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=303)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=347)*
 
 
 
@@ -4204,7 +4389,7 @@ node connection.</p>
         </tr></table>
 
 ### Node_Close2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_Close2_Result data-text="Node_Close2_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=174)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=218)*
 
 
 
@@ -4228,7 +4413,7 @@ node connection.</p>
         </tr></table>
 
 ### Node_GetAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_GetAttributes_Result data-text="Node_GetAttributes_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=276)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=320)*
 
 
 
@@ -4252,7 +4437,7 @@ node connection.</p>
         </tr></table>
 
 ### Node_Sync2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_Sync2_Result data-text="Node_Sync2_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=251)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=295)*
 
 
 
@@ -4276,7 +4461,7 @@ node connection.</p>
         </tr></table>
 
 ### Node_UpdateAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_UpdateAttributes_Result data-text="Node_UpdateAttributes_Result"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=303)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=347)*
 
 
 
@@ -4956,6 +5141,15 @@ This capacity is currently set somewhat arbitrarily.</p>
                 <td><code>uint64</code></td>
             <td><p>The maximum length, in bytes, of a single filesystem component.</p>
 
+</td>
+        </tr>
+    <tr id="MAX_FS_NAME_BUFFER">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=106">MAX_FS_NAME_BUFFER</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td>
 </td>
         </tr>
     <tr id="MAX_PATH">
