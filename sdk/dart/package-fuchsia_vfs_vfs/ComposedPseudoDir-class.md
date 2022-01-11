@@ -13,7 +13,7 @@
 
 
 <p>A <a href="../package-fuchsia_vfs_vfs/PseudoDir-class.md">PseudoDir</a> which will pass requests for inherited nodes to the underlying
-<code>fidl_io.Directory</code>.</p>
+<code>fidl_fuchsia_io.Directory</code>.</p>
 <p>Inherited Nodes must be specified at time of creation. Any requests to open
 nodes in the <code>inheritedNodes</code> list will be proxied to the provided
 directory. If a request is made to a node not included in this list it will
@@ -87,7 +87,7 @@ _inherited_
 
 
 Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoDir-class.md">PseudoDir</a> and serves
-<code>fushsia.io.Directory</code> over fidl.   
+<code>fidl_fuchsia_io.Directory</code> over fidl.   
 _inherited_
 
 
@@ -151,7 +151,7 @@ _inherited_
 
 
 
-This function is called from <code>fuchsia.io.Directory#open</code>.
+This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
 This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/ComposedPseudoDir/open.md)  
 _override_
 

@@ -18,7 +18,7 @@ void serve
 
 
 
-<p>Serves root dir to request channel and serve <code>fuchsia.io.Directory</code>
+<p>Serves root dir to request channel and serve <code>fidl_fuchsia_io.Directory</code>
 over it.</p>
 
 

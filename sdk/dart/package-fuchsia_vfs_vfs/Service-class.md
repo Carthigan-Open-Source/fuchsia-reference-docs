@@ -108,7 +108,7 @@ _inherited_
 
 
 
-This function is called from <code>fuchsia.io.Directory#open</code>.
+This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
 This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/Vnode/open.md)  
 _inherited_
 

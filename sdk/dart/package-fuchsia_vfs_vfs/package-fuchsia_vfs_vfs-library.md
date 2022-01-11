@@ -21,7 +21,7 @@
 
 
 A <a href="../package-fuchsia_vfs_vfs/PseudoDir-class.md">PseudoDir</a> which will pass requests for inherited nodes to the underlying
-<code>fidl_io.Directory</code>. [...](../package-fuchsia_vfs_vfs/ComposedPseudoDir-class.md)
+<code>fidl_fuchsia_io.Directory</code>. [...](../package-fuchsia_vfs_vfs/ComposedPseudoDir-class.md)
 
 
 ##### [PseudoDir](../package-fuchsia_vfs_vfs/PseudoDir-class.md)

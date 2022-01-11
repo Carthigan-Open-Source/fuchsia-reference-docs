@@ -19,7 +19,7 @@ _override_
 
 
 
-<p>This function is called from <code>fuchsia.io.Directory#open</code>.
+<p>This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
 This function parses path and opens correct node.</p>
 <p>Vnode provides a simplified implementation for non-directory types.
 Behavior:

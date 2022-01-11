@@ -75,7 +75,7 @@ _inherited_
 
 
 
-Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fushsia.io.File</code> over fidl.   
+Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fidl_fuchsia_io.File</code> over fidl.   
 _inherited_
 
 
@@ -130,7 +130,7 @@ _inherited_
 
 
 
-This function is called from <code>fuchsia.io.Directory#open</code>.
+This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
 This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/Vnode/open.md)  
 _inherited_
 

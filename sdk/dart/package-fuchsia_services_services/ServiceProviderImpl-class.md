@@ -13,7 +13,7 @@
 
 
 <p>The <a href="../package-fuchsia_services_services/ServiceProviderImpl-class.md">ServiceProviderImpl</a> is a concrete implementation of the
-<code>fidl.ServiceProvider</code> interface.</p>
+<code>fidl_fuchsia_sys.ServiceProvider</code> interface.</p>
 
 
 
@@ -80,7 +80,7 @@ Closes the connection to the underlying binding.
 
 
 
-See <code>fuchsia_sys.ServiceProvider#connectToService</code>.   
+See <code>fidl_fuchsia_sys.ServiceProvider#connectToService</code>.   
 
 
 

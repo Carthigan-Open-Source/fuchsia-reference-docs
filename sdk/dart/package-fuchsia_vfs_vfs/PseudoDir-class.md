@@ -89,7 +89,7 @@ _override_
 
 
 Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoDir-class.md">PseudoDir</a> and serves
-<code>fushsia.io.Directory</code> over fidl.   
+<code>fidl_fuchsia_io.Directory</code> over fidl.   
 _override_
 
 
@@ -153,7 +153,7 @@ _inherited_
 
 
 
-This function is called from <code>fuchsia.io.Directory#open</code>.
+This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
 This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/PseudoDir/open.md)  
 _override_
 

@@ -19,7 +19,7 @@ Future&lt;void> connectToService
 
 
 
-<p>See <code>fuchsia_sys.ServiceProvider#connectToService</code>.</p>
+<p>See <code>fidl_fuchsia_sys.ServiceProvider#connectToService</code>.</p>
 
 
 

@@ -44,7 +44,7 @@ and control purposes
 
 
 The <a href="../package-fuchsia_services_services/ServiceProviderImpl-class.md">ServiceProviderImpl</a> is a concrete implementation of the
-<code>fidl.ServiceProvider</code> interface. 
+<code>fidl_fuchsia_sys.ServiceProvider</code> interface. 
 
 
 

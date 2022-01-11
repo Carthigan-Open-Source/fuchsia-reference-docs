@@ -19,7 +19,7 @@ _override_
 
 
 
-<p>Connects to this instance of <a href="../../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fushsia.io.File</code> over fidl.</p>
+<p>Connects to this instance of <a href="../../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fidl_fuchsia_io.File</code> over fidl.</p>
 
 
 

@@ -127,7 +127,7 @@ and extend this class.
 
 
 
-Serves root dir to request channel and serve <code>fuchsia.io.Directory</code>
+Serves root dir to request channel and serve <code>fidl_fuchsia_io.Directory</code>
 over it.   
 
 

@@ -20,7 +20,7 @@ _override_
 
 
 <p>Connects to this instance of <a href="../../package-fuchsia_vfs_vfs/PseudoDir-class.md">PseudoDir</a> and serves
-<code>fushsia.io.Directory</code> over fidl.</p>
+<code>fidl_fuchsia_io.Directory</code> over fidl.</p>
 
 
 

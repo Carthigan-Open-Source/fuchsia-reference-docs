@@ -25,8 +25,8 @@ pre-populates a buffer that will be used to when serving this file content
 over this particular connection.</p>
 <p>Write callback, if any, is called when the connection is closed if the file
 content was ever modified while the connection was open.
-Modifications are: <code>fuchsia.io.File#write()</code> calls or opening a file for
-writing with the <code>openFlagTruncate</code> flag set.</p>
+Modifications are: <code>fidl_fuchsia_io.File#write()</code> calls or opening a file
+for writing with the <code>openFlagTruncate</code> flag set.</p>
 
 
 **Inheritance**
@@ -103,7 +103,7 @@ _override_
 
 
 
-Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fushsia.io.File</code> over fidl.   
+Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fidl_fuchsia_io.File</code> over fidl.   
 _override_
 
 
@@ -158,7 +158,7 @@ _inherited_
 
 
 
-This function is called from <code>fuchsia.io.Directory#open</code>.
+This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
 This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/Vnode/open.md)  
 _inherited_
 
