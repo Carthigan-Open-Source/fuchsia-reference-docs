@@ -90,7 +90,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListener {#LogListener}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=173)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=192)*
 
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 <p><b>DEPRECATED </b></p>
@@ -137,7 +137,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=184)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=203)*
 
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
@@ -196,7 +196,7 @@ each batch in order to continue receiving future messages.</p>
 &lt;EMPTY&gt;
 
 ## LogSink {#LogSink}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=134)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=140)*
 
 <p>Drains a program's logs.</p>
 
@@ -263,7 +263,7 @@ interest changes. Clients are expected to emit messages based on
 the registered Interest. In the event that an empty interest is
 conveyed, clients should emit messages based on their default
 (compile time) configuration.</p>
-
+<p><b>DEPRECATED </b></p>
 
 
 
@@ -274,6 +274,31 @@ conveyed, clients should emit messages based on their default
             <td><code>interest</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Interest'>Interest</a></code>
+            </td>
+        </tr></table>
+
+### WaitForInterestChange {#LogSink.WaitForInterestChange}
+
+<p>LogSink implementers will return to this hanging-get whenever the scope of
+their interest changes. Clients are expected to emit messages based on
+the registered Interest. In the event that an empty interest is
+conveyed, clients should emit messages based on their default
+e.g. compile time configuration. Each client may only poll this once at a time.
+Invoking WaitForInterestChange a second time before the first call returns will
+result in an error being returned.</p>
+
+
+#### Request {#LogSink.WaitForInterestChange_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#LogSink.WaitForInterestChange_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#LogSink_WaitForInterestChange_Result'>LogSink_WaitForInterestChange_Result</a></code>
             </td>
         </tr></table>
 
@@ -425,9 +450,45 @@ count.</p>
         </tr>
 </table>
 
+### LogSink_WaitForInterestChange_Response  {#LogSink_WaitForInterestChange_Response data-text="LogSink_WaitForInterestChange_Response"}
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=157)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogSink_WaitForInterestChange_Response.data">
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Interest'>Interest</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
+
+### InterestChangeError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InterestChangeError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=132)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InterestChangeError.CALLED_TWICE">
+            <td><code>CALLED_TWICE</code></td>
+            <td><code>1</code></td>
+            <td><p>Incorrectly called WaitForInterestChange twice
+without waiting for the first call to return.</p>
+
+</td>
+        </tr></table>
 
 ### LogLevelFilter [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LogLevelFilter}
 Type: <code>int8</code>
@@ -514,6 +575,32 @@ printable logs.</p>
 
 
 
+## **UNIONS**
+
+### LogSink_WaitForInterestChange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LogSink_WaitForInterestChange_Result data-text="LogSink_WaitForInterestChange_Result"}
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=157)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LogSink_WaitForInterestChange_Result.response">
+            <td>1</td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LogSink_WaitForInterestChange_Response'>LogSink_WaitForInterestChange_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="LogSink_WaitForInterestChange_Result.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#InterestChangeError'>InterestChangeError</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 
 
 
@@ -582,7 +669,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=169">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=188">MAX_LOG_MANY_SIZE_BYTES</a></td>
             <td>
                     <code>16384</code>
                 </td>
