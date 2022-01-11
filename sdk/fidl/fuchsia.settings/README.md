@@ -952,7 +952,7 @@ will be closed.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
-            <td><p>The delay in milliseconds between key actuation and autorepeat actuation.</p>
+            <td><p>The duration between key actuation and autorepeat actuation.</p>
 
 </td>
             <td>No default</td>
@@ -961,7 +961,7 @@ will be closed.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
-            <td><p>The period between two successive autorepeat actuations (1/rate). Rate is defined as
+            <td><p>The duration between two successive autorepeat actuations (1/rate). Rate is defined as
 once the autorepeat kicks in, the frequency at which repeated key actuations are
 generated per second.</p>
 
