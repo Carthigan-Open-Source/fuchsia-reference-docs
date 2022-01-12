@@ -1867,7 +1867,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver debug-bind <driver_path> <device_path> [-p] [-i]
+Usage: ffx driver debug-bind <driver_path> <device_path> [-p] [-i] [-s]
 
 Allows you to debug bind decisions.
 
@@ -1888,6 +1888,8 @@ __Options:__
                     print out the device properties.
   -i, --print-instructions
                     print out the bind program instructions.
+  -s, --select      if this exists, the user will be prompted for a component to
+                    select.
   --help            display usage information
 
 Examples:
@@ -2112,7 +2114,7 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver list-hosts
+Usage: ffx driver list-hosts [-s]
 
 List driver hosts and drivers loaded within them
 
@@ -2122,6 +2124,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -s, --select      if this exists, the user will be prompted for a component to
+                    select.
   --help            display usage information
 
 Examples:
@@ -2266,7 +2270,7 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver restart <driver_path>
+Usage: ffx driver restart <driver_path> [-s]
 
 Restart all driver hosts containing the driver specified by driver_path.
 
@@ -2279,6 +2283,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -s, --select      if this exists, the user will be prompted for a component to
+                    select.
   --help            display usage information
 
 Examples:
