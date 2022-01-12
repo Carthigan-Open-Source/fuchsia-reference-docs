@@ -1112,8 +1112,8 @@ one octet.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The limit on the number of SSIDs is 84 because an SSID List IE can contain no
-more than 84 one byte SSIDs. (Specifying 0 byte SSID is an SSID List is valid
-but unnecessary since it is the wildcard SSID.)</p>
+more than 84 one byte SSIDs. (Specifying a zero byte SSID in an SSID List with
+more than one SSID is valid but unnecessary since it is the wildcard SSID.)</p>
 
 </td>
         </tr>
