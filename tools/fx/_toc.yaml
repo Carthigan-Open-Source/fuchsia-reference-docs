@@ -4,50 +4,50 @@ toc:
 - title: fx command
   path: /reference/tools/fx/fx.md
 - title: "Build commands"
-  path: /reference/tools/fx/build
+  path: /reference/tools/fx/build.md
   section:
   - include: /reference/tools/fx/build_toc.yaml
 - title: "Code submission and review commands"
-  path: /reference/tools/fx/code_submission_and_review
+  path: /reference/tools/fx/code_submission_and_review.md
   section:
   - include: /reference/tools/fx/code_submission_and_review_toc.yaml
 - title: "Device discovery commands"
-  path: /reference/tools/fx/device_discovery
+  path: /reference/tools/fx/device_discovery.md
   section:
   - include: /reference/tools/fx/device_discovery_toc.yaml
 - title: "Device management commands"
-  path: /reference/tools/fx/device_management
+  path: /reference/tools/fx/device_management.md
   section:
   - include: /reference/tools/fx/device_management_toc.yaml
 - title: "Diagnostic commands"
-  path: /reference/tools/fx/diagnostic
+  path: /reference/tools/fx/diagnostic.md
   section:
   - include: /reference/tools/fx/diagnostic_toc.yaml
 - title: "Documentation commands"
-  path: /reference/tools/fx/documentation
+  path: /reference/tools/fx/documentation.md
   section:
   - include: /reference/tools/fx/documentation_toc.yaml
 - title: "Internal api commands"
-  path: /reference/tools/fx/internal_api
+  path: /reference/tools/fx/internal_api.md
   section:
   - include: /reference/tools/fx/internal_api_toc.yaml
 - title: "Other commands"
-  path: /reference/tools/fx/other
+  path: /reference/tools/fx/other.md
   section:
   - include: /reference/tools/fx/other_toc.yaml
 - title: "Run, inspect and debug commands"
-  path: /reference/tools/fx/run_inspect_and_debug
+  path: /reference/tools/fx/run_inspect_and_debug.md
   section:
   - include: /reference/tools/fx/run_inspect_and_debug_toc.yaml
 - title: "Software delivery commands"
-  path: /reference/tools/fx/software_delivery
+  path: /reference/tools/fx/software_delivery.md
   section:
   - include: /reference/tools/fx/software_delivery_toc.yaml
 - title: "Source tree commands"
-  path: /reference/tools/fx/source_tree
+  path: /reference/tools/fx/source_tree.md
   section:
   - include: /reference/tools/fx/source_tree_toc.yaml
 - title: "Test commands"
-  path: /reference/tools/fx/test
+  path: /reference/tools/fx/test.md
   section:
   - include: /reference/tools/fx/test_toc.yaml
