@@ -13,6 +13,12 @@
 <p>Specifies how a VMO wrapped by <a href="../package-fuchsia_vfs_vfs/VmoFile-class.md">VmoFile</a> may be shared.</p>
 
 
+**Inheritance**
+
+- Object
+- Enum
+- VmoSharingMode
+
 
 ## Constants
 
@@ -89,8 +95,8 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_vfs_vfs/VmoSharingMode/toString.md)  
-_override_
+   
+
 
 
 
