@@ -1906,7 +1906,7 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver device <command> [<args>]
+Usage: ffx driver device [-s] <command> [<args>]
 
 Performs specified subcommand on device
 
@@ -1916,6 +1916,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -s, --select      if this exists, the user will be prompted for a component to
+                    select.
   --help            display usage information
 
 ```
@@ -2142,7 +2144,7 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver lsblk
+Usage: ffx driver lsblk [-s]
 
 Prints out block device info
 
@@ -2152,6 +2154,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -s, --select      if this exists, the user will be prompted for a component to
+                    select.
   --help            display usage information
 
 Examples:
@@ -2168,7 +2172,7 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver lspci [<service>] [-v] [-q] [-x] [-n] [-N] [-s <filter>]
+Usage: ffx driver lspci [<service>] [-v] [-q] [-x] [-n] [-N] [-s <filter>] [--select]
 
 Prints out pci device info
 
@@ -2191,6 +2195,8 @@ __Options:__
                     only print numeric IDs.
   -s, --filter      [[<bus>]:][slot][.[<func>]]    Show only devices in selected
                     slots
+  --select          if this exists, the user will be prompted for a component to
+                    select.
   --help            display usage information
 
 Examples:
@@ -2241,7 +2247,7 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver register <url>
+Usage: ffx driver register <url> [-s]
 
 Informs the driver manager that a new driver package is available. The driver manager will cache a copy of the driver
 
@@ -2254,6 +2260,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -s, --select      if this exists, the user will be prompted for a component to
+                    select.
   --help            display usage information
 
 Examples:
