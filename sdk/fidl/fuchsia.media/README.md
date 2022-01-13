@@ -61,7 +61,7 @@ It returns immediately the first time that it is called.</p>
 
 ### CreateAudioCapturer {#Audio.CreateAudioCapturer}
 
-<p>Create an AudioCapturer which either captures from the current default
+<p>Creates an AudioCapturer which either captures from the current default
 audio input device, or loops-back from the current default audio output
 device based on value passed for the loopback flag.</p>
 
@@ -173,21 +173,23 @@ and that the system is not currently running in 'async' capture mode.</p>
 <p>Audio data is captured into a shared memory buffer (a VMO) supplied by the
 user to the AudioCapturer during the AddPayloadBuffer call.  Please note the
 following requirements related to the management of the payload buffer.</p>
-<p>++ The payload buffer must be supplied before any capture operation may
+<ul>
+<li>The payload buffer must be supplied before any capture operation may
 start.  Any attempt to start capture (via either CaptureAt or
 StartAsyncCapture) before a payload buffer has been established is an
-error.
-++ The payload buffer may not be changed while there are any capture
-operations pending.
-++ The stream type may not be changed after the payload buffer has been set.
-++ The payload buffer must be an integral number of audio frame sizes (in
-bytes)
-++ When running in 'async' mode (see below), the payload buffer must be at
+error.</li>
+<li>The payload buffer may not be changed while there are any capture
+operations pending.</li>
+<li>The stream type may not be changed after the payload buffer has been set.</li>
+<li>The payload buffer must be an integral number of audio frame sizes (in
+bytes)</li>
+<li>When running in 'async' mode (see below), the payload buffer must be at
 least as large as twice the frames_per_packet size specified during
-StartAsyncCapture.
-++ The handle to the payload buffer supplied by the user must be readable,
-writable, mappable and transferable.
-++ Users should always treat the payload buffer as read-only.</p>
+StartAsyncCapture.</li>
+<li>The handle to the payload buffer supplied by the user must be readable,
+writable, mappable and transferable.</li>
+<li>Users should always treat the payload buffer as read-only.</li>
+</ul>
 <p>** Synchronous vs. Asynchronous capture mode **</p>
 <p>The AudioCapturer interface can be used in one of two mutually exclusive
 modes: Synchronous and Asynchronous.  A description of each mode and their
@@ -225,19 +227,21 @@ frames, then deliver those frames as StreamPackets using the OnPacketCapture
 FIDL event. Users may stop capturing and return the AudioCapturer instance to
 'sync' mode using the StopAsyncCapture method.</p>
 <p>It is considered an error to attempt any of the following operations.</p>
-<p>++ To attempt to enter 'async' capture mode when no payload buffer has been
-established.
-++ To specify a number of frames to capture per payload which does not permit
+<ul>
+<li>To attempt to enter 'async' capture mode when no payload buffer has been
+established.</li>
+<li>To specify a number of frames to capture per payload which does not permit
 at least two contiguous capture payloads to exist in the established
-shared payload buffer simultaneously.
-++ To send a region to capture into using the CaptureAt method while the
-AudioCapturer instance is running in 'async' mode.
-++ To attempt to call DiscardAllPackets while the AudioCapturer instance is
-running in 'async' mode.
-++ To attempt to re-start 'async' mode capturing without having first
-stopped.
-++ To attempt any operation except for SetGain while in the process of
-stopping.</p>
+shared payload buffer simultaneously.</li>
+<li>To send a region to capture into using the CaptureAt method while the
+AudioCapturer instance is running in 'async' mode.</li>
+<li>To attempt to call DiscardAllPackets while the AudioCapturer instance is
+running in 'async' mode.</li>
+<li>To attempt to re-start 'async' mode capturing without having first
+stopped.</li>
+<li>To attempt any operation except for SetGain while in the process of
+stopping.</li>
+</ul>
 <p>** Synchronizing with a StopAsyncCapture operation **</p>
 <p>Stopping asynchronous capture mode and returning to synchronous capture mode
 is an operation which takes time.  Aside from SetGain, users may not call any
@@ -299,7 +303,7 @@ after a DiscardAllPackets or a Stop/Start cycle will always be
 discontinuous. After that, there are only two reasons that a StreamPacket
 will ever be discontinuous:</p>
 <ol>
-<li>The user is operating an synchronous mode and does not supply regions to
+<li>The user is operating in synchronous mode and does not supply regions to
 be filled quickly enough.  If the next continuous frame of data has not
 been captured by the time it needs to be purged from the source buffers,
 an overflow has occurred and the AudioCapturer will flag the next captured
@@ -382,7 +386,7 @@ invoked, otherwise the service will close the connection.</p>
 
 ### CaptureAt {#AudioCapturer.CaptureAt}
 
-<p>Explicitly specify a region of the shared payload buffer for the audio
+<p>Explicitly specifies a region of the shared payload buffer for the audio
 input to capture into.</p>
 
 
@@ -615,7 +619,7 @@ Capturer is created with the FOREGROUND usage.</p>
 
 ### StartAsyncCapture {#AudioCapturer.StartAsyncCapture}
 
-<p>Place the AudioCapturer into 'async' capture mode and begin to produce
+<p>Places the AudioCapturer into 'async' capture mode and begin to produce
 packets of exactly 'frames_per_packet' number of frames each. The
 OnPacketProduced event (of StreamSink) will be used to inform the client
 of produced packets.</p>
@@ -635,7 +639,7 @@ of produced packets.</p>
 
 ### StopAsyncCapture {#AudioCapturer.StopAsyncCapture}
 
-<p>Stop capturing in 'async' capture mode and (optionally) deliver a callback
+<p>Stops capturing in 'async' capture mode and (optionally) deliver a callback
 that may be used by the client if explicit synchronization is needed.</p>
 
 
@@ -854,7 +858,7 @@ and thereafter with respect to the previously-reported status value.</p>
 
 ### CreateAudioCapturer {#AudioCore.CreateAudioCapturer}
 
-<p>Create an AudioCapturer which either captures from the current default
+<p>Creates an AudioCapturer which either captures from the current default
 audio input device, or loops-back from the current default audio output
 device based on value passed for the loopback flag.</p>
 
@@ -878,7 +882,7 @@ device based on value passed for the loopback flag.</p>
 
 ### CreateAudioCapturerWithConfiguration {#AudioCore.CreateAudioCapturerWithConfiguration}
 
-<p>Create a new Audio Capturer according to the given requirements.</p>
+<p>Creates an AudioCapturer according to the given requirements.</p>
 <p><code>pcm_stream_type</code> sets the stream type of the stream to be delivered.
 It causes the source material to be reformatted/resampled if needed
 in order to produce the requested stream type.</p>
@@ -913,7 +917,7 @@ can be created.</p>
 
 ### CreateAudioRenderer {#AudioCore.CreateAudioRenderer}
 
-<p>Create an AudioRenderer which outputs audio to the default device.</p>
+<p>Creates an AudioRenderer which outputs audio to the default device.</p>
 
 
 #### Request {#AudioCore.CreateAudioRenderer_Request}
@@ -946,7 +950,7 @@ can be created.</p>
 
 ### GetDbFromVolume {#AudioCore.GetDbFromVolume}
 
-<p>Query the decibal value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
+<p>Queries the decibal value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
 This is the same mapping as used by the VolumeControl from <code>BindUsageVolumeControl</code>.</p>
 
 
@@ -978,8 +982,9 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 
 ### GetVolumeFromDb {#AudioCore.GetVolumeFromDb}
 
-<p>Query the volume percentage [0, 1] that maps to a <code>gain_db</code> value for a particular <code>usage</code>.
-This is the same mapping as used by the VolumeControl from <code>BindUsageVolumeControl</code>.</p>
+<p>Queries the volume percentage [0, 1] that maps to a <code>gain_db</code> value for a particular
+<code>usage</code>. This is the same mapping as used by the VolumeControl from
+<code>BindUsageVolumeControl</code>.</p>
 
 
 #### Request {#AudioCore.GetVolumeFromDb_Request}
@@ -1032,7 +1037,7 @@ audio_core.  The default behavior is 'NONE'.</p>
 
 ### SetCaptureUsageGain {#AudioCore.SetCaptureUsageGain}
 
-<p>Set the Usage gain applied to Capturers. By default, the gain for all
+<p>Sets the Usage gain applied to Capturers. By default, the gain for all
 capture usages is set to Unity (0 db).</p>
 
 
@@ -1055,10 +1060,9 @@ capture usages is set to Unity (0 db).</p>
 
 ### SetInteraction {#AudioCore.SetInteraction}
 
-<p>SetInteraction allows changing how audio_core handles interactions of multiple active
-streams simultaneously.  If streams of Usage <code>active</code> are processing audio, and streams of
-Usage <code>affected</code> are as well, the Behavior specified will be applied to the streams of Usage
-<code>affected</code>.</p>
+<p>Sets how audio_core handles interactions of multiple active streams simultaneously.  If
+streams of Usage <code>active</code> are processing audio, and streams of Usage <code>affected</code> are as well,
+the Behavior specified will be applied to the streams of Usage <code>affected</code>.</p>
 
 
 #### Request {#AudioCore.SetInteraction_Request}
@@ -1085,7 +1089,7 @@ Usage <code>affected</code> are as well, the Behavior specified will be applied 
 
 ### SetRenderUsageGain {#AudioCore.SetRenderUsageGain}
 
-<p>Set the Usage gain applied to Renderers. By default, the gain for all
+<p>Sets the Usage gain applied to Renderers. By default, the gain for all
 render usages is set to Unity (0 db).</p>
 
 
@@ -1416,7 +1420,7 @@ device change.</p>
 
 
 ## AudioRenderer {#AudioRenderer}
-*Defined in [fuchsia.media/audio_renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_renderer.fidl;l=25)*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_renderer.fidl;l=24)*
 
 <p>AudioRenderers can be in one of two states at any time: <em>configurable</em> or <em>operational</em>. A
 renderer is considered operational whenever it has packets queued to be rendered; otherwise it
@@ -1500,7 +1504,7 @@ and not yet released.</p>
 
 ### EnableMinLeadTimeEvents {#AudioRenderer.EnableMinLeadTimeEvents}
 
-<p>Enable or disable notifications about changes to the minimum clock lead
+<p>Enables or disables notifications about changes to the minimum clock lead
 time (in nanoseconds) for this AudioRenderer. Calling this method with
 'enabled' set to true will trigger an immediate <code>OnMinLeadTimeChanged</code>
 event with the current minimum lead time for the AudioRenderer. If the
@@ -1511,10 +1515,12 @@ new value. This behavior will continue until the user calls
 clock's understanding of &quot;now&quot; that packets needs to arrive (relative to
 the playback clock transformation) in order for the mixer to be able to
 mix packet. For example...</p>
-<p>++ Let the PTS of packet X be P(X)
-++ Let the function which transforms PTS -&gt; RefClock be R(p) (this
-function is determined by the call to Play(...)
-++ Let the minimum lead time be MLT</p>
+<ul>
+<li>Let the PTS of packet X be P(X)</li>
+<li>Let the function which transforms PTS -&gt; RefClock be R(p) (this
+function is determined by the call to Play(...)</li>
+<li>Let the minimum lead time be MLT</li>
+</ul>
 <p>If R(P(X)) &lt; RefClock.Now() + MLT
 Then the packet is late, and some (or all) of the packet's payload will
 need to be skipped in order to present the packet at the scheduled time.</p>
@@ -1605,7 +1611,7 @@ and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINU
 
 ### Pause {#AudioRenderer.Pause}
 
-<p>Immediately put the AudioRenderer into the paused state and then report
+<p>Immediately puts the AudioRenderer into the paused state and then report
 the relationship between the media and reference timelines which was
 established (if requested).</p>
 <p>If the AudioRenderer is already in the paused state when this called,
@@ -1642,9 +1648,9 @@ the previously-established timeline values are returned (if requested).</p>
 
 ### Play {#AudioRenderer.Play}
 
-<p>Immediately put the AudioRenderer into a playing state. Start the advance
+<p>Immediately puts the AudioRenderer into a playing state. Starts the advance
 of the media timeline, using specific values provided by the caller (or
-default values if not specified). In an optional callback, return the
+default values if not specified). In an optional callback, returns the
 timestamp values ultimately used -- these set the ongoing relationship
 between the media and reference timelines (i.e., how to translate between
 the domain of presentation timestamps, and the realm of local system

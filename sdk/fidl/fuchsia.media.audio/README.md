@@ -266,7 +266,7 @@ the value is clamped before application.</p>
 ### RampType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RampType}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.media.audio/gain_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=91)*
+*Defined in [fuchsia.media.audio/gain_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=90)*
 
 <p>Enumerates gain control ramp types.</p>
 
@@ -349,7 +349,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_GAIN_DB">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=88">MAX_GAIN_DB</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=87">MAX_GAIN_DB</a></td>
             <td>
                     <code>24</code>
                 </td>
@@ -379,7 +379,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MUTED_GAIN_DB">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=85">MUTED_GAIN_DB</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=84">MUTED_GAIN_DB</a></td>
             <td>
                     <code>-160</code>
                 </td>
