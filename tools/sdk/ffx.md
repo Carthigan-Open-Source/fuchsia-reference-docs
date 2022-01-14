@@ -93,6 +93,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   image             perform the assembly of images
+  create-system     create the system images.
   create-update     construct an UpdatePackage using images and package.
   config_data       Arguments for creating a new config data package based off
                     an existing one.
@@ -121,6 +122,28 @@ __Options:__
   --out-path        the filename to write the new config data meta.far to. if it
                     is a directory, meta.far will be written to the directory.
   --meta-far        the input config data package, in the form of a meta.far.
+  --help            display usage information
+
+```
+
+### create-system
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx assembly create-system --images <images> --outdir <outdir> [--gendir <gendir>]
+
+create the system images.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --images          the configuration file that specifies which images to
+                    generate and how.
+  --outdir          the directory to write assembled outputs to.
+  --gendir          the directory to write generated intermediate files to.
   --help            display usage information
 
 ```
