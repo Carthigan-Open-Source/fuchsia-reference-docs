@@ -71,7 +71,7 @@ _override_
 
 Connect to this vnode.
 All flags and modes are defined in
-<a href="https://fuchsia.googlesource.com/fuchsia/+/HEAD/zircon/system/fidl/fuchsia-io/io.fidl">https://fuchsia.googlesource.com/fuchsia/+/HEAD/zircon/system/fidl/fuchsia-io/io.fidl</a> [...](../package-fuchsia_vfs_vfs/Service/connect.md)  
+<a href="https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/">https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/</a> [...](../package-fuchsia_vfs_vfs/Service/connect.md)  
 _override_
 
 
@@ -90,7 +90,7 @@ _inherited_
 
 
 
-Inode number as defined in io.fidl.   
+Inode number as defined in fuchsia.io.   
 _override_
 
 

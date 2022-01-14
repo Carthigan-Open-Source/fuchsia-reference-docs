@@ -74,7 +74,7 @@ Close this node and all of its bindings and children.
 
 Connect to this vnode.
 All flags and modes are defined in
-<a href="https://fuchsia.googlesource.com/fuchsia/+/HEAD/zircon/system/fidl/fuchsia-io/io.fidl">https://fuchsia.googlesource.com/fuchsia/+/HEAD/zircon/system/fidl/fuchsia-io/io.fidl</a> [...](../package-fuchsia_vfs_vfs/Vnode/connect.md)  
+<a href="https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/">https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/</a> [...](../package-fuchsia_vfs_vfs/Vnode/connect.md)  
 
 
 
@@ -93,7 +93,7 @@ This will maintain compatibility with c++ layer.
 
 
 
-Inode number as defined in io.fidl.   
+Inode number as defined in fuchsia.io.   
 
 
 

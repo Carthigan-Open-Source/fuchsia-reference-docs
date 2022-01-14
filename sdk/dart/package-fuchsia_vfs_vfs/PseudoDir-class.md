@@ -108,7 +108,7 @@ _inherited_
 
 
 
-Inode number as defined in io.fidl.   
+Inode number as defined in fuchsia.io.   
 _override_
 
 

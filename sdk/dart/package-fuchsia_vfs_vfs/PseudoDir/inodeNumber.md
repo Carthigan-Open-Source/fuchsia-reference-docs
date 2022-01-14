@@ -19,7 +19,7 @@ _override_
 
 
 
-<p>Inode number as defined in io.fidl.</p>
+<p>Inode number as defined in fuchsia.io.</p>
 
 
 
