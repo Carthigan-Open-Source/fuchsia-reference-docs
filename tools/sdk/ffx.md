@@ -2478,7 +2478,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--envs <envs...>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-l <log>] [-m] [--name <name>] [--port-map <port-map>] [--start-up-args-template <start-up-args-template>] [-N] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-l <log>] [-m] [--name <name>] [--port-map <port-map...>] [--start-up-args-template <start-up-args-template>] [--net <net>] [-V]
 
 Starting Fuchsia Emulator
 
@@ -2496,7 +2496,7 @@ __Options:__
 
   --accel           virtualization acceleration. Valid choices are "none" to
                     disable acceleration, "hyper" to use the host's hypervisor
-                    interface, KVM on Linux and HVF on macOS, "auto" to use the
+                    interface, KVM on Linux and HVF on MacOS, "auto" to use the
                     hypervisor if detected. The default value is "auto".
   --console         launches user in femu serial console.
   --debugger        pause on launch and wait for a debugger process to attach
@@ -2504,10 +2504,6 @@ __Options:__
   --dry-run         terminates the plugin before executing the emulator command.
   --engine          emulator engine to use for this instance.  Allowed values
                     are  "femu", "qemu". Default is "femu".
-  --envs            environment variables for emulator. The argument can be
-                    repeated for multiple times to add multiple arguments. If
-                    not specified, only the environment variable (DISPLAY) will
-                    be set to run the emulator.
   --gpu             configure GPU acceleration to run the emulator. Allowed
                     values are "host", "guest", "swiftshader_indirect", or
                     "auto". Default is "auto". Note: This only affects FEMU
@@ -2519,17 +2515,17 @@ __Options:__
   -m, --monitor     launches emulator in qemu console.
   --name            name of emulator instance. This is used to identify the
                     instance. Default is 'fuchsia-emulator'.
-  --port-map        host port mapping for user-networking mode.
-                    TODO(fxbug.dev/88327): enable SLIRP.
+  --port-map        host port mapping for user-networking mode. Syntax is
+                    "--port-map <portname>:<port>". This flag may be repeated
+                    for multiple port mappings.
   --start-up-args-template
                     specify a template file to populate the command line flags
                     for the emulator. Defaults to a Handlebars template
                     specified in the Product Bundle manifest.
                     TODO(fxbug.dev/90948): Make this non-optional once the
                     template file is included in the SDK.
-  -N, --tuntap      run emulator with network in bridge mode via tun/tap. This
-                    option is not supported on MacOS. TODO(fxbug.dev/88327):
-                    Support SLIRP and No network.
+  --net             specify the networking type for the emulator: 'none',
+                    'auto', 'tap' mode with Tun/Tap, or 'user' mode with SLiRP.
   -V, --verbose     enables extra logging for debugging
   --help            display usage information
 
