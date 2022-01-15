@@ -164,6 +164,7 @@ Command | Category | Description
 [gdb](cmd/gdb.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Run GDB, the GNU DeBugger.
 [gen-cargo](cmd/gen-cargo.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment
 [gen-cargo](cmd/gen-cargo.md) | [Source tree](source_tree.md) | generate symlinks to Rust Cargo.toml output files
+[gerrit-split-cl](cmd/gerrit-split-cl.md) | [Code submission and review](code_submission_and_review.md) | Submits chains of CLs to Gerrit
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review.md) | Submits chains of CLs to Gerrit
 [gnu](cmd/gnu.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Provides a shortcut to the prebuilt GNU diagnostic tools
 [goma](cmd/goma.md) | [Build](build.md) | manage Goma distributed compilation client
