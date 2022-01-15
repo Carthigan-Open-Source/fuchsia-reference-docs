@@ -539,6 +539,18 @@ Examples:
       To graph all stopped components in the topology:
   
       $ ffx component graph --only stopped
+  
+      To graph the ancestors of a component named `foo`:
+  
+      $ ffx component graph --only ancestor:foo
+  
+      To graph the descendants of a component named `foo`:
+  
+      $ ffx component graph --only descendant:foo
+  
+      To graph both the ancestors and descendants of a component named `foo`:
+  
+      $ ffx component graph --only relatives:foo
 
 ```
 
@@ -619,6 +631,18 @@ Examples:
       To list all stopped components in the topology:
   
       $ ffx component list --only stopped
+  
+      To list the ancestors of a component named `foo`:
+  
+      $ ffx component list --only ancestor:foo
+  
+      To list the descendants of a component named `foo`:
+  
+      $ ffx component list --only descendant:foo
+  
+      To list both the ancestors and descendants of a component named `foo`:
+  
+      $ ffx component list --only relatives:foo
 
 ```
 
