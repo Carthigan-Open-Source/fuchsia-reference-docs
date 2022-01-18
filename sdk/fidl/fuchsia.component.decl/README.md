@@ -2236,7 +2236,7 @@ dependency, the parent shuts down before the child.</p>
 </td>
         </tr></table>
 
-### UseEventStream  {#UseEventStream data-text="UseEventStream"}
+### UseEventStreamDeprecated  {#UseEventStreamDeprecated data-text="UseEventStreamDeprecated"}
 
 
 *Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=155)*
@@ -2247,7 +2247,7 @@ dependency, the parent shuts down before the child.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="UseEventStream.name">
+    <tr id="UseEventStreamDeprecated.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -2256,7 +2256,7 @@ dependency, the parent shuts down before the child.</p>
             <td><p>The name of the event stream.</p>
 
 </td>
-        </tr><tr id="UseEventStream.subscriptions">
+        </tr><tr id="UseEventStreamDeprecated.subscriptions">
             <td>2</td>
             <td><code>subscriptions</code></td>
             <td>
@@ -2945,11 +2945,11 @@ component.</p>
             </td>
             <td>
 </td>
-        </tr><tr id="Use.event_stream">
+        </tr><tr id="Use.event_stream_deprecated">
             <td>6</td>
-            <td><code>event_stream</code></td>
+            <td><code>event_stream_deprecated</code></td>
             <td>
-                <code><a class='link' href='#UseEventStream'>UseEventStream</a></code>
+                <code><a class='link' href='#UseEventStreamDeprecated'>UseEventStreamDeprecated</a></code>
             </td>
             <td>
 </td>
