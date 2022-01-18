@@ -13,8 +13,6 @@
 Usage of fidlgen:
   -clang-format-path string
     	path to the clang-format tool.
-  -experiment value
-    	turn on an experiment, one of: natural-types
   -json string
     	path to the FIDL intermediate representation.
   -root string
