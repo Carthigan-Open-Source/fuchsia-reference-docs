@@ -47,6 +47,7 @@ drivers_documentation:
   name: aml_mipicsi
   path: //src/camera/drivers/bus/aml_mipicsi
   short_description: AMLogic camera MIPI CSI driver
+  supported_system_configurations: []
 - areas:
   - Camera
   families: []
@@ -56,6 +57,7 @@ drivers_documentation:
   name: aml_mipicsi
   path: //src/camera/drivers/bus/aml_mipicsi
   short_description: AMLogic camera MIPI CSI driver
+  supported_system_configurations: []
 - areas:
   - Camera
   families: []
@@ -65,6 +67,7 @@ drivers_documentation:
   name: sherlock-camera-controller_driver_component
   path: //src/camera/drivers/controller/sherlock
   short_description: AMLogic camera controller for Sherlock
+  supported_system_configurations: []
 - areas:
   - Camera
   families: []
@@ -74,6 +77,7 @@ drivers_documentation:
   name: sherlock-camera-controller_driver_component
   path: //src/camera/drivers/controller/sherlock
   short_description: AMLogic camera controller for Sherlock
+  supported_system_configurations: []
 - areas:
   - Camera
   families: []
@@ -82,6 +86,7 @@ drivers_documentation:
   name: gdc
   path: //src/camera/drivers/hw_accel/gdc
   short_description: ARM Mali IV010 GDC driver
+  supported_system_configurations: []
 - areas:
   - Camera
   families: []
@@ -90,6 +95,7 @@ drivers_documentation:
   name: gdc
   path: //src/camera/drivers/hw_accel/gdc
   short_description: ARM Mali IV010 GDC driver
+  supported_system_configurations: []
 - areas:
   - Camera
   families: []
@@ -99,6 +105,7 @@ drivers_documentation:
   name: ge2d
   path: //src/camera/drivers/hw_accel/ge2d
   short_description: AMLogic GE2D driver
+  supported_system_configurations: []
 - areas:
   - Camera
   families: []
@@ -108,6 +115,7 @@ drivers_documentation:
   name: ge2d
   path: //src/camera/drivers/hw_accel/ge2d
   short_description: AMLogic GE2D driver
+  supported_system_configurations: []
 - areas:
   - Camera
   families: []
@@ -117,6 +125,7 @@ drivers_documentation:
   name: imx227
   path: //src/camera/drivers/sensors/imx227
   short_description: Sony IMX227 image sensor driver
+  supported_system_configurations: []
 - areas:
   - Camera
   families: []
@@ -126,6 +135,7 @@ drivers_documentation:
   name: imx227
   path: //src/camera/drivers/sensors/imx227
   short_description: Sony IMX227 image sensor driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -137,6 +147,7 @@ drivers_documentation:
   name: bt-host
   path: //src/connectivity/bluetooth/core/bt-host
   short_description: Bluetooth HCI driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -148,6 +159,7 @@ drivers_documentation:
   name: bt-host
   path: //src/connectivity/bluetooth/core/bt-host
   short_description: Bluetooth HCI driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -160,6 +172,7 @@ drivers_documentation:
   name: bt-hci-emulator
   path: //src/connectivity/bluetooth/hci/emulator
   short_description: Bluetooth HCI controller emulator driver for integration tests
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -172,6 +185,7 @@ drivers_documentation:
   name: bt-hci-emulator
   path: //src/connectivity/bluetooth/hci/emulator
   short_description: Bluetooth HCI controller emulator driver for integration tests
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -183,6 +197,7 @@ drivers_documentation:
   name: bt-hci-passthrough
   path: //src/connectivity/bluetooth/hci/passthrough
   short_description: Bluetooth HCI transport passthrough driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -194,6 +209,7 @@ drivers_documentation:
   name: bt-hci-passthrough
   path: //src/connectivity/bluetooth/hci/passthrough
   short_description: Bluetooth HCI transport passthrough driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -205,6 +221,7 @@ drivers_documentation:
   name: bt-transport-uart
   path: //src/connectivity/bluetooth/hci/transport/uart
   short_description: Bluetooth HCI UART driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -216,6 +233,7 @@ drivers_documentation:
   name: bt-transport-uart
   path: //src/connectivity/bluetooth/hci/transport/uart
   short_description: Bluetooth HCI UART driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -227,6 +245,7 @@ drivers_documentation:
   name: bt-transport-usb
   path: //src/connectivity/bluetooth/hci/transport/usb
   short_description: Bluetooth HCI USB driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -238,6 +257,7 @@ drivers_documentation:
   name: bt-transport-usb
   path: //src/connectivity/bluetooth/hci/transport/usb
   short_description: Bluetooth HCI USB driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -247,6 +267,7 @@ drivers_documentation:
   name: bt-hci-atheros
   path: //src/connectivity/bluetooth/hci/vendor/atheros
   short_description: Atheros Bluetooth USB HCI driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -256,6 +277,7 @@ drivers_documentation:
   name: bt-hci-atheros
   path: //src/connectivity/bluetooth/hci/vendor/atheros
   short_description: Atheros Bluetooth USB HCI driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -265,6 +287,7 @@ drivers_documentation:
   name: bt-hci-broadcom
   path: //src/connectivity/bluetooth/hci/vendor/broadcom
   short_description: Broadcom Bluetooth HCI driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -274,6 +297,7 @@ drivers_documentation:
   name: bt-hci-broadcom
   path: //src/connectivity/bluetooth/hci/vendor/broadcom
   short_description: Broadcom Bluetooth HCI driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -283,6 +307,7 @@ drivers_documentation:
   name: bt-hci-intel
   path: //src/connectivity/bluetooth/hci/vendor/intel
   short_description: Intel Bluetooth USB HCI driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -292,6 +317,7 @@ drivers_documentation:
   name: bt-hci-intel
   path: //src/connectivity/bluetooth/hci/vendor/intel
   short_description: Intel Bluetooth USB HCI driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -302,6 +328,7 @@ drivers_documentation:
   name: bt-hci-mediatek
   path: //src/connectivity/bluetooth/hci/vendor/mediatek
   short_description: Mediatek Bluetooth HCI driver
+  supported_system_configurations: []
 - areas:
   - Bluetooth
   - Connectivity
@@ -312,6 +339,7 @@ drivers_documentation:
   name: bt-hci-mediatek
   path: //src/connectivity/bluetooth/hci/vendor/mediatek
   short_description: Mediatek Bluetooth HCI driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -323,6 +351,7 @@ drivers_documentation:
   name: aml-ethernet-s912
   path: //src/connectivity/ethernet/drivers/aml-ethernet-s912
   short_description: AMLogic S912 ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -334,6 +363,7 @@ drivers_documentation:
   name: aml-ethernet-s912
   path: //src/connectivity/ethernet/drivers/aml-ethernet-s912
   short_description: AMLogic S912 ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -345,6 +375,7 @@ drivers_documentation:
   name: asix-88179
   path: //src/connectivity/ethernet/drivers/asix-88179
   short_description: USB ASIX AX88179 ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -356,6 +387,7 @@ drivers_documentation:
   name: asix-88179
   path: //src/connectivity/ethernet/drivers/asix-88179
   short_description: USB ASIX AX88179 ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -368,6 +400,7 @@ drivers_documentation:
   name: fake-asix-88179
   path: //src/connectivity/ethernet/drivers/asix-88179
   short_description: USB ASIX AX88179 ethernet test driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -380,6 +413,7 @@ drivers_documentation:
   name: fake-asix-88179
   path: //src/connectivity/ethernet/drivers/asix-88179
   short_description: USB ASIX AX88179 ethernet test driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -391,6 +425,7 @@ drivers_documentation:
   name: asix-88772b
   path: //src/connectivity/ethernet/drivers/asix-88772b
   short_description: USB ASIX 88772b ethernet adapter driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -402,6 +437,7 @@ drivers_documentation:
   name: asix-88772b
   path: //src/connectivity/ethernet/drivers/asix-88772b
   short_description: USB ASIX 88772b ethernet adapter driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -412,6 +448,7 @@ drivers_documentation:
   name: dwmac
   path: //src/connectivity/ethernet/drivers/dwmac
   short_description: Designware ethernet MAC driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -422,6 +459,7 @@ drivers_documentation:
   name: dwmac
   path: //src/connectivity/ethernet/drivers/dwmac
   short_description: Designware ethernet MAC driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -434,6 +472,7 @@ drivers_documentation:
   name: ethernet
   path: //src/connectivity/ethernet/drivers/ethernet
   short_description: Ethernet implementation core driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -446,6 +485,7 @@ drivers_documentation:
   name: ethernet
   path: //src/connectivity/ethernet/drivers/ethernet
   short_description: Ethernet implementation core driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -458,6 +498,7 @@ drivers_documentation:
   name: netdevice-migration
   path: //src/connectivity/ethernet/drivers/ethernet/netdevice-migration
   short_description: Shim driver for migration from core ethernet to core network
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -470,6 +511,7 @@ drivers_documentation:
   name: netdevice-migration
   path: //src/connectivity/ethernet/drivers/ethernet/netdevice-migration
   short_description: Shim driver for migration from core ethernet to core network
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -483,6 +525,7 @@ drivers_documentation:
   name: ethertap
   path: //src/connectivity/ethernet/drivers/ethertap
   short_description: Ethernet TAP test driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -496,6 +539,7 @@ drivers_documentation:
   name: ethertap
   path: //src/connectivity/ethernet/drivers/ethertap
   short_description: Ethernet TAP test driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -507,6 +551,7 @@ drivers_documentation:
   name: realtek-8211f
   path: //src/connectivity/ethernet/drivers/realtek-8211f
   short_description: Realtek 8211f ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -518,6 +563,7 @@ drivers_documentation:
   name: realtek-8211f
   path: //src/connectivity/ethernet/drivers/realtek-8211f
   short_description: Realtek 8211f ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -530,6 +576,7 @@ drivers_documentation:
   name: rndis-function
   path: //src/connectivity/ethernet/drivers/rndis-function
   short_description: USB RNDIS ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -542,6 +589,7 @@ drivers_documentation:
   name: rndis-function
   path: //src/connectivity/ethernet/drivers/rndis-function
   short_description: USB RNDIS ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -554,6 +602,7 @@ drivers_documentation:
   name: rndis-host
   path: //src/connectivity/ethernet/drivers/rndis-host
   short_description: USB RNDIS miscellaneous ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -566,6 +615,7 @@ drivers_documentation:
   name: rndis-host
   path: //src/connectivity/ethernet/drivers/rndis-host
   short_description: USB RNDIS miscellaneous ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -578,6 +628,7 @@ drivers_documentation:
   name: usb-cdc-ecm
   path: //src/connectivity/ethernet/drivers/usb-cdc-ecm
   short_description: USB CDC ECM ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -590,6 +641,7 @@ drivers_documentation:
   name: usb-cdc-ecm
   path: //src/connectivity/ethernet/drivers/usb-cdc-ecm
   short_description: USB CDC ECM ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -602,6 +654,7 @@ drivers_documentation:
   name: usb-cdc-function
   path: //src/connectivity/ethernet/drivers/usb-cdc-function
   short_description: USB CDC function ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -614,6 +667,7 @@ drivers_documentation:
   name: usb-cdc-function
   path: //src/connectivity/ethernet/drivers/usb-cdc-function
   short_description: USB CDC function ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -626,6 +680,7 @@ drivers_documentation:
   name: virtio_ethernet
   path: //src/connectivity/ethernet/drivers/virtio
   short_description: PCI Virtio ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -638,6 +693,7 @@ drivers_documentation:
   name: virtio_ethernet
   path: //src/connectivity/ethernet/drivers/virtio
   short_description: PCI Virtio ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -650,6 +706,7 @@ drivers_documentation:
   name: virtio_netdevice
   path: //src/connectivity/ethernet/drivers/virtio
   short_description: PCI Virtio ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -662,6 +719,7 @@ drivers_documentation:
   name: virtio_netdevice
   path: //src/connectivity/ethernet/drivers/virtio
   short_description: PCI Virtio ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -673,6 +731,7 @@ drivers_documentation:
   name: realtek-8111
   path: //src/connectivity/ethernet/drivers/realtek-8111
   short_description: PCI Realtek RTL8111 ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -684,6 +743,7 @@ drivers_documentation:
   name: realtek-8111
   path: //src/connectivity/ethernet/drivers/realtek-8111
   short_description: PCI Realtek RTL8111 ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Networking
@@ -695,6 +755,7 @@ drivers_documentation:
   name: network-device
   path: //src/connectivity/network/drivers/network-device
   short_description: Core network device driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Networking
@@ -706,6 +767,7 @@ drivers_documentation:
   name: network-device
   path: //src/connectivity/network/drivers/network-device
   short_description: Core network device driver
+  supported_system_configurations: []
 - areas:
   - Openthread
   families: []
@@ -715,6 +777,7 @@ drivers_documentation:
   name: ot-radio-luis
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Luis OpenThread radio driver
+  supported_system_configurations: []
 - areas:
   - Openthread
   families: []
@@ -724,6 +787,7 @@ drivers_documentation:
   name: ot-radio-luis
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Luis OpenThread radio driver
+  supported_system_configurations: []
 - areas:
   - Openthread
   families: []
@@ -733,6 +797,7 @@ drivers_documentation:
   name: ot-radio-luis-mfg
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Luis factory OpenThread radio driver
+  supported_system_configurations: []
 - areas:
   - Openthread
   families: []
@@ -742,6 +807,7 @@ drivers_documentation:
   name: ot-radio-luis-mfg
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Luis factory OpenThread radio driver
+  supported_system_configurations: []
 - areas:
   - Openthread
   families: []
@@ -751,6 +817,7 @@ drivers_documentation:
   name: ot-radio-sherlock
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Sherlock OpenThread radio driver
+  supported_system_configurations: []
 - areas:
   - Openthread
   families: []
@@ -760,6 +827,7 @@ drivers_documentation:
   name: ot-radio-sherlock
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Sherlock OpenThread radio driver
+  supported_system_configurations: []
 - areas:
   - Openthread
   families: []
@@ -769,6 +837,7 @@ drivers_documentation:
   name: ot-radio-sherlock-mfg
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Sherlock factory OpenThread radio driver
+  supported_system_configurations: []
 - areas:
   - Openthread
   families: []
@@ -778,6 +847,7 @@ drivers_documentation:
   name: ot-radio-sherlock-mfg
   path: //src/connectivity/openthread/drivers/ot-radio
   short_description: Sherlock factory OpenThread radio driver
+  supported_system_configurations: []
 - areas:
   - Openthread
   - Test
@@ -787,6 +857,7 @@ drivers_documentation:
   name: fake-ot-radio
   path: //src/connectivity/openthread/tests/fake-drivers/fake-ot-radio
   short_description: Fake OpenThread radio
+  supported_system_configurations: []
 - areas:
   - Openthread
   - Test
@@ -796,6 +867,7 @@ drivers_documentation:
   name: fake-ot-radio
   path: //src/connectivity/openthread/tests/fake-drivers/fake-ot-radio
   short_description: Fake OpenThread radio
+  supported_system_configurations: []
 - areas:
   - Telephony
   - Test
@@ -805,6 +877,7 @@ drivers_documentation:
   name: qmi-fake-transport
   path: //src/connectivity/telephony/drivers/qmi-fake-transport
   short_description: Qualcomm QMI telephony fake driver
+  supported_system_configurations: []
 - areas:
   - Telephony
   - Test
@@ -814,6 +887,7 @@ drivers_documentation:
   name: qmi-fake-transport
   path: //src/connectivity/telephony/drivers/qmi-fake-transport
   short_description: Qualcomm QMI telephony fake driver
+  supported_system_configurations: []
 - areas:
   - Telephony
   families: []
@@ -823,6 +897,7 @@ drivers_documentation:
   name: qmi-transport
   path: //src/connectivity/telephony/drivers/qmi-usb-transport
   short_description: USB QMI telephony driver
+  supported_system_configurations: []
 - areas:
   - Telephony
   families: []
@@ -832,6 +907,7 @@ drivers_documentation:
   name: qmi-transport
   path: //src/connectivity/telephony/drivers/qmi-usb-transport
   short_description: USB QMI telephony driver
+  supported_system_configurations: []
 - areas:
   - Telephony
   - Test
@@ -841,6 +917,7 @@ drivers_documentation:
   name: at-fake-transport
   path: //src/connectivity/telephony/tests/fake-drivers/at-fake-transport
   short_description: Sierra Wireless fake telephony driver
+  supported_system_configurations: []
 - areas:
   - Telephony
   - Test
@@ -850,6 +927,7 @@ drivers_documentation:
   name: at-fake-transport
   path: //src/connectivity/telephony/tests/fake-drivers/at-fake-transport
   short_description: Sierra Wireless fake telephony driver
+  supported_system_configurations: []
 - areas:
   - Telephony
   - Test
@@ -859,6 +937,7 @@ drivers_documentation:
   name: qmi-function
   path: //src/connectivity/telephony/tests/fake-drivers/usb-qmi-function
   short_description: Qualcomm QMI fake telephony driver
+  supported_system_configurations: []
 - areas:
   - Telephony
   - Test
@@ -868,6 +947,7 @@ drivers_documentation:
   name: qmi-function
   path: //src/connectivity/telephony/tests/fake-drivers/usb-qmi-function
   short_description: Qualcomm QMI fake telephony driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Test
@@ -880,6 +960,7 @@ drivers_documentation:
   name: wlanphy-testdev
   path: //src/connectivity/wlan/drivers/testing
   short_description: WLAN PHY layer testing driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Test
@@ -892,6 +973,7 @@ drivers_documentation:
   name: wlanphy-testdev
   path: //src/connectivity/wlan/drivers/testing
   short_description: WLAN PHY layer testing driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -902,6 +984,7 @@ drivers_documentation:
   name: ath10k
   path: //src/connectivity/wlan/drivers/third_party/atheros/ath10k
   short_description: Qualcomm Atheros ath10k WLAN driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -912,6 +995,7 @@ drivers_documentation:
   name: ath10k
   path: //src/connectivity/wlan/drivers/third_party/atheros/ath10k
   short_description: Qualcomm Atheros ath10k WLAN driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -923,6 +1007,7 @@ drivers_documentation:
   name: brcmfmac
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
   short_description: Broadcom BCM43xx FullMAC WLAN driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -934,6 +1019,7 @@ drivers_documentation:
   name: brcmfmac
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
   short_description: Broadcom BCM43xx FullMAC WLAN driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -947,6 +1033,7 @@ drivers_documentation:
   name: iwlwifi
   path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
   short_description: Intel WLAN SoftMAC driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -960,6 +1047,7 @@ drivers_documentation:
   name: iwlwifi
   path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
   short_description: Intel WLAN SoftMAC driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -971,6 +1059,7 @@ drivers_documentation:
   name: wlan
   path: //src/connectivity/wlan/drivers/wlan
   short_description: WLAN SoftMAC driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -982,6 +1071,7 @@ drivers_documentation:
   name: wlan
   path: //src/connectivity/wlan/drivers/wlan
   short_description: WLAN SoftMAC driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -993,6 +1083,7 @@ drivers_documentation:
   name: wlanif
   path: //src/connectivity/wlan/drivers/wlanif
   short_description: WLAN FullMAC driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -1004,6 +1095,7 @@ drivers_documentation:
   name: wlanif
   path: //src/connectivity/wlan/drivers/wlanif
   short_description: WLAN FullMAC driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -1015,6 +1107,7 @@ drivers_documentation:
   name: wlanphy
   path: //src/connectivity/wlan/drivers/wlanphy
   short_description: WLAN PHY layer driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Wlan
@@ -1026,6 +1119,7 @@ drivers_documentation:
   name: wlanphy
   path: //src/connectivity/wlan/drivers/wlanphy
   short_description: WLAN PHY layer driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Test
@@ -1038,6 +1132,7 @@ drivers_documentation:
   name: wlantap
   path: //src/connectivity/wlan/testing/wlantap-driver
   short_description: WLAN TAP testing driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Test
@@ -1050,6 +1145,7 @@ drivers_documentation:
   name: wlantap
   path: //src/connectivity/wlan/testing/wlantap-driver
   short_description: WLAN TAP testing driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Test
@@ -1060,6 +1156,7 @@ drivers_documentation:
   name: brcmfmac-test
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
   short_description: Broadcom BCM43xx FullMAC WLAN testing driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Test
@@ -1070,6 +1167,7 @@ drivers_documentation:
   name: brcmfmac-test
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
   short_description: Broadcom BCM43xx FullMAC WLAN testing driver
+  supported_system_configurations: []
 - areas:
   - ACPI
   families:
@@ -1080,6 +1178,7 @@ drivers_documentation:
   name: acpi-battery
   path: //src/devices/acpi/drivers/acpi-battery
   short_description: ACPI battery driver
+  supported_system_configurations: []
 - areas:
   - ACPI
   families:
@@ -1090,6 +1189,7 @@ drivers_documentation:
   name: acpi-battery
   path: //src/devices/acpi/drivers/acpi-battery
   short_description: ACPI battery driver
+  supported_system_configurations: []
 - areas:
   - ACPI
   families:
@@ -1100,6 +1200,7 @@ drivers_documentation:
   name: acpi-pwrsrc
   path: //src/devices/acpi/drivers/acpi-pwrsrc
   short_description: ACPI power driver
+  supported_system_configurations: []
 - areas:
   - ACPI
   families:
@@ -1110,6 +1211,7 @@ drivers_documentation:
   name: acpi-pwrsrc
   path: //src/devices/acpi/drivers/acpi-pwrsrc
   short_description: ACPI power driver
+  supported_system_configurations: []
 - areas:
   - ACPI
   families: []
@@ -1118,6 +1220,7 @@ drivers_documentation:
   name: intel-thermal
   path: //src/devices/acpi/drivers/intel-thermal
   short_description: ACPI Intel thermal driver
+  supported_system_configurations: []
 - areas:
   - ACPI
   families: []
@@ -1126,6 +1229,7 @@ drivers_documentation:
   name: intel-thermal
   path: //src/devices/acpi/drivers/intel-thermal
   short_description: ACPI Intel thermal driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1135,6 +1239,7 @@ drivers_documentation:
   name: test-bind-component
   path: //src/devices/bin/driver-index
   short_description: Driver Framework driver-index test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1144,6 +1249,7 @@ drivers_documentation:
   name: test-bind-component
   path: //src/devices/bin/driver-index
   short_description: Driver Framework driver-index test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1153,6 +1259,7 @@ drivers_documentation:
   name: test-bind2-component
   path: //src/devices/bin/driver-index
   short_description: Driver Framework driver-index test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1162,6 +1269,7 @@ drivers_documentation:
   name: test-bind2-component
   path: //src/devices/bin/driver-index
   short_description: Driver Framework driver-index test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1171,6 +1279,7 @@ drivers_documentation:
   name: driver-host-restart-driver
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1180,6 +1289,7 @@ drivers_documentation:
   name: driver-host-restart-driver
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1189,6 +1299,7 @@ drivers_documentation:
   name: driver-host-test-child-driver
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1198,6 +1309,7 @@ drivers_documentation:
   name: driver-host-test-child-driver
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1207,6 +1319,7 @@ drivers_documentation:
   name: driver-host-test-driver
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1216,6 +1329,7 @@ drivers_documentation:
   name: driver-host-test-driver
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1225,6 +1339,7 @@ drivers_documentation:
   name: unit-test-fail
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1234,6 +1349,7 @@ drivers_documentation:
   name: unit-test-fail
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1243,6 +1359,7 @@ drivers_documentation:
   name: unit-test-pass
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1252,6 +1369,7 @@ drivers_documentation:
   name: unit-test-pass
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1261,6 +1379,7 @@ drivers_documentation:
   name: test_driver
   path: //src/devices/bin/driver_host2
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1270,6 +1389,7 @@ drivers_documentation:
   name: test_driver
   path: //src/devices/bin/driver_host2
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1279,6 +1399,7 @@ drivers_documentation:
   name: test_not_driver
   path: //src/devices/bin/driver_host2
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -1288,6 +1409,7 @@ drivers_documentation:
   name: test_not_driver
   path: //src/devices/bin/driver_host2
   short_description: Driver Framework driver-host test driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1299,6 +1421,7 @@ drivers_documentation:
   name: ahci
   path: //src/devices/block/drivers/ahci
   short_description: PCI AHCI controller driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1310,6 +1433,7 @@ drivers_documentation:
   name: ahci
   path: //src/devices/block/drivers/ahci
   short_description: PCI AHCI controller driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1319,6 +1443,7 @@ drivers_documentation:
   name: aml-sdmmc
   path: //src/devices/block/drivers/aml-sdmmc
   short_description: AMLogic SDMMC block driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1328,6 +1453,7 @@ drivers_documentation:
   name: aml-sdmmc
   path: //src/devices/block/drivers/aml-sdmmc
   short_description: AMLogic SDMMC block driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1339,6 +1465,7 @@ drivers_documentation:
   name: block-verity
   path: //src/devices/block/drivers/block-verity
   short_description: Block verifier driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1350,6 +1477,7 @@ drivers_documentation:
   name: block-verity
   path: //src/devices/block/drivers/block-verity
   short_description: Block verifier driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1361,6 +1489,7 @@ drivers_documentation:
   name: bootpart
   path: //src/devices/block/drivers/bootpart
   short_description: Partition map driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1372,6 +1501,7 @@ drivers_documentation:
   name: bootpart
   path: //src/devices/block/drivers/bootpart
   short_description: Partition map driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1383,6 +1513,7 @@ drivers_documentation:
   name: block.core
   path: //src/devices/block/drivers/core
   short_description: Core block driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1394,6 +1525,7 @@ drivers_documentation:
   name: block.core
   path: //src/devices/block/drivers/core
   short_description: Core block driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1405,6 +1537,7 @@ drivers_documentation:
   name: ftl
   path: //src/devices/block/drivers/ftl
   short_description: Flash Translation Layer for NAND devices driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1416,6 +1549,7 @@ drivers_documentation:
   name: ftl
   path: //src/devices/block/drivers/ftl
   short_description: Flash Translation Layer for NAND devices driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1427,6 +1561,7 @@ drivers_documentation:
   name: gpt
   path: //src/devices/block/drivers/gpt
   short_description: GUID Partition Table driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1438,6 +1573,7 @@ drivers_documentation:
   name: gpt
   path: //src/devices/block/drivers/gpt
   short_description: GUID Partition Table driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1449,6 +1585,7 @@ drivers_documentation:
   name: mbr
   path: //src/devices/block/drivers/mbr
   short_description: Master Boot Record partitions manager driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1460,6 +1597,7 @@ drivers_documentation:
   name: mbr
   path: //src/devices/block/drivers/mbr
   short_description: Master Boot Record partitions manager driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1471,6 +1609,7 @@ drivers_documentation:
   name: nvme
   path: //src/devices/block/drivers/nvme
   short_description: NVMe controller driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1482,6 +1621,7 @@ drivers_documentation:
   name: nvme
   path: //src/devices/block/drivers/nvme
   short_description: NVMe controller driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1493,6 +1633,7 @@ drivers_documentation:
   name: pci-sdhci
   path: //src/devices/block/drivers/pci-sdhci
   short_description: PCI SDHCI driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1504,6 +1645,7 @@ drivers_documentation:
   name: pci-sdhci
   path: //src/devices/block/drivers/pci-sdhci
   short_description: PCI SDHCI driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1515,6 +1657,7 @@ drivers_documentation:
   name: ramdisk
   path: //src/devices/block/drivers/ramdisk
   short_description: RAM disk driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1526,6 +1669,7 @@ drivers_documentation:
   name: ramdisk
   path: //src/devices/block/drivers/ramdisk
   short_description: RAM disk driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1537,6 +1681,7 @@ drivers_documentation:
   name: sdhci
   path: //src/devices/block/drivers/sdhci
   short_description: SDHCI driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1548,6 +1693,7 @@ drivers_documentation:
   name: sdhci
   path: //src/devices/block/drivers/sdhci
   short_description: SDHCI driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1559,6 +1705,7 @@ drivers_documentation:
   name: sdmmc
   path: //src/devices/block/drivers/sdmmc
   short_description: SDMMC driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1570,6 +1717,7 @@ drivers_documentation:
   name: sdmmc
   path: //src/devices/block/drivers/sdmmc
   short_description: SDMMC driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1582,6 +1730,7 @@ drivers_documentation:
   name: ums-function
   path: //src/devices/block/drivers/ums-function
   short_description: USB Mass Storage function driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1594,6 +1743,7 @@ drivers_documentation:
   name: ums-function
   path: //src/devices/block/drivers/ums-function
   short_description: USB Mass Storage function driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1605,6 +1755,7 @@ drivers_documentation:
   name: usb-mass-storage
   path: //src/devices/block/drivers/usb-mass-storage
   short_description: USB mass storage driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1616,6 +1767,7 @@ drivers_documentation:
   name: usb-mass-storage
   path: //src/devices/block/drivers/usb-mass-storage
   short_description: USB mass storage driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1625,6 +1777,7 @@ drivers_documentation:
   name: virtio_block
   path: //src/devices/block/drivers/virtio
   short_description: Virtio emulation block driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1634,6 +1787,7 @@ drivers_documentation:
   name: virtio_block
   path: //src/devices/block/drivers/virtio
   short_description: Virtio emulation block driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1643,6 +1797,7 @@ drivers_documentation:
   name: virtio_scsi
   path: //src/devices/block/drivers/virtio
   short_description: Virtio emulation SCSI block driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1652,6 +1807,7 @@ drivers_documentation:
   name: virtio_scsi
   path: //src/devices/block/drivers/virtio
   short_description: Virtio emulation SCSI block driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1663,6 +1819,7 @@ drivers_documentation:
   name: zxcrypt
   path: //src/devices/block/drivers/zxcrypt
   short_description: Encrypter block device filter driver
+  supported_system_configurations: []
 - areas:
   - Block
   - Storage
@@ -1674,6 +1831,7 @@ drivers_documentation:
   name: zxcrypt
   path: //src/devices/block/drivers/zxcrypt
   short_description: Encrypter block device filter driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1682,6 +1840,7 @@ drivers_documentation:
   name: astro
   path: //src/devices/board/drivers/astro
   short_description: Astro board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1690,6 +1849,7 @@ drivers_documentation:
   name: astro
   path: //src/devices/board/drivers/astro
   short_description: Astro board driver
+  supported_system_configurations: []
 - areas:
   - Board
   - Test
@@ -1699,6 +1859,7 @@ drivers_documentation:
   name: integration-test
   path: //src/devices/board/drivers/integration-test
   short_description: Integration test board driver
+  supported_system_configurations: []
 - areas:
   - Board
   - Test
@@ -1708,6 +1869,7 @@ drivers_documentation:
   name: integration-test
   path: //src/devices/board/drivers/integration-test
   short_description: Integration test board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1716,6 +1878,7 @@ drivers_documentation:
   name: machina
   path: //src/devices/board/drivers/machina
   short_description: Machina virtualization board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1724,6 +1887,7 @@ drivers_documentation:
   name: machina
   path: //src/devices/board/drivers/machina
   short_description: Machina virtualization board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1732,6 +1896,7 @@ drivers_documentation:
   name: nelson-module
   path: //src/devices/board/drivers/nelson
   short_description: Nelson board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1740,6 +1905,7 @@ drivers_documentation:
   name: nelson-module
   path: //src/devices/board/drivers/nelson
   short_description: Nelson board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1748,6 +1914,7 @@ drivers_documentation:
   name: qemu-arm64
   path: //src/devices/board/drivers/qemu-arm64
   short_description: QEMU ARM64 board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1756,6 +1923,7 @@ drivers_documentation:
   name: qemu-arm64
   path: //src/devices/board/drivers/qemu-arm64
   short_description: QEMU ARM64 board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1764,6 +1932,7 @@ drivers_documentation:
   name: luis
   path: //src/devices/board/drivers/sherlock
   short_description: Luis board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1772,6 +1941,7 @@ drivers_documentation:
   name: luis
   path: //src/devices/board/drivers/sherlock
   short_description: Luis board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1780,6 +1950,7 @@ drivers_documentation:
   name: luis-factory
   path: //src/devices/board/drivers/sherlock
   short_description: Luis factory board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1788,6 +1959,7 @@ drivers_documentation:
   name: luis-factory
   path: //src/devices/board/drivers/sherlock
   short_description: Luis factory board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1796,6 +1968,7 @@ drivers_documentation:
   name: luis-factory-rndis
   path: //src/devices/board/drivers/sherlock
   short_description: Luis factory RNDIS board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1804,6 +1977,7 @@ drivers_documentation:
   name: luis-factory-rndis
   path: //src/devices/board/drivers/sherlock
   short_description: Luis factory RNDIS board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1812,6 +1986,7 @@ drivers_documentation:
   name: sherlock
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1820,6 +1995,7 @@ drivers_documentation:
   name: sherlock
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1828,6 +2004,7 @@ drivers_documentation:
   name: sherlock-dai-test
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock BT Diagnostic board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1836,6 +2013,7 @@ drivers_documentation:
   name: sherlock-dai-test
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock BT Diagnostic board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1844,6 +2022,7 @@ drivers_documentation:
   name: sherlock-factory
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock factory board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1852,6 +2031,7 @@ drivers_documentation:
   name: sherlock-factory
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock factory board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1860,6 +2040,7 @@ drivers_documentation:
   name: sherlock-factory-rndis
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock factory RNDIS board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1868,6 +2049,7 @@ drivers_documentation:
   name: sherlock-factory-rndis
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock factory RNDIS board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1876,6 +2058,7 @@ drivers_documentation:
   name: vim3
   path: //src/devices/board/drivers/vim3
   short_description: VIM3 board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1884,6 +2067,7 @@ drivers_documentation:
   name: vim3
   path: //src/devices/board/drivers/vim3
   short_description: VIM3 board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1892,6 +2076,7 @@ drivers_documentation:
   name: platform-bus-x86
   path: //src/devices/board/drivers/x86
   short_description: x86-64 platform bus board driver
+  supported_system_configurations: []
 - areas:
   - Board
   families: []
@@ -1900,6 +2085,7 @@ drivers_documentation:
   name: platform-bus-x86
   path: //src/devices/board/drivers/x86
   short_description: x86-64 platform bus board driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - PCI
@@ -1911,6 +2097,7 @@ drivers_documentation:
   name: bus-pci
   path: //src/devices/bus/drivers/pci
   short_description: PCI bus driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - PCI
@@ -1922,6 +2109,7 @@ drivers_documentation:
   name: bus-pci
   path: //src/devices/bus/drivers/pci
   short_description: PCI bus driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - PCI
@@ -1932,6 +2120,7 @@ drivers_documentation:
   name: pci_fake
   path: //src/devices/bus/drivers/pci/test
   short_description: PCI fake test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - PCI
@@ -1942,6 +2131,7 @@ drivers_documentation:
   name: pci_fake
   path: //src/devices/bus/drivers/pci/test
   short_description: PCI fake test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - PCI
@@ -1952,6 +2142,7 @@ drivers_documentation:
   name: pci_protocol_test_driver
   path: //src/devices/bus/drivers/pci/test
   short_description: PCI protocol test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - PCI
@@ -1962,6 +2153,7 @@ drivers_documentation:
   name: pci_protocol_test_driver
   path: //src/devices/bus/drivers/pci/test
   short_description: PCI protocol test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -1971,6 +2163,7 @@ drivers_documentation:
   name: platform-bus
   path: //src/devices/bus/drivers/platform
   short_description: Platform bus driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -1980,6 +2173,7 @@ drivers_documentation:
   name: platform-bus
   path: //src/devices/bus/drivers/platform
   short_description: Platform bus driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -1989,6 +2183,7 @@ drivers_documentation:
   name: platform-bus.proxy
   path: //src/devices/bus/drivers/platform
   short_description: Platform bus proxy driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -1998,6 +2193,7 @@ drivers_documentation:
   name: platform-bus.proxy
   path: //src/devices/bus/drivers/platform
   short_description: Platform bus proxy driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2008,6 +2204,7 @@ drivers_documentation:
   name: test-board
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2018,6 +2215,7 @@ drivers_documentation:
   name: test-board
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2028,6 +2226,7 @@ drivers_documentation:
   name: test-bti
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2038,6 +2237,7 @@ drivers_documentation:
   name: test-bti
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2048,6 +2248,7 @@ drivers_documentation:
   name: test-bti-board
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2058,6 +2259,7 @@ drivers_documentation:
   name: test-bti-board
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2068,6 +2270,7 @@ drivers_documentation:
   name: test-child-1
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2078,6 +2281,7 @@ drivers_documentation:
   name: test-child-1
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2088,6 +2292,7 @@ drivers_documentation:
   name: test-child-2
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2098,6 +2303,7 @@ drivers_documentation:
   name: test-child-2
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2108,6 +2314,7 @@ drivers_documentation:
   name: test-child-2.proxy
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2118,6 +2325,7 @@ drivers_documentation:
   name: test-child-2.proxy
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2128,6 +2336,7 @@ drivers_documentation:
   name: test-child-3
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2138,6 +2347,7 @@ drivers_documentation:
   name: test-child-3
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2148,6 +2358,7 @@ drivers_documentation:
   name: test-clock
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2158,6 +2369,7 @@ drivers_documentation:
   name: test-clock
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2168,6 +2380,7 @@ drivers_documentation:
   name: test-composite
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2178,6 +2391,7 @@ drivers_documentation:
   name: test-composite
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2188,6 +2402,7 @@ drivers_documentation:
   name: test-goldfish-address-space
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2198,6 +2413,7 @@ drivers_documentation:
   name: test-goldfish-address-space
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2208,6 +2424,7 @@ drivers_documentation:
   name: test-goldfish-pipe
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2218,6 +2435,7 @@ drivers_documentation:
   name: test-goldfish-pipe
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2228,6 +2446,7 @@ drivers_documentation:
   name: test-goldfish-sync
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2238,6 +2457,7 @@ drivers_documentation:
   name: test-goldfish-sync
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2248,6 +2468,7 @@ drivers_documentation:
   name: test-gpio
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2258,6 +2479,7 @@ drivers_documentation:
   name: test-gpio
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2268,6 +2490,7 @@ drivers_documentation:
   name: test-i2c
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2278,6 +2501,7 @@ drivers_documentation:
   name: test-i2c
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2288,6 +2512,7 @@ drivers_documentation:
   name: test-parent
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2298,6 +2523,7 @@ drivers_documentation:
   name: test-parent
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2308,6 +2534,7 @@ drivers_documentation:
   name: test-pci
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2318,6 +2545,7 @@ drivers_documentation:
   name: test-pci
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2328,6 +2556,7 @@ drivers_documentation:
   name: test-power
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2338,6 +2567,7 @@ drivers_documentation:
   name: test-power
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2348,6 +2578,7 @@ drivers_documentation:
   name: test-power-sensor
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2358,6 +2589,7 @@ drivers_documentation:
   name: test-power-sensor
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2368,6 +2600,7 @@ drivers_documentation:
   name: test-pwm
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2378,6 +2611,7 @@ drivers_documentation:
   name: test-pwm
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2388,6 +2622,7 @@ drivers_documentation:
   name: test-spi
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2398,6 +2633,7 @@ drivers_documentation:
   name: test-spi
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2408,6 +2644,7 @@ drivers_documentation:
   name: test-vreg
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Bus
   - Platform
@@ -2418,6 +2655,7 @@ drivers_documentation:
   name: test-vreg
   path: //src/devices/bus/drivers/platform/test
   short_description: Platform bus test driver
+  supported_system_configurations: []
 - areas:
   - Clock
   families:
@@ -2431,6 +2669,7 @@ drivers_documentation:
   name: amlogic-clk
   path: //src/devices/clock/drivers/amlogic-clk
   short_description: AMLogic clock subsystem driver
+  supported_system_configurations: []
 - areas:
   - Clock
   families:
@@ -2444,6 +2683,7 @@ drivers_documentation:
   name: amlogic-clk
   path: //src/devices/clock/drivers/amlogic-clk
   short_description: AMLogic clock subsystem driver
+  supported_system_configurations: []
 - areas:
   - Clock
   families:
@@ -2454,6 +2694,7 @@ drivers_documentation:
   name: clock
   path: //src/devices/clock/drivers/clock
   short_description: Core clock driver
+  supported_system_configurations: []
 - areas:
   - Clock
   families:
@@ -2464,6 +2705,7 @@ drivers_documentation:
   name: clock
   path: //src/devices/clock/drivers/clock
   short_description: Core clock driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2476,6 +2718,7 @@ drivers_documentation:
   name: aml-cpu
   path: //src/devices/cpu/drivers/aml-cpu
   short_description: AMLogic cpu frequency scaling driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2488,6 +2731,7 @@ drivers_documentation:
   name: aml-cpu
   path: //src/devices/cpu/drivers/aml-cpu
   short_description: AMLogic cpu frequency scaling driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2497,6 +2741,7 @@ drivers_documentation:
   name: aml-cpu-legacy
   path: //src/devices/cpu/drivers/aml-cpu-legacy
   short_description: AMLogic cpu frequency scaling driver for Sherlock
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2506,6 +2751,7 @@ drivers_documentation:
   name: aml-cpu-legacy
   path: //src/devices/cpu/drivers/aml-cpu-legacy
   short_description: AMLogic cpu frequency scaling driver for Sherlock
+  supported_system_configurations: []
 - areas:
   - GPIO
   families:
@@ -2520,6 +2766,7 @@ drivers_documentation:
   name: aml-axg-gpio
   path: //src/devices/gpio/drivers/aml-axg-gpio
   short_description: AMLogic GPIO driver
+  supported_system_configurations: []
 - areas:
   - GPIO
   families:
@@ -2534,6 +2781,7 @@ drivers_documentation:
   name: aml-axg-gpio
   path: //src/devices/gpio/drivers/aml-axg-gpio
   short_description: AMLogic GPIO driver
+  supported_system_configurations: []
 - areas:
   - GPIO
   families:
@@ -2544,6 +2792,7 @@ drivers_documentation:
   name: gpio
   path: //src/devices/gpio/drivers/gpio
   short_description: Core GPIO driver
+  supported_system_configurations: []
 - areas:
   - GPIO
   families:
@@ -2554,6 +2803,7 @@ drivers_documentation:
   name: gpio
   path: //src/devices/gpio/drivers/gpio
   short_description: Core GPIO driver
+  supported_system_configurations: []
 - areas:
   - GPIO
   - Test
@@ -2565,6 +2815,7 @@ drivers_documentation:
   name: gpio-test
   path: //src/devices/gpio/drivers/gpio-test
   short_description: Core GPIO test driver
+  supported_system_configurations: []
 - areas:
   - GPIO
   - Test
@@ -2576,6 +2827,7 @@ drivers_documentation:
   name: gpio-test
   path: //src/devices/gpio/drivers/gpio-test
   short_description: Core GPIO test driver
+  supported_system_configurations: []
 - areas:
   - GPIO
   families: []
@@ -2585,6 +2837,7 @@ drivers_documentation:
   name: ti-tca6408a
   path: //src/devices/gpio/drivers/ti-tca6408a
   short_description: Texas Instruments TCA6408a GPIO expander driver
+  supported_system_configurations: []
 - areas:
   - GPIO
   families: []
@@ -2594,6 +2847,7 @@ drivers_documentation:
   name: ti-tca6408a
   path: //src/devices/gpio/drivers/ti-tca6408a
   short_description: Texas Instruments TCA6408a GPIO expander driver
+  supported_system_configurations: []
 - areas:
   - I2C
   families: []
@@ -2607,6 +2861,7 @@ drivers_documentation:
   name: aml-i2c
   path: //src/devices/i2c/drivers/aml-i2c
   short_description: AMLogic I2C driver
+  supported_system_configurations: []
 - areas:
   - I2C
   families: []
@@ -2620,6 +2875,7 @@ drivers_documentation:
   name: aml-i2c
   path: //src/devices/i2c/drivers/aml-i2c
   short_description: AMLogic I2C driver
+  supported_system_configurations: []
 - areas:
   - I2C
   families:
@@ -2630,6 +2886,7 @@ drivers_documentation:
   name: i2c
   path: //src/devices/i2c/drivers/i2c
   short_description: Core I2C driver
+  supported_system_configurations: []
 - areas:
   - I2C
   families:
@@ -2640,6 +2897,7 @@ drivers_documentation:
   name: i2c
   path: //src/devices/i2c/drivers/i2c
   short_description: Core I2C driver
+  supported_system_configurations: []
 - areas:
   - I2C
   families: []
@@ -2648,6 +2906,7 @@ drivers_documentation:
   name: intel-i2c
   path: //src/devices/i2c/drivers/intel-i2c
   short_description: Intel I2C driver
+  supported_system_configurations: []
 - areas:
   - I2C
   families: []
@@ -2656,6 +2915,7 @@ drivers_documentation:
   name: intel-i2c
   path: //src/devices/i2c/drivers/intel-i2c
   short_description: Intel I2C driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   families: []
@@ -2664,6 +2924,7 @@ drivers_documentation:
   name: fragment
   path: //src/devices/internal/drivers/fragment
   short_description: Driver Framework fragment driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   families: []
@@ -2672,6 +2933,7 @@ drivers_documentation:
   name: fragment
   path: //src/devices/internal/drivers/fragment
   short_description: Driver Framework fragment driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   families: []
@@ -2680,6 +2942,7 @@ drivers_documentation:
   name: fragment.proxy
   path: //src/devices/internal/drivers/fragment
   short_description: Driver Framework fragment proxy driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   families: []
@@ -2688,6 +2951,7 @@ drivers_documentation:
   name: fragment.proxy
   path: //src/devices/internal/drivers/fragment
   short_description: Driver Framework fragment proxy driver
+  supported_system_configurations: []
 - areas:
   - Light
   families: []
@@ -2697,6 +2961,7 @@ drivers_documentation:
   name: ams-light
   path: //src/devices/light-sensor/drivers/ams-light
   short_description: AMS TCS3400 ambient light sensor driver
+  supported_system_configurations: []
 - areas:
   - Light
   families: []
@@ -2706,6 +2971,7 @@ drivers_documentation:
   name: ams-light
   path: //src/devices/light-sensor/drivers/ams-light
   short_description: AMS TCS3400 ambient light sensor driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2714,6 +2980,7 @@ drivers_documentation:
   name: chromiumos-ec-core
   path: //src/devices/mcu/drivers/chromiumos-ec-core
   short_description: Chromium OS Embedded Controller transport independent driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2722,6 +2989,7 @@ drivers_documentation:
   name: chromiumos-ec-core
   path: //src/devices/mcu/drivers/chromiumos-ec-core
   short_description: Chromium OS Embedded Controller transport independent driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2730,6 +2998,7 @@ drivers_documentation:
   name: chromiumos-ec-lpc
   path: //src/devices/mcu/drivers/chromiumos-ec-lpc
   short_description: Chromium OS Embedded Controller LPC bus driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2738,6 +3007,7 @@ drivers_documentation:
   name: chromiumos-ec-lpc
   path: //src/devices/mcu/drivers/chromiumos-ec-lpc
   short_description: Chromium OS Embedded Controller LPC bus driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2746,6 +3016,7 @@ drivers_documentation:
   name: vim3-mcu
   path: //src/devices/mcu/drivers/vim3-mcu
   short_description: Khadas VIM3 MCU driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2754,6 +3025,7 @@ drivers_documentation:
   name: vim3-mcu
   path: //src/devices/mcu/drivers/vim3-mcu
   short_description: Khadas VIM3 MCU driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -2764,6 +3036,7 @@ drivers_documentation:
   name: builtin
   path: //src/devices/misc/drivers/builtin
   short_description: Fuchsia built-in devices driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -2774,6 +3047,7 @@ drivers_documentation:
   name: builtin
   path: //src/devices/misc/drivers/builtin
   short_description: Fuchsia built-in devices driver
+  supported_system_configurations: []
 - areas:
   - ACPI
   families:
@@ -2784,6 +3058,7 @@ drivers_documentation:
   name: chromeos-acpi
   path: //src/devices/misc/drivers/chromeos-acpi
   short_description: ChromeOS ACPI table driver
+  supported_system_configurations: []
 - areas:
   - ACPI
   families:
@@ -2794,6 +3069,7 @@ drivers_documentation:
   name: chromeos-acpi
   path: //src/devices/misc/drivers/chromeos-acpi
   short_description: ChromeOS ACPI table driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -2803,6 +3079,7 @@ drivers_documentation:
   name: compat_v1_create_test
   path: //src/devices/misc/drivers/compat
   short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -2812,6 +3089,7 @@ drivers_documentation:
   name: compat_v1_create_test
   path: //src/devices/misc/drivers/compat
   short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -2821,6 +3099,7 @@ drivers_documentation:
   name: compat_v1_missing_test
   path: //src/devices/misc/drivers/compat
   short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -2830,6 +3109,7 @@ drivers_documentation:
   name: compat_v1_missing_test
   path: //src/devices/misc/drivers/compat
   short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -2839,6 +3119,7 @@ drivers_documentation:
   name: compat_v1_test
   path: //src/devices/misc/drivers/compat
   short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -2848,6 +3129,7 @@ drivers_documentation:
   name: compat_v1_test
   path: //src/devices/misc/drivers/compat
   short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -2858,6 +3140,7 @@ drivers_documentation:
   name: cpu-trace
   path: //src/devices/misc/drivers/cpu-trace
   short_description: CPU tracing driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -2868,6 +3151,7 @@ drivers_documentation:
   name: cpu-trace
   path: //src/devices/misc/drivers/cpu-trace
   short_description: CPU tracing driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   families: []
@@ -2876,6 +3160,7 @@ drivers_documentation:
   name: packaged_driver
   path: //src/devices/misc/drivers/packaged
   short_description: Driver Framework example of a packaged driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   families: []
@@ -2884,6 +3169,7 @@ drivers_documentation:
   name: packaged_driver
   path: //src/devices/misc/drivers/packaged
   short_description: Driver Framework example of a packaged driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -2893,6 +3179,7 @@ drivers_documentation:
   name: test
   path: //src/devices/misc/drivers/test
   short_description: Driver Framework test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -2902,6 +3189,7 @@ drivers_documentation:
   name: test
   path: //src/devices/misc/drivers/test
   short_description: Driver Framework test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -2911,6 +3199,7 @@ drivers_documentation:
   name: test-parent-sys
   path: //src/devices/misc/drivers/test-parent
   short_description: Driver Framework test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -2920,6 +3209,7 @@ drivers_documentation:
   name: test-parent-sys
   path: //src/devices/misc/drivers/test-parent
   short_description: Driver Framework test driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2928,6 +3218,7 @@ drivers_documentation:
   name: virtio_rng
   path: //src/devices/misc/drivers/virtio-rng
   short_description: Virtio emulation entropy driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2936,6 +3227,7 @@ drivers_documentation:
   name: virtio_rng
   path: //src/devices/misc/drivers/virtio-rng
   short_description: Virtio emulation entropy driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2944,6 +3236,7 @@ drivers_documentation:
   name: virtio_socket
   path: //src/devices/misc/drivers/virtio-socket
   short_description: Virtio emulation socket driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -2952,6 +3245,7 @@ drivers_documentation:
   name: virtio_socket
   path: //src/devices/misc/drivers/virtio-socket
   short_description: Virtio emulation socket driver
+  supported_system_configurations: []
 - areas:
   - ML
   families: []
@@ -2963,6 +3257,7 @@ drivers_documentation:
   name: aml-nna
   path: //src/devices/ml/drivers/aml-nna
   short_description: AMLogic NNA driver
+  supported_system_configurations: []
 - areas:
   - ML
   families: []
@@ -2974,6 +3269,7 @@ drivers_documentation:
   name: aml-nna
   path: //src/devices/ml/drivers/aml-nna
   short_description: AMLogic NNA driver
+  supported_system_configurations: []
 - areas:
   - ML
   families: []
@@ -2982,6 +3278,7 @@ drivers_documentation:
   name: usb-harriet
   path: //src/devices/ml/drivers/usb-harriet
   short_description: USB Harriet driver
+  supported_system_configurations: []
 - areas:
   - ML
   families: []
@@ -2990,6 +3287,7 @@ drivers_documentation:
   name: usb-harriet
   path: //src/devices/ml/drivers/usb-harriet
   short_description: USB Harriet driver
+  supported_system_configurations: []
 - areas:
   - NAND
   - Storage
@@ -2999,6 +3297,7 @@ drivers_documentation:
   name: aml-rawnand
   path: //src/devices/nand/drivers/aml-rawnand
   short_description: AMLogic raw NAND device driver
+  supported_system_configurations: []
 - areas:
   - NAND
   - Storage
@@ -3008,6 +3307,7 @@ drivers_documentation:
   name: aml-rawnand
   path: //src/devices/nand/drivers/aml-rawnand
   short_description: AMLogic raw NAND device driver
+  supported_system_configurations: []
 - areas:
   - NAND
   - Storage
@@ -3019,6 +3319,7 @@ drivers_documentation:
   name: nand-broker
   path: //src/devices/nand/drivers/broker
   short_description: NAND broker serializer driver
+  supported_system_configurations: []
 - areas:
   - NAND
   - Storage
@@ -3030,6 +3331,7 @@ drivers_documentation:
   name: nand-broker
   path: //src/devices/nand/drivers/broker
   short_description: NAND broker serializer driver
+  supported_system_configurations: []
 - areas:
   - NAND
   - Storage
@@ -3039,6 +3341,7 @@ drivers_documentation:
   name: intel-spi-flash
   path: //src/devices/nand/drivers/intel-spi-flash
   short_description: PCI Intel SPI flash driver
+  supported_system_configurations: []
 - areas:
   - NAND
   - Storage
@@ -3048,6 +3351,7 @@ drivers_documentation:
   name: intel-spi-flash
   path: //src/devices/nand/drivers/intel-spi-flash
   short_description: PCI Intel SPI flash driver
+  supported_system_configurations: []
 - areas:
   - NAND
   - Storage
@@ -3059,6 +3363,7 @@ drivers_documentation:
   name: nand
   path: //src/devices/nand/drivers/nand
   short_description: NAND core driver
+  supported_system_configurations: []
 - areas:
   - NAND
   - Storage
@@ -3070,6 +3375,7 @@ drivers_documentation:
   name: nand
   path: //src/devices/nand/drivers/nand
   short_description: NAND core driver
+  supported_system_configurations: []
 - areas:
   - NAND
   - Storage
@@ -3081,6 +3387,7 @@ drivers_documentation:
   name: nandpart
   path: //src/devices/nand/drivers/nandpart
   short_description: NAND low-level partitioning driver
+  supported_system_configurations: []
 - areas:
   - NAND
   - Storage
@@ -3092,6 +3399,7 @@ drivers_documentation:
   name: nandpart
   path: //src/devices/nand/drivers/nandpart
   short_description: NAND low-level partitioning driver
+  supported_system_configurations: []
 - areas:
   - Storage
   - Test
@@ -3103,6 +3411,7 @@ drivers_documentation:
   name: ram-nand
   path: //src/devices/nand/drivers/ram-nand
   short_description: RAM based testing raw NAND driver
+  supported_system_configurations: []
 - areas:
   - Storage
   - Test
@@ -3114,6 +3423,7 @@ drivers_documentation:
   name: ram-nand
   path: //src/devices/nand/drivers/ram-nand
   short_description: RAM based testing raw NAND driver
+  supported_system_configurations: []
 - areas:
   - Storage
   families:
@@ -3124,6 +3434,7 @@ drivers_documentation:
   name: skip-block
   path: //src/devices/nand/drivers/skip-block
   short_description: NAND skip bad blocks driver
+  supported_system_configurations: []
 - areas:
   - Storage
   families:
@@ -3134,6 +3445,7 @@ drivers_documentation:
   name: skip-block
   path: //src/devices/nand/drivers/skip-block
   short_description: NAND skip bad blocks driver
+  supported_system_configurations: []
 - areas:
   - Power
   families: []
@@ -3145,6 +3457,7 @@ drivers_documentation:
   name: aml-meson-power
   path: //src/devices/power/drivers/aml-meson-power
   short_description: AMLogic power driver
+  supported_system_configurations: []
 - areas:
   - Power
   families: []
@@ -3156,6 +3469,7 @@ drivers_documentation:
   name: aml-meson-power
   path: //src/devices/power/drivers/aml-meson-power
   short_description: AMLogic power driver
+  supported_system_configurations: []
 - areas:
   - Power
   families: []
@@ -3164,6 +3478,7 @@ drivers_documentation:
   name: aml-pwm-regulator
   path: //src/devices/power/drivers/aml-pwm-regulator
   short_description: AMLogic PWM regulator driver
+  supported_system_configurations: []
 - areas:
   - Power
   families: []
@@ -3172,6 +3487,7 @@ drivers_documentation:
   name: aml-pwm-regulator
   path: //src/devices/power/drivers/aml-pwm-regulator
   short_description: AMLogic PWM regulator driver
+  supported_system_configurations: []
 - areas:
   - Power
   - USB
@@ -3182,6 +3498,7 @@ drivers_documentation:
   name: fusb302
   path: //src/devices/power/drivers/fusb302
   short_description: ON Semiconductor FUSB302 USB connector driver
+  supported_system_configurations: []
 - areas:
   - Power
   - USB
@@ -3192,6 +3509,7 @@ drivers_documentation:
   name: fusb302
   path: //src/devices/power/drivers/fusb302
   short_description: ON Semiconductor FUSB302 USB connector driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -3200,6 +3518,7 @@ drivers_documentation:
   name: nelson-brownout-protection
   path: //src/devices/power/drivers/nelson-brownout-protection
   short_description: Nelson brownout protection driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -3208,6 +3527,7 @@ drivers_documentation:
   name: nelson-brownout-protection
   path: //src/devices/power/drivers/nelson-brownout-protection
   short_description: Nelson brownout protection driver
+  supported_system_configurations: []
 - areas:
   - Power
   families:
@@ -3218,6 +3538,7 @@ drivers_documentation:
   name: power
   path: //src/devices/power/drivers/power
   short_description: Core power driver
+  supported_system_configurations: []
 - areas:
   - Power
   families:
@@ -3228,6 +3549,7 @@ drivers_documentation:
   name: power
   path: //src/devices/power/drivers/power
   short_description: Core power driver
+  supported_system_configurations: []
 - areas:
   - Power
   families: []
@@ -3237,6 +3559,7 @@ drivers_documentation:
   name: sy-buck
   path: //src/devices/power/drivers/silergy
   short_description: Silergy Buck converter driver
+  supported_system_configurations: []
 - areas:
   - Power
   families: []
@@ -3246,6 +3569,7 @@ drivers_documentation:
   name: sy-buck
   path: //src/devices/power/drivers/silergy
   short_description: Silergy Buck converter driver
+  supported_system_configurations: []
 - areas:
   - Power
   families: []
@@ -3255,6 +3579,7 @@ drivers_documentation:
   name: ti-ina231
   path: //src/devices/power/drivers/ti-ina231
   short_description: Texas Instruments INA231 power sensor driver
+  supported_system_configurations: []
 - areas:
   - Power
   families: []
@@ -3264,6 +3589,7 @@ drivers_documentation:
   name: ti-ina231
   path: //src/devices/power/drivers/ti-ina231
   short_description: Texas Instruments INA231 power sensor driver
+  supported_system_configurations: []
 - areas:
   - PWM
   families: []
@@ -3277,6 +3603,7 @@ drivers_documentation:
   name: aml-pwm
   path: //src/devices/pwm/drivers/aml-pwm
   short_description: AMLogic PWM driver
+  supported_system_configurations: []
 - areas:
   - PWM
   families: []
@@ -3290,6 +3617,7 @@ drivers_documentation:
   name: aml-pwm
   path: //src/devices/pwm/drivers/aml-pwm
   short_description: AMLogic PWM driver
+  supported_system_configurations: []
 - areas:
   - Power
   - PWM
@@ -3302,6 +3630,7 @@ drivers_documentation:
   name: aml-pwm-init
   path: //src/devices/pwm/drivers/aml-pwm-init
   short_description: AMLogic PWM initialization driver
+  supported_system_configurations: []
 - areas:
   - Power
   - PWM
@@ -3314,6 +3643,7 @@ drivers_documentation:
   name: aml-pwm-init
   path: //src/devices/pwm/drivers/aml-pwm-init
   short_description: AMLogic PWM initialization driver
+  supported_system_configurations: []
 - areas:
   - PWM
   families:
@@ -3324,6 +3654,7 @@ drivers_documentation:
   name: pwm
   path: //src/devices/pwm/drivers/pwm
   short_description: PWM core driver
+  supported_system_configurations: []
 - areas:
   - PWM
   families:
@@ -3334,6 +3665,7 @@ drivers_documentation:
   name: pwm
   path: //src/devices/pwm/drivers/pwm
   short_description: PWM core driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -3345,6 +3677,7 @@ drivers_documentation:
   name: aml-ram
   path: //src/devices/ram/drivers/aml-ram
   short_description: AMLogic RAM performance counters driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -3356,6 +3689,7 @@ drivers_documentation:
   name: aml-ram
   path: //src/devices/ram/drivers/aml-ram
   short_description: AMLogic RAM performance counters driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -3366,6 +3700,7 @@ drivers_documentation:
   name: registers
   path: //src/devices/registers/drivers/registers
   short_description: Core registers driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -3376,6 +3711,7 @@ drivers_documentation:
   name: registers
   path: //src/devices/registers/drivers/registers
   short_description: Core registers driver
+  supported_system_configurations: []
 - areas:
   - RTC
   families:
@@ -3386,6 +3722,7 @@ drivers_documentation:
   name: fallback
   path: //src/devices/rtc/drivers/fallback
   short_description: RTC fallback driver
+  supported_system_configurations: []
 - areas:
   - RTC
   families:
@@ -3396,6 +3733,7 @@ drivers_documentation:
   name: fallback
   path: //src/devices/rtc/drivers/fallback
   short_description: RTC fallback driver
+  supported_system_configurations: []
 - areas:
   - RTC
   families: []
@@ -3405,6 +3743,7 @@ drivers_documentation:
   name: nxp
   path: //src/devices/rtc/drivers/nxp
   short_description: NXP PCF8563 real-time clock driver
+  supported_system_configurations: []
 - areas:
   - RTC
   families: []
@@ -3414,6 +3753,7 @@ drivers_documentation:
   name: nxp
   path: //src/devices/rtc/drivers/nxp
   short_description: NXP PCF8563 real-time clock driver
+  supported_system_configurations: []
 - areas:
   - RTC
   families: []
@@ -3423,6 +3763,7 @@ drivers_documentation:
   name: pl031-rtc
   path: //src/devices/rtc/drivers/pl031-rtc
   short_description: ARM PrimeCell Real Time Clock PL031 driver
+  supported_system_configurations: []
 - areas:
   - RTC
   families: []
@@ -3432,6 +3773,7 @@ drivers_documentation:
   name: pl031-rtc
   path: //src/devices/rtc/drivers/pl031-rtc
   short_description: ARM PrimeCell Real Time Clock PL031 driver
+  supported_system_configurations: []
 - areas:
   - RTC
   families: []
@@ -3440,6 +3782,7 @@ drivers_documentation:
   name: intel-rtc
   path: //src/devices/rtc/drivers/intel-rtc
   short_description: Intel RTC driver
+  supported_system_configurations: []
 - areas:
   - RTC
   families: []
@@ -3448,6 +3791,7 @@ drivers_documentation:
   name: intel-rtc
   path: //src/devices/rtc/drivers/intel-rtc
   short_description: Intel RTC driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -3458,6 +3802,7 @@ drivers_documentation:
   name: aml-securemem
   path: //src/devices/securemem/drivers/aml-securemem
   short_description: AMLogic secure memory driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -3468,6 +3813,7 @@ drivers_documentation:
   name: aml-securemem
   path: //src/devices/securemem/drivers/aml-securemem
   short_description: AMLogic secure memory driver
+  supported_system_configurations: []
 - areas:
   - UART
   families: []
@@ -3476,6 +3822,7 @@ drivers_documentation:
   name: aml-uart
   path: //src/devices/serial/drivers/aml-uart
   short_description: AMLogic serial driver
+  supported_system_configurations: []
 - areas:
   - UART
   families: []
@@ -3484,6 +3831,7 @@ drivers_documentation:
   name: aml-uart
   path: //src/devices/serial/drivers/aml-uart
   short_description: AMLogic serial driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -3492,6 +3840,7 @@ drivers_documentation:
   name: ftdi
   path: //src/devices/serial/drivers/ftdi
   short_description: FTDI driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -3500,6 +3849,7 @@ drivers_documentation:
   name: ftdi
   path: //src/devices/serial/drivers/ftdi
   short_description: FTDI driver
+  supported_system_configurations: []
 - areas:
   - Misc
   - Test
@@ -3509,6 +3859,7 @@ drivers_documentation:
   name: ftdi-fake-usb
   path: //src/devices/serial/drivers/ftdi
   short_description: Fake USB FTDI driver
+  supported_system_configurations: []
 - areas:
   - Misc
   - Test
@@ -3518,6 +3869,7 @@ drivers_documentation:
   name: ftdi-fake-usb
   path: //src/devices/serial/drivers/ftdi
   short_description: Fake USB FTDI driver
+  supported_system_configurations: []
 - areas:
   - UART
   families:
@@ -3528,6 +3880,7 @@ drivers_documentation:
   name: serial
   path: //src/devices/serial/drivers/serial
   short_description: Serial core driver
+  supported_system_configurations: []
 - areas:
   - UART
   families:
@@ -3538,6 +3891,7 @@ drivers_documentation:
   name: serial
   path: //src/devices/serial/drivers/serial
   short_description: Serial core driver
+  supported_system_configurations: []
 - areas:
   - UART
   families:
@@ -3548,6 +3902,7 @@ drivers_documentation:
   name: serial-async
   path: //src/devices/serial/drivers/serial-async
   short_description: Serial async core driver
+  supported_system_configurations: []
 - areas:
   - UART
   families:
@@ -3558,6 +3913,7 @@ drivers_documentation:
   name: serial-async
   path: //src/devices/serial/drivers/serial-async
   short_description: Serial async core driver
+  supported_system_configurations: []
 - areas:
   - UART
   families: []
@@ -3567,6 +3923,7 @@ drivers_documentation:
   name: uart16550
   path: //src/devices/serial/drivers/uart16550
   short_description: UART 16550 driver
+  supported_system_configurations: []
 - areas:
   - UART
   families: []
@@ -3576,6 +3933,7 @@ drivers_documentation:
   name: uart16550
   path: //src/devices/serial/drivers/uart16550
   short_description: UART 16550 driver
+  supported_system_configurations: []
 - areas:
   - UART
   - Test
@@ -3585,6 +3943,7 @@ drivers_documentation:
   name: fake-usb-cdc-acm
   path: //src/devices/serial/drivers/usb-cdc-acm
   short_description: Fake USB Serial CDC-ACM driver
+  supported_system_configurations: []
 - areas:
   - UART
   - Test
@@ -3594,6 +3953,7 @@ drivers_documentation:
   name: fake-usb-cdc-acm
   path: //src/devices/serial/drivers/usb-cdc-acm
   short_description: Fake USB Serial CDC-ACM driver
+  supported_system_configurations: []
 - areas:
   - UART
   families:
@@ -3604,6 +3964,7 @@ drivers_documentation:
   name: usb-cdc-acm
   path: //src/devices/serial/drivers/usb-cdc-acm
   short_description: USB Serial CDC-ACM driver
+  supported_system_configurations: []
 - areas:
   - UART
   families:
@@ -3614,6 +3975,7 @@ drivers_documentation:
   name: usb-cdc-acm
   path: //src/devices/serial/drivers/usb-cdc-acm
   short_description: USB Serial CDC-ACM driver
+  supported_system_configurations: []
 - areas:
   - UART
   families: []
@@ -3622,6 +3984,7 @@ drivers_documentation:
   name: virtio_console
   path: //src/devices/serial/drivers/virtio-console
   short_description: Virtio emulation console driver
+  supported_system_configurations: []
 - areas:
   - UART
   families: []
@@ -3630,6 +3993,7 @@ drivers_documentation:
   name: virtio_console
   path: //src/devices/serial/drivers/virtio-console
   short_description: Virtio emulation console driver
+  supported_system_configurations: []
 - areas:
   - SPI
   families: []
@@ -3640,6 +4004,7 @@ drivers_documentation:
   name: aml-spi
   path: //src/devices/spi/drivers/aml-spi
   short_description: AMLogic SPI driver
+  supported_system_configurations: []
 - areas:
   - SPI
   families: []
@@ -3650,6 +4015,7 @@ drivers_documentation:
   name: aml-spi
   path: //src/devices/spi/drivers/aml-spi
   short_description: AMLogic SPI driver
+  supported_system_configurations: []
 - areas:
   - SPI
   families: []
@@ -3658,6 +4024,7 @@ drivers_documentation:
   name: intel-gspi
   path: //src/devices/spi/drivers/intel-gspi
   short_description: Intel SPI driver
+  supported_system_configurations: []
 - areas:
   - SPI
   families: []
@@ -3666,6 +4033,7 @@ drivers_documentation:
   name: intel-gspi
   path: //src/devices/spi/drivers/intel-gspi
   short_description: Intel SPI driver
+  supported_system_configurations: []
 - areas:
   - SPI
   families:
@@ -3676,6 +4044,7 @@ drivers_documentation:
   name: spi
   path: //src/devices/spi/drivers/spi
   short_description: Core SPI driver
+  supported_system_configurations: []
 - areas:
   - SPI
   families:
@@ -3686,6 +4055,7 @@ drivers_documentation:
   name: spi
   path: //src/devices/spi/drivers/spi
   short_description: Core SPI driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -3696,6 +4066,7 @@ drivers_documentation:
   name: sysmem
   path: //src/devices/sysmem/drivers/sysmem
   short_description: Sysmem shared memory driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -3706,6 +4077,7 @@ drivers_documentation:
   name: sysmem
   path: //src/devices/sysmem/drivers/sysmem
   short_description: Sysmem shared memory driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -3716,6 +4088,7 @@ drivers_documentation:
   name: optee
   path: //src/devices/tee/drivers/optee
   short_description: Optee driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -3726,6 +4099,7 @@ drivers_documentation:
   name: optee
   path: //src/devices/tee/drivers/optee
   short_description: Optee driver
+  supported_system_configurations: []
 - areas:
   - Thermal
   families: []
@@ -3734,6 +4108,7 @@ drivers_documentation:
   name: shtv3
   path: //src/devices/temperature/drivers/shtv3
   short_description: Sensirion SHTV3 digital humidity and temperature sensor driver
+  supported_system_configurations: []
 - areas:
   - Thermal
   families: []
@@ -3742,6 +4117,7 @@ drivers_documentation:
   name: shtv3
   path: //src/devices/temperature/drivers/shtv3
   short_description: Sensirion SHTV3 digital humidity and temperature sensor driver
+  supported_system_configurations: []
 - areas:
   - Thermal
   families: []
@@ -3751,6 +4127,7 @@ drivers_documentation:
   name: tmp112
   path: //src/devices/temperature/drivers/tmp112
   short_description: Texas Instruments TMP112 digital temperature sensor driver
+  supported_system_configurations: []
 - areas:
   - Thermal
   families: []
@@ -3760,6 +4137,7 @@ drivers_documentation:
   name: tmp112
   path: //src/devices/temperature/drivers/tmp112
   short_description: Texas Instruments TMP112 digital temperature sensor driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3769,6 +4147,7 @@ drivers_documentation:
   name: test-autobind
   path: //src/devices/tests/autobind
   short_description: Driver Framework autobind test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3778,6 +4157,7 @@ drivers_documentation:
   name: test-autobind
   path: //src/devices/tests/autobind
   short_description: Driver Framework autobind test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3787,6 +4167,7 @@ drivers_documentation:
   name: bind-fail-test-driver
   path: //src/devices/tests/bind-fail-test
   short_description: Driver Framework bind test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3796,6 +4177,7 @@ drivers_documentation:
   name: bind-fail-test-driver
   path: //src/devices/tests/bind-fail-test
   short_description: Driver Framework bind test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3805,6 +4187,7 @@ drivers_documentation:
   name: bind-test-v2-driver
   path: //src/devices/tests/bind-test-v2
   short_description: Driver Framework Bind test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3814,6 +4197,7 @@ drivers_documentation:
   name: bind-test-v2-driver
   path: //src/devices/tests/bind-test-v2
   short_description: Driver Framework Bind test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3823,6 +4207,7 @@ drivers_documentation:
   name: leaf
   path: //src/devices/tests/compat/leaf
   short_description: Leaf driver for Compat test
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3832,6 +4217,7 @@ drivers_documentation:
   name: leaf
   path: //src/devices/tests/compat/leaf
   short_description: Leaf driver for Compat test
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3841,6 +4227,7 @@ drivers_documentation:
   name: root
   path: //src/devices/tests/compat/root
   short_description: Root driver for Compat test
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3850,6 +4237,7 @@ drivers_documentation:
   name: root
   path: //src/devices/tests/compat/root
   short_description: Root driver for Compat test
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3859,6 +4247,7 @@ drivers_documentation:
   name: composite-driver-v1
   path: //src/devices/tests/composite-driver-v1
   short_description: Driver Framework composite driver V1 test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3868,6 +4257,7 @@ drivers_documentation:
   name: composite-driver-v1
   path: //src/devices/tests/composite-driver-v1
   short_description: Driver Framework composite driver V1 test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3877,6 +4267,7 @@ drivers_documentation:
   name: test-root
   path: //src/devices/tests/composite-driver-v1/test-root
   short_description: Driver Framework composite driver V1 test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3886,6 +4277,7 @@ drivers_documentation:
   name: test-root
   path: //src/devices/tests/composite-driver-v1/test-root
   short_description: Driver Framework composite driver V1 test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3895,6 +4287,7 @@ drivers_documentation:
   name: ddk-environment-test
   path: //src/devices/tests/ddk-environment-test
   short_description: Driver Framework environment test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3904,6 +4297,7 @@ drivers_documentation:
   name: ddk-environment-test
   path: //src/devices/tests/ddk-environment-test
   short_description: Driver Framework environment test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3913,6 +4307,7 @@ drivers_documentation:
   name: ddk-fallback-test
   path: //src/devices/tests/ddk-fallback-test
   short_description: Driver Framework fallback test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3922,6 +4317,7 @@ drivers_documentation:
   name: ddk-fallback-test
   path: //src/devices/tests/ddk-fallback-test
   short_description: Driver Framework fallback test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3931,6 +4327,7 @@ drivers_documentation:
   name: ddk-not-fallback-test
   path: //src/devices/tests/ddk-fallback-test
   short_description: Driver Framework fallback test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3940,6 +4337,7 @@ drivers_documentation:
   name: ddk-not-fallback-test
   path: //src/devices/tests/ddk-fallback-test
   short_description: Driver Framework fallback test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3949,6 +4347,7 @@ drivers_documentation:
   name: ddk-fallback-test-driver
   path: //src/devices/tests/ddk-fallback-test-v2
   short_description: Driver Framework fallback test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3958,6 +4357,7 @@ drivers_documentation:
   name: ddk-fallback-test-driver
   path: //src/devices/tests/ddk-fallback-test-v2
   short_description: Driver Framework fallback test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3967,6 +4367,7 @@ drivers_documentation:
   name: fidl-async-llcpp-driver
   path: //src/devices/tests/ddk-fidl-test
   short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3976,6 +4377,7 @@ drivers_documentation:
   name: fidl-async-llcpp-driver
   path: //src/devices/tests/ddk-fidl-test
   short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3985,6 +4387,7 @@ drivers_documentation:
   name: fidl-llcpp-driver
   path: //src/devices/tests/ddk-fidl-test
   short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -3994,6 +4397,7 @@ drivers_documentation:
   name: fidl-llcpp-driver
   path: //src/devices/tests/ddk-fidl-test
   short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4003,6 +4407,7 @@ drivers_documentation:
   name: ddk-firmware-test-driver
   path: //src/devices/tests/ddk-firmware-test
   short_description: Driver Framework firmware test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4012,6 +4417,7 @@ drivers_documentation:
   name: ddk-firmware-test-driver
   path: //src/devices/tests/ddk-firmware-test
   short_description: Driver Framework firmware test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4021,6 +4427,7 @@ drivers_documentation:
   name: ddk-instance-lifecycle-test-driver
   path: //src/devices/tests/ddk-instance-lifecycle-test
   short_description: Driver Framework instance lifecycle test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4030,6 +4437,7 @@ drivers_documentation:
   name: ddk-instance-lifecycle-test-driver
   path: //src/devices/tests/ddk-instance-lifecycle-test
   short_description: Driver Framework instance lifecycle test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4039,6 +4447,7 @@ drivers_documentation:
   name: ddk-lifecycle-test
   path: //src/devices/tests/ddk-lifecycle
   short_description: Driver Framework lifecycle test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4048,6 +4457,7 @@ drivers_documentation:
   name: ddk-lifecycle-test
   path: //src/devices/tests/ddk-lifecycle
   short_description: Driver Framework lifecycle test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4057,6 +4467,7 @@ drivers_documentation:
   name: ddk-metadata-test-driver
   path: //src/devices/tests/ddk-metadata-test
   short_description: Driver Framework metadata test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4066,6 +4477,7 @@ drivers_documentation:
   name: ddk-metadata-test-driver
   path: //src/devices/tests/ddk-metadata-test
   short_description: Driver Framework metadata test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4075,6 +4487,7 @@ drivers_documentation:
   name: ddk-power-test
   path: //src/devices/tests/ddk-power
   short_description: Driver Framework power test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4084,6 +4497,7 @@ drivers_documentation:
   name: ddk-power-test
   path: //src/devices/tests/ddk-power
   short_description: Driver Framework power test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4093,6 +4507,7 @@ drivers_documentation:
   name: ddk-power-test-child
   path: //src/devices/tests/ddk-power
   short_description: Driver Framework power test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4102,6 +4517,7 @@ drivers_documentation:
   name: ddk-power-test-child
   path: //src/devices/tests/ddk-power
   short_description: Driver Framework power test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4111,6 +4527,7 @@ drivers_documentation:
   name: ddk-runcompatibilityhook-test
   path: //src/devices/tests/ddk-runcompatibilityhook
   short_description: Driver Framework run compatibility test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4120,6 +4537,7 @@ drivers_documentation:
   name: ddk-runcompatibilityhook-test
   path: //src/devices/tests/ddk-runcompatibilityhook
   short_description: Driver Framework run compatibility test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4129,6 +4547,7 @@ drivers_documentation:
   name: ddk-runcompatibilityhook-test-child
   path: //src/devices/tests/ddk-runcompatibilityhook
   short_description: Driver Framework run compatibility test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4138,6 +4557,7 @@ drivers_documentation:
   name: ddk-runcompatibilityhook-test-child
   path: //src/devices/tests/ddk-runcompatibilityhook
   short_description: Driver Framework run compatibility test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4147,6 +4567,7 @@ drivers_documentation:
   name: root
   path: //src/devices/tests/devfs_exporter
   short_description: Driver Framework devfs exporter integration test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4156,6 +4577,7 @@ drivers_documentation:
   name: root
   path: //src/devices/tests/devfs_exporter
   short_description: Driver Framework devfs exporter integration test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4165,6 +4587,7 @@ drivers_documentation:
   name: test-driver
   path: //src/devices/tests/device-watcher
   short_description: Driver Framework device watcher test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4174,6 +4597,7 @@ drivers_documentation:
   name: test-driver
   path: //src/devices/tests/device-watcher
   short_description: Driver Framework device watcher test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4183,6 +4607,7 @@ drivers_documentation:
   name: inspect-test
   path: //src/devices/tests/driver-inspect-test
   short_description: Driver Framework inspect test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4192,6 +4617,7 @@ drivers_documentation:
   name: inspect-test
   path: //src/devices/tests/driver-inspect-test
   short_description: Driver Framework inspect test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4201,6 +4627,7 @@ drivers_documentation:
   name: child
   path: //src/devices/tests/driver-runtime
   short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4210,6 +4637,7 @@ drivers_documentation:
   name: child
   path: //src/devices/tests/driver-runtime
   short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4219,6 +4647,7 @@ drivers_documentation:
   name: parent
   path: //src/devices/tests/driver-runtime
   short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4228,6 +4657,7 @@ drivers_documentation:
   name: parent
   path: //src/devices/tests/driver-runtime
   short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4237,6 +4667,7 @@ drivers_documentation:
   name: leaf
   path: //src/devices/tests/dynamic_offers
   short_description: Driver Framework dynamic offers integration test leaf driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4246,6 +4677,7 @@ drivers_documentation:
   name: leaf
   path: //src/devices/tests/dynamic_offers
   short_description: Driver Framework dynamic offers integration test leaf driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4255,6 +4687,7 @@ drivers_documentation:
   name: root
   path: //src/devices/tests/dynamic_offers
   short_description: Driver Framework dynamic offers integration test root driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4264,6 +4697,7 @@ drivers_documentation:
   name: root
   path: //src/devices/tests/dynamic_offers
   short_description: Driver Framework dynamic offers integration test root driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4273,6 +4707,7 @@ drivers_documentation:
   name: child
   path: //src/devices/tests/fidl-protocol
   short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4282,6 +4717,7 @@ drivers_documentation:
   name: child
   path: //src/devices/tests/fidl-protocol
   short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4291,6 +4727,7 @@ drivers_documentation:
   name: parent
   path: //src/devices/tests/fidl-protocol
   short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4300,6 +4737,7 @@ drivers_documentation:
   name: parent
   path: //src/devices/tests/fidl-protocol
   short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4309,6 +4747,7 @@ drivers_documentation:
   name: leaf
   path: //src/devices/tests/interop
   short_description: Driver Framework interop integration test leaf driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4318,6 +4757,7 @@ drivers_documentation:
   name: leaf
   path: //src/devices/tests/interop
   short_description: Driver Framework interop integration test leaf driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4327,6 +4767,7 @@ drivers_documentation:
   name: root
   path: //src/devices/tests/interop
   short_description: Driver Framework interop integration test root driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4336,6 +4777,7 @@ drivers_documentation:
   name: root
   path: //src/devices/tests/interop
   short_description: Driver Framework interop integration test root driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4345,6 +4787,7 @@ drivers_documentation:
   name: v1
   path: //src/devices/tests/interop
   short_description: Driver Framework interop integration test v1 driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4354,6 +4797,7 @@ drivers_documentation:
   name: v1
   path: //src/devices/tests/interop
   short_description: Driver Framework interop integration test v1 driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4363,6 +4807,7 @@ drivers_documentation:
   name: isolateddevmgr-test-driver
   path: //src/devices/tests/isolateddevmgr
   short_description: Driver Framework isolated device manager test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4372,6 +4817,7 @@ drivers_documentation:
   name: isolateddevmgr-test-driver
   path: //src/devices/tests/isolateddevmgr
   short_description: Driver Framework isolated device manager test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4381,6 +4827,7 @@ drivers_documentation:
   name: mock-device
   path: //src/devices/tests/mock-device
   short_description: Driver Framework mock device test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4390,6 +4837,7 @@ drivers_documentation:
   name: mock-device
   path: //src/devices/tests/mock-device
   short_description: Driver Framework mock device test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4399,6 +4847,7 @@ drivers_documentation:
   name: root
   path: //src/devices/tests/services
   short_description: Driver Framework services integration test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4408,6 +4857,7 @@ drivers_documentation:
   name: root
   path: //src/devices/tests/services
   short_description: Driver Framework services integration test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4417,6 +4867,7 @@ drivers_documentation:
   name: string-bind-child
   path: //src/devices/tests/string-bind-test
   short_description: Driver Framework bind test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4426,6 +4877,7 @@ drivers_documentation:
   name: string-bind-child
   path: //src/devices/tests/string-bind-test
   short_description: Driver Framework bind test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4435,6 +4887,7 @@ drivers_documentation:
   name: string-bind-parent
   path: //src/devices/tests/string-bind-test
   short_description: Driver Framework bind test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4444,6 +4897,7 @@ drivers_documentation:
   name: string-bind-parent
   path: //src/devices/tests/string-bind-test
   short_description: Driver Framework bind test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4453,6 +4907,7 @@ drivers_documentation:
   name: sysdev
   path: //src/devices/tests/sysdev
   short_description: Driver Framework sysdev test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -4462,6 +4917,7 @@ drivers_documentation:
   name: sysdev
   path: //src/devices/tests/sysdev
   short_description: Driver Framework sysdev test driver
+  supported_system_configurations: []
 - areas:
   - Thermal
   families: []
@@ -4473,6 +4929,7 @@ drivers_documentation:
   name: aml-thermal-s905d2g
   path: //src/devices/thermal/drivers/aml-thermal-s905d2g
   short_description: AMLogic S905D2G thermal driver
+  supported_system_configurations: []
 - areas:
   - Thermal
   families: []
@@ -4484,6 +4941,7 @@ drivers_documentation:
   name: aml-thermal-s905d2g
   path: //src/devices/thermal/drivers/aml-thermal-s905d2g
   short_description: AMLogic S905D2G thermal driver
+  supported_system_configurations: []
 - areas:
   - Thermal
   families: []
@@ -4494,6 +4952,7 @@ drivers_documentation:
   name: aml-thermal-s905d2g-legacy
   path: //src/devices/thermal/drivers/aml-thermal-s905d2g-legacy
   short_description: AMLogic T931 and S905D3 legacy thermal driver
+  supported_system_configurations: []
 - areas:
   - Thermal
   families: []
@@ -4504,6 +4963,7 @@ drivers_documentation:
   name: aml-thermal-s905d2g-legacy
   path: //src/devices/thermal/drivers/aml-thermal-s905d2g-legacy
   short_description: AMLogic T931 and S905D3 legacy thermal driver
+  supported_system_configurations: []
 - areas:
   - Thermal
   families:
@@ -4513,6 +4973,7 @@ drivers_documentation:
   name: astro-thermistor
   path: //src/devices/thermal/drivers/aml-thermistor
   short_description: AMLogic thermistor driver
+  supported_system_configurations: []
 - areas:
   - Thermal
   families:
@@ -4522,6 +4983,7 @@ drivers_documentation:
   name: astro-thermistor
   path: //src/devices/thermal/drivers/aml-thermistor
   short_description: AMLogic thermistor driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -4531,6 +4993,7 @@ drivers_documentation:
   name: cr50-spi-driver
   path: //src/devices/tpm/drivers/cr50-spi
   short_description: cr50 security chip driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families: []
@@ -4540,6 +5003,7 @@ drivers_documentation:
   name: cr50-spi-driver
   path: //src/devices/tpm/drivers/cr50-spi
   short_description: cr50 security chip driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -4550,6 +5014,7 @@ drivers_documentation:
   name: tpm-driver
   path: //src/devices/tpm/drivers/tpm
   short_description: TPM core driver
+  supported_system_configurations: []
 - areas:
   - Misc
   families:
@@ -4560,6 +5025,7 @@ drivers_documentation:
   name: tpm-driver
   path: //src/devices/tpm/drivers/tpm
   short_description: TPM core driver
+  supported_system_configurations: []
 - areas:
   - USB
   families: []
@@ -4568,6 +5034,7 @@ drivers_documentation:
   name: aml-usb-phy-v2
   path: //src/devices/usb/drivers/aml-usb-phy-v2
   short_description: AMLogic USB PHY driver
+  supported_system_configurations: []
 - areas:
   - USB
   families: []
@@ -4576,6 +5043,7 @@ drivers_documentation:
   name: aml-usb-phy-v2
   path: //src/devices/usb/drivers/aml-usb-phy-v2
   short_description: AMLogic USB PHY driver
+  supported_system_configurations: []
 - areas:
   - USB
   families: []
@@ -4584,6 +5052,7 @@ drivers_documentation:
   name: dwc2
   path: //src/devices/usb/drivers/dwc2
   short_description: Designware USB DCI driver
+  supported_system_configurations: []
 - areas:
   - USB
   families: []
@@ -4592,6 +5061,7 @@ drivers_documentation:
   name: dwc2
   path: //src/devices/usb/drivers/dwc2
   short_description: Designware USB DCI driver
+  supported_system_configurations: []
 - areas:
   - USB
   families: []
@@ -4601,6 +5071,7 @@ drivers_documentation:
   name: nelson-usb-phy
   path: //src/devices/usb/drivers/nelson-usb-phy
   short_description: AMLogic USB PHY driver for Nelson
+  supported_system_configurations: []
 - areas:
   - USB
   families: []
@@ -4610,6 +5081,7 @@ drivers_documentation:
   name: nelson-usb-phy
   path: //src/devices/usb/drivers/nelson-usb-phy
   short_description: AMLogic USB PHY driver for Nelson
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4620,6 +5092,7 @@ drivers_documentation:
   name: usb-bus
   path: //src/devices/usb/drivers/usb-bus
   short_description: USB bus core driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4630,6 +5103,7 @@ drivers_documentation:
   name: usb-bus
   path: //src/devices/usb/drivers/usb-bus
   short_description: USB bus core driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4640,6 +5114,7 @@ drivers_documentation:
   name: usb-composite
   path: //src/devices/usb/drivers/usb-composite
   short_description: USB composite core driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4650,6 +5125,7 @@ drivers_documentation:
   name: usb-composite
   path: //src/devices/usb/drivers/usb-composite
   short_description: USB composite core driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4660,6 +5136,7 @@ drivers_documentation:
   name: usb-dfu
   path: //src/devices/usb/drivers/usb-dfu
   short_description: USB Device Firmware Upgrade standard driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4670,6 +5147,7 @@ drivers_documentation:
   name: usb-dfu
   path: //src/devices/usb/drivers/usb-dfu
   short_description: USB Device Firmware Upgrade standard driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4680,6 +5158,7 @@ drivers_documentation:
   name: usb-hub
   path: //src/devices/usb/drivers/usb-hub
   short_description: USB hub driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4690,6 +5169,7 @@ drivers_documentation:
   name: usb-hub
   path: //src/devices/usb/drivers/usb-hub
   short_description: USB hub driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4700,6 +5180,7 @@ drivers_documentation:
   name: usb-peripheral
   path: //src/devices/usb/drivers/usb-peripheral
   short_description: USB peripheral driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4710,6 +5191,7 @@ drivers_documentation:
   name: usb-peripheral
   path: //src/devices/usb/drivers/usb-peripheral
   short_description: USB peripheral driver
+  supported_system_configurations: []
 - areas:
   - USB
   - Test
@@ -4719,6 +5201,7 @@ drivers_documentation:
   name: usb-peripheral-test
   path: //src/devices/usb/drivers/usb-peripheral-test
   short_description: USB peripheral test driver
+  supported_system_configurations: []
 - areas:
   - USB
   - Test
@@ -4728,6 +5211,7 @@ drivers_documentation:
   name: usb-peripheral-test
   path: //src/devices/usb/drivers/usb-peripheral-test
   short_description: USB peripheral test driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4738,6 +5222,7 @@ drivers_documentation:
   name: usb-virtual-bus
   path: //src/devices/usb/drivers/usb-virtual-bus
   short_description: USB virtual bus driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4748,6 +5233,7 @@ drivers_documentation:
   name: usb-virtual-bus
   path: //src/devices/usb/drivers/usb-virtual-bus
   short_description: USB virtual bus driver
+  supported_system_configurations: []
 - areas:
   - USB
   - Test
@@ -4757,6 +5243,7 @@ drivers_documentation:
   name: virtual-bus-tester
   path: //src/devices/usb/drivers/usb-virtual-bus
   short_description: USB virtual test driver
+  supported_system_configurations: []
 - areas:
   - USB
   - Test
@@ -4766,6 +5253,7 @@ drivers_documentation:
   name: virtual-bus-tester
   path: //src/devices/usb/drivers/usb-virtual-bus
   short_description: USB virtual test driver
+  supported_system_configurations: []
 - areas:
   - USB
   - Test
@@ -4775,6 +5263,7 @@ drivers_documentation:
   name: virtual-bus-tester-function
   path: //src/devices/usb/drivers/usb-virtual-bus
   short_description: USB virtual test driver
+  supported_system_configurations: []
 - areas:
   - USB
   - Test
@@ -4784,6 +5273,7 @@ drivers_documentation:
   name: virtual-bus-tester-function
   path: //src/devices/usb/drivers/usb-virtual-bus
   short_description: USB virtual test driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4794,6 +5284,7 @@ drivers_documentation:
   name: xhci
   path: //src/devices/usb/drivers/xhci
   short_description: USB XHCI driver
+  supported_system_configurations: []
 - areas:
   - USB
   families:
@@ -4804,6 +5295,7 @@ drivers_documentation:
   name: xhci
   path: //src/devices/usb/drivers/xhci
   short_description: USB XHCI driver
+  supported_system_configurations: []
 - areas:
   - USB
   - Test
@@ -4813,6 +5305,7 @@ drivers_documentation:
   name: usb-hci-test-driver
   path: //src/devices/usb/tests/usb-hci-test
   short_description: USB HCI test driver
+  supported_system_configurations: []
 - areas:
   - USB
   - Test
@@ -4822,6 +5315,7 @@ drivers_documentation:
   name: usb-hci-test-driver
   path: //src/devices/usb/tests/usb-hci-test
   short_description: USB HCI test driver
+  supported_system_configurations: []
 - areas:
   - Test
   families: []
@@ -4830,6 +5324,7 @@ drivers_documentation:
   name: log-test-driver
   path: //src/diagnostics/validator/logs/ddk/log-test-driver
   short_description: Logging test driver
+  supported_system_configurations: []
 - areas:
   - Test
   families: []
@@ -4838,6 +5333,7 @@ drivers_documentation:
   name: log-test-driver
   path: //src/diagnostics/validator/logs/ddk/log-test-driver
   short_description: Logging test driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -4846,6 +5342,7 @@ drivers_documentation:
   name: aml-canvas
   path: //src/graphics/display/drivers/aml-canvas
   short_description: AMLogic display canvas driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -4854,6 +5351,7 @@ drivers_documentation:
   name: aml-canvas
   path: //src/graphics/display/drivers/aml-canvas
   short_description: AMLogic display canvas driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -4863,6 +5361,7 @@ drivers_documentation:
   name: aml-hdmi
   path: //src/graphics/display/drivers/aml-hdmi
   short_description: AMLogic HDMI display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -4872,6 +5371,7 @@ drivers_documentation:
   name: aml-hdmi
   path: //src/graphics/display/drivers/aml-hdmi
   short_description: AMLogic HDMI display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -4882,6 +5382,7 @@ drivers_documentation:
   name: amlogic-display
   path: //src/graphics/display/drivers/amlogic-display
   short_description: AMLogic display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -4892,6 +5393,7 @@ drivers_documentation:
   name: amlogic-display
   path: //src/graphics/display/drivers/amlogic-display
   short_description: AMLogic display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families:
@@ -4902,6 +5404,7 @@ drivers_documentation:
   name: display
   path: //src/graphics/display/drivers/display
   short_description: Core display controller interface driver
+  supported_system_configurations: []
 - areas:
   - Display
   families:
@@ -4912,6 +5415,7 @@ drivers_documentation:
   name: display
   path: //src/graphics/display/drivers/display
   short_description: Core display controller interface driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -4920,6 +5424,7 @@ drivers_documentation:
   name: dsi-dw
   path: //src/graphics/display/drivers/dsi-dw
   short_description: Designware DSI driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -4928,6 +5433,7 @@ drivers_documentation:
   name: dsi-dw
   path: //src/graphics/display/drivers/dsi-dw
   short_description: Designware DSI driver
+  supported_system_configurations: []
 - areas:
   - Display
   - Test
@@ -4937,6 +5443,7 @@ drivers_documentation:
   name: fake-display
   path: //src/graphics/display/drivers/fake
   short_description: Fake display driver
+  supported_system_configurations: []
 - areas:
   - Display
   - Test
@@ -4946,6 +5453,7 @@ drivers_documentation:
   name: fake-display
   path: //src/graphics/display/drivers/fake
   short_description: Fake display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -4954,6 +5462,7 @@ drivers_documentation:
   name: goldfish-display
   path: //src/graphics/display/drivers/goldfish-display
   short_description: Goldfish emulation display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -4962,6 +5471,7 @@ drivers_documentation:
   name: goldfish-display
   path: //src/graphics/display/drivers/goldfish-display
   short_description: Goldfish emulation display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families:
@@ -4972,6 +5482,7 @@ drivers_documentation:
   name: intel-i915
   path: //src/graphics/display/drivers/intel-i915
   short_description: PCI Intel display and GPU core driver
+  supported_system_configurations: []
 - areas:
   - Display
   families:
@@ -4982,6 +5493,7 @@ drivers_documentation:
   name: intel-i915
   path: //src/graphics/display/drivers/intel-i915
   short_description: PCI Intel display and GPU core driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -4991,6 +5503,7 @@ drivers_documentation:
   name: simple.amd-kaveri
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI AMD display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5000,6 +5513,7 @@ drivers_documentation:
   name: simple.amd-kaveri
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI AMD display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5008,6 +5522,7 @@ drivers_documentation:
   name: simple.bochs
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI Bochs display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5016,6 +5531,7 @@ drivers_documentation:
   name: simple.bochs
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI Bochs display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5024,6 +5540,7 @@ drivers_documentation:
   name: simple.gga
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI Google Graphics adapter display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5032,6 +5549,7 @@ drivers_documentation:
   name: simple.gga
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI Google Graphics adapter display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5040,6 +5558,7 @@ drivers_documentation:
   name: simple.intel
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI Intel display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5048,6 +5567,7 @@ drivers_documentation:
   name: simple.intel
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI Intel display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5056,6 +5576,7 @@ drivers_documentation:
   name: simple.nv
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI Nvidia display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5064,6 +5585,7 @@ drivers_documentation:
   name: simple.nv
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI Nvidia display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5072,6 +5594,7 @@ drivers_documentation:
   name: simple.vmware
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI Vmware display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5080,6 +5603,7 @@ drivers_documentation:
   name: simple.vmware
   path: //src/graphics/display/drivers/simple
   short_description: Simple PCI Vmware display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5089,6 +5613,7 @@ drivers_documentation:
   name: ssd1306_driver
   path: //src/graphics/display/drivers/ssd1306
   short_description: Solomon Systech Semiconductor dotmatrix display driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5098,6 +5623,7 @@ drivers_documentation:
   name: ssd1306_driver
   path: //src/graphics/display/drivers/ssd1306
   short_description: Solomon Systech Semiconductor dotmatrix display driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5111,6 +5637,7 @@ drivers_documentation:
   name: aml-gpu
   path: //src/graphics/drivers/aml-gpu
   short_description: AMLogic Mali driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5124,6 +5651,7 @@ drivers_documentation:
   name: aml-gpu
   path: //src/graphics/drivers/aml-gpu
   short_description: AMLogic Mali driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5132,6 +5660,7 @@ drivers_documentation:
   name: goldfish
   path: //src/graphics/drivers/misc/goldfish
   short_description: ACPI Goldfish emulator pipe driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5140,6 +5669,7 @@ drivers_documentation:
   name: goldfish
   path: //src/graphics/drivers/misc/goldfish
   short_description: ACPI Goldfish emulator pipe driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5148,6 +5678,7 @@ drivers_documentation:
   name: goldfish_address_space
   path: //src/graphics/drivers/misc/goldfish_address_space
   short_description: PCI Goldfish emulator address space driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5156,6 +5687,7 @@ drivers_documentation:
   name: goldfish_address_space
   path: //src/graphics/drivers/misc/goldfish_address_space
   short_description: PCI Goldfish emulator address space driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5164,6 +5696,7 @@ drivers_documentation:
   name: goldfish_control
   path: //src/graphics/drivers/misc/goldfish_control
   short_description: Goldfish emulator control driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5172,6 +5705,7 @@ drivers_documentation:
   name: goldfish_control
   path: //src/graphics/drivers/misc/goldfish_control
   short_description: Goldfish emulator control driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5180,6 +5714,7 @@ drivers_documentation:
   name: goldfish_sync
   path: //src/graphics/drivers/misc/goldfish_sync
   short_description: ACPI Goldfish emulator control driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5188,6 +5723,7 @@ drivers_documentation:
   name: goldfish_sync
   path: //src/graphics/drivers/misc/goldfish_sync
   short_description: ACPI Goldfish emulator control driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5197,6 +5733,7 @@ drivers_documentation:
   name: libmsd_arm
   path: //src/graphics/drivers/msd-arm-mali
   short_description: Magma Service Driver for ARM Mali
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5206,6 +5743,7 @@ drivers_documentation:
   name: libmsd_arm
   path: //src/graphics/drivers/msd-arm-mali
   short_description: Magma Service Driver for ARM Mali
+  supported_system_configurations: []
 - areas:
   - Graphics
   - Test
@@ -5216,6 +5754,7 @@ drivers_documentation:
   name: libmsd_arm_test
   path: //src/graphics/drivers/msd-arm-mali
   short_description: Test Magma Service Driver for ARM Mali
+  supported_system_configurations: []
 - areas:
   - Graphics
   - Test
@@ -5226,6 +5765,7 @@ drivers_documentation:
   name: libmsd_arm_test
   path: //src/graphics/drivers/msd-arm-mali
   short_description: Test Magma Service Driver for ARM Mali
+  supported_system_configurations: []
 - areas:
   - Graphics
   families:
@@ -5237,6 +5777,7 @@ drivers_documentation:
   name: libmsd_intel
   path: //src/graphics/drivers/msd-intel-gen
   short_description: Magma Service Driver for the Intel Gen series GPUs
+  supported_system_configurations: []
 - areas:
   - Graphics
   families:
@@ -5248,6 +5789,7 @@ drivers_documentation:
   name: libmsd_intel
   path: //src/graphics/drivers/msd-intel-gen
   short_description: Magma Service Driver for the Intel Gen series GPUs
+  supported_system_configurations: []
 - areas:
   - Graphics
   - Test
@@ -5260,6 +5802,7 @@ drivers_documentation:
   name: libmsd_intel_test
   path: //src/graphics/drivers/msd-intel-gen
   short_description: Test Magma Service Driver for the Intel Gen series GPUs
+  supported_system_configurations: []
 - areas:
   - Graphics
   - Test
@@ -5272,6 +5815,7 @@ drivers_documentation:
   name: libmsd_intel_test
   path: //src/graphics/drivers/msd-intel-gen
   short_description: Test Magma Service Driver for the Intel Gen series GPUs
+  supported_system_configurations: []
 - areas:
   - Graphics
   - ML
@@ -5281,6 +5825,7 @@ drivers_documentation:
   name: libmsd_vsi
   path: //src/graphics/drivers/msd-vsi-vip
   short_description: Magma Service Driver for Verisilicon ML
+  supported_system_configurations: []
 - areas:
   - Graphics
   - ML
@@ -5290,6 +5835,7 @@ drivers_documentation:
   name: libmsd_vsi
   path: //src/graphics/drivers/msd-vsi-vip
   short_description: Magma Service Driver for Verisilicon ML
+  supported_system_configurations: []
 - areas:
   - Graphics
   - ML
@@ -5300,6 +5846,7 @@ drivers_documentation:
   name: libmsd_vsi_test
   path: //src/graphics/drivers/msd-vsi-vip
   short_description: Test Magma Service Driver for Verisilicon ML
+  supported_system_configurations: []
 - areas:
   - Graphics
   - ML
@@ -5310,6 +5857,7 @@ drivers_documentation:
   name: libmsd_vsi_test
   path: //src/graphics/drivers/msd-vsi-vip
   short_description: Test Magma Service Driver for Verisilicon ML
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5318,6 +5866,7 @@ drivers_documentation:
   name: virtio_gpu
   path: //src/graphics/drivers/virtio
   short_description: Virtio emulation GPU driver
+  supported_system_configurations: []
 - areas:
   - Graphics
   families: []
@@ -5326,6 +5875,7 @@ drivers_documentation:
   name: virtio_gpu
   path: //src/graphics/drivers/virtio
   short_description: Virtio emulation GPU driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -5335,6 +5885,7 @@ drivers_documentation:
   name: crash-device
   path: //src/lib/isolated_devmgr
   short_description: Driver Framework isolated-devmgr crash test driver
+  supported_system_configurations: []
 - areas:
   - DriverFramework
   - Test
@@ -5344,6 +5895,7 @@ drivers_documentation:
   name: crash-device
   path: //src/lib/isolated_devmgr
   short_description: Driver Framework isolated-devmgr crash test driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5357,6 +5909,7 @@ drivers_documentation:
   name: aml-g12-pdm
   path: //src/media/audio/drivers/aml-g12-pdm
   short_description: AMLogic g12 audio subsystem PDM driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5370,6 +5923,7 @@ drivers_documentation:
   name: aml-g12-pdm
   path: //src/media/audio/drivers/aml-g12-pdm
   short_description: AMLogic g12 audio subsystem PDM driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5383,6 +5937,7 @@ drivers_documentation:
   name: aml-g12-tdm
   path: //src/media/audio/drivers/aml-g12-tdm
   short_description: AMLogic g12 audio subsystem TDM driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5396,6 +5951,7 @@ drivers_documentation:
   name: aml-g12-tdm
   path: //src/media/audio/drivers/aml-g12-tdm
   short_description: AMLogic g12 audio subsystem TDM driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5409,6 +5965,7 @@ drivers_documentation:
   name: aml-g12-tdm-dai
   path: //src/media/audio/drivers/aml-g12-tdm
   short_description: AMLogic g12 audio subsystem DAI TDM driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5422,6 +5979,7 @@ drivers_documentation:
   name: aml-g12-tdm-dai
   path: //src/media/audio/drivers/aml-g12-tdm
   short_description: AMLogic g12 audio subsystem DAI TDM driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5432,6 +5990,7 @@ drivers_documentation:
   name: alc5514
   path: //src/media/audio/drivers/codecs/alc5514
   short_description: Realtek Alc5514 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5442,6 +6001,7 @@ drivers_documentation:
   name: alc5514
   path: //src/media/audio/drivers/codecs/alc5514
   short_description: Realtek Alc5514 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5452,6 +6012,7 @@ drivers_documentation:
   name: alc5663
   path: //src/media/audio/drivers/codecs/alc5663
   short_description: Realtek Alc5663 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5462,6 +6023,7 @@ drivers_documentation:
   name: alc5663
   path: //src/media/audio/drivers/codecs/alc5663
   short_description: Realtek Alc5663 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5472,6 +6034,7 @@ drivers_documentation:
   name: max98373
   path: //src/media/audio/drivers/codecs/max98373
   short_description: Maxim 98373 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5482,6 +6045,7 @@ drivers_documentation:
   name: max98373
   path: //src/media/audio/drivers/codecs/max98373
   short_description: Maxim 98373 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5492,6 +6056,7 @@ drivers_documentation:
   name: max98927
   path: //src/media/audio/drivers/codecs/max98927
   short_description: Maxim 98927 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5502,6 +6067,7 @@ drivers_documentation:
   name: max98927
   path: //src/media/audio/drivers/codecs/max98927
   short_description: Maxim 98927 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5513,6 +6079,7 @@ drivers_documentation:
   name: tas27xx
   path: //src/media/audio/drivers/codecs/tas27xx
   short_description: Texas Instruments 27xx audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5524,6 +6091,7 @@ drivers_documentation:
   name: tas27xx
   path: //src/media/audio/drivers/codecs/tas27xx
   short_description: Texas Instruments 27xx audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5534,6 +6102,7 @@ drivers_documentation:
   name: tas5720
   path: //src/media/audio/drivers/codecs/tas5720
   short_description: Texas Instruments 5720 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5544,6 +6113,7 @@ drivers_documentation:
   name: tas5720
   path: //src/media/audio/drivers/codecs/tas5720
   short_description: Texas Instruments 5720 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5554,6 +6124,7 @@ drivers_documentation:
   name: tas5782
   path: //src/media/audio/drivers/codecs/tas5782
   short_description: Texas Instruments 5782 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5564,6 +6135,7 @@ drivers_documentation:
   name: tas5782
   path: //src/media/audio/drivers/codecs/tas5782
   short_description: Texas Instruments 5782 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5576,6 +6148,7 @@ drivers_documentation:
   name: tas58xx
   path: //src/media/audio/drivers/codecs/tas58xx
   short_description: Texas Instruments 5720 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5588,6 +6161,7 @@ drivers_documentation:
   name: tas58xx
   path: //src/media/audio/drivers/codecs/tas58xx
   short_description: Texas Instruments 5720 audio hardware codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Test
@@ -5598,6 +6172,7 @@ drivers_documentation:
   name: test-codec
   path: //src/media/audio/drivers/codecs/test
   short_description: Test driver is used for DriverTestRealm integration tests
+  supported_system_configurations: []
 - areas:
   - Media
   - Test
@@ -5608,6 +6183,7 @@ drivers_documentation:
   name: test-codec
   path: //src/media/audio/drivers/codecs/test
   short_description: Test driver is used for DriverTestRealm integration tests
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5618,6 +6194,7 @@ drivers_documentation:
   name: dai-test
   path: //src/media/audio/drivers/dai-test
   short_description: Example driver connects to a DAI driver and provides StreamConfig
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5628,6 +6205,7 @@ drivers_documentation:
   name: dai-test
   path: //src/media/audio/drivers/dai-test
   short_description: Example driver connects to a DAI driver and provides StreamConfig
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5639,6 +6217,7 @@ drivers_documentation:
   name: hdmi-audio-codec
   path: //src/media/audio/drivers/intel-hda/codecs/hdmi
   short_description: Intel HDMI HDA codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5650,6 +6229,7 @@ drivers_documentation:
   name: hdmi-audio-codec
   path: //src/media/audio/drivers/intel-hda/codecs/hdmi
   short_description: Intel HDMI HDA codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5660,6 +6240,7 @@ drivers_documentation:
   name: qemu-audio-codec
   path: //src/media/audio/drivers/intel-hda/codecs/qemu
   short_description: QEMU HDA codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5670,6 +6251,7 @@ drivers_documentation:
   name: qemu-audio-codec
   path: //src/media/audio/drivers/intel-hda/codecs/qemu
   short_description: QEMU HDA codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5680,6 +6262,7 @@ drivers_documentation:
   name: realtek-audio-codec
   path: //src/media/audio/drivers/intel-hda/codecs/realtek
   short_description: Realtek HDA codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5690,6 +6273,7 @@ drivers_documentation:
   name: realtek-audio-codec
   path: //src/media/audio/drivers/intel-hda/codecs/realtek
   short_description: Realtek HDA codec driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5701,6 +6285,7 @@ drivers_documentation:
   name: intel-hda
   path: //src/media/audio/drivers/intel-hda/controller
   short_description: Intel HDA controller driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5712,6 +6297,7 @@ drivers_documentation:
   name: intel-hda
   path: //src/media/audio/drivers/intel-hda/controller
   short_description: Intel HDA controller driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5724,6 +6310,7 @@ drivers_documentation:
   name: usb-audio
   path: //src/media/audio/drivers/usb-audio
   short_description: USB audio driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5736,6 +6323,7 @@ drivers_documentation:
   name: usb-audio
   path: //src/media/audio/drivers/usb-audio
   short_description: USB audio driver
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5746,6 +6334,7 @@ drivers_documentation:
   name: virtual_audio_driver
   path: //src/media/audio/drivers/virtual_audio
   short_description: Virtual audio driver used for integration testing
+  supported_system_configurations: []
 - areas:
   - Media
   - Audio
@@ -5756,6 +6345,7 @@ drivers_documentation:
   name: virtual_audio_driver
   path: //src/media/audio/drivers/virtual_audio
   short_description: Virtual audio driver used for integration testing
+  supported_system_configurations: []
 - areas:
   - Storage
   families:
@@ -5766,6 +6356,7 @@ drivers_documentation:
   name: fvm
   path: //src/storage/fvm/driver
   short_description: Driver for the Fuchsia Volume Manager
+  supported_system_configurations: []
 - areas:
   - Storage
   families:
@@ -5776,6 +6367,7 @@ drivers_documentation:
   name: fvm
   path: //src/storage/fvm/driver
   short_description: Driver for the Fuchsia Volume Manager
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5785,6 +6377,7 @@ drivers_documentation:
   name: ti-lp8556
   path: //src/ui/backlight/drivers/ti-lp8556
   short_description: Texas Instruments Lp8556 backlight driver
+  supported_system_configurations: []
 - areas:
   - Display
   families: []
@@ -5794,6 +6387,7 @@ drivers_documentation:
   name: ti-lp8556
   path: //src/ui/backlight/drivers/ti-lp8556
   short_description: Texas Instruments Lp8556 backlight driver
+  supported_system_configurations: []
 - areas:
   - Input
   families: []
@@ -5803,6 +6397,7 @@ drivers_documentation:
   name: cypress
   path: //src/ui/input/drivers/cypress
   short_description: Cypress Semiconductor Cy8cmbr3108 touch controller driver
+  supported_system_configurations: []
 - areas:
   - Input
   families: []
@@ -5812,6 +6407,7 @@ drivers_documentation:
   name: cypress
   path: //src/ui/input/drivers/cypress
   short_description: Cypress Semiconductor Cy8cmbr3108 touch controller driver
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5823,6 +6419,7 @@ drivers_documentation:
   name: focaltech
   path: //src/ui/input/drivers/focaltech
   short_description: Focaltech Ft touch controller driver
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5834,6 +6431,7 @@ drivers_documentation:
   name: focaltech
   path: //src/ui/input/drivers/focaltech
   short_description: Focaltech Ft touch controller driver
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5844,6 +6442,7 @@ drivers_documentation:
   name: focaltech-sherlock
   path: //src/ui/input/drivers/focaltech
   short_description: Focaltech Ft touch controller driver for Sherlock
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5854,6 +6453,7 @@ drivers_documentation:
   name: focaltech-sherlock
   path: //src/ui/input/drivers/focaltech
   short_description: Focaltech Ft touch controller driver for Sherlock
+  supported_system_configurations: []
 - areas:
   - Input
   families: []
@@ -5862,6 +6462,7 @@ drivers_documentation:
   name: goldfish_sensor
   path: //src/ui/input/drivers/goldfish_sensor
   short_description: Goldfish emulator pipe sensor driver
+  supported_system_configurations: []
 - areas:
   - Input
   families: []
@@ -5870,6 +6471,7 @@ drivers_documentation:
   name: goldfish_sensor
   path: //src/ui/input/drivers/goldfish_sensor
   short_description: Goldfish emulator pipe sensor driver
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5879,6 +6481,7 @@ drivers_documentation:
   name: goodix
   path: //src/ui/input/drivers/goodix
   short_description: Goodix Gt92xx touch controller driver
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5888,6 +6491,7 @@ drivers_documentation:
   name: goodix
   path: //src/ui/input/drivers/goodix
   short_description: Goodix Gt92xx touch controller driver
+  supported_system_configurations: []
 - areas:
   - Input
   families: []
@@ -5897,6 +6501,7 @@ drivers_documentation:
   name: gt6853
   path: //src/ui/input/drivers/gt6853
   short_description: Goodix Gt6853 touch controller driver
+  supported_system_configurations: []
 - areas:
   - Input
   families: []
@@ -5906,6 +6511,7 @@ drivers_documentation:
   name: gt6853
   path: //src/ui/input/drivers/gt6853
   short_description: Goodix Gt6853 touch controller driver
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5916,6 +6522,7 @@ drivers_documentation:
   name: hid
   path: //src/ui/input/drivers/hid
   short_description: HID core driver
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5926,6 +6533,7 @@ drivers_documentation:
   name: hid
   path: //src/ui/input/drivers/hid
   short_description: HID core driver
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5936,6 +6544,7 @@ drivers_documentation:
   name: hid-buttons
   path: //src/ui/input/drivers/hid-buttons
   short_description: Generic HID buttons driver
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5946,6 +6555,7 @@ drivers_documentation:
   name: hid-buttons
   path: //src/ui/input/drivers/hid-buttons
   short_description: Generic HID buttons driver
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5956,6 +6566,7 @@ drivers_documentation:
   name: hid-input-report
   path: //src/ui/input/drivers/hid-input-report
   short_description: HID input report driver
+  supported_system_configurations: []
 - areas:
   - Input
   families:
@@ -5966,6 +6577,7 @@ drivers_documentation:
   name: hid-input-report
   path: //src/ui/input/drivers/hid-input-report
   short_description: HID input report driver
+  supported_system_configurations: []
 - areas:
   - Test
   families:
@@ -5976,6 +6588,7 @@ drivers_documentation:
   name: hidctl
   path: //src/ui/input/drivers/hidctl
   short_description: HID Control test driver
+  supported_system_configurations: []
 - areas:
   - Test
   families:
@@ -5986,6 +6599,7 @@ drivers_documentation:
   name: hidctl
   path: //src/ui/input/drivers/hidctl
   short_description: HID Control test driver
+  supported_system_configurations: []
 - areas:
   - Input
   - I2C
@@ -5997,6 +6611,7 @@ drivers_documentation:
   name: i2c-hid
   path: //src/ui/input/drivers/i2c-hid
   short_description: ACPI I2C HID driver
+  supported_system_configurations: []
 - areas:
   - Input
   - I2C
@@ -6008,6 +6623,7 @@ drivers_documentation:
   name: i2c-hid
   path: //src/ui/input/drivers/i2c-hid
   short_description: ACPI I2C HID driver
+  supported_system_configurations: []
 - areas:
   - Input
   - USB
@@ -6019,6 +6635,7 @@ drivers_documentation:
   name: usb-hid
   path: //src/ui/input/drivers/usb-hid
   short_description: USB HID driver
+  supported_system_configurations: []
 - areas:
   - Input
   - USB
@@ -6030,6 +6647,7 @@ drivers_documentation:
   name: usb-hid
   path: //src/ui/input/drivers/usb-hid
   short_description: USB HID driver
+  supported_system_configurations: []
 - areas:
   - Input
   - Test
@@ -6040,6 +6658,7 @@ drivers_documentation:
   name: usb-one-endpoint-hid-fake-usb
   path: //src/ui/input/drivers/usb-hid
   short_description: USB HID fake driver
+  supported_system_configurations: []
 - areas:
   - Input
   - Test
@@ -6050,6 +6669,7 @@ drivers_documentation:
   name: usb-one-endpoint-hid-fake-usb
   path: //src/ui/input/drivers/usb-hid
   short_description: USB HID fake driver
+  supported_system_configurations: []
 - areas:
   - Input
   - Test
@@ -6060,6 +6680,7 @@ drivers_documentation:
   name: usb-two-endpoint-hid-fake-usb
   path: //src/ui/input/drivers/usb-hid
   short_description: USB HID fake driver
+  supported_system_configurations: []
 - areas:
   - Input
   - Test
@@ -6070,6 +6691,7 @@ drivers_documentation:
   name: usb-two-endpoint-hid-fake-usb
   path: //src/ui/input/drivers/usb-hid
   short_description: USB HID fake driver
+  supported_system_configurations: []
 - areas:
   - Input
   families: []
@@ -6078,6 +6700,7 @@ drivers_documentation:
   name: virtio_input
   path: //src/ui/input/drivers/virtio
   short_description: Virtio input driver
+  supported_system_configurations: []
 - areas:
   - Input
   families: []
@@ -6086,6 +6709,7 @@ drivers_documentation:
   name: virtio_input
   path: //src/ui/input/drivers/virtio
   short_description: Virtio input driver
+  supported_system_configurations: []
 - areas:
   - Input
   families: []
@@ -6095,6 +6719,7 @@ drivers_documentation:
   name: pc-ps2
   path: //src/ui/input/drivers/pc-ps2
   short_description: ACPI i8042 keyboard controller
+  supported_system_configurations: []
 - areas:
   - Input
   families: []
@@ -6104,6 +6729,7 @@ drivers_documentation:
   name: pc-ps2
   path: //src/ui/input/drivers/pc-ps2
   short_description: ACPI i8042 keyboard controller
+  supported_system_configurations: []
 - areas:
   - Light
   families: []
@@ -6112,6 +6738,7 @@ drivers_documentation:
   name: aml-light
   path: //src/ui/light/drivers/aml-light
   short_description: AMLogic GPIO light driver
+  supported_system_configurations: []
 - areas:
   - Light
   families: []
@@ -6120,6 +6747,7 @@ drivers_documentation:
   name: aml-light
   path: //src/ui/light/drivers/aml-light
   short_description: AMLogic GPIO light driver
+  supported_system_configurations: []
 - areas:
   - GPIO
   - Light
@@ -6131,6 +6759,7 @@ drivers_documentation:
   name: gpio-light
   path: //src/ui/light/drivers/gpio-light
   short_description: GPIO lights core driver
+  supported_system_configurations: []
 - areas:
   - GPIO
   - Light
@@ -6142,6 +6771,7 @@ drivers_documentation:
   name: gpio-light
   path: //src/ui/light/drivers/gpio-light
   short_description: GPIO lights core driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -6152,6 +6782,7 @@ drivers_documentation:
   name: e1000
   path: //zircon/third_party/dev/ethernet/e1000
   short_description: FreeBSD Intel ethernet driver
+  supported_system_configurations: []
 - areas:
   - Connectivity
   - Ethernet
@@ -6162,3 +6793,4 @@ drivers_documentation:
   name: e1000
   path: //zircon/third_party/dev/ethernet/e1000
   short_description: FreeBSD Intel ethernet driver
+  supported_system_configurations: []
