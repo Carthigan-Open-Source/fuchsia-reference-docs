@@ -360,7 +360,7 @@ assign sensible ids.</p>
 </table>
 
 ### SensorAxis  {#SensorAxis data-text="SensorAxis"}
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=43)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=47)*
 
 <p>A <code>SensorAxis</code> is a normal <code>Axis</code> with an additional <code>SensorType</code> to describe what the
 axis is measuring.</p>
@@ -566,7 +566,7 @@ Corresponds to USB HID page 0x0008 usage 0x0005</p>
 ### SensorReportingState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorReportingState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=57)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=64)*
 
 <p><code>SensorReportingState</code> determines when a sensor will send reports.</p>
 
@@ -597,7 +597,7 @@ frequency can be set by <code>report_interval</code>.</p>
 ### SensorType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=12)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=16)*
 
 <p>Each sensor value has a corresponding SensorType, which explains what the
 value is measuring in the world.</p>
@@ -1141,7 +1141,7 @@ device.</p>
 ### FeatureReport  {#FeatureReport data-text="FeatureReport"}
 
 
-*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=39)*
+*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=42)*
 
 <p>A single report containing the feature information for an input device.
 Feature reports obtained from the device show the current state of the
@@ -1235,6 +1235,16 @@ ConsumerControl device.</p>
                 <code>uint64</code>
             </td>
             <td><p>Unique ID to connect trace async begin/end events.</p>
+
+</td>
+        </tr><tr id="InputReport.report_id">
+            <td>8</td>
+            <td><code>report_id</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>The Descriptor that describes this InputReport will have a matching
+ReportID. If this doesn't exist, report_id is 0.</p>
 
 </td>
         </tr></table>
@@ -1581,7 +1591,7 @@ Output information typically represents device output to the user
 ### OutputReport  {#OutputReport data-text="OutputReport"}
 
 
-*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=31)*
+*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=34)*
 
 <p>A single report containing output information for an input device.
 Output information typically represents device output to the user
@@ -1604,7 +1614,7 @@ Output information typically represents device output to the user
 ### SensorDescriptor  {#SensorDescriptor data-text="SensorDescriptor"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=87)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=97)*
 
 <p>The capabilities of a sensor device.</p>
 
@@ -1616,7 +1626,7 @@ Output information typically represents device output to the user
             <td>1</td>
             <td><code>input</code></td>
             <td>
-                <code><a class='link' href='#SensorInputDescriptor'>SensorInputDescriptor</a></code>
+                <code>vector&lt;<a class='link' href='#SensorInputDescriptor'>SensorInputDescriptor</a>&gt;[255]</code>
             </td>
             <td>
 </td>
@@ -1624,7 +1634,7 @@ Output information typically represents device output to the user
             <td>2</td>
             <td><code>feature</code></td>
             <td>
-                <code><a class='link' href='#SensorFeatureDescriptor'>SensorFeatureDescriptor</a></code>
+                <code>vector&lt;<a class='link' href='#SensorFeatureDescriptor'>SensorFeatureDescriptor</a>&gt;[255]</code>
             </td>
             <td>
 </td>
@@ -1633,7 +1643,7 @@ Output information typically represents device output to the user
 ### SensorFeatureDescriptor  {#SensorFeatureDescriptor data-text="SensorFeatureDescriptor"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=69)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=76)*
 
 <p>Describes the format of the sensor's feature report. Feature reports can be
 requested from the sensor, or sent to the sensor.</p>
@@ -1698,12 +1708,22 @@ SensorReportingState.</p>
             <td><p>Describes the minimum and maximum sampling rate this sensor supports.</p>
 
 </td>
+        </tr><tr id="SensorFeatureDescriptor.report_id">
+            <td>7</td>
+            <td><code>report_id</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>ReportID of current descriptor. Report with same report ID should be
+associated with this descriptor.</p>
+
+</td>
         </tr></table>
 
 ### SensorFeatureReport  {#SensorFeatureReport data-text="SensorFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=103)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=113)*
 
 <p>A SensorFeatureReport describes the features of a given sensor. If a
 FeatureReport is sent to the Input Device it sets the configuration of the device.
@@ -1776,7 +1796,7 @@ the order of the descriptor's <code>threshold_low</code> vector.</p>
 ### SensorInputDescriptor  {#SensorInputDescriptor data-text="SensorInputDescriptor"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=50)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=54)*
 
 <p>Describes the format of the input report that will be sent from the sensor
 to the device.</p>
@@ -1795,12 +1815,22 @@ to the device.</p>
 These will directly correspond to the values in <code>SensorReport</code>.</p>
 
 </td>
+        </tr><tr id="SensorInputDescriptor.report_id">
+            <td>2</td>
+            <td><code>report_id</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>ReportID of current descriptor. Report with same report ID should be
+associated with this descriptor.</p>
+
+</td>
         </tr></table>
 
 ### SensorInputReport  {#SensorInputReport data-text="SensorInputReport"}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=93)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=103)*
 
 <p><code>SensorReport</code> gives the values measured by a sensor at a given point in time.</p>
 
@@ -2102,6 +2132,17 @@ if we ever see keyboards with more objects than can be represented.</p>
             <td>
 </td>
         </tr>
+    <tr id="MAX_REPORT_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=8">MAX_REPORT_COUNT</a></td>
+            <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>A hardcoded number of max reports. Because report ID is only 8 bits, only 255
+different reports are allowed at a time.</p>
+
+</td>
+        </tr>
     <tr id="MOUSE_MAX_NUM_BUTTONS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=8">MOUSE_MAX_NUM_BUTTONS</a></td>
             <td>
@@ -2114,7 +2155,7 @@ if we ever see mice with more buttons.</p>
 </td>
         </tr>
     <tr id="SENSOR_MAX_VALUES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=8">SENSOR_MAX_VALUES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=12">SENSOR_MAX_VALUES</a></td>
             <td>
                     <code>100</code>
                 </td>
