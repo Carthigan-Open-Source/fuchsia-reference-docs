@@ -2477,7 +2477,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu shutdown [<name>] [--all]
+Usage: ffx emu shutdown [<name>] [--all] [-p]
 
 Shutdown running Fuchsia emulator.
 
@@ -2494,6 +2494,8 @@ __Options:__
 
   --all             shutdown and clean up all emulator instances running on the
                     device.
+  -p, --persist     don't remove the state directory on shutdown, just terminate
+                    the emulator.
   --help            display usage information
 
 ```
