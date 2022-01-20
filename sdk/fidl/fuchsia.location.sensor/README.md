@@ -35,8 +35,6 @@ to the device.</p>
 
 
 
-## **STRUCTS**
-
 
 
 

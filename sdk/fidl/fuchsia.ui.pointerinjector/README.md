@@ -122,8 +122,6 @@ call, and (2) the |Device| is connected.</p>
 
 
 
-## **STRUCTS**
-
 
 
 ## **ENUMS**

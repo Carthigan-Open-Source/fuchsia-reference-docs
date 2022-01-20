@@ -154,8 +154,6 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 
 
 
-## **STRUCTS**
-
 
 
 

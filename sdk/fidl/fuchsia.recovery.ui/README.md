@@ -38,8 +38,6 @@ call per connection and then on change after that.</p>
 
 
 
-## **STRUCTS**
-
 
 
 

@@ -123,8 +123,6 @@ configurable, but instead returned from <code>CreateRenderer</code>.</p>
 
 
 
-## **STRUCTS**
-
 
 
 

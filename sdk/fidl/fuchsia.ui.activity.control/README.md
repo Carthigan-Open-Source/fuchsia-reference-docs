@@ -44,8 +44,6 @@ transition from ACTIVE to IDLE after 15 minutes of inactivity).</p>
 
 
 
-## **STRUCTS**
-
 
 
 

@@ -40,8 +40,6 @@ errors are considered fatal and will result in the channel being closed.</p>
 
 
 
-## **STRUCTS**
-
 
 
 ## **ENUMS**

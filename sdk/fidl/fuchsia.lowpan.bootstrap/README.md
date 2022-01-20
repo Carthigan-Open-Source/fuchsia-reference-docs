@@ -64,8 +64,6 @@ settings fail.</p>
 
 
 
-## **STRUCTS**
-
 
 
 

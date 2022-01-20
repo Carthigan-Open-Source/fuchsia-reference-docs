@@ -156,8 +156,6 @@ resources are cleaned up.</p>
 
 
 
-## **STRUCTS**
-
 
 
 

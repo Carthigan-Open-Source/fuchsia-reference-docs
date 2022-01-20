@@ -180,8 +180,6 @@ authentication with Widevine systems.</p>
 
 
 
-## **STRUCTS**
-
 
 
 

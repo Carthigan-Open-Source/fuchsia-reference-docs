@@ -223,8 +223,6 @@ channel, delete any associated data and rely on the client to re-register.</p>
 
 
 
-## **STRUCTS**
-
 
 
 ## **ENUMS**

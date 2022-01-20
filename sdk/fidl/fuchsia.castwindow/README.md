@@ -38,8 +38,6 @@ by |session_id|.</p>
 
 
 
-## **STRUCTS**
-
 
 
 ## **ENUMS**

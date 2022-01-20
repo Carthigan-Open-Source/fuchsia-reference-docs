@@ -267,8 +267,6 @@ Each call to <code>PresentView</code> creates a new <code>Presentation</code>. H
 
 
 
-## **STRUCTS**
-
 
 
 ## **ENUMS**

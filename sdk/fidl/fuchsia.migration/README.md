@@ -216,8 +216,6 @@ and then on change after that.</p>
 
 
 
-## **STRUCTS**
-
 
 
 ## **ENUMS**

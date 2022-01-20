@@ -161,8 +161,6 @@ passed to EndOngoingActivity.
 
 
 
-## **STRUCTS**
-
 
 
 ## **ENUMS**

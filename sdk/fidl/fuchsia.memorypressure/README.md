@@ -103,8 +103,6 @@ needs to be taken.</p>
 
 
 
-## **STRUCTS**
-
 
 
 ## **ENUMS**

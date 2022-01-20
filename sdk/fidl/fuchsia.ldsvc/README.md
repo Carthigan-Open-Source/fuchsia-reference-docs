@@ -116,8 +116,6 @@ handle containing the file.</p>
 
 
 
-## **STRUCTS**
-
 
 
 

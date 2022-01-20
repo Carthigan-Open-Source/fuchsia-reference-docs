@@ -44,8 +44,6 @@ only returns when there's an update to report.</p>
 
 
 
-## **STRUCTS**
-
 
 
 

@@ -120,8 +120,6 @@ change.</p>
 
 
 
-## **STRUCTS**
-
 
 
 ## **ENUMS**

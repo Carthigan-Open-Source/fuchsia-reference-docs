@@ -111,8 +111,6 @@ implementer should dispose of <code>listener</code>.</li>
 
 
 
-## **STRUCTS**
-
 
 
 

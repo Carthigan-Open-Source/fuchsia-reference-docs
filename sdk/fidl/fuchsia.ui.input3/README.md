@@ -146,8 +146,6 @@ Returning <code>HANDLED</code> will stop event propagation to other clients and 
 
 
 
-## **STRUCTS**
-
 
 
 ## **ENUMS**

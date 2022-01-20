@@ -45,8 +45,6 @@ the channel.</p>
 
 
 
-## **STRUCTS**
-
 
 
 ## **ENUMS**

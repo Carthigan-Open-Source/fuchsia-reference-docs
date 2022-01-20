@@ -118,8 +118,6 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 
 
 
-## **STRUCTS**
-
 
 
 
