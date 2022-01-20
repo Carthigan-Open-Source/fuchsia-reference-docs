@@ -206,6 +206,9 @@ annotations</li>
 <li><code>view_controller_request</code> an optional request for a controller for the view</li>
 </ul>
 <ul>
+<li>error <code>view_spec</code>  must contain <code>view_holder_token</code> and <code>view_ref</code> for Gfx views,
+OR <code>viewport_creation_token</code> for Flatland views, but never both. If both are
+set, error <code>PresentViewError.INVALID_ARGS</code> is thrown.</li>
 <li>error <code>PresentViewError.INVALID_ARGS</code> if <code>spec.view_holder_token</code> or
 <code>spec.view_ref</code> are missing or invalid</li>
 <li>error <code>PresentViewError</code> if the view could not be presented</li>
@@ -339,7 +342,7 @@ if <code>spec.arguments</code>:</li>
         </tr></table>
 
 ## ViewController {#ViewController}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=103)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=106)*
 
 <p>An interface that gives clients of <code>GraphicalPresenter</code> control over a view
 that was presented.</p>
@@ -483,7 +486,7 @@ within <code>namespace</code>.</p>
 </table>
 
 ### GraphicalPresenter_PresentView_Response  {#GraphicalPresenter_PresentView_Response data-text="GraphicalPresenter_PresentView_Response"}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=47)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=50)*
 
 
 
@@ -523,7 +526,7 @@ Type: <code>uint32</code>
 ### PresentViewError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PresentViewError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=51)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=54)*
 
 <p>An error returned when <code>GraphicalPresenter</code> fails to present a view.</p>
 
@@ -643,7 +646,7 @@ as a result of updating the annotations.</p>
 ### ViewSpec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewSpec data-text="ViewSpec"}
 
 
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=57)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=60)*
 
 <p>A description of a view that can be presented by a <code>GraphicalPresenter</code>.</p>
 
@@ -657,8 +660,8 @@ as a result of updating the annotations.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
             </td>
-            <td><p>The view holder token for the presented view. Either this field or |viewport_creation_token|
-is required. If both are set, error <code>PresentViewError.INVALID_ARGS</code> is thrown.</p>
+            <td><p>The view holder token for the presented Gfx view. Must be unset for
+Flatland views.</p>
 
 </td>
         </tr><tr id="ViewSpec.view_ref">
@@ -667,7 +670,8 @@ is required. If both are set, error <code>PresentViewError.INVALID_ARGS</code> i
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
-            <td><p>The <code>ViewRef</code> of the presented view. Required.</p>
+            <td><p>The <code>ViewRef</code> of the presented Gfx view. Must be unset for Flatland
+views.</p>
 
 </td>
         </tr><tr id="ViewSpec.viewport_creation_token">
@@ -676,9 +680,8 @@ is required. If both are set, error <code>PresentViewError.INVALID_ARGS</code> i
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
             </td>
-            <td><p>The viewport creation token for the presented Flatland view. Either this field or
-|view_holder_token| is required. If both are set, error <code>PresentViewError.INVALID_ARGS</code> is
-thrown.</p>
+            <td><p>The viewport creation token for the presented Flatland view. Must be
+unset for Gfx views.</p>
 
 </td>
         </tr><tr id="ViewSpec.annotations">
@@ -779,7 +782,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### GraphicalPresenter_PresentView_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#GraphicalPresenter_PresentView_Result data-text="GraphicalPresenter_PresentView_Result"}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=47)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=50)*
 
 
 
