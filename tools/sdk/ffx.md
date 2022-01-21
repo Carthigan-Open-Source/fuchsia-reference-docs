@@ -361,7 +361,7 @@ __Commands:__
   knock             Connects to a capability described by a given selector
   list              Lists all components in the component topology
   resolve           Resolves a component instance
-  run               Creates and binds to a component instance
+  run               Creates and starts a component instance
   run-legacy        Runs a legacy (CMX) component instance on the target
   select            Lists component instances matching a selector
   show              Shows detailed information about a component instance
@@ -769,7 +769,7 @@ Examples:
 
 Usage: ffx component run <url> [-n <name>] [-r]
 
-Creates and binds to a component instance
+Creates and starts a component instance
 
 Positional Arguments:
   url               url of the component to run.
@@ -796,7 +796,7 @@ Notes:
   This command is a shorthand for the following:
   
       $ ffx component create /core/ffx-laboratory:<instance-name> <component-url>
-      $ ffx component bind /core/ffx-laboratory:<instance-name>
+      $ ffx component start /core/ffx-laboratory:<instance-name>
   
   To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
 
