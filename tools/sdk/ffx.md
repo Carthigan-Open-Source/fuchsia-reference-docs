@@ -55,6 +55,8 @@ __Commands:__
   package           Create and publish Fuchsia packages
   pdk               PDK related tool.
   platform          Manage platform build prerequisites
+  product-bundles   Discover and get access to product bundle metadata and image
+                    data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
   schema            Print out ffx schema
@@ -8306,6 +8308,88 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --json            outputs json instead of human-readable text.
+  --help            display usage information
+
+```
+
+## product-bundles
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product-bundles <command> [<args>]
+
+Discover and get access to product bundle metadata and image data.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  fetch             Retrieve updated metadata.
+  list              Display a list of product bundle names.
+  pull              Retrieve image data.
+
+```
+
+### fetch
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product-bundles fetch
+
+Retrieve updated metadata.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product-bundles list
+
+Display a list of product bundle names.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### pull
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product-bundles pull
+
+Retrieve image data.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
