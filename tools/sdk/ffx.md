@@ -36,6 +36,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   net               View and manage target network configuration
+  agis              Agis Service
   assembly          Assemble images
   component         Discover and manage components
   config            View and switch default and user configurations
@@ -67,6 +68,95 @@ __Commands:__
   version           Print out ffx tool and daemon versions
   wlan              Developer tool for manipulating WLAN state.
   test              Run test suite
+
+```
+
+## agis
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx agis <command> [<args>]
+
+Agis Service
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  register          register command
+  unregister        unregister command
+  connections       connections command
+
+```
+
+### connections
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx agis connections
+
+connections command
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### register
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx agis register <process_id> <process_name>
+
+register command
+
+Positional Arguments:
+  process_id        process ID
+  process_name      process name
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### unregister
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx agis unregister <process_id>
+
+unregister command
+
+Positional Arguments:
+  process_id        process ID
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
