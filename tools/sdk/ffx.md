@@ -62,6 +62,7 @@ __Commands:__
   sdk               Modify or query the installed SDKs
   self-test         Execute the ffx self-test (e2e) suite
   session           Control the session
+  setui             Modify and query settings.
   starnix           Control starnix processes
   target            Interact with a target device or emulator
   trace             Interact with the tracing subsystem
@@ -9529,6 +9530,54 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --help            display usage information
+
+```
+
+## setui
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui <command> [<args>]
+
+Modify and query settings.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  privacy           get or set privacy settings
+
+```
+
+### privacy
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui privacy [-u <user-data-sharing-consent>]
+
+get or set privacy settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -u, --user-data-sharing-consent
+                    when 'true', is considered to be user giving consent to have
+                    their data shared with product owner, e.g. for metrics
+                    collection and crash reporting
   --help            display usage information
 
 ```
