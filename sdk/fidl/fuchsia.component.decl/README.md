@@ -81,6 +81,40 @@ a component declaration. Optional.</p>
         </tr>
 </table>
 
+### ConfigValueType  {#ConfigValueType data-text="ConfigValueType"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=47)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConfigValueType.layout">
+            <td><code>layout</code></td>
+            <td>
+                <code><a class='link' href='#ConfigTypeLayout'>ConfigTypeLayout</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ConfigValueType.parameters">
+            <td><code>parameters</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LayoutParameter'>LayoutParameter</a>&gt;?</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="ConfigValueType.constraints">
+            <td><code>constraints</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LayoutConstraint'>LayoutConstraint</a>&gt;</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### DebugRef  {#DebugRef data-text="DebugRef"}
 *Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=25)*
 
@@ -148,6 +182,72 @@ collection. &quot;Static offers&quot; are the offers in the <code>ComponentDecl<
 target the collection itself. &quot;Dynamic offers&quot; are additional offers
 that are passed to <code>CreateChild</code> at runtime.</p>
 
+</td>
+        </tr></table>
+
+### ConfigTypeLayout [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConfigTypeLayout}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=57)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConfigTypeLayout.BOOL">
+            <td><h3 id="ConfigTypeLayout.BOOL" class="add-link hide-from-toc">BOOL</h3></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr><tr id="ConfigTypeLayout.UINT8">
+            <td><h3 id="ConfigTypeLayout.UINT8" class="add-link hide-from-toc">UINT8</h3></td>
+            <td><code>2</code></td>
+            <td>
+</td>
+        </tr><tr id="ConfigTypeLayout.UINT16">
+            <td><h3 id="ConfigTypeLayout.UINT16" class="add-link hide-from-toc">UINT16</h3></td>
+            <td><code>3</code></td>
+            <td>
+</td>
+        </tr><tr id="ConfigTypeLayout.UINT32">
+            <td><h3 id="ConfigTypeLayout.UINT32" class="add-link hide-from-toc">UINT32</h3></td>
+            <td><code>4</code></td>
+            <td>
+</td>
+        </tr><tr id="ConfigTypeLayout.UINT64">
+            <td><h3 id="ConfigTypeLayout.UINT64" class="add-link hide-from-toc">UINT64</h3></td>
+            <td><code>5</code></td>
+            <td>
+</td>
+        </tr><tr id="ConfigTypeLayout.INT8">
+            <td><h3 id="ConfigTypeLayout.INT8" class="add-link hide-from-toc">INT8</h3></td>
+            <td><code>6</code></td>
+            <td>
+</td>
+        </tr><tr id="ConfigTypeLayout.INT16">
+            <td><h3 id="ConfigTypeLayout.INT16" class="add-link hide-from-toc">INT16</h3></td>
+            <td><code>7</code></td>
+            <td>
+</td>
+        </tr><tr id="ConfigTypeLayout.INT32">
+            <td><h3 id="ConfigTypeLayout.INT32" class="add-link hide-from-toc">INT32</h3></td>
+            <td><code>8</code></td>
+            <td>
+</td>
+        </tr><tr id="ConfigTypeLayout.INT64">
+            <td><h3 id="ConfigTypeLayout.INT64" class="add-link hide-from-toc">INT64</h3></td>
+            <td><code>9</code></td>
+            <td>
+</td>
+        </tr><tr id="ConfigTypeLayout.STRING">
+            <td><h3 id="ConfigTypeLayout.STRING" class="add-link hide-from-toc">STRING</h3></td>
+            <td><code>10</code></td>
+            <td>
+</td>
+        </tr><tr id="ConfigTypeLayout.VECTOR">
+            <td><h3 id="ConfigTypeLayout.VECTOR" class="add-link hide-from-toc">VECTOR</h3></td>
+            <td><code>11</code></td>
+            <td>
 </td>
         </tr></table>
 
@@ -630,19 +730,6 @@ runtime.</p>
 </td>
         </tr></table>
 
-### ConfigBooleanType  {#ConfigBooleanType data-text="ConfigBooleanType"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=62)*
-
-<p>This is an empty table for the boolean type</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    </table>
-
 ### ConfigField  {#ConfigField data-text="ConfigField"}
 
 
@@ -672,161 +759,6 @@ This key will be used to match overrides.</p>
             </td>
             <td><p>The value type for this config field. Config values are verified
 against this type during build time and run time.</p>
-
-</td>
-        </tr></table>
-
-### ConfigSigned16Type  {#ConfigSigned16Type data-text="ConfigSigned16Type"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=80)*
-
-<p>This is an empty table for the int16 type</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ConfigSigned32Type  {#ConfigSigned32Type data-text="ConfigSigned32Type"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=83)*
-
-<p>This is an empty table for the int32 type</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ConfigSigned64Type  {#ConfigSigned64Type data-text="ConfigSigned64Type"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=86)*
-
-<p>This is an empty table for the int64 type</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ConfigSigned8Type  {#ConfigSigned8Type data-text="ConfigSigned8Type"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=77)*
-
-<p>This is an empty table for the int8 type</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ConfigStringType  {#ConfigStringType data-text="ConfigStringType"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=88)*
-
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="ConfigStringType.max_size">
-            <td><h3 id="ConfigStringType.max_size" class="add-link hide-from-toc">1</h3></td>
-            <td><code>max_size</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Maximum size of the string</p>
-
-</td>
-        </tr></table>
-
-### ConfigUnsigned16Type  {#ConfigUnsigned16Type data-text="ConfigUnsigned16Type"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=68)*
-
-<p>This is an empty table for the uint16 type</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ConfigUnsigned32Type  {#ConfigUnsigned32Type data-text="ConfigUnsigned32Type"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=71)*
-
-<p>This is an empty table for the uint32 type</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ConfigUnsigned64Type  {#ConfigUnsigned64Type data-text="ConfigUnsigned64Type"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=74)*
-
-<p>This is an empty table for the uint64 type</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ConfigUnsigned8Type  {#ConfigUnsigned8Type data-text="ConfigUnsigned8Type"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=65)*
-
-<p>This is an empty table for the uint8 type</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ConfigVectorType  {#ConfigVectorType data-text="ConfigVectorType"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=93)*
-
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="ConfigVectorType.max_count">
-            <td><h3 id="ConfigVectorType.max_count" class="add-link hide-from-toc">1</h3></td>
-            <td><code>max_count</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Maximum number of elements allowed in the vector</p>
-
-</td>
-        </tr><tr id="ConfigVectorType.element_type">
-            <td><h3 id="ConfigVectorType.element_type" class="add-link hide-from-toc">2</h3></td>
-            <td><code>element_type</code></td>
-            <td>
-                <code><a class='link' href='#ConfigVectorElementType'>ConfigVectorElementType</a></code>
-            </td>
-            <td><p>Type of elements stored in the vector</p>
 
 </td>
         </tr></table>
@@ -2511,193 +2443,6 @@ namespace.</p>
 </td>
         </tr></table>
 
-### ConfigValueType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigValueType data-text="ConfigValueType"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=47)*
-
-<p>Defines valid types for a config value</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigValueType.bool">
-            <td><h3 id="ConfigValueType.bool" class="add-link hide-from-toc">1</h3></td>
-            <td><code>bool</code></td>
-            <td>
-                <code><a class='link' href='#ConfigBooleanType'>ConfigBooleanType</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigValueType.uint8">
-            <td><h3 id="ConfigValueType.uint8" class="add-link hide-from-toc">2</h3></td>
-            <td><code>uint8</code></td>
-            <td>
-                <code><a class='link' href='#ConfigUnsigned8Type'>ConfigUnsigned8Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigValueType.uint16">
-            <td><h3 id="ConfigValueType.uint16" class="add-link hide-from-toc">3</h3></td>
-            <td><code>uint16</code></td>
-            <td>
-                <code><a class='link' href='#ConfigUnsigned16Type'>ConfigUnsigned16Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigValueType.uint32">
-            <td><h3 id="ConfigValueType.uint32" class="add-link hide-from-toc">4</h3></td>
-            <td><code>uint32</code></td>
-            <td>
-                <code><a class='link' href='#ConfigUnsigned32Type'>ConfigUnsigned32Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigValueType.uint64">
-            <td><h3 id="ConfigValueType.uint64" class="add-link hide-from-toc">5</h3></td>
-            <td><code>uint64</code></td>
-            <td>
-                <code><a class='link' href='#ConfigUnsigned64Type'>ConfigUnsigned64Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigValueType.int8">
-            <td><h3 id="ConfigValueType.int8" class="add-link hide-from-toc">6</h3></td>
-            <td><code>int8</code></td>
-            <td>
-                <code><a class='link' href='#ConfigSigned8Type'>ConfigSigned8Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigValueType.int16">
-            <td><h3 id="ConfigValueType.int16" class="add-link hide-from-toc">7</h3></td>
-            <td><code>int16</code></td>
-            <td>
-                <code><a class='link' href='#ConfigSigned16Type'>ConfigSigned16Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigValueType.int32">
-            <td><h3 id="ConfigValueType.int32" class="add-link hide-from-toc">8</h3></td>
-            <td><code>int32</code></td>
-            <td>
-                <code><a class='link' href='#ConfigSigned32Type'>ConfigSigned32Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigValueType.int64">
-            <td><h3 id="ConfigValueType.int64" class="add-link hide-from-toc">9</h3></td>
-            <td><code>int64</code></td>
-            <td>
-                <code><a class='link' href='#ConfigSigned64Type'>ConfigSigned64Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigValueType.string">
-            <td><h3 id="ConfigValueType.string" class="add-link hide-from-toc">10</h3></td>
-            <td><code>string</code></td>
-            <td>
-                <code><a class='link' href='#ConfigStringType'>ConfigStringType</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigValueType.vector">
-            <td><h3 id="ConfigValueType.vector" class="add-link hide-from-toc">11</h3></td>
-            <td><code>vector</code></td>
-            <td>
-                <code><a class='link' href='#ConfigVectorType'>ConfigVectorType</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
-### ConfigVectorElementType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigVectorElementType data-text="ConfigVectorElementType"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=103)*
-
-<p>Defines valid types for elements stored in a vector.
-This is different from <code>ConfigValueType</code> because vectors cannot store vectors.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigVectorElementType.bool">
-            <td><h3 id="ConfigVectorElementType.bool" class="add-link hide-from-toc">1</h3></td>
-            <td><code>bool</code></td>
-            <td>
-                <code><a class='link' href='#ConfigBooleanType'>ConfigBooleanType</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigVectorElementType.uint8">
-            <td><h3 id="ConfigVectorElementType.uint8" class="add-link hide-from-toc">2</h3></td>
-            <td><code>uint8</code></td>
-            <td>
-                <code><a class='link' href='#ConfigUnsigned8Type'>ConfigUnsigned8Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigVectorElementType.uint16">
-            <td><h3 id="ConfigVectorElementType.uint16" class="add-link hide-from-toc">3</h3></td>
-            <td><code>uint16</code></td>
-            <td>
-                <code><a class='link' href='#ConfigUnsigned16Type'>ConfigUnsigned16Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigVectorElementType.uint32">
-            <td><h3 id="ConfigVectorElementType.uint32" class="add-link hide-from-toc">4</h3></td>
-            <td><code>uint32</code></td>
-            <td>
-                <code><a class='link' href='#ConfigUnsigned32Type'>ConfigUnsigned32Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigVectorElementType.uint64">
-            <td><h3 id="ConfigVectorElementType.uint64" class="add-link hide-from-toc">5</h3></td>
-            <td><code>uint64</code></td>
-            <td>
-                <code><a class='link' href='#ConfigUnsigned64Type'>ConfigUnsigned64Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigVectorElementType.int8">
-            <td><h3 id="ConfigVectorElementType.int8" class="add-link hide-from-toc">6</h3></td>
-            <td><code>int8</code></td>
-            <td>
-                <code><a class='link' href='#ConfigSigned8Type'>ConfigSigned8Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigVectorElementType.int16">
-            <td><h3 id="ConfigVectorElementType.int16" class="add-link hide-from-toc">7</h3></td>
-            <td><code>int16</code></td>
-            <td>
-                <code><a class='link' href='#ConfigSigned16Type'>ConfigSigned16Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigVectorElementType.int32">
-            <td><h3 id="ConfigVectorElementType.int32" class="add-link hide-from-toc">8</h3></td>
-            <td><code>int32</code></td>
-            <td>
-                <code><a class='link' href='#ConfigSigned32Type'>ConfigSigned32Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigVectorElementType.int64">
-            <td><h3 id="ConfigVectorElementType.int64" class="add-link hide-from-toc">9</h3></td>
-            <td><code>int64</code></td>
-            <td>
-                <code><a class='link' href='#ConfigSigned64Type'>ConfigSigned64Type</a></code>
-            </td>
-            <td>
-</td>
-        </tr><tr id="ConfigVectorElementType.string">
-            <td><h3 id="ConfigVectorElementType.string" class="add-link hide-from-toc">10</h3></td>
-            <td><code>string</code></td>
-            <td>
-                <code><a class='link' href='#ConfigStringType'>ConfigStringType</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
 ### DebugRegistration [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DebugRegistration data-text="DebugRegistration"}
 *Defined in [fuchsia.component.decl/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/environment.fidl;l=79)*
 
@@ -2760,6 +2505,38 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#ExposeResolver'>ExposeResolver</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### LayoutConstraint [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LayoutConstraint data-text="LayoutConstraint"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=78)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LayoutConstraint.max_size">
+            <td><h3 id="LayoutConstraint.max_size" class="add-link hide-from-toc">1</h3></td>
+            <td><code>max_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### LayoutParameter [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LayoutParameter data-text="LayoutParameter"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=72)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LayoutParameter.nested_type">
+            <td><h3 id="LayoutParameter.nested_type" class="add-link hide-from-toc">1</h3></td>
+            <td><code>nested_type</code></td>
+            <td>
+                <code><a class='link' href='#ConfigValueType'>ConfigValueType</a></code>
             </td>
             <td>
 </td>
