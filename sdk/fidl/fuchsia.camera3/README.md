@@ -691,49 +691,49 @@ illustrating the orientation of the stream's encoded data.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Orientation.UP">
-            <td><code>UP</code></td>
+            <td><h3 id="Orientation.UP" class="add-link hide-from-toc">UP</h3></td>
             <td><code>1</code></td>
             <td><p>⮬: The content is already in the correct orientation.</p>
 
 </td>
         </tr><tr id="Orientation.DOWN">
-            <td><code>DOWN</code></td>
+            <td><h3 id="Orientation.DOWN" class="add-link hide-from-toc">DOWN</h3></td>
             <td><code>2</code></td>
             <td><p>⮯: The content must be rotated 180 degrees to appear correct.</p>
 
 </td>
         </tr><tr id="Orientation.LEFT">
-            <td><code>LEFT</code></td>
+            <td><h3 id="Orientation.LEFT" class="add-link hide-from-toc">LEFT</h3></td>
             <td><code>3</code></td>
             <td><p>⮫: The content must be rotated 90 degrees left (counter-clockwise) to appear correct.</p>
 
 </td>
         </tr><tr id="Orientation.RIGHT">
-            <td><code>RIGHT</code></td>
+            <td><h3 id="Orientation.RIGHT" class="add-link hide-from-toc">RIGHT</h3></td>
             <td><code>4</code></td>
             <td><p>⮨: The content must be rotated 90 degrees right (clockwise) to appear correct.</p>
 
 </td>
         </tr><tr id="Orientation.UP_FLIPPED">
-            <td><code>UP_FLIPPED</code></td>
+            <td><h3 id="Orientation.UP_FLIPPED" class="add-link hide-from-toc">UP_FLIPPED</h3></td>
             <td><code>5</code></td>
             <td><p>⮭: The content must be flipped horizontally to appear correct.</p>
 
 </td>
         </tr><tr id="Orientation.DOWN_FLIPPED">
-            <td><code>DOWN_FLIPPED</code></td>
+            <td><h3 id="Orientation.DOWN_FLIPPED" class="add-link hide-from-toc">DOWN_FLIPPED</h3></td>
             <td><code>6</code></td>
             <td><p>⮮: The content must be flipped horizontally then rotated 180 degrees to appear correct.</p>
 
 </td>
         </tr><tr id="Orientation.LEFT_FLIPPED">
-            <td><code>LEFT_FLIPPED</code></td>
+            <td><h3 id="Orientation.LEFT_FLIPPED" class="add-link hide-from-toc">LEFT_FLIPPED</h3></td>
             <td><code>7</code></td>
             <td><p>⮪: The content must be flipped horizontally then rotated 90 degrees left (counter-clockwise) to appear correct.</p>
 
 </td>
         </tr><tr id="Orientation.RIGHT_FLIPPED">
-            <td><code>RIGHT_FLIPPED</code></td>
+            <td><h3 id="Orientation.RIGHT_FLIPPED" class="add-link hide-from-toc">RIGHT_FLIPPED</h3></td>
             <td><code>8</code></td>
             <td><p>⮩: The content must be flipped horizontally then rotated 90 degrees right (clockwise) to appear correct.</p>
 
@@ -756,7 +756,7 @@ illustrating the orientation of the stream's encoded data.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Configuration2.streams">
-            <td>1</td>
+            <td><h3 id="Configuration2.streams" class="add-link hide-from-toc">1</h3></td>
             <td><code>streams</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StreamProperties2'>StreamProperties2</a>&gt;[256]</code>
@@ -778,7 +778,7 @@ illustrating the orientation of the stream's encoded data.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FrameInfo2.buffer_index">
-            <td>1</td>
+            <td><h3 id="FrameInfo2.buffer_index" class="add-link hide-from-toc">1</h3></td>
             <td><code>buffer_index</code></td>
             <td>
                 <code>uint32</code>
@@ -788,7 +788,7 @@ buffer collection.</p>
 
 </td>
         </tr><tr id="FrameInfo2.frame_counter">
-            <td>2</td>
+            <td><h3 id="FrameInfo2.frame_counter" class="add-link hide-from-toc">2</h3></td>
             <td><code>frame_counter</code></td>
             <td>
                 <code>uint64</code>
@@ -799,7 +799,7 @@ or generate nominal timestamps using the associated stream's framerate.</p>
 
 </td>
         </tr><tr id="FrameInfo2.timestamp">
-            <td>3</td>
+            <td><h3 id="FrameInfo2.timestamp" class="add-link hide-from-toc">3</h3></td>
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -809,7 +809,7 @@ populating the buffer.</p>
 
 </td>
         </tr><tr id="FrameInfo2.capture_timestamp">
-            <td>4</td>
+            <td><h3 id="FrameInfo2.capture_timestamp" class="add-link hide-from-toc">4</h3></td>
             <td><code>capture_timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -819,7 +819,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 
 </td>
         </tr><tr id="FrameInfo2.release_fence">
-            <td>5</td>
+            <td><h3 id="FrameInfo2.release_fence" class="add-link hide-from-toc">5</h3></td>
             <td><code>release_fence</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -841,7 +841,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamProperties2.image_format">
-            <td>1</td>
+            <td><h3 id="StreamProperties2.image_format" class="add-link hide-from-toc">1</h3></td>
             <td><code>image_format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a></code>
@@ -850,7 +850,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 
 </td>
         </tr><tr id="StreamProperties2.frame_rate">
-            <td>2</td>
+            <td><h3 id="StreamProperties2.frame_rate" class="add-link hide-from-toc">2</h3></td>
             <td><code>frame_rate</code></td>
             <td>
                 <code><a class='link' href='#FrameRate'>FrameRate</a></code>
@@ -859,7 +859,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 
 </td>
         </tr><tr id="StreamProperties2.supports_crop_region">
-            <td>3</td>
+            <td><h3 id="StreamProperties2.supports_crop_region" class="add-link hide-from-toc">3</h3></td>
             <td><code>supports_crop_region</code></td>
             <td>
                 <code>bool</code>
@@ -868,7 +868,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 
 </td>
         </tr><tr id="StreamProperties2.supported_resolutions">
-            <td>4</td>
+            <td><h3 id="StreamProperties2.supported_resolutions" class="add-link hide-from-toc">4</h3></td>
             <td><code>supported_resolutions</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a>&gt;[256]</code>
@@ -891,8 +891,8 @@ reflecting the native resolution specified by |image_format|.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WatchDevicesEvent.existing">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="WatchDevicesEvent.existing">
+            <td><h3 id="WatchDevicesEvent.existing" class="add-link hide-from-toc">1</h3></td>
             <td><code>existing</code></td>
             <td>
                 <code><a class='link' href='#DeviceId'>DeviceId</a></code>
@@ -901,7 +901,7 @@ reflecting the native resolution specified by |image_format|.</p>
 
 </td>
         </tr><tr id="WatchDevicesEvent.added">
-            <td>2</td>
+            <td><h3 id="WatchDevicesEvent.added" class="add-link hide-from-toc">2</h3></td>
             <td><code>added</code></td>
             <td>
                 <code><a class='link' href='#DeviceId'>DeviceId</a></code>
@@ -910,7 +910,7 @@ reflecting the native resolution specified by |image_format|.</p>
 
 </td>
         </tr><tr id="WatchDevicesEvent.removed">
-            <td>3</td>
+            <td><h3 id="WatchDevicesEvent.removed" class="add-link hide-from-toc">3</h3></td>
             <td><code>removed</code></td>
             <td>
                 <code><a class='link' href='#DeviceId'>DeviceId</a></code>

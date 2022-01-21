@@ -607,31 +607,31 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.FILE_NOT_FOUND">
-            <td><code>FILE_NOT_FOUND</code></td>
+            <td><h3 id="ErrorCode.FILE_NOT_FOUND" class="add-link hide-from-toc">FILE_NOT_FOUND</h3></td>
             <td><code>1</code></td>
             <td><p>Key/pairing code not found in storage.</p>
 
 </td>
         </tr><tr id="ErrorCode.CRYPTO_ERROR">
-            <td><code>CRYPTO_ERROR</code></td>
+            <td><h3 id="ErrorCode.CRYPTO_ERROR" class="add-link hide-from-toc">CRYPTO_ERROR</h3></td>
             <td><code>2</code></td>
             <td><p>Error occurred during cryptographic operations.</p>
 
 </td>
         </tr><tr id="ErrorCode.INVALID_ARGUMENT">
-            <td><code>INVALID_ARGUMENT</code></td>
+            <td><h3 id="ErrorCode.INVALID_ARGUMENT" class="add-link hide-from-toc">INVALID_ARGUMENT</h3></td>
             <td><code>3</code></td>
             <td><p>An invalid argument was supplied.</p>
 
 </td>
         </tr><tr id="ErrorCode.INVALID_STATE">
-            <td><code>INVALID_STATE</code></td>
+            <td><h3 id="ErrorCode.INVALID_STATE" class="add-link hide-from-toc">INVALID_STATE</h3></td>
             <td><code>4</code></td>
             <td><p>Weave is in an invalid state to support the operation.</p>
 
 </td>
         </tr><tr id="ErrorCode.UNSPECIFIED_ERROR">
-            <td><code>UNSPECIFIED_ERROR</code></td>
+            <td><h3 id="ErrorCode.UNSPECIFIED_ERROR" class="add-link hide-from-toc">UNSPECIFIED_ERROR</h3></td>
             <td><code>2147483647</code></td>
             <td><p>An unknown or non-specific error occurred.</p>
 
@@ -657,7 +657,7 @@ from <code>false</code> to <code>true</code> as Weave profiles are provisioned.<
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PairingState.is_weave_fully_provisioned">
-            <td>1</td>
+            <td><h3 id="PairingState.is_weave_fully_provisioned" class="add-link hide-from-toc">1</h3></td>
             <td><code>is_weave_fully_provisioned</code></td>
             <td>
                 <code>bool</code>
@@ -667,7 +667,7 @@ has been completed as expected as specified in the configuration.</p>
 
 </td>
         </tr><tr id="PairingState.is_wlan_provisioned">
-            <td>2</td>
+            <td><h3 id="PairingState.is_wlan_provisioned" class="add-link hide-from-toc">2</h3></td>
             <td><code>is_wlan_provisioned</code></td>
             <td>
                 <code>bool</code>
@@ -676,7 +676,7 @@ has been completed as expected as specified in the configuration.</p>
 
 </td>
         </tr><tr id="PairingState.is_thread_provisioned">
-            <td>3</td>
+            <td><h3 id="PairingState.is_thread_provisioned" class="add-link hide-from-toc">3</h3></td>
             <td><code>is_thread_provisioned</code></td>
             <td>
                 <code>bool</code>
@@ -685,7 +685,7 @@ has been completed as expected as specified in the configuration.</p>
 
 </td>
         </tr><tr id="PairingState.is_fabric_provisioned">
-            <td>4</td>
+            <td><h3 id="PairingState.is_fabric_provisioned" class="add-link hide-from-toc">4</h3></td>
             <td><code>is_fabric_provisioned</code></td>
             <td>
                 <code>bool</code>
@@ -694,7 +694,7 @@ has been completed as expected as specified in the configuration.</p>
 
 </td>
         </tr><tr id="PairingState.is_service_provisioned">
-            <td>5</td>
+            <td><h3 id="PairingState.is_service_provisioned" class="add-link hide-from-toc">5</h3></td>
             <td><code>is_service_provisioned</code></td>
             <td>
                 <code>bool</code>
@@ -714,8 +714,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Bootstrap_ImportWeaveConfig_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Bootstrap_ImportWeaveConfig_Result.response">
+            <td><h3 id="Bootstrap_ImportWeaveConfig_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Bootstrap_ImportWeaveConfig_Response'>Bootstrap_ImportWeaveConfig_Response</a></code>
@@ -723,7 +723,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Bootstrap_ImportWeaveConfig_Result.err">
-            <td>2</td>
+            <td><h3 id="Bootstrap_ImportWeaveConfig_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -738,8 +738,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FactoryDataManager_GetPairingCode_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FactoryDataManager_GetPairingCode_Result.response">
+            <td><h3 id="FactoryDataManager_GetPairingCode_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryDataManager_GetPairingCode_Response'>FactoryDataManager_GetPairingCode_Response</a></code>
@@ -747,7 +747,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="FactoryDataManager_GetPairingCode_Result.err">
-            <td>2</td>
+            <td><h3 id="FactoryDataManager_GetPairingCode_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -762,8 +762,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FactoryDataManager_GetWeaveCertificate_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FactoryDataManager_GetWeaveCertificate_Result.response">
+            <td><h3 id="FactoryDataManager_GetWeaveCertificate_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryDataManager_GetWeaveCertificate_Response'>FactoryDataManager_GetWeaveCertificate_Response</a></code>
@@ -771,7 +771,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="FactoryDataManager_GetWeaveCertificate_Result.err">
-            <td>2</td>
+            <td><h3 id="FactoryDataManager_GetWeaveCertificate_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -787,8 +787,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host.hostname">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Host.hostname">
+            <td><h3 id="Host.hostname" class="add-link hide-from-toc">1</h3></td>
             <td><code>hostname</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Hostname'>Hostname</a></code>
@@ -796,7 +796,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Host.ip_address">
-            <td>2</td>
+            <td><h3 id="Host.ip_address" class="add-link hide-from-toc">2</h3></td>
             <td><code>ip_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -811,8 +811,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provisioner_GenerateKeyPair_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provisioner_GenerateKeyPair_Result.response">
+            <td><h3 id="Provisioner_GenerateKeyPair_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provisioner_GenerateKeyPair_Response'>Provisioner_GenerateKeyPair_Response</a></code>
@@ -820,7 +820,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Provisioner_GenerateKeyPair_Result.err">
-            <td>2</td>
+            <td><h3 id="Provisioner_GenerateKeyPair_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -835,8 +835,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Signer_SignHashWithPrivateKey_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Signer_SignHashWithPrivateKey_Result.response">
+            <td><h3 id="Signer_SignHashWithPrivateKey_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Signer_SignHashWithPrivateKey_Response'>Signer_SignHashWithPrivateKey_Response</a></code>
@@ -844,7 +844,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Signer_SignHashWithPrivateKey_Result.err">
-            <td>2</td>
+            <td><h3 id="Signer_SignHashWithPrivateKey_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -859,8 +859,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Signer_SignHash_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Signer_SignHash_Result.response">
+            <td><h3 id="Signer_SignHash_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Signer_SignHash_Response'>Signer_SignHash_Response</a></code>
@@ -868,7 +868,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Signer_SignHash_Result.err">
-            <td>2</td>
+            <td><h3 id="Signer_SignHash_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -883,8 +883,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_GetQrCode_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_GetQrCode_Result.response">
+            <td><h3 id="Stack_GetQrCode_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_GetQrCode_Response'>Stack_GetQrCode_Response</a></code>
@@ -892,7 +892,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Stack_GetQrCode_Result.err">
-            <td>2</td>
+            <td><h3 id="Stack_GetQrCode_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -907,8 +907,8 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_ResetConfig_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Stack_ResetConfig_Result.response">
+            <td><h3 id="Stack_ResetConfig_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_ResetConfig_Response'>Stack_ResetConfig_Response</a></code>
@@ -916,7 +916,7 @@ has been completed as expected as specified in the configuration.</p>
             <td>
 </td>
         </tr><tr id="Stack_ResetConfig_Result.err">
-            <td>2</td>
+            <td><h3 id="Stack_ResetConfig_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -940,25 +940,25 @@ Type: <code>uint16</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ResetConfigFlags.NETWORK_CONFIG">
-            <td>NETWORK_CONFIG</td>
+            <td><h3 id="ResetConfigFlags.NETWORK_CONFIG" class="add-link hide-from-toc">NETWORK_CONFIG</h3></td>
             <td>1</td>
             <td><p>Reset network configuration information.</p>
 
 </td>
         </tr><tr id="ResetConfigFlags.FABRIC_CONFIG">
-            <td>FABRIC_CONFIG</td>
+            <td><h3 id="ResetConfigFlags.FABRIC_CONFIG" class="add-link hide-from-toc">FABRIC_CONFIG</h3></td>
             <td>2</td>
             <td><p>Reset fabric configuration information.</p>
 
 </td>
         </tr><tr id="ResetConfigFlags.SERVICE_CONFIG">
-            <td>SERVICE_CONFIG</td>
+            <td><h3 id="ResetConfigFlags.SERVICE_CONFIG" class="add-link hide-from-toc">SERVICE_CONFIG</h3></td>
             <td>4</td>
             <td><p>Reset service configuration information.</p>
 
 </td>
         </tr><tr id="ResetConfigFlags.OPERATIONAL_CREDENTIALS">
-            <td>OPERATIONAL_CREDENTIALS</td>
+            <td><h3 id="ResetConfigFlags.OPERATIONAL_CREDENTIALS" class="add-link hide-from-toc">OPERATIONAL_CREDENTIALS</h3></td>
             <td>8</td>
             <td><p>Reset device operational credentials.</p>
 

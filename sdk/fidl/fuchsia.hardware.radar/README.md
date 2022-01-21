@@ -403,19 +403,19 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StatusCode.UNSPECIFIED">
-            <td><code>UNSPECIFIED</code></td>
+            <td><h3 id="StatusCode.UNSPECIFIED" class="add-link hide-from-toc">UNSPECIFIED</h3></td>
             <td><code>0</code></td>
             <td><p>An unspecified error occurred (generally should not be used).</p>
 
 </td>
         </tr><tr id="StatusCode.SUCCESS">
-            <td><code>SUCCESS</code></td>
+            <td><h3 id="StatusCode.SUCCESS" class="add-link hide-from-toc">SUCCESS</h3></td>
             <td><code>1</code></td>
             <td><p>The request completed successfully.</p>
 
 </td>
         </tr><tr id="StatusCode.ALREADY_BOUND">
-            <td><code>ALREADY_BOUND</code></td>
+            <td><h3 id="StatusCode.ALREADY_BOUND" class="add-link hide-from-toc">ALREADY_BOUND</h3></td>
             <td><code>2</code></td>
             <td><p><code>Connect()</code> was called but the driver is busy handling another client.
 The other client will have to close its channel for the driver to become
@@ -423,63 +423,63 @@ available again.</p>
 
 </td>
         </tr><tr id="StatusCode.BIND_ERROR">
-            <td><code>BIND_ERROR</code></td>
+            <td><h3 id="StatusCode.BIND_ERROR" class="add-link hide-from-toc">BIND_ERROR</h3></td>
             <td><code>3</code></td>
             <td><p><code>Connect()</code> encountered an error trying to bind to the provided server
 channel.</p>
 
 </td>
         </tr><tr id="StatusCode.INVALID_ARGS">
-            <td><code>INVALID_ARGS</code></td>
+            <td><h3 id="StatusCode.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>4</code></td>
             <td><p>The vectors passed to <code>RegisterVmos()</code> did not have the same size.</p>
 
 </td>
         </tr><tr id="StatusCode.VMO_BAD_HANDLE">
-            <td><code>VMO_BAD_HANDLE</code></td>
+            <td><h3 id="StatusCode.VMO_BAD_HANDLE" class="add-link hide-from-toc">VMO_BAD_HANDLE</h3></td>
             <td><code>5</code></td>
             <td><p>A VMO handle was invalid.</p>
 
 </td>
         </tr><tr id="StatusCode.VMO_ALREADY_REGISTERED">
-            <td><code>VMO_ALREADY_REGISTERED</code></td>
+            <td><h3 id="StatusCode.VMO_ALREADY_REGISTERED" class="add-link hide-from-toc">VMO_ALREADY_REGISTERED</h3></td>
             <td><code>6</code></td>
             <td><p>A VMO was already registered with this ID.</p>
 
 </td>
         </tr><tr id="StatusCode.VMO_NOT_FOUND">
-            <td><code>VMO_NOT_FOUND</code></td>
+            <td><h3 id="StatusCode.VMO_NOT_FOUND" class="add-link hide-from-toc">VMO_NOT_FOUND</h3></td>
             <td><code>7</code></td>
             <td><p>No registered VMO was found for the given ID.</p>
 
 </td>
         </tr><tr id="StatusCode.VMO_ACCESS_DENIED">
-            <td><code>VMO_ACCESS_DENIED</code></td>
+            <td><h3 id="StatusCode.VMO_ACCESS_DENIED" class="add-link hide-from-toc">VMO_ACCESS_DENIED</h3></td>
             <td><code>8</code></td>
             <td><p>A client VMO could not be written to or mapped due to insufficient
 permissions.</p>
 
 </td>
         </tr><tr id="StatusCode.VMO_TOO_SMALL">
-            <td><code>VMO_TOO_SMALL</code></td>
+            <td><h3 id="StatusCode.VMO_TOO_SMALL" class="add-link hide-from-toc">VMO_TOO_SMALL</h3></td>
             <td><code>9</code></td>
             <td><p>A client VMO was smaller than the burst size (see <code>GetBurstSize()</code>).</p>
 
 </td>
         </tr><tr id="StatusCode.OUT_OF_VMOS">
-            <td><code>OUT_OF_VMOS</code></td>
+            <td><h3 id="StatusCode.OUT_OF_VMOS" class="add-link hide-from-toc">OUT_OF_VMOS</h3></td>
             <td><code>10</code></td>
             <td><p>A burst was received, but no unlocked VMOs are available.</p>
 
 </td>
         </tr><tr id="StatusCode.SENSOR_TIMEOUT">
-            <td><code>SENSOR_TIMEOUT</code></td>
+            <td><h3 id="StatusCode.SENSOR_TIMEOUT" class="add-link hide-from-toc">SENSOR_TIMEOUT</h3></td>
             <td><code>11</code></td>
             <td><p>A burst was not received within the expected window.</p>
 
 </td>
         </tr><tr id="StatusCode.SENSOR_ERROR">
-            <td><code>SENSOR_ERROR</code></td>
+            <td><h3 id="StatusCode.SENSOR_ERROR" class="add-link hide-from-toc">SENSOR_ERROR</h3></td>
             <td><code>12</code></td>
             <td><p>An unspecified driver or sensor error was encountered.</p>
 
@@ -498,8 +498,8 @@ permissions.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReaderProvider_Connect_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReaderProvider_Connect_Result.response">
+            <td><h3 id="RadarBurstReaderProvider_Connect_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReaderProvider_Connect_Response'>RadarBurstReaderProvider_Connect_Response</a></code>
@@ -507,7 +507,7 @@ permissions.</p>
             <td>
 </td>
         </tr><tr id="RadarBurstReaderProvider_Connect_Result.err">
-            <td>2</td>
+            <td><h3 id="RadarBurstReaderProvider_Connect_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>
@@ -522,8 +522,8 @@ permissions.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_OnBurst_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_OnBurst_Result.response">
+            <td><h3 id="RadarBurstReader_OnBurst_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReader_OnBurst_Response'>RadarBurstReader_OnBurst_Response</a></code>
@@ -531,7 +531,7 @@ permissions.</p>
             <td>
 </td>
         </tr><tr id="RadarBurstReader_OnBurst_Result.err">
-            <td>2</td>
+            <td><h3 id="RadarBurstReader_OnBurst_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>
@@ -546,8 +546,8 @@ permissions.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_RegisterVmos_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_RegisterVmos_Result.response">
+            <td><h3 id="RadarBurstReader_RegisterVmos_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReader_RegisterVmos_Response'>RadarBurstReader_RegisterVmos_Response</a></code>
@@ -555,7 +555,7 @@ permissions.</p>
             <td>
 </td>
         </tr><tr id="RadarBurstReader_RegisterVmos_Result.err">
-            <td>2</td>
+            <td><h3 id="RadarBurstReader_RegisterVmos_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>
@@ -570,8 +570,8 @@ permissions.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_UnregisterVmos_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RadarBurstReader_UnregisterVmos_Result.response">
+            <td><h3 id="RadarBurstReader_UnregisterVmos_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadarBurstReader_UnregisterVmos_Response'>RadarBurstReader_UnregisterVmos_Response</a></code>
@@ -579,7 +579,7 @@ permissions.</p>
             <td>
 </td>
         </tr><tr id="RadarBurstReader_UnregisterVmos_Result.err">
-            <td>2</td>
+            <td><h3 id="RadarBurstReader_UnregisterVmos_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StatusCode'>StatusCode</a></code>

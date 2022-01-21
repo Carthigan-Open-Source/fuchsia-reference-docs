@@ -1609,13 +1609,13 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DaiFrameFormatStandard.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="DaiFrameFormatStandard.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
             <td><p>No frame format as in samples without a frame sync like PDM.</p>
 
 </td>
         </tr><tr id="DaiFrameFormatStandard.I2S">
-            <td><code>I2S</code></td>
+            <td><h3 id="DaiFrameFormatStandard.I2S" class="add-link hide-from-toc">I2S</h3></td>
             <td><code>2</code></td>
             <td><p>Format as specified in the I2S specification (left justified, 2 channels, 32 bits per
 channel, frame sync stays low for the left channel and high for the right channel, data
@@ -1623,7 +1623,7 @@ starts one clock cycle after frame sync changes clocked out at the falling edge 
 
 </td>
         </tr><tr id="DaiFrameFormatStandard.STEREO_LEFT">
-            <td><code>STEREO_LEFT</code></td>
+            <td><h3 id="DaiFrameFormatStandard.STEREO_LEFT" class="add-link hide-from-toc">STEREO_LEFT</h3></td>
             <td><code>3</code></td>
             <td><p>Left justified, 2 channels. Data starts at frame sync changes from low to high clocked out
 at the falling edge of sclk. The frame sync must stay high for bits_per_channel bits for the
@@ -1631,14 +1631,14 @@ first channel and low for bits_per_channel bits for the second channel.</p>
 
 </td>
         </tr><tr id="DaiFrameFormatStandard.STEREO_RIGHT">
-            <td><code>STEREO_RIGHT</code></td>
+            <td><h3 id="DaiFrameFormatStandard.STEREO_RIGHT" class="add-link hide-from-toc">STEREO_RIGHT</h3></td>
             <td><code>4</code></td>
             <td><p>Right justified, 2 channels. The frame sync must stay high for bits_per_channel bits for the
 first channel and low for bits_per_channel bits for the second channel.</p>
 
 </td>
         </tr><tr id="DaiFrameFormatStandard.TDM1">
-            <td><code>TDM1</code></td>
+            <td><h3 id="DaiFrameFormatStandard.TDM1" class="add-link hide-from-toc">TDM1</h3></td>
             <td><code>5</code></td>
             <td><p>Left justified, variable number of channels, data starts at frame sync changes from low to
 high clocked out at the rising edge of sclk. The frame sync must stay high for exactly 1
@@ -1657,25 +1657,25 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DaiSampleFormat.PDM">
-            <td><code>PDM</code></td>
+            <td><h3 id="DaiSampleFormat.PDM" class="add-link hide-from-toc">PDM</h3></td>
             <td><code>1</code></td>
             <td><p>Pulse Density Modulation samples.</p>
 
 </td>
         </tr><tr id="DaiSampleFormat.PCM_SIGNED">
-            <td><code>PCM_SIGNED</code></td>
+            <td><h3 id="DaiSampleFormat.PCM_SIGNED" class="add-link hide-from-toc">PCM_SIGNED</h3></td>
             <td><code>2</code></td>
             <td><p>Signed Linear Pulse Code Modulation samples at the host endianness.</p>
 
 </td>
         </tr><tr id="DaiSampleFormat.PCM_UNSIGNED">
-            <td><code>PCM_UNSIGNED</code></td>
+            <td><h3 id="DaiSampleFormat.PCM_UNSIGNED" class="add-link hide-from-toc">PCM_UNSIGNED</h3></td>
             <td><code>3</code></td>
             <td><p>Unsigned Linear Pulse Code Modulation samples at the host endianness.</p>
 
 </td>
         </tr><tr id="DaiSampleFormat.PCM_FLOAT">
-            <td><code>PCM_FLOAT</code></td>
+            <td><h3 id="DaiSampleFormat.PCM_FLOAT" class="add-link hide-from-toc">PCM_FLOAT</h3></td>
             <td><code>4</code></td>
             <td><p>Floating point samples IEEE-754 encoded.</p>
 
@@ -1693,13 +1693,13 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GainType.DECIBELS">
-            <td><code>DECIBELS</code></td>
+            <td><h3 id="GainType.DECIBELS" class="add-link hide-from-toc">DECIBELS</h3></td>
             <td><code>1</code></td>
             <td><p>Gain specified in dB, for example -103.0dB or +3.2dB.</p>
 
 </td>
         </tr><tr id="GainType.PERCENT">
-            <td><code>PERCENT</code></td>
+            <td><h3 id="GainType.PERCENT" class="add-link hide-from-toc">PERCENT</h3></td>
             <td><code>2</code></td>
             <td><p>Gain specified as a percentage, for example 10.0% or 80.5%.</p>
 
@@ -1716,13 +1716,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GetVmoError.INVALID_ARGS">
-            <td><code>INVALID_ARGS</code></td>
+            <td><h3 id="GetVmoError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>1</code></td>
             <td><p>The ring buffer setup failed due to an invalid argument, e.g. min_frames is too big.</p>
 
 </td>
         </tr><tr id="GetVmoError.INTERNAL_ERROR">
-            <td><code>INTERNAL_ERROR</code></td>
+            <td><h3 id="GetVmoError.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
             <td><code>2</code></td>
             <td><p>The ring buffer setup failed due to an internal error.</p>
 
@@ -1739,13 +1739,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PlugDetectCapabilities.HARDWIRED">
-            <td><code>HARDWIRED</code></td>
+            <td><h3 id="PlugDetectCapabilities.HARDWIRED" class="add-link hide-from-toc">HARDWIRED</h3></td>
             <td><code>0</code></td>
             <td><p>Stream is hardwired (will always be plugged in).</p>
 
 </td>
         </tr><tr id="PlugDetectCapabilities.CAN_ASYNC_NOTIFY">
-            <td><code>CAN_ASYNC_NOTIFY</code></td>
+            <td><h3 id="PlugDetectCapabilities.CAN_ASYNC_NOTIFY" class="add-link hide-from-toc">CAN_ASYNC_NOTIFY</h3></td>
             <td><code>1</code></td>
             <td><p>Stream is able to asynchronously notify of plug state changes.</p>
 
@@ -1762,38 +1762,38 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProcessingElementType.VENDOR_SPECIFIC">
-            <td><code>VENDOR_SPECIFIC</code></td>
+            <td><h3 id="ProcessingElementType.VENDOR_SPECIFIC" class="add-link hide-from-toc">VENDOR_SPECIFIC</h3></td>
             <td><code>1</code></td>
             <td><p>Vendor Specific. A type of processing element not covered by any subsequent type definition.</p>
 
 </td>
         </tr><tr id="ProcessingElementType.END_POINT">
-            <td><code>END_POINT</code></td>
+            <td><h3 id="ProcessingElementType.END_POINT" class="add-link hide-from-toc">END_POINT</h3></td>
             <td><code>2</code></td>
             <td><p>Define pipelines start/end.</p>
 
 </td>
         </tr><tr id="ProcessingElementType.CONNECTION_POINT">
-            <td><code>CONNECTION_POINT</code></td>
+            <td><h3 id="ProcessingElementType.CONNECTION_POINT" class="add-link hide-from-toc">CONNECTION_POINT</h3></td>
             <td><code>3</code></td>
             <td><p>Controls pipelines channel mixing and routing.</p>
 
 </td>
         </tr><tr id="ProcessingElementType.GAIN">
-            <td><code>GAIN</code></td>
+            <td><h3 id="ProcessingElementType.GAIN" class="add-link hide-from-toc">GAIN</h3></td>
             <td><code>4</code></td>
             <td><p>Gain control, a.k.a. Volume control.</p>
 
 </td>
         </tr><tr id="ProcessingElementType.AUTOMATIC_GAIN_CONTROL">
-            <td><code>AUTOMATIC_GAIN_CONTROL</code></td>
+            <td><h3 id="ProcessingElementType.AUTOMATIC_GAIN_CONTROL" class="add-link hide-from-toc">AUTOMATIC_GAIN_CONTROL</h3></td>
             <td><code>5</code></td>
             <td><p>Automatic Gain Control.
 Automatically maintains a suitable signal level regardless of varitation of its input.</p>
 
 </td>
         </tr><tr id="ProcessingElementType.AUTOMATIC_GAIN_LIMITER">
-            <td><code>AUTOMATIC_GAIN_LIMITER</code></td>
+            <td><h3 id="ProcessingElementType.AUTOMATIC_GAIN_LIMITER" class="add-link hide-from-toc">AUTOMATIC_GAIN_LIMITER</h3></td>
             <td><code>6</code></td>
             <td><p>Automatic Gain Limiter.
 Automatically maintains a signal level below a level specified.
@@ -1801,7 +1801,7 @@ Input below the level is unaffected, and peaks above the level are attenuated.</
 
 </td>
         </tr><tr id="ProcessingElementType.DYNAMIC_RANGE_COMPRESSION">
-            <td><code>DYNAMIC_RANGE_COMPRESSION</code></td>
+            <td><h3 id="ProcessingElementType.DYNAMIC_RANGE_COMPRESSION" class="add-link hide-from-toc">DYNAMIC_RANGE_COMPRESSION</h3></td>
             <td><code>7</code></td>
             <td><p>Dynamic Range Compression.
 Reduces the dynamic range by lowering higher signal levels and increasing lower signal
@@ -1809,25 +1809,25 @@ levels.</p>
 
 </td>
         </tr><tr id="ProcessingElementType.MUTE">
-            <td><code>MUTE</code></td>
+            <td><h3 id="ProcessingElementType.MUTE" class="add-link hide-from-toc">MUTE</h3></td>
             <td><code>8</code></td>
             <td><p>Mute.</p>
 
 </td>
         </tr><tr id="ProcessingElementType.DELAY">
-            <td><code>DELAY</code></td>
+            <td><h3 id="ProcessingElementType.DELAY" class="add-link hide-from-toc">DELAY</h3></td>
             <td><code>9</code></td>
             <td><p>Delay.</p>
 
 </td>
         </tr><tr id="ProcessingElementType.EQUALIZER">
-            <td><code>EQUALIZER</code></td>
+            <td><h3 id="ProcessingElementType.EQUALIZER" class="add-link hide-from-toc">EQUALIZER</h3></td>
             <td><code>10</code></td>
             <td><p>Equalizer.</p>
 
 </td>
         </tr><tr id="ProcessingElementType.SAMPLE_RATE_CONVERSION">
-            <td><code>SAMPLE_RATE_CONVERSION</code></td>
+            <td><h3 id="ProcessingElementType.SAMPLE_RATE_CONVERSION" class="add-link hide-from-toc">SAMPLE_RATE_CONVERSION</h3></td>
             <td><code>11</code></td>
             <td><p>Sample Rate Conversion.</p>
 
@@ -1844,19 +1844,19 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SampleFormat.PCM_SIGNED">
-            <td><code>PCM_SIGNED</code></td>
+            <td><h3 id="SampleFormat.PCM_SIGNED" class="add-link hide-from-toc">PCM_SIGNED</h3></td>
             <td><code>1</code></td>
             <td><p>Signed Linear Pulse Code Modulation samples at the host endianness.</p>
 
 </td>
         </tr><tr id="SampleFormat.PCM_UNSIGNED">
-            <td><code>PCM_UNSIGNED</code></td>
+            <td><h3 id="SampleFormat.PCM_UNSIGNED" class="add-link hide-from-toc">PCM_UNSIGNED</h3></td>
             <td><code>2</code></td>
             <td><p>Unsigned Linear Pulse Code Modulation samples at the host endianness.</p>
 
 </td>
         </tr><tr id="SampleFormat.PCM_FLOAT">
-            <td><code>PCM_FLOAT</code></td>
+            <td><h3 id="SampleFormat.PCM_FLOAT" class="add-link hide-from-toc">PCM_FLOAT</h3></td>
             <td><code>3</code></td>
             <td><p>Floating point samples IEEE-754 encoded.</p>
 
@@ -1878,7 +1878,7 @@ Type: <code>uint8</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ChannelAttributes.min_frequency">
-            <td>1</td>
+            <td><h3 id="ChannelAttributes.min_frequency" class="add-link hide-from-toc">1</h3></td>
             <td><code>min_frequency</code></td>
             <td>
                 <code>uint32</code>
@@ -1891,7 +1891,7 @@ to express tolerances related to this.</p>
 
 </td>
         </tr><tr id="ChannelAttributes.max_frequency">
-            <td>2</td>
+            <td><h3 id="ChannelAttributes.max_frequency" class="add-link hide-from-toc">2</h3></td>
             <td><code>max_frequency</code></td>
             <td>
                 <code>uint32</code>
@@ -1916,7 +1916,7 @@ to express tolerances related to this.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ChannelSet.attributes">
-            <td>1</td>
+            <td><h3 id="ChannelSet.attributes" class="add-link hide-from-toc">1</h3></td>
             <td><code>attributes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ChannelAttributes'>ChannelAttributes</a>&gt;[64]</code>
@@ -1940,7 +1940,7 @@ Each element of the vector defines attributes of a single channel.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CodecFormatInfo.external_delay">
-            <td>1</td>
+            <td><h3 id="CodecFormatInfo.external_delay" class="add-link hide-from-toc">1</h3></td>
             <td><code>external_delay</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -1952,7 +1952,7 @@ If not included <code>external_delay</code> is unknown.</p>
 
 </td>
         </tr><tr id="CodecFormatInfo.turn_on_delay">
-            <td>2</td>
+            <td><h3 id="CodecFormatInfo.turn_on_delay" class="add-link hide-from-toc">2</h3></td>
             <td><code>turn_on_delay</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -1966,7 +1966,7 @@ If not included <code>turn_on_delay</code> is unknown.</p>
 
 </td>
         </tr><tr id="CodecFormatInfo.turn_off_delay">
-            <td>3</td>
+            <td><h3 id="CodecFormatInfo.turn_off_delay" class="add-link hide-from-toc">3</h3></td>
             <td><code>turn_off_delay</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -1992,7 +1992,7 @@ If not included <code>turn_off_delay</code> is unknown.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DaiProperties.is_input">
-            <td>1</td>
+            <td><h3 id="DaiProperties.is_input" class="add-link hide-from-toc">1</h3></td>
             <td><code>is_input</code></td>
             <td>
                 <code>bool</code>
@@ -2001,7 +2001,7 @@ If not included <code>turn_off_delay</code> is unknown.</p>
 
 </td>
         </tr><tr id="DaiProperties.manufacturer">
-            <td>2</td>
+            <td><h3 id="DaiProperties.manufacturer" class="add-link hide-from-toc">2</h3></td>
             <td><code>manufacturer</code></td>
             <td>
                 <code>string[256]</code>
@@ -2011,7 +2011,7 @@ unspecified.</p>
 
 </td>
         </tr><tr id="DaiProperties.product_name">
-            <td>3</td>
+            <td><h3 id="DaiProperties.product_name" class="add-link hide-from-toc">3</h3></td>
             <td><code>product_name</code></td>
             <td>
                 <code>string[256]</code>
@@ -2033,7 +2033,7 @@ unspecified.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Format.pcm_format">
-            <td>1</td>
+            <td><h3 id="Format.pcm_format" class="add-link hide-from-toc">1</h3></td>
             <td><code>pcm_format</code></td>
             <td>
                 <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
@@ -2055,7 +2055,7 @@ unspecified.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GainFormat.type">
-            <td>1</td>
+            <td><h3 id="GainFormat.type" class="add-link hide-from-toc">1</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#GainType'>GainType</a></code>
@@ -2064,7 +2064,7 @@ unspecified.</p>
 
 </td>
         </tr><tr id="GainFormat.min_gain">
-            <td>2</td>
+            <td><h3 id="GainFormat.min_gain" class="add-link hide-from-toc">2</h3></td>
             <td><code>min_gain</code></td>
             <td>
                 <code>float32</code>
@@ -2073,7 +2073,7 @@ unspecified.</p>
 
 </td>
         </tr><tr id="GainFormat.max_gain">
-            <td>3</td>
+            <td><h3 id="GainFormat.max_gain" class="add-link hide-from-toc">3</h3></td>
             <td><code>max_gain</code></td>
             <td>
                 <code>float32</code>
@@ -2082,7 +2082,7 @@ unspecified.</p>
 
 </td>
         </tr><tr id="GainFormat.gain_step">
-            <td>4</td>
+            <td><h3 id="GainFormat.gain_step" class="add-link hide-from-toc">4</h3></td>
             <td><code>gain_step</code></td>
             <td>
                 <code>float32</code>
@@ -2093,7 +2093,7 @@ Required.</p>
 
 </td>
         </tr><tr id="GainFormat.can_mute">
-            <td>5</td>
+            <td><h3 id="GainFormat.can_mute" class="add-link hide-from-toc">5</h3></td>
             <td><code>can_mute</code></td>
             <td>
                 <code>bool</code>
@@ -2102,7 +2102,7 @@ Required.</p>
 
 </td>
         </tr><tr id="GainFormat.can_agc">
-            <td>6</td>
+            <td><h3 id="GainFormat.can_agc" class="add-link hide-from-toc">6</h3></td>
             <td><code>can_agc</code></td>
             <td>
                 <code>bool</code>
@@ -2124,7 +2124,7 @@ Required.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GainState.muted">
-            <td>1</td>
+            <td><h3 id="GainState.muted" class="add-link hide-from-toc">1</h3></td>
             <td><code>muted</code></td>
             <td>
                 <code>bool</code>
@@ -2133,7 +2133,7 @@ Required.</p>
 
 </td>
         </tr><tr id="GainState.agc_enabled">
-            <td>2</td>
+            <td><h3 id="GainState.agc_enabled" class="add-link hide-from-toc">2</h3></td>
             <td><code>agc_enabled</code></td>
             <td>
                 <code>bool</code>
@@ -2142,7 +2142,7 @@ Required.</p>
 
 </td>
         </tr><tr id="GainState.gain_db">
-            <td>3</td>
+            <td><h3 id="GainState.gain_db" class="add-link hide-from-toc">3</h3></td>
             <td><code>gain_db</code></td>
             <td>
                 <code>float32</code>
@@ -2163,7 +2163,7 @@ Required.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="HealthState.healthy">
-            <td>1</td>
+            <td><h3 id="HealthState.healthy" class="add-link hide-from-toc">1</h3></td>
             <td><code>healthy</code></td>
             <td>
                 <code>bool</code>
@@ -2194,7 +2194,7 @@ For more detailed information see <a href="https://fuchsia.dev/fuchsia-src/conce
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PcmSupportedFormats.channel_sets">
-            <td>1</td>
+            <td><h3 id="PcmSupportedFormats.channel_sets" class="add-link hide-from-toc">1</h3></td>
             <td><code>channel_sets</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ChannelSet'>ChannelSet</a>&gt;[64]</code>
@@ -2206,7 +2206,7 @@ Only one <code>ChannelSet</code> is allowed for each unique number of channels.<
 
 </td>
         </tr><tr id="PcmSupportedFormats.sample_formats">
-            <td>2</td>
+            <td><h3 id="PcmSupportedFormats.sample_formats" class="add-link hide-from-toc">2</h3></td>
             <td><code>sample_formats</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SampleFormat'>SampleFormat</a>&gt;[3]</code>
@@ -2215,7 +2215,7 @@ Only one <code>ChannelSet</code> is allowed for each unique number of channels.<
 
 </td>
         </tr><tr id="PcmSupportedFormats.bytes_per_sample">
-            <td>3</td>
+            <td><h3 id="PcmSupportedFormats.bytes_per_sample" class="add-link hide-from-toc">3</h3></td>
             <td><code>bytes_per_sample</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8]</code>
@@ -2226,7 +2226,7 @@ Required.</p>
 
 </td>
         </tr><tr id="PcmSupportedFormats.valid_bits_per_sample">
-            <td>4</td>
+            <td><h3 id="PcmSupportedFormats.valid_bits_per_sample" class="add-link hide-from-toc">4</h3></td>
             <td><code>valid_bits_per_sample</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8]</code>
@@ -2237,7 +2237,7 @@ additional bits will be ignored. Required.</p>
 
 </td>
         </tr><tr id="PcmSupportedFormats.frame_rates">
-            <td>5</td>
+            <td><h3 id="PcmSupportedFormats.frame_rates" class="add-link hide-from-toc">5</h3></td>
             <td><code>frame_rates</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[64]</code>
@@ -2259,7 +2259,7 @@ additional bits will be ignored. Required.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlugState.plugged">
-            <td>1</td>
+            <td><h3 id="PlugState.plugged" class="add-link hide-from-toc">1</h3></td>
             <td><code>plugged</code></td>
             <td>
                 <code>bool</code>
@@ -2268,7 +2268,7 @@ additional bits will be ignored. Required.</p>
 
 </td>
         </tr><tr id="PlugState.plug_state_time">
-            <td>2</td>
+            <td><h3 id="PlugState.plug_state_time" class="add-link hide-from-toc">2</h3></td>
             <td><code>plug_state_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -2289,7 +2289,7 @@ additional bits will be ignored. Required.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProcessingElement.id">
-            <td>1</td>
+            <td><h3 id="ProcessingElement.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -2300,7 +2300,7 @@ Required.</p>
 
 </td>
         </tr><tr id="ProcessingElement.type">
-            <td>2</td>
+            <td><h3 id="ProcessingElement.type" class="add-link hide-from-toc">2</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ProcessingElementType'>ProcessingElementType</a></code>
@@ -2309,7 +2309,7 @@ Required.</p>
 
 </td>
         </tr><tr id="ProcessingElement.parameters">
-            <td>3</td>
+            <td><h3 id="ProcessingElement.parameters" class="add-link hide-from-toc">3</h3></td>
             <td><code>parameters</code></td>
             <td>
                 <code><a class='link' href='#ProcessingElementParameters'>ProcessingElementParameters</a></code>
@@ -2318,7 +2318,7 @@ Required.</p>
 
 </td>
         </tr><tr id="ProcessingElement.is_enabled">
-            <td>4</td>
+            <td><h3 id="ProcessingElement.is_enabled" class="add-link hide-from-toc">4</h3></td>
             <td><code>is_enabled</code></td>
             <td>
                 <code>bool</code>
@@ -2328,7 +2328,7 @@ If not included or false, the processing element is disabled.</p>
 
 </td>
         </tr><tr id="ProcessingElement.can_disable">
-            <td>5</td>
+            <td><h3 id="ProcessingElement.can_disable" class="add-link hide-from-toc">5</h3></td>
             <td><code>can_disable</code></td>
             <td>
                 <code>bool</code>
@@ -2338,7 +2338,7 @@ If not included or false, the processing element is always enabled.</p>
 
 </td>
         </tr><tr id="ProcessingElement.latency">
-            <td>6</td>
+            <td><h3 id="ProcessingElement.latency" class="add-link hide-from-toc">6</h3></td>
             <td><code>latency</code></td>
             <td>
                 <code><a class='link' href='#Latency'>Latency</a></code>
@@ -2347,7 +2347,7 @@ If not included or false, the processing element is always enabled.</p>
 
 </td>
         </tr><tr id="ProcessingElement.description">
-            <td>7</td>
+            <td><h3 id="ProcessingElement.description" class="add-link hide-from-toc">7</h3></td>
             <td><code>description</code></td>
             <td>
                 <code>string[256]</code>
@@ -2368,7 +2368,7 @@ If not included or false, the processing element is always enabled.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProcessingElementControl.control">
-            <td>1</td>
+            <td><h3 id="ProcessingElementControl.control" class="add-link hide-from-toc">1</h3></td>
             <td><code>control</code></td>
             <td>
                 <code><a class='link' href='#ProcessingElementControlParameters'>ProcessingElementControlParameters</a></code>
@@ -2377,7 +2377,7 @@ If not included or false, the processing element is always enabled.</p>
 
 </td>
         </tr><tr id="ProcessingElementControl.enabled">
-            <td>2</td>
+            <td><h3 id="ProcessingElementControl.enabled" class="add-link hide-from-toc">2</h3></td>
             <td><code>enabled</code></td>
             <td>
                 <code>bool</code>
@@ -2401,7 +2401,7 @@ Required.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RingBufferProperties.external_delay">
-            <td>1</td>
+            <td><h3 id="RingBufferProperties.external_delay" class="add-link hide-from-toc">1</h3></td>
             <td><code>external_delay</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -2413,7 +2413,7 @@ If not included <code>external_delay</code> is unknown.</p>
 
 </td>
         </tr><tr id="RingBufferProperties.fifo_depth">
-            <td>2</td>
+            <td><h3 id="RingBufferProperties.fifo_depth" class="add-link hide-from-toc">2</h3></td>
             <td><code>fifo_depth</code></td>
             <td>
                 <code>uint32</code>
@@ -2447,7 +2447,7 @@ in this API.</p>
 
 </td>
         </tr><tr id="RingBufferProperties.needs_cache_flush_or_invalidate">
-            <td>3</td>
+            <td><h3 id="RingBufferProperties.needs_cache_flush_or_invalidate" class="add-link hide-from-toc">3</h3></td>
             <td><code>needs_cache_flush_or_invalidate</code></td>
             <td>
                 <code>bool</code>
@@ -2458,7 +2458,7 @@ buffer will need to be invalidated before read (in the case of capture). Require
 
 </td>
         </tr><tr id="RingBufferProperties.turn_on_delay">
-            <td>4</td>
+            <td><h3 id="RingBufferProperties.turn_on_delay" class="add-link hide-from-toc">4</h3></td>
             <td><code>turn_on_delay</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -2493,7 +2493,7 @@ If not included <code>turn_on_delay</code> is unknown.</li>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamProperties.unique_id">
-            <td>1</td>
+            <td><h3 id="StreamProperties.unique_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>unique_id</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -2502,7 +2502,7 @@ If not included <code>turn_on_delay</code> is unknown.</li>
 
 </td>
         </tr><tr id="StreamProperties.is_input">
-            <td>2</td>
+            <td><h3 id="StreamProperties.is_input" class="add-link hide-from-toc">2</h3></td>
             <td><code>is_input</code></td>
             <td>
                 <code>bool</code>
@@ -2511,7 +2511,7 @@ If not included <code>turn_on_delay</code> is unknown.</li>
 
 </td>
         </tr><tr id="StreamProperties.can_mute">
-            <td>3</td>
+            <td><h3 id="StreamProperties.can_mute" class="add-link hide-from-toc">3</h3></td>
             <td><code>can_mute</code></td>
             <td>
                 <code>bool</code>
@@ -2520,7 +2520,7 @@ If not included <code>turn_on_delay</code> is unknown.</li>
 
 </td>
         </tr><tr id="StreamProperties.can_agc">
-            <td>4</td>
+            <td><h3 id="StreamProperties.can_agc" class="add-link hide-from-toc">4</h3></td>
             <td><code>can_agc</code></td>
             <td>
                 <code>bool</code>
@@ -2529,7 +2529,7 @@ If not included <code>turn_on_delay</code> is unknown.</li>
 
 </td>
         </tr><tr id="StreamProperties.min_gain_db">
-            <td>5</td>
+            <td><h3 id="StreamProperties.min_gain_db" class="add-link hide-from-toc">5</h3></td>
             <td><code>min_gain_db</code></td>
             <td>
                 <code>float32</code>
@@ -2538,7 +2538,7 @@ If not included <code>turn_on_delay</code> is unknown.</li>
 
 </td>
         </tr><tr id="StreamProperties.max_gain_db">
-            <td>6</td>
+            <td><h3 id="StreamProperties.max_gain_db" class="add-link hide-from-toc">6</h3></td>
             <td><code>max_gain_db</code></td>
             <td>
                 <code>float32</code>
@@ -2547,7 +2547,7 @@ If not included <code>turn_on_delay</code> is unknown.</li>
 
 </td>
         </tr><tr id="StreamProperties.gain_step_db">
-            <td>7</td>
+            <td><h3 id="StreamProperties.gain_step_db" class="add-link hide-from-toc">7</h3></td>
             <td><code>gain_step_db</code></td>
             <td>
                 <code>float32</code>
@@ -2558,7 +2558,7 @@ Required.</p>
 
 </td>
         </tr><tr id="StreamProperties.plug_detect_capabilities">
-            <td>8</td>
+            <td><h3 id="StreamProperties.plug_detect_capabilities" class="add-link hide-from-toc">8</h3></td>
             <td><code>plug_detect_capabilities</code></td>
             <td>
                 <code><a class='link' href='#PlugDetectCapabilities'>PlugDetectCapabilities</a></code>
@@ -2567,7 +2567,7 @@ Required.</p>
 
 </td>
         </tr><tr id="StreamProperties.manufacturer">
-            <td>9</td>
+            <td><h3 id="StreamProperties.manufacturer" class="add-link hide-from-toc">9</h3></td>
             <td><code>manufacturer</code></td>
             <td>
                 <code>string[256]</code>
@@ -2576,7 +2576,7 @@ Required.</p>
 
 </td>
         </tr><tr id="StreamProperties.product">
-            <td>10</td>
+            <td><h3 id="StreamProperties.product" class="add-link hide-from-toc">10</h3></td>
             <td><code>product</code></td>
             <td>
                 <code>string[256]</code>
@@ -2585,7 +2585,7 @@ Required.</p>
 
 </td>
         </tr><tr id="StreamProperties.clock_domain">
-            <td>11</td>
+            <td><h3 id="StreamProperties.clock_domain" class="add-link hide-from-toc">11</h3></td>
             <td><code>clock_domain</code></td>
             <td>
                 <code><a class='link' href='#clock_domain'>clock_domain</a></code>
@@ -2616,7 +2616,7 @@ system wide entity. Required.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SupportedFormats.pcm_supported_formats">
-            <td>1</td>
+            <td><h3 id="SupportedFormats.pcm_supported_formats" class="add-link hide-from-toc">1</h3></td>
             <td><code>pcm_supported_formats</code></td>
             <td>
                 <code><a class='link' href='#PcmSupportedFormats'>PcmSupportedFormats</a></code>
@@ -2662,8 +2662,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Codec_GetDaiFormats_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Codec_GetDaiFormats_Result.response">
+            <td><h3 id="Codec_GetDaiFormats_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Codec_GetDaiFormats_Response'>Codec_GetDaiFormats_Response</a></code>
@@ -2671,7 +2671,7 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="Codec_GetDaiFormats_Result.err">
-            <td>2</td>
+            <td><h3 id="Codec_GetDaiFormats_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2686,8 +2686,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Codec_SetDaiFormat_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Codec_SetDaiFormat_Result.response">
+            <td><h3 id="Codec_SetDaiFormat_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Codec_SetDaiFormat_Response'>Codec_SetDaiFormat_Response</a></code>
@@ -2695,7 +2695,7 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="Codec_SetDaiFormat_Result.err">
-            <td>2</td>
+            <td><h3 id="Codec_SetDaiFormat_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2711,8 +2711,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DaiFrameFormat.frame_format_standard">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DaiFrameFormat.frame_format_standard">
+            <td><h3 id="DaiFrameFormat.frame_format_standard" class="add-link hide-from-toc">1</h3></td>
             <td><code>frame_format_standard</code></td>
             <td>
                 <code><a class='link' href='#DaiFrameFormatStandard'>DaiFrameFormatStandard</a></code>
@@ -2721,7 +2721,7 @@ system wide entity. Required.</p>
 
 </td>
         </tr><tr id="DaiFrameFormat.frame_format_custom">
-            <td>2</td>
+            <td><h3 id="DaiFrameFormat.frame_format_custom" class="add-link hide-from-toc">2</h3></td>
             <td><code>frame_format_custom</code></td>
             <td>
                 <code><a class='link' href='#DaiFrameFormatCustom'>DaiFrameFormatCustom</a></code>
@@ -2737,8 +2737,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Dai_GetDaiFormats_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Dai_GetDaiFormats_Result.response">
+            <td><h3 id="Dai_GetDaiFormats_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Dai_GetDaiFormats_Response'>Dai_GetDaiFormats_Response</a></code>
@@ -2746,7 +2746,7 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="Dai_GetDaiFormats_Result.err">
-            <td>2</td>
+            <td><h3 id="Dai_GetDaiFormats_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2761,8 +2761,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Dai_GetRingBufferFormats_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Dai_GetRingBufferFormats_Result.response">
+            <td><h3 id="Dai_GetRingBufferFormats_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Dai_GetRingBufferFormats_Response'>Dai_GetRingBufferFormats_Response</a></code>
@@ -2770,7 +2770,7 @@ system wide entity. Required.</p>
             <td>
 </td>
         </tr><tr id="Dai_GetRingBufferFormats_Result.err">
-            <td>2</td>
+            <td><h3 id="Dai_GetRingBufferFormats_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2785,8 +2785,8 @@ system wide entity. Required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Latency.latency_time">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Latency.latency_time">
+            <td><h3 id="Latency.latency_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>latency_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -2795,7 +2795,7 @@ system wide entity. Required.</p>
 
 </td>
         </tr><tr id="Latency.latency_frames">
-            <td>2</td>
+            <td><h3 id="Latency.latency_frames" class="add-link hide-from-toc">2</h3></td>
             <td><code>latency_frames</code></td>
             <td>
                 <code>uint32</code>
@@ -2815,8 +2815,8 @@ corresponding <code>ProcessingElement</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessingElementControlParameters.vendor_specific_control">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessingElementControlParameters.vendor_specific_control">
+            <td><h3 id="ProcessingElementControlParameters.vendor_specific_control" class="add-link hide-from-toc">1</h3></td>
             <td><code>vendor_specific_control</code></td>
             <td>
                 <code><a class='link' href='#VendorSpecificControl'>VendorSpecificControl</a></code>
@@ -2831,8 +2831,8 @@ corresponding <code>ProcessingElement</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessingElementParameters.vendor_specific_parameters">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessingElementParameters.vendor_specific_parameters">
+            <td><h3 id="ProcessingElementParameters.vendor_specific_parameters" class="add-link hide-from-toc">1</h3></td>
             <td><code>vendor_specific_parameters</code></td>
             <td>
                 <code><a class='link' href='#VendorSpecificParameters'>VendorSpecificParameters</a></code>
@@ -2847,8 +2847,8 @@ corresponding <code>ProcessingElement</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RingBuffer_GetVmo_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RingBuffer_GetVmo_Result.response">
+            <td><h3 id="RingBuffer_GetVmo_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RingBuffer_GetVmo_Response'>RingBuffer_GetVmo_Response</a></code>
@@ -2856,7 +2856,7 @@ corresponding <code>ProcessingElement</code>.</p>
             <td>
 </td>
         </tr><tr id="RingBuffer_GetVmo_Result.err">
-            <td>2</td>
+            <td><h3 id="RingBuffer_GetVmo_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetVmoError'>GetVmoError</a></code>
@@ -2871,8 +2871,8 @@ corresponding <code>ProcessingElement</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RingBuffer_SetActiveChannels_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RingBuffer_SetActiveChannels_Result.response">
+            <td><h3 id="RingBuffer_SetActiveChannels_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RingBuffer_SetActiveChannels_Response'>RingBuffer_SetActiveChannels_Response</a></code>
@@ -2880,7 +2880,7 @@ corresponding <code>ProcessingElement</code>.</p>
             <td>
 </td>
         </tr><tr id="RingBuffer_SetActiveChannels_Result.err">
-            <td>2</td>
+            <td><h3 id="RingBuffer_SetActiveChannels_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2895,8 +2895,8 @@ corresponding <code>ProcessingElement</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SignalProcessing_GetProcessingElements_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SignalProcessing_GetProcessingElements_Result.response">
+            <td><h3 id="SignalProcessing_GetProcessingElements_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SignalProcessing_GetProcessingElements_Response'>SignalProcessing_GetProcessingElements_Response</a></code>
@@ -2904,7 +2904,7 @@ corresponding <code>ProcessingElement</code>.</p>
             <td>
 </td>
         </tr><tr id="SignalProcessing_GetProcessingElements_Result.err">
-            <td>2</td>
+            <td><h3 id="SignalProcessing_GetProcessingElements_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2919,8 +2919,8 @@ corresponding <code>ProcessingElement</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SignalProcessing_SetProcessingElement_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SignalProcessing_SetProcessingElement_Result.response">
+            <td><h3 id="SignalProcessing_SetProcessingElement_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SignalProcessing_SetProcessingElement_Response'>SignalProcessing_SetProcessingElement_Response</a></code>
@@ -2928,7 +2928,7 @@ corresponding <code>ProcessingElement</code>.</p>
             <td>
 </td>
         </tr><tr id="SignalProcessing_SetProcessingElement_Result.err">
-            <td>2</td>
+            <td><h3 id="SignalProcessing_SetProcessingElement_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

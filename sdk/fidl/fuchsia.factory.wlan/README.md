@@ -148,8 +148,8 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Iovar_Get_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Iovar_Get_Result.response">
+            <td><h3 id="Iovar_Get_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Iovar_Get_Response'>Iovar_Get_Response</a></code>
@@ -157,7 +157,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
             <td>
 </td>
         </tr><tr id="Iovar_Get_Result.err">
-            <td>2</td>
+            <td><h3 id="Iovar_Get_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -172,8 +172,8 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Iovar_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Iovar_Set_Result.response">
+            <td><h3 id="Iovar_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Iovar_Set_Response'>Iovar_Set_Response</a></code>
@@ -181,7 +181,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
             <td>
 </td>
         </tr><tr id="Iovar_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="Iovar_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

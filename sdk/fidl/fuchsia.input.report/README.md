@@ -431,43 +431,43 @@ the host's configuration.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConsumerControlButton.VOLUME_UP">
-            <td><code>VOLUME_UP</code></td>
+            <td><h3 id="ConsumerControlButton.VOLUME_UP" class="add-link hide-from-toc">VOLUME_UP</h3></td>
             <td><code>1</code></td>
             <td><p>This button represents increasing volume.</p>
 
 </td>
         </tr><tr id="ConsumerControlButton.VOLUME_DOWN">
-            <td><code>VOLUME_DOWN</code></td>
+            <td><h3 id="ConsumerControlButton.VOLUME_DOWN" class="add-link hide-from-toc">VOLUME_DOWN</h3></td>
             <td><code>2</code></td>
             <td><p>This button represents decreasing volume.</p>
 
 </td>
         </tr><tr id="ConsumerControlButton.PAUSE">
-            <td><code>PAUSE</code></td>
+            <td><h3 id="ConsumerControlButton.PAUSE" class="add-link hide-from-toc">PAUSE</h3></td>
             <td><code>3</code></td>
             <td><p>This button represents pausing.</p>
 
 </td>
         </tr><tr id="ConsumerControlButton.FACTORY_RESET">
-            <td><code>FACTORY_RESET</code></td>
+            <td><h3 id="ConsumerControlButton.FACTORY_RESET" class="add-link hide-from-toc">FACTORY_RESET</h3></td>
             <td><code>4</code></td>
             <td><p>This button represents factory resetting the host.</p>
 
 </td>
         </tr><tr id="ConsumerControlButton.MIC_MUTE">
-            <td><code>MIC_MUTE</code></td>
+            <td><h3 id="ConsumerControlButton.MIC_MUTE" class="add-link hide-from-toc">MIC_MUTE</h3></td>
             <td><code>5</code></td>
             <td><p>This button represents muting the microphone on the host.</p>
 
 </td>
         </tr><tr id="ConsumerControlButton.REBOOT">
-            <td><code>REBOOT</code></td>
+            <td><h3 id="ConsumerControlButton.REBOOT" class="add-link hide-from-toc">REBOOT</h3></td>
             <td><code>6</code></td>
             <td><p>This button represents rebooting the host.</p>
 
 </td>
         </tr><tr id="ConsumerControlButton.CAMERA_DISABLE">
-            <td><code>CAMERA_DISABLE</code></td>
+            <td><h3 id="ConsumerControlButton.CAMERA_DISABLE" class="add-link hide-from-toc">CAMERA_DISABLE</h3></td>
             <td><code>7</code></td>
             <td><p>This button represents disabling the camera on the host.</p>
 
@@ -485,27 +485,27 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceType.MOUSE">
-            <td><code>MOUSE</code></td>
+            <td><h3 id="DeviceType.MOUSE" class="add-link hide-from-toc">MOUSE</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="DeviceType.SENSOR">
-            <td><code>SENSOR</code></td>
+            <td><h3 id="DeviceType.SENSOR" class="add-link hide-from-toc">SENSOR</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="DeviceType.TOUCH">
-            <td><code>TOUCH</code></td>
+            <td><h3 id="DeviceType.TOUCH" class="add-link hide-from-toc">TOUCH</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="DeviceType.KEYBOARD">
-            <td><code>KEYBOARD</code></td>
+            <td><h3 id="DeviceType.KEYBOARD" class="add-link hide-from-toc">KEYBOARD</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="DeviceType.CONSUMER_CONTROL">
-            <td><code>CONSUMER_CONTROL</code></td>
+            <td><h3 id="DeviceType.CONSUMER_CONTROL" class="add-link hide-from-toc">CONSUMER_CONTROL</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
@@ -527,35 +527,35 @@ following sources albeit with a Fuchsia-specific numeric value:</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LedType.NUM_LOCK">
-            <td><code>NUM_LOCK</code></td>
+            <td><h3 id="LedType.NUM_LOCK" class="add-link hide-from-toc">NUM_LOCK</h3></td>
             <td><code>1</code></td>
             <td><p>LED to indicate a Keyboard's number lock is enabled.
 Corresponds to USB HID page 0x0008 usage 0x0001</p>
 
 </td>
         </tr><tr id="LedType.CAPS_LOCK">
-            <td><code>CAPS_LOCK</code></td>
+            <td><h3 id="LedType.CAPS_LOCK" class="add-link hide-from-toc">CAPS_LOCK</h3></td>
             <td><code>2</code></td>
             <td><p>LED to indicate a Keyboard's capital lock is enabled.
 Corresponds to USB HID page 0x0008 usage 0x0002</p>
 
 </td>
         </tr><tr id="LedType.SCROLL_LOCK">
-            <td><code>SCROLL_LOCK</code></td>
+            <td><h3 id="LedType.SCROLL_LOCK" class="add-link hide-from-toc">SCROLL_LOCK</h3></td>
             <td><code>3</code></td>
             <td><p>LED to indicate a Keyboard's scroll lock is enabled.
 Corresponds to USB HID page 0x0008 usage 0x0003</p>
 
 </td>
         </tr><tr id="LedType.COMPOSE">
-            <td><code>COMPOSE</code></td>
+            <td><h3 id="LedType.COMPOSE" class="add-link hide-from-toc">COMPOSE</h3></td>
             <td><code>4</code></td>
             <td><p>LED to indicate a Keyboard's composition mode is enabled.
 Corresponds to USB HID page 0x0008 usage 0x0004</p>
 
 </td>
         </tr><tr id="LedType.KANA">
-            <td><code>KANA</code></td>
+            <td><h3 id="LedType.KANA" class="add-link hide-from-toc">KANA</h3></td>
             <td><code>5</code></td>
             <td><p>LED to indicate a Keyboard's Kana mode is enabled.
 Corresponds to USB HID page 0x0008 usage 0x0005</p>
@@ -574,20 +574,20 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SensorReportingState.REPORT_NO_EVENTS">
-            <td><code>REPORT_NO_EVENTS</code></td>
+            <td><h3 id="SensorReportingState.REPORT_NO_EVENTS" class="add-link hide-from-toc">REPORT_NO_EVENTS</h3></td>
             <td><code>1</code></td>
             <td><p>No events will be sent from the sensor.</p>
 
 </td>
         </tr><tr id="SensorReportingState.REPORT_ALL_EVENTS">
-            <td><code>REPORT_ALL_EVENTS</code></td>
+            <td><h3 id="SensorReportingState.REPORT_ALL_EVENTS" class="add-link hide-from-toc">REPORT_ALL_EVENTS</h3></td>
             <td><code>2</code></td>
             <td><p>All events will be sent from the sensor. For most sensors, this
 frequency can be set by <code>report_interval</code>.</p>
 
 </td>
         </tr><tr id="SensorReportingState.REPORT_THRESHOLD_EVENTS">
-            <td><code>REPORT_THRESHOLD_EVENTS</code></td>
+            <td><h3 id="SensorReportingState.REPORT_THRESHOLD_EVENTS" class="add-link hide-from-toc">REPORT_THRESHOLD_EVENTS</h3></td>
             <td><code>3</code></td>
             <td><p>Only events that cross a threshold will be reported.</p>
 
@@ -606,79 +606,79 @@ value is measuring in the world.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SensorType.ACCELEROMETER_X">
-            <td><code>ACCELEROMETER_X</code></td>
+            <td><h3 id="SensorType.ACCELEROMETER_X" class="add-link hide-from-toc">ACCELEROMETER_X</h3></td>
             <td><code>1</code></td>
             <td><p>Acceleration on the X axis.</p>
 
 </td>
         </tr><tr id="SensorType.ACCELEROMETER_Y">
-            <td><code>ACCELEROMETER_Y</code></td>
+            <td><h3 id="SensorType.ACCELEROMETER_Y" class="add-link hide-from-toc">ACCELEROMETER_Y</h3></td>
             <td><code>2</code></td>
             <td><p>Acceleration on the Y axis.</p>
 
 </td>
         </tr><tr id="SensorType.ACCELEROMETER_Z">
-            <td><code>ACCELEROMETER_Z</code></td>
+            <td><h3 id="SensorType.ACCELEROMETER_Z" class="add-link hide-from-toc">ACCELEROMETER_Z</h3></td>
             <td><code>3</code></td>
             <td><p>Acceleration on the Z axis.</p>
 
 </td>
         </tr><tr id="SensorType.MAGNETOMETER_X">
-            <td><code>MAGNETOMETER_X</code></td>
+            <td><h3 id="SensorType.MAGNETOMETER_X" class="add-link hide-from-toc">MAGNETOMETER_X</h3></td>
             <td><code>4</code></td>
             <td><p>Strength of the Magnetic Field in the X axis.</p>
 
 </td>
         </tr><tr id="SensorType.MAGNETOMETER_Y">
-            <td><code>MAGNETOMETER_Y</code></td>
+            <td><h3 id="SensorType.MAGNETOMETER_Y" class="add-link hide-from-toc">MAGNETOMETER_Y</h3></td>
             <td><code>5</code></td>
             <td><p>Strength of the Magnetic Field in the Y axis.</p>
 
 </td>
         </tr><tr id="SensorType.MAGNETOMETER_Z">
-            <td><code>MAGNETOMETER_Z</code></td>
+            <td><h3 id="SensorType.MAGNETOMETER_Z" class="add-link hide-from-toc">MAGNETOMETER_Z</h3></td>
             <td><code>6</code></td>
             <td><p>Strength of the Magnetic Field in the Z axis.</p>
 
 </td>
         </tr><tr id="SensorType.GYROSCOPE_X">
-            <td><code>GYROSCOPE_X</code></td>
+            <td><h3 id="SensorType.GYROSCOPE_X" class="add-link hide-from-toc">GYROSCOPE_X</h3></td>
             <td><code>7</code></td>
             <td><p>Angular Velocity in the X direction moving counter-clockwise.</p>
 
 </td>
         </tr><tr id="SensorType.GYROSCOPE_Y">
-            <td><code>GYROSCOPE_Y</code></td>
+            <td><h3 id="SensorType.GYROSCOPE_Y" class="add-link hide-from-toc">GYROSCOPE_Y</h3></td>
             <td><code>8</code></td>
             <td><p>Angular Velocity in the Y direction moving counter-clockwise.</p>
 
 </td>
         </tr><tr id="SensorType.GYROSCOPE_Z">
-            <td><code>GYROSCOPE_Z</code></td>
+            <td><h3 id="SensorType.GYROSCOPE_Z" class="add-link hide-from-toc">GYROSCOPE_Z</h3></td>
             <td><code>9</code></td>
             <td><p>Angular Velocity in the Z direction moving counter-clockwise.</p>
 
 </td>
         </tr><tr id="SensorType.LIGHT_ILLUMINANCE">
-            <td><code>LIGHT_ILLUMINANCE</code></td>
+            <td><h3 id="SensorType.LIGHT_ILLUMINANCE" class="add-link hide-from-toc">LIGHT_ILLUMINANCE</h3></td>
             <td><code>10</code></td>
             <td><p>Ambient level of Light.</p>
 
 </td>
         </tr><tr id="SensorType.LIGHT_RED">
-            <td><code>LIGHT_RED</code></td>
+            <td><h3 id="SensorType.LIGHT_RED" class="add-link hide-from-toc">LIGHT_RED</h3></td>
             <td><code>11</code></td>
             <td><p>Ambient level of Red Light.</p>
 
 </td>
         </tr><tr id="SensorType.LIGHT_GREEN">
-            <td><code>LIGHT_GREEN</code></td>
+            <td><h3 id="SensorType.LIGHT_GREEN" class="add-link hide-from-toc">LIGHT_GREEN</h3></td>
             <td><code>12</code></td>
             <td><p>Ambient level of Green Light.</p>
 
 </td>
         </tr><tr id="SensorType.LIGHT_BLUE">
-            <td><code>LIGHT_BLUE</code></td>
+            <td><h3 id="SensorType.LIGHT_BLUE" class="add-link hide-from-toc">LIGHT_BLUE</h3></td>
             <td><code>13</code></td>
             <td><p>Ambient level of Blue Light.</p>
 
@@ -696,13 +696,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TouchType.TOUCHSCREEN">
-            <td><code>TOUCHSCREEN</code></td>
+            <td><h3 id="TouchType.TOUCHSCREEN" class="add-link hide-from-toc">TOUCHSCREEN</h3></td>
             <td><code>1</code></td>
             <td><p>A touch screen has direct finger input associated with a display.</p>
 
 </td>
         </tr><tr id="TouchType.TOUCHPAD">
-            <td><code>TOUCHPAD</code></td>
+            <td><h3 id="TouchType.TOUCHPAD" class="add-link hide-from-toc">TOUCHPAD</h3></td>
             <td><code>2</code></td>
             <td><p>A touch pad is a pointer device that tracks finger positions.</p>
 
@@ -725,78 +725,78 @@ System of Units).</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UnitType.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="UnitType.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>0</code></td>
             <td><p>The device did not specify units.</p>
 
 </td>
         </tr><tr id="UnitType.OTHER">
-            <td><code>OTHER</code></td>
+            <td><h3 id="UnitType.OTHER" class="add-link hide-from-toc">OTHER</h3></td>
             <td><code>1</code></td>
             <td><p>The device specified units that are not convertible to any of the other units.</p>
 
 </td>
         </tr><tr id="UnitType.METERS">
-            <td><code>METERS</code></td>
+            <td><h3 id="UnitType.METERS" class="add-link hide-from-toc">METERS</h3></td>
             <td><code>2</code></td>
             <td><p>A measurement of distance in meters.</p>
 
 </td>
         </tr><tr id="UnitType.GRAMS">
-            <td><code>GRAMS</code></td>
+            <td><h3 id="UnitType.GRAMS" class="add-link hide-from-toc">GRAMS</h3></td>
             <td><code>3</code></td>
             <td><p>A measurement of mass in grams.</p>
 
 </td>
         </tr><tr id="UnitType.DEGREES">
-            <td><code>DEGREES</code></td>
+            <td><h3 id="UnitType.DEGREES" class="add-link hide-from-toc">DEGREES</h3></td>
             <td><code>4</code></td>
             <td><p>A measurement of rotation in degrees.</p>
 
 </td>
         </tr><tr id="UnitType.ENGLISH_ANGULAR_VELOCITY">
-            <td><code>ENGLISH_ANGULAR_VELOCITY</code></td>
+            <td><h3 id="UnitType.ENGLISH_ANGULAR_VELOCITY" class="add-link hide-from-toc">ENGLISH_ANGULAR_VELOCITY</h3></td>
             <td><code>5</code></td>
             <td><p>A measurement of angular velocity in degrees per second.</p>
 
 </td>
         </tr><tr id="UnitType.SI_LINEAR_VELOCITY">
-            <td><code>SI_LINEAR_VELOCITY</code></td>
+            <td><h3 id="UnitType.SI_LINEAR_VELOCITY" class="add-link hide-from-toc">SI_LINEAR_VELOCITY</h3></td>
             <td><code>6</code></td>
             <td><p>A measurement of linear velocity in meters per second.</p>
 
 </td>
         </tr><tr id="UnitType.SI_LINEAR_ACCELERATION">
-            <td><code>SI_LINEAR_ACCELERATION</code></td>
+            <td><h3 id="UnitType.SI_LINEAR_ACCELERATION" class="add-link hide-from-toc">SI_LINEAR_ACCELERATION</h3></td>
             <td><code>7</code></td>
             <td><p>A measurement of acceleration in meters per second squared.</p>
 
 </td>
         </tr><tr id="UnitType.WEBERS">
-            <td><code>WEBERS</code></td>
+            <td><h3 id="UnitType.WEBERS" class="add-link hide-from-toc">WEBERS</h3></td>
             <td><code>8</code></td>
             <td><p>A measure of magnetic flux in webers.</p>
 
 </td>
         </tr><tr id="UnitType.CANDELAS">
-            <td><code>CANDELAS</code></td>
+            <td><h3 id="UnitType.CANDELAS" class="add-link hide-from-toc">CANDELAS</h3></td>
             <td><code>9</code></td>
             <td><p>A measurement of luminous intensity in candelas.</p>
 
 </td>
         </tr><tr id="UnitType.PASCALS">
-            <td><code>PASCALS</code></td>
+            <td><h3 id="UnitType.PASCALS" class="add-link hide-from-toc">PASCALS</h3></td>
             <td><code>10</code></td>
             <td><p>A measurement of pressure in pascals.</p>
 
 </td>
         </tr><tr id="UnitType.LUX">
-            <td><code>LUX</code></td>
+            <td><h3 id="UnitType.LUX" class="add-link hide-from-toc">LUX</h3></td>
             <td><code>11</code></td>
             <td>
 </td>
         </tr><tr id="UnitType.SECONDS">
-            <td><code>SECONDS</code></td>
+            <td><h3 id="UnitType.SECONDS" class="add-link hide-from-toc">SECONDS</h3></td>
             <td><code>12</code></td>
             <td>
 </td>
@@ -816,28 +816,28 @@ will be greater than 0xFFFF, which is the max HID ProductId.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VendorGoogleProductId.FOCALTECH_TOUCHSCREEN">
-            <td><code>FOCALTECH_TOUCHSCREEN</code></td>
+            <td><h3 id="VendorGoogleProductId.FOCALTECH_TOUCHSCREEN" class="add-link hide-from-toc">FOCALTECH_TOUCHSCREEN</h3></td>
             <td><code>65537</code></td>
             <td><p>Below are the non-HID VendorIds</p>
 
 </td>
         </tr><tr id="VendorGoogleProductId.AMS_LIGHT_SENSOR">
-            <td><code>AMS_LIGHT_SENSOR</code></td>
+            <td><h3 id="VendorGoogleProductId.AMS_LIGHT_SENSOR" class="add-link hide-from-toc">AMS_LIGHT_SENSOR</h3></td>
             <td><code>65538</code></td>
             <td>
 </td>
         </tr><tr id="VendorGoogleProductId.GOLDFISH_ACCELERATION_SENSOR">
-            <td><code>GOLDFISH_ACCELERATION_SENSOR</code></td>
+            <td><h3 id="VendorGoogleProductId.GOLDFISH_ACCELERATION_SENSOR" class="add-link hide-from-toc">GOLDFISH_ACCELERATION_SENSOR</h3></td>
             <td><code>2417819649</code></td>
             <td>
 </td>
         </tr><tr id="VendorGoogleProductId.GOLDFISH_GYROSCOPE_SENSOR">
-            <td><code>GOLDFISH_GYROSCOPE_SENSOR</code></td>
+            <td><h3 id="VendorGoogleProductId.GOLDFISH_GYROSCOPE_SENSOR" class="add-link hide-from-toc">GOLDFISH_GYROSCOPE_SENSOR</h3></td>
             <td><code>2417819650</code></td>
             <td>
 </td>
         </tr><tr id="VendorGoogleProductId.GOLDFISH_RGBC_LIGHT_SENSOR">
-            <td><code>GOLDFISH_RGBC_LIGHT_SENSOR</code></td>
+            <td><h3 id="VendorGoogleProductId.GOLDFISH_RGBC_LIGHT_SENSOR" class="add-link hide-from-toc">GOLDFISH_RGBC_LIGHT_SENSOR</h3></td>
             <td><code>2417819651</code></td>
             <td>
 </td>
@@ -857,7 +857,7 @@ will be greater than 0xFFFF, which is the max HID VendorId.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VendorId.GOOGLE">
-            <td><code>GOOGLE</code></td>
+            <td><h3 id="VendorId.GOOGLE" class="add-link hide-from-toc">GOOGLE</h3></td>
             <td><code>6353</code></td>
             <td><p>Below are the HID VendorIds, range 0x0000 - 0xFFFF.</p>
 
@@ -882,7 +882,7 @@ values on the host. Typical controls are Volume, Power, Media Playback.
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConsumerControlDescriptor.input">
-            <td>1</td>
+            <td><h3 id="ConsumerControlDescriptor.input" class="add-link hide-from-toc">1</h3></td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='#ConsumerControlInputDescriptor'>ConsumerControlInputDescriptor</a></code>
@@ -904,7 +904,7 @@ ConsumerControl device to the host.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConsumerControlInputDescriptor.buttons">
-            <td>1</td>
+            <td><h3 id="ConsumerControlInputDescriptor.buttons" class="add-link hide-from-toc">1</h3></td>
             <td><code>buttons</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ConsumerControlButton'>ConsumerControlButton</a>&gt;[255]</code>
@@ -926,7 +926,7 @@ ConsumerControl device to the host.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConsumerControlInputReport.pressed_buttons">
-            <td>1</td>
+            <td><h3 id="ConsumerControlInputReport.pressed_buttons" class="add-link hide-from-toc">1</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ConsumerControlButton'>ConsumerControlButton</a>&gt;[255]</code>
@@ -948,7 +948,7 @@ ConsumerControl device to the host.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ContactInputDescriptor.position_x">
-            <td>1</td>
+            <td><h3 id="ContactInputDescriptor.position_x" class="add-link hide-from-toc">1</h3></td>
             <td><code>position_x</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -957,7 +957,7 @@ ConsumerControl device to the host.</p>
 
 </td>
         </tr><tr id="ContactInputDescriptor.position_y">
-            <td>2</td>
+            <td><h3 id="ContactInputDescriptor.position_y" class="add-link hide-from-toc">2</h3></td>
             <td><code>position_y</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -966,7 +966,7 @@ ConsumerControl device to the host.</p>
 
 </td>
         </tr><tr id="ContactInputDescriptor.pressure">
-            <td>3</td>
+            <td><h3 id="ContactInputDescriptor.pressure" class="add-link hide-from-toc">3</h3></td>
             <td><code>pressure</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -975,7 +975,7 @@ ConsumerControl device to the host.</p>
 
 </td>
         </tr><tr id="ContactInputDescriptor.contact_width">
-            <td>4</td>
+            <td><h3 id="ContactInputDescriptor.contact_width" class="add-link hide-from-toc">4</h3></td>
             <td><code>contact_width</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -984,7 +984,7 @@ ConsumerControl device to the host.</p>
 
 </td>
         </tr><tr id="ContactInputDescriptor.contact_height">
-            <td>5</td>
+            <td><h3 id="ContactInputDescriptor.contact_height" class="add-link hide-from-toc">5</h3></td>
             <td><code>contact_height</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -1006,7 +1006,7 @@ ConsumerControl device to the host.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ContactInputReport.contact_id">
-            <td>1</td>
+            <td><h3 id="ContactInputReport.contact_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>contact_id</code></td>
             <td>
                 <code>uint32</code>
@@ -1015,7 +1015,7 @@ ConsumerControl device to the host.</p>
 
 </td>
         </tr><tr id="ContactInputReport.position_x">
-            <td>2</td>
+            <td><h3 id="ContactInputReport.position_x" class="add-link hide-from-toc">2</h3></td>
             <td><code>position_x</code></td>
             <td>
                 <code>int64</code>
@@ -1024,7 +1024,7 @@ ConsumerControl device to the host.</p>
 
 </td>
         </tr><tr id="ContactInputReport.position_y">
-            <td>3</td>
+            <td><h3 id="ContactInputReport.position_y" class="add-link hide-from-toc">3</h3></td>
             <td><code>position_y</code></td>
             <td>
                 <code>int64</code>
@@ -1033,7 +1033,7 @@ ConsumerControl device to the host.</p>
 
 </td>
         </tr><tr id="ContactInputReport.pressure">
-            <td>4</td>
+            <td><h3 id="ContactInputReport.pressure" class="add-link hide-from-toc">4</h3></td>
             <td><code>pressure</code></td>
             <td>
                 <code>int64</code>
@@ -1042,7 +1042,7 @@ ConsumerControl device to the host.</p>
 
 </td>
         </tr><tr id="ContactInputReport.contact_width">
-            <td>5</td>
+            <td><h3 id="ContactInputReport.contact_width" class="add-link hide-from-toc">5</h3></td>
             <td><code>contact_width</code></td>
             <td>
                 <code>int64</code>
@@ -1054,7 +1054,7 @@ and they should be in the same units as <code>position_x</code> and <code>positi
 
 </td>
         </tr><tr id="ContactInputReport.contact_height">
-            <td>6</td>
+            <td><h3 id="ContactInputReport.contact_height" class="add-link hide-from-toc">6</h3></td>
             <td><code>contact_height</code></td>
             <td>
                 <code>int64</code>
@@ -1081,7 +1081,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceDescriptor.device_info">
-            <td>1</td>
+            <td><h3 id="DeviceDescriptor.device_info" class="add-link hide-from-toc">1</h3></td>
             <td><code>device_info</code></td>
             <td>
                 <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
@@ -1090,7 +1090,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
 
 </td>
         </tr><tr id="DeviceDescriptor.mouse">
-            <td>2</td>
+            <td><h3 id="DeviceDescriptor.mouse" class="add-link hide-from-toc">2</h3></td>
             <td><code>mouse</code></td>
             <td>
                 <code><a class='link' href='#MouseDescriptor'>MouseDescriptor</a></code>
@@ -1099,7 +1099,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
 
 </td>
         </tr><tr id="DeviceDescriptor.sensor">
-            <td>3</td>
+            <td><h3 id="DeviceDescriptor.sensor" class="add-link hide-from-toc">3</h3></td>
             <td><code>sensor</code></td>
             <td>
                 <code><a class='link' href='#SensorDescriptor'>SensorDescriptor</a></code>
@@ -1108,7 +1108,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
 
 </td>
         </tr><tr id="DeviceDescriptor.touch">
-            <td>4</td>
+            <td><h3 id="DeviceDescriptor.touch" class="add-link hide-from-toc">4</h3></td>
             <td><code>touch</code></td>
             <td>
                 <code><a class='link' href='#TouchDescriptor'>TouchDescriptor</a></code>
@@ -1118,7 +1118,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
 
 </td>
         </tr><tr id="DeviceDescriptor.keyboard">
-            <td>5</td>
+            <td><h3 id="DeviceDescriptor.keyboard" class="add-link hide-from-toc">5</h3></td>
             <td><code>keyboard</code></td>
             <td>
                 <code><a class='link' href='#KeyboardDescriptor'>KeyboardDescriptor</a></code>
@@ -1127,7 +1127,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
 
 </td>
         </tr><tr id="DeviceDescriptor.consumer_control">
-            <td>6</td>
+            <td><h3 id="DeviceDescriptor.consumer_control" class="add-link hide-from-toc">6</h3></td>
             <td><code>consumer_control</code></td>
             <td>
                 <code><a class='link' href='#ConsumerControlDescriptor'>ConsumerControlDescriptor</a></code>
@@ -1153,7 +1153,7 @@ state.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FeatureReport.sensor">
-            <td>1</td>
+            <td><h3 id="FeatureReport.sensor" class="add-link hide-from-toc">1</h3></td>
             <td><code>sensor</code></td>
             <td>
                 <code><a class='link' href='#SensorFeatureReport'>SensorFeatureReport</a></code>
@@ -1174,7 +1174,7 @@ state.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputReport.event_time">
-            <td>1</td>
+            <td><h3 id="InputReport.event_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>event_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -1183,7 +1183,7 @@ state.</p>
 
 </td>
         </tr><tr id="InputReport.mouse">
-            <td>2</td>
+            <td><h3 id="InputReport.mouse" class="add-link hide-from-toc">2</h3></td>
             <td><code>mouse</code></td>
             <td>
                 <code><a class='link' href='#MouseInputReport'>MouseInputReport</a></code>
@@ -1192,7 +1192,7 @@ state.</p>
 
 </td>
         </tr><tr id="InputReport.sensor">
-            <td>4</td>
+            <td><h3 id="InputReport.sensor" class="add-link hide-from-toc">4</h3></td>
             <td><code>sensor</code></td>
             <td>
                 <code><a class='link' href='#SensorInputReport'>SensorInputReport</a></code>
@@ -1201,7 +1201,7 @@ state.</p>
 
 </td>
         </tr><tr id="InputReport.touch">
-            <td>5</td>
+            <td><h3 id="InputReport.touch" class="add-link hide-from-toc">5</h3></td>
             <td><code>touch</code></td>
             <td>
                 <code><a class='link' href='#TouchInputReport'>TouchInputReport</a></code>
@@ -1210,7 +1210,7 @@ state.</p>
 
 </td>
         </tr><tr id="InputReport.keyboard">
-            <td>6</td>
+            <td><h3 id="InputReport.keyboard" class="add-link hide-from-toc">6</h3></td>
             <td><code>keyboard</code></td>
             <td>
                 <code><a class='link' href='#KeyboardInputReport'>KeyboardInputReport</a></code>
@@ -1219,7 +1219,7 @@ state.</p>
 
 </td>
         </tr><tr id="InputReport.consumer_control">
-            <td>7</td>
+            <td><h3 id="InputReport.consumer_control" class="add-link hide-from-toc">7</h3></td>
             <td><code>consumer_control</code></td>
             <td>
                 <code><a class='link' href='#ConsumerControlInputReport'>ConsumerControlInputReport</a></code>
@@ -1229,7 +1229,7 @@ ConsumerControl device.</p>
 
 </td>
         </tr><tr id="InputReport.trace_id">
-            <td>3</td>
+            <td><h3 id="InputReport.trace_id" class="add-link hide-from-toc">3</h3></td>
             <td><code>trace_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1238,7 +1238,7 @@ ConsumerControl device.</p>
 
 </td>
         </tr><tr id="InputReport.report_id">
-            <td>8</td>
+            <td><h3 id="InputReport.report_id" class="add-link hide-from-toc">8</h3></td>
             <td><code>report_id</code></td>
             <td>
                 <code>uint8</code>
@@ -1261,7 +1261,7 @@ ReportID. If this doesn't exist, report_id is 0.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardDescriptor.input">
-            <td>1</td>
+            <td><h3 id="KeyboardDescriptor.input" class="add-link hide-from-toc">1</h3></td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='#KeyboardInputDescriptor'>KeyboardInputDescriptor</a></code>
@@ -1269,7 +1269,7 @@ ReportID. If this doesn't exist, report_id is 0.</p>
             <td>
 </td>
         </tr><tr id="KeyboardDescriptor.output">
-            <td>2</td>
+            <td><h3 id="KeyboardDescriptor.output" class="add-link hide-from-toc">2</h3></td>
             <td><code>output</code></td>
             <td>
                 <code><a class='link' href='#KeyboardOutputDescriptor'>KeyboardOutputDescriptor</a></code>
@@ -1291,7 +1291,7 @@ to the device.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardInputDescriptor.">
-            <td>1</td>
+            <td><h3 id="KeyboardInputDescriptor." class="add-link hide-from-toc">1</h3></td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
@@ -1299,7 +1299,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="KeyboardInputDescriptor.keys3">
-            <td>2</td>
+            <td><h3 id="KeyboardInputDescriptor.keys3" class="add-link hide-from-toc">2</h3></td>
             <td><code>keys3</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;[256]</code>
@@ -1321,7 +1321,7 @@ to the device.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardInputReport.">
-            <td>1</td>
+            <td><h3 id="KeyboardInputReport." class="add-link hide-from-toc">1</h3></td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
@@ -1329,7 +1329,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="KeyboardInputReport.pressed_keys3">
-            <td>2</td>
+            <td><h3 id="KeyboardInputReport.pressed_keys3" class="add-link hide-from-toc">2</h3></td>
             <td><code>pressed_keys3</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;[256]</code>
@@ -1351,7 +1351,7 @@ to the device.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardOutputDescriptor.leds">
-            <td>1</td>
+            <td><h3 id="KeyboardOutputDescriptor.leds" class="add-link hide-from-toc">1</h3></td>
             <td><code>leds</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;[256]</code>
@@ -1373,7 +1373,7 @@ to the device.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardOutputReport.enabled_leds">
-            <td>1</td>
+            <td><h3 id="KeyboardOutputReport.enabled_leds" class="add-link hide-from-toc">1</h3></td>
             <td><code>enabled_leds</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;[256]</code>
@@ -1396,7 +1396,7 @@ turned off.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseDescriptor.input">
-            <td>1</td>
+            <td><h3 id="MouseDescriptor.input" class="add-link hide-from-toc">1</h3></td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='#MouseInputDescriptor'>MouseInputDescriptor</a></code>
@@ -1418,7 +1418,7 @@ to the device.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseInputDescriptor.movement_x">
-            <td>1</td>
+            <td><h3 id="MouseInputDescriptor.movement_x" class="add-link hide-from-toc">1</h3></td>
             <td><code>movement_x</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -1427,7 +1427,7 @@ to the device.</p>
 
 </td>
         </tr><tr id="MouseInputDescriptor.movement_y">
-            <td>2</td>
+            <td><h3 id="MouseInputDescriptor.movement_y" class="add-link hide-from-toc">2</h3></td>
             <td><code>movement_y</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -1436,7 +1436,7 @@ to the device.</p>
 
 </td>
         </tr><tr id="MouseInputDescriptor.position_x">
-            <td>6</td>
+            <td><h3 id="MouseInputDescriptor.position_x" class="add-link hide-from-toc">6</h3></td>
             <td><code>position_x</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -1446,7 +1446,7 @@ The main use of position is from virtual mice like over VNC.</p>
 
 </td>
         </tr><tr id="MouseInputDescriptor.position_y">
-            <td>7</td>
+            <td><h3 id="MouseInputDescriptor.position_y" class="add-link hide-from-toc">7</h3></td>
             <td><code>position_y</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -1456,7 +1456,7 @@ The main use of position is from virtual mice like over VNC.</p>
 
 </td>
         </tr><tr id="MouseInputDescriptor.scroll_v">
-            <td>3</td>
+            <td><h3 id="MouseInputDescriptor.scroll_v" class="add-link hide-from-toc">3</h3></td>
             <td><code>scroll_v</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -1465,7 +1465,7 @@ The main use of position is from virtual mice like over VNC.</p>
 
 </td>
         </tr><tr id="MouseInputDescriptor.scroll_h">
-            <td>4</td>
+            <td><h3 id="MouseInputDescriptor.scroll_h" class="add-link hide-from-toc">4</h3></td>
             <td><code>scroll_h</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -1474,7 +1474,7 @@ The main use of position is from virtual mice like over VNC.</p>
 
 </td>
         </tr><tr id="MouseInputDescriptor.buttons">
-            <td>5</td>
+            <td><h3 id="MouseInputDescriptor.buttons" class="add-link hide-from-toc">5</h3></td>
             <td><code>buttons</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -1499,7 +1499,7 @@ converting it to absolute movement.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseInputReport.movement_x">
-            <td>1</td>
+            <td><h3 id="MouseInputReport.movement_x" class="add-link hide-from-toc">1</h3></td>
             <td><code>movement_x</code></td>
             <td>
                 <code>int64</code>
@@ -1508,7 +1508,7 @@ converting it to absolute movement.</p>
 
 </td>
         </tr><tr id="MouseInputReport.movement_y">
-            <td>2</td>
+            <td><h3 id="MouseInputReport.movement_y" class="add-link hide-from-toc">2</h3></td>
             <td><code>movement_y</code></td>
             <td>
                 <code>int64</code>
@@ -1517,7 +1517,7 @@ converting it to absolute movement.</p>
 
 </td>
         </tr><tr id="MouseInputReport.position_x">
-            <td>6</td>
+            <td><h3 id="MouseInputReport.position_x" class="add-link hide-from-toc">6</h3></td>
             <td><code>position_x</code></td>
             <td>
                 <code>int64</code>
@@ -1527,7 +1527,7 @@ The main use of position is from virtual mice like over VNC.</p>
 
 </td>
         </tr><tr id="MouseInputReport.position_y">
-            <td>7</td>
+            <td><h3 id="MouseInputReport.position_y" class="add-link hide-from-toc">7</h3></td>
             <td><code>position_y</code></td>
             <td>
                 <code>int64</code>
@@ -1537,7 +1537,7 @@ The main use of position is from virtual mice like over VNC.</p>
 
 </td>
         </tr><tr id="MouseInputReport.scroll_v">
-            <td>3</td>
+            <td><h3 id="MouseInputReport.scroll_v" class="add-link hide-from-toc">3</h3></td>
             <td><code>scroll_v</code></td>
             <td>
                 <code>int64</code>
@@ -1546,7 +1546,7 @@ The main use of position is from virtual mice like over VNC.</p>
 
 </td>
         </tr><tr id="MouseInputReport.scroll_h">
-            <td>4</td>
+            <td><h3 id="MouseInputReport.scroll_h" class="add-link hide-from-toc">4</h3></td>
             <td><code>scroll_h</code></td>
             <td>
                 <code>int64</code>
@@ -1555,7 +1555,7 @@ The main use of position is from virtual mice like over VNC.</p>
 
 </td>
         </tr><tr id="MouseInputReport.pressed_buttons">
-            <td>5</td>
+            <td><h3 id="MouseInputReport.pressed_buttons" class="add-link hide-from-toc">5</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -1579,7 +1579,7 @@ Output information typically represents device output to the user
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OutputDescriptor.keyboard">
-            <td>1</td>
+            <td><h3 id="OutputDescriptor.keyboard" class="add-link hide-from-toc">1</h3></td>
             <td><code>keyboard</code></td>
             <td>
                 <code><a class='link' href='#KeyboardOutputDescriptor'>KeyboardOutputDescriptor</a></code>
@@ -1602,7 +1602,7 @@ Output information typically represents device output to the user
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OutputReport.keyboard">
-            <td>1</td>
+            <td><h3 id="OutputReport.keyboard" class="add-link hide-from-toc">1</h3></td>
             <td><code>keyboard</code></td>
             <td>
                 <code><a class='link' href='#KeyboardOutputReport'>KeyboardOutputReport</a></code>
@@ -1623,7 +1623,7 @@ Output information typically represents device output to the user
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorDescriptor.input">
-            <td>1</td>
+            <td><h3 id="SensorDescriptor.input" class="add-link hide-from-toc">1</h3></td>
             <td><code>input</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SensorInputDescriptor'>SensorInputDescriptor</a>&gt;[255]</code>
@@ -1631,7 +1631,7 @@ Output information typically represents device output to the user
             <td>
 </td>
         </tr><tr id="SensorDescriptor.feature">
-            <td>2</td>
+            <td><h3 id="SensorDescriptor.feature" class="add-link hide-from-toc">2</h3></td>
             <td><code>feature</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SensorFeatureDescriptor'>SensorFeatureDescriptor</a>&gt;[255]</code>
@@ -1653,7 +1653,7 @@ requested from the sensor, or sent to the sensor.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorFeatureDescriptor.report_interval">
-            <td>1</td>
+            <td><h3 id="SensorFeatureDescriptor.report_interval" class="add-link hide-from-toc">1</h3></td>
             <td><code>report_interval</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -1663,7 +1663,7 @@ supports.</p>
 
 </td>
         </tr><tr id="SensorFeatureDescriptor.supports_reporting_state">
-            <td>3</td>
+            <td><h3 id="SensorFeatureDescriptor.supports_reporting_state" class="add-link hide-from-toc">3</h3></td>
             <td><code>supports_reporting_state</code></td>
             <td>
                 <code>bool</code>
@@ -1673,7 +1673,7 @@ SensorReportingState.</p>
 
 </td>
         </tr><tr id="SensorFeatureDescriptor.sensitivity">
-            <td>2</td>
+            <td><h3 id="SensorFeatureDescriptor.sensitivity" class="add-link hide-from-toc">2</h3></td>
             <td><code>sensitivity</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
@@ -1682,7 +1682,7 @@ SensorReportingState.</p>
 
 </td>
         </tr><tr id="SensorFeatureDescriptor.threshold_high">
-            <td>4</td>
+            <td><h3 id="SensorFeatureDescriptor.threshold_high" class="add-link hide-from-toc">4</h3></td>
             <td><code>threshold_high</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
@@ -1691,7 +1691,7 @@ SensorReportingState.</p>
 
 </td>
         </tr><tr id="SensorFeatureDescriptor.threshold_low">
-            <td>5</td>
+            <td><h3 id="SensorFeatureDescriptor.threshold_low" class="add-link hide-from-toc">5</h3></td>
             <td><code>threshold_low</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
@@ -1700,7 +1700,7 @@ SensorReportingState.</p>
 
 </td>
         </tr><tr id="SensorFeatureDescriptor.sampling_rate">
-            <td>6</td>
+            <td><h3 id="SensorFeatureDescriptor.sampling_rate" class="add-link hide-from-toc">6</h3></td>
             <td><code>sampling_rate</code></td>
             <td>
                 <code><a class='link' href='#Axis'>Axis</a></code>
@@ -1709,7 +1709,7 @@ SensorReportingState.</p>
 
 </td>
         </tr><tr id="SensorFeatureDescriptor.report_id">
-            <td>7</td>
+            <td><h3 id="SensorFeatureDescriptor.report_id" class="add-link hide-from-toc">7</h3></td>
             <td><code>report_id</code></td>
             <td>
                 <code>uint8</code>
@@ -1735,7 +1735,7 @@ current configuration.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorFeatureReport.report_interval">
-            <td>1</td>
+            <td><h3 id="SensorFeatureReport.report_interval" class="add-link hide-from-toc">1</h3></td>
             <td><code>report_interval</code></td>
             <td>
                 <code>int64</code>
@@ -1744,7 +1744,7 @@ current configuration.</p>
 
 </td>
         </tr><tr id="SensorFeatureReport.reporting_state">
-            <td>3</td>
+            <td><h3 id="SensorFeatureReport.reporting_state" class="add-link hide-from-toc">3</h3></td>
             <td><code>reporting_state</code></td>
             <td>
                 <code><a class='link' href='#SensorReportingState'>SensorReportingState</a></code>
@@ -1753,7 +1753,7 @@ current configuration.</p>
 
 </td>
         </tr><tr id="SensorFeatureReport.sensitivity">
-            <td>2</td>
+            <td><h3 id="SensorFeatureReport.sensitivity" class="add-link hide-from-toc">2</h3></td>
             <td><code>sensitivity</code></td>
             <td>
                 <code>vector&lt;int64&gt;[100]</code>
@@ -1763,7 +1763,7 @@ the order of the descriptor's <code>sensitivity</code> vector.</p>
 
 </td>
         </tr><tr id="SensorFeatureReport.threshold_high">
-            <td>4</td>
+            <td><h3 id="SensorFeatureReport.threshold_high" class="add-link hide-from-toc">4</h3></td>
             <td><code>threshold_high</code></td>
             <td>
                 <code>vector&lt;int64&gt;[100]</code>
@@ -1773,7 +1773,7 @@ the order of the descriptor's <code>threshold_high</code> vector.</p>
 
 </td>
         </tr><tr id="SensorFeatureReport.threshold_low">
-            <td>5</td>
+            <td><h3 id="SensorFeatureReport.threshold_low" class="add-link hide-from-toc">5</h3></td>
             <td><code>threshold_low</code></td>
             <td>
                 <code>vector&lt;int64&gt;[100]</code>
@@ -1783,7 +1783,7 @@ the order of the descriptor's <code>threshold_low</code> vector.</p>
 
 </td>
         </tr><tr id="SensorFeatureReport.sampling_rate">
-            <td>6</td>
+            <td><h3 id="SensorFeatureReport.sampling_rate" class="add-link hide-from-toc">6</h3></td>
             <td><code>sampling_rate</code></td>
             <td>
                 <code>int64</code>
@@ -1806,7 +1806,7 @@ to the device.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorInputDescriptor.values">
-            <td>1</td>
+            <td><h3 id="SensorInputDescriptor.values" class="add-link hide-from-toc">1</h3></td>
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
@@ -1816,7 +1816,7 @@ These will directly correspond to the values in <code>SensorReport</code>.</p>
 
 </td>
         </tr><tr id="SensorInputDescriptor.report_id">
-            <td>2</td>
+            <td><h3 id="SensorInputDescriptor.report_id" class="add-link hide-from-toc">2</h3></td>
             <td><code>report_id</code></td>
             <td>
                 <code>uint8</code>
@@ -1839,7 +1839,7 @@ associated with this descriptor.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SensorInputReport.values">
-            <td>1</td>
+            <td><h3 id="SensorInputReport.values" class="add-link hide-from-toc">1</h3></td>
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;int64&gt;[100]</code>
@@ -1862,7 +1862,7 @@ the values in <code>SensorDescriptor</code>.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchDescriptor.input">
-            <td>1</td>
+            <td><h3 id="TouchDescriptor.input" class="add-link hide-from-toc">1</h3></td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='#TouchInputDescriptor'>TouchInputDescriptor</a></code>
@@ -1884,7 +1884,7 @@ to the device.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchInputDescriptor.contacts">
-            <td>1</td>
+            <td><h3 id="TouchInputDescriptor.contacts" class="add-link hide-from-toc">1</h3></td>
             <td><code>contacts</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ContactInputDescriptor'>ContactInputDescriptor</a>&gt;[10]</code>
@@ -1893,7 +1893,7 @@ to the device.</p>
 
 </td>
         </tr><tr id="TouchInputDescriptor.max_contacts">
-            <td>2</td>
+            <td><h3 id="TouchInputDescriptor.max_contacts" class="add-link hide-from-toc">2</h3></td>
             <td><code>max_contacts</code></td>
             <td>
                 <code>uint32</code>
@@ -1902,7 +1902,7 @@ to the device.</p>
 
 </td>
         </tr><tr id="TouchInputDescriptor.touch_type">
-            <td>3</td>
+            <td><h3 id="TouchInputDescriptor.touch_type" class="add-link hide-from-toc">3</h3></td>
             <td><code>touch_type</code></td>
             <td>
                 <code><a class='link' href='#TouchType'>TouchType</a></code>
@@ -1911,7 +1911,7 @@ to the device.</p>
 
 </td>
         </tr><tr id="TouchInputDescriptor.buttons">
-            <td>4</td>
+            <td><h3 id="TouchInputDescriptor.buttons" class="add-link hide-from-toc">4</h3></td>
             <td><code>buttons</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[10]</code>
@@ -1933,7 +1933,7 @@ to the device.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchInputReport.contacts">
-            <td>1</td>
+            <td><h3 id="TouchInputReport.contacts" class="add-link hide-from-toc">1</h3></td>
             <td><code>contacts</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ContactInputReport'>ContactInputReport</a>&gt;[10]</code>
@@ -1942,7 +1942,7 @@ to the device.</p>
 
 </td>
         </tr><tr id="TouchInputReport.pressed_buttons">
-            <td>2</td>
+            <td><h3 id="TouchInputReport.pressed_buttons" class="add-link hide-from-toc">2</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[10]</code>
@@ -1962,8 +1962,8 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_GetFeatureReport_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_GetFeatureReport_Result.response">
+            <td><h3 id="InputDevice_GetFeatureReport_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_GetFeatureReport_Response'>InputDevice_GetFeatureReport_Response</a></code>
@@ -1971,7 +1971,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="InputDevice_GetFeatureReport_Result.err">
-            <td>2</td>
+            <td><h3 id="InputDevice_GetFeatureReport_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1986,8 +1986,8 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_GetInputReport_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_GetInputReport_Result.response">
+            <td><h3 id="InputDevice_GetInputReport_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_GetInputReport_Response'>InputDevice_GetInputReport_Response</a></code>
@@ -1995,7 +1995,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="InputDevice_GetInputReport_Result.err">
-            <td>2</td>
+            <td><h3 id="InputDevice_GetInputReport_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2010,8 +2010,8 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_SendOutputReport_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_SendOutputReport_Result.response">
+            <td><h3 id="InputDevice_SendOutputReport_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_SendOutputReport_Response'>InputDevice_SendOutputReport_Response</a></code>
@@ -2019,7 +2019,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="InputDevice_SendOutputReport_Result.err">
-            <td>2</td>
+            <td><h3 id="InputDevice_SendOutputReport_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2034,8 +2034,8 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_SetFeatureReport_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputDevice_SetFeatureReport_Result.response">
+            <td><h3 id="InputDevice_SetFeatureReport_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_SetFeatureReport_Response'>InputDevice_SetFeatureReport_Response</a></code>
@@ -2043,7 +2043,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="InputDevice_SetFeatureReport_Result.err">
-            <td>2</td>
+            <td><h3 id="InputDevice_SetFeatureReport_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2058,8 +2058,8 @@ to the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputReportsReader_ReadInputReports_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputReportsReader_ReadInputReports_Result.response">
+            <td><h3 id="InputReportsReader_ReadInputReports_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputReportsReader_ReadInputReports_Response'>InputReportsReader_ReadInputReports_Response</a></code>
@@ -2067,7 +2067,7 @@ to the device.</p>
             <td>
 </td>
         </tr><tr id="InputReportsReader_ReadInputReports_Result.err">
-            <td>2</td>
+            <td><h3 id="InputReportsReader_ReadInputReports_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

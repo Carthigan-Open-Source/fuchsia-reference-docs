@@ -63,7 +63,7 @@ to make requests on the user's behalf.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Credential.user_id">
-            <td>1</td>
+            <td><h3 id="Credential.user_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>user_id</code></td>
             <td>
                 <code>string</code>
@@ -73,7 +73,7 @@ stable across reconnections to the CredentialsProducer protocol.</p>
 
 </td>
         </tr><tr id="Credential.access_token">
-            <td>2</td>
+            <td><h3 id="Credential.access_token" class="add-link hide-from-toc">2</h3></td>
             <td><code>access_token</code></td>
             <td>
                 <code>string</code>

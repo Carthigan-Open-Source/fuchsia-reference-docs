@@ -1106,50 +1106,50 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.FAILURE">
-            <td><code>FAILURE</code></td>
+            <td><h3 id="Error.FAILURE" class="add-link hide-from-toc">FAILURE</h3></td>
             <td><code>1</code></td>
             <td><p>A general error occurred that can not be classified as one of the more specific statuses.</p>
 
 </td>
         </tr><tr id="Error.INVALID_RESPONSE">
-            <td><code>INVALID_RESPONSE</code></td>
+            <td><h3 id="Error.INVALID_RESPONSE" class="add-link hide-from-toc">INVALID_RESPONSE</h3></td>
             <td><code>2</code></td>
             <td><p>Indicates that the response received from the server was invalid.</p>
 
 </td>
         </tr><tr id="Error.TOO_MANY_RESULTS">
-            <td><code>TOO_MANY_RESULTS</code></td>
+            <td><h3 id="Error.TOO_MANY_RESULTS" class="add-link hide-from-toc">TOO_MANY_RESULTS</h3></td>
             <td><code>3</code></td>
             <td><p>Indicates that more results were read than can fit in a FIDL response. Consider
 reading attributes individually.</p>
 
 </td>
         </tr><tr id="Error.INSUFFICIENT_AUTHORIZATION">
-            <td><code>INSUFFICIENT_AUTHORIZATION</code></td>
+            <td><h3 id="Error.INSUFFICIENT_AUTHORIZATION" class="add-link hide-from-toc">INSUFFICIENT_AUTHORIZATION</h3></td>
             <td><code>4</code></td>
             <td><p>This attribute requires authorization, but the client is not authorized.</p>
 
 </td>
         </tr><tr id="Error.INSUFFICIENT_AUTHENTICATION">
-            <td><code>INSUFFICIENT_AUTHENTICATION</code></td>
+            <td><h3 id="Error.INSUFFICIENT_AUTHENTICATION" class="add-link hide-from-toc">INSUFFICIENT_AUTHENTICATION</h3></td>
             <td><code>5</code></td>
             <td><p>This attribute requires authentication, but the client is not authenticated.</p>
 
 </td>
         </tr><tr id="Error.INSUFFICIENT_ENCRYPTION_KEY_SIZE">
-            <td><code>INSUFFICIENT_ENCRYPTION_KEY_SIZE</code></td>
+            <td><h3 id="Error.INSUFFICIENT_ENCRYPTION_KEY_SIZE" class="add-link hide-from-toc">INSUFFICIENT_ENCRYPTION_KEY_SIZE</h3></td>
             <td><code>6</code></td>
             <td><p>This attribute requires a connection encrypted by a larger encryption key.</p>
 
 </td>
         </tr><tr id="Error.INSUFFICIENT_ENCRYPTION">
-            <td><code>INSUFFICIENT_ENCRYPTION</code></td>
+            <td><h3 id="Error.INSUFFICIENT_ENCRYPTION" class="add-link hide-from-toc">INSUFFICIENT_ENCRYPTION</h3></td>
             <td><code>7</code></td>
             <td><p>This attribute requires encryption, but the connection is not encrypted.</p>
 
 </td>
         </tr><tr id="Error.READ_NOT_PERMITTED">
-            <td><code>READ_NOT_PERMITTED</code></td>
+            <td><h3 id="Error.READ_NOT_PERMITTED" class="add-link hide-from-toc">READ_NOT_PERMITTED</h3></td>
             <td><code>8</code></td>
             <td><p>This attribute is not readable.</p>
 
@@ -1168,27 +1168,27 @@ bluetooth.Error.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.NO_ERROR">
-            <td><code>NO_ERROR</code></td>
+            <td><h3 id="ErrorCode.NO_ERROR" class="add-link hide-from-toc">NO_ERROR</h3></td>
             <td><code>0</code></td>
             <td><p>Indicates that the operation was successful.</p>
 
 </td>
         </tr><tr id="ErrorCode.INVALID_OFFSET">
-            <td><code>INVALID_OFFSET</code></td>
+            <td><h3 id="ErrorCode.INVALID_OFFSET" class="add-link hide-from-toc">INVALID_OFFSET</h3></td>
             <td><code>1</code></td>
             <td><p>Indicates that the offset used in a read or write request exceeds the
 bounds of the value.</p>
 
 </td>
         </tr><tr id="ErrorCode.INVALID_VALUE_LENGTH">
-            <td><code>INVALID_VALUE_LENGTH</code></td>
+            <td><h3 id="ErrorCode.INVALID_VALUE_LENGTH" class="add-link hide-from-toc">INVALID_VALUE_LENGTH</h3></td>
             <td><code>2</code></td>
             <td><p>Indicates that the value given in a write request would exceed the maximum
 length allowed for the destionation characteristic or descriptor.</p>
 
 </td>
         </tr><tr id="ErrorCode.NOT_PERMITTED">
-            <td><code>NOT_PERMITTED</code></td>
+            <td><h3 id="ErrorCode.NOT_PERMITTED" class="add-link hide-from-toc">NOT_PERMITTED</h3></td>
             <td><code>3</code></td>
             <td><p>Indicates that a read or write request is not permitted.</p>
 
@@ -1208,12 +1208,12 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReliableMode.DISABLED">
-            <td><code>DISABLED</code></td>
+            <td><h3 id="ReliableMode.DISABLED" class="add-link hide-from-toc">DISABLED</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="ReliableMode.ENABLED">
-            <td><code>ENABLED</code></td>
+            <td><h3 id="ReliableMode.ENABLED" class="add-link hide-from-toc">ENABLED</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -1234,7 +1234,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReadByTypeResult.id">
-            <td>1</td>
+            <td><h3 id="ReadByTypeResult.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -1243,7 +1243,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 
 </td>
         </tr><tr id="ReadByTypeResult.value">
-            <td>2</td>
+            <td><h3 id="ReadByTypeResult.value" class="add-link hide-from-toc">2</h3></td>
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[253]</code>
@@ -1252,7 +1252,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 
 </td>
         </tr><tr id="ReadByTypeResult.error">
-            <td>3</td>
+            <td><h3 id="ReadByTypeResult.error" class="add-link hide-from-toc">3</h3></td>
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1274,7 +1274,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="WriteOptions.reliable_mode">
-            <td>1</td>
+            <td><h3 id="WriteOptions.reliable_mode" class="add-link hide-from-toc">1</h3></td>
             <td><code>reliable_mode</code></td>
             <td>
                 <code><a class='link' href='#ReliableMode'>ReliableMode</a></code>
@@ -1295,8 +1295,8 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadByType_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadByType_Result.response">
+            <td><h3 id="RemoteService_ReadByType_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadByType_Response'>RemoteService_ReadByType_Response</a></code>
@@ -1304,7 +1304,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
             <td>
 </td>
         </tr><tr id="RemoteService_ReadByType_Result.err">
-            <td>2</td>
+            <td><h3 id="RemoteService_ReadByType_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

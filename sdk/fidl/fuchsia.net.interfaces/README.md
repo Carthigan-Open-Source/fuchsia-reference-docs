@@ -119,7 +119,7 @@ if the property has changed.</li>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Address.addr">
-            <td>1</td>
+            <td><h3 id="Address.addr" class="add-link hide-from-toc">1</h3></td>
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
@@ -128,7 +128,7 @@ if the property has changed.</li>
 
 </td>
         </tr><tr id="Address.valid_until">
-            <td>2</td>
+            <td><h3 id="Address.valid_until" class="add-link hide-from-toc">2</h3></td>
             <td><code>valid_until</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -157,7 +157,7 @@ was generated and no meaning across host restarts.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Properties.id">
-            <td>1</td>
+            <td><h3 id="Properties.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
@@ -167,7 +167,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 </td>
         </tr><tr id="Properties.addresses">
-            <td>2</td>
+            <td><h3 id="Properties.addresses" class="add-link hide-from-toc">2</h3></td>
             <td><code>addresses</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Address'>Address</a>&gt;</code>
@@ -176,7 +176,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 </td>
         </tr><tr id="Properties.online">
-            <td>3</td>
+            <td><h3 id="Properties.online" class="add-link hide-from-toc">3</h3></td>
             <td><code>online</code></td>
             <td>
                 <code>bool</code>
@@ -185,7 +185,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 </td>
         </tr><tr id="Properties.device_class">
-            <td>4</td>
+            <td><h3 id="Properties.device_class" class="add-link hide-from-toc">4</h3></td>
             <td><code>device_class</code></td>
             <td>
                 <code><a class='link' href='#DeviceClass'>DeviceClass</a></code>
@@ -194,7 +194,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 </td>
         </tr><tr id="Properties.has_default_ipv4_route">
-            <td>5</td>
+            <td><h3 id="Properties.has_default_ipv4_route" class="add-link hide-from-toc">5</h3></td>
             <td><code>has_default_ipv4_route</code></td>
             <td>
                 <code>bool</code>
@@ -203,7 +203,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 </td>
         </tr><tr id="Properties.has_default_ipv6_route">
-            <td>6</td>
+            <td><h3 id="Properties.has_default_ipv6_route" class="add-link hide-from-toc">6</h3></td>
             <td><code>has_default_ipv6_route</code></td>
             <td>
                 <code>bool</code>
@@ -212,7 +212,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 </td>
         </tr><tr id="Properties.name">
-            <td>7</td>
+            <td><h3 id="Properties.name" class="add-link hide-from-toc">7</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -244,8 +244,8 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceClass.loopback">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeviceClass.loopback">
+            <td><h3 id="DeviceClass.loopback" class="add-link hide-from-toc">1</h3></td>
             <td><code>loopback</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -254,7 +254,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 </td>
         </tr><tr id="DeviceClass.device">
-            <td>2</td>
+            <td><h3 id="DeviceClass.device" class="add-link hide-from-toc">2</h3></td>
             <td><code>device</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DeviceClass'>DeviceClass</a></code>
@@ -270,8 +270,8 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Event.existing">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Event.existing">
+            <td><h3 id="Event.existing" class="add-link hide-from-toc">1</h3></td>
             <td><code>existing</code></td>
             <td>
                 <code><a class='link' href='#Properties'>Properties</a></code>
@@ -281,7 +281,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 </td>
         </tr><tr id="Event.added">
-            <td>2</td>
+            <td><h3 id="Event.added" class="add-link hide-from-toc">2</h3></td>
             <td><code>added</code></td>
             <td>
                 <code><a class='link' href='#Properties'>Properties</a></code>
@@ -291,7 +291,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 </td>
         </tr><tr id="Event.removed">
-            <td>3</td>
+            <td><h3 id="Event.removed" class="add-link hide-from-toc">3</h3></td>
             <td><code>removed</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
@@ -300,7 +300,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 </td>
         </tr><tr id="Event.changed">
-            <td>4</td>
+            <td><h3 id="Event.changed" class="add-link hide-from-toc">4</h3></td>
             <td><code>changed</code></td>
             <td>
                 <code><a class='link' href='#Properties'>Properties</a></code>
@@ -310,7 +310,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 
 </td>
         </tr><tr id="Event.idle">
-            <td>5</td>
+            <td><h3 id="Event.idle" class="add-link hide-from-toc">5</h3></td>
             <td><code>idle</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>

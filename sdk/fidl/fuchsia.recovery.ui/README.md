@@ -57,7 +57,7 @@ current factory reset state.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FactoryResetCountdownState.scheduled_reset_time">
-            <td>1</td>
+            <td><h3 id="FactoryResetCountdownState.scheduled_reset_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>scheduled_reset_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>

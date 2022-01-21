@@ -884,7 +884,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AddressSpaceChildDriverType.DEFAULT">
-            <td><code>DEFAULT</code></td>
+            <td><h3 id="AddressSpaceChildDriverType.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
             <td><code>0</code></td>
             <td><p>The <code>DEFAULT</code> child driver type is for graphics.</p>
 
@@ -901,17 +901,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferHandleType.INVALID">
-            <td><code>INVALID</code></td>
+            <td><h3 id="BufferHandleType.INVALID" class="add-link hide-from-toc">INVALID</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="BufferHandleType.BUFFER">
-            <td><code>BUFFER</code></td>
+            <td><h3 id="BufferHandleType.BUFFER" class="add-link hide-from-toc">BUFFER</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="BufferHandleType.COLOR_BUFFER">
-            <td><code>COLOR_BUFFER</code></td>
+            <td><h3 id="BufferHandleType.COLOR_BUFFER" class="add-link hide-from-toc">COLOR_BUFFER</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -931,22 +931,22 @@ defined using their format definitions in GL headers.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorBufferFormatType.LUMINANCE">
-            <td><code>LUMINANCE</code></td>
+            <td><h3 id="ColorBufferFormatType.LUMINANCE" class="add-link hide-from-toc">LUMINANCE</h3></td>
             <td><code>6409</code></td>
             <td>
 </td>
         </tr><tr id="ColorBufferFormatType.RG">
-            <td><code>RG</code></td>
+            <td><h3 id="ColorBufferFormatType.RG" class="add-link hide-from-toc">RG</h3></td>
             <td><code>33319</code></td>
             <td>
 </td>
         </tr><tr id="ColorBufferFormatType.RGBA">
-            <td><code>RGBA</code></td>
+            <td><h3 id="ColorBufferFormatType.RGBA" class="add-link hide-from-toc">RGBA</h3></td>
             <td><code>6408</code></td>
             <td>
 </td>
         </tr><tr id="ColorBufferFormatType.BGRA">
-            <td><code>BGRA</code></td>
+            <td><h3 id="ColorBufferFormatType.BGRA" class="add-link hide-from-toc">BGRA</h3></td>
             <td><code>32993</code></td>
             <td>
 </td>
@@ -968,7 +968,7 @@ defined using their format definitions in GL headers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BufferHandleInfo.id">
-            <td>1</td>
+            <td><h3 id="BufferHandleInfo.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -976,7 +976,7 @@ defined using their format definitions in GL headers.</p>
             <td>
 </td>
         </tr><tr id="BufferHandleInfo.type">
-            <td>2</td>
+            <td><h3 id="BufferHandleInfo.type" class="add-link hide-from-toc">2</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#BufferHandleType'>BufferHandleType</a></code>
@@ -984,7 +984,7 @@ defined using their format definitions in GL headers.</p>
             <td>
 </td>
         </tr><tr id="BufferHandleInfo.memory_property">
-            <td>3</td>
+            <td><h3 id="BufferHandleInfo.memory_property" class="add-link hide-from-toc">3</h3></td>
             <td><code>memory_property</code></td>
             <td>
                 <code>uint32</code>
@@ -1006,7 +1006,7 @@ Includes necessary properties of a Vulkan-backed data buffer.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateBuffer2Params.size">
-            <td>1</td>
+            <td><h3 id="CreateBuffer2Params.size" class="add-link hide-from-toc">1</h3></td>
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -1017,7 +1017,7 @@ Includes necessary properties of a Vulkan-backed data buffer.</p>
 
 </td>
         </tr><tr id="CreateBuffer2Params.memory_property">
-            <td>2</td>
+            <td><h3 id="CreateBuffer2Params.memory_property" class="add-link hide-from-toc">2</h3></td>
             <td><code>memory_property</code></td>
             <td>
                 <code>uint32</code>
@@ -1029,7 +1029,7 @@ from <code>fuchsia.hardware.goldfish.MEMORY_PROPERTY_*</code> are allowed.</p>
 
 </td>
         </tr><tr id="CreateBuffer2Params.physical_address">
-            <td>3</td>
+            <td><h3 id="CreateBuffer2Params.physical_address" class="add-link hide-from-toc">3</h3></td>
             <td><code>physical_address</code></td>
             <td>
                 <code>uint64</code>
@@ -1062,7 +1062,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateColorBuffer2Params.width">
-            <td>1</td>
+            <td><h3 id="CreateColorBuffer2Params.width" class="add-link hide-from-toc">1</h3></td>
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -1073,7 +1073,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
 
 </td>
         </tr><tr id="CreateColorBuffer2Params.height">
-            <td>2</td>
+            <td><h3 id="CreateColorBuffer2Params.height" class="add-link hide-from-toc">2</h3></td>
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
@@ -1084,7 +1084,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
 
 </td>
         </tr><tr id="CreateColorBuffer2Params.format">
-            <td>3</td>
+            <td><h3 id="CreateColorBuffer2Params.format" class="add-link hide-from-toc">3</h3></td>
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='#ColorBufferFormatType'>ColorBufferFormatType</a></code>
@@ -1095,7 +1095,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
 
 </td>
         </tr><tr id="CreateColorBuffer2Params.memory_property">
-            <td>4</td>
+            <td><h3 id="CreateColorBuffer2Params.memory_property" class="add-link hide-from-toc">4</h3></td>
             <td><code>memory_property</code></td>
             <td>
                 <code>uint32</code>
@@ -1107,7 +1107,7 @@ from <code>fuchsia.hardware.goldfish.MEMORY_PROPERTY_*</code> are allowed.</p>
 
 </td>
         </tr><tr id="CreateColorBuffer2Params.physical_address">
-            <td>5</td>
+            <td><h3 id="CreateColorBuffer2Params.physical_address" class="add-link hide-from-toc">5</h3></td>
             <td><code>physical_address</code></td>
             <td>
                 <code>uint64</code>
@@ -1138,8 +1138,8 @@ bit, this argument is ignored.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_CreateBuffer2_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_CreateBuffer2_Result.response">
+            <td><h3 id="ControlDevice_CreateBuffer2_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ControlDevice_CreateBuffer2_Response'>ControlDevice_CreateBuffer2_Response</a></code>
@@ -1147,7 +1147,7 @@ bit, this argument is ignored.</p>
             <td>
 </td>
         </tr><tr id="ControlDevice_CreateBuffer2_Result.err">
-            <td>2</td>
+            <td><h3 id="ControlDevice_CreateBuffer2_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1162,8 +1162,8 @@ bit, this argument is ignored.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_CreateSyncFence_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_CreateSyncFence_Result.response">
+            <td><h3 id="ControlDevice_CreateSyncFence_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ControlDevice_CreateSyncFence_Response'>ControlDevice_CreateSyncFence_Response</a></code>
@@ -1171,7 +1171,7 @@ bit, this argument is ignored.</p>
             <td>
 </td>
         </tr><tr id="ControlDevice_CreateSyncFence_Result.err">
-            <td>2</td>
+            <td><h3 id="ControlDevice_CreateSyncFence_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1186,8 +1186,8 @@ bit, this argument is ignored.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_GetBufferHandleInfo_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_GetBufferHandleInfo_Result.response">
+            <td><h3 id="ControlDevice_GetBufferHandleInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ControlDevice_GetBufferHandleInfo_Response'>ControlDevice_GetBufferHandleInfo_Response</a></code>
@@ -1195,7 +1195,7 @@ bit, this argument is ignored.</p>
             <td>
 </td>
         </tr><tr id="ControlDevice_GetBufferHandleInfo_Result.err">
-            <td>2</td>
+            <td><h3 id="ControlDevice_GetBufferHandleInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

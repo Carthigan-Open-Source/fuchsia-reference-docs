@@ -132,7 +132,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AllowedOffers.STATIC_ONLY">
-            <td><code>STATIC_ONLY</code></td>
+            <td><h3 id="AllowedOffers.STATIC_ONLY" class="add-link hide-from-toc">STATIC_ONLY</h3></td>
             <td><code>1</code></td>
             <td><p>Only static offers may target components in the collection. &quot;Static
 offers&quot; are the offers in the <code>ComponentDecl</code> that target the collection
@@ -141,7 +141,7 @@ itself.</p>
 
 </td>
         </tr><tr id="AllowedOffers.STATIC_AND_DYNAMIC">
-            <td><code>STATIC_AND_DYNAMIC</code></td>
+            <td><h3 id="AllowedOffers.STATIC_AND_DYNAMIC" class="add-link hide-from-toc">STATIC_AND_DYNAMIC</h3></td>
             <td><code>2</code></td>
             <td><p>Both static offers and dynamic offers may target components in the
 collection. &quot;Static offers&quot; are the offers in the <code>ComponentDecl</code> that
@@ -162,13 +162,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DependencyType.STRONG">
-            <td><code>STRONG</code></td>
+            <td><h3 id="DependencyType.STRONG" class="add-link hide-from-toc">STRONG</h3></td>
             <td><code>1</code></td>
             <td><p>A strong dependency which may be required by components that use it.</p>
 
 </td>
         </tr><tr id="DependencyType.WEAK">
-            <td><code>WEAK</code></td>
+            <td><h3 id="DependencyType.WEAK" class="add-link hide-from-toc">WEAK</h3></td>
             <td><code>2</code></td>
             <td><p>A weak dependency which is allowed to form a cycle. Components that use
 a weak dependency must support the dependency being unavailable at
@@ -176,7 +176,7 @@ arbitrary times.</p>
 
 </td>
         </tr><tr id="DependencyType.WEAK_FOR_MIGRATION">
-            <td><code>WEAK_FOR_MIGRATION</code></td>
+            <td><h3 id="DependencyType.WEAK_FOR_MIGRATION" class="add-link hide-from-toc">WEAK_FOR_MIGRATION</h3></td>
             <td><code>3</code></td>
             <td><p>A weak dependency specifically used to mark cyclic dependencies from
 migrated v1 components.</p>
@@ -195,20 +195,20 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Durability.PERSISTENT">
-            <td><code>PERSISTENT</code></td>
+            <td><h3 id="Durability.PERSISTENT" class="add-link hide-from-toc">PERSISTENT</h3></td>
             <td><code>1</code></td>
             <td><p>An instance exists until either it or its parent is destroyed.</p>
 
 </td>
         </tr><tr id="Durability.TRANSIENT">
-            <td><code>TRANSIENT</code></td>
+            <td><h3 id="Durability.TRANSIENT" class="add-link hide-from-toc">TRANSIENT</h3></td>
             <td><code>2</code></td>
             <td><p>An instance exists until either its parent instance is stopped
 or it is explicitly destroyed.</p>
 
 </td>
         </tr><tr id="Durability.SINGLE_RUN">
-            <td><code>SINGLE_RUN</code></td>
+            <td><h3 id="Durability.SINGLE_RUN" class="add-link hide-from-toc">SINGLE_RUN</h3></td>
             <td><code>3</code></td>
             <td><p>An instance is started upon creation and is immediately destroyed when
 it stops.</p>
@@ -227,13 +227,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EnvironmentExtends.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="EnvironmentExtends.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>0</code></td>
             <td><p>The environment has no initial set of properties.</p>
 
 </td>
         </tr><tr id="EnvironmentExtends.REALM">
-            <td><code>REALM</code></td>
+            <td><h3 id="EnvironmentExtends.REALM" class="add-link hide-from-toc">REALM</h3></td>
             <td><code>1</code></td>
             <td><p>The environment's initial set of properties are inherited from its realm.
 Inherited properties include any fields defined in <code>EnvironmentDecl</code>.</p>
@@ -252,14 +252,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventMode.ASYNC">
-            <td><code>ASYNC</code></td>
+            <td><h3 id="EventMode.ASYNC" class="add-link hide-from-toc">ASYNC</h3></td>
             <td><code>0</code></td>
             <td><p>The event source dispatches the event and doesn't wait for the listener
 to handle it.</p>
 
 </td>
         </tr><tr id="EventMode.SYNC">
-            <td><code>SYNC</code></td>
+            <td><h3 id="EventMode.SYNC" class="add-link hide-from-toc">SYNC</h3></td>
             <td><code>1</code></td>
             <td><p>The event source awaits the listener to notify it that it's done handling the event.</p>
 
@@ -278,13 +278,13 @@ unexpectedly.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OnTerminate.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="OnTerminate.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>0</code></td>
             <td><p>No action, the default</p>
 
 </td>
         </tr><tr id="OnTerminate.REBOOT">
-            <td><code>REBOOT</code></td>
+            <td><h3 id="OnTerminate.REBOOT" class="add-link hide-from-toc">REBOOT</h3></td>
             <td><code>1</code></td>
             <td><p>Trigger a graceful system reboot if the component terminates for any
 reason. This is a specialized feature gated by Component Framework
@@ -304,13 +304,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StartupMode.LAZY">
-            <td><code>LAZY</code></td>
+            <td><h3 id="StartupMode.LAZY" class="add-link hide-from-toc">LAZY</h3></td>
             <td><code>0</code></td>
             <td><p>Start component instance only when another instance binds to it.</p>
 
 </td>
         </tr><tr id="StartupMode.EAGER">
-            <td><code>EAGER</code></td>
+            <td><h3 id="StartupMode.EAGER" class="add-link hide-from-toc">EAGER</h3></td>
             <td><code>1</code></td>
             <td><p>Start component instance as soon as parent starts. This mode is only
 supported for statically declared children -- a dynamic instance may only be
@@ -330,7 +330,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StorageId.STATIC_INSTANCE_ID">
-            <td><code>STATIC_INSTANCE_ID</code></td>
+            <td><h3 id="StorageId.STATIC_INSTANCE_ID" class="add-link hide-from-toc">STATIC_INSTANCE_ID</h3></td>
             <td><code>1</code></td>
             <td><p>Isolated storage directories are keyed using a component's instance ID specified in the
 component ID index. Components which are not listed in the index cannot use or open this
@@ -338,7 +338,7 @@ storage capability.</p>
 
 </td>
         </tr><tr id="StorageId.STATIC_INSTANCE_ID_OR_MONIKER">
-            <td><code>STATIC_INSTANCE_ID_OR_MONIKER</code></td>
+            <td><h3 id="StorageId.STATIC_INSTANCE_ID_OR_MONIKER" class="add-link hide-from-toc">STATIC_INSTANCE_ID_OR_MONIKER</h3></td>
             <td><code>2</code></td>
             <td><p>Isolated storage directories are keyed using a component's instance ID if one is specified
 in the component ID index. Otherwise, a component's relative moniker from the storage
@@ -363,7 +363,7 @@ capability is used to key its isolated storage directory.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Child.name">
-            <td>1</td>
+            <td><h3 id="Child.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -374,7 +374,7 @@ following characters: [a-z0-9-_.].</p>
 
 </td>
         </tr><tr id="Child.url">
-            <td>2</td>
+            <td><h3 id="Child.url" class="add-link hide-from-toc">2</h3></td>
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -384,7 +384,7 @@ following characters: [a-z0-9-_.].</p>
 
 </td>
         </tr><tr id="Child.startup">
-            <td>3</td>
+            <td><h3 id="Child.startup" class="add-link hide-from-toc">3</h3></td>
             <td><code>startup</code></td>
             <td>
                 <code><a class='link' href='#StartupMode'>StartupMode</a></code>
@@ -393,7 +393,7 @@ following characters: [a-z0-9-_.].</p>
 
 </td>
         </tr><tr id="Child.environment">
-            <td>4</td>
+            <td><h3 id="Child.environment" class="add-link hide-from-toc">4</h3></td>
             <td><code>environment</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -404,7 +404,7 @@ Contains only the following characters: [a-z0-9-_.].</p>
 
 </td>
         </tr><tr id="Child.on_terminate">
-            <td>5</td>
+            <td><h3 id="Child.on_terminate" class="add-link hide-from-toc">5</h3></td>
             <td><code>on_terminate</code></td>
             <td>
                 <code><a class='link' href='#OnTerminate'>OnTerminate</a></code>
@@ -427,7 +427,7 @@ Contains only the following characters: [a-z0-9-_.].</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Collection.name">
-            <td>1</td>
+            <td><h3 id="Collection.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -437,7 +437,7 @@ scoped to this name.</p>
 
 </td>
         </tr><tr id="Collection.durability">
-            <td>2</td>
+            <td><h3 id="Collection.durability" class="add-link hide-from-toc">2</h3></td>
             <td><code>durability</code></td>
             <td>
                 <code><a class='link' href='#Durability'>Durability</a></code>
@@ -446,7 +446,7 @@ scoped to this name.</p>
 
 </td>
         </tr><tr id="Collection.allowed_offers">
-            <td>4</td>
+            <td><h3 id="Collection.allowed_offers" class="add-link hide-from-toc">4</h3></td>
             <td><code>allowed_offers</code></td>
             <td>
                 <code><a class='link' href='#AllowedOffers'>AllowedOffers</a></code>
@@ -458,7 +458,7 @@ this field.</p>
 
 </td>
         </tr><tr id="Collection.environment">
-            <td>3</td>
+            <td><h3 id="Collection.environment" class="add-link hide-from-toc">3</h3></td>
             <td><code>environment</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -486,7 +486,7 @@ those that don't.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Component.program">
-            <td>1</td>
+            <td><h3 id="Component.program" class="add-link hide-from-toc">1</h3></td>
             <td><code>program</code></td>
             <td>
                 <code><a class='link' href='#Program'>Program</a></code>
@@ -496,7 +496,7 @@ Omitted for non-executable components.</p>
 
 </td>
         </tr><tr id="Component.uses">
-            <td>2</td>
+            <td><h3 id="Component.uses" class="add-link hide-from-toc">2</h3></td>
             <td><code>uses</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Use'>Use</a>&gt;</code>
@@ -508,7 +508,7 @@ namespace.</p>
 
 </td>
         </tr><tr id="Component.exposes">
-            <td>3</td>
+            <td><h3 id="Component.exposes" class="add-link hide-from-toc">3</h3></td>
             <td><code>exposes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Expose'>Expose</a>&gt;</code>
@@ -520,7 +520,7 @@ may <code>offer</code> these capabilities to its children, but not <code>use</co
 
 </td>
         </tr><tr id="Component.offers">
-            <td>4</td>
+            <td><h3 id="Component.offers" class="add-link hide-from-toc">4</h3></td>
             <td><code>offers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Offer'>Offer</a>&gt;</code>
@@ -532,7 +532,7 @@ child, the parent, or the component's own outgoing namespace.</p>
 
 </td>
         </tr><tr id="Component.capabilities">
-            <td>5</td>
+            <td><h3 id="Component.capabilities" class="add-link hide-from-toc">5</h3></td>
             <td><code>capabilities</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Capability'>Capability</a>&gt;</code>
@@ -541,7 +541,7 @@ child, the parent, or the component's own outgoing namespace.</p>
 
 </td>
         </tr><tr id="Component.children">
-            <td>6</td>
+            <td><h3 id="Component.children" class="add-link hide-from-toc">6</h3></td>
             <td><code>children</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Child'>Child</a>&gt;</code>
@@ -551,7 +551,7 @@ unique names.</p>
 
 </td>
         </tr><tr id="Component.collections">
-            <td>7</td>
+            <td><h3 id="Component.collections" class="add-link hide-from-toc">7</h3></td>
             <td><code>collections</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Collection'>Collection</a>&gt;</code>
@@ -560,7 +560,7 @@ unique names.</p>
 
 </td>
         </tr><tr id="Component.environments">
-            <td>8</td>
+            <td><h3 id="Component.environments" class="add-link hide-from-toc">8</h3></td>
             <td><code>environments</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Environment'>Environment</a>&gt;</code>
@@ -571,7 +571,7 @@ runtime.</p>
 
 </td>
         </tr><tr id="Component.facets">
-            <td>9</td>
+            <td><h3 id="Component.facets" class="add-link hide-from-toc">9</h3></td>
             <td><code>facets</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
@@ -580,7 +580,7 @@ runtime.</p>
 
 </td>
         </tr><tr id="Component.config">
-            <td>10</td>
+            <td><h3 id="Component.config" class="add-link hide-from-toc">10</h3></td>
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#Config'>Config</a></code>
@@ -602,7 +602,7 @@ runtime.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Config.fields">
-            <td>1</td>
+            <td><h3 id="Config.fields" class="add-link hide-from-toc">1</h3></td>
             <td><code>fields</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ConfigField'>ConfigField</a>&gt;</code>
@@ -611,7 +611,7 @@ runtime.</p>
 
 </td>
         </tr><tr id="Config.declaration_checksum">
-            <td>2</td>
+            <td><h3 id="Config.declaration_checksum" class="add-link hide-from-toc">2</h3></td>
             <td><code>declaration_checksum</code></td>
             <td>
                 <code><a class='link' href='#ConfigChecksum'>ConfigChecksum</a></code>
@@ -620,7 +620,7 @@ runtime.</p>
 
 </td>
         </tr><tr id="Config.value_source">
-            <td>3</td>
+            <td><h3 id="Config.value_source" class="add-link hide-from-toc">3</h3></td>
             <td><code>value_source</code></td>
             <td>
                 <code><a class='link' href='#ConfigValueSource'>ConfigValueSource</a></code>
@@ -655,7 +655,7 @@ runtime.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConfigField.key">
-            <td>1</td>
+            <td><h3 id="ConfigField.key" class="add-link hide-from-toc">1</h3></td>
             <td><code>key</code></td>
             <td>
                 <code><a class='link' href='#ConfigKey'>ConfigKey</a></code>
@@ -665,7 +665,7 @@ This key will be used to match overrides.</p>
 
 </td>
         </tr><tr id="ConfigField.value_type">
-            <td>2</td>
+            <td><h3 id="ConfigField.value_type" class="add-link hide-from-toc">2</h3></td>
             <td><code>value_type</code></td>
             <td>
                 <code><a class='link' href='#ConfigValueType'>ConfigValueType</a></code>
@@ -739,7 +739,7 @@ against this type during build time and run time.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConfigStringType.max_size">
-            <td>1</td>
+            <td><h3 id="ConfigStringType.max_size" class="add-link hide-from-toc">1</h3></td>
             <td><code>max_size</code></td>
             <td>
                 <code>uint32</code>
@@ -812,7 +812,7 @@ against this type during build time and run time.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConfigVectorType.max_count">
-            <td>1</td>
+            <td><h3 id="ConfigVectorType.max_count" class="add-link hide-from-toc">1</h3></td>
             <td><code>max_count</code></td>
             <td>
                 <code>uint32</code>
@@ -821,7 +821,7 @@ against this type during build time and run time.</p>
 
 </td>
         </tr><tr id="ConfigVectorType.element_type">
-            <td>2</td>
+            <td><h3 id="ConfigVectorType.element_type" class="add-link hide-from-toc">2</h3></td>
             <td><code>element_type</code></td>
             <td>
                 <code><a class='link' href='#ConfigVectorElementType'>ConfigVectorElementType</a></code>
@@ -847,7 +847,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DebugProtocolRegistration.source">
-            <td>1</td>
+            <td><h3 id="DebugProtocolRegistration.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -857,7 +857,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 </td>
         </tr><tr id="DebugProtocolRegistration.source_name">
-            <td>2</td>
+            <td><h3 id="DebugProtocolRegistration.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -866,7 +866,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 </td>
         </tr><tr id="DebugProtocolRegistration.target_name">
-            <td>3</td>
+            <td><h3 id="DebugProtocolRegistration.target_name" class="add-link hide-from-toc">3</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -890,7 +890,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Directory.name">
-            <td>1</td>
+            <td><h3 id="Directory.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -899,7 +899,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 </td>
         </tr><tr id="Directory.source_path">
-            <td>2</td>
+            <td><h3 id="Directory.source_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -908,7 +908,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 </td>
         </tr><tr id="Directory.rights">
-            <td>3</td>
+            <td><h3 id="Directory.rights" class="add-link hide-from-toc">3</h3></td>
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
@@ -930,7 +930,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Environment.name">
-            <td>1</td>
+            <td><h3 id="Environment.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -939,7 +939,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 </td>
         </tr><tr id="Environment.extends">
-            <td>2</td>
+            <td><h3 id="Environment.extends" class="add-link hide-from-toc">2</h3></td>
             <td><code>extends</code></td>
             <td>
                 <code><a class='link' href='#EnvironmentExtends'>EnvironmentExtends</a></code>
@@ -948,7 +948,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 </td>
         </tr><tr id="Environment.runners">
-            <td>3</td>
+            <td><h3 id="Environment.runners" class="add-link hide-from-toc">3</h3></td>
             <td><code>runners</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#RunnerRegistration'>RunnerRegistration</a>&gt;</code>
@@ -959,7 +959,7 @@ component in the environment to use.</p>
 
 </td>
         </tr><tr id="Environment.resolvers">
-            <td>4</td>
+            <td><h3 id="Environment.resolvers" class="add-link hide-from-toc">4</h3></td>
             <td><code>resolvers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ResolverRegistration'>ResolverRegistration</a>&gt;</code>
@@ -971,7 +971,7 @@ is delegated to the parent environment, if this environment <code>extends</code>
 
 </td>
         </tr><tr id="Environment.debug_capabilities">
-            <td>5</td>
+            <td><h3 id="Environment.debug_capabilities" class="add-link hide-from-toc">5</h3></td>
             <td><code>debug_capabilities</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DebugRegistration'>DebugRegistration</a>&gt;</code>
@@ -984,7 +984,7 @@ only allowed if explicitly included in the component manager allowlist.</p>
 
 </td>
         </tr><tr id="Environment.stop_timeout_ms">
-            <td>6</td>
+            <td><h3 id="Environment.stop_timeout_ms" class="add-link hide-from-toc">6</h3></td>
             <td><code>stop_timeout_ms</code></td>
             <td>
                 <code>uint32</code>
@@ -1009,7 +1009,7 @@ the framework's built-in capabilities declared in <code>internal.Config</code>.<
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Event.name">
-            <td>1</td>
+            <td><h3 id="Event.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1032,7 +1032,7 @@ Must be non-empty, unique among built-in capabilities.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EventSubscription.event_name">
-            <td>1</td>
+            <td><h3 id="EventSubscription.event_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>event_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1040,7 +1040,7 @@ Must be non-empty, unique among built-in capabilities.</p>
             <td>
 </td>
         </tr><tr id="EventSubscription.mode">
-            <td>2</td>
+            <td><h3 id="EventSubscription.mode" class="add-link hide-from-toc">2</h3></td>
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#EventMode'>EventMode</a></code>
@@ -1063,7 +1063,7 @@ directory exposed by the component or one of its children at runtime.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeDirectory.source">
-            <td>1</td>
+            <td><h3 id="ExposeDirectory.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1073,7 +1073,7 @@ be <code>self</code> or <code>child</code>.</p>
 
 </td>
         </tr><tr id="ExposeDirectory.source_name">
-            <td>2</td>
+            <td><h3 id="ExposeDirectory.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1083,7 +1083,7 @@ component.</p>
 
 </td>
         </tr><tr id="ExposeDirectory.target">
-            <td>3</td>
+            <td><h3 id="ExposeDirectory.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1093,7 +1093,7 @@ framework.</p>
 
 </td>
         </tr><tr id="ExposeDirectory.target_name">
-            <td>4</td>
+            <td><h3 id="ExposeDirectory.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1102,7 +1102,7 @@ framework.</p>
 
 </td>
         </tr><tr id="ExposeDirectory.rights">
-            <td>5</td>
+            <td><h3 id="ExposeDirectory.rights" class="add-link hide-from-toc">5</h3></td>
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
@@ -1112,7 +1112,7 @@ required iff <code>source == self</code>.</p>
 
 </td>
         </tr><tr id="ExposeDirectory.subdir">
-            <td>6</td>
+            <td><h3 id="ExposeDirectory.subdir" class="add-link hide-from-toc">6</h3></td>
             <td><code>subdir</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1137,7 +1137,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeProtocol.source">
-            <td>1</td>
+            <td><h3 id="ExposeProtocol.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1147,7 +1147,7 @@ be <code>self</code> or <code>child</code>.</p>
 
 </td>
         </tr><tr id="ExposeProtocol.source_name">
-            <td>2</td>
+            <td><h3 id="ExposeProtocol.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1157,7 +1157,7 @@ component.</p>
 
 </td>
         </tr><tr id="ExposeProtocol.target">
-            <td>3</td>
+            <td><h3 id="ExposeProtocol.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1167,7 +1167,7 @@ realm or the framework.</p>
 
 </td>
         </tr><tr id="ExposeProtocol.target_name">
-            <td>4</td>
+            <td><h3 id="ExposeProtocol.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1190,7 +1190,7 @@ resolver exposed by the component or one of its children at runtime.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeResolver.source">
-            <td>1</td>
+            <td><h3 id="ExposeResolver.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1200,7 +1200,7 @@ be <code>self</code> or <code>child</code>.</p>
 
 </td>
         </tr><tr id="ExposeResolver.source_name">
-            <td>2</td>
+            <td><h3 id="ExposeResolver.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1209,7 +1209,7 @@ be <code>self</code> or <code>child</code>.</p>
 
 </td>
         </tr><tr id="ExposeResolver.target">
-            <td>3</td>
+            <td><h3 id="ExposeResolver.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1219,7 +1219,7 @@ framework.</p>
 
 </td>
         </tr><tr id="ExposeResolver.target_name">
-            <td>4</td>
+            <td><h3 id="ExposeResolver.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1242,7 +1242,7 @@ runner exposed by the component or one of its children at runtime.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeRunner.source">
-            <td>1</td>
+            <td><h3 id="ExposeRunner.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1252,7 +1252,7 @@ be <code>self</code> or <code>child</code>.</p>
 
 </td>
         </tr><tr id="ExposeRunner.source_name">
-            <td>2</td>
+            <td><h3 id="ExposeRunner.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1261,7 +1261,7 @@ be <code>self</code> or <code>child</code>.</p>
 
 </td>
         </tr><tr id="ExposeRunner.target">
-            <td>3</td>
+            <td><h3 id="ExposeRunner.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1271,7 +1271,7 @@ framework.</p>
 
 </td>
         </tr><tr id="ExposeRunner.target_name">
-            <td>4</td>
+            <td><h3 id="ExposeRunner.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1296,7 +1296,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ExposeService.source">
-            <td>1</td>
+            <td><h3 id="ExposeService.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1306,7 +1306,7 @@ be <code>self</code> or <code>child</code>.</p>
 
 </td>
         </tr><tr id="ExposeService.source_name">
-            <td>2</td>
+            <td><h3 id="ExposeService.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1316,7 +1316,7 @@ component.</p>
 
 </td>
         </tr><tr id="ExposeService.target">
-            <td>3</td>
+            <td><h3 id="ExposeService.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1326,7 +1326,7 @@ framework.</p>
 
 </td>
         </tr><tr id="ExposeService.target_name">
-            <td>4</td>
+            <td><h3 id="ExposeService.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1350,7 +1350,7 @@ itself, or one of its other children.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferDirectory.source">
-            <td>1</td>
+            <td><h3 id="OfferDirectory.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1360,7 +1360,7 @@ itself, or one of its other children.</p>
 
 </td>
         </tr><tr id="OfferDirectory.source_name">
-            <td>2</td>
+            <td><h3 id="OfferDirectory.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1369,7 +1369,7 @@ itself, or one of its other children.</p>
 
 </td>
         </tr><tr id="OfferDirectory.target">
-            <td>3</td>
+            <td><h3 id="OfferDirectory.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1379,7 +1379,7 @@ itself, or one of its other children.</p>
 
 </td>
         </tr><tr id="OfferDirectory.target_name">
-            <td>4</td>
+            <td><h3 id="OfferDirectory.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1388,7 +1388,7 @@ itself, or one of its other children.</p>
 
 </td>
         </tr><tr id="OfferDirectory.rights">
-            <td>5</td>
+            <td><h3 id="OfferDirectory.rights" class="add-link hide-from-toc">5</h3></td>
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
@@ -1398,7 +1398,7 @@ required iff <code>source == self</code>.</p>
 
 </td>
         </tr><tr id="OfferDirectory.subdir">
-            <td>6</td>
+            <td><h3 id="OfferDirectory.subdir" class="add-link hide-from-toc">6</h3></td>
             <td><code>subdir</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1407,7 +1407,7 @@ required iff <code>source == self</code>.</p>
 
 </td>
         </tr><tr id="OfferDirectory.dependency_type">
-            <td>7</td>
+            <td><h3 id="OfferDirectory.dependency_type" class="add-link hide-from-toc">7</h3></td>
             <td><code>dependency_type</code></td>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
@@ -1431,7 +1431,7 @@ point.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferEvent.source">
-            <td>1</td>
+            <td><h3 id="OfferEvent.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1440,7 +1440,7 @@ point.</p>
 
 </td>
         </tr><tr id="OfferEvent.source_name">
-            <td>2</td>
+            <td><h3 id="OfferEvent.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1449,7 +1449,7 @@ point.</p>
 
 </td>
         </tr><tr id="OfferEvent.target">
-            <td>3</td>
+            <td><h3 id="OfferEvent.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1458,7 +1458,7 @@ point.</p>
 
 </td>
         </tr><tr id="OfferEvent.target_name">
-            <td>4</td>
+            <td><h3 id="OfferEvent.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1467,7 +1467,7 @@ point.</p>
 
 </td>
         </tr><tr id="OfferEvent.mode">
-            <td>5</td>
+            <td><h3 id="OfferEvent.mode" class="add-link hide-from-toc">5</h3></td>
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#EventMode'>EventMode</a></code>
@@ -1476,7 +1476,7 @@ point.</p>
 
 </td>
         </tr><tr id="OfferEvent.filter">
-            <td>6</td>
+            <td><h3 id="OfferEvent.filter" class="add-link hide-from-toc">6</h3></td>
             <td><code>filter</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
@@ -1503,7 +1503,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferProtocol.source">
-            <td>1</td>
+            <td><h3 id="OfferProtocol.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1513,7 +1513,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 </td>
         </tr><tr id="OfferProtocol.source_name">
-            <td>2</td>
+            <td><h3 id="OfferProtocol.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1522,7 +1522,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 </td>
         </tr><tr id="OfferProtocol.target">
-            <td>3</td>
+            <td><h3 id="OfferProtocol.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1531,7 +1531,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 </td>
         </tr><tr id="OfferProtocol.target_name">
-            <td>4</td>
+            <td><h3 id="OfferProtocol.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1540,7 +1540,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 </td>
         </tr><tr id="OfferProtocol.dependency_type">
-            <td>5</td>
+            <td><h3 id="OfferProtocol.dependency_type" class="add-link hide-from-toc">5</h3></td>
             <td><code>dependency_type</code></td>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
@@ -1566,7 +1566,7 @@ or one of its other children.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferResolver.source">
-            <td>1</td>
+            <td><h3 id="OfferResolver.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1576,7 +1576,7 @@ or one of its other children.</p>
 
 </td>
         </tr><tr id="OfferResolver.source_name">
-            <td>2</td>
+            <td><h3 id="OfferResolver.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1585,7 +1585,7 @@ or one of its other children.</p>
 
 </td>
         </tr><tr id="OfferResolver.target">
-            <td>3</td>
+            <td><h3 id="OfferResolver.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1595,7 +1595,7 @@ or one of its other children.</p>
 
 </td>
         </tr><tr id="OfferResolver.target_name">
-            <td>4</td>
+            <td><h3 id="OfferResolver.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1619,7 +1619,7 @@ or one of its other children.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferRunner.source">
-            <td>1</td>
+            <td><h3 id="OfferRunner.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1629,7 +1629,7 @@ or one of its other children.</p>
 
 </td>
         </tr><tr id="OfferRunner.source_name">
-            <td>2</td>
+            <td><h3 id="OfferRunner.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1638,7 +1638,7 @@ or one of its other children.</p>
 
 </td>
         </tr><tr id="OfferRunner.target">
-            <td>3</td>
+            <td><h3 id="OfferRunner.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1648,7 +1648,7 @@ or one of its other children.</p>
 
 </td>
         </tr><tr id="OfferRunner.target_name">
-            <td>4</td>
+            <td><h3 id="OfferRunner.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1674,7 +1674,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferService.source">
-            <td>1</td>
+            <td><h3 id="OfferService.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1684,7 +1684,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 </td>
         </tr><tr id="OfferService.source_name">
-            <td>2</td>
+            <td><h3 id="OfferService.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1693,7 +1693,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 </td>
         </tr><tr id="OfferService.target">
-            <td>3</td>
+            <td><h3 id="OfferService.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1702,7 +1702,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 </td>
         </tr><tr id="OfferService.target_name">
-            <td>4</td>
+            <td><h3 id="OfferService.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1726,7 +1726,7 @@ storage offered by the component itself.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OfferStorage.source_name">
-            <td>1</td>
+            <td><h3 id="OfferStorage.source_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1735,7 +1735,7 @@ storage offered by the component itself.</p>
 
 </td>
         </tr><tr id="OfferStorage.source">
-            <td>2</td>
+            <td><h3 id="OfferStorage.source" class="add-link hide-from-toc">2</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1744,7 +1744,7 @@ storage offered by the component itself.</p>
 
 </td>
         </tr><tr id="OfferStorage.target">
-            <td>3</td>
+            <td><h3 id="OfferStorage.target" class="add-link hide-from-toc">3</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1754,7 +1754,7 @@ storage offered by the component itself.</p>
 
 </td>
         </tr><tr id="OfferStorage.target_name">
-            <td>4</td>
+            <td><h3 id="OfferStorage.target_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1780,7 +1780,7 @@ https://fuchsia.dev/fuchsia-src/glossary#runner</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Program.runner">
-            <td>1</td>
+            <td><h3 id="Program.runner" class="add-link hide-from-toc">1</h3></td>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1791,7 +1791,7 @@ https://fuchsia.dev/fuchsia-src/glossary#runner</p>
 
 </td>
         </tr><tr id="Program.info">
-            <td>2</td>
+            <td><h3 id="Program.info" class="add-link hide-from-toc">2</h3></td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
@@ -1819,7 +1819,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Protocol.name">
-            <td>1</td>
+            <td><h3 id="Protocol.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1828,7 +1828,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 </td>
         </tr><tr id="Protocol.source_path">
-            <td>2</td>
+            <td><h3 id="Protocol.source_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1851,7 +1851,7 @@ See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are e
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Resolver.name">
-            <td>1</td>
+            <td><h3 id="Resolver.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1861,7 +1861,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
 
 </td>
         </tr><tr id="Resolver.source_path">
-            <td>2</td>
+            <td><h3 id="Resolver.source_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1883,7 +1883,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ResolverRegistration.resolver">
-            <td>1</td>
+            <td><h3 id="ResolverRegistration.resolver" class="add-link hide-from-toc">1</h3></td>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1892,7 +1892,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
 
 </td>
         </tr><tr id="ResolverRegistration.source">
-            <td>2</td>
+            <td><h3 id="ResolverRegistration.source" class="add-link hide-from-toc">2</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1902,7 +1902,7 @@ Must be non-empty, unique among resolvers declared in the same <code>ComponentDe
 
 </td>
         </tr><tr id="ResolverRegistration.scheme">
-            <td>3</td>
+            <td><h3 id="ResolverRegistration.scheme" class="add-link hide-from-toc">3</h3></td>
             <td><code>scheme</code></td>
             <td>
                 <code><a class='link' href='#url_scheme'>url_scheme</a></code>
@@ -1927,7 +1927,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Runner.name">
-            <td>1</td>
+            <td><h3 id="Runner.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1937,7 +1937,7 @@ Must be non-empty, unique among runners declared in the same <code>ComponentDecl
 
 </td>
         </tr><tr id="Runner.source_path">
-            <td>2</td>
+            <td><h3 id="Runner.source_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1959,7 +1959,7 @@ Must be non-empty, unique among runners declared in the same <code>ComponentDecl
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RunnerRegistration.source_name">
-            <td>1</td>
+            <td><h3 id="RunnerRegistration.source_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -1969,7 +1969,7 @@ defined by this component.</p>
 
 </td>
         </tr><tr id="RunnerRegistration.source">
-            <td>2</td>
+            <td><h3 id="RunnerRegistration.source" class="add-link hide-from-toc">2</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -1979,7 +1979,7 @@ defined by this component.</p>
 
 </td>
         </tr><tr id="RunnerRegistration.target_name">
-            <td>3</td>
+            <td><h3 id="RunnerRegistration.target_name" class="add-link hide-from-toc">3</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -2003,7 +2003,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Service.name">
-            <td>1</td>
+            <td><h3 id="Service.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -2012,7 +2012,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 </td>
         </tr><tr id="Service.source_path">
-            <td>2</td>
+            <td><h3 id="Service.source_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -2035,7 +2035,7 @@ or meta storage can be offered.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Storage.name">
-            <td>1</td>
+            <td><h3 id="Storage.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -2044,7 +2044,7 @@ or meta storage can be offered.</p>
 
 </td>
         </tr><tr id="Storage.source">
-            <td>2</td>
+            <td><h3 id="Storage.source" class="add-link hide-from-toc">2</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -2054,7 +2054,7 @@ component itself. Must be <code>parent</code>, <code>self</code>, or <code>child
 
 </td>
         </tr><tr id="Storage.backing_dir">
-            <td>3</td>
+            <td><h3 id="Storage.backing_dir" class="add-link hide-from-toc">3</h3></td>
             <td><code>backing_dir</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -2064,7 +2064,7 @@ storage.</p>
 
 </td>
         </tr><tr id="Storage.subdir">
-            <td>4</td>
+            <td><h3 id="Storage.subdir" class="add-link hide-from-toc">4</h3></td>
             <td><code>subdir</code></td>
             <td>
                 <code>string[1024]</code>
@@ -2073,7 +2073,7 @@ storage.</p>
 
 </td>
         </tr><tr id="Storage.storage_id">
-            <td>5</td>
+            <td><h3 id="Storage.storage_id" class="add-link hide-from-toc">5</h3></td>
             <td><code>storage_id</code></td>
             <td>
                 <code><a class='link' href='#StorageId'>StorageId</a></code>
@@ -2097,7 +2097,7 @@ This field is required.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseDirectory.source">
-            <td>1</td>
+            <td><h3 id="UseDirectory.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -2107,7 +2107,7 @@ be <code>parent</code> or <code>framework</code>.</p>
 
 </td>
         </tr><tr id="UseDirectory.source_name">
-            <td>2</td>
+            <td><h3 id="UseDirectory.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -2117,7 +2117,7 @@ component.</p>
 
 </td>
         </tr><tr id="UseDirectory.target_path">
-            <td>3</td>
+            <td><h3 id="UseDirectory.target_path" class="add-link hide-from-toc">3</h3></td>
             <td><code>target_path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -2128,7 +2128,7 @@ namespace.</p>
 
 </td>
         </tr><tr id="UseDirectory.rights">
-            <td>4</td>
+            <td><h3 id="UseDirectory.rights" class="add-link hide-from-toc">4</h3></td>
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
@@ -2137,7 +2137,7 @@ namespace.</p>
 
 </td>
         </tr><tr id="UseDirectory.subdir">
-            <td>5</td>
+            <td><h3 id="UseDirectory.subdir" class="add-link hide-from-toc">5</h3></td>
             <td><code>subdir</code></td>
             <td>
                 <code>string[1024]</code>
@@ -2146,7 +2146,7 @@ namespace.</p>
 
 </td>
         </tr><tr id="UseDirectory.dependency_type">
-            <td>6</td>
+            <td><h3 id="UseDirectory.dependency_type" class="add-link hide-from-toc">6</h3></td>
             <td><code>dependency_type</code></td>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
@@ -2174,7 +2174,7 @@ dependency, the parent shuts down before the child.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseEvent.source">
-            <td>1</td>
+            <td><h3 id="UseEvent.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -2183,7 +2183,7 @@ dependency, the parent shuts down before the child.</p>
 
 </td>
         </tr><tr id="UseEvent.source_name">
-            <td>2</td>
+            <td><h3 id="UseEvent.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -2192,7 +2192,7 @@ dependency, the parent shuts down before the child.</p>
 
 </td>
         </tr><tr id="UseEvent.target_name">
-            <td>3</td>
+            <td><h3 id="UseEvent.target_name" class="add-link hide-from-toc">3</h3></td>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -2201,7 +2201,7 @@ dependency, the parent shuts down before the child.</p>
 
 </td>
         </tr><tr id="UseEvent.filter">
-            <td>4</td>
+            <td><h3 id="UseEvent.filter" class="add-link hide-from-toc">4</h3></td>
             <td><code>filter</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
@@ -2211,7 +2211,7 @@ for some events.</p>
 
 </td>
         </tr><tr id="UseEvent.mode">
-            <td>5</td>
+            <td><h3 id="UseEvent.mode" class="add-link hide-from-toc">5</h3></td>
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#EventMode'>EventMode</a></code>
@@ -2220,7 +2220,7 @@ for some events.</p>
 
 </td>
         </tr><tr id="UseEvent.dependency_type">
-            <td>6</td>
+            <td><h3 id="UseEvent.dependency_type" class="add-link hide-from-toc">6</h3></td>
             <td><code>dependency_type</code></td>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
@@ -2248,7 +2248,7 @@ dependency, the parent shuts down before the child.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseEventStreamDeprecated.name">
-            <td>1</td>
+            <td><h3 id="UseEventStreamDeprecated.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -2257,7 +2257,7 @@ dependency, the parent shuts down before the child.</p>
 
 </td>
         </tr><tr id="UseEventStreamDeprecated.subscriptions">
-            <td>2</td>
+            <td><h3 id="UseEventStreamDeprecated.subscriptions" class="add-link hide-from-toc">2</h3></td>
             <td><code>subscriptions</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#EventSubscription'>EventSubscription</a>&gt;[100]</code>
@@ -2282,7 +2282,7 @@ protocol.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseProtocol.source">
-            <td>1</td>
+            <td><h3 id="UseProtocol.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -2292,7 +2292,7 @@ Must be <code>parent</code>, <code>framework</code>, <code>debug</code> or <code
 
 </td>
         </tr><tr id="UseProtocol.source_name">
-            <td>2</td>
+            <td><h3 id="UseProtocol.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -2302,7 +2302,7 @@ component.</p>
 
 </td>
         </tr><tr id="UseProtocol.target_path">
-            <td>3</td>
+            <td><h3 id="UseProtocol.target_path" class="add-link hide-from-toc">3</h3></td>
             <td><code>target_path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -2313,7 +2313,7 @@ namespace.</p>
 
 </td>
         </tr><tr id="UseProtocol.dependency_type">
-            <td>4</td>
+            <td><h3 id="UseProtocol.dependency_type" class="add-link hide-from-toc">4</h3></td>
             <td><code>dependency_type</code></td>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
@@ -2343,7 +2343,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseService.source">
-            <td>1</td>
+            <td><h3 id="UseService.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
@@ -2353,7 +2353,7 @@ be <code>parent</code> or <code>framework</code>.</p>
 
 </td>
         </tr><tr id="UseService.source_name">
-            <td>2</td>
+            <td><h3 id="UseService.source_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -2363,7 +2363,7 @@ component.</p>
 
 </td>
         </tr><tr id="UseService.target_path">
-            <td>3</td>
+            <td><h3 id="UseService.target_path" class="add-link hide-from-toc">3</h3></td>
             <td><code>target_path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -2374,7 +2374,7 @@ namespace.</p>
 
 </td>
         </tr><tr id="UseService.dependency_type">
-            <td>4</td>
+            <td><h3 id="UseService.dependency_type" class="add-link hide-from-toc">4</h3></td>
             <td><code>dependency_type</code></td>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
@@ -2402,7 +2402,7 @@ dependency, the parent shuts down before the child.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UseStorage.source_name">
-            <td>1</td>
+            <td><h3 id="UseStorage.source_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>source_name</code></td>
             <td>
                 <code><a class='link' href='#name'>name</a></code>
@@ -2412,7 +2412,7 @@ component.</p>
 
 </td>
         </tr><tr id="UseStorage.target_path">
-            <td>2</td>
+            <td><h3 id="UseStorage.target_path" class="add-link hide-from-toc">2</h3></td>
             <td><code>target_path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -2435,8 +2435,8 @@ namespace.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Capability.service">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Capability.service">
+            <td><h3 id="Capability.service" class="add-link hide-from-toc">1</h3></td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#Service'>Service</a></code>
@@ -2444,7 +2444,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.protocol">
-            <td>2</td>
+            <td><h3 id="Capability.protocol" class="add-link hide-from-toc">2</h3></td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#Protocol'>Protocol</a></code>
@@ -2452,7 +2452,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.directory">
-            <td>3</td>
+            <td><h3 id="Capability.directory" class="add-link hide-from-toc">3</h3></td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#Directory'>Directory</a></code>
@@ -2460,7 +2460,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.storage">
-            <td>4</td>
+            <td><h3 id="Capability.storage" class="add-link hide-from-toc">4</h3></td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#Storage'>Storage</a></code>
@@ -2468,7 +2468,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.runner">
-            <td>5</td>
+            <td><h3 id="Capability.runner" class="add-link hide-from-toc">5</h3></td>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#Runner'>Runner</a></code>
@@ -2476,7 +2476,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.resolver">
-            <td>6</td>
+            <td><h3 id="Capability.resolver" class="add-link hide-from-toc">6</h3></td>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#Resolver'>Resolver</a></code>
@@ -2484,7 +2484,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="Capability.event">
-            <td>7</td>
+            <td><h3 id="Capability.event" class="add-link hide-from-toc">7</h3></td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#Event'>Event</a></code>
@@ -2500,8 +2500,8 @@ namespace.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigValueSource.package_path">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigValueSource.package_path">
+            <td><h3 id="ConfigValueSource.package_path" class="add-link hide-from-toc">1</h3></td>
             <td><code>package_path</code></td>
             <td>
                 <code>string</code>
@@ -2518,8 +2518,8 @@ namespace.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigValueType.bool">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigValueType.bool">
+            <td><h3 id="ConfigValueType.bool" class="add-link hide-from-toc">1</h3></td>
             <td><code>bool</code></td>
             <td>
                 <code><a class='link' href='#ConfigBooleanType'>ConfigBooleanType</a></code>
@@ -2527,7 +2527,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="ConfigValueType.uint8">
-            <td>2</td>
+            <td><h3 id="ConfigValueType.uint8" class="add-link hide-from-toc">2</h3></td>
             <td><code>uint8</code></td>
             <td>
                 <code><a class='link' href='#ConfigUnsigned8Type'>ConfigUnsigned8Type</a></code>
@@ -2535,7 +2535,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="ConfigValueType.uint16">
-            <td>3</td>
+            <td><h3 id="ConfigValueType.uint16" class="add-link hide-from-toc">3</h3></td>
             <td><code>uint16</code></td>
             <td>
                 <code><a class='link' href='#ConfigUnsigned16Type'>ConfigUnsigned16Type</a></code>
@@ -2543,7 +2543,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="ConfigValueType.uint32">
-            <td>4</td>
+            <td><h3 id="ConfigValueType.uint32" class="add-link hide-from-toc">4</h3></td>
             <td><code>uint32</code></td>
             <td>
                 <code><a class='link' href='#ConfigUnsigned32Type'>ConfigUnsigned32Type</a></code>
@@ -2551,7 +2551,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="ConfigValueType.uint64">
-            <td>5</td>
+            <td><h3 id="ConfigValueType.uint64" class="add-link hide-from-toc">5</h3></td>
             <td><code>uint64</code></td>
             <td>
                 <code><a class='link' href='#ConfigUnsigned64Type'>ConfigUnsigned64Type</a></code>
@@ -2559,7 +2559,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="ConfigValueType.int8">
-            <td>6</td>
+            <td><h3 id="ConfigValueType.int8" class="add-link hide-from-toc">6</h3></td>
             <td><code>int8</code></td>
             <td>
                 <code><a class='link' href='#ConfigSigned8Type'>ConfigSigned8Type</a></code>
@@ -2567,7 +2567,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="ConfigValueType.int16">
-            <td>7</td>
+            <td><h3 id="ConfigValueType.int16" class="add-link hide-from-toc">7</h3></td>
             <td><code>int16</code></td>
             <td>
                 <code><a class='link' href='#ConfigSigned16Type'>ConfigSigned16Type</a></code>
@@ -2575,7 +2575,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="ConfigValueType.int32">
-            <td>8</td>
+            <td><h3 id="ConfigValueType.int32" class="add-link hide-from-toc">8</h3></td>
             <td><code>int32</code></td>
             <td>
                 <code><a class='link' href='#ConfigSigned32Type'>ConfigSigned32Type</a></code>
@@ -2583,7 +2583,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="ConfigValueType.int64">
-            <td>9</td>
+            <td><h3 id="ConfigValueType.int64" class="add-link hide-from-toc">9</h3></td>
             <td><code>int64</code></td>
             <td>
                 <code><a class='link' href='#ConfigSigned64Type'>ConfigSigned64Type</a></code>
@@ -2591,7 +2591,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="ConfigValueType.string">
-            <td>10</td>
+            <td><h3 id="ConfigValueType.string" class="add-link hide-from-toc">10</h3></td>
             <td><code>string</code></td>
             <td>
                 <code><a class='link' href='#ConfigStringType'>ConfigStringType</a></code>
@@ -2599,7 +2599,7 @@ namespace.</p>
             <td>
 </td>
         </tr><tr id="ConfigValueType.vector">
-            <td>11</td>
+            <td><h3 id="ConfigValueType.vector" class="add-link hide-from-toc">11</h3></td>
             <td><code>vector</code></td>
             <td>
                 <code><a class='link' href='#ConfigVectorType'>ConfigVectorType</a></code>
@@ -2616,8 +2616,8 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigVectorElementType.bool">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigVectorElementType.bool">
+            <td><h3 id="ConfigVectorElementType.bool" class="add-link hide-from-toc">1</h3></td>
             <td><code>bool</code></td>
             <td>
                 <code><a class='link' href='#ConfigBooleanType'>ConfigBooleanType</a></code>
@@ -2625,7 +2625,7 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
             <td>
 </td>
         </tr><tr id="ConfigVectorElementType.uint8">
-            <td>2</td>
+            <td><h3 id="ConfigVectorElementType.uint8" class="add-link hide-from-toc">2</h3></td>
             <td><code>uint8</code></td>
             <td>
                 <code><a class='link' href='#ConfigUnsigned8Type'>ConfigUnsigned8Type</a></code>
@@ -2633,7 +2633,7 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
             <td>
 </td>
         </tr><tr id="ConfigVectorElementType.uint16">
-            <td>3</td>
+            <td><h3 id="ConfigVectorElementType.uint16" class="add-link hide-from-toc">3</h3></td>
             <td><code>uint16</code></td>
             <td>
                 <code><a class='link' href='#ConfigUnsigned16Type'>ConfigUnsigned16Type</a></code>
@@ -2641,7 +2641,7 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
             <td>
 </td>
         </tr><tr id="ConfigVectorElementType.uint32">
-            <td>4</td>
+            <td><h3 id="ConfigVectorElementType.uint32" class="add-link hide-from-toc">4</h3></td>
             <td><code>uint32</code></td>
             <td>
                 <code><a class='link' href='#ConfigUnsigned32Type'>ConfigUnsigned32Type</a></code>
@@ -2649,7 +2649,7 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
             <td>
 </td>
         </tr><tr id="ConfigVectorElementType.uint64">
-            <td>5</td>
+            <td><h3 id="ConfigVectorElementType.uint64" class="add-link hide-from-toc">5</h3></td>
             <td><code>uint64</code></td>
             <td>
                 <code><a class='link' href='#ConfigUnsigned64Type'>ConfigUnsigned64Type</a></code>
@@ -2657,7 +2657,7 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
             <td>
 </td>
         </tr><tr id="ConfigVectorElementType.int8">
-            <td>6</td>
+            <td><h3 id="ConfigVectorElementType.int8" class="add-link hide-from-toc">6</h3></td>
             <td><code>int8</code></td>
             <td>
                 <code><a class='link' href='#ConfigSigned8Type'>ConfigSigned8Type</a></code>
@@ -2665,7 +2665,7 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
             <td>
 </td>
         </tr><tr id="ConfigVectorElementType.int16">
-            <td>7</td>
+            <td><h3 id="ConfigVectorElementType.int16" class="add-link hide-from-toc">7</h3></td>
             <td><code>int16</code></td>
             <td>
                 <code><a class='link' href='#ConfigSigned16Type'>ConfigSigned16Type</a></code>
@@ -2673,7 +2673,7 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
             <td>
 </td>
         </tr><tr id="ConfigVectorElementType.int32">
-            <td>8</td>
+            <td><h3 id="ConfigVectorElementType.int32" class="add-link hide-from-toc">8</h3></td>
             <td><code>int32</code></td>
             <td>
                 <code><a class='link' href='#ConfigSigned32Type'>ConfigSigned32Type</a></code>
@@ -2681,7 +2681,7 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
             <td>
 </td>
         </tr><tr id="ConfigVectorElementType.int64">
-            <td>9</td>
+            <td><h3 id="ConfigVectorElementType.int64" class="add-link hide-from-toc">9</h3></td>
             <td><code>int64</code></td>
             <td>
                 <code><a class='link' href='#ConfigSigned64Type'>ConfigSigned64Type</a></code>
@@ -2689,7 +2689,7 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
             <td>
 </td>
         </tr><tr id="ConfigVectorElementType.string">
-            <td>10</td>
+            <td><h3 id="ConfigVectorElementType.string" class="add-link hide-from-toc">10</h3></td>
             <td><code>string</code></td>
             <td>
                 <code><a class='link' href='#ConfigStringType'>ConfigStringType</a></code>
@@ -2705,8 +2705,8 @@ This is different from <code>ConfigValueType</code> because vectors cannot store
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DebugRegistration.protocol">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DebugRegistration.protocol">
+            <td><h3 id="DebugRegistration.protocol" class="add-link hide-from-toc">1</h3></td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#DebugProtocolRegistration'>DebugProtocolRegistration</a></code>
@@ -2723,8 +2723,8 @@ For example, a legacy service exposed by the component at runtime.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Expose.service">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Expose.service">
+            <td><h3 id="Expose.service" class="add-link hide-from-toc">1</h3></td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#ExposeService'>ExposeService</a></code>
@@ -2732,7 +2732,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="Expose.protocol">
-            <td>2</td>
+            <td><h3 id="Expose.protocol" class="add-link hide-from-toc">2</h3></td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ExposeProtocol'>ExposeProtocol</a></code>
@@ -2740,7 +2740,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="Expose.directory">
-            <td>3</td>
+            <td><h3 id="Expose.directory" class="add-link hide-from-toc">3</h3></td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#ExposeDirectory'>ExposeDirectory</a></code>
@@ -2748,7 +2748,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="Expose.runner">
-            <td>4</td>
+            <td><h3 id="Expose.runner" class="add-link hide-from-toc">4</h3></td>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#ExposeRunner'>ExposeRunner</a></code>
@@ -2756,7 +2756,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td>
 </td>
         </tr><tr id="Expose.resolver">
-            <td>5</td>
+            <td><h3 id="Expose.resolver" class="add-link hide-from-toc">5</h3></td>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#ExposeResolver'>ExposeResolver</a></code>
@@ -2774,8 +2774,8 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Offer.service">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Offer.service">
+            <td><h3 id="Offer.service" class="add-link hide-from-toc">1</h3></td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#OfferService'>OfferService</a></code>
@@ -2783,7 +2783,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.protocol">
-            <td>2</td>
+            <td><h3 id="Offer.protocol" class="add-link hide-from-toc">2</h3></td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#OfferProtocol'>OfferProtocol</a></code>
@@ -2791,7 +2791,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.directory">
-            <td>3</td>
+            <td><h3 id="Offer.directory" class="add-link hide-from-toc">3</h3></td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#OfferDirectory'>OfferDirectory</a></code>
@@ -2799,7 +2799,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.storage">
-            <td>4</td>
+            <td><h3 id="Offer.storage" class="add-link hide-from-toc">4</h3></td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#OfferStorage'>OfferStorage</a></code>
@@ -2807,7 +2807,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.runner">
-            <td>5</td>
+            <td><h3 id="Offer.runner" class="add-link hide-from-toc">5</h3></td>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#OfferRunner'>OfferRunner</a></code>
@@ -2815,7 +2815,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.resolver">
-            <td>6</td>
+            <td><h3 id="Offer.resolver" class="add-link hide-from-toc">6</h3></td>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#OfferResolver'>OfferResolver</a></code>
@@ -2823,7 +2823,7 @@ itself, or one of its other children.</p>
             <td>
 </td>
         </tr><tr id="Offer.event">
-            <td>7</td>
+            <td><h3 id="Offer.event" class="add-link hide-from-toc">7</h3></td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#OfferEvent'>OfferEvent</a></code>
@@ -2840,8 +2840,8 @@ component.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Ref.parent">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Ref.parent">
+            <td><h3 id="Ref.parent" class="add-link hide-from-toc">1</h3></td>
             <td><code>parent</code></td>
             <td>
                 <code><a class='link' href='#ParentRef'>ParentRef</a></code>
@@ -2849,7 +2849,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.self">
-            <td>2</td>
+            <td><h3 id="Ref.self" class="add-link hide-from-toc">2</h3></td>
             <td><code>self</code></td>
             <td>
                 <code><a class='link' href='#SelfRef'>SelfRef</a></code>
@@ -2857,7 +2857,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.child">
-            <td>3</td>
+            <td><h3 id="Ref.child" class="add-link hide-from-toc">3</h3></td>
             <td><code>child</code></td>
             <td>
                 <code><a class='link' href='#ChildRef'>ChildRef</a></code>
@@ -2865,7 +2865,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.collection">
-            <td>4</td>
+            <td><h3 id="Ref.collection" class="add-link hide-from-toc">4</h3></td>
             <td><code>collection</code></td>
             <td>
                 <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
@@ -2873,7 +2873,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.framework">
-            <td>5</td>
+            <td><h3 id="Ref.framework" class="add-link hide-from-toc">5</h3></td>
             <td><code>framework</code></td>
             <td>
                 <code><a class='link' href='#FrameworkRef'>FrameworkRef</a></code>
@@ -2881,7 +2881,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.capability">
-            <td>6</td>
+            <td><h3 id="Ref.capability" class="add-link hide-from-toc">6</h3></td>
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRef'>CapabilityRef</a></code>
@@ -2889,7 +2889,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Ref.debug">
-            <td>7</td>
+            <td><h3 id="Ref.debug" class="add-link hide-from-toc">7</h3></td>
             <td><code>debug</code></td>
             <td>
                 <code><a class='link' href='#DebugRef'>DebugRef</a></code>
@@ -2905,8 +2905,8 @@ component.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Use.service">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Use.service">
+            <td><h3 id="Use.service" class="add-link hide-from-toc">1</h3></td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#UseService'>UseService</a></code>
@@ -2914,7 +2914,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Use.protocol">
-            <td>2</td>
+            <td><h3 id="Use.protocol" class="add-link hide-from-toc">2</h3></td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#UseProtocol'>UseProtocol</a></code>
@@ -2922,7 +2922,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Use.directory">
-            <td>3</td>
+            <td><h3 id="Use.directory" class="add-link hide-from-toc">3</h3></td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#UseDirectory'>UseDirectory</a></code>
@@ -2930,7 +2930,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Use.storage">
-            <td>4</td>
+            <td><h3 id="Use.storage" class="add-link hide-from-toc">4</h3></td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#UseStorage'>UseStorage</a></code>
@@ -2938,7 +2938,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Use.event">
-            <td>5</td>
+            <td><h3 id="Use.event" class="add-link hide-from-toc">5</h3></td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#UseEvent'>UseEvent</a></code>
@@ -2946,7 +2946,7 @@ component.</p>
             <td>
 </td>
         </tr><tr id="Use.event_stream_deprecated">
-            <td>6</td>
+            <td><h3 id="Use.event_stream_deprecated" class="add-link hide-from-toc">6</h3></td>
             <td><code>event_stream_deprecated</code></td>
             <td>
                 <code><a class='link' href='#UseEventStreamDeprecated'>UseEventStreamDeprecated</a></code>

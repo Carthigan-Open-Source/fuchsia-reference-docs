@@ -176,7 +176,7 @@ composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more detai
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentNamespaceEntry.path">
-            <td>1</td>
+            <td><h3 id="ComponentNamespaceEntry.path" class="add-link hide-from-toc">1</h3></td>
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -186,7 +186,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 
 </td>
         </tr><tr id="ComponentNamespaceEntry.directory">
-            <td>2</td>
+            <td><h3 id="ComponentNamespaceEntry.directory" class="add-link hide-from-toc">2</h3></td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
@@ -208,7 +208,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentStartInfo.resolved_url">
-            <td>1</td>
+            <td><h3 id="ComponentStartInfo.resolved_url" class="add-link hide-from-toc">1</h3></td>
             <td><code>resolved_url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -219,7 +219,7 @@ following redirects and resolving relative paths.</p>
 
 </td>
         </tr><tr id="ComponentStartInfo.program">
-            <td>2</td>
+            <td><h3 id="ComponentStartInfo.program" class="add-link hide-from-toc">2</h3></td>
             <td><code>program</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
@@ -229,7 +229,7 @@ This information originates from <code>ComponentDecl.program</code>.</p>
 
 </td>
         </tr><tr id="ComponentStartInfo.ns">
-            <td>3</td>
+            <td><h3 id="ComponentStartInfo.ns" class="add-link hide-from-toc">3</h3></td>
             <td><code>ns</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ComponentNamespaceEntry'>ComponentNamespaceEntry</a>&gt;[32]</code>
@@ -255,7 +255,7 @@ invalid.</p>
 
 </td>
         </tr><tr id="ComponentStartInfo.outgoing_dir">
-            <td>4</td>
+            <td><h3 id="ComponentStartInfo.outgoing_dir" class="add-link hide-from-toc">4</h3></td>
             <td><code>outgoing_dir</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
@@ -264,7 +264,7 @@ invalid.</p>
 
 </td>
         </tr><tr id="ComponentStartInfo.runtime_dir">
-            <td>5</td>
+            <td><h3 id="ComponentStartInfo.runtime_dir" class="add-link hide-from-toc">5</h3></td>
             <td><code>runtime_dir</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
@@ -274,7 +274,7 @@ the component.</p>
 
 </td>
         </tr><tr id="ComponentStartInfo.numbered_handles">
-            <td>6</td>
+            <td><h3 id="ComponentStartInfo.numbered_handles" class="add-link hide-from-toc">6</h3></td>
             <td><code>numbered_handles</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#HandleInfo'>HandleInfo</a>&gt;[128]</code>
@@ -285,7 +285,7 @@ to close the handles.</p>
 
 </td>
         </tr><tr id="ComponentStartInfo.encoded_config">
-            <td>7</td>
+            <td><h3 id="ComponentStartInfo.encoded_config" class="add-link hide-from-toc">7</h3></td>
             <td><code>encoded_config</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Data'>Data</a></code>

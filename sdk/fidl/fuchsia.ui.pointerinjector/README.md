@@ -137,13 +137,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceType.TOUCH">
-            <td><code>TOUCH</code></td>
+            <td><h3 id="DeviceType.TOUCH" class="add-link hide-from-toc">TOUCH</h3></td>
             <td><code>1</code></td>
             <td><p>A device intended for manipulation by direct contact over its surface.</p>
 
 </td>
         </tr><tr id="DeviceType.MOUSE">
-            <td><code>MOUSE</code></td>
+            <td><h3 id="DeviceType.MOUSE" class="add-link hide-from-toc">MOUSE</h3></td>
             <td><code>2</code></td>
             <td><p>A device intended for manipulation by precise movement over a surface.</p>
 
@@ -177,7 +177,7 @@ occluding clients cannot latch, because latched clients must be in
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DispatchPolicy.EXCLUSIVE_TARGET">
-            <td><code>EXCLUSIVE_TARGET</code></td>
+            <td><h3 id="DispatchPolicy.EXCLUSIVE_TARGET" class="add-link hide-from-toc">EXCLUSIVE_TARGET</h3></td>
             <td><code>1</code></td>
             <td><p>A single client latches onto a pointer event stream, where:</p>
 <ul>
@@ -192,7 +192,7 @@ confer immunity against UI redress attacks.</p>
 
 </td>
         </tr><tr id="DispatchPolicy.TOP_HIT_AND_ANCESTORS_IN_TARGET">
-            <td><code>TOP_HIT_AND_ANCESTORS_IN_TARGET</code></td>
+            <td><h3 id="DispatchPolicy.TOP_HIT_AND_ANCESTORS_IN_TARGET" class="add-link hide-from-toc">TOP_HIT_AND_ANCESTORS_IN_TARGET</h3></td>
             <td><code>2</code></td>
             <td><p>Multiple clients may latch onto a pointer stream, where:</p>
 <ul>
@@ -215,7 +215,7 @@ accordingly in its own coordinate system.</p>
 
 </td>
         </tr><tr id="DispatchPolicy.MOUSE_HOVER_AND_LATCH_IN_TARGET">
-            <td><code>MOUSE_HOVER_AND_LATCH_IN_TARGET</code></td>
+            <td><h3 id="DispatchPolicy.MOUSE_HOVER_AND_LATCH_IN_TARGET" class="add-link hide-from-toc">MOUSE_HOVER_AND_LATCH_IN_TARGET</h3></td>
             <td><code>3</code></td>
             <td><p>The top hit client in the |Target|'s view tree receives hover events when
 a cursor is positioned over it, unless the mouse is latched to a specific
@@ -244,25 +244,25 @@ ADD - CHANGE* - REMOVE</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventPhase.ADD">
-            <td><code>ADD</code></td>
+            <td><h3 id="EventPhase.ADD" class="add-link hide-from-toc">ADD</h3></td>
             <td><code>1</code></td>
             <td><p>The device has started tracking the pointer.</p>
 
 </td>
         </tr><tr id="EventPhase.CHANGE">
-            <td><code>CHANGE</code></td>
+            <td><h3 id="EventPhase.CHANGE" class="add-link hide-from-toc">CHANGE</h3></td>
             <td><code>2</code></td>
             <td><p>The device has reported an update to the pointer state.</p>
 
 </td>
         </tr><tr id="EventPhase.REMOVE">
-            <td><code>REMOVE</code></td>
+            <td><h3 id="EventPhase.REMOVE" class="add-link hide-from-toc">REMOVE</h3></td>
             <td><code>3</code></td>
             <td><p>The device has stopped tracking the pointer.</p>
 
 </td>
         </tr><tr id="EventPhase.CANCEL">
-            <td><code>CANCEL</code></td>
+            <td><h3 id="EventPhase.CANCEL" class="add-link hide-from-toc">CANCEL</h3></td>
             <td><code>4</code></td>
             <td><p>The event stream is no longer available.</p>
 
@@ -286,7 +286,7 @@ ADD - CHANGE* - REMOVE</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Config.device_id">
-            <td>1</td>
+            <td><h3 id="Config.device_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>device_id</code></td>
             <td>
                 <code>uint32</code>
@@ -295,7 +295,7 @@ ADD - CHANGE* - REMOVE</p>
 
 </td>
         </tr><tr id="Config.device_type">
-            <td>2</td>
+            <td><h3 id="Config.device_type" class="add-link hide-from-toc">2</h3></td>
             <td><code>device_type</code></td>
             <td>
                 <code><a class='link' href='#DeviceType'>DeviceType</a></code>
@@ -304,7 +304,7 @@ ADD - CHANGE* - REMOVE</p>
 
 </td>
         </tr><tr id="Config.context">
-            <td>3</td>
+            <td><h3 id="Config.context" class="add-link hide-from-toc">3</h3></td>
             <td><code>context</code></td>
             <td>
                 <code><a class='link' href='#Context'>Context</a></code>
@@ -315,7 +315,7 @@ strict ancestor of |target|.</p>
 
 </td>
         </tr><tr id="Config.target">
-            <td>4</td>
+            <td><h3 id="Config.target" class="add-link hide-from-toc">4</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Target'>Target</a></code>
@@ -326,7 +326,7 @@ descendant of |context|.</p>
 
 </td>
         </tr><tr id="Config.viewport">
-            <td>5</td>
+            <td><h3 id="Config.viewport" class="add-link hide-from-toc">5</h3></td>
             <td><code>viewport</code></td>
             <td>
                 <code><a class='link' href='#Viewport'>Viewport</a></code>
@@ -336,7 +336,7 @@ the viewport can also be sent synchronously with injected events.</p>
 
 </td>
         </tr><tr id="Config.dispatch_policy">
-            <td>6</td>
+            <td><h3 id="Config.dispatch_policy" class="add-link hide-from-toc">6</h3></td>
             <td><code>dispatch_policy</code></td>
             <td>
                 <code><a class='link' href='#DispatchPolicy'>DispatchPolicy</a></code>
@@ -349,7 +349,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
 
 </td>
         </tr><tr id="Config.relative_motion_range">
-            <td>10</td>
+            <td><h3 id="Config.relative_motion_range" class="add-link hide-from-toc">10</h3></td>
             <td><code>relative_motion_range</code></td>
             <td>
                 <code><a class='link' href='#RelativeMotionRange'>RelativeMotionRange</a></code>
@@ -358,7 +358,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
 
 </td>
         </tr><tr id="Config.scroll_v_range">
-            <td>7</td>
+            <td><h3 id="Config.scroll_v_range" class="add-link hide-from-toc">7</h3></td>
             <td><code>scroll_v_range</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#Axis'>Axis</a></code>
@@ -367,7 +367,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
 
 </td>
         </tr><tr id="Config.scroll_h_range">
-            <td>8</td>
+            <td><h3 id="Config.scroll_h_range" class="add-link hide-from-toc">8</h3></td>
             <td><code>scroll_h_range</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#Axis'>Axis</a></code>
@@ -376,7 +376,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
 
 </td>
         </tr><tr id="Config.buttons">
-            <td>9</td>
+            <td><h3 id="Config.buttons" class="add-link hide-from-toc">9</h3></td>
             <td><code>buttons</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -407,7 +407,7 @@ the current system).</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Event.timestamp">
-            <td>1</td>
+            <td><h3 id="Event.timestamp" class="add-link hide-from-toc">1</h3></td>
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -417,7 +417,7 @@ the current system).</p>
 
 </td>
         </tr><tr id="Event.data">
-            <td>2</td>
+            <td><h3 id="Event.data" class="add-link hide-from-toc">2</h3></td>
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Data'>Data</a></code>
@@ -427,7 +427,7 @@ the current system).</p>
 
 </td>
         </tr><tr id="Event.trace_flow_id">
-            <td>3</td>
+            <td><h3 id="Event.trace_flow_id" class="add-link hide-from-toc">3</h3></td>
             <td><code>trace_flow_id</code></td>
             <td>
                 <code>uint64</code>
@@ -450,7 +450,7 @@ component boundaries or abstraction layers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PointerSample.pointer_id">
-            <td>1</td>
+            <td><h3 id="PointerSample.pointer_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>pointer_id</code></td>
             <td>
                 <code>uint32</code>
@@ -460,7 +460,7 @@ It is unique only to a specific pointer device.</p>
 
 </td>
         </tr><tr id="PointerSample.phase">
-            <td>2</td>
+            <td><h3 id="PointerSample.phase" class="add-link hide-from-toc">2</h3></td>
             <td><code>phase</code></td>
             <td>
                 <code><a class='link' href='#EventPhase'>EventPhase</a></code>
@@ -469,7 +469,7 @@ It is unique only to a specific pointer device.</p>
 
 </td>
         </tr><tr id="PointerSample.position_in_viewport">
-            <td>3</td>
+            <td><h3 id="PointerSample.position_in_viewport" class="add-link hide-from-toc">3</h3></td>
             <td><code>position_in_viewport</code></td>
             <td>
                 <code><a class='link' href='#Point2'>Point2</a></code>
@@ -478,7 +478,7 @@ It is unique only to a specific pointer device.</p>
 
 </td>
         </tr><tr id="PointerSample.relative_motion">
-            <td>7</td>
+            <td><h3 id="PointerSample.relative_motion" class="add-link hide-from-toc">7</h3></td>
             <td><code>relative_motion</code></td>
             <td>
                 <code><a class='link' href='#RelativeMotion'>RelativeMotion</a></code>
@@ -488,7 +488,7 @@ system.</p>
 
 </td>
         </tr><tr id="PointerSample.scroll_v">
-            <td>4</td>
+            <td><h3 id="PointerSample.scroll_v" class="add-link hide-from-toc">4</h3></td>
             <td><code>scroll_v</code></td>
             <td>
                 <code>int64</code>
@@ -497,7 +497,7 @@ system.</p>
 
 </td>
         </tr><tr id="PointerSample.scroll_h">
-            <td>5</td>
+            <td><h3 id="PointerSample.scroll_h" class="add-link hide-from-toc">5</h3></td>
             <td><code>scroll_h</code></td>
             <td>
                 <code>int64</code>
@@ -506,7 +506,7 @@ system.</p>
 
 </td>
         </tr><tr id="PointerSample.pressed_buttons">
-            <td>6</td>
+            <td><h3 id="PointerSample.pressed_buttons" class="add-link hide-from-toc">6</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -555,7 +555,7 @@ viewport coordinate system to the dispatch client's coordinate system.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Viewport.extents">
-            <td>1</td>
+            <td><h3 id="Viewport.extents" class="add-link hide-from-toc">1</h3></td>
             <td><code>extents</code></td>
             <td>
                 <code><a class='link' href='#Extents'>Extents</a></code>
@@ -565,7 +565,7 @@ system.</p>
 
 </td>
         </tr><tr id="Viewport.viewport_to_context_transform">
-            <td>2</td>
+            <td><h3 id="Viewport.viewport_to_context_transform" class="add-link hide-from-toc">2</h3></td>
             <td><code>viewport_to_context_transform</code></td>
             <td>
                 <code><a class='link' href='#Mat3'>Mat3</a></code>
@@ -599,8 +599,8 @@ the viewport's position and size, relative to the target.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Context.view">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Context.view">
+            <td><h3 id="Context.view" class="add-link hide-from-toc">1</h3></td>
             <td><code>view</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
@@ -622,8 +622,8 @@ Each data may have a different issuance policy.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Data.viewport">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Data.viewport">
+            <td><h3 id="Data.viewport" class="add-link hide-from-toc">1</h3></td>
             <td><code>viewport</code></td>
             <td>
                 <code><a class='link' href='#Viewport'>Viewport</a></code>
@@ -636,7 +636,7 @@ interpret the position and scale of pointer events dispatched to it.</p>
 
 </td>
         </tr><tr id="Data.pointer_sample">
-            <td>2</td>
+            <td><h3 id="Data.pointer_sample" class="add-link hide-from-toc">2</h3></td>
             <td><code>pointer_sample</code></td>
             <td>
                 <code><a class='link' href='#PointerSample'>PointerSample</a></code>
@@ -657,8 +657,8 @@ The particular dispatch policy is specified in |Config|.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Target.view">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Target.view">
+            <td><h3 id="Target.view" class="add-link hide-from-toc">1</h3></td>
             <td><code>view</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>

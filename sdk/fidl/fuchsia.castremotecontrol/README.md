@@ -66,12 +66,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LaunchError.NOT_FOUND">
-            <td><code>NOT_FOUND</code></td>
+            <td><h3 id="LaunchError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="LaunchError.INTERNAL">
-            <td><code>INTERNAL</code></td>
+            <td><h3 id="LaunchError.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -89,8 +89,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Launcher_Launch_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Launcher_Launch_Result.response">
+            <td><h3 id="Launcher_Launch_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Launcher_Launch_Response'>Launcher_Launch_Response</a></code>
@@ -98,7 +98,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Launcher_Launch_Result.err">
-            <td>2</td>
+            <td><h3 id="Launcher_Launch_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LaunchError'>LaunchError</a></code>

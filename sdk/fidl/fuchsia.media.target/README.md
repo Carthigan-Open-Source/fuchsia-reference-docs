@@ -631,37 +631,37 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.NOT_A_GROUP">
-            <td><code>NOT_A_GROUP</code></td>
+            <td><h3 id="Error.NOT_A_GROUP" class="add-link hide-from-toc">NOT_A_GROUP</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="Error.UNKNOWN_ON_DOMAIN">
-            <td><code>UNKNOWN_ON_DOMAIN</code></td>
+            <td><h3 id="Error.UNKNOWN_ON_DOMAIN" class="add-link hide-from-toc">UNKNOWN_ON_DOMAIN</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="Error.CANNOT_BE_GROUPED">
-            <td><code>CANNOT_BE_GROUPED</code></td>
+            <td><h3 id="Error.CANNOT_BE_GROUPED" class="add-link hide-from-toc">CANNOT_BE_GROUPED</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="Error.NOT_MEMBER_OF_GROUP">
-            <td><code>NOT_MEMBER_OF_GROUP</code></td>
+            <td><h3 id="Error.NOT_MEMBER_OF_GROUP" class="add-link hide-from-toc">NOT_MEMBER_OF_GROUP</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="Error.TRANSFER_FROM_TARGET_UNSUPPORTED">
-            <td><code>TRANSFER_FROM_TARGET_UNSUPPORTED</code></td>
+            <td><h3 id="Error.TRANSFER_FROM_TARGET_UNSUPPORTED" class="add-link hide-from-toc">TRANSFER_FROM_TARGET_UNSUPPORTED</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="Error.TRANSFER_TO_TARGET_UNSUPPORTED">
-            <td><code>TRANSFER_TO_TARGET_UNSUPPORTED</code></td>
+            <td><h3 id="Error.TRANSFER_TO_TARGET_UNSUPPORTED" class="add-link hide-from-toc">TRANSFER_TO_TARGET_UNSUPPORTED</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="Error.MULTI_TARGET_PLAYBACK_UNSUPPORTED">
-            <td><code>MULTI_TARGET_PLAYBACK_UNSUPPORTED</code></td>
+            <td><h3 id="Error.MULTI_TARGET_PLAYBACK_UNSUPPORTED" class="add-link hide-from-toc">MULTI_TARGET_PLAYBACK_UNSUPPORTED</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
@@ -683,7 +683,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Description.target_id">
-            <td>1</td>
+            <td><h3 id="Description.target_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>target_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
@@ -692,7 +692,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Description.capability_flags">
-            <td>2</td>
+            <td><h3 id="Description.capability_flags" class="add-link hide-from-toc">2</h3></td>
             <td><code>capability_flags</code></td>
             <td>
                 <code><a class='link' href='#CapabilityFlags'>CapabilityFlags</a></code>
@@ -701,7 +701,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Description.display_name">
-            <td>3</td>
+            <td><h3 id="Description.display_name" class="add-link hide-from-toc">3</h3></td>
             <td><code>display_name</code></td>
             <td>
                 <code><a class='link' href='#DisplayName'>DisplayName</a></code>
@@ -709,7 +709,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Description.metadata">
-            <td>4</td>
+            <td><h3 id="Description.metadata" class="add-link hide-from-toc">4</h3></td>
             <td><code>metadata</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#Metadata'>Metadata</a></code>
@@ -729,7 +729,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionBindingsWatchEvent.updated">
-            <td>1</td>
+            <td><h3 id="SessionBindingsWatchEvent.updated" class="add-link hide-from-toc">1</h3></td>
             <td><code>updated</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SessionBinding'>SessionBinding</a>&gt;</code>
@@ -739,7 +739,7 @@ at any point in time.</p>
 
 </td>
         </tr><tr id="SessionBindingsWatchEvent.removed">
-            <td>2</td>
+            <td><h3 id="SessionBindingsWatchEvent.removed" class="add-link hide-from-toc">2</h3></td>
             <td><code>removed</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SessionBinding'>SessionBinding</a>&gt;</code>
@@ -761,7 +761,7 @@ notified.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TargetsWatchEvent.updated">
-            <td>1</td>
+            <td><h3 id="TargetsWatchEvent.updated" class="add-link hide-from-toc">1</h3></td>
             <td><code>updated</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Description'>Description</a>&gt;</code>
@@ -770,7 +770,7 @@ notified.</p>
 
 </td>
         </tr><tr id="TargetsWatchEvent.removed">
-            <td>2</td>
+            <td><h3 id="TargetsWatchEvent.removed" class="add-link hide-from-toc">2</h3></td>
             <td><code>removed</code></td>
             <td>
                 <code>vector&lt;uint64&gt;</code>
@@ -790,8 +790,8 @@ notified.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GroupEditor_AddTarget_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GroupEditor_AddTarget_Result.response">
+            <td><h3 id="GroupEditor_AddTarget_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#GroupEditor_AddTarget_Response'>GroupEditor_AddTarget_Response</a></code>
@@ -799,7 +799,7 @@ notified.</p>
             <td>
 </td>
         </tr><tr id="GroupEditor_AddTarget_Result.err">
-            <td>2</td>
+            <td><h3 id="GroupEditor_AddTarget_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -814,8 +814,8 @@ notified.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GroupEditor_RemoveTarget_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GroupEditor_RemoveTarget_Result.response">
+            <td><h3 id="GroupEditor_RemoveTarget_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#GroupEditor_RemoveTarget_Response'>GroupEditor_RemoveTarget_Response</a></code>
@@ -823,7 +823,7 @@ notified.</p>
             <td>
 </td>
         </tr><tr id="GroupEditor_RemoveTarget_Result.err">
-            <td>2</td>
+            <td><h3 id="GroupEditor_RemoveTarget_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -838,8 +838,8 @@ notified.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Selector_BindGroupTarget_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Selector_BindGroupTarget_Result.response">
+            <td><h3 id="Selector_BindGroupTarget_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Selector_BindGroupTarget_Response'>Selector_BindGroupTarget_Response</a></code>
@@ -847,7 +847,7 @@ notified.</p>
             <td>
 </td>
         </tr><tr id="Selector_BindGroupTarget_Result.err">
-            <td>2</td>
+            <td><h3 id="Selector_BindGroupTarget_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -862,8 +862,8 @@ notified.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Selector_BindTarget_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Selector_BindTarget_Result.response">
+            <td><h3 id="Selector_BindTarget_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Selector_BindTarget_Response'>Selector_BindTarget_Response</a></code>
@@ -871,7 +871,7 @@ notified.</p>
             <td>
 </td>
         </tr><tr id="Selector_BindTarget_Result.err">
-            <td>2</td>
+            <td><h3 id="Selector_BindTarget_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -895,28 +895,28 @@ Type: <code>uint64</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CapabilityFlags.TRANSFER_TO">
-            <td>TRANSFER_TO</td>
+            <td><h3 id="CapabilityFlags.TRANSFER_TO" class="add-link hide-from-toc">TRANSFER_TO</h3></td>
             <td>1</td>
             <td><p>Indicates the target can receive a transfer of a
 media session from another target.</p>
 
 </td>
         </tr><tr id="CapabilityFlags.TRANSFER_FROM">
-            <td>TRANSFER_FROM</td>
+            <td><h3 id="CapabilityFlags.TRANSFER_FROM" class="add-link hide-from-toc">TRANSFER_FROM</h3></td>
             <td>2</td>
             <td><p>Indicates the target can transfer a media session
 to another target.</p>
 
 </td>
         </tr><tr id="CapabilityFlags.MULTI_TARGET_PLAYBACK">
-            <td>MULTI_TARGET_PLAYBACK</td>
+            <td><h3 id="CapabilityFlags.MULTI_TARGET_PLAYBACK" class="add-link hide-from-toc">MULTI_TARGET_PLAYBACK</h3></td>
             <td>4</td>
             <td><p>Indicates the target can participate in rendering
 media with other devices.</p>
 
 </td>
         </tr><tr id="CapabilityFlags.VIDEO">
-            <td>VIDEO</td>
+            <td><h3 id="CapabilityFlags.VIDEO" class="add-link hide-from-toc">VIDEO</h3></td>
             <td>8</td>
             <td><p>Indicates the target can render video.</p>
 

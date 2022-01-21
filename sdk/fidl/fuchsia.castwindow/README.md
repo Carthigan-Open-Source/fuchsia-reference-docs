@@ -52,7 +52,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Interaction.GO_BACK">
-            <td><code>GO_BACK</code></td>
+            <td><h3 id="Interaction.GO_BACK" class="add-link hide-from-toc">GO_BACK</h3></td>
             <td><code>1</code></td>
             <td>
 </td>

@@ -111,8 +111,8 @@ need to be provided out-of-line in a <code>Buffer</code>).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Data.bytes">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Data.bytes">
+            <td><h3 id="Data.bytes" class="add-link hide-from-toc">1</h3></td>
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -121,7 +121,7 @@ need to be provided out-of-line in a <code>Buffer</code>).</p>
 
 </td>
         </tr><tr id="Data.buffer">
-            <td>2</td>
+            <td><h3 id="Data.buffer" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='#Buffer'>Buffer</a></code>

@@ -106,22 +106,22 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="State.NO_CLIENT">
-            <td><code>NO_CLIENT</code></td>
+            <td><h3 id="State.NO_CLIENT" class="add-link hide-from-toc">NO_CLIENT</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="State.DISASSOCIATED">
-            <td><code>DISASSOCIATED</code></td>
+            <td><h3 id="State.DISASSOCIATED" class="add-link hide-from-toc">DISASSOCIATED</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="State.ASSOCIATING">
-            <td><code>ASSOCIATING</code></td>
+            <td><h3 id="State.ASSOCIATING" class="add-link hide-from-toc">ASSOCIATING</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="State.ASSOCIATED">
-            <td><code>ASSOCIATED</code></td>
+            <td><h3 id="State.ASSOCIATED" class="add-link hide-from-toc">ASSOCIATED</h3></td>
             <td><code>3</code></td>
             <td>
 </td>

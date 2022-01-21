@@ -1372,14 +1372,14 @@ be composited on top of other images.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BlendMode.SRC">
-            <td><code>SRC</code></td>
+            <td><h3 id="BlendMode.SRC" class="add-link hide-from-toc">SRC</h3></td>
             <td><code>1</code></td>
             <td><p>Indicates that the source pixels replace the destination pixels. In other words,
 the source pixels are treated as opaque, regardless of what alpha values are set.</p>
 
 </td>
         </tr><tr id="BlendMode.SRC_OVER">
-            <td><code>SRC_OVER</code></td>
+            <td><h3 id="BlendMode.SRC_OVER" class="add-link hide-from-toc">SRC_OVER</h3></td>
             <td><code>2</code></td>
             <td><p>The source pixels are drawn over the destination pixels. The final pixel color
 that is displayed is calculated as: C_src + (1.0 - alpha_src) * C_dst).</p>
@@ -1397,7 +1397,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChildViewStatus.CONTENT_HAS_PRESENTED">
-            <td><code>CONTENT_HAS_PRESENTED</code></td>
+            <td><h3 id="ChildViewStatus.CONTENT_HAS_PRESENTED" class="add-link hide-from-toc">CONTENT_HAS_PRESENTED</h3></td>
             <td><code>1</code></td>
             <td><p>The underlying Flatland instance has connected its View, called <a class='link' href='#Present'>Present</a>, and the
 acquisition fences of the <a class='link' href='#Present'>Present</a> call have all be reached, indicating that it has some
@@ -1420,20 +1420,20 @@ channel to be closed.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlatlandError.BAD_OPERATION">
-            <td><code>BAD_OPERATION</code></td>
+            <td><h3 id="FlatlandError.BAD_OPERATION" class="add-link hide-from-toc">BAD_OPERATION</h3></td>
             <td><code>1</code></td>
             <td><p>Indicates that the parameters used the function calls are invalid.</p>
 
 </td>
         </tr><tr id="FlatlandError.NO_PRESENTS_REMAINING">
-            <td><code>NO_PRESENTS_REMAINING</code></td>
+            <td><h3 id="FlatlandError.NO_PRESENTS_REMAINING" class="add-link hide-from-toc">NO_PRESENTS_REMAINING</h3></td>
             <td><code>2</code></td>
             <td><p>Indicates that <code>additional_present_credits</code> field was not properly processed and the client
 queued more <a class='link' href='#Present'>Present</a>s than allowed.</p>
 
 </td>
         </tr><tr id="FlatlandError.BAD_HANGING_GET">
-            <td><code>BAD_HANGING_GET</code></td>
+            <td><h3 id="FlatlandError.BAD_HANGING_GET" class="add-link hide-from-toc">BAD_HANGING_GET</h3></td>
             <td><code>3</code></td>
             <td><p>Indicates that the client has overwritten hanging gets in the protocols returned.</p>
 
@@ -1451,14 +1451,14 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HitTestInteraction.DEFAULT">
-            <td><code>DEFAULT</code></td>
+            <td><h3 id="HitTestInteraction.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
             <td><code>0</code></td>
             <td><p>The natural default behavior is for a hit region to interact with both regular hit testing
 and accessibility hit testing.</p>
 
 </td>
         </tr><tr id="HitTestInteraction.SEMANTICALLY_INVISIBLE">
-            <td><code>SEMANTICALLY_INVISIBLE</code></td>
+            <td><h3 id="HitTestInteraction.SEMANTICALLY_INVISIBLE" class="add-link hide-from-toc">SEMANTICALLY_INVISIBLE</h3></td>
             <td><code>1</code></td>
             <td><p>Some use cases require that a hit region to interact with regular hit testing, but not
 interact with accessibility hit testing. Here, &quot;semantics&quot; refers to accessibility's
@@ -1477,22 +1477,22 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Orientation.CCW_0_DEGREES">
-            <td><code>CCW_0_DEGREES</code></td>
+            <td><h3 id="Orientation.CCW_0_DEGREES" class="add-link hide-from-toc">CCW_0_DEGREES</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="Orientation.CCW_90_DEGREES">
-            <td><code>CCW_90_DEGREES</code></td>
+            <td><h3 id="Orientation.CCW_90_DEGREES" class="add-link hide-from-toc">CCW_90_DEGREES</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="Orientation.CCW_180_DEGREES">
-            <td><code>CCW_180_DEGREES</code></td>
+            <td><h3 id="Orientation.CCW_180_DEGREES" class="add-link hide-from-toc">CCW_180_DEGREES</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="Orientation.CCW_270_DEGREES">
-            <td><code>CCW_270_DEGREES</code></td>
+            <td><h3 id="Orientation.CCW_270_DEGREES" class="add-link hide-from-toc">CCW_270_DEGREES</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
@@ -1511,12 +1511,12 @@ connected to a display, some pieces of information (such as pixel scale) may be 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ParentViewportStatus.CONNECTED_TO_DISPLAY">
-            <td><code>CONNECTED_TO_DISPLAY</code></td>
+            <td><h3 id="ParentViewportStatus.CONNECTED_TO_DISPLAY" class="add-link hide-from-toc">CONNECTED_TO_DISPLAY</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="ParentViewportStatus.DISCONNECTED_FROM_DISPLAY">
-            <td><code>DISCONNECTED_FROM_DISPLAY</code></td>
+            <td><h3 id="ParentViewportStatus.DISCONNECTED_FROM_DISPLAY" class="add-link hide-from-toc">DISCONNECTED_FROM_DISPLAY</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -1533,7 +1533,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RegisterBufferCollectionError.BAD_OPERATION">
-            <td><code>BAD_OPERATION</code></td>
+            <td><h3 id="RegisterBufferCollectionError.BAD_OPERATION" class="add-link hide-from-toc">BAD_OPERATION</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
@@ -1550,7 +1550,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RegisterBufferCollectionUsage.DEFAULT">
-            <td><code>DEFAULT</code></td>
+            <td><h3 id="RegisterBufferCollectionUsage.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
             <td><code>0</code></td>
             <td><p>DEFAULT means that the specified buffer collection will be used for
 Flatland and gfx image creation.</p>
@@ -1558,7 +1558,7 @@ Flatland and gfx image creation.</p>
 
 </td>
         </tr><tr id="RegisterBufferCollectionUsage.SCREENSHOT">
-            <td><code>SCREENSHOT</code></td>
+            <td><h3 id="RegisterBufferCollectionUsage.SCREENSHOT" class="add-link hide-from-toc">SCREENSHOT</h3></td>
             <td><code>1</code></td>
             <td><p>SCREENSHOT means that the specified buffer collection will be used for
 screenshotting purposes.</p>
@@ -1584,22 +1584,22 @@ to the <code>width</code> and <code>height</code> values found in the <code>disp
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Rotation.CW_0_DEGREES">
-            <td><code>CW_0_DEGREES</code></td>
+            <td><h3 id="Rotation.CW_0_DEGREES" class="add-link hide-from-toc">CW_0_DEGREES</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="Rotation.CW_90_DEGREES">
-            <td><code>CW_90_DEGREES</code></td>
+            <td><h3 id="Rotation.CW_90_DEGREES" class="add-link hide-from-toc">CW_90_DEGREES</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="Rotation.CW_180_DEGREES">
-            <td><code>CW_180_DEGREES</code></td>
+            <td><h3 id="Rotation.CW_180_DEGREES" class="add-link hide-from-toc">CW_180_DEGREES</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="Rotation.CW_270_DEGREES">
-            <td><code>CW_270_DEGREES</code></td>
+            <td><h3 id="Rotation.CW_270_DEGREES" class="add-link hide-from-toc">CW_270_DEGREES</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
@@ -1617,13 +1617,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScreenshotError.MISSING_ARGS">
-            <td><code>MISSING_ARGS</code></td>
+            <td><h3 id="ScreenshotError.MISSING_ARGS" class="add-link hide-from-toc">MISSING_ARGS</h3></td>
             <td><code>1</code></td>
             <td><p>One or more arguments are missing in the table argument.</p>
 
 </td>
         </tr><tr id="ScreenshotError.BAD_OPERATION">
-            <td><code>BAD_OPERATION</code></td>
+            <td><h3 id="ScreenshotError.BAD_OPERATION" class="add-link hide-from-toc">BAD_OPERATION</h3></td>
             <td><code>2</code></td>
             <td><p>A general error occurred during the method call.</p>
 
@@ -1647,7 +1647,7 @@ fields are necessary.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateImageArgs.image_id">
-            <td>1</td>
+            <td><h3 id="CreateImageArgs.image_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>image_id</code></td>
             <td>
                 <code><a class='link' href='#ImageId'>ImageId</a></code>
@@ -1657,7 +1657,7 @@ may not be 0, which is invalid.</p>
 
 </td>
         </tr><tr id="CreateImageArgs.import_token">
-            <td>2</td>
+            <td><h3 id="CreateImageArgs.import_token" class="add-link hide-from-toc">2</h3></td>
             <td><code>import_token</code></td>
             <td>
                 <code><a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a></code>
@@ -1668,7 +1668,7 @@ BufferCollection have set their constraints.</p>
 
 </td>
         </tr><tr id="CreateImageArgs.vmo_index">
-            <td>3</td>
+            <td><h3 id="CreateImageArgs.vmo_index" class="add-link hide-from-toc">3</h3></td>
             <td><code>vmo_index</code></td>
             <td>
                 <code>uint32</code>
@@ -1678,7 +1678,7 @@ BufferCollection.</p>
 
 </td>
         </tr><tr id="CreateImageArgs.size">
-            <td>4</td>
+            <td><h3 id="CreateImageArgs.size" class="add-link hide-from-toc">4</h3></td>
             <td><code>size</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
@@ -1701,7 +1701,7 @@ uses the backing BufferCollection. See <a class='link' href='#CreateImage'>Creat
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ImageProperties.size">
-            <td>1</td>
+            <td><h3 id="ImageProperties.size" class="add-link hide-from-toc">1</h3></td>
             <td><code>size</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
@@ -1726,7 +1726,7 @@ client may lay out content properly before their first call to <a class='link' h
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LayoutInfo.logical_size">
-            <td>1</td>
+            <td><h3 id="LayoutInfo.logical_size" class="add-link hide-from-toc">1</h3></td>
             <td><code>logical_size</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
@@ -1736,7 +1736,7 @@ client may lay out content properly before their first call to <a class='link' h
 
 </td>
         </tr><tr id="LayoutInfo.pixel_scale">
-            <td>2</td>
+            <td><h3 id="LayoutInfo.pixel_scale" class="add-link hide-from-toc">2</h3></td>
             <td><code>pixel_scale</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
@@ -1762,7 +1762,7 @@ when this value changes.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OnNextFrameBeginValues.additional_present_credits">
-            <td>1</td>
+            <td><h3 id="OnNextFrameBeginValues.additional_present_credits" class="add-link hide-from-toc">1</h3></td>
             <td><code>additional_present_credits</code></td>
             <td>
                 <code>uint32</code>
@@ -1773,7 +1773,7 @@ credit budget, not the absolute number of present credits.</p>
 
 </td>
         </tr><tr id="OnNextFrameBeginValues.future_presentation_infos">
-            <td>2</td>
+            <td><h3 id="OnNextFrameBeginValues.future_presentation_infos" class="add-link hide-from-toc">2</h3></td>
             <td><code>future_presentation_infos</code></td>
             <td>
                 <code><a class='link' href='#FuturePresentationInfos'>FuturePresentationInfos</a></code>
@@ -1797,7 +1797,7 @@ argument is omitted Flatland will use a reasonable default, specified below.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PresentArgs.requested_presentation_time">
-            <td>1</td>
+            <td><h3 id="PresentArgs.requested_presentation_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>requested_presentation_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -1817,7 +1817,7 @@ enqueued operations associated with all squashable calls to <a class='link' href
 
 </td>
         </tr><tr id="PresentArgs.acquire_fences">
-            <td>2</td>
+            <td><h3 id="PresentArgs.acquire_fences" class="add-link hide-from-toc">2</h3></td>
             <td><code>acquire_fences</code></td>
             <td>
                 <code>vector&lt;event&gt;[16]</code>
@@ -1829,7 +1829,7 @@ will execute the presented commands. Not signaling <code>acquire_fences</code> w
 
 </td>
         </tr><tr id="PresentArgs.release_fences">
-            <td>3</td>
+            <td><h3 id="PresentArgs.release_fences" class="add-link hide-from-toc">3</h3></td>
             <td><code>release_fences</code></td>
             <td>
                 <code>vector&lt;event&gt;[16]</code>
@@ -1843,7 +1843,7 @@ client's instance at any point.</p>
 
 </td>
         </tr><tr id="PresentArgs.unsquashable">
-            <td>4</td>
+            <td><h3 id="PresentArgs.unsquashable" class="add-link hide-from-toc">4</h3></td>
             <td><code>unsquashable</code></td>
             <td>
                 <code>bool</code>
@@ -1856,7 +1856,7 @@ it.</p>
 
 </td>
         </tr><tr id="PresentArgs.server_wait_fences">
-            <td>5</td>
+            <td><h3 id="PresentArgs.server_wait_fences" class="add-link hide-from-toc">5</h3></td>
             <td><code>server_wait_fences</code></td>
             <td>
                 <code>vector&lt;event&gt;[16]</code>
@@ -1869,7 +1869,7 @@ signaled.</p>
 
 </td>
         </tr><tr id="PresentArgs.server_signal_fences">
-            <td>6</td>
+            <td><h3 id="PresentArgs.server_signal_fences" class="add-link hide-from-toc">6</h3></td>
             <td><code>server_signal_fences</code></td>
             <td>
                 <code>vector&lt;event&gt;[16]</code>
@@ -1908,7 +1908,7 @@ fields below are REQUIRED.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RegisterBufferCollectionArgs.export_token">
-            <td>1</td>
+            <td><h3 id="RegisterBufferCollectionArgs.export_token" class="add-link hide-from-toc">1</h3></td>
             <td><code>export_token</code></td>
             <td>
                 <code><a class='link' href='#BufferCollectionExportToken'>BufferCollectionExportToken</a></code>
@@ -1924,7 +1924,7 @@ Screenshot.</p>
 
 </td>
         </tr><tr id="RegisterBufferCollectionArgs.buffer_collection_token">
-            <td>2</td>
+            <td><h3 id="RegisterBufferCollectionArgs.buffer_collection_token" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer_collection_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
@@ -1940,7 +1940,7 @@ are released.</p>
 
 </td>
         </tr><tr id="RegisterBufferCollectionArgs.usage">
-            <td>3</td>
+            <td><h3 id="RegisterBufferCollectionArgs.usage" class="add-link hide-from-toc">3</h3></td>
             <td><code>usage</code></td>
             <td>
                 <code><a class='link' href='#RegisterBufferCollectionUsage'>RegisterBufferCollectionUsage</a></code>
@@ -1964,7 +1964,7 @@ it has the DEFAULT option.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RemoveImageArgs.image_id">
-            <td>1</td>
+            <td><h3 id="RemoveImageArgs.image_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>image_id</code></td>
             <td>
                 <code><a class='link' href='#ImageId'>ImageId</a></code>
@@ -1985,7 +1985,7 @@ it has the DEFAULT option.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TakeScreenshotArgs.image_id">
-            <td>1</td>
+            <td><h3 id="TakeScreenshotArgs.image_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>image_id</code></td>
             <td>
                 <code><a class='link' href='#ImageId'>ImageId</a></code>
@@ -1994,7 +1994,7 @@ it has the DEFAULT option.</p>
 
 </td>
         </tr><tr id="TakeScreenshotArgs.rotation">
-            <td>2</td>
+            <td><h3 id="TakeScreenshotArgs.rotation" class="add-link hide-from-toc">2</h3></td>
             <td><code>rotation</code></td>
             <td>
                 <code><a class='link' href='#Rotation'>Rotation</a></code>
@@ -2004,7 +2004,7 @@ no rotation.</p>
 
 </td>
         </tr><tr id="TakeScreenshotArgs.event">
-            <td>3</td>
+            <td><h3 id="TakeScreenshotArgs.event" class="add-link hide-from-toc">3</h3></td>
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -2027,7 +2027,7 @@ View that ViewCreationToken created in the Flatland session.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ViewBoundProtocols.view_ref_focused">
-            <td>1</td>
+            <td><h3 id="ViewBoundProtocols.view_ref_focused" class="add-link hide-from-toc">1</h3></td>
             <td><code>view_ref_focused</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefFocused'>ViewRefFocused</a>&gt;</code>
@@ -2039,7 +2039,7 @@ reporting focus movement on/off this View.</p>
 
 </td>
         </tr><tr id="ViewBoundProtocols.view_focuser">
-            <td>2</td>
+            <td><h3 id="ViewBoundProtocols.view_focuser" class="add-link hide-from-toc">2</h3></td>
             <td><code>view_focuser</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a>&gt;</code>
@@ -2051,7 +2051,7 @@ used in View creation as the &quot;requestor&quot; ViewRef.</p>
 
 </td>
         </tr><tr id="ViewBoundProtocols.touch_source">
-            <td>3</td>
+            <td><h3 id="ViewBoundProtocols.touch_source" class="add-link hide-from-toc">3</h3></td>
             <td><code>touch_source</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a>&gt;</code>
@@ -2060,7 +2060,7 @@ used in View creation as the &quot;requestor&quot; ViewRef.</p>
 
 </td>
         </tr><tr id="ViewBoundProtocols.mouse_source">
-            <td>4</td>
+            <td><h3 id="ViewBoundProtocols.mouse_source" class="add-link hide-from-toc">4</h3></td>
             <td><code>mouse_source</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a>&gt;</code>
@@ -2083,7 +2083,7 @@ Transforms, will be used to compute the LayoutInfo for the View of the Viewport.
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ViewportProperties.logical_size">
-            <td>1</td>
+            <td><h3 id="ViewportProperties.logical_size" class="add-link hide-from-toc">1</h3></td>
             <td><code>logical_size</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
@@ -2104,8 +2104,8 @@ LayoutInfo.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Allocator_RegisterBufferCollection_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Allocator_RegisterBufferCollection_Result.response">
+            <td><h3 id="Allocator_RegisterBufferCollection_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Allocator_RegisterBufferCollection_Response'>Allocator_RegisterBufferCollection_Response</a></code>
@@ -2113,7 +2113,7 @@ LayoutInfo.</p>
             <td>
 </td>
         </tr><tr id="Allocator_RegisterBufferCollection_Result.err">
-            <td>2</td>
+            <td><h3 id="Allocator_RegisterBufferCollection_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RegisterBufferCollectionError'>RegisterBufferCollectionError</a></code>
@@ -2128,8 +2128,8 @@ LayoutInfo.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_CreateImage_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_CreateImage_Result.response">
+            <td><h3 id="Screenshot_CreateImage_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Screenshot_CreateImage_Response'>Screenshot_CreateImage_Response</a></code>
@@ -2137,7 +2137,7 @@ LayoutInfo.</p>
             <td>
 </td>
         </tr><tr id="Screenshot_CreateImage_Result.err">
-            <td>2</td>
+            <td><h3 id="Screenshot_CreateImage_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ScreenshotError'>ScreenshotError</a></code>
@@ -2152,8 +2152,8 @@ LayoutInfo.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_RemoveImage_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_RemoveImage_Result.response">
+            <td><h3 id="Screenshot_RemoveImage_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Screenshot_RemoveImage_Response'>Screenshot_RemoveImage_Response</a></code>
@@ -2161,7 +2161,7 @@ LayoutInfo.</p>
             <td>
 </td>
         </tr><tr id="Screenshot_RemoveImage_Result.err">
-            <td>2</td>
+            <td><h3 id="Screenshot_RemoveImage_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ScreenshotError'>ScreenshotError</a></code>
@@ -2176,8 +2176,8 @@ LayoutInfo.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_TakeScreenshot_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Screenshot_TakeScreenshot_Result.response">
+            <td><h3 id="Screenshot_TakeScreenshot_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Screenshot_TakeScreenshot_Response'>Screenshot_TakeScreenshot_Response</a></code>
@@ -2185,7 +2185,7 @@ LayoutInfo.</p>
             <td>
 </td>
         </tr><tr id="Screenshot_TakeScreenshot_Result.err">
-            <td>2</td>
+            <td><h3 id="Screenshot_TakeScreenshot_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ScreenshotError'>ScreenshotError</a></code>

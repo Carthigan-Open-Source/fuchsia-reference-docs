@@ -102,13 +102,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.NO_CAST_CONFIG">
-            <td><code>NO_CAST_CONFIG</code></td>
+            <td><h3 id="ErrorCode.NO_CAST_CONFIG" class="add-link hide-from-toc">NO_CAST_CONFIG</h3></td>
             <td><code>1</code></td>
             <td><p>Error when there is no cast config available.</p>
 
 </td>
         </tr><tr id="ErrorCode.INTERNAL">
-            <td><code>INTERNAL</code></td>
+            <td><h3 id="ErrorCode.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
             <td><code>2</code></td>
             <td><p>Generic error.</p>
 
@@ -127,8 +127,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_Watch_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_Watch_Result.response">
+            <td><h3 id="Provider_Watch_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_Watch_Response'>Provider_Watch_Response</a></code>
@@ -136,7 +136,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Provider_Watch_Result.err">
-            <td>2</td>
+            <td><h3 id="Provider_Watch_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>

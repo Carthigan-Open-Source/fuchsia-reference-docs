@@ -433,7 +433,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.DENIED">
-            <td><code>DENIED</code></td>
+            <td><h3 id="Error.DENIED" class="add-link hide-from-toc">DENIED</h3></td>
             <td><code>1</code></td>
             <td><p>Value returned when RequestFocus is denied.</p>
 
@@ -451,7 +451,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ViewRefInstalledError.INVALID_VIEW_REF">
-            <td><code>INVALID_VIEW_REF</code></td>
+            <td><h3 id="ViewRefInstalledError.INVALID_VIEW_REF" class="add-link hide-from-toc">INVALID_VIEW_REF</h3></td>
             <td><code>1</code></td>
             <td><p>The ViewRef being watched is invalid, or has become invalid.</p>
 
@@ -474,7 +474,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FocusState.focused">
-            <td>1</td>
+            <td><h3 id="FocusState.focused" class="add-link hide-from-toc">1</h3></td>
             <td><code>focused</code></td>
             <td>
                 <code>bool</code>
@@ -497,8 +497,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.empty">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.empty">
+            <td><h3 id="Command.empty" class="add-link hide-from-toc">1</h3></td>
             <td><code>empty</code></td>
             <td>
                 <code>int32</code>
@@ -513,8 +513,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Focuser_RequestFocus_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Focuser_RequestFocus_Result.response">
+            <td><h3 id="Focuser_RequestFocus_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Focuser_RequestFocus_Response'>Focuser_RequestFocus_Response</a></code>
@@ -522,7 +522,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Focuser_RequestFocus_Result.err">
-            <td>2</td>
+            <td><h3 id="Focuser_RequestFocus_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -537,8 +537,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ViewRefInstalled_Watch_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ViewRefInstalled_Watch_Result.response">
+            <td><h3 id="ViewRefInstalled_Watch_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ViewRefInstalled_Watch_Response'>ViewRefInstalled_Watch_Response</a></code>
@@ -546,7 +546,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="ViewRefInstalled_Watch_Result.err">
-            <td>2</td>
+            <td><h3 id="ViewRefInstalled_Watch_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ViewRefInstalledError'>ViewRefInstalledError</a></code>

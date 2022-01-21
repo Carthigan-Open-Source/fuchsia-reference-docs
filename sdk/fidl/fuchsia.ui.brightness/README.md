@@ -301,7 +301,7 @@ The ambient_lux values must be monotonically increasing.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ColorAdjustmentTable.matrix">
-            <td>1</td>
+            <td><h3 id="ColorAdjustmentTable.matrix" class="add-link hide-from-toc">1</h3></td>
             <td><code>matrix</code></td>
             <td>
                 <code>float32[9]</code>
@@ -323,8 +323,8 @@ This field may be omitted to disable color adjustment.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Control_GetMaxAbsoluteBrightness_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Control_GetMaxAbsoluteBrightness_Result.response">
+            <td><h3 id="Control_GetMaxAbsoluteBrightness_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Control_GetMaxAbsoluteBrightness_Response'>Control_GetMaxAbsoluteBrightness_Response</a></code>
@@ -332,7 +332,7 @@ This field may be omitted to disable color adjustment.</p>
             <td>
 </td>
         </tr><tr id="Control_GetMaxAbsoluteBrightness_Result.err">
-            <td>2</td>
+            <td><h3 id="Control_GetMaxAbsoluteBrightness_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

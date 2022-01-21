@@ -2530,17 +2530,17 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CoherencyDomain.CPU">
-            <td><code>CPU</code></td>
+            <td><h3 id="CoherencyDomain.CPU" class="add-link hide-from-toc">CPU</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="CoherencyDomain.RAM">
-            <td><code>RAM</code></td>
+            <td><h3 id="CoherencyDomain.RAM" class="add-link hide-from-toc">RAM</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="CoherencyDomain.INACCESSIBLE">
-            <td><code>INACCESSIBLE</code></td>
+            <td><h3 id="CoherencyDomain.INACCESSIBLE" class="add-link hide-from-toc">INACCESSIBLE</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -2578,61 +2578,61 @@ insufficiently-defined combos).</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorSpaceType.INVALID">
-            <td><code>INVALID</code></td>
+            <td><h3 id="ColorSpaceType.INVALID" class="add-link hide-from-toc">INVALID</h3></td>
             <td><code>0</code></td>
             <td><p>Not a valid color space type.</p>
 
 </td>
         </tr><tr id="ColorSpaceType.SRGB">
-            <td><code>SRGB</code></td>
+            <td><h3 id="ColorSpaceType.SRGB" class="add-link hide-from-toc">SRGB</h3></td>
             <td><code>1</code></td>
             <td><p>sRGB</p>
 
 </td>
         </tr><tr id="ColorSpaceType.REC601_NTSC">
-            <td><code>REC601_NTSC</code></td>
+            <td><h3 id="ColorSpaceType.REC601_NTSC" class="add-link hide-from-toc">REC601_NTSC</h3></td>
             <td><code>2</code></td>
             <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, narrow</p>
 
 </td>
         </tr><tr id="ColorSpaceType.REC601_NTSC_FULL_RANGE">
-            <td><code>REC601_NTSC_FULL_RANGE</code></td>
+            <td><h3 id="ColorSpaceType.REC601_NTSC_FULL_RANGE" class="add-link hide-from-toc">REC601_NTSC_FULL_RANGE</h3></td>
             <td><code>3</code></td>
             <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, wide</p>
 
 </td>
         </tr><tr id="ColorSpaceType.REC601_PAL">
-            <td><code>REC601_PAL</code></td>
+            <td><h3 id="ColorSpaceType.REC601_PAL" class="add-link hide-from-toc">REC601_PAL</h3></td>
             <td><code>4</code></td>
             <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, narrow</p>
 
 </td>
         </tr><tr id="ColorSpaceType.REC601_PAL_FULL_RANGE">
-            <td><code>REC601_PAL_FULL_RANGE</code></td>
+            <td><h3 id="ColorSpaceType.REC601_PAL_FULL_RANGE" class="add-link hide-from-toc">REC601_PAL_FULL_RANGE</h3></td>
             <td><code>5</code></td>
             <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, wide</p>
 
 </td>
         </tr><tr id="ColorSpaceType.REC709">
-            <td><code>REC709</code></td>
+            <td><h3 id="ColorSpaceType.REC709" class="add-link hide-from-toc">REC709</h3></td>
             <td><code>6</code></td>
             <td><p>709 YCbCr (not RGB)</p>
 
 </td>
         </tr><tr id="ColorSpaceType.REC2020">
-            <td><code>REC2020</code></td>
+            <td><h3 id="ColorSpaceType.REC2020" class="add-link hide-from-toc">REC2020</h3></td>
             <td><code>7</code></td>
             <td><p>2020 YCbCr (not RGB, not YcCbcCrc)</p>
 
 </td>
         </tr><tr id="ColorSpaceType.REC2100">
-            <td><code>REC2100</code></td>
+            <td><h3 id="ColorSpaceType.REC2100" class="add-link hide-from-toc">REC2100</h3></td>
             <td><code>8</code></td>
             <td><p>2100 YCbCr (not RGB, not ICtCp)</p>
 
 </td>
         </tr><tr id="ColorSpaceType.PASS_THROUGH">
-            <td><code>PASS_THROUGH</code></td>
+            <td><h3 id="ColorSpaceType.PASS_THROUGH" class="add-link hide-from-toc">PASS_THROUGH</h3></td>
             <td><code>9</code></td>
             <td><p>Either the pixel format doesn't represent a color, or it's in an
 application-specific colorspace that isn't describable by another entry
@@ -2654,36 +2654,36 @@ and should not be set.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HeapType.SYSTEM_RAM">
-            <td><code>SYSTEM_RAM</code></td>
+            <td><h3 id="HeapType.SYSTEM_RAM" class="add-link hide-from-toc">SYSTEM_RAM</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="HeapType.AMLOGIC_SECURE">
-            <td><code>AMLOGIC_SECURE</code></td>
+            <td><h3 id="HeapType.AMLOGIC_SECURE" class="add-link hide-from-toc">AMLOGIC_SECURE</h3></td>
             <td><code>1152921504606912512</code></td>
             <td><p>Heap used for amlogic protected memory.</p>
 
 </td>
         </tr><tr id="HeapType.AMLOGIC_SECURE_VDEC">
-            <td><code>AMLOGIC_SECURE_VDEC</code></td>
+            <td><h3 id="HeapType.AMLOGIC_SECURE_VDEC" class="add-link hide-from-toc">AMLOGIC_SECURE_VDEC</h3></td>
             <td><code>1152921504606912513</code></td>
             <td><p>Heap used for amlogic protected memory between decrypt and video decode.</p>
 
 </td>
         </tr><tr id="HeapType.GOLDFISH_DEVICE_LOCAL">
-            <td><code>GOLDFISH_DEVICE_LOCAL</code></td>
+            <td><h3 id="HeapType.GOLDFISH_DEVICE_LOCAL" class="add-link hide-from-toc">GOLDFISH_DEVICE_LOCAL</h3></td>
             <td><code>1152921504606978048</code></td>
             <td><p>Heap used by goldfish vulkan for device-local memory.</p>
 
 </td>
         </tr><tr id="HeapType.GOLDFISH_HOST_VISIBLE">
-            <td><code>GOLDFISH_HOST_VISIBLE</code></td>
+            <td><h3 id="HeapType.GOLDFISH_HOST_VISIBLE" class="add-link hide-from-toc">GOLDFISH_HOST_VISIBLE</h3></td>
             <td><code>1152921504606978049</code></td>
             <td><p>Heap used by goldfish vulkan for host-visible memory.</p>
 
 </td>
         </tr><tr id="HeapType.FRAMEBUFFER">
-            <td><code>FRAMEBUFFER</code></td>
+            <td><h3 id="HeapType.FRAMEBUFFER" class="add-link hide-from-toc">FRAMEBUFFER</h3></td>
             <td><code>1152921504607043585</code></td>
             <td><p>Heap used for display framebuffer. This is used by display drivers
 limited to a single framebuffer located at a specific physical address.
@@ -2708,12 +2708,12 @@ contained within (in contrast with Vulkan).</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelFormatType.INVALID">
-            <td><code>INVALID</code></td>
+            <td><h3 id="PixelFormatType.INVALID" class="add-link hide-from-toc">INVALID</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="PixelFormatType.R8G8B8A8">
-            <td><code>R8G8B8A8</code></td>
+            <td><h3 id="PixelFormatType.R8G8B8A8" class="add-link hide-from-toc">R8G8B8A8</h3></td>
             <td><code>1</code></td>
             <td><p>RGB only, 8 bits per each of R/G/B/A sample
 Compatible with VK_FORMAT_R8G8B8A8_UNORM.
@@ -2721,7 +2721,7 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_8888 and ZX_PIXEL_FORMAT_BGR_x8888.</p>
 
 </td>
         </tr><tr id="PixelFormatType.BGRA32">
-            <td><code>BGRA32</code></td>
+            <td><h3 id="PixelFormatType.BGRA32" class="add-link hide-from-toc">BGRA32</h3></td>
             <td><code>101</code></td>
             <td><p>32bpp BGRA, 1 plane.  RGB only, 8 bits per each of B/G/R/A sample.
 Compatible with VK_FORMAT_B8G8R8A8_UNORM.
@@ -2729,21 +2729,21 @@ Compatible with ZX_PIXEL_FORMAT_RGB_x888 and ZX_PIXEL_FORMAT_ARGB_8888.</p>
 
 </td>
         </tr><tr id="PixelFormatType.I420">
-            <td><code>I420</code></td>
+            <td><h3 id="PixelFormatType.I420" class="add-link hide-from-toc">I420</h3></td>
             <td><code>102</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM.</p>
 
 </td>
         </tr><tr id="PixelFormatType.M420">
-            <td><code>M420</code></td>
+            <td><h3 id="PixelFormatType.M420" class="add-link hide-from-toc">M420</h3></td>
             <td><code>103</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Not compatible with any vulkan format.</p>
 
 </td>
         </tr><tr id="PixelFormatType.NV12">
-            <td><code>NV12</code></td>
+            <td><h3 id="PixelFormatType.NV12" class="add-link hide-from-toc">NV12</h3></td>
             <td><code>104</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8R8_2PLANE_420_UNORM.
@@ -2751,26 +2751,26 @@ Compatible with ZX_PIXEL_FORMAT_NV12.</p>
 
 </td>
         </tr><tr id="PixelFormatType.YUY2">
-            <td><code>YUY2</code></td>
+            <td><h3 id="PixelFormatType.YUY2" class="add-link hide-from-toc">YUY2</h3></td>
             <td><code>105</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8B8G8R8_422_UNORM.</p>
 
 </td>
         </tr><tr id="PixelFormatType.MJPEG">
-            <td><code>MJPEG</code></td>
+            <td><h3 id="PixelFormatType.MJPEG" class="add-link hide-from-toc">MJPEG</h3></td>
             <td><code>106</code></td>
             <td>
 </td>
         </tr><tr id="PixelFormatType.YV12">
-            <td><code>YV12</code></td>
+            <td><h3 id="PixelFormatType.YV12" class="add-link hide-from-toc">YV12</h3></td>
             <td><code>107</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM with B and R swizzled.</p>
 
 </td>
         </tr><tr id="PixelFormatType.BGR24">
-            <td><code>BGR24</code></td>
+            <td><h3 id="PixelFormatType.BGR24" class="add-link hide-from-toc">BGR24</h3></td>
             <td><code>108</code></td>
             <td><p>24bpp BGR, 1 plane. RGB only, 8 bits per each of B/G/R sample
 Compatible with VK_FORMAT_B8G8R8_UNORM.
@@ -2778,7 +2778,7 @@ Compatible with ZX_PIXEL_FORMAT_RGB_888.</p>
 
 </td>
         </tr><tr id="PixelFormatType.RGB565">
-            <td><code>RGB565</code></td>
+            <td><h3 id="PixelFormatType.RGB565" class="add-link hide-from-toc">RGB565</h3></td>
             <td><code>109</code></td>
             <td><p>16bpp RGB, 1 plane. 5 bits R, 6 bits G, 5 bits B
 Compatible with VK_FORMAT_R5G6B5_UNORM_PACK16.
@@ -2786,7 +2786,7 @@ Compatible with ZX_PIXEL_FORMAT_RGB_565.</p>
 
 </td>
         </tr><tr id="PixelFormatType.RGB332">
-            <td><code>RGB332</code></td>
+            <td><h3 id="PixelFormatType.RGB332" class="add-link hide-from-toc">RGB332</h3></td>
             <td><code>110</code></td>
             <td><p>8bpp RGB, 1 plane. 3 bits R, 3 bits G, 2 bits B
 Not compatible with any vulkan format.
@@ -2794,7 +2794,7 @@ Compatible with ZX_PIXEL_FORMAT_RGB_332.</p>
 
 </td>
         </tr><tr id="PixelFormatType.RGB2220">
-            <td><code>RGB2220</code></td>
+            <td><h3 id="PixelFormatType.RGB2220" class="add-link hide-from-toc">RGB2220</h3></td>
             <td><code>111</code></td>
             <td><p>8bpp RGB, 1 plane. 2 bits R, 2 bits G, 2 bits B
 Not compatible with any vulkan format.
@@ -2802,7 +2802,7 @@ Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
 
 </td>
         </tr><tr id="PixelFormatType.L8">
-            <td><code>L8</code></td>
+            <td><h3 id="PixelFormatType.L8" class="add-link hide-from-toc">L8</h3></td>
             <td><code>112</code></td>
             <td><p>8bpp, Luminance-only (red, green and blue have identical values.)
 Compatible with VK_FORMAT_R8_UNORM.
@@ -2810,21 +2810,21 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
 
 </td>
         </tr><tr id="PixelFormatType.R8">
-            <td><code>R8</code></td>
+            <td><h3 id="PixelFormatType.R8" class="add-link hide-from-toc">R8</h3></td>
             <td><code>113</code></td>
             <td><p>8bpp, Red-only (Green and Blue are to be interpreted as 0).
 Compatible with VK_FORMAT_R8_UNORM.</p>
 
 </td>
         </tr><tr id="PixelFormatType.R8G8">
-            <td><code>R8G8</code></td>
+            <td><h3 id="PixelFormatType.R8G8" class="add-link hide-from-toc">R8G8</h3></td>
             <td><code>114</code></td>
             <td><p>16bpp RG, 1 plane. 8 bits R, 8 bits G.
 Compatible with VK_FORMAT_R8G8_UNORM.</p>
 
 </td>
         </tr><tr id="PixelFormatType.A2R10G10B10">
-            <td><code>A2R10G10B10</code></td>
+            <td><h3 id="PixelFormatType.A2R10G10B10" class="add-link hide-from-toc">A2R10G10B10</h3></td>
             <td><code>115</code></td>
             <td><p>32bpp RGBA, 1 plane. 2 bits A, 10 bits R/G/B.
 Compatible with VK_FORMAT_A2R10G10B10_UNORM_PACK32.
@@ -2832,7 +2832,7 @@ Compatible with ZX_PIXEL_FORMAT_ARGB_2_10_10_10.</p>
 
 </td>
         </tr><tr id="PixelFormatType.A2B10G10R10">
-            <td><code>A2B10G10R10</code></td>
+            <td><h3 id="PixelFormatType.A2B10G10R10" class="add-link hide-from-toc">A2B10G10R10</h3></td>
             <td><code>116</code></td>
             <td><p>32bpp BGRA, 1 plane. 2 bits A, 10 bits R/G/B.
 Compatible with VK_FORMAT_A2B10G10R10_UNORM_PACK32.
@@ -2853,8 +2853,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SecureMem_GetPhysicalSecureHeaps_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SecureMem_GetPhysicalSecureHeaps_Result.response">
+            <td><h3 id="SecureMem_GetPhysicalSecureHeaps_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SecureMem_GetPhysicalSecureHeaps_Response'>SecureMem_GetPhysicalSecureHeaps_Response</a></code>
@@ -2862,7 +2862,7 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
             <td>
 </td>
         </tr><tr id="SecureMem_GetPhysicalSecureHeaps_Result.err">
-            <td>2</td>
+            <td><h3 id="SecureMem_GetPhysicalSecureHeaps_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2877,8 +2877,8 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SecureMem_SetPhysicalSecureHeaps_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SecureMem_SetPhysicalSecureHeaps_Result.response">
+            <td><h3 id="SecureMem_SetPhysicalSecureHeaps_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SecureMem_SetPhysicalSecureHeaps_Response'>SecureMem_SetPhysicalSecureHeaps_Response</a></code>
@@ -2886,7 +2886,7 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
             <td>
 </td>
         </tr><tr id="SecureMem_SetPhysicalSecureHeaps_Result.err">
-            <td>2</td>
+            <td><h3 id="SecureMem_SetPhysicalSecureHeaps_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

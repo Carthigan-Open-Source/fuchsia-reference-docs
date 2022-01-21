@@ -315,7 +315,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TextType.ALPHANUMERIC">
-            <td><code>ALPHANUMERIC</code></td>
+            <td><h3 id="TextType.ALPHANUMERIC" class="add-link hide-from-toc">ALPHANUMERIC</h3></td>
             <td><code>0</code></td>
             <td><p>The text is likely to contain both alphabetic and numeric
 characters. This is the enum's default (zero-value), so that
@@ -324,13 +324,13 @@ flexibility in what can be input.</p>
 
 </td>
         </tr><tr id="TextType.NUMERIC">
-            <td><code>NUMERIC</code></td>
+            <td><h3 id="TextType.NUMERIC" class="add-link hide-from-toc">NUMERIC</h3></td>
             <td><code>1</code></td>
             <td><p>The text is likely to contain only numeric characters.</p>
 
 </td>
         </tr><tr id="TextType.PHONE">
-            <td><code>PHONE</code></td>
+            <td><h3 id="TextType.PHONE" class="add-link hide-from-toc">PHONE</h3></td>
             <td><code>2</code></td>
             <td><p>The text is likely to include both numeric characters,
 and punctuation used with phone numbers (e.g. '*', '#'}).</p>
@@ -350,7 +350,7 @@ removed from, the interface rendered to the user.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VisibilityChangeReason.PROGRAMMATIC">
-            <td><code>PROGRAMMATIC</code></td>
+            <td><h3 id="VisibilityChangeReason.PROGRAMMATIC" class="add-link hide-from-toc">PROGRAMMATIC</h3></td>
             <td><code>1</code></td>
             <td><p>Visibility changed due to a programmatic request. E.g., the GUI
 component's call to <code>WatchTypeAndVisibility()</code> returned a new
@@ -358,7 +358,7 @@ value for <code>is_visible</code>.</p>
 
 </td>
         </tr><tr id="VisibilityChangeReason.USER_INTERACTION">
-            <td><code>USER_INTERACTION</code></td>
+            <td><h3 id="VisibilityChangeReason.USER_INTERACTION" class="add-link hide-from-toc">USER_INTERACTION</h3></td>
             <td><code>2</code></td>
             <td><p>Visibility changed due to the user's interaction with the GUI
 compoment. E.g., the user tapped the dismiss button.</p>

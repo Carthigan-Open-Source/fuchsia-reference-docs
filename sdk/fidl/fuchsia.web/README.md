@@ -1440,12 +1440,12 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AllowInputState.ALLOW">
-            <td><code>ALLOW</code></td>
+            <td><h3 id="AllowInputState.ALLOW" class="add-link hide-from-toc">ALLOW</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="AllowInputState.DENY">
-            <td><code>DENY</code></td>
+            <td><h3 id="AllowInputState.DENY" class="add-link hide-from-toc">DENY</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -1462,13 +1462,13 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AutoplayPolicy.ALLOW">
-            <td><code>ALLOW</code></td>
+            <td><h3 id="AutoplayPolicy.ALLOW" class="add-link hide-from-toc">ALLOW</h3></td>
             <td><code>1</code></td>
             <td><p>All media is permitted to autoplay.</p>
 
 </td>
         </tr><tr id="AutoplayPolicy.REQUIRE_USER_ACTIVATION">
-            <td><code>REQUIRE_USER_ACTIVATION</code></td>
+            <td><h3 id="AutoplayPolicy.REQUIRE_USER_ACTIVATION" class="add-link hide-from-toc">REQUIRE_USER_ACTIVATION</h3></td>
             <td><code>2</code></td>
             <td><p>Allow autoplay when the document has received a user activation. This can be the result of
 user action or <a class='link' href='#LoadUrlParams.was_user_activated'>LoadUrlParams.was_user_activated</a> being set.</p>
@@ -1486,31 +1486,31 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConsoleLogLevel.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="ConsoleLogLevel.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>100</code></td>
             <td><p>No logging.</p>
 
 </td>
         </tr><tr id="ConsoleLogLevel.DEBUG">
-            <td><code>DEBUG</code></td>
+            <td><h3 id="ConsoleLogLevel.DEBUG" class="add-link hide-from-toc">DEBUG</h3></td>
             <td><code>-1</code></td>
             <td><p>Outputs messages from <code>console.debug()</code> and above levels.</p>
 
 </td>
         </tr><tr id="ConsoleLogLevel.INFO">
-            <td><code>INFO</code></td>
+            <td><h3 id="ConsoleLogLevel.INFO" class="add-link hide-from-toc">INFO</h3></td>
             <td><code>0</code></td>
             <td><p>Outputs messages from <code>console.log()</code>, <code>console.info()</code> and above levels.</p>
 
 </td>
         </tr><tr id="ConsoleLogLevel.WARN">
-            <td><code>WARN</code></td>
+            <td><h3 id="ConsoleLogLevel.WARN" class="add-link hide-from-toc">WARN</h3></td>
             <td><code>1</code></td>
             <td><p>Outputs messages from <code>console.warn()</code> and <code>console.error()</code>.</p>
 
 </td>
         </tr><tr id="ConsoleLogLevel.ERROR">
-            <td><code>ERROR</code></td>
+            <td><h3 id="ConsoleLogLevel.ERROR" class="add-link hide-from-toc">ERROR</h3></td>
             <td><code>2</code></td>
             <td><p>Outputs messages from <code>console.error()</code>.</p>
 
@@ -1527,7 +1527,7 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ContextError.REMOTE_DEBUGGING_PORT_NOT_OPENED">
-            <td><code>REMOTE_DEBUGGING_PORT_NOT_OPENED</code></td>
+            <td><h3 id="ContextError.REMOTE_DEBUGGING_PORT_NOT_OPENED" class="add-link hide-from-toc">REMOTE_DEBUGGING_PORT_NOT_OPENED</h3></td>
             <td><code>1</code></td>
             <td><p>The remote debugging service was not opened.</p>
 
@@ -1545,25 +1545,25 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FrameError.INTERNAL_ERROR">
-            <td><code>INTERNAL_ERROR</code></td>
+            <td><h3 id="FrameError.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
             <td><code>1</code></td>
             <td><p>An internal error occured.</p>
 
 </td>
         </tr><tr id="FrameError.BUFFER_NOT_UTF8">
-            <td><code>BUFFER_NOT_UTF8</code></td>
+            <td><h3 id="FrameError.BUFFER_NOT_UTF8" class="add-link hide-from-toc">BUFFER_NOT_UTF8</h3></td>
             <td><code>2</code></td>
             <td><p>The provided buffer is not UTF-8 encoded.</p>
 
 </td>
         </tr><tr id="FrameError.INVALID_ORIGIN">
-            <td><code>INVALID_ORIGIN</code></td>
+            <td><h3 id="FrameError.INVALID_ORIGIN" class="add-link hide-from-toc">INVALID_ORIGIN</h3></td>
             <td><code>3</code></td>
             <td><p>The Frame's URL does not match any of the origins provided by the caller.</p>
 
 </td>
         </tr><tr id="FrameError.NO_DATA_IN_MESSAGE">
-            <td><code>NO_DATA_IN_MESSAGE</code></td>
+            <td><h3 id="FrameError.NO_DATA_IN_MESSAGE" class="add-link hide-from-toc">NO_DATA_IN_MESSAGE</h3></td>
             <td><code>4</code></td>
             <td><p>The required <code>data</code> property is missing from a <a class='link' href='#WebMessage'>WebMessage</a>.</p>
 
@@ -1581,13 +1581,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LoadUrlReason.LINK">
-            <td><code>LINK</code></td>
+            <td><h3 id="LoadUrlReason.LINK" class="add-link hide-from-toc">LINK</h3></td>
             <td><code>0</code></td>
             <td><p>Navigation was initiated by the user following a link.</p>
 
 </td>
         </tr><tr id="LoadUrlReason.TYPED">
-            <td><code>TYPED</code></td>
+            <td><h3 id="LoadUrlReason.TYPED" class="add-link hide-from-toc">TYPED</h3></td>
             <td><code>1</code></td>
             <td><p>Navigation was initiated by a user-provided URL.</p>
 
@@ -1605,13 +1605,13 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NavigationControllerError.INVALID_URL">
-            <td><code>INVALID_URL</code></td>
+            <td><h3 id="NavigationControllerError.INVALID_URL" class="add-link hide-from-toc">INVALID_URL</h3></td>
             <td><code>1</code></td>
             <td><p>The provided URL is invalid.</p>
 
 </td>
         </tr><tr id="NavigationControllerError.INVALID_HEADER">
-            <td><code>INVALID_HEADER</code></td>
+            <td><h3 id="NavigationControllerError.INVALID_HEADER" class="add-link hide-from-toc">INVALID_HEADER</h3></td>
             <td><code>2</code></td>
             <td><p>At least one of the provided headers was invalid.</p>
 
@@ -1629,13 +1629,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PageType.NORMAL">
-            <td><code>NORMAL</code></td>
+            <td><h3 id="PageType.NORMAL" class="add-link hide-from-toc">NORMAL</h3></td>
             <td><code>0</code></td>
             <td><p>Regular web page.</p>
 
 </td>
         </tr><tr id="PageType.ERROR">
-            <td><code>ERROR</code></td>
+            <td><h3 id="PageType.ERROR" class="add-link hide-from-toc">ERROR</h3></td>
             <td><code>1</code></td>
             <td><p>Error page.</p>
 
@@ -1653,13 +1653,13 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PermissionState.DENIED">
-            <td><code>DENIED</code></td>
+            <td><h3 id="PermissionState.DENIED" class="add-link hide-from-toc">DENIED</h3></td>
             <td><code>1</code></td>
             <td><p>Permission is denied.</p>
 
 </td>
         </tr><tr id="PermissionState.GRANTED">
-            <td><code>GRANTED</code></td>
+            <td><h3 id="PermissionState.GRANTED" class="add-link hide-from-toc">GRANTED</h3></td>
             <td><code>2</code></td>
             <td><p>Permission is granted.</p>
 
@@ -1677,25 +1677,25 @@ Type: <code>uint16</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PermissionType.MICROPHONE">
-            <td><code>MICROPHONE</code></td>
+            <td><h3 id="PermissionType.MICROPHONE" class="add-link hide-from-toc">MICROPHONE</h3></td>
             <td><code>1</code></td>
             <td><p>Permission to access microphone(s).</p>
 
 </td>
         </tr><tr id="PermissionType.CAMERA">
-            <td><code>CAMERA</code></td>
+            <td><h3 id="PermissionType.CAMERA" class="add-link hide-from-toc">CAMERA</h3></td>
             <td><code>2</code></td>
             <td><p>Permission to access camera(s).</p>
 
 </td>
         </tr><tr id="PermissionType.PROTECTED_MEDIA_IDENTIFIER">
-            <td><code>PROTECTED_MEDIA_IDENTIFIER</code></td>
+            <td><h3 id="PermissionType.PROTECTED_MEDIA_IDENTIFIER" class="add-link hide-from-toc">PROTECTED_MEDIA_IDENTIFIER</h3></td>
             <td><code>3</code></td>
             <td><p>Permission to use device identifier(s) for EME.</p>
 
 </td>
         </tr><tr id="PermissionType.PERSISTENT_STORAGE">
-            <td><code>PERSISTENT_STORAGE</code></td>
+            <td><h3 id="PermissionType.PERSISTENT_STORAGE" class="add-link hide-from-toc">PERSISTENT_STORAGE</h3></td>
             <td><code>4</code></td>
             <td><p>Permission to use persistent storage.</p>
 
@@ -1713,13 +1713,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReloadType.PARTIAL_CACHE">
-            <td><code>PARTIAL_CACHE</code></td>
+            <td><h3 id="ReloadType.PARTIAL_CACHE" class="add-link hide-from-toc">PARTIAL_CACHE</h3></td>
             <td><code>0</code></td>
             <td><p>Reloads the current entry, bypassing the cache for the main resource.</p>
 
 </td>
         </tr><tr id="ReloadType.NO_CACHE">
-            <td><code>NO_CACHE</code></td>
+            <td><h3 id="ReloadType.NO_CACHE" class="add-link hide-from-toc">NO_CACHE</h3></td>
             <td><code>1</code></td>
             <td><p>Reloads the current entry, bypassing the cache entirely.</p>
 
@@ -1736,13 +1736,13 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UrlRequestAction.ALLOW">
-            <td><code>ALLOW</code></td>
+            <td><h3 id="UrlRequestAction.ALLOW" class="add-link hide-from-toc">ALLOW</h3></td>
             <td><code>1</code></td>
             <td><p>Allow the request to be processed.</p>
 
 </td>
         </tr><tr id="UrlRequestAction.DENY">
-            <td><code>DENY</code></td>
+            <td><h3 id="UrlRequestAction.DENY" class="add-link hide-from-toc">DENY</h3></td>
             <td><code>2</code></td>
             <td><p>Block the request.</p>
 
@@ -1766,7 +1766,7 @@ settings initialized to the Frame's current settings.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ContentAreaSettings.hide_scrollbars">
-            <td>1</td>
+            <td><h3 id="ContentAreaSettings.hide_scrollbars" class="add-link hide-from-toc">1</h3></td>
             <td><code>hide_scrollbars</code></td>
             <td>
                 <code>bool</code>
@@ -1775,7 +1775,7 @@ settings initialized to the Frame's current settings.</p>
 
 </td>
         </tr><tr id="ContentAreaSettings.autoplay_policy">
-            <td>2</td>
+            <td><h3 id="ContentAreaSettings.autoplay_policy" class="add-link hide-from-toc">2</h3></td>
             <td><code>autoplay_policy</code></td>
             <td>
                 <code><a class='link' href='#AutoplayPolicy'>AutoplayPolicy</a></code>
@@ -1785,7 +1785,7 @@ settings initialized to the Frame's current settings.</p>
 
 </td>
         </tr><tr id="ContentAreaSettings.theme">
-            <td>3</td>
+            <td><h3 id="ContentAreaSettings.theme" class="add-link hide-from-toc">3</h3></td>
             <td><code>theme</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.settings/'>fuchsia.settings</a>/<a class='link' href='../fuchsia.settings/#ThemeType'>ThemeType</a></code>
@@ -1799,7 +1799,7 @@ will disconnect with <code>ZX_ERR_INVALID_ARGS</code>.</p>
 
 </td>
         </tr><tr id="ContentAreaSettings.page_scale">
-            <td>4</td>
+            <td><h3 id="ContentAreaSettings.page_scale" class="add-link hide-from-toc">4</h3></td>
             <td><code>page_scale</code></td>
             <td>
                 <code>float32</code>
@@ -1846,7 +1846,7 @@ they describe with a <code>&quot;._metadata&quot;</code> suffix.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ContentDirectoryProvider.name">
-            <td>1</td>
+            <td><h3 id="ContentDirectoryProvider.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string[255]</code>
@@ -1856,7 +1856,7 @@ dashes.</p>
 
 </td>
         </tr><tr id="ContentDirectoryProvider.directory">
-            <td>2</td>
+            <td><h3 id="ContentDirectoryProvider.directory" class="add-link hide-from-toc">2</h3></td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
@@ -1877,7 +1877,7 @@ dashes.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Cookie.id">
-            <td>1</td>
+            <td><h3 id="Cookie.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#CookieId'>CookieId</a></code>
@@ -1886,7 +1886,7 @@ dashes.</p>
 
 </td>
         </tr><tr id="Cookie.value">
-            <td>2</td>
+            <td><h3 id="Cookie.value" class="add-link hide-from-toc">2</h3></td>
             <td><code>value</code></td>
             <td>
                 <code>string</code>
@@ -1909,7 +1909,7 @@ that at least 4096 bytes are supported.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CookieId.name">
-            <td>1</td>
+            <td><h3 id="CookieId.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#CookieName'>CookieName</a></code>
@@ -1918,7 +1918,7 @@ that at least 4096 bytes are supported.</p>
 
 </td>
         </tr><tr id="CookieId.domain">
-            <td>2</td>
+            <td><h3 id="CookieId.domain" class="add-link hide-from-toc">2</h3></td>
             <td><code>domain</code></td>
             <td>
                 <code>string[255]</code>
@@ -1928,7 +1928,7 @@ e.g. &quot;example.com&quot; allows access from all *.example.com sub-domains.</
 
 </td>
         </tr><tr id="CookieId.path">
-            <td>3</td>
+            <td><h3 id="CookieId.path" class="add-link hide-from-toc">3</h3></td>
             <td><code>path</code></td>
             <td>
                 <code>string[65536]</code>
@@ -1951,7 +1951,7 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateContextParams.service_directory">
-            <td>1</td>
+            <td><h3 id="CreateContextParams.service_directory" class="add-link hide-from-toc">1</h3></td>
             <td><code>service_directory</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
@@ -1979,7 +1979,7 @@ using <a class='link' href='#Frame.CreateView'>Frame.CreateView</a>, <a class='l
 
 </td>
         </tr><tr id="CreateContextParams.data_directory">
-            <td>2</td>
+            <td><h3 id="CreateContextParams.data_directory" class="add-link hide-from-toc">2</h3></td>
             <td><code>data_directory</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
@@ -1991,7 +1991,7 @@ unset, then the created <a class='link' href='#Context'>Context</a> will be stat
 
 </td>
         </tr><tr id="CreateContextParams.user_agent_product">
-            <td>3</td>
+            <td><h3 id="CreateContextParams.user_agent_product" class="add-link hide-from-toc">3</h3></td>
             <td><code>user_agent_product</code></td>
             <td>
                 <code>string[128]</code>
@@ -2003,7 +2003,7 @@ Requires that <code>user_agent_version</code> is also specified.</p>
 
 </td>
         </tr><tr id="CreateContextParams.user_agent_version">
-            <td>4</td>
+            <td><h3 id="CreateContextParams.user_agent_version" class="add-link hide-from-toc">4</h3></td>
             <td><code>user_agent_version</code></td>
             <td>
                 <code>string[128]</code>
@@ -2013,7 +2013,7 @@ Requires that <code>user_agent_version</code> is also specified.</p>
 
 </td>
         </tr><tr id="CreateContextParams.remote_debugging_port">
-            <td>5</td>
+            <td><h3 id="CreateContextParams.remote_debugging_port" class="add-link hide-from-toc">5</h3></td>
             <td><code>remote_debugging_port</code></td>
             <td>
                 <code>uint16</code>
@@ -2024,7 +2024,7 @@ Requires that <code>user_agent_version</code> is also specified.</p>
 
 </td>
         </tr><tr id="CreateContextParams.content_directories">
-            <td>6</td>
+            <td><h3 id="CreateContextParams.content_directories" class="add-link hide-from-toc">6</h3></td>
             <td><code>content_directories</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ContentDirectoryProvider'>ContentDirectoryProvider</a>&gt;[100]</code>
@@ -2033,7 +2033,7 @@ Requires that <code>user_agent_version</code> is also specified.</p>
 
 </td>
         </tr><tr id="CreateContextParams.features">
-            <td>7</td>
+            <td><h3 id="CreateContextParams.features" class="add-link hide-from-toc">7</h3></td>
             <td><code>features</code></td>
             <td>
                 <code><a class='link' href='#ContextFeatureFlags'>ContextFeatureFlags</a></code>
@@ -2043,7 +2043,7 @@ additional services in <code>service_directory</code>.</p>
 
 </td>
         </tr><tr id="CreateContextParams.playready_key_system">
-            <td>8</td>
+            <td><h3 id="CreateContextParams.playready_key_system" class="add-link hide-from-toc">8</h3></td>
             <td><code>playready_key_system</code></td>
             <td>
                 <code>string[128]</code>
@@ -2058,7 +2058,7 @@ string. The string should be a reverse domain name, as required by
 
 </td>
         </tr><tr id="CreateContextParams.unsafely_treat_insecure_origins_as_secure">
-            <td>9</td>
+            <td><h3 id="CreateContextParams.unsafely_treat_insecure_origins_as_secure" class="add-link hide-from-toc">9</h3></td>
             <td><code>unsafely_treat_insecure_origins_as_secure</code></td>
             <td>
                 <code>vector&lt;string&gt;[100]</code>
@@ -2070,7 +2070,7 @@ string. The string should be a reverse domain name, as required by
 
 </td>
         </tr><tr id="CreateContextParams.cors_exempt_headers">
-            <td>10</td>
+            <td><h3 id="CreateContextParams.cors_exempt_headers" class="add-link hide-from-toc">10</h3></td>
             <td><code>cors_exempt_headers</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;</code>
@@ -2080,7 +2080,7 @@ string. The string should be a reverse domain name, as required by
 
 </td>
         </tr><tr id="CreateContextParams.cdm_data_directory">
-            <td>11</td>
+            <td><h3 id="CreateContextParams.cdm_data_directory" class="add-link hide-from-toc">11</h3></td>
             <td><code>cdm_data_directory</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
@@ -2096,7 +2096,7 @@ whether persistent storage is provided.</p>
 
 </td>
         </tr><tr id="CreateContextParams.cdm_data_quota_bytes">
-            <td>12</td>
+            <td><h3 id="CreateContextParams.cdm_data_quota_bytes" class="add-link hide-from-toc">12</h3></td>
             <td><code>cdm_data_quota_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -2107,7 +2107,7 @@ some data to meet the specified quota.</p>
 
 </td>
         </tr><tr id="CreateContextParams.data_quota_bytes">
-            <td>13</td>
+            <td><h3 id="CreateContextParams.data_quota_bytes" class="add-link hide-from-toc">13</h3></td>
             <td><code>data_quota_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -2131,7 +2131,7 @@ not exceed the specified size.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateFrameParams.enable_remote_debugging">
-            <td>1</td>
+            <td><h3 id="CreateFrameParams.enable_remote_debugging" class="add-link hide-from-toc">1</h3></td>
             <td><code>enable_remote_debugging</code></td>
             <td>
                 <code>bool</code>
@@ -2142,7 +2142,7 @@ not exceed the specified size.</p>
 
 </td>
         </tr><tr id="CreateFrameParams.debug_name">
-            <td>2</td>
+            <td><h3 id="CreateFrameParams.debug_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>debug_name</code></td>
             <td>
                 <code>string</code>
@@ -2154,7 +2154,7 @@ Popup Frames created by the Frame will have a name derived from the parent Frame
 
 </td>
         </tr><tr id="CreateFrameParams.autoplay_policy">
-            <td>3</td>
+            <td><h3 id="CreateFrameParams.autoplay_policy" class="add-link hide-from-toc">3</h3></td>
             <td><code>autoplay_policy</code></td>
             <td>
                 <code><a class='link' href='#AutoplayPolicy'>AutoplayPolicy</a></code>
@@ -2166,7 +2166,7 @@ supported by the <a class='link' href='#Context'>Context</a>.</p>
 <p><b>DEPRECATED </b>- use fuchsia.web.SetContentAreaSettings instead</p>
 </td>
         </tr><tr id="CreateFrameParams.explicit_sites_filter_error_page">
-            <td>4</td>
+            <td><h3 id="CreateFrameParams.explicit_sites_filter_error_page" class="add-link hide-from-toc">4</h3></td>
             <td><code>explicit_sites_filter_error_page</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Data'>Data</a></code>
@@ -2195,7 +2195,7 @@ If set and such filtering is not supported, the <a class='link' href='#Frame'>Fr
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateView2Args.view_creation_token">
-            <td>1</td>
+            <td><h3 id="CreateView2Args.view_creation_token" class="add-link hide-from-toc">1</h3></td>
             <td><code>view_creation_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewCreationToken'>ViewCreationToken</a></code>
@@ -2219,7 +2219,7 @@ that the page doesn't have a favicon.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Favicon.data">
-            <td>1</td>
+            <td><h3 id="Favicon.data" class="add-link hide-from-toc">1</h3></td>
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -2230,7 +2230,7 @@ densely packed, so the stride is always <code>4 * width</code> and the total siz
 
 </td>
         </tr><tr id="Favicon.width">
-            <td>2</td>
+            <td><h3 id="Favicon.width" class="add-link hide-from-toc">2</h3></td>
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -2239,7 +2239,7 @@ densely packed, so the stride is always <code>4 * width</code> and the total siz
 
 </td>
         </tr><tr id="Favicon.height">
-            <td>3</td>
+            <td><h3 id="Favicon.height" class="add-link hide-from-toc">3</h3></td>
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
@@ -2261,7 +2261,7 @@ densely packed, so the stride is always <code>4 * width</code> and the total siz
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LoadUrlParams.type">
-            <td>1</td>
+            <td><h3 id="LoadUrlParams.type" class="add-link hide-from-toc">1</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#LoadUrlReason'>LoadUrlReason</a></code>
@@ -2270,7 +2270,7 @@ densely packed, so the stride is always <code>4 * width</code> and the total siz
 
 </td>
         </tr><tr id="LoadUrlParams.referrer_url">
-            <td>2</td>
+            <td><h3 id="LoadUrlParams.referrer_url" class="add-link hide-from-toc">2</h3></td>
             <td><code>referrer_url</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
@@ -2279,7 +2279,7 @@ densely packed, so the stride is always <code>4 * width</code> and the total siz
 
 </td>
         </tr><tr id="LoadUrlParams.was_user_activated">
-            <td>3</td>
+            <td><h3 id="LoadUrlParams.was_user_activated" class="add-link hide-from-toc">3</h3></td>
             <td><code>was_user_activated</code></td>
             <td>
                 <code>bool</code>
@@ -2290,7 +2290,7 @@ available otherwise. For example, autoplay will work only when this flag is set 
 
 </td>
         </tr><tr id="LoadUrlParams.headers">
-            <td>4</td>
+            <td><h3 id="LoadUrlParams.headers" class="add-link hide-from-toc">4</h3></td>
             <td><code>headers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.net.http/'>fuchsia.net.http</a>/<a class='link' href='../fuchsia.net.http/#Header'>Header</a>&gt;</code>
@@ -2313,7 +2313,7 @@ size of headers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NavigationPolicyProviderParams.main_frame_phases">
-            <td>1</td>
+            <td><h3 id="NavigationPolicyProviderParams.main_frame_phases" class="add-link hide-from-toc">1</h3></td>
             <td><code>main_frame_phases</code></td>
             <td>
                 <code><a class='link' href='#NavigationPhase'>NavigationPhase</a></code>
@@ -2322,7 +2322,7 @@ size of headers.</p>
 
 </td>
         </tr><tr id="NavigationPolicyProviderParams.subframe_phases">
-            <td>2</td>
+            <td><h3 id="NavigationPolicyProviderParams.subframe_phases" class="add-link hide-from-toc">2</h3></td>
             <td><code>subframe_phases</code></td>
             <td>
                 <code><a class='link' href='#NavigationPhase'>NavigationPhase</a></code>
@@ -2344,7 +2344,7 @@ size of headers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NavigationState.url">
-            <td>1</td>
+            <td><h3 id="NavigationState.url" class="add-link hide-from-toc">1</h3></td>
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
@@ -2353,7 +2353,7 @@ size of headers.</p>
 
 </td>
         </tr><tr id="NavigationState.title">
-            <td>2</td>
+            <td><h3 id="NavigationState.title" class="add-link hide-from-toc">2</h3></td>
             <td><code>title</code></td>
             <td>
                 <code>string</code>
@@ -2363,7 +2363,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 
 </td>
         </tr><tr id="NavigationState.page_type">
-            <td>3</td>
+            <td><h3 id="NavigationState.page_type" class="add-link hide-from-toc">3</h3></td>
             <td><code>page_type</code></td>
             <td>
                 <code><a class='link' href='#PageType'>PageType</a></code>
@@ -2372,7 +2372,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 
 </td>
         </tr><tr id="NavigationState.can_go_forward">
-            <td>4</td>
+            <td><h3 id="NavigationState.can_go_forward" class="add-link hide-from-toc">4</h3></td>
             <td><code>can_go_forward</code></td>
             <td>
                 <code>bool</code>
@@ -2381,7 +2381,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 
 </td>
         </tr><tr id="NavigationState.can_go_back">
-            <td>5</td>
+            <td><h3 id="NavigationState.can_go_back" class="add-link hide-from-toc">5</h3></td>
             <td><code>can_go_back</code></td>
             <td>
                 <code>bool</code>
@@ -2390,7 +2390,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 
 </td>
         </tr><tr id="NavigationState.is_main_document_loaded">
-            <td>6</td>
+            <td><h3 id="NavigationState.is_main_document_loaded" class="add-link hide-from-toc">6</h3></td>
             <td><code>is_main_document_loaded</code></td>
             <td>
                 <code>bool</code>
@@ -2399,7 +2399,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 
 </td>
         </tr><tr id="NavigationState.favicon">
-            <td>7</td>
+            <td><h3 id="NavigationState.favicon" class="add-link hide-from-toc">7</h3></td>
             <td><code>favicon</code></td>
             <td>
                 <code><a class='link' href='#Favicon'>Favicon</a></code>
@@ -2422,7 +2422,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PermissionDescriptor.type">
-            <td>1</td>
+            <td><h3 id="PermissionDescriptor.type" class="add-link hide-from-toc">1</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PermissionType'>PermissionType</a></code>
@@ -2443,7 +2443,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PopupFrameCreationInfo.initial_url">
-            <td>1</td>
+            <td><h3 id="PopupFrameCreationInfo.initial_url" class="add-link hide-from-toc">1</h3></td>
             <td><code>initial_url</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
@@ -2452,7 +2452,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 
 </td>
         </tr><tr id="PopupFrameCreationInfo.initiated_by_user">
-            <td>2</td>
+            <td><h3 id="PopupFrameCreationInfo.initiated_by_user" class="add-link hide-from-toc">2</h3></td>
             <td><code>initiated_by_user</code></td>
             <td>
                 <code>bool</code>
@@ -2474,7 +2474,7 @@ link was clicked).</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RequestedNavigation.id">
-            <td>1</td>
+            <td><h3 id="RequestedNavigation.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#NavigationId'>NavigationId</a></code>
@@ -2483,7 +2483,7 @@ link was clicked).</p>
 
 </td>
         </tr><tr id="RequestedNavigation.phase">
-            <td>2</td>
+            <td><h3 id="RequestedNavigation.phase" class="add-link hide-from-toc">2</h3></td>
             <td><code>phase</code></td>
             <td>
                 <code><a class='link' href='#NavigationPhase'>NavigationPhase</a></code>
@@ -2492,7 +2492,7 @@ link was clicked).</p>
 
 </td>
         </tr><tr id="RequestedNavigation.is_main_frame">
-            <td>3</td>
+            <td><h3 id="RequestedNavigation.is_main_frame" class="add-link hide-from-toc">3</h3></td>
             <td><code>is_main_frame</code></td>
             <td>
                 <code>bool</code>
@@ -2501,7 +2501,7 @@ link was clicked).</p>
 
 </td>
         </tr><tr id="RequestedNavigation.is_same_document">
-            <td>4</td>
+            <td><h3 id="RequestedNavigation.is_same_document" class="add-link hide-from-toc">4</h3></td>
             <td><code>is_same_document</code></td>
             <td>
                 <code>bool</code>
@@ -2510,7 +2510,7 @@ link was clicked).</p>
 
 </td>
         </tr><tr id="RequestedNavigation.is_http_post">
-            <td>5</td>
+            <td><h3 id="RequestedNavigation.is_http_post" class="add-link hide-from-toc">5</h3></td>
             <td><code>is_http_post</code></td>
             <td>
                 <code>bool</code>
@@ -2519,7 +2519,7 @@ link was clicked).</p>
 
 </td>
         </tr><tr id="RequestedNavigation.url">
-            <td>6</td>
+            <td><h3 id="RequestedNavigation.url" class="add-link hide-from-toc">6</h3></td>
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
@@ -2529,7 +2529,7 @@ encountering a server redirect.</p>
 
 </td>
         </tr><tr id="RequestedNavigation.has_gesture">
-            <td>7</td>
+            <td><h3 id="RequestedNavigation.has_gesture" class="add-link hide-from-toc">7</h3></td>
             <td><code>has_gesture</code></td>
             <td>
                 <code>bool</code>
@@ -2538,7 +2538,7 @@ encountering a server redirect.</p>
 
 </td>
         </tr><tr id="RequestedNavigation.was_server_redirect">
-            <td>8</td>
+            <td><h3 id="RequestedNavigation.was_server_redirect" class="add-link hide-from-toc">8</h3></td>
             <td><code>was_server_redirect</code></td>
             <td>
                 <code>bool</code>
@@ -2566,7 +2566,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UrlRequestRewriteAddHeaders.headers">
-            <td>1</td>
+            <td><h3 id="UrlRequestRewriteAddHeaders.headers" class="add-link hide-from-toc">1</h3></td>
             <td><code>headers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.net.http/'>fuchsia.net.http</a>/<a class='link' href='../fuchsia.net.http/#Header'>Header</a>&gt;[4096]</code>
@@ -2592,7 +2592,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UrlRequestRewriteAppendToQuery.query">
-            <td>1</td>
+            <td><h3 id="UrlRequestRewriteAppendToQuery.query" class="add-link hide-from-toc">1</h3></td>
             <td><code>query</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
@@ -2619,7 +2619,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UrlRequestRewriteRemoveHeader.query_pattern">
-            <td>1</td>
+            <td><h3 id="UrlRequestRewriteRemoveHeader.query_pattern" class="add-link hide-from-toc">1</h3></td>
             <td><code>query_pattern</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
@@ -2627,7 +2627,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
             <td>
 </td>
         </tr><tr id="UrlRequestRewriteRemoveHeader.header_name">
-            <td>2</td>
+            <td><h3 id="UrlRequestRewriteRemoveHeader.header_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>header_name</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[4096]</code>
@@ -2654,7 +2654,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UrlRequestRewriteReplaceUrl.url_ends_with">
-            <td>1</td>
+            <td><h3 id="UrlRequestRewriteReplaceUrl.url_ends_with" class="add-link hide-from-toc">1</h3></td>
             <td><code>url_ends_with</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
@@ -2662,7 +2662,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
             <td>
 </td>
         </tr><tr id="UrlRequestRewriteReplaceUrl.new_url">
-            <td>2</td>
+            <td><h3 id="UrlRequestRewriteReplaceUrl.new_url" class="add-link hide-from-toc">2</h3></td>
             <td><code>new_url</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
@@ -2682,7 +2682,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UrlRequestRewriteRule.hosts_filter">
-            <td>1</td>
+            <td><h3 id="UrlRequestRewriteRule.hosts_filter" class="add-link hide-from-toc">1</h3></td>
             <td><code>hosts_filter</code></td>
             <td>
                 <code>vector&lt;string&gt;[4096]</code>
@@ -2692,7 +2692,7 @@ independent of host.</p>
 
 </td>
         </tr><tr id="UrlRequestRewriteRule.schemes_filter">
-            <td>2</td>
+            <td><h3 id="UrlRequestRewriteRule.schemes_filter" class="add-link hide-from-toc">2</h3></td>
             <td><code>schemes_filter</code></td>
             <td>
                 <code>vector&lt;string&gt;[4096]</code>
@@ -2702,7 +2702,7 @@ independent of scheme.</p>
 
 </td>
         </tr><tr id="UrlRequestRewriteRule.rewrites">
-            <td>3</td>
+            <td><h3 id="UrlRequestRewriteRule.rewrites" class="add-link hide-from-toc">3</h3></td>
             <td><code>rewrites</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#UrlRequestRewrite'>UrlRequestRewrite</a>&gt;[4096]</code>
@@ -2711,7 +2711,7 @@ independent of scheme.</p>
 
 </td>
         </tr><tr id="UrlRequestRewriteRule.action">
-            <td>4</td>
+            <td><h3 id="UrlRequestRewriteRule.action" class="add-link hide-from-toc">4</h3></td>
             <td><code>action</code></td>
             <td>
                 <code><a class='link' href='#UrlRequestAction'>UrlRequestAction</a></code>
@@ -2739,7 +2739,7 @@ Requests are allowed by default.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UrlRequestRewriteSubstituteQueryPattern.pattern">
-            <td>1</td>
+            <td><h3 id="UrlRequestRewriteSubstituteQueryPattern.pattern" class="add-link hide-from-toc">1</h3></td>
             <td><code>pattern</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
@@ -2747,7 +2747,7 @@ Requests are allowed by default.</p>
             <td>
 </td>
         </tr><tr id="UrlRequestRewriteSubstituteQueryPattern.substitution">
-            <td>2</td>
+            <td><h3 id="UrlRequestRewriteSubstituteQueryPattern.substitution" class="add-link hide-from-toc">2</h3></td>
             <td><code>substitution</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
@@ -2767,7 +2767,7 @@ Requests are allowed by default.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="WebMessage.data">
-            <td>1</td>
+            <td><h3 id="WebMessage.data" class="add-link hide-from-toc">1</h3></td>
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -2776,7 +2776,7 @@ Requests are allowed by default.</p>
 
 </td>
         </tr><tr id="WebMessage.incoming_transfer">
-            <td>2</td>
+            <td><h3 id="WebMessage.incoming_transfer" class="add-link hide-from-toc">2</h3></td>
             <td><code>incoming_transfer</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#IncomingTransferable'>IncomingTransferable</a>&gt;</code>
@@ -2785,7 +2785,7 @@ Requests are allowed by default.</p>
 
 </td>
         </tr><tr id="WebMessage.outgoing_transfer">
-            <td>3</td>
+            <td><h3 id="WebMessage.outgoing_transfer" class="add-link hide-from-toc">3</h3></td>
             <td><code>outgoing_transfer</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#OutgoingTransferable'>OutgoingTransferable</a>&gt;</code>
@@ -2805,8 +2805,8 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Context_GetRemoteDebuggingPort_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Context_GetRemoteDebuggingPort_Result.response">
+            <td><h3 id="Context_GetRemoteDebuggingPort_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Context_GetRemoteDebuggingPort_Response'>Context_GetRemoteDebuggingPort_Response</a></code>
@@ -2814,7 +2814,7 @@ Requests are allowed by default.</p>
             <td>
 </td>
         </tr><tr id="Context_GetRemoteDebuggingPort_Result.err">
-            <td>2</td>
+            <td><h3 id="Context_GetRemoteDebuggingPort_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ContextError'>ContextError</a></code>
@@ -2829,8 +2829,8 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Frame_AddBeforeLoadJavaScript_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Frame_AddBeforeLoadJavaScript_Result.response">
+            <td><h3 id="Frame_AddBeforeLoadJavaScript_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frame_AddBeforeLoadJavaScript_Response'>Frame_AddBeforeLoadJavaScript_Response</a></code>
@@ -2838,7 +2838,7 @@ Requests are allowed by default.</p>
             <td>
 </td>
         </tr><tr id="Frame_AddBeforeLoadJavaScript_Result.err">
-            <td>2</td>
+            <td><h3 id="Frame_AddBeforeLoadJavaScript_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FrameError'>FrameError</a></code>
@@ -2853,8 +2853,8 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Frame_ExecuteJavaScriptNoResult_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Frame_ExecuteJavaScriptNoResult_Result.response">
+            <td><h3 id="Frame_ExecuteJavaScriptNoResult_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frame_ExecuteJavaScriptNoResult_Response'>Frame_ExecuteJavaScriptNoResult_Response</a></code>
@@ -2862,7 +2862,7 @@ Requests are allowed by default.</p>
             <td>
 </td>
         </tr><tr id="Frame_ExecuteJavaScriptNoResult_Result.err">
-            <td>2</td>
+            <td><h3 id="Frame_ExecuteJavaScriptNoResult_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FrameError'>FrameError</a></code>
@@ -2877,8 +2877,8 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Frame_ExecuteJavaScript_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Frame_ExecuteJavaScript_Result.response">
+            <td><h3 id="Frame_ExecuteJavaScript_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frame_ExecuteJavaScript_Response'>Frame_ExecuteJavaScript_Response</a></code>
@@ -2886,7 +2886,7 @@ Requests are allowed by default.</p>
             <td>
 </td>
         </tr><tr id="Frame_ExecuteJavaScript_Result.err">
-            <td>2</td>
+            <td><h3 id="Frame_ExecuteJavaScript_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FrameError'>FrameError</a></code>
@@ -2901,8 +2901,8 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Frame_PostMessage_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Frame_PostMessage_Result.response">
+            <td><h3 id="Frame_PostMessage_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frame_PostMessage_Response'>Frame_PostMessage_Response</a></code>
@@ -2910,7 +2910,7 @@ Requests are allowed by default.</p>
             <td>
 </td>
         </tr><tr id="Frame_PostMessage_Result.err">
-            <td>2</td>
+            <td><h3 id="Frame_PostMessage_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FrameError'>FrameError</a></code>
@@ -2925,8 +2925,8 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="IncomingTransferable.message_port">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="IncomingTransferable.message_port">
+            <td><h3 id="IncomingTransferable.message_port" class="add-link hide-from-toc">1</h3></td>
             <td><code>message_port</code></td>
             <td>
                 <code><a class='link' href='#MessagePort'>MessagePort</a></code>
@@ -2941,8 +2941,8 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MessagePort_PostMessage_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MessagePort_PostMessage_Result.response">
+            <td><h3 id="MessagePort_PostMessage_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#MessagePort_PostMessage_Response'>MessagePort_PostMessage_Response</a></code>
@@ -2950,7 +2950,7 @@ Requests are allowed by default.</p>
             <td>
 </td>
         </tr><tr id="MessagePort_PostMessage_Result.err">
-            <td>2</td>
+            <td><h3 id="MessagePort_PostMessage_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FrameError'>FrameError</a></code>
@@ -2965,8 +2965,8 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NavigationController_LoadUrl_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NavigationController_LoadUrl_Result.response">
+            <td><h3 id="NavigationController_LoadUrl_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NavigationController_LoadUrl_Response'>NavigationController_LoadUrl_Response</a></code>
@@ -2974,7 +2974,7 @@ Requests are allowed by default.</p>
             <td>
 </td>
         </tr><tr id="NavigationController_LoadUrl_Result.err">
-            <td>2</td>
+            <td><h3 id="NavigationController_LoadUrl_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NavigationControllerError'>NavigationControllerError</a></code>
@@ -2991,8 +2991,8 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NavigationDecision.proceed">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NavigationDecision.proceed">
+            <td><h3 id="NavigationDecision.proceed" class="add-link hide-from-toc">1</h3></td>
             <td><code>proceed</code></td>
             <td>
                 <code><a class='link' href='#NoArgumentsAction'>NoArgumentsAction</a></code>
@@ -3001,7 +3001,7 @@ Requests are allowed by default.</p>
 
 </td>
         </tr><tr id="NavigationDecision.abort">
-            <td>2</td>
+            <td><h3 id="NavigationDecision.abort" class="add-link hide-from-toc">2</h3></td>
             <td><code>abort</code></td>
             <td>
                 <code><a class='link' href='#NoArgumentsAction'>NoArgumentsAction</a></code>
@@ -3017,8 +3017,8 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OutgoingTransferable.message_port">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OutgoingTransferable.message_port">
+            <td><h3 id="OutgoingTransferable.message_port" class="add-link hide-from-toc">1</h3></td>
             <td><code>message_port</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#MessagePort'>MessagePort</a>&gt;</code>
@@ -3033,8 +3033,8 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UrlRequestRewrite.add_headers">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UrlRequestRewrite.add_headers">
+            <td><h3 id="UrlRequestRewrite.add_headers" class="add-link hide-from-toc">1</h3></td>
             <td><code>add_headers</code></td>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteAddHeaders'>UrlRequestRewriteAddHeaders</a></code>
@@ -3043,7 +3043,7 @@ Requests are allowed by default.</p>
 
 </td>
         </tr><tr id="UrlRequestRewrite.remove_header">
-            <td>2</td>
+            <td><h3 id="UrlRequestRewrite.remove_header" class="add-link hide-from-toc">2</h3></td>
             <td><code>remove_header</code></td>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteRemoveHeader'>UrlRequestRewriteRemoveHeader</a></code>
@@ -3052,7 +3052,7 @@ Requests are allowed by default.</p>
 
 </td>
         </tr><tr id="UrlRequestRewrite.substitute_query_pattern">
-            <td>3</td>
+            <td><h3 id="UrlRequestRewrite.substitute_query_pattern" class="add-link hide-from-toc">3</h3></td>
             <td><code>substitute_query_pattern</code></td>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteSubstituteQueryPattern'>UrlRequestRewriteSubstituteQueryPattern</a></code>
@@ -3061,7 +3061,7 @@ Requests are allowed by default.</p>
 
 </td>
         </tr><tr id="UrlRequestRewrite.replace_url">
-            <td>4</td>
+            <td><h3 id="UrlRequestRewrite.replace_url" class="add-link hide-from-toc">4</h3></td>
             <td><code>replace_url</code></td>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteReplaceUrl'>UrlRequestRewriteReplaceUrl</a></code>
@@ -3070,7 +3070,7 @@ Requests are allowed by default.</p>
 
 </td>
         </tr><tr id="UrlRequestRewrite.append_to_query">
-            <td>5</td>
+            <td><h3 id="UrlRequestRewrite.append_to_query" class="add-link hide-from-toc">5</h3></td>
             <td><code>append_to_query</code></td>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteAppendToQuery'>UrlRequestRewriteAppendToQuery</a></code>
@@ -3097,7 +3097,7 @@ in the service directory provided during context initialization. See
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ContextFeatureFlags.NETWORK">
-            <td>NETWORK</td>
+            <td><h3 id="ContextFeatureFlags.NETWORK" class="add-link hide-from-toc">NETWORK</h3></td>
             <td>1</td>
             <td><p>Enables network access. Requires the following services:</p>
 <ul>
@@ -3108,7 +3108,7 @@ in the service directory provided during context initialization. See
 
 </td>
         </tr><tr id="ContextFeatureFlags.AUDIO">
-            <td>AUDIO</td>
+            <td><h3 id="ContextFeatureFlags.AUDIO" class="add-link hide-from-toc">AUDIO</h3></td>
             <td>2</td>
             <td><p>Enables audio input and output. Requires the following services:</p>
 <ul>
@@ -3119,7 +3119,7 @@ in the service directory provided during context initialization. See
 
 </td>
         </tr><tr id="ContextFeatureFlags.VULKAN">
-            <td>VULKAN</td>
+            <td><h3 id="ContextFeatureFlags.VULKAN" class="add-link hide-from-toc">VULKAN</h3></td>
             <td>4</td>
             <td><p>Enables GPU-accelerated rendering of the web content. Requires the following services:</p>
 <ul>
@@ -3128,7 +3128,7 @@ in the service directory provided during context initialization. See
 
 </td>
         </tr><tr id="ContextFeatureFlags.HARDWARE_VIDEO_DECODER">
-            <td>HARDWARE_VIDEO_DECODER</td>
+            <td><h3 id="ContextFeatureFlags.HARDWARE_VIDEO_DECODER" class="add-link hide-from-toc">HARDWARE_VIDEO_DECODER</h3></td>
             <td>8</td>
             <td><p>Enables hardware video decoding. <code>VULKAN</code> must be enabled as well. Requires the following
 service:</p>
@@ -3138,7 +3138,7 @@ service:</p>
 
 </td>
         </tr><tr id="ContextFeatureFlags.HARDWARE_VIDEO_DECODER_ONLY">
-            <td>HARDWARE_VIDEO_DECODER_ONLY</td>
+            <td><h3 id="ContextFeatureFlags.HARDWARE_VIDEO_DECODER_ONLY" class="add-link hide-from-toc">HARDWARE_VIDEO_DECODER_ONLY</h3></td>
             <td>16</td>
             <td><p>Disables video codecs that cannot be decoded in hardware.
 Software decoders will only be used as fallbacks for hardware decoders, such as when
@@ -3147,7 +3147,7 @@ Requires the <code>HARDWARE_VIDEO_DECODER</code> flag.</p>
 
 </td>
         </tr><tr id="ContextFeatureFlags.WIDEVINE_CDM">
-            <td>WIDEVINE_CDM</td>
+            <td><h3 id="ContextFeatureFlags.WIDEVINE_CDM" class="add-link hide-from-toc">WIDEVINE_CDM</h3></td>
             <td>32</td>
             <td><p>Enables Widevine CDM modules for EME API. <code>VULKAN</code> feature must be enabled as well.
 Requires <a class='link' href='../fuchsia.media.drm/'>fuchsia.media.drm</a>/<a class='link' href='../fuchsia.media.drm/#Widevine'>Widevine</a> service. Requires that a <code>cdm_data_directory</code> be
@@ -3155,27 +3155,27 @@ specified in <a class='link' href='#CreateContextParams'>CreateContextParams</a>
 
 </td>
         </tr><tr id="ContextFeatureFlags.HEADLESS">
-            <td>HEADLESS</td>
+            <td><h3 id="ContextFeatureFlags.HEADLESS" class="add-link hide-from-toc">HEADLESS</h3></td>
             <td>64</td>
             <td><p>Allows embedders to render web content without graphical output or Scenic.
 Not compatible with the <code>VULKAN</code> flag.</p>
 
 </td>
         </tr><tr id="ContextFeatureFlags.LEGACYMETRICS">
-            <td>LEGACYMETRICS</td>
+            <td><h3 id="ContextFeatureFlags.LEGACYMETRICS" class="add-link hide-from-toc">LEGACYMETRICS</h3></td>
             <td>128</td>
             <td><p>Report telemetry data to the <a class='link' href='../fuchsia.legacymetrics/'>fuchsia.legacymetrics</a>/<a class='link' href='../fuchsia.legacymetrics/#MetricsRecorder'>MetricsRecorder</a>.</p>
 
 </td>
         </tr><tr id="ContextFeatureFlags.KEYBOARD">
-            <td>KEYBOARD</td>
+            <td><h3 id="ContextFeatureFlags.KEYBOARD" class="add-link hide-from-toc">KEYBOARD</h3></td>
             <td>256</td>
             <td><p>Enables input events for keyboard keypresses.
 Requires <a class='link' href='../fuchsia.ui.input3/'>fuchsia.ui.input3</a>/<a class='link' href='../fuchsia.ui.input3/#Keyboard'>Keyboard</a>, from which the events are obtained.</p>
 
 </td>
         </tr><tr id="ContextFeatureFlags.VIRTUAL_KEYBOARD">
-            <td>VIRTUAL_KEYBOARD</td>
+            <td><h3 id="ContextFeatureFlags.VIRTUAL_KEYBOARD" class="add-link hide-from-toc">VIRTUAL_KEYBOARD</h3></td>
             <td>512</td>
             <td><p>Enables the use of onscreen virtual keyboards. The implementation will manage the state of
 the keyboard in response to input/focus events in web content.
@@ -3196,49 +3196,49 @@ Type: <code>uint64</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InputTypes.KEY">
-            <td>KEY</td>
+            <td><h3 id="InputTypes.KEY" class="add-link hide-from-toc">KEY</h3></td>
             <td>1</td>
             <td><p>Keyboard events.</p>
 
 </td>
         </tr><tr id="InputTypes.MOUSE_CLICK">
-            <td>MOUSE_CLICK</td>
+            <td><h3 id="InputTypes.MOUSE_CLICK" class="add-link hide-from-toc">MOUSE_CLICK</h3></td>
             <td>2</td>
             <td><p>Mouse button events, for any button.</p>
 
 </td>
         </tr><tr id="InputTypes.MOUSE_WHEEL">
-            <td>MOUSE_WHEEL</td>
+            <td><h3 id="InputTypes.MOUSE_WHEEL" class="add-link hide-from-toc">MOUSE_WHEEL</h3></td>
             <td>4</td>
             <td><p>Mouse scroll wheel events.</p>
 
 </td>
         </tr><tr id="InputTypes.MOUSE_MOVE">
-            <td>MOUSE_MOVE</td>
+            <td><h3 id="InputTypes.MOUSE_MOVE" class="add-link hide-from-toc">MOUSE_MOVE</h3></td>
             <td>8</td>
             <td><p>Mouse movement events.</p>
 
 </td>
         </tr><tr id="InputTypes.GESTURE_TAP">
-            <td>GESTURE_TAP</td>
+            <td><h3 id="InputTypes.GESTURE_TAP" class="add-link hide-from-toc">GESTURE_TAP</h3></td>
             <td>16</td>
             <td><p>Single tapping with one finger.</p>
 
 </td>
         </tr><tr id="InputTypes.GESTURE_PINCH">
-            <td>GESTURE_PINCH</td>
+            <td><h3 id="InputTypes.GESTURE_PINCH" class="add-link hide-from-toc">GESTURE_PINCH</h3></td>
             <td>32</td>
             <td><p>Pinching (for zooming).</p>
 
 </td>
         </tr><tr id="InputTypes.GESTURE_DRAG">
-            <td>GESTURE_DRAG</td>
+            <td><h3 id="InputTypes.GESTURE_DRAG" class="add-link hide-from-toc">GESTURE_DRAG</h3></td>
             <td>64</td>
             <td><p>Dragging a finger (for scrolling).</p>
 
 </td>
         </tr><tr id="InputTypes.ALL">
-            <td>ALL</td>
+            <td><h3 id="InputTypes.ALL" class="add-link hide-from-toc">ALL</h3></td>
             <td>9223372036854775808</td>
             <td><p>Matches all input types.</p>
 
@@ -3257,7 +3257,7 @@ optional features.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NavigationEventListenerFlags.FAVICON">
-            <td>FAVICON</td>
+            <td><h3 id="NavigationEventListenerFlags.FAVICON" class="add-link hide-from-toc">FAVICON</h3></td>
             <td>1</td>
             <td><p>Enables <code>favicon</code> field in <a class='link' href='#NavigationState'>NavigationState</a>.</p>
 
@@ -3275,26 +3275,26 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NavigationPhase.START">
-            <td>START</td>
+            <td><h3 id="NavigationPhase.START" class="add-link hide-from-toc">START</h3></td>
             <td>1</td>
             <td><p>Navigation is being started.</p>
 
 </td>
         </tr><tr id="NavigationPhase.REDIRECT">
-            <td>REDIRECT</td>
+            <td><h3 id="NavigationPhase.REDIRECT" class="add-link hide-from-toc">REDIRECT</h3></td>
             <td>2</td>
             <td><p>Navigation was redirected.</p>
 
 </td>
         </tr><tr id="NavigationPhase.PROCESS_RESPONSE">
-            <td>PROCESS_RESPONSE</td>
+            <td><h3 id="NavigationPhase.PROCESS_RESPONSE" class="add-link hide-from-toc">PROCESS_RESPONSE</h3></td>
             <td>4</td>
             <td><p>Navigation response is being processed. At this point navigation hasn't been committed
 yet, so it is not too late to cancel it.</p>
 
 </td>
         </tr><tr id="NavigationPhase.FAIL">
-            <td>FAIL</td>
+            <td><h3 id="NavigationPhase.FAIL" class="add-link hide-from-toc">FAIL</h3></td>
             <td>8</td>
             <td><p>Navigation has failed.</p>
 

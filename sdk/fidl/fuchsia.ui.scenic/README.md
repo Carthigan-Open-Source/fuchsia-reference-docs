@@ -569,7 +569,7 @@ struct.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Present2Args.requested_presentation_time">
-            <td>1</td>
+            <td><h3 id="Present2Args.requested_presentation_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>requested_presentation_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -593,7 +593,7 @@ before the frame's target presentation time.</p>
 
 </td>
         </tr><tr id="Present2Args.acquire_fences">
-            <td>2</td>
+            <td><h3 id="Present2Args.acquire_fences" class="add-link hide-from-toc">2</h3></td>
             <td><code>acquire_fences</code></td>
             <td>
                 <code>vector&lt;event&gt;</code>
@@ -603,7 +603,7 @@ before it will execute the presented commands.</p>
 
 </td>
         </tr><tr id="Present2Args.release_fences">
-            <td>3</td>
+            <td><h3 id="Present2Args.release_fences" class="add-link hide-from-toc">3</h3></td>
             <td><code>release_fences</code></td>
             <td>
                 <code>vector&lt;event&gt;</code>
@@ -616,7 +616,7 @@ states have been fully-rendered and presented to the display.</p>
 
 </td>
         </tr><tr id="Present2Args.requested_prediction_span">
-            <td>4</td>
+            <td><h3 id="Present2Args.requested_prediction_span" class="add-link hide-from-toc">4</h3></td>
             <td><code>requested_prediction_span</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -640,7 +640,7 @@ least one future time.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionEndpoints.session">
-            <td>1</td>
+            <td><h3 id="SessionEndpoints.session" class="add-link hide-from-toc">1</h3></td>
             <td><code>session</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Session'>Session</a>&gt;</code>
@@ -650,7 +650,7 @@ Required.</p>
 
 </td>
         </tr><tr id="SessionEndpoints.session_listener">
-            <td>2</td>
+            <td><h3 id="SessionEndpoints.session_listener" class="add-link hide-from-toc">2</h3></td>
             <td><code>session_listener</code></td>
             <td>
                 <code><a class='link' href='#SessionListener'>SessionListener</a></code>
@@ -660,7 +660,7 @@ Optional.</p>
 
 </td>
         </tr><tr id="SessionEndpoints.view_focuser">
-            <td>3</td>
+            <td><h3 id="SessionEndpoints.view_focuser" class="add-link hide-from-toc">3</h3></td>
             <td><code>view_focuser</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a>&gt;</code>
@@ -670,7 +670,7 @@ Optional.</p>
 
 </td>
         </tr><tr id="SessionEndpoints.view_ref_focused">
-            <td>4</td>
+            <td><h3 id="SessionEndpoints.view_ref_focused" class="add-link hide-from-toc">4</h3></td>
             <td><code>view_ref_focused</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefFocused'>ViewRefFocused</a>&gt;</code>
@@ -680,7 +680,7 @@ Optional.</p>
 
 </td>
         </tr><tr id="SessionEndpoints.touch_source">
-            <td>5</td>
+            <td><h3 id="SessionEndpoints.touch_source" class="add-link hide-from-toc">5</h3></td>
             <td><code>touch_source</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a>&gt;</code>
@@ -690,7 +690,7 @@ Optional.</p>
 
 </td>
         </tr><tr id="SessionEndpoints.mouse_source">
-            <td>6</td>
+            <td><h3 id="SessionEndpoints.mouse_source" class="add-link hide-from-toc">6</h3></td>
             <td><code>mouse_source</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a>&gt;</code>
@@ -711,8 +711,8 @@ Optional.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.gfx">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.gfx">
+            <td><h3 id="Command.gfx" class="add-link hide-from-toc">1</h3></td>
             <td><code>gfx</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#Command'>Command</a></code>
@@ -720,7 +720,7 @@ Optional.</p>
             <td>
 </td>
         </tr><tr id="Command.">
-            <td>2</td>
+            <td><h3 id="Command." class="add-link hide-from-toc">2</h3></td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -728,7 +728,7 @@ Optional.</p>
             <td>
 </td>
         </tr><tr id="Command.views">
-            <td>3</td>
+            <td><h3 id="Command.views" class="add-link hide-from-toc">3</h3></td>
             <td><code>views</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Command'>Command</a></code>
@@ -736,7 +736,7 @@ Optional.</p>
             <td>
 </td>
         </tr><tr id="Command.input">
-            <td>4</td>
+            <td><h3 id="Command.input" class="add-link hide-from-toc">4</h3></td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#Command'>Command</a></code>
@@ -751,8 +751,8 @@ Optional.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Event.gfx">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Event.gfx">
+            <td><h3 id="Event.gfx" class="add-link hide-from-toc">1</h3></td>
             <td><code>gfx</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#Event'>Event</a></code>
@@ -760,7 +760,7 @@ Optional.</p>
             <td>
 </td>
         </tr><tr id="Event.input">
-            <td>2</td>
+            <td><h3 id="Event.input" class="add-link hide-from-toc">2</h3></td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#InputEvent'>InputEvent</a></code>
@@ -768,7 +768,7 @@ Optional.</p>
             <td>
 </td>
         </tr><tr id="Event.unhandled">
-            <td>3</td>
+            <td><h3 id="Event.unhandled" class="add-link hide-from-toc">3</h3></td>
             <td><code>unhandled</code></td>
             <td>
                 <code><a class='link' href='#Command'>Command</a></code>

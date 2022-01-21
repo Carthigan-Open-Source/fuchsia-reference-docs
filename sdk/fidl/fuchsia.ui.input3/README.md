@@ -161,13 +161,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyEventStatus.HANDLED">
-            <td><code>HANDLED</code></td>
+            <td><h3 id="KeyEventStatus.HANDLED" class="add-link hide-from-toc">HANDLED</h3></td>
             <td><code>1</code></td>
             <td><p>The key event was handled and its further propagation should be stopped.</p>
 
 </td>
         </tr><tr id="KeyEventStatus.NOT_HANDLED">
-            <td><code>NOT_HANDLED</code></td>
+            <td><h3 id="KeyEventStatus.NOT_HANDLED" class="add-link hide-from-toc">NOT_HANDLED</h3></td>
             <td><code>2</code></td>
             <td><p>The key event wasn't handled and should be delivered to other clients or listeners.</p>
 
@@ -185,19 +185,19 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyEventType.PRESSED">
-            <td><code>PRESSED</code></td>
+            <td><h3 id="KeyEventType.PRESSED" class="add-link hide-from-toc">PRESSED</h3></td>
             <td><code>1</code></td>
             <td><p>Key is pressed down.</p>
 
 </td>
         </tr><tr id="KeyEventType.RELEASED">
-            <td><code>RELEASED</code></td>
+            <td><h3 id="KeyEventType.RELEASED" class="add-link hide-from-toc">RELEASED</h3></td>
             <td><code>2</code></td>
             <td><p>Key is released.</p>
 
 </td>
         </tr><tr id="KeyEventType.SYNC">
-            <td><code>SYNC</code></td>
+            <td><h3 id="KeyEventType.SYNC" class="add-link hide-from-toc">SYNC</h3></td>
             <td><code>3</code></td>
             <td><p>Key was pressed while the client wasn't able to receive it, e.g new device connected
 with a key held down or before system was started.
@@ -205,7 +205,7 @@ Client should not handle this as a key press.</p>
 
 </td>
         </tr><tr id="KeyEventType.CANCEL">
-            <td><code>CANCEL</code></td>
+            <td><h3 id="KeyEventType.CANCEL" class="add-link hide-from-toc">CANCEL</h3></td>
             <td><code>4</code></td>
             <td><p>Key was released while the client wasn't able to receive it, e.g device was disconnected
 or focus lost.
@@ -231,69 +231,69 @@ the keys with similar purpose are kept together.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NonPrintableKey.ENTER">
-            <td><code>ENTER</code></td>
+            <td><h3 id="NonPrintableKey.ENTER" class="add-link hide-from-toc">ENTER</h3></td>
             <td><code>49</code></td>
             <td><p>The Enter or ↵ key, to activate current selection or accept current input.
 This key value is also used for the Return (Macintosh numpad) key.</p>
 
 </td>
         </tr><tr id="NonPrintableKey.TAB">
-            <td><code>TAB</code></td>
+            <td><h3 id="NonPrintableKey.TAB" class="add-link hide-from-toc">TAB</h3></td>
             <td><code>50</code></td>
             <td><p>The Horizontal Tabulation Tab key.</p>
 
 </td>
         </tr><tr id="NonPrintableKey.BACKSPACE">
-            <td><code>BACKSPACE</code></td>
+            <td><h3 id="NonPrintableKey.BACKSPACE" class="add-link hide-from-toc">BACKSPACE</h3></td>
             <td><code>65</code></td>
             <td><p>Delete the character immediately preceding the cursor (i.e. the
 character to the left for LTR languages).</p>
 
 </td>
         </tr><tr id="NonPrintableKey.DOWN">
-            <td><code>DOWN</code></td>
+            <td><h3 id="NonPrintableKey.DOWN" class="add-link hide-from-toc">DOWN</h3></td>
             <td><code>97</code></td>
             <td><p>The down arrow navigation key.</p>
 
 </td>
         </tr><tr id="NonPrintableKey.LEFT">
-            <td><code>LEFT</code></td>
+            <td><h3 id="NonPrintableKey.LEFT" class="add-link hide-from-toc">LEFT</h3></td>
             <td><code>98</code></td>
             <td><p>The left arrow navigation key.</p>
 
 </td>
         </tr><tr id="NonPrintableKey.RIGHT">
-            <td><code>RIGHT</code></td>
+            <td><h3 id="NonPrintableKey.RIGHT" class="add-link hide-from-toc">RIGHT</h3></td>
             <td><code>99</code></td>
             <td><p>The right arrow navigation key.</p>
 
 </td>
         </tr><tr id="NonPrintableKey.UP">
-            <td><code>UP</code></td>
+            <td><h3 id="NonPrintableKey.UP" class="add-link hide-from-toc">UP</h3></td>
             <td><code>100</code></td>
             <td><p>The up arrow navigation key.</p>
 
 </td>
         </tr><tr id="NonPrintableKey.END">
-            <td><code>END</code></td>
+            <td><h3 id="NonPrintableKey.END" class="add-link hide-from-toc">END</h3></td>
             <td><code>101</code></td>
             <td><p>The &quot;End&quot; key.</p>
 
 </td>
         </tr><tr id="NonPrintableKey.HOME">
-            <td><code>HOME</code></td>
+            <td><h3 id="NonPrintableKey.HOME" class="add-link hide-from-toc">HOME</h3></td>
             <td><code>102</code></td>
             <td><p>The &quot;Home&quot; key.</p>
 
 </td>
         </tr><tr id="NonPrintableKey.PAGE_DOWN">
-            <td><code>PAGE_DOWN</code></td>
+            <td><h3 id="NonPrintableKey.PAGE_DOWN" class="add-link hide-from-toc">PAGE_DOWN</h3></td>
             <td><code>103</code></td>
             <td><p>The &quot;Page Down&quot; key.</p>
 
 </td>
         </tr><tr id="NonPrintableKey.PAGE_UP">
-            <td><code>PAGE_UP</code></td>
+            <td><h3 id="NonPrintableKey.PAGE_UP" class="add-link hide-from-toc">PAGE_UP</h3></td>
             <td><code>104</code></td>
             <td><p>The &quot;Page Up&quot; key.</p>
 
@@ -317,7 +317,7 @@ At least one of <code>key</code> and <code>key_meaning</code>  must be set for a
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyEvent.timestamp">
-            <td>1</td>
+            <td><h3 id="KeyEvent.timestamp" class="add-link hide-from-toc">1</h3></td>
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -328,7 +328,7 @@ will always be present.</p>
 
 </td>
         </tr><tr id="KeyEvent.type">
-            <td>2</td>
+            <td><h3 id="KeyEvent.type" class="add-link hide-from-toc">2</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#KeyEventType'>KeyEventType</a></code>
@@ -337,7 +337,7 @@ will always be present.</p>
 
 </td>
         </tr><tr id="KeyEvent.key">
-            <td>3</td>
+            <td><h3 id="KeyEvent.key" class="add-link hide-from-toc">3</h3></td>
             <td><code>key</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a></code>
@@ -348,7 +348,7 @@ from a physical keyboard (e.g. onscreen keyboard) this field may be empty.</p>
 
 </td>
         </tr><tr id="KeyEvent.modifiers">
-            <td>4</td>
+            <td><h3 id="KeyEvent.modifiers" class="add-link hide-from-toc">4</h3></td>
             <td><code>modifiers</code></td>
             <td>
                 <code><a class='link' href='#Modifiers'>Modifiers</a></code>
@@ -373,7 +373,7 @@ Event sequence is as follows:</p>
 
 </td>
         </tr><tr id="KeyEvent.key_meaning">
-            <td>5</td>
+            <td><h3 id="KeyEvent.key_meaning" class="add-link hide-from-toc">5</h3></td>
             <td><code>key_meaning</code></td>
             <td>
                 <code><a class='link' href='#KeyMeaning'>KeyMeaning</a></code>
@@ -382,7 +382,7 @@ Event sequence is as follows:</p>
 
 </td>
         </tr><tr id="KeyEvent.repeat_sequence">
-            <td>6</td>
+            <td><h3 id="KeyEvent.repeat_sequence" class="add-link hide-from-toc">6</h3></td>
             <td><code>repeat_sequence</code></td>
             <td>
                 <code>uint32</code>
@@ -396,7 +396,7 @@ incremented by one for each successive generated key event.</p>
 
 </td>
         </tr><tr id="KeyEvent.lock_state">
-            <td>7</td>
+            <td><h3 id="KeyEvent.lock_state" class="add-link hide-from-toc">7</h3></td>
             <td><code>lock_state</code></td>
             <td>
                 <code><a class='link' href='#LockState'>LockState</a></code>
@@ -424,8 +424,8 @@ is otherwise unprintable.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="KeyMeaning.codepoint">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="KeyMeaning.codepoint">
+            <td><h3 id="KeyMeaning.codepoint" class="add-link hide-from-toc">1</h3></td>
             <td><code>codepoint</code></td>
             <td>
                 <code>uint32</code>
@@ -439,7 +439,7 @@ is otherwise unprintable.</p>
 
 </td>
         </tr><tr id="KeyMeaning.non_printable_key">
-            <td>2</td>
+            <td><h3 id="KeyMeaning.non_printable_key" class="add-link hide-from-toc">2</h3></td>
             <td><code>non_printable_key</code></td>
             <td>
                 <code><a class='link' href='#NonPrintableKey'>NonPrintableKey</a></code>
@@ -471,7 +471,7 @@ of 'A' appearing on the screen, the <code>CAPS_LOCK</code> bit will be active.</
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LockState.CAPS_LOCK">
-            <td>CAPS_LOCK</td>
+            <td><h3 id="LockState.CAPS_LOCK" class="add-link hide-from-toc">CAPS_LOCK</h3></td>
             <td>1</td>
             <td><p>Applies when the <code>CAPS_LOCK</code> modifier is locked.</p>
 <p>Users should bear in mind that the effect of <code>CAPS_LOCK</code> is limited to
@@ -485,25 +485,25 @@ current use too.</p>
 
 </td>
         </tr><tr id="LockState.NUM_LOCK">
-            <td>NUM_LOCK</td>
+            <td><h3 id="LockState.NUM_LOCK" class="add-link hide-from-toc">NUM_LOCK</h3></td>
             <td>2</td>
             <td><p>Applies when the <code>NUM_LOCK</code> modifier is locked.</p>
 
 </td>
         </tr><tr id="LockState.SCROLL_LOCK">
-            <td>SCROLL_LOCK</td>
+            <td><h3 id="LockState.SCROLL_LOCK" class="add-link hide-from-toc">SCROLL_LOCK</h3></td>
             <td>4</td>
             <td><p>Applies when the <code>SCROLL_LOCK</code> modifier is locked.</p>
 
 </td>
         </tr><tr id="LockState.FUNCTION_LOCK">
-            <td>FUNCTION_LOCK</td>
+            <td><h3 id="LockState.FUNCTION_LOCK" class="add-link hide-from-toc">FUNCTION_LOCK</h3></td>
             <td>8</td>
             <td><p>Applies when the <code>FUNCTION</code> modifier is locked.</p>
 
 </td>
         </tr><tr id="LockState.SYMBOL_LOCK">
-            <td>SYMBOL_LOCK</td>
+            <td><h3 id="LockState.SYMBOL_LOCK" class="add-link hide-from-toc">SYMBOL_LOCK</h3></td>
             <td>16</td>
             <td><p>Applies when the <code>SYMBOL</code> modifier is locked.</p>
 
@@ -528,49 +528,49 @@ if the distinction between sides does not matter.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Modifiers.CAPS_LOCK">
-            <td>CAPS_LOCK</td>
+            <td><h3 id="Modifiers.CAPS_LOCK" class="add-link hide-from-toc">CAPS_LOCK</h3></td>
             <td>1</td>
             <td><p>Applies when the <code>CAPS_LOCK</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.NUM_LOCK">
-            <td>NUM_LOCK</td>
+            <td><h3 id="Modifiers.NUM_LOCK" class="add-link hide-from-toc">NUM_LOCK</h3></td>
             <td>2</td>
             <td><p>Applies when the <code>NUM_LOCK</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.SCROLL_LOCK">
-            <td>SCROLL_LOCK</td>
+            <td><h3 id="Modifiers.SCROLL_LOCK" class="add-link hide-from-toc">SCROLL_LOCK</h3></td>
             <td>4</td>
             <td><p>Applies when the <code>SCROLL_LOCK</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.FUNCTION">
-            <td>FUNCTION</td>
+            <td><h3 id="Modifiers.FUNCTION" class="add-link hide-from-toc">FUNCTION</h3></td>
             <td>8</td>
             <td><p>Applies when the <code>FUNCTION</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.SYMBOL">
-            <td>SYMBOL</td>
+            <td><h3 id="Modifiers.SYMBOL" class="add-link hide-from-toc">SYMBOL</h3></td>
             <td>16</td>
             <td><p>Applies when the <code>SYMBOL</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.LEFT_SHIFT">
-            <td>LEFT_SHIFT</td>
+            <td><h3 id="Modifiers.LEFT_SHIFT" class="add-link hide-from-toc">LEFT_SHIFT</h3></td>
             <td>32</td>
             <td><p>Applies when the left SHIFT modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.RIGHT_SHIFT">
-            <td>RIGHT_SHIFT</td>
+            <td><h3 id="Modifiers.RIGHT_SHIFT" class="add-link hide-from-toc">RIGHT_SHIFT</h3></td>
             <td>64</td>
             <td><p>Applies when the right SHIFT modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.SHIFT">
-            <td>SHIFT</td>
+            <td><h3 id="Modifiers.SHIFT" class="add-link hide-from-toc">SHIFT</h3></td>
             <td>128</td>
             <td><p>Applies when either <code>LEFT_SHIFT</code> or <code>RIGHT_SHIFT</code> modifier is actuated.</p>
 <p>This bit mask a convenience to test for either <code>LEFT_SHIFT</code>
@@ -578,62 +578,62 @@ or <code>RIGHT_SHIFT</code>.</p>
 
 </td>
         </tr><tr id="Modifiers.LEFT_ALT">
-            <td>LEFT_ALT</td>
+            <td><h3 id="Modifiers.LEFT_ALT" class="add-link hide-from-toc">LEFT_ALT</h3></td>
             <td>256</td>
             <td><p>Applies when the left <code>ALT</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.RIGHT_ALT">
-            <td>RIGHT_ALT</td>
+            <td><h3 id="Modifiers.RIGHT_ALT" class="add-link hide-from-toc">RIGHT_ALT</h3></td>
             <td>512</td>
             <td><p>Applies when the right <code>ALT</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.ALT">
-            <td>ALT</td>
+            <td><h3 id="Modifiers.ALT" class="add-link hide-from-toc">ALT</h3></td>
             <td>1024</td>
             <td><p>Applies when either the left <code>ALT</code> or the right <code>ALT</code> modifier
 is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.ALT_GRAPH">
-            <td>ALT_GRAPH</td>
+            <td><h3 id="Modifiers.ALT_GRAPH" class="add-link hide-from-toc">ALT_GRAPH</h3></td>
             <td>2048</td>
             <td><p>Applies when the <code>ALT_GRAPH</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.LEFT_META">
-            <td>LEFT_META</td>
+            <td><h3 id="Modifiers.LEFT_META" class="add-link hide-from-toc">LEFT_META</h3></td>
             <td>4096</td>
             <td><p>Applies when the <code>LEFT_META</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.RIGHT_META">
-            <td>RIGHT_META</td>
+            <td><h3 id="Modifiers.RIGHT_META" class="add-link hide-from-toc">RIGHT_META</h3></td>
             <td>8192</td>
             <td><p>Applies when the <code>RIGHT_META</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.META">
-            <td>META</td>
+            <td><h3 id="Modifiers.META" class="add-link hide-from-toc">META</h3></td>
             <td>16384</td>
             <td><p>Applies when either <code>LEFT_META</code> or <code>RIGHT_META</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.LEFT_CTRL">
-            <td>LEFT_CTRL</td>
+            <td><h3 id="Modifiers.LEFT_CTRL" class="add-link hide-from-toc">LEFT_CTRL</h3></td>
             <td>32768</td>
             <td><p>Applies when the <code>LEFT_CTRL</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.RIGHT_CTRL">
-            <td>RIGHT_CTRL</td>
+            <td><h3 id="Modifiers.RIGHT_CTRL" class="add-link hide-from-toc">RIGHT_CTRL</h3></td>
             <td>65536</td>
             <td><p>Applies when the <code>RIGHT_CTRL</code> modifier is actuated.</p>
 
 </td>
         </tr><tr id="Modifiers.CTRL">
-            <td>CTRL</td>
+            <td><h3 id="Modifiers.CTRL" class="add-link hide-from-toc">CTRL</h3></td>
             <td>131072</td>
             <td><p>Applies when either <code>LEFT_CTRL</code> or <code>RIGHT_CTRL</code> modifier is actuated.</p>
 

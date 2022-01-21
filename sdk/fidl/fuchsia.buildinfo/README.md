@@ -52,7 +52,7 @@
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BuildInfo.product_config">
-            <td>1</td>
+            <td><h3 id="BuildInfo.product_config" class="add-link hide-from-toc">1</h3></td>
             <td><code>product_config</code></td>
             <td>
                 <code>string[100]</code>
@@ -63,7 +63,7 @@ list of possible values.</p>
 
 </td>
         </tr><tr id="BuildInfo.board_config">
-            <td>2</td>
+            <td><h3 id="BuildInfo.board_config" class="add-link hide-from-toc">2</h3></td>
             <td><code>board_config</code></td>
             <td>
                 <code>string[100]</code>
@@ -74,7 +74,7 @@ possible values.</p>
 
 </td>
         </tr><tr id="BuildInfo.version">
-            <td>3</td>
+            <td><h3 id="BuildInfo.version" class="add-link hide-from-toc">3</h3></td>
             <td><code>version</code></td>
             <td>
                 <code>string[100]</code>
@@ -84,7 +84,7 @@ latest_commit_date.</p>
 
 </td>
         </tr><tr id="BuildInfo.latest_commit_date">
-            <td>4</td>
+            <td><h3 id="BuildInfo.latest_commit_date" class="add-link hide-from-toc">4</h3></td>
             <td><code>latest_commit_date</code></td>
             <td>
                 <code>string[100]</code>

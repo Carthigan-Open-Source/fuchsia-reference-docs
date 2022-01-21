@@ -25,7 +25,7 @@
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentDiagnostics.tasks">
-            <td>1</td>
+            <td><h3 id="ComponentDiagnostics.tasks" class="add-link hide-from-toc">1</h3></td>
             <td><code>tasks</code></td>
             <td>
                 <code><a class='link' href='#ComponentTasks'>ComponentTasks</a></code>
@@ -45,7 +45,7 @@
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentTasks.component_task">
-            <td>1</td>
+            <td><h3 id="ComponentTasks.component_task" class="add-link hide-from-toc">1</h3></td>
             <td><code>component_task</code></td>
             <td>
                 <code><a class='link' href='#Task'>Task</a></code>
@@ -53,7 +53,7 @@
             <td>
 </td>
         </tr><tr id="ComponentTasks.parent_task">
-            <td>2</td>
+            <td><h3 id="ComponentTasks.parent_task" class="add-link hide-from-toc">2</h3></td>
             <td><code>parent_task</code></td>
             <td>
                 <code><a class='link' href='#Task'>Task</a></code>
@@ -72,8 +72,8 @@
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Task.job">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Task.job">
+            <td><h3 id="Task.job" class="add-link hide-from-toc">1</h3></td>
             <td><code>job</code></td>
             <td>
                 <code>handle&lt;job&gt;</code>
@@ -81,7 +81,7 @@
             <td>
 </td>
         </tr><tr id="Task.process">
-            <td>2</td>
+            <td><h3 id="Task.process" class="add-link hide-from-toc">2</h3></td>
             <td><code>process</code></td>
             <td>
                 <code>handle&lt;process&gt;</code>
@@ -89,7 +89,7 @@
             <td>
 </td>
         </tr><tr id="Task.thread">
-            <td>3</td>
+            <td><h3 id="Task.thread" class="add-link hide-from-toc">3</h3></td>
             <td><code>thread</code></td>
             <td>
                 <code>handle&lt;thread&gt;</code>

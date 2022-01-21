@@ -69,12 +69,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SuggestMacAddressError.NOT_SUPPORTED">
-            <td><code>NOT_SUPPORTED</code></td>
+            <td><h3 id="SuggestMacAddressError.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="SuggestMacAddressError.INVALID_ARGUMENTS">
-            <td><code>INVALID_ARGUMENTS</code></td>
+            <td><h3 id="SuggestMacAddressError.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -92,8 +92,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result.response">
+            <td><h3 id="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeprecatedConfigurator_SuggestAccessPointMacAddress_Response'>DeprecatedConfigurator_SuggestAccessPointMacAddress_Response</a></code>
@@ -101,7 +101,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result.err">
-            <td>2</td>
+            <td><h3 id="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#SuggestMacAddressError'>SuggestMacAddressError</a></code>

@@ -535,13 +535,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CallDirection.MOBILE_ORIGINATED">
-            <td><code>MOBILE_ORIGINATED</code></td>
+            <td><h3 id="CallDirection.MOBILE_ORIGINATED" class="add-link hide-from-toc">MOBILE_ORIGINATED</h3></td>
             <td><code>1</code></td>
             <td><p>Call originated on this device. This is also known as an Outgoing call.</p>
 
 </td>
         </tr><tr id="CallDirection.MOBILE_TERMINATED">
-            <td><code>MOBILE_TERMINATED</code></td>
+            <td><h3 id="CallDirection.MOBILE_TERMINATED" class="add-link hide-from-toc">MOBILE_TERMINATED</h3></td>
             <td><code>2</code></td>
             <td><p>Call is terminated on this device. This is also known as an Incoming call.</p>
 
@@ -559,7 +559,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CallState.OUTGOING_DIALING">
-            <td><code>OUTGOING_DIALING</code></td>
+            <td><h3 id="CallState.OUTGOING_DIALING" class="add-link hide-from-toc">OUTGOING_DIALING</h3></td>
             <td><code>1</code></td>
             <td><p>There is a callsetup procedure in progress for an outgoing call.
 This state should not be set by the Call protocol client.
@@ -567,7 +567,7 @@ It is the initial state of an unanswered outgoing call.</p>
 
 </td>
         </tr><tr id="CallState.OUTGOING_ALERTING">
-            <td><code>OUTGOING_ALERTING</code></td>
+            <td><h3 id="CallState.OUTGOING_ALERTING" class="add-link hide-from-toc">OUTGOING_ALERTING</h3></td>
             <td><code>2</code></td>
             <td><p>There is a callsetup procedure in progress for an outgoing call and the
 remote party has been alerted to the callsetup. This state is an
@@ -575,37 +575,37 @@ optional transition from OUTGOING_DIALING.</p>
 
 </td>
         </tr><tr id="CallState.INCOMING_RINGING">
-            <td><code>INCOMING_RINGING</code></td>
+            <td><h3 id="CallState.INCOMING_RINGING" class="add-link hide-from-toc">INCOMING_RINGING</h3></td>
             <td><code>3</code></td>
             <td><p>There is a callsetup procedure in progress for an incoming call.</p>
 
 </td>
         </tr><tr id="CallState.INCOMING_WAITING">
-            <td><code>INCOMING_WAITING</code></td>
+            <td><h3 id="CallState.INCOMING_WAITING" class="add-link hide-from-toc">INCOMING_WAITING</h3></td>
             <td><code>4</code></td>
             <td><p>There is a callsetup procedure in progress for an incoming call.</p>
 
 </td>
         </tr><tr id="CallState.ONGOING_HELD">
-            <td><code>ONGOING_HELD</code></td>
+            <td><h3 id="CallState.ONGOING_HELD" class="add-link hide-from-toc">ONGOING_HELD</h3></td>
             <td><code>5</code></td>
             <td><p>A call is in progress but another call is active.</p>
 
 </td>
         </tr><tr id="CallState.ONGOING_ACTIVE">
-            <td><code>ONGOING_ACTIVE</code></td>
+            <td><h3 id="CallState.ONGOING_ACTIVE" class="add-link hide-from-toc">ONGOING_ACTIVE</h3></td>
             <td><code>6</code></td>
             <td><p>A call is active.</p>
 
 </td>
         </tr><tr id="CallState.TERMINATED">
-            <td><code>TERMINATED</code></td>
+            <td><h3 id="CallState.TERMINATED" class="add-link hide-from-toc">TERMINATED</h3></td>
             <td><code>7</code></td>
             <td><p>The call has been termianted.</p>
 
 </td>
         </tr><tr id="CallState.TRANSFERRED_TO_AG">
-            <td><code>TRANSFERRED_TO_AG</code></td>
+            <td><h3 id="CallState.TRANSFERRED_TO_AG" class="add-link hide-from-toc">TRANSFERRED_TO_AG</h3></td>
             <td><code>8</code></td>
             <td><p>The call has been transferred to the AG, after which the HF is no longer
 tracking its state.</p>
@@ -624,97 +624,97 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DtmfCode.ONE">
-            <td><code>ONE</code></td>
+            <td><h3 id="DtmfCode.ONE" class="add-link hide-from-toc">ONE</h3></td>
             <td><code>49</code></td>
             <td><p>Represented by ASCII &quot;1&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.TWO">
-            <td><code>TWO</code></td>
+            <td><h3 id="DtmfCode.TWO" class="add-link hide-from-toc">TWO</h3></td>
             <td><code>50</code></td>
             <td><p>Represented by ASCII &quot;2&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.THREE">
-            <td><code>THREE</code></td>
+            <td><h3 id="DtmfCode.THREE" class="add-link hide-from-toc">THREE</h3></td>
             <td><code>51</code></td>
             <td><p>Represented by ASCII &quot;3&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.FOUR">
-            <td><code>FOUR</code></td>
+            <td><h3 id="DtmfCode.FOUR" class="add-link hide-from-toc">FOUR</h3></td>
             <td><code>52</code></td>
             <td><p>Represented by ASCII &quot;4&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.FIVE">
-            <td><code>FIVE</code></td>
+            <td><h3 id="DtmfCode.FIVE" class="add-link hide-from-toc">FIVE</h3></td>
             <td><code>53</code></td>
             <td><p>Represented by ASCII &quot;5&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.SIX">
-            <td><code>SIX</code></td>
+            <td><h3 id="DtmfCode.SIX" class="add-link hide-from-toc">SIX</h3></td>
             <td><code>54</code></td>
             <td><p>Represented by ASCII &quot;6&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.SEVEN">
-            <td><code>SEVEN</code></td>
+            <td><h3 id="DtmfCode.SEVEN" class="add-link hide-from-toc">SEVEN</h3></td>
             <td><code>55</code></td>
             <td><p>Represented by ASCII &quot;7&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.EIGHT">
-            <td><code>EIGHT</code></td>
+            <td><h3 id="DtmfCode.EIGHT" class="add-link hide-from-toc">EIGHT</h3></td>
             <td><code>56</code></td>
             <td><p>Represented by ASCII &quot;8&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.NINE">
-            <td><code>NINE</code></td>
+            <td><h3 id="DtmfCode.NINE" class="add-link hide-from-toc">NINE</h3></td>
             <td><code>57</code></td>
             <td><p>Represented by ASCII &quot;9&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.NUMBER_SIGN">
-            <td><code>NUMBER_SIGN</code></td>
+            <td><h3 id="DtmfCode.NUMBER_SIGN" class="add-link hide-from-toc">NUMBER_SIGN</h3></td>
             <td><code>35</code></td>
             <td><p>Represented by ASCII &quot;#&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.ZERO">
-            <td><code>ZERO</code></td>
+            <td><h3 id="DtmfCode.ZERO" class="add-link hide-from-toc">ZERO</h3></td>
             <td><code>48</code></td>
             <td><p>Represented by ASCII &quot;0&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.ASTERISK">
-            <td><code>ASTERISK</code></td>
+            <td><h3 id="DtmfCode.ASTERISK" class="add-link hide-from-toc">ASTERISK</h3></td>
             <td><code>42</code></td>
             <td><p>Represented by ASCII &quot;*&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.A">
-            <td><code>A</code></td>
+            <td><h3 id="DtmfCode.A" class="add-link hide-from-toc">A</h3></td>
             <td><code>65</code></td>
             <td><p>Represented by ASCII &quot;A&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.B">
-            <td><code>B</code></td>
+            <td><h3 id="DtmfCode.B" class="add-link hide-from-toc">B</h3></td>
             <td><code>66</code></td>
             <td><p>Represented by ASCII &quot;B&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.C">
-            <td><code>C</code></td>
+            <td><h3 id="DtmfCode.C" class="add-link hide-from-toc">C</h3></td>
             <td><code>67</code></td>
             <td><p>Represented by ASCII &quot;C&quot; in AT commands.</p>
 
 </td>
         </tr><tr id="DtmfCode.D">
-            <td><code>D</code></td>
+            <td><h3 id="DtmfCode.D" class="add-link hide-from-toc">D</h3></td>
             <td><code>68</code></td>
             <td><p>Represented by ASCII &quot;D&quot; in AT commands.</p>
 
@@ -733,32 +733,32 @@ a network.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SignalStrength.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="SignalStrength.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="SignalStrength.VERY_LOW">
-            <td><code>VERY_LOW</code></td>
+            <td><h3 id="SignalStrength.VERY_LOW" class="add-link hide-from-toc">VERY_LOW</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="SignalStrength.LOW">
-            <td><code>LOW</code></td>
+            <td><h3 id="SignalStrength.LOW" class="add-link hide-from-toc">LOW</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="SignalStrength.MEDIUM">
-            <td><code>MEDIUM</code></td>
+            <td><h3 id="SignalStrength.MEDIUM" class="add-link hide-from-toc">MEDIUM</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="SignalStrength.HIGH">
-            <td><code>HIGH</code></td>
+            <td><h3 id="SignalStrength.HIGH" class="add-link hide-from-toc">HIGH</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="SignalStrength.VERY_HIGH">
-            <td><code>VERY_HIGH</code></td>
+            <td><h3 id="SignalStrength.VERY_HIGH" class="add-link hide-from-toc">VERY_HIGH</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
@@ -781,7 +781,7 @@ information regarding the state of connectivity to a telephony network.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NetworkInformation.service_available">
-            <td>1</td>
+            <td><h3 id="NetworkInformation.service_available" class="add-link hide-from-toc">1</h3></td>
             <td><code>service_available</code></td>
             <td>
                 <code>bool</code>
@@ -791,7 +791,7 @@ Section 4.4</p>
 
 </td>
         </tr><tr id="NetworkInformation.signal_strength">
-            <td>2</td>
+            <td><h3 id="NetworkInformation.signal_strength" class="add-link hide-from-toc">2</h3></td>
             <td><code>signal_strength</code></td>
             <td>
                 <code><a class='link' href='#SignalStrength'>SignalStrength</a></code>
@@ -801,7 +801,7 @@ the HFP v1.8, Section 4.5.</p>
 
 </td>
         </tr><tr id="NetworkInformation.roaming">
-            <td>3</td>
+            <td><h3 id="NetworkInformation.roaming" class="add-link hide-from-toc">3</h3></td>
             <td><code>roaming</code></td>
             <td>
                 <code>bool</code>
@@ -824,7 +824,7 @@ HFP v1.8, Section 4.6</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NextCall.call">
-            <td>1</td>
+            <td><h3 id="NextCall.call" class="add-link hide-from-toc">1</h3></td>
             <td><code>call</code></td>
             <td>
                 <code><a class='link' href='#Call'>Call</a></code>
@@ -834,7 +834,7 @@ This field is required.</p>
 
 </td>
         </tr><tr id="NextCall.remote">
-            <td>2</td>
+            <td><h3 id="NextCall.remote" class="add-link hide-from-toc">2</h3></td>
             <td><code>remote</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
@@ -844,7 +844,7 @@ This field is required.</p>
 
 </td>
         </tr><tr id="NextCall.state">
-            <td>3</td>
+            <td><h3 id="NextCall.state" class="add-link hide-from-toc">3</h3></td>
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#CallState'>CallState</a></code>
@@ -854,7 +854,7 @@ This field is required.</p>
 
 </td>
         </tr><tr id="NextCall.direction">
-            <td>4</td>
+            <td><h3 id="NextCall.direction" class="add-link hide-from-toc">4</h3></td>
             <td><code>direction</code></td>
             <td>
                 <code><a class='link' href='#CallDirection'>CallDirection</a></code>
@@ -877,8 +877,8 @@ This field is required.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CallAction.dial_from_number">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CallAction.dial_from_number">
+            <td><h3 id="CallAction.dial_from_number" class="add-link hide-from-toc">1</h3></td>
             <td><code>dial_from_number</code></td>
             <td>
                 <code><a class='link' href='#Number'>Number</a></code>
@@ -888,7 +888,7 @@ Section 4.18.</p>
 
 </td>
         </tr><tr id="CallAction.dial_from_location">
-            <td>2</td>
+            <td><h3 id="CallAction.dial_from_location" class="add-link hide-from-toc">2</h3></td>
             <td><code>dial_from_location</code></td>
             <td>
                 <code><a class='link' href='#Memory'>Memory</a></code>
@@ -898,7 +898,7 @@ looked up. See HFP v1.8 Section 4.19.</p>
 
 </td>
         </tr><tr id="CallAction.redial_last">
-            <td>3</td>
+            <td><h3 id="CallAction.redial_last" class="add-link hide-from-toc">3</h3></td>
             <td><code>redial_last</code></td>
             <td>
                 <code><a class='link' href='#RedialLast'>RedialLast</a></code>
@@ -908,7 +908,7 @@ Section 4.20.</p>
 
 </td>
         </tr><tr id="CallAction.transfer_active">
-            <td>4</td>
+            <td><h3 id="CallAction.transfer_active" class="add-link hide-from-toc">4</h3></td>
             <td><code>transfer_active</code></td>
             <td>
                 <code><a class='link' href='#TransferActive'>TransferActive</a></code>
@@ -927,8 +927,8 @@ place. See HFP v1.8 Section 4.16.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Call_SendDtmfCode_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Call_SendDtmfCode_Result.response">
+            <td><h3 id="Call_SendDtmfCode_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Call_SendDtmfCode_Response'>Call_SendDtmfCode_Response</a></code>
@@ -936,7 +936,7 @@ place. See HFP v1.8 Section 4.16.</p>
             <td>
 </td>
         </tr><tr id="Call_SendDtmfCode_Result.err">
-            <td>2</td>
+            <td><h3 id="Call_SendDtmfCode_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -951,8 +951,8 @@ place. See HFP v1.8 Section 4.16.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerHandler_RequestOutgoingCall_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerHandler_RequestOutgoingCall_Result.response">
+            <td><h3 id="PeerHandler_RequestOutgoingCall_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerHandler_RequestOutgoingCall_Response'>PeerHandler_RequestOutgoingCall_Response</a></code>
@@ -960,7 +960,7 @@ place. See HFP v1.8 Section 4.16.</p>
             <td>
 </td>
         </tr><tr id="PeerHandler_RequestOutgoingCall_Result.err">
-            <td>2</td>
+            <td><h3 id="PeerHandler_RequestOutgoingCall_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -975,8 +975,8 @@ place. See HFP v1.8 Section 4.16.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerHandler_SetNrecMode_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PeerHandler_SetNrecMode_Result.response">
+            <td><h3 id="PeerHandler_SetNrecMode_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PeerHandler_SetNrecMode_Response'>PeerHandler_SetNrecMode_Response</a></code>
@@ -984,7 +984,7 @@ place. See HFP v1.8 Section 4.16.</p>
             <td>
 </td>
         </tr><tr id="PeerHandler_SetNrecMode_Result.err">
-            <td>2</td>
+            <td><h3 id="PeerHandler_SetNrecMode_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

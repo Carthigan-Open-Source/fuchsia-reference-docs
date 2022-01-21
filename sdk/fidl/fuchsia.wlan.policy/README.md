@@ -610,20 +610,20 @@ privacy concerns.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Compatibility.SUPPORTED">
-            <td><code>SUPPORTED</code></td>
+            <td><h3 id="Compatibility.SUPPORTED" class="add-link hide-from-toc">SUPPORTED</h3></td>
             <td><code>1</code></td>
             <td><p>Denotes that the network is supported and connections can be attempted (given
 appropriate credentials when required).</p>
 
 </td>
         </tr><tr id="Compatibility.DISALLOWED_INSECURE">
-            <td><code>DISALLOWED_INSECURE</code></td>
+            <td><h3 id="Compatibility.DISALLOWED_INSECURE" class="add-link hide-from-toc">DISALLOWED_INSECURE</h3></td>
             <td><code>2</code></td>
             <td><p>The network uses a deprecated security protocol and is explicitly not supported.</p>
 
 </td>
         </tr><tr id="Compatibility.DISALLOWED_NOT_SUPPORTED">
-            <td><code>DISALLOWED_NOT_SUPPORTED</code></td>
+            <td><h3 id="Compatibility.DISALLOWED_NOT_SUPPORTED" class="add-link hide-from-toc">DISALLOWED_NOT_SUPPORTED</h3></td>
             <td><code>3</code></td>
             <td><p>The network uses a currently unsupported security protocol.</p>
 
@@ -641,25 +641,25 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectionState.FAILED">
-            <td><code>FAILED</code></td>
+            <td><h3 id="ConnectionState.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>1</code></td>
             <td><p>The connection attempt was terminated due to an error.</p>
 
 </td>
         </tr><tr id="ConnectionState.DISCONNECTED">
-            <td><code>DISCONNECTED</code></td>
+            <td><h3 id="ConnectionState.DISCONNECTED" class="add-link hide-from-toc">DISCONNECTED</h3></td>
             <td><code>2</code></td>
             <td><p>The network is disconnected.</p>
 
 </td>
         </tr><tr id="ConnectionState.CONNECTING">
-            <td><code>CONNECTING</code></td>
+            <td><h3 id="ConnectionState.CONNECTING" class="add-link hide-from-toc">CONNECTING</h3></td>
             <td><code>3</code></td>
             <td><p>The device is attempting a connection to a network.</p>
 
 </td>
         </tr><tr id="ConnectionState.CONNECTED">
-            <td><code>CONNECTED</code></td>
+            <td><h3 id="ConnectionState.CONNECTED" class="add-link hide-from-toc">CONNECTED</h3></td>
             <td><code>4</code></td>
             <td><p>The connection is now established.  Note: This does not make any guarantees
 about higher level network reachability.</p>
@@ -678,14 +678,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectivityMode.LOCAL_ONLY">
-            <td><code>LOCAL_ONLY</code></td>
+            <td><h3 id="ConnectivityMode.LOCAL_ONLY" class="add-link hide-from-toc">LOCAL_ONLY</h3></td>
             <td><code>1</code></td>
             <td><p>Allows for connectivity between co-located devices.  Local only access points do not
 forward traffic to other network connections.</p>
 
 </td>
         </tr><tr id="ConnectivityMode.UNRESTRICTED">
-            <td><code>UNRESTRICTED</code></td>
+            <td><h3 id="ConnectivityMode.UNRESTRICTED" class="add-link hide-from-toc">UNRESTRICTED</h3></td>
             <td><code>2</code></td>
             <td><p>Allows for full connectivity with traffic potentially being forwarded
 to other network connections (ex., tethering mode).</p>
@@ -704,19 +704,19 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DisconnectStatus.TIMED_OUT">
-            <td><code>TIMED_OUT</code></td>
+            <td><h3 id="DisconnectStatus.TIMED_OUT" class="add-link hide-from-toc">TIMED_OUT</h3></td>
             <td><code>1</code></td>
             <td><p>The requested connection attempt failed due to timeout.</p>
 
 </td>
         </tr><tr id="DisconnectStatus.CREDENTIALS_FAILED">
-            <td><code>CREDENTIALS_FAILED</code></td>
+            <td><h3 id="DisconnectStatus.CREDENTIALS_FAILED" class="add-link hide-from-toc">CREDENTIALS_FAILED</h3></td>
             <td><code>2</code></td>
             <td><p>The requested connection attempt failed due to suspected credential failure.</p>
 
 </td>
         </tr><tr id="DisconnectStatus.CONNECTION_STOPPED">
-            <td><code>CONNECTION_STOPPED</code></td>
+            <td><h3 id="DisconnectStatus.CONNECTION_STOPPED" class="add-link hide-from-toc">CONNECTION_STOPPED</h3></td>
             <td><code>3</code></td>
             <td><p>The existing connection was explicitly disconnected by an action of wlan
 service on this device.  This can be the result of wlan connections being
@@ -725,7 +725,7 @@ different network (as examples).</p>
 
 </td>
         </tr><tr id="DisconnectStatus.CONNECTION_FAILED">
-            <td><code>CONNECTION_FAILED</code></td>
+            <td><h3 id="DisconnectStatus.CONNECTION_FAILED" class="add-link hide-from-toc">CONNECTION_FAILED</h3></td>
             <td><code>4</code></td>
             <td><p>The existing connection failed unexpectedly in a way that is not an
 explicitly triggered disconnect by the device (or user).  Examples
@@ -746,37 +746,37 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NetworkConfigChangeError.GENERAL_ERROR">
-            <td><code>GENERAL_ERROR</code></td>
+            <td><h3 id="NetworkConfigChangeError.GENERAL_ERROR" class="add-link hide-from-toc">GENERAL_ERROR</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="NetworkConfigChangeError.NETWORK_CONFIG_MISSING_FIELD_ERROR">
-            <td><code>NETWORK_CONFIG_MISSING_FIELD_ERROR</code></td>
+            <td><h3 id="NetworkConfigChangeError.NETWORK_CONFIG_MISSING_FIELD_ERROR" class="add-link hide-from-toc">NETWORK_CONFIG_MISSING_FIELD_ERROR</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="NetworkConfigChangeError.NETWORK_CONFIG_WRITE_ERROR">
-            <td><code>NETWORK_CONFIG_WRITE_ERROR</code></td>
+            <td><h3 id="NetworkConfigChangeError.NETWORK_CONFIG_WRITE_ERROR" class="add-link hide-from-toc">NETWORK_CONFIG_WRITE_ERROR</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="NetworkConfigChangeError.SSID_EMPTY_ERROR">
-            <td><code>SSID_EMPTY_ERROR</code></td>
+            <td><h3 id="NetworkConfigChangeError.SSID_EMPTY_ERROR" class="add-link hide-from-toc">SSID_EMPTY_ERROR</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="NetworkConfigChangeError.CREDENTIAL_LEN_ERROR">
-            <td><code>CREDENTIAL_LEN_ERROR</code></td>
+            <td><h3 id="NetworkConfigChangeError.CREDENTIAL_LEN_ERROR" class="add-link hide-from-toc">CREDENTIAL_LEN_ERROR</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
         </tr><tr id="NetworkConfigChangeError.INVALID_SECURITY_CREDENTIAL_ERROR">
-            <td><code>INVALID_SECURITY_CREDENTIAL_ERROR</code></td>
+            <td><h3 id="NetworkConfigChangeError.INVALID_SECURITY_CREDENTIAL_ERROR" class="add-link hide-from-toc">INVALID_SECURITY_CREDENTIAL_ERROR</h3></td>
             <td><code>7</code></td>
             <td>
 </td>
         </tr><tr id="NetworkConfigChangeError.UNSUPPORTED_CREDENTIAL_ERROR">
-            <td><code>UNSUPPORTED_CREDENTIAL_ERROR</code></td>
+            <td><h3 id="NetworkConfigChangeError.UNSUPPORTED_CREDENTIAL_ERROR" class="add-link hide-from-toc">UNSUPPORTED_CREDENTIAL_ERROR</h3></td>
             <td><code>8</code></td>
             <td>
 </td>
@@ -793,19 +793,19 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OperatingBand.ANY">
-            <td><code>ANY</code></td>
+            <td><h3 id="OperatingBand.ANY" class="add-link hide-from-toc">ANY</h3></td>
             <td><code>1</code></td>
             <td><p>Allows for band switching depending on device operating mode and environment.</p>
 
 </td>
         </tr><tr id="OperatingBand.ONLY_2_4GHZ">
-            <td><code>ONLY_2_4GHZ</code></td>
+            <td><h3 id="OperatingBand.ONLY_2_4GHZ" class="add-link hide-from-toc">ONLY_2_4GHZ</h3></td>
             <td><code>2</code></td>
             <td><p>Restricted to 2.4 GHz bands only.</p>
 
 </td>
         </tr><tr id="OperatingBand.ONLY_5GHZ">
-            <td><code>ONLY_5GHZ</code></td>
+            <td><h3 id="OperatingBand.ONLY_5GHZ" class="add-link hide-from-toc">ONLY_5GHZ</h3></td>
             <td><code>3</code></td>
             <td><p>Restricted to 5 GHz bands only.</p>
 
@@ -823,7 +823,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OperatingState.FAILED">
-            <td><code>FAILED</code></td>
+            <td><h3 id="OperatingState.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>1</code></td>
             <td><p>Access point operation failed.  Access points that enter the failed state will
 have one update informing registered listeners of the failure and then an
@@ -831,13 +831,13 @@ additional update with the access point removed from the list.</p>
 
 </td>
         </tr><tr id="OperatingState.STARTING">
-            <td><code>STARTING</code></td>
+            <td><h3 id="OperatingState.STARTING" class="add-link hide-from-toc">STARTING</h3></td>
             <td><code>2</code></td>
             <td><p>Access point operation is starting up.</p>
 
 </td>
         </tr><tr id="OperatingState.ACTIVE">
-            <td><code>ACTIVE</code></td>
+            <td><h3 id="OperatingState.ACTIVE" class="add-link hide-from-toc">ACTIVE</h3></td>
             <td><code>3</code></td>
             <td><p>Access point operation is active.</p>
 
@@ -855,13 +855,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScanErrorCode.GENERAL_ERROR">
-            <td><code>GENERAL_ERROR</code></td>
+            <td><h3 id="ScanErrorCode.GENERAL_ERROR" class="add-link hide-from-toc">GENERAL_ERROR</h3></td>
             <td><code>1</code></td>
             <td><p>Unexpected scan error without a specific cause.</p>
 
 </td>
         </tr><tr id="ScanErrorCode.CANCELLED">
-            <td><code>CANCELLED</code></td>
+            <td><h3 id="ScanErrorCode.CANCELLED" class="add-link hide-from-toc">CANCELLED</h3></td>
             <td><code>2</code></td>
             <td><p>Scan was cancelled and stopped.  This can happen due to operating state changes,
 higher priority operations or conflicting requests.</p>
@@ -882,27 +882,27 @@ to proper scan results.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SecurityType.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="SecurityType.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="SecurityType.WEP">
-            <td><code>WEP</code></td>
+            <td><h3 id="SecurityType.WEP" class="add-link hide-from-toc">WEP</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="SecurityType.WPA">
-            <td><code>WPA</code></td>
+            <td><h3 id="SecurityType.WPA" class="add-link hide-from-toc">WPA</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="SecurityType.WPA2">
-            <td><code>WPA2</code></td>
+            <td><h3 id="SecurityType.WPA2" class="add-link hide-from-toc">WPA2</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="SecurityType.WPA3">
-            <td><code>WPA3</code></td>
+            <td><h3 id="SecurityType.WPA3" class="add-link hide-from-toc">WPA3</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
@@ -919,12 +919,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanClientState.CONNECTIONS_DISABLED">
-            <td><code>CONNECTIONS_DISABLED</code></td>
+            <td><h3 id="WlanClientState.CONNECTIONS_DISABLED" class="add-link hide-from-toc">CONNECTIONS_DISABLED</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="WlanClientState.CONNECTIONS_ENABLED">
-            <td><code>CONNECTIONS_ENABLED</code></td>
+            <td><h3 id="WlanClientState.CONNECTIONS_ENABLED" class="add-link hide-from-toc">CONNECTIONS_ENABLED</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -947,7 +947,7 @@ information about any connected clients.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AccessPointState.state">
-            <td>1</td>
+            <td><h3 id="AccessPointState.state" class="add-link hide-from-toc">1</h3></td>
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#OperatingState'>OperatingState</a></code>
@@ -956,7 +956,7 @@ information about any connected clients.</p>
 
 </td>
         </tr><tr id="AccessPointState.mode">
-            <td>2</td>
+            <td><h3 id="AccessPointState.mode" class="add-link hide-from-toc">2</h3></td>
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#ConnectivityMode'>ConnectivityMode</a></code>
@@ -965,7 +965,7 @@ information about any connected clients.</p>
 
 </td>
         </tr><tr id="AccessPointState.band">
-            <td>3</td>
+            <td><h3 id="AccessPointState.band" class="add-link hide-from-toc">3</h3></td>
             <td><code>band</code></td>
             <td>
                 <code><a class='link' href='#OperatingBand'>OperatingBand</a></code>
@@ -974,7 +974,7 @@ information about any connected clients.</p>
 
 </td>
         </tr><tr id="AccessPointState.frequency">
-            <td>4</td>
+            <td><h3 id="AccessPointState.frequency" class="add-link hide-from-toc">4</h3></td>
             <td><code>frequency</code></td>
             <td>
                 <code>uint32</code>
@@ -983,7 +983,7 @@ information about any connected clients.</p>
 
 </td>
         </tr><tr id="AccessPointState.clients">
-            <td>5</td>
+            <td><h3 id="AccessPointState.clients" class="add-link hide-from-toc">5</h3></td>
             <td><code>clients</code></td>
             <td>
                 <code><a class='link' href='#ConnectedClientInformation'>ConnectedClientInformation</a></code>
@@ -992,7 +992,7 @@ information about any connected clients.</p>
 
 </td>
         </tr><tr id="AccessPointState.id">
-            <td>6</td>
+            <td><h3 id="AccessPointState.id" class="add-link hide-from-toc">6</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#NetworkIdentifier'>NetworkIdentifier</a></code>
@@ -1014,7 +1014,7 @@ information about any connected clients.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Bss.bssid">
-            <td>1</td>
+            <td><h3 id="Bss.bssid" class="add-link hide-from-toc">1</h3></td>
             <td><code>bssid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#MacAddr'>MacAddr</a></code>
@@ -1023,7 +1023,7 @@ information about any connected clients.</p>
 
 </td>
         </tr><tr id="Bss.rssi">
-            <td>2</td>
+            <td><h3 id="Bss.rssi" class="add-link hide-from-toc">2</h3></td>
             <td><code>rssi</code></td>
             <td>
                 <code>int8</code>
@@ -1032,7 +1032,7 @@ information about any connected clients.</p>
 
 </td>
         </tr><tr id="Bss.frequency">
-            <td>3</td>
+            <td><h3 id="Bss.frequency" class="add-link hide-from-toc">3</h3></td>
             <td><code>frequency</code></td>
             <td>
                 <code>uint32</code>
@@ -1041,7 +1041,7 @@ information about any connected clients.</p>
 
 </td>
         </tr><tr id="Bss.timestamp_nanos">
-            <td>4</td>
+            <td><h3 id="Bss.timestamp_nanos" class="add-link hide-from-toc">4</h3></td>
             <td><code>timestamp_nanos</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -1066,7 +1066,7 @@ connections and active connection attempts and their outcomes.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ClientStateSummary.state">
-            <td>1</td>
+            <td><h3 id="ClientStateSummary.state" class="add-link hide-from-toc">1</h3></td>
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#WlanClientState'>WlanClientState</a></code>
@@ -1075,7 +1075,7 @@ connections and active connection attempts and their outcomes.</p>
 
 </td>
         </tr><tr id="ClientStateSummary.networks">
-            <td>2</td>
+            <td><h3 id="ClientStateSummary.networks" class="add-link hide-from-toc">2</h3></td>
             <td><code>networks</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NetworkState'>NetworkState</a>&gt;</code>
@@ -1098,7 +1098,7 @@ connected clients.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectedClientInformation.count">
-            <td>1</td>
+            <td><h3 id="ConnectedClientInformation.count" class="add-link hide-from-toc">1</h3></td>
             <td><code>count</code></td>
             <td>
                 <code>uint8</code>
@@ -1120,7 +1120,7 @@ connected clients.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NetworkConfig.id">
-            <td>1</td>
+            <td><h3 id="NetworkConfig.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#NetworkIdentifier'>NetworkIdentifier</a></code>
@@ -1129,7 +1129,7 @@ connected clients.</p>
 
 </td>
         </tr><tr id="NetworkConfig.credential">
-            <td>2</td>
+            <td><h3 id="NetworkConfig.credential" class="add-link hide-from-toc">2</h3></td>
             <td><code>credential</code></td>
             <td>
                 <code><a class='link' href='#Credential'>Credential</a></code>
@@ -1151,7 +1151,7 @@ connected clients.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NetworkState.id">
-            <td>1</td>
+            <td><h3 id="NetworkState.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#NetworkIdentifier'>NetworkIdentifier</a></code>
@@ -1160,7 +1160,7 @@ connected clients.</p>
 
 </td>
         </tr><tr id="NetworkState.state">
-            <td>2</td>
+            <td><h3 id="NetworkState.state" class="add-link hide-from-toc">2</h3></td>
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#ConnectionState'>ConnectionState</a></code>
@@ -1169,7 +1169,7 @@ connected clients.</p>
 
 </td>
         </tr><tr id="NetworkState.status">
-            <td>3</td>
+            <td><h3 id="NetworkState.status" class="add-link hide-from-toc">3</h3></td>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#DisconnectStatus'>DisconnectStatus</a></code>
@@ -1193,7 +1193,7 @@ compatibility information.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ScanResult.id">
-            <td>1</td>
+            <td><h3 id="ScanResult.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#NetworkIdentifier'>NetworkIdentifier</a></code>
@@ -1203,7 +1203,7 @@ individual APs.</p>
 
 </td>
         </tr><tr id="ScanResult.entries">
-            <td>2</td>
+            <td><h3 id="ScanResult.entries" class="add-link hide-from-toc">2</h3></td>
             <td><code>entries</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Bss'>Bss</a>&gt;</code>
@@ -1212,7 +1212,7 @@ individual APs.</p>
 
 </td>
         </tr><tr id="ScanResult.compatibility">
-            <td>3</td>
+            <td><h3 id="ScanResult.compatibility" class="add-link hide-from-toc">3</h3></td>
             <td><code>compatibility</code></td>
             <td>
                 <code><a class='link' href='#Compatibility'>Compatibility</a></code>
@@ -1232,8 +1232,8 @@ individual APs.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ClientController_RemoveNetwork_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ClientController_RemoveNetwork_Result.response">
+            <td><h3 id="ClientController_RemoveNetwork_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ClientController_RemoveNetwork_Response'>ClientController_RemoveNetwork_Response</a></code>
@@ -1241,7 +1241,7 @@ individual APs.</p>
             <td>
 </td>
         </tr><tr id="ClientController_RemoveNetwork_Result.err">
-            <td>2</td>
+            <td><h3 id="ClientController_RemoveNetwork_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NetworkConfigChangeError'>NetworkConfigChangeError</a></code>
@@ -1256,8 +1256,8 @@ individual APs.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ClientController_SaveNetwork_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ClientController_SaveNetwork_Result.response">
+            <td><h3 id="ClientController_SaveNetwork_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ClientController_SaveNetwork_Response'>ClientController_SaveNetwork_Response</a></code>
@@ -1265,7 +1265,7 @@ individual APs.</p>
             <td>
 </td>
         </tr><tr id="ClientController_SaveNetwork_Result.err">
-            <td>2</td>
+            <td><h3 id="ClientController_SaveNetwork_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NetworkConfigChangeError'>NetworkConfigChangeError</a></code>
@@ -1281,8 +1281,8 @@ individual APs.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Credential.none">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Credential.none">
+            <td><h3 id="Credential.none" class="add-link hide-from-toc">1</h3></td>
             <td><code>none</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1291,7 +1291,7 @@ individual APs.</p>
 
 </td>
         </tr><tr id="Credential.password">
-            <td>2</td>
+            <td><h3 id="Credential.password" class="add-link hide-from-toc">2</h3></td>
             <td><code>password</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1300,7 +1300,7 @@ individual APs.</p>
 
 </td>
         </tr><tr id="Credential.psk">
-            <td>3</td>
+            <td><h3 id="Credential.psk" class="add-link hide-from-toc">3</h3></td>
             <td><code>psk</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1316,8 +1316,8 @@ individual APs.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ScanResultIterator_GetNext_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ScanResultIterator_GetNext_Result.response">
+            <td><h3 id="ScanResultIterator_GetNext_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ScanResultIterator_GetNext_Response'>ScanResultIterator_GetNext_Response</a></code>
@@ -1325,7 +1325,7 @@ individual APs.</p>
             <td>
 </td>
         </tr><tr id="ScanResultIterator_GetNext_Result.err">
-            <td>2</td>
+            <td><h3 id="ScanResultIterator_GetNext_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ScanErrorCode'>ScanErrorCode</a></code>

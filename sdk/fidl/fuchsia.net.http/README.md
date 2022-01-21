@@ -152,32 +152,32 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INTERNAL">
-            <td><code>INTERNAL</code></td>
+            <td><h3 id="Error.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
             <td><code>1</code></td>
             <td><p>Some other problem occurred that cannot be classified using one of the
 more specific statuses. Retry is optional.</p>
 
 </td>
         </tr><tr id="Error.UNABLE_TO_PARSE">
-            <td><code>UNABLE_TO_PARSE</code></td>
+            <td><h3 id="Error.UNABLE_TO_PARSE" class="add-link hide-from-toc">UNABLE_TO_PARSE</h3></td>
             <td><code>2</code></td>
             <td><p>An HTTP parse error.</p>
 
 </td>
         </tr><tr id="Error.CHANNEL_CLOSED">
-            <td><code>CHANNEL_CLOSED</code></td>
+            <td><h3 id="Error.CHANNEL_CLOSED" class="add-link hide-from-toc">CHANNEL_CLOSED</h3></td>
             <td><code>3</code></td>
             <td><p>Indicates a channel (client or body sender) is closed.</p>
 
 </td>
         </tr><tr id="Error.CONNECT">
-            <td><code>CONNECT</code></td>
+            <td><h3 id="Error.CONNECT" class="add-link hide-from-toc">CONNECT</h3></td>
             <td><code>4</code></td>
             <td><p>Error occurred while connecting.</p>
 
 </td>
         </tr><tr id="Error.DEADLINE_EXCEEDED">
-            <td><code>DEADLINE_EXCEEDED</code></td>
+            <td><h3 id="Error.DEADLINE_EXCEEDED" class="add-link hide-from-toc">DEADLINE_EXCEEDED</h3></td>
             <td><code>5</code></td>
             <td><p>The deadline specified in Request has passed</p>
 
@@ -203,7 +203,7 @@ agree on the interpretation of the redirect response from the server.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RedirectTarget.method">
-            <td>1</td>
+            <td><h3 id="RedirectTarget.method" class="add-link hide-from-toc">1</h3></td>
             <td><code>method</code></td>
             <td>
                 <code><a class='link' href='#Method'>Method</a></code>
@@ -212,7 +212,7 @@ agree on the interpretation of the redirect response from the server.</p>
 
 </td>
         </tr><tr id="RedirectTarget.url">
-            <td>2</td>
+            <td><h3 id="RedirectTarget.url" class="add-link hide-from-toc">2</h3></td>
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -221,7 +221,7 @@ agree on the interpretation of the redirect response from the server.</p>
 
 </td>
         </tr><tr id="RedirectTarget.referrer">
-            <td>3</td>
+            <td><h3 id="RedirectTarget.referrer" class="add-link hide-from-toc">3</h3></td>
             <td><code>referrer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -243,7 +243,7 @@ agree on the interpretation of the redirect response from the server.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Request.method">
-            <td>1</td>
+            <td><h3 id="Request.method" class="add-link hide-from-toc">1</h3></td>
             <td><code>method</code></td>
             <td>
                 <code><a class='link' href='#Method'>Method</a></code>
@@ -253,7 +253,7 @@ agree on the interpretation of the redirect response from the server.</p>
 
 </td>
         </tr><tr id="Request.url">
-            <td>2</td>
+            <td><h3 id="Request.url" class="add-link hide-from-toc">2</h3></td>
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -263,7 +263,7 @@ agree on the interpretation of the redirect response from the server.</p>
 
 </td>
         </tr><tr id="Request.headers">
-            <td>3</td>
+            <td><h3 id="Request.headers" class="add-link hide-from-toc">3</h3></td>
             <td><code>headers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Header'>Header</a>&gt;</code>
@@ -272,7 +272,7 @@ agree on the interpretation of the redirect response from the server.</p>
 
 </td>
         </tr><tr id="Request.body">
-            <td>4</td>
+            <td><h3 id="Request.body" class="add-link hide-from-toc">4</h3></td>
             <td><code>body</code></td>
             <td>
                 <code><a class='link' href='#Body'>Body</a></code>
@@ -283,7 +283,7 @@ Content-Length header will automatically be added.</p>
 
 </td>
         </tr><tr id="Request.deadline">
-            <td>5</td>
+            <td><h3 id="Request.deadline" class="add-link hide-from-toc">5</h3></td>
             <td><code>deadline</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -306,7 +306,7 @@ provided, the implementation will provide a reasonable default.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Response.error">
-            <td>1</td>
+            <td><h3 id="Response.error" class="add-link hide-from-toc">1</h3></td>
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -316,7 +316,7 @@ set.</p>
 
 </td>
         </tr><tr id="Response.body">
-            <td>2</td>
+            <td><h3 id="Response.body" class="add-link hide-from-toc">2</h3></td>
             <td><code>body</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -325,7 +325,7 @@ set.</p>
 
 </td>
         </tr><tr id="Response.final_url">
-            <td>3</td>
+            <td><h3 id="Response.final_url" class="add-link hide-from-toc">3</h3></td>
             <td><code>final_url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -334,7 +334,7 @@ set.</p>
 
 </td>
         </tr><tr id="Response.status_code">
-            <td>4</td>
+            <td><h3 id="Response.status_code" class="add-link hide-from-toc">4</h3></td>
             <td><code>status_code</code></td>
             <td>
                 <code>uint32</code>
@@ -343,7 +343,7 @@ set.</p>
 
 </td>
         </tr><tr id="Response.status_line">
-            <td>5</td>
+            <td><h3 id="Response.status_line" class="add-link hide-from-toc">5</h3></td>
             <td><code>status_line</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -352,7 +352,7 @@ set.</p>
 
 </td>
         </tr><tr id="Response.headers">
-            <td>6</td>
+            <td><h3 id="Response.headers" class="add-link hide-from-toc">6</h3></td>
             <td><code>headers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Header'>Header</a>&gt;</code>
@@ -361,7 +361,7 @@ set.</p>
 
 </td>
         </tr><tr id="Response.redirect">
-            <td>7</td>
+            <td><h3 id="Response.redirect" class="add-link hide-from-toc">7</h3></td>
             <td><code>redirect</code></td>
             <td>
                 <code><a class='link' href='#RedirectTarget'>RedirectTarget</a></code>
@@ -382,8 +382,8 @@ set.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Body.buffer">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Body.buffer">
+            <td><h3 id="Body.buffer" class="add-link hide-from-toc">1</h3></td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -392,7 +392,7 @@ set.</p>
 
 </td>
         </tr><tr id="Body.stream">
-            <td>2</td>
+            <td><h3 id="Body.stream" class="add-link hide-from-toc">2</h3></td>
             <td><code>stream</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>

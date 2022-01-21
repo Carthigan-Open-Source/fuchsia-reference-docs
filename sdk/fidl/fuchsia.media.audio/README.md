@@ -274,7 +274,7 @@ Type: <code>uint16</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RampType.SCALE_LINEAR">
-            <td><code>SCALE_LINEAR</code></td>
+            <td><h3 id="RampType.SCALE_LINEAR" class="add-link hide-from-toc">SCALE_LINEAR</h3></td>
             <td><code>1</code></td>
             <td><p>Amplitude scale changes at a fixed rate across the ramp duration.</p>
 
@@ -291,12 +291,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UpdateEffectError.INVALID_CONFIG">
-            <td><code>INVALID_CONFIG</code></td>
+            <td><h3 id="UpdateEffectError.INVALID_CONFIG" class="add-link hide-from-toc">INVALID_CONFIG</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="UpdateEffectError.NOT_FOUND">
-            <td><code>NOT_FOUND</code></td>
+            <td><h3 id="UpdateEffectError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -314,8 +314,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EffectsController_UpdateEffect_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EffectsController_UpdateEffect_Result.response">
+            <td><h3 id="EffectsController_UpdateEffect_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EffectsController_UpdateEffect_Response'>EffectsController_UpdateEffect_Response</a></code>
@@ -323,7 +323,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="EffectsController_UpdateEffect_Result.err">
-            <td>2</td>
+            <td><h3 id="EffectsController_UpdateEffect_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateEffectError'>UpdateEffectError</a></code>

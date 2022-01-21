@@ -1269,14 +1269,14 @@ https://www.w3.org/TR/encrypted-media</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.TYPE">
-            <td><code>TYPE</code></td>
+            <td><h3 id="Error.TYPE" class="add-link hide-from-toc">TYPE</h3></td>
             <td><code>1</code></td>
             <td><p>An error that occurs when the client provides invalid parameter data to
 the server, such as an invalid license response message.</p>
 
 </td>
         </tr><tr id="Error.NOT_SUPPORTED">
-            <td><code>NOT_SUPPORTED</code></td>
+            <td><h3 id="Error.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
             <td><code>2</code></td>
             <td><p>An error that occurs when a requested operation is not supported by the
 CDM, such as a license generation request with an unknown initialization
@@ -1284,7 +1284,7 @@ data type.</p>
 
 </td>
         </tr><tr id="Error.INVALID_STATE">
-            <td><code>INVALID_STATE</code></td>
+            <td><h3 id="Error.INVALID_STATE" class="add-link hide-from-toc">INVALID_STATE</h3></td>
             <td><code>3</code></td>
             <td><p>An error that occurs when the CDM is not in a proper state to perform
 the requested operation, such as calling
@@ -1293,20 +1293,20 @@ has already started the license release process.</p>
 
 </td>
         </tr><tr id="Error.QUOTA_EXCEEDED">
-            <td><code>QUOTA_EXCEEDED</code></td>
+            <td><h3 id="Error.QUOTA_EXCEEDED" class="add-link hide-from-toc">QUOTA_EXCEEDED</h3></td>
             <td><code>4</code></td>
             <td><p>An error that occurs when a requested action would exceed allowable
 limits, such as attempting to load an already opened session. </p>
 
 </td>
         </tr><tr id="Error.INTERNAL">
-            <td><code>INTERNAL</code></td>
+            <td><h3 id="Error.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
             <td><code>100</code></td>
             <td><p>An internal, unexpected error that is not actionable by the client.</p>
 
 </td>
         </tr><tr id="Error.NOT_PROVISIONED">
-            <td><code>NOT_PROVISIONED</code></td>
+            <td><h3 id="Error.NOT_PROVISIONED" class="add-link hide-from-toc">NOT_PROVISIONED</h3></td>
             <td><code>101</code></td>
             <td><p>An error that occurs when the CDM is not usable because it requires
 additional provisioning.</p>
@@ -1324,46 +1324,46 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyStatus.USABLE">
-            <td><code>USABLE</code></td>
+            <td><h3 id="KeyStatus.USABLE" class="add-link hide-from-toc">USABLE</h3></td>
             <td><code>0</code></td>
             <td><p>The key is currently usable for decryption.</p>
 
 </td>
         </tr><tr id="KeyStatus.EXPIRED">
-            <td><code>EXPIRED</code></td>
+            <td><h3 id="KeyStatus.EXPIRED" class="add-link hide-from-toc">EXPIRED</h3></td>
             <td><code>1</code></td>
             <td><p>The Key is no longer usable for decryption because it has expired.</p>
 
 </td>
         </tr><tr id="KeyStatus.RELEASED">
-            <td><code>RELEASED</code></td>
+            <td><h3 id="KeyStatus.RELEASED" class="add-link hide-from-toc">RELEASED</h3></td>
             <td><code>2</code></td>
             <td><p>The Key is no longer usable for decryption, but is still known to the
 CDM.</p>
 
 </td>
         </tr><tr id="KeyStatus.OUTPUT_RESTRICTED">
-            <td><code>OUTPUT_RESTRICTED</code></td>
+            <td><h3 id="KeyStatus.OUTPUT_RESTRICTED" class="add-link hide-from-toc">OUTPUT_RESTRICTED</h3></td>
             <td><code>3</code></td>
             <td><p>The Key has output restrictions that cannot currently be met and may be
 unusable for decryption.</p>
 
 </td>
         </tr><tr id="KeyStatus.OUTPUT_DOWNSCALED">
-            <td><code>OUTPUT_DOWNSCALED</code></td>
+            <td><h3 id="KeyStatus.OUTPUT_DOWNSCALED" class="add-link hide-from-toc">OUTPUT_DOWNSCALED</h3></td>
             <td><code>4</code></td>
             <td><p>The Key has output restrictions that cannot currently be met. The Key
 may be usable for decryption with lower quality content.</p>
 
 </td>
         </tr><tr id="KeyStatus.STATUS_PENDING">
-            <td><code>STATUS_PENDING</code></td>
+            <td><h3 id="KeyStatus.STATUS_PENDING" class="add-link hide-from-toc">STATUS_PENDING</h3></td>
             <td><code>5</code></td>
             <td><p>The Key is not yet known or usable for decryption.</p>
 
 </td>
         </tr><tr id="KeyStatus.INTERNAL_ERROR">
-            <td><code>INTERNAL_ERROR</code></td>
+            <td><h3 id="KeyStatus.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
             <td><code>6</code></td>
             <td><p>The Key is not usable for decryption because of an internal error.</p>
 
@@ -1380,17 +1380,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LicenseMessageType.REQUEST">
-            <td><code>REQUEST</code></td>
+            <td><h3 id="LicenseMessageType.REQUEST" class="add-link hide-from-toc">REQUEST</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="LicenseMessageType.RENEWAL">
-            <td><code>RENEWAL</code></td>
+            <td><h3 id="LicenseMessageType.RENEWAL" class="add-link hide-from-toc">RENEWAL</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="LicenseMessageType.RELEASE">
-            <td><code>RELEASE</code></td>
+            <td><h3 id="LicenseMessageType.RELEASE" class="add-link hide-from-toc">RELEASE</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
@@ -1406,14 +1406,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LicenseSessionType.TEMPORARY">
-            <td><code>TEMPORARY</code></td>
+            <td><h3 id="LicenseSessionType.TEMPORARY" class="add-link hide-from-toc">TEMPORARY</h3></td>
             <td><code>1</code></td>
             <td><p>A session for which the license, keys, and record of the session are not
 persisted.</p>
 
 </td>
         </tr><tr id="LicenseSessionType.PERSISTENT_LICENSE">
-            <td><code>PERSISTENT_LICENSE</code></td>
+            <td><h3 id="LicenseSessionType.PERSISTENT_LICENSE" class="add-link hide-from-toc">PERSISTENT_LICENSE</h3></td>
             <td><code>2</code></td>
             <td><p>A session for which the license, keys, and record of the session will be
 persisted for offline use and can subsequently be loaded using
@@ -1432,17 +1432,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Requirement.NOT_SUPPORTED">
-            <td><code>NOT_SUPPORTED</code></td>
+            <td><h3 id="Requirement.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="Requirement.OPTIONAL">
-            <td><code>OPTIONAL</code></td>
+            <td><h3 id="Requirement.OPTIONAL" class="add-link hide-from-toc">OPTIONAL</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="Requirement.REQUIRED">
-            <td><code>REQUIRED</code></td>
+            <td><h3 id="Requirement.REQUIRED" class="add-link hide-from-toc">REQUIRED</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
@@ -1463,7 +1463,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DataStoreParams.data_directory">
-            <td>1</td>
+            <td><h3 id="DataStoreParams.data_directory" class="add-link hide-from-toc">1</h3></td>
             <td><code>data_directory</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
@@ -1473,7 +1473,7 @@ provisioning and licenses, or their proxy. This field is required.</p>
 
 </td>
         </tr><tr id="DataStoreParams.provision_server_certificate">
-            <td>2</td>
+            <td><h3 id="DataStoreParams.provision_server_certificate" class="add-link hide-from-toc">2</h3></td>
             <td><code>provision_server_certificate</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1483,7 +1483,7 @@ optional.</p>
 
 </td>
         </tr><tr id="DataStoreParams.provisioning_fetcher">
-            <td>3</td>
+            <td><h3 id="DataStoreParams.provisioning_fetcher" class="add-link hide-from-toc">3</h3></td>
             <td><code>provisioning_fetcher</code></td>
             <td>
                 <code><a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a></code>
@@ -1507,7 +1507,7 @@ optional.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DecryptorParams.require_secure_mode">
-            <td>1</td>
+            <td><h3 id="DecryptorParams.require_secure_mode" class="add-link hide-from-toc">1</h3></td>
             <td><code>require_secure_mode</code></td>
             <td>
                 <code>bool</code>
@@ -1517,7 +1517,7 @@ to secure buffers.</p>
 
 </td>
         </tr><tr id="DecryptorParams.input_details">
-            <td>2</td>
+            <td><h3 id="DecryptorParams.input_details" class="add-link hide-from-toc">2</h3></td>
             <td><code>input_details</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#FormatDetails'>FormatDetails</a></code>
@@ -1538,7 +1538,7 @@ to secure buffers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyState.key_id">
-            <td>1</td>
+            <td><h3 id="KeyState.key_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>key_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#KeyId'>KeyId</a></code>
@@ -1546,7 +1546,7 @@ to secure buffers.</p>
             <td>
 </td>
         </tr><tr id="KeyState.status">
-            <td>2</td>
+            <td><h3 id="KeyState.status" class="add-link hide-from-toc">2</h3></td>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#KeyStatus'>KeyStatus</a></code>
@@ -1566,7 +1566,7 @@ to secure buffers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeySystemProperties.features">
-            <td>1</td>
+            <td><h3 id="KeySystemProperties.features" class="add-link hide-from-toc">1</h3></td>
             <td><code>features</code></td>
             <td>
                 <code><a class='link' href='#Features'>Features</a></code>
@@ -1576,7 +1576,7 @@ field is required.</p>
 
 </td>
         </tr><tr id="KeySystemProperties.data_store_requirement">
-            <td>2</td>
+            <td><h3 id="KeySystemProperties.data_store_requirement" class="add-link hide-from-toc">2</h3></td>
             <td><code>data_store_requirement</code></td>
             <td>
                 <code><a class='link' href='#Requirement'>Requirement</a></code>
@@ -1587,7 +1587,7 @@ values. This field is required.</p>
 
 </td>
         </tr><tr id="KeySystemProperties.license_session_types">
-            <td>3</td>
+            <td><h3 id="KeySystemProperties.license_session_types" class="add-link hide-from-toc">3</h3></td>
             <td><code>license_session_types</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#LicenseSessionType'>LicenseSessionType</a>&gt;</code>
@@ -1597,7 +1597,7 @@ and the list must not be empty.</p>
 
 </td>
         </tr><tr id="KeySystemProperties.init_data_types">
-            <td>4</td>
+            <td><h3 id="KeySystemProperties.init_data_types" class="add-link hide-from-toc">4</h3></td>
             <td><code>init_data_types</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -1607,7 +1607,7 @@ list must not be empty.</p>
 
 </td>
         </tr><tr id="KeySystemProperties.encryption_schemes">
-            <td>5</td>
+            <td><h3 id="KeySystemProperties.encryption_schemes" class="add-link hide-from-toc">5</h3></td>
             <td><code>encryption_schemes</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -1628,8 +1628,8 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ContentDecryptionModule_SetServerCertificate_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ContentDecryptionModule_SetServerCertificate_Result.response">
+            <td><h3 id="ContentDecryptionModule_SetServerCertificate_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ContentDecryptionModule_SetServerCertificate_Response'>ContentDecryptionModule_SetServerCertificate_Response</a></code>
@@ -1637,7 +1637,7 @@ the list must not be empty.</p>
             <td>
 </td>
         </tr><tr id="ContentDecryptionModule_SetServerCertificate_Result.err">
-            <td>2</td>
+            <td><h3 id="ContentDecryptionModule_SetServerCertificate_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1652,8 +1652,8 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="KeySystem_AddDataStore_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="KeySystem_AddDataStore_Result.response">
+            <td><h3 id="KeySystem_AddDataStore_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeySystem_AddDataStore_Response'>KeySystem_AddDataStore_Response</a></code>
@@ -1661,7 +1661,7 @@ the list must not be empty.</p>
             <td>
 </td>
         </tr><tr id="KeySystem_AddDataStore_Result.err">
-            <td>2</td>
+            <td><h3 id="KeySystem_AddDataStore_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1676,8 +1676,8 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_GenerateLicenseRelease_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_GenerateLicenseRelease_Result.response">
+            <td><h3 id="LicenseSession_GenerateLicenseRelease_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LicenseSession_GenerateLicenseRelease_Response'>LicenseSession_GenerateLicenseRelease_Response</a></code>
@@ -1685,7 +1685,7 @@ the list must not be empty.</p>
             <td>
 </td>
         </tr><tr id="LicenseSession_GenerateLicenseRelease_Result.err">
-            <td>2</td>
+            <td><h3 id="LicenseSession_GenerateLicenseRelease_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1700,8 +1700,8 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_GenerateLicenseRequest_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_GenerateLicenseRequest_Result.response">
+            <td><h3 id="LicenseSession_GenerateLicenseRequest_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LicenseSession_GenerateLicenseRequest_Response'>LicenseSession_GenerateLicenseRequest_Response</a></code>
@@ -1709,7 +1709,7 @@ the list must not be empty.</p>
             <td>
 </td>
         </tr><tr id="LicenseSession_GenerateLicenseRequest_Result.err">
-            <td>2</td>
+            <td><h3 id="LicenseSession_GenerateLicenseRequest_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1724,8 +1724,8 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_ProcessLicenseResponse_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_ProcessLicenseResponse_Result.response">
+            <td><h3 id="LicenseSession_ProcessLicenseResponse_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LicenseSession_ProcessLicenseResponse_Response'>LicenseSession_ProcessLicenseResponse_Response</a></code>
@@ -1733,7 +1733,7 @@ the list must not be empty.</p>
             <td>
 </td>
         </tr><tr id="LicenseSession_ProcessLicenseResponse_Result.err">
-            <td>2</td>
+            <td><h3 id="LicenseSession_ProcessLicenseResponse_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1756,7 +1756,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Features.HARDWARE_CRYPTO">
-            <td>HARDWARE_CRYPTO</td>
+            <td><h3 id="Features.HARDWARE_CRYPTO" class="add-link hide-from-toc">HARDWARE_CRYPTO</h3></td>
             <td>1</td>
             <td><p>All key management and crypto operations are performed in a hardware
 based trusted execution environment. If not set, a software
@@ -1764,7 +1764,7 @@ implementation is used.</p>
 
 </td>
         </tr><tr id="Features.SECURE_OUTPUT">
-            <td>SECURE_OUTPUT</td>
+            <td><h3 id="Features.SECURE_OUTPUT" class="add-link hide-from-toc">SECURE_OUTPUT</h3></td>
             <td>2</td>
             <td><p>Decrypted data can be written to hardware secure buffers.</p>
 

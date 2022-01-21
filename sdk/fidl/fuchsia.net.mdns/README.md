@@ -675,19 +675,19 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INVALID_SERVICE_NAME">
-            <td><code>INVALID_SERVICE_NAME</code></td>
+            <td><h3 id="Error.INVALID_SERVICE_NAME" class="add-link hide-from-toc">INVALID_SERVICE_NAME</h3></td>
             <td><code>1</code></td>
             <td><p>The specified service name is invalid.</p>
 
 </td>
         </tr><tr id="Error.INVALID_INSTANCE_NAME">
-            <td><code>INVALID_INSTANCE_NAME</code></td>
+            <td><h3 id="Error.INVALID_INSTANCE_NAME" class="add-link hide-from-toc">INVALID_INSTANCE_NAME</h3></td>
             <td><code>2</code></td>
             <td><p>The specified instance name is invalid.</p>
 
 </td>
         </tr><tr id="Error.ALREADY_PUBLISHED_ON_SUBNET">
-            <td><code>ALREADY_PUBLISHED_ON_SUBNET</code></td>
+            <td><h3 id="Error.ALREADY_PUBLISHED_ON_SUBNET" class="add-link hide-from-toc">ALREADY_PUBLISHED_ON_SUBNET</h3></td>
             <td><code>4</code></td>
             <td><p>The specified service instance is already being published by another
 host on the subnet. This result occurs when an initial probe discovers
@@ -695,7 +695,7 @@ a conflicting instance.</p>
 
 </td>
         </tr><tr id="Error.INVALID_MEDIA">
-            <td><code>INVALID_MEDIA</code></td>
+            <td><h3 id="Error.INVALID_MEDIA" class="add-link hide-from-toc">INVALID_MEDIA</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
@@ -712,20 +712,20 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PublicationCause.ANNOUNCEMENT">
-            <td><code>ANNOUNCEMENT</code></td>
+            <td><h3 id="PublicationCause.ANNOUNCEMENT" class="add-link hide-from-toc">ANNOUNCEMENT</h3></td>
             <td><code>1</code></td>
             <td><p>Indicates the publication is part of an initial announcement.</p>
 
 </td>
         </tr><tr id="PublicationCause.QUERY_MULTICAST_RESPONSE">
-            <td><code>QUERY_MULTICAST_RESPONSE</code></td>
+            <td><h3 id="PublicationCause.QUERY_MULTICAST_RESPONSE" class="add-link hide-from-toc">QUERY_MULTICAST_RESPONSE</h3></td>
             <td><code>2</code></td>
             <td><p>Indicates the publication is in response to a question that requests a
 multicast response.</p>
 
 </td>
         </tr><tr id="PublicationCause.QUERY_UNICAST_RESPONSE">
-            <td><code>QUERY_UNICAST_RESPONSE</code></td>
+            <td><h3 id="PublicationCause.QUERY_UNICAST_RESPONSE" class="add-link hide-from-toc">QUERY_UNICAST_RESPONSE</h3></td>
             <td><code>3</code></td>
             <td><p>Indicates the publication is in response to a question that requests a
 unicast response.</p>
@@ -744,13 +744,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ResourceType.PTR">
-            <td><code>PTR</code></td>
+            <td><h3 id="ResourceType.PTR" class="add-link hide-from-toc">PTR</h3></td>
             <td><code>12</code></td>
             <td><p>Domain name pointer.</p>
 
 </td>
         </tr><tr id="ResourceType.ANY">
-            <td><code>ANY</code></td>
+            <td><h3 id="ResourceType.ANY" class="add-link hide-from-toc">ANY</h3></td>
             <td><code>255</code></td>
             <td><p>Any (wildcard) type.</p>
 
@@ -773,7 +773,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceInstance.service">
-            <td>1</td>
+            <td><h3 id="ServiceInstance.service" class="add-link hide-from-toc">1</h3></td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#service_name'>service_name</a></code>
@@ -782,7 +782,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance.instance">
-            <td>2</td>
+            <td><h3 id="ServiceInstance.instance" class="add-link hide-from-toc">2</h3></td>
             <td><code>instance</code></td>
             <td>
                 <code><a class='link' href='#instance_name'>instance_name</a></code>
@@ -791,7 +791,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance.ipv4_endpoint">
-            <td>3</td>
+            <td><h3 id="ServiceInstance.ipv4_endpoint" class="add-link hide-from-toc">3</h3></td>
             <td><code>ipv4_endpoint</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4SocketAddress'>Ipv4SocketAddress</a></code>
@@ -800,7 +800,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance.ipv6_endpoint">
-            <td>4</td>
+            <td><h3 id="ServiceInstance.ipv6_endpoint" class="add-link hide-from-toc">4</h3></td>
             <td><code>ipv6_endpoint</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>
@@ -809,7 +809,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance.text">
-            <td>5</td>
+            <td><h3 id="ServiceInstance.text" class="add-link hide-from-toc">5</h3></td>
             <td><code>text</code></td>
             <td>
                 <code>vector&lt;string&gt;[256]</code>
@@ -818,7 +818,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance.srv_priority">
-            <td>6</td>
+            <td><h3 id="ServiceInstance.srv_priority" class="add-link hide-from-toc">6</h3></td>
             <td><code>srv_priority</code></td>
             <td>
                 <code>uint16</code>
@@ -828,7 +828,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance.srv_weight">
-            <td>7</td>
+            <td><h3 id="ServiceInstance.srv_weight" class="add-link hide-from-toc">7</h3></td>
             <td><code>srv_weight</code></td>
             <td>
                 <code>uint16</code>
@@ -838,7 +838,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance.target">
-            <td>8</td>
+            <td><h3 id="ServiceInstance.target" class="add-link hide-from-toc">8</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#host_name'>host_name</a></code>
@@ -860,7 +860,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceInstance2.service">
-            <td>1</td>
+            <td><h3 id="ServiceInstance2.service" class="add-link hide-from-toc">1</h3></td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#service_name'>service_name</a></code>
@@ -869,7 +869,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance2.instance">
-            <td>2</td>
+            <td><h3 id="ServiceInstance2.instance" class="add-link hide-from-toc">2</h3></td>
             <td><code>instance</code></td>
             <td>
                 <code><a class='link' href='#instance_name'>instance_name</a></code>
@@ -878,7 +878,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance2.ipv4_endpoint">
-            <td>3</td>
+            <td><h3 id="ServiceInstance2.ipv4_endpoint" class="add-link hide-from-toc">3</h3></td>
             <td><code>ipv4_endpoint</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4SocketAddress'>Ipv4SocketAddress</a></code>
@@ -887,7 +887,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance2.ipv6_endpoint">
-            <td>4</td>
+            <td><h3 id="ServiceInstance2.ipv6_endpoint" class="add-link hide-from-toc">4</h3></td>
             <td><code>ipv6_endpoint</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>
@@ -896,7 +896,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance2.text">
-            <td>5</td>
+            <td><h3 id="ServiceInstance2.text" class="add-link hide-from-toc">5</h3></td>
             <td><code>text</code></td>
             <td>
                 <code>vector&lt;string&gt;[256]</code>
@@ -905,7 +905,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance2.srv_priority">
-            <td>6</td>
+            <td><h3 id="ServiceInstance2.srv_priority" class="add-link hide-from-toc">6</h3></td>
             <td><code>srv_priority</code></td>
             <td>
                 <code>uint16</code>
@@ -915,7 +915,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance2.srv_weight">
-            <td>7</td>
+            <td><h3 id="ServiceInstance2.srv_weight" class="add-link hide-from-toc">7</h3></td>
             <td><code>srv_weight</code></td>
             <td>
                 <code>uint16</code>
@@ -925,7 +925,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="ServiceInstance2.target">
-            <td>8</td>
+            <td><h3 id="ServiceInstance2.target" class="add-link hide-from-toc">8</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#host_name'>host_name</a></code>
@@ -945,8 +945,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Publisher_PublishServiceInstance2_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Publisher_PublishServiceInstance2_Result.response">
+            <td><h3 id="Publisher_PublishServiceInstance2_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Publisher_PublishServiceInstance2_Response'>Publisher_PublishServiceInstance2_Response</a></code>
@@ -954,7 +954,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Publisher_PublishServiceInstance2_Result.err">
-            <td>2</td>
+            <td><h3 id="Publisher_PublishServiceInstance2_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -969,8 +969,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Publisher_PublishServiceInstance_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Publisher_PublishServiceInstance_Result.response">
+            <td><h3 id="Publisher_PublishServiceInstance_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Publisher_PublishServiceInstance_Response'>Publisher_PublishServiceInstance_Response</a></code>
@@ -978,7 +978,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Publisher_PublishServiceInstance_Result.err">
-            <td>2</td>
+            <td><h3 id="Publisher_PublishServiceInstance_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1002,13 +1002,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Media.WIRED">
-            <td>WIRED</td>
+            <td><h3 id="Media.WIRED" class="add-link hide-from-toc">WIRED</h3></td>
             <td>1</td>
             <td><p>Specifies wired interfaces.</p>
 
 </td>
         </tr><tr id="Media.WIRELESS">
-            <td>WIRELESS</td>
+            <td><h3 id="Media.WIRELESS" class="add-link hide-from-toc">WIRELESS</h3></td>
             <td>2</td>
             <td><p>Specifies wireless interfaces.</p>
 

@@ -152,7 +152,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INVALID_INPUT">
-            <td><code>INVALID_INPUT</code></td>
+            <td><h3 id="Error.INVALID_INPUT" class="add-link hide-from-toc">INVALID_INPUT</h3></td>
             <td><code>1</code></td>
             <td><p>The input provided to the API was outside of the valid range of input, or required
 parameters were missing from a table.</p>
@@ -175,7 +175,7 @@ parameters were missing from a table.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LightSensorData.rgbc">
-            <td>1</td>
+            <td><h3 id="LightSensorData.rgbc" class="add-link hide-from-toc">1</h3></td>
             <td><code>rgbc</code></td>
             <td>
                 <code><a class='link' href='#Rgbc'>Rgbc</a></code>
@@ -184,7 +184,7 @@ parameters were missing from a table.</p>
 
 </td>
         </tr><tr id="LightSensorData.calculated_lux">
-            <td>2</td>
+            <td><h3 id="LightSensorData.calculated_lux" class="add-link hide-from-toc">2</h3></td>
             <td><code>calculated_lux</code></td>
             <td>
                 <code>float32</code>
@@ -193,7 +193,7 @@ parameters were missing from a table.</p>
 
 </td>
         </tr><tr id="LightSensorData.correlated_color_temperature">
-            <td>3</td>
+            <td><h3 id="LightSensorData.correlated_color_temperature" class="add-link hide-from-toc">3</h3></td>
             <td><code>correlated_color_temperature</code></td>
             <td>
                 <code>float32</code>
@@ -213,8 +213,8 @@ parameters were missing from a table.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Calibrator_Calibrate_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Calibrator_Calibrate_Result.response">
+            <td><h3 id="Calibrator_Calibrate_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Calibrator_Calibrate_Response'>Calibrator_Calibrate_Response</a></code>
@@ -222,7 +222,7 @@ parameters were missing from a table.</p>
             <td>
 </td>
         </tr><tr id="Calibrator_Calibrate_Result.err">
-            <td>2</td>
+            <td><h3 id="Calibrator_Calibrate_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

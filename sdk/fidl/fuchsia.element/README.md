@@ -516,7 +516,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GetAnnotationsError.BUFFER_READ_FAILED">
-            <td><code>BUFFER_READ_FAILED</code></td>
+            <td><h3 id="GetAnnotationsError.BUFFER_READ_FAILED" class="add-link hide-from-toc">BUFFER_READ_FAILED</h3></td>
             <td><code>1</code></td>
             <td><p>The <code>AnnotationValue.buffer</code> of an annotation could not be read.</p>
 
@@ -534,7 +534,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PresentViewError.INVALID_ARGS">
-            <td><code>INVALID_ARGS</code></td>
+            <td><h3 id="PresentViewError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>1</code></td>
             <td><p>The provided <code>ViewSpec</code> is malformed.</p>
 
@@ -552,13 +552,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProposeElementError.INVALID_ARGS">
-            <td><code>INVALID_ARGS</code></td>
+            <td><h3 id="ProposeElementError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>1</code></td>
             <td><p>The element spec was malformed.</p>
 
 </td>
         </tr><tr id="ProposeElementError.NOT_FOUND">
-            <td><code>NOT_FOUND</code></td>
+            <td><h3 id="ProposeElementError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
             <td><code>2</code></td>
             <td><p>The element's component URL could not be resolved.</p>
 
@@ -576,13 +576,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UpdateAnnotationsError.INVALID_ARGS">
-            <td><code>INVALID_ARGS</code></td>
+            <td><h3 id="UpdateAnnotationsError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>1</code></td>
             <td><p>The arguments passed to <code>UpdateAnnotations</code> are malformed.</p>
 
 </td>
         </tr><tr id="UpdateAnnotationsError.TOO_MANY_ANNOTATIONS">
-            <td><code>TOO_MANY_ANNOTATIONS</code></td>
+            <td><h3 id="UpdateAnnotationsError.TOO_MANY_ANNOTATIONS" class="add-link hide-from-toc">TOO_MANY_ANNOTATIONS</h3></td>
             <td><code>2</code></td>
             <td><p>The total number of annotations will exceed <a class='link' href='#MAX_ANNOTATIONS_PER_ELEMENT'>MAX_ANNOTATIONS_PER_ELEMENT</a>
 as a result of updating the annotations.</p>
@@ -606,7 +606,7 @@ as a result of updating the annotations.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Spec.component_url">
-            <td>1</td>
+            <td><h3 id="Spec.component_url" class="add-link hide-from-toc">1</h3></td>
             <td><code>component_url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -615,7 +615,7 @@ as a result of updating the annotations.</p>
 
 </td>
         </tr><tr id="Spec.annotations">
-            <td>2</td>
+            <td><h3 id="Spec.annotations" class="add-link hide-from-toc">2</h3></td>
             <td><code>annotations</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
@@ -624,7 +624,7 @@ as a result of updating the annotations.</p>
 
 </td>
         </tr><tr id="Spec.additional_services">
-            <td>3</td>
+            <td><h3 id="Spec.additional_services" class="add-link hide-from-toc">3</h3></td>
             <td><code>additional_services</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList'>ServiceList</a></code>
@@ -633,7 +633,7 @@ as a result of updating the annotations.</p>
 
 </td>
         </tr><tr id="Spec.arguments">
-            <td>4</td>
+            <td><h3 id="Spec.arguments" class="add-link hide-from-toc">4</h3></td>
             <td><code>arguments</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -655,7 +655,7 @@ as a result of updating the annotations.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ViewSpec.view_holder_token">
-            <td>1</td>
+            <td><h3 id="ViewSpec.view_holder_token" class="add-link hide-from-toc">1</h3></td>
             <td><code>view_holder_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
@@ -665,7 +665,7 @@ Flatland views.</p>
 
 </td>
         </tr><tr id="ViewSpec.view_ref">
-            <td>2</td>
+            <td><h3 id="ViewSpec.view_ref" class="add-link hide-from-toc">2</h3></td>
             <td><code>view_ref</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
@@ -675,7 +675,7 @@ views.</p>
 
 </td>
         </tr><tr id="ViewSpec.viewport_creation_token">
-            <td>4</td>
+            <td><h3 id="ViewSpec.viewport_creation_token" class="add-link hide-from-toc">4</h3></td>
             <td><code>viewport_creation_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
@@ -685,7 +685,7 @@ unset for Gfx views.</p>
 
 </td>
         </tr><tr id="ViewSpec.annotations">
-            <td>3</td>
+            <td><h3 id="ViewSpec.annotations" class="add-link hide-from-toc">3</h3></td>
             <td><code>annotations</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
@@ -713,8 +713,8 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationController_GetAnnotations_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationController_GetAnnotations_Result.response">
+            <td><h3 id="AnnotationController_GetAnnotations_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_GetAnnotations_Response'>AnnotationController_GetAnnotations_Response</a></code>
@@ -722,7 +722,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
 </td>
         </tr><tr id="AnnotationController_GetAnnotations_Result.err">
-            <td>2</td>
+            <td><h3 id="AnnotationController_GetAnnotations_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetAnnotationsError'>GetAnnotationsError</a></code>
@@ -737,8 +737,8 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationController_UpdateAnnotations_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationController_UpdateAnnotations_Result.response">
+            <td><h3 id="AnnotationController_UpdateAnnotations_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_UpdateAnnotations_Response'>AnnotationController_UpdateAnnotations_Response</a></code>
@@ -746,7 +746,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
 </td>
         </tr><tr id="AnnotationController_UpdateAnnotations_Result.err">
-            <td>2</td>
+            <td><h3 id="AnnotationController_UpdateAnnotations_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateAnnotationsError'>UpdateAnnotationsError</a></code>
@@ -763,8 +763,8 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationValue.text">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationValue.text">
+            <td><h3 id="AnnotationValue.text" class="add-link hide-from-toc">1</h3></td>
             <td><code>text</code></td>
             <td>
                 <code>string</code>
@@ -772,7 +772,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
 </td>
         </tr><tr id="AnnotationValue.buffer">
-            <td>2</td>
+            <td><h3 id="AnnotationValue.buffer" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -787,8 +787,8 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GraphicalPresenter_PresentView_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GraphicalPresenter_PresentView_Result.response">
+            <td><h3 id="GraphicalPresenter_PresentView_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#GraphicalPresenter_PresentView_Response'>GraphicalPresenter_PresentView_Response</a></code>
@@ -796,7 +796,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
 </td>
         </tr><tr id="GraphicalPresenter_PresentView_Result.err">
-            <td>2</td>
+            <td><h3 id="GraphicalPresenter_PresentView_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PresentViewError'>PresentViewError</a></code>
@@ -811,8 +811,8 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Manager_ProposeElement_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Manager_ProposeElement_Result.response">
+            <td><h3 id="Manager_ProposeElement_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Manager_ProposeElement_Response'>Manager_ProposeElement_Response</a></code>
@@ -820,7 +820,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>
 </td>
         </tr><tr id="Manager_ProposeElement_Result.err">
-            <td>2</td>
+            <td><h3 id="Manager_ProposeElement_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ProposeElementError'>ProposeElementError</a></code>

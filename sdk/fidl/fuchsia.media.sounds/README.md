@@ -204,19 +204,19 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PlaySoundError.NO_SUCH_SOUND">
-            <td><code>NO_SUCH_SOUND</code></td>
+            <td><h3 id="PlaySoundError.NO_SUCH_SOUND" class="add-link hide-from-toc">NO_SUCH_SOUND</h3></td>
             <td><code>1</code></td>
             <td><p>The <code>id</code> passed to <code>PlaySound</code> is not recognized.</p>
 
 </td>
         </tr><tr id="PlaySoundError.RENDERER_FAILED">
-            <td><code>RENDERER_FAILED</code></td>
+            <td><h3 id="PlaySoundError.RENDERER_FAILED" class="add-link hide-from-toc">RENDERER_FAILED</h3></td>
             <td><code>2</code></td>
             <td><p>Underlying audio renderer failed.</p>
 
 </td>
         </tr><tr id="PlaySoundError.STOPPED">
-            <td><code>STOPPED</code></td>
+            <td><h3 id="PlaySoundError.STOPPED" class="add-link hide-from-toc">STOPPED</h3></td>
             <td><code>3</code></td>
             <td><p>Playback of the sound was interrupted by a |StopPlayingSound| method call.</p>
 
@@ -235,8 +235,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Player_AddSoundFromFile_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Player_AddSoundFromFile_Result.response">
+            <td><h3 id="Player_AddSoundFromFile_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Player_AddSoundFromFile_Response'>Player_AddSoundFromFile_Response</a></code>
@@ -244,7 +244,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Player_AddSoundFromFile_Result.err">
-            <td>2</td>
+            <td><h3 id="Player_AddSoundFromFile_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -259,8 +259,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Player_PlaySound_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Player_PlaySound_Result.response">
+            <td><h3 id="Player_PlaySound_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Player_PlaySound_Response'>Player_PlaySound_Response</a></code>
@@ -268,7 +268,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Player_PlaySound_Result.err">
-            <td>2</td>
+            <td><h3 id="Player_PlaySound_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PlaySoundError'>PlaySoundError</a></code>

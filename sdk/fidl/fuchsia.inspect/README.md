@@ -136,7 +136,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TreeContent.buffer">
-            <td>1</td>
+            <td><h3 id="TreeContent.buffer" class="add-link hide-from-toc">1</h3></td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>

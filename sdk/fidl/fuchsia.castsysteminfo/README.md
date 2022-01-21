@@ -71,13 +71,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.ERR_NO_SYSTEM_INFO">
-            <td><code>ERR_NO_SYSTEM_INFO</code></td>
+            <td><h3 id="ErrorCode.ERR_NO_SYSTEM_INFO" class="add-link hide-from-toc">ERR_NO_SYSTEM_INFO</h3></td>
             <td><code>1</code></td>
             <td><p>Error when there is no system info available.</p>
 
 </td>
         </tr><tr id="ErrorCode.ERR_INTERNAL">
-            <td><code>ERR_INTERNAL</code></td>
+            <td><h3 id="ErrorCode.ERR_INTERNAL" class="add-link hide-from-toc">ERR_INTERNAL</h3></td>
             <td><code>2</code></td>
             <td><p>Generic error.</p>
 
@@ -103,7 +103,7 @@ don't change unless there is a factory reset.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SystemInfo.local_device_id">
-            <td>1</td>
+            <td><h3 id="SystemInfo.local_device_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>local_device_id</code></td>
             <td>
                 <code>string</code>
@@ -113,7 +113,7 @@ Used by the Home app as the device identifier and for MDNS record matching.</p>
 
 </td>
         </tr><tr id="SystemInfo.cloud_device_id">
-            <td>2</td>
+            <td><h3 id="SystemInfo.cloud_device_id" class="add-link hide-from-toc">2</h3></td>
             <td><code>cloud_device_id</code></td>
             <td>
                 <code>string</code>
@@ -135,8 +135,8 @@ the command is accepted and consumed by the device.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetSystemInfo_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetSystemInfo_Result.response">
+            <td><h3 id="Provider_GetSystemInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_GetSystemInfo_Response'>Provider_GetSystemInfo_Response</a></code>
@@ -144,7 +144,7 @@ the command is accepted and consumed by the device.</p>
             <td>
 </td>
         </tr><tr id="Provider_GetSystemInfo_Result.err">
-            <td>2</td>
+            <td><h3 id="Provider_GetSystemInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>

@@ -1167,7 +1167,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RealmBuilderError.NODE_BEHIND_CHILD_DECL">
-            <td><code>NODE_BEHIND_CHILD_DECL</code></td>
+            <td><h3 id="RealmBuilderError.NODE_BEHIND_CHILD_DECL" class="add-link hide-from-toc">NODE_BEHIND_CHILD_DECL</h3></td>
             <td><code>0</code></td>
             <td><p>An attempt was made to interact with a component declaration for a
 component which is located behind a child declaration, and is thus not
@@ -1175,113 +1175,113 @@ directly available to RealmBuilder.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.NO_SUCH_CHILD">
-            <td><code>NO_SUCH_CHILD</code></td>
+            <td><h3 id="RealmBuilderError.NO_SUCH_CHILD" class="add-link hide-from-toc">NO_SUCH_CHILD</h3></td>
             <td><code>1</code></td>
             <td><p>An attempt was made to retrieve a child of a component which does not
 exist.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.ROOT_CANNOT_BE_SET_TO_URL">
-            <td><code>ROOT_CANNOT_BE_SET_TO_URL</code></td>
+            <td><h3 id="RealmBuilderError.ROOT_CANNOT_BE_SET_TO_URL" class="add-link hide-from-toc">ROOT_CANNOT_BE_SET_TO_URL</h3></td>
             <td><code>2</code></td>
             <td><p>The root component cannot have a URL-based source.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.ROOT_CANNOT_BE_EAGER">
-            <td><code>ROOT_CANNOT_BE_EAGER</code></td>
+            <td><h3 id="RealmBuilderError.ROOT_CANNOT_BE_EAGER" class="add-link hide-from-toc">ROOT_CANNOT_BE_EAGER</h3></td>
             <td><code>3</code></td>
             <td><p>The root component cannot be marked as eager.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.BAD_FIDL">
-            <td><code>BAD_FIDL</code></td>
+            <td><h3 id="RealmBuilderError.BAD_FIDL" class="add-link hide-from-toc">BAD_FIDL</h3></td>
             <td><code>4</code></td>
             <td><p>RealmBuilder failed to parse the FIDL from one of the arguments.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.MISSING_FIELD">
-            <td><code>MISSING_FIELD</code></td>
+            <td><h3 id="RealmBuilderError.MISSING_FIELD" class="add-link hide-from-toc">MISSING_FIELD</h3></td>
             <td><code>5</code></td>
             <td><p>A required field was missing in the input.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.ROUTE_TARGETS_EMPTY">
-            <td><code>ROUTE_TARGETS_EMPTY</code></td>
+            <td><h3 id="RealmBuilderError.ROUTE_TARGETS_EMPTY" class="add-link hide-from-toc">ROUTE_TARGETS_EMPTY</h3></td>
             <td><code>6</code></td>
             <td><p>The set of targets for a route is not allowed to be empty.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.MISSING_ROUTE_SOURCE">
-            <td><code>MISSING_ROUTE_SOURCE</code></td>
+            <td><h3 id="RealmBuilderError.MISSING_ROUTE_SOURCE" class="add-link hide-from-toc">MISSING_ROUTE_SOURCE</h3></td>
             <td><code>7</code></td>
             <td><p>The source for the route does not exist.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.MISSING_ROUTE_TARGET">
-            <td><code>MISSING_ROUTE_TARGET</code></td>
+            <td><h3 id="RealmBuilderError.MISSING_ROUTE_TARGET" class="add-link hide-from-toc">MISSING_ROUTE_TARGET</h3></td>
             <td><code>8</code></td>
             <td><p>A target for the route does not exist.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.ROUTE_SOURCE_AND_TARGET_MATCH">
-            <td><code>ROUTE_SOURCE_AND_TARGET_MATCH</code></td>
+            <td><h3 id="RealmBuilderError.ROUTE_SOURCE_AND_TARGET_MATCH" class="add-link hide-from-toc">ROUTE_SOURCE_AND_TARGET_MATCH</h3></td>
             <td><code>9</code></td>
             <td><p>A target for the route is equal to the source, and it is impossible to
 route a component's capability to itself.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.VALIDATION_ERROR">
-            <td><code>VALIDATION_ERROR</code></td>
+            <td><h3 id="RealmBuilderError.VALIDATION_ERROR" class="add-link hide-from-toc">VALIDATION_ERROR</h3></td>
             <td><code>10</code></td>
             <td><p>A component manifest has failed validation.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.UNABLE_TO_EXPOSE">
-            <td><code>UNABLE_TO_EXPOSE</code></td>
+            <td><h3 id="RealmBuilderError.UNABLE_TO_EXPOSE" class="add-link hide-from-toc">UNABLE_TO_EXPOSE</h3></td>
             <td><code>11</code></td>
             <td><p>The requested route is impossible because the capability type cannot be
 exposed.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.STORAGE_SOURCE_INVALID">
-            <td><code>STORAGE_SOURCE_INVALID</code></td>
+            <td><h3 id="RealmBuilderError.STORAGE_SOURCE_INVALID" class="add-link hide-from-toc">STORAGE_SOURCE_INVALID</h3></td>
             <td><code>12</code></td>
             <td><p>The source of the route is invalid because currently &quot;above root&quot; is the
 only supported source for storage capabilities.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.MONIKER_NOT_FOUND">
-            <td><code>MONIKER_NOT_FOUND</code></td>
+            <td><h3 id="RealmBuilderError.MONIKER_NOT_FOUND" class="add-link hide-from-toc">MONIKER_NOT_FOUND</h3></td>
             <td><code>13</code></td>
             <td><p>There is no component in this realm with the given moniker.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.PKG_DIR_ALREADY_SET">
-            <td><code>PKG_DIR_ALREADY_SET</code></td>
+            <td><h3 id="RealmBuilderError.PKG_DIR_ALREADY_SET" class="add-link hide-from-toc">PKG_DIR_ALREADY_SET</h3></td>
             <td><code>14</code></td>
             <td><p>The package directory has already been set for this connection.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.PKG_DIR_NOT_SET">
-            <td><code>PKG_DIR_NOT_SET</code></td>
+            <td><h3 id="RealmBuilderError.PKG_DIR_NOT_SET" class="add-link hide-from-toc">PKG_DIR_NOT_SET</h3></td>
             <td><code>15</code></td>
             <td><p>Unable to load component from package, the package dir is not set.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.PKG_DIR_IO_ERROR">
-            <td><code>PKG_DIR_IO_ERROR</code></td>
+            <td><h3 id="RealmBuilderError.PKG_DIR_IO_ERROR" class="add-link hide-from-toc">PKG_DIR_IO_ERROR</h3></td>
             <td><code>16</code></td>
             <td><p>Failed to load component from package due to IO error.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.FAILED_TO_LOAD_COMPONENT_DECL">
-            <td><code>FAILED_TO_LOAD_COMPONENT_DECL</code></td>
+            <td><h3 id="RealmBuilderError.FAILED_TO_LOAD_COMPONENT_DECL" class="add-link hide-from-toc">FAILED_TO_LOAD_COMPONENT_DECL</h3></td>
             <td><code>17</code></td>
             <td><p>Failed to load the component decl.</p>
 
 </td>
         </tr><tr id="RealmBuilderError.INVALID_CAPABILITY_FROM_DEBUG">
-            <td><code>INVALID_CAPABILITY_FROM_DEBUG</code></td>
+            <td><h3 id="RealmBuilderError.INVALID_CAPABILITY_FROM_DEBUG" class="add-link hide-from-toc">INVALID_CAPABILITY_FROM_DEBUG</h3></td>
             <td><code>18</code></td>
             <td><p>An invalid capability was requested from the &quot;debug&quot; route endpoint.</p>
 <p>Only protocols may be requested from the &quot;debug&quot; route endpoint in
@@ -1303,33 +1303,33 @@ name earlier in this file is removed.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RealmBuilderError2.CHILD_ALREADY_EXISTS">
-            <td><code>CHILD_ALREADY_EXISTS</code></td>
+            <td><h3 id="RealmBuilderError2.CHILD_ALREADY_EXISTS" class="add-link hide-from-toc">CHILD_ALREADY_EXISTS</h3></td>
             <td><code>0</code></td>
             <td><p>Child cannot be added to the realm, as there is already a child in the
 realm with that name.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.INVALID_MANIFEST_EXTENSION">
-            <td><code>INVALID_MANIFEST_EXTENSION</code></td>
+            <td><h3 id="RealmBuilderError2.INVALID_MANIFEST_EXTENSION" class="add-link hide-from-toc">INVALID_MANIFEST_EXTENSION</h3></td>
             <td><code>1</code></td>
             <td><p>A legacy component URL was given to <code>AddChild</code>, or a modern component
 url was given to <code>AddLegacyChild</code>.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.INVALID_COMPONENT_DECL">
-            <td><code>INVALID_COMPONENT_DECL</code></td>
+            <td><h3 id="RealmBuilderError2.INVALID_COMPONENT_DECL" class="add-link hide-from-toc">INVALID_COMPONENT_DECL</h3></td>
             <td><code>2</code></td>
             <td><p>A component declaration failed validation.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.NO_SUCH_CHILD">
-            <td><code>NO_SUCH_CHILD</code></td>
+            <td><h3 id="RealmBuilderError2.NO_SUCH_CHILD" class="add-link hide-from-toc">NO_SUCH_CHILD</h3></td>
             <td><code>3</code></td>
             <td><p>The referenced child does not exist.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.CHILD_DECL_NOT_VISIBLE">
-            <td><code>CHILD_DECL_NOT_VISIBLE</code></td>
+            <td><h3 id="RealmBuilderError2.CHILD_DECL_NOT_VISIBLE" class="add-link hide-from-toc">CHILD_DECL_NOT_VISIBLE</h3></td>
             <td><code>4</code></td>
             <td><p>The component declaration for the referenced child cannot be viewed nor
 manipulated by RealmBuilder, because the child was added to the realm
@@ -1337,70 +1337,70 @@ using an URL that was neither a relative nor a legacy URL.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.NO_SUCH_SOURCE">
-            <td><code>NO_SUCH_SOURCE</code></td>
+            <td><h3 id="RealmBuilderError2.NO_SUCH_SOURCE" class="add-link hide-from-toc">NO_SUCH_SOURCE</h3></td>
             <td><code>5</code></td>
             <td><p>The source does not exist.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.NO_SUCH_TARGET">
-            <td><code>NO_SUCH_TARGET</code></td>
+            <td><h3 id="RealmBuilderError2.NO_SUCH_TARGET" class="add-link hide-from-toc">NO_SUCH_TARGET</h3></td>
             <td><code>6</code></td>
             <td><p>A target does not exist.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.CAPABILITIES_EMPTY">
-            <td><code>CAPABILITIES_EMPTY</code></td>
+            <td><h3 id="RealmBuilderError2.CAPABILITIES_EMPTY" class="add-link hide-from-toc">CAPABILITIES_EMPTY</h3></td>
             <td><code>7</code></td>
             <td><p>The <code>capabilities</code> field is empty.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.TARGETS_EMPTY">
-            <td><code>TARGETS_EMPTY</code></td>
+            <td><h3 id="RealmBuilderError2.TARGETS_EMPTY" class="add-link hide-from-toc">TARGETS_EMPTY</h3></td>
             <td><code>8</code></td>
             <td><p>The <code>targets</code> field is empty.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.SOURCE_AND_TARGET_MATCH">
-            <td><code>SOURCE_AND_TARGET_MATCH</code></td>
+            <td><h3 id="RealmBuilderError2.SOURCE_AND_TARGET_MATCH" class="add-link hide-from-toc">SOURCE_AND_TARGET_MATCH</h3></td>
             <td><code>9</code></td>
             <td><p>The <code>from</code> value is equal to one of the elements in <code>to</code>.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.DECL_NOT_FOUND">
-            <td><code>DECL_NOT_FOUND</code></td>
+            <td><h3 id="RealmBuilderError2.DECL_NOT_FOUND" class="add-link hide-from-toc">DECL_NOT_FOUND</h3></td>
             <td><code>10</code></td>
             <td><p>The test package does not contain the component declaration referenced
 by a relative URL.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.DECL_READ_ERROR">
-            <td><code>DECL_READ_ERROR</code></td>
+            <td><h3 id="RealmBuilderError2.DECL_READ_ERROR" class="add-link hide-from-toc">DECL_READ_ERROR</h3></td>
             <td><code>11</code></td>
             <td><p>Encountered an I/O error when attempting to read a component declaration
 referenced by a relative URL from the test package.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.BUILD_ALREADY_CALLED">
-            <td><code>BUILD_ALREADY_CALLED</code></td>
+            <td><h3 id="RealmBuilderError2.BUILD_ALREADY_CALLED" class="add-link hide-from-toc">BUILD_ALREADY_CALLED</h3></td>
             <td><code>12</code></td>
             <td><p>The <code>Build</code> function has been called multiple times on this channel.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.CAPABILITY_INVALID">
-            <td><code>CAPABILITY_INVALID</code></td>
+            <td><h3 id="RealmBuilderError2.CAPABILITY_INVALID" class="add-link hide-from-toc">CAPABILITY_INVALID</h3></td>
             <td><code>13</code></td>
             <td><p>A capability is invalid. This may occur if a required field is empty or
 if an unsupported type is received.</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.INVALID_CHILD_REALM_HANDLE">
-            <td><code>INVALID_CHILD_REALM_HANDLE</code></td>
+            <td><h3 id="RealmBuilderError2.INVALID_CHILD_REALM_HANDLE" class="add-link hide-from-toc">INVALID_CHILD_REALM_HANDLE</h3></td>
             <td><code>14</code></td>
             <td><p>The handle the client provided for the child realm is not usable</p>
 
 </td>
         </tr><tr id="RealmBuilderError2.IMMUTABLE_PROGRAM">
-            <td><code>IMMUTABLE_PROGRAM</code></td>
+            <td><h3 id="RealmBuilderError2.IMMUTABLE_PROGRAM" class="add-link hide-from-toc">IMMUTABLE_PROGRAM</h3></td>
             <td><code>15</code></td>
             <td><p><code>ReplaceComponentDecl</code> was called on a legacy or local component with a
 program declaration that did not match the one from the old component
@@ -1427,7 +1427,7 @@ to.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CapabilityRoute.capability">
-            <td>1</td>
+            <td><h3 id="CapabilityRoute.capability" class="add-link hide-from-toc">1</h3></td>
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#Capability'>Capability</a></code>
@@ -1436,7 +1436,7 @@ to.</p>
 
 </td>
         </tr><tr id="CapabilityRoute.source">
-            <td>2</td>
+            <td><h3 id="CapabilityRoute.source" class="add-link hide-from-toc">2</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#RouteEndpoint'>RouteEndpoint</a></code>
@@ -1445,7 +1445,7 @@ to.</p>
 
 </td>
         </tr><tr id="CapabilityRoute.targets">
-            <td>3</td>
+            <td><h3 id="CapabilityRoute.targets" class="add-link hide-from-toc">3</h3></td>
             <td><code>targets</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#RouteEndpoint'>RouteEndpoint</a>&gt;[100]</code>
@@ -1454,7 +1454,7 @@ to.</p>
 
 </td>
         </tr><tr id="CapabilityRoute.force_route">
-            <td>4</td>
+            <td><h3 id="CapabilityRoute.force_route" class="add-link hide-from-toc">4</h3></td>
             <td><code>force_route</code></td>
             <td>
                 <code>bool</code>
@@ -1478,7 +1478,7 @@ will not be modified.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ChildOptions.startup">
-            <td>1</td>
+            <td><h3 id="ChildOptions.startup" class="add-link hide-from-toc">1</h3></td>
             <td><code>startup</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#StartupMode'>StartupMode</a></code>
@@ -1486,7 +1486,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="ChildOptions.environment">
-            <td>2</td>
+            <td><h3 id="ChildOptions.environment" class="add-link hide-from-toc">2</h3></td>
             <td><code>environment</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1494,7 +1494,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="ChildOptions.on_terminate">
-            <td>3</td>
+            <td><h3 id="ChildOptions.on_terminate" class="add-link hide-from-toc">3</h3></td>
             <td><code>on_terminate</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#OnTerminate'>OnTerminate</a></code>
@@ -1515,7 +1515,7 @@ will not be modified.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Directory.name">
-            <td>1</td>
+            <td><h3 id="Directory.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1523,7 +1523,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="Directory.as">
-            <td>2</td>
+            <td><h3 id="Directory.as" class="add-link hide-from-toc">2</h3></td>
             <td><code>as</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1531,7 +1531,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="Directory.type">
-            <td>3</td>
+            <td><h3 id="Directory.type" class="add-link hide-from-toc">3</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#DependencyType'>DependencyType</a></code>
@@ -1539,7 +1539,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="Directory.subdir">
-            <td>4</td>
+            <td><h3 id="Directory.subdir" class="add-link hide-from-toc">4</h3></td>
             <td><code>subdir</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1547,7 +1547,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="Directory.rights">
-            <td>5</td>
+            <td><h3 id="Directory.rights" class="add-link hide-from-toc">5</h3></td>
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
@@ -1555,7 +1555,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="Directory.path">
-            <td>6</td>
+            <td><h3 id="Directory.path" class="add-link hide-from-toc">6</h3></td>
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1576,7 +1576,7 @@ will not be modified.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DirectoryCapability.name">
-            <td>1</td>
+            <td><h3 id="DirectoryCapability.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string[100]</code>
@@ -1584,7 +1584,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="DirectoryCapability.path">
-            <td>2</td>
+            <td><h3 id="DirectoryCapability.path" class="add-link hide-from-toc">2</h3></td>
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1592,7 +1592,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="DirectoryCapability.rights">
-            <td>3</td>
+            <td><h3 id="DirectoryCapability.rights" class="add-link hide-from-toc">3</h3></td>
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
@@ -1613,7 +1613,7 @@ will not be modified.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Event.name">
-            <td>1</td>
+            <td><h3 id="Event.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1621,7 +1621,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="Event.as">
-            <td>2</td>
+            <td><h3 id="Event.as" class="add-link hide-from-toc">2</h3></td>
             <td><code>as</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1629,7 +1629,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="Event.mode">
-            <td>3</td>
+            <td><h3 id="Event.mode" class="add-link hide-from-toc">3</h3></td>
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#EventMode'>EventMode</a></code>
@@ -1637,7 +1637,7 @@ will not be modified.</p>
             <td>
 </td>
         </tr><tr id="Event.filter">
-            <td>4</td>
+            <td><h3 id="Event.filter" class="add-link hide-from-toc">4</h3></td>
             <td><code>filter</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
@@ -1659,7 +1659,7 @@ capabilities to the framework.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MockComponentStartInfo.ns">
-            <td>1</td>
+            <td><h3 id="MockComponentStartInfo.ns" class="add-link hide-from-toc">1</h3></td>
             <td><code>ns</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentNamespaceEntry'>ComponentNamespaceEntry</a>&gt;[32]</code>
@@ -1667,7 +1667,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="MockComponentStartInfo.outgoing_dir">
-            <td>2</td>
+            <td><h3 id="MockComponentStartInfo.outgoing_dir" class="add-link hide-from-toc">2</h3></td>
             <td><code>outgoing_dir</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
@@ -1688,7 +1688,7 @@ capabilities to the framework.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Protocol.name">
-            <td>1</td>
+            <td><h3 id="Protocol.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1696,7 +1696,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Protocol.as">
-            <td>2</td>
+            <td><h3 id="Protocol.as" class="add-link hide-from-toc">2</h3></td>
             <td><code>as</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1704,7 +1704,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Protocol.type">
-            <td>3</td>
+            <td><h3 id="Protocol.type" class="add-link hide-from-toc">3</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#DependencyType'>DependencyType</a></code>
@@ -1712,7 +1712,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Protocol.path">
-            <td>4</td>
+            <td><h3 id="Protocol.path" class="add-link hide-from-toc">4</h3></td>
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1733,7 +1733,7 @@ capabilities to the framework.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProtocolCapability.name">
-            <td>1</td>
+            <td><h3 id="ProtocolCapability.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string[100]</code>
@@ -1754,7 +1754,7 @@ capabilities to the framework.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Service.name">
-            <td>1</td>
+            <td><h3 id="Service.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1762,7 +1762,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Service.as">
-            <td>2</td>
+            <td><h3 id="Service.as" class="add-link hide-from-toc">2</h3></td>
             <td><code>as</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1770,7 +1770,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Service.path">
-            <td>3</td>
+            <td><h3 id="Service.path" class="add-link hide-from-toc">3</h3></td>
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1791,7 +1791,7 @@ capabilities to the framework.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceCapability.name">
-            <td>1</td>
+            <td><h3 id="ServiceCapability.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string[100]</code>
@@ -1812,7 +1812,7 @@ capabilities to the framework.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Storage.name">
-            <td>1</td>
+            <td><h3 id="Storage.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1820,7 +1820,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Storage.as">
-            <td>2</td>
+            <td><h3 id="Storage.as" class="add-link hide-from-toc">2</h3></td>
             <td><code>as</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1828,7 +1828,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Storage.path">
-            <td>3</td>
+            <td><h3 id="Storage.path" class="add-link hide-from-toc">3</h3></td>
             <td><code>path</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -1849,7 +1849,7 @@ capabilities to the framework.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StorageCapability.name">
-            <td>1</td>
+            <td><h3 id="StorageCapability.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string[100]</code>
@@ -1857,7 +1857,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="StorageCapability.path">
-            <td>2</td>
+            <td><h3 id="StorageCapability.path" class="add-link hide-from-toc">2</h3></td>
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -1876,8 +1876,8 @@ capabilities to the framework.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Builder_Build_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Builder_Build_Result.response">
+            <td><h3 id="Builder_Build_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Builder_Build_Response'>Builder_Build_Response</a></code>
@@ -1885,7 +1885,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Builder_Build_Result.err">
-            <td>2</td>
+            <td><h3 id="Builder_Build_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -1901,8 +1901,8 @@ capabilities to the framework.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Capability.protocol">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Capability.protocol">
+            <td><h3 id="Capability.protocol" class="add-link hide-from-toc">1</h3></td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ProtocolCapability'>ProtocolCapability</a></code>
@@ -1910,7 +1910,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Capability.directory">
-            <td>2</td>
+            <td><h3 id="Capability.directory" class="add-link hide-from-toc">2</h3></td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#DirectoryCapability'>DirectoryCapability</a></code>
@@ -1918,7 +1918,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Capability.storage">
-            <td>3</td>
+            <td><h3 id="Capability.storage" class="add-link hide-from-toc">3</h3></td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#StorageCapability'>StorageCapability</a></code>
@@ -1926,7 +1926,7 @@ capabilities to the framework.</p>
             <td>
 </td>
         </tr><tr id="Capability.service">
-            <td>4</td>
+            <td><h3 id="Capability.service" class="add-link hide-from-toc">4</h3></td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#ServiceCapability'>ServiceCapability</a></code>
@@ -1944,8 +1944,8 @@ earlier in this file is removed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Capability2.protocol">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Capability2.protocol">
+            <td><h3 id="Capability2.protocol" class="add-link hide-from-toc">1</h3></td>
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#Protocol'>Protocol</a></code>
@@ -1953,7 +1953,7 @@ earlier in this file is removed.</p>
             <td>
 </td>
         </tr><tr id="Capability2.directory">
-            <td>2</td>
+            <td><h3 id="Capability2.directory" class="add-link hide-from-toc">2</h3></td>
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#Directory'>Directory</a></code>
@@ -1961,7 +1961,7 @@ earlier in this file is removed.</p>
             <td>
 </td>
         </tr><tr id="Capability2.storage">
-            <td>3</td>
+            <td><h3 id="Capability2.storage" class="add-link hide-from-toc">3</h3></td>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#Storage'>Storage</a></code>
@@ -1969,7 +1969,7 @@ earlier in this file is removed.</p>
             <td>
 </td>
         </tr><tr id="Capability2.service">
-            <td>4</td>
+            <td><h3 id="Capability2.service" class="add-link hide-from-toc">4</h3></td>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#Service'>Service</a></code>
@@ -1977,7 +1977,7 @@ earlier in this file is removed.</p>
             <td>
 </td>
         </tr><tr id="Capability2.event">
-            <td>5</td>
+            <td><h3 id="Capability2.event" class="add-link hide-from-toc">5</h3></td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#Event'>Event</a></code>
@@ -1995,8 +1995,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Component.decl">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Component.decl">
+            <td><h3 id="Component.decl" class="add-link hide-from-toc">1</h3></td>
             <td><code>decl</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Component'>Component</a></code>
@@ -2004,7 +2004,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Component.url">
-            <td>2</td>
+            <td><h3 id="Component.url" class="add-link hide-from-toc">2</h3></td>
             <td><code>url</code></td>
             <td>
                 <code>string[4096]</code>
@@ -2012,7 +2012,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Component.legacy_url">
-            <td>3</td>
+            <td><h3 id="Component.legacy_url" class="add-link hide-from-toc">3</h3></td>
             <td><code>legacy_url</code></td>
             <td>
                 <code>string[4096]</code>
@@ -2027,8 +2027,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_Commit_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_Commit_Result.response">
+            <td><h3 id="RealmBuilder_Commit_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilder_Commit_Response'>RealmBuilder_Commit_Response</a></code>
@@ -2036,7 +2036,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="RealmBuilder_Commit_Result.err">
-            <td>2</td>
+            <td><h3 id="RealmBuilder_Commit_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -2051,8 +2051,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_GetComponentDecl_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_GetComponentDecl_Result.response">
+            <td><h3 id="RealmBuilder_GetComponentDecl_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilder_GetComponentDecl_Response'>RealmBuilder_GetComponentDecl_Response</a></code>
@@ -2060,7 +2060,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="RealmBuilder_GetComponentDecl_Result.err">
-            <td>2</td>
+            <td><h3 id="RealmBuilder_GetComponentDecl_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -2075,8 +2075,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_Init_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_Init_Result.response">
+            <td><h3 id="RealmBuilder_Init_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilder_Init_Response'>RealmBuilder_Init_Response</a></code>
@@ -2084,7 +2084,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="RealmBuilder_Init_Result.err">
-            <td>2</td>
+            <td><h3 id="RealmBuilder_Init_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -2099,8 +2099,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_MarkAsEager_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_MarkAsEager_Result.response">
+            <td><h3 id="RealmBuilder_MarkAsEager_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilder_MarkAsEager_Response'>RealmBuilder_MarkAsEager_Response</a></code>
@@ -2108,7 +2108,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="RealmBuilder_MarkAsEager_Result.err">
-            <td>2</td>
+            <td><h3 id="RealmBuilder_MarkAsEager_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -2123,8 +2123,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_RouteCapability_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_RouteCapability_Result.response">
+            <td><h3 id="RealmBuilder_RouteCapability_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilder_RouteCapability_Response'>RealmBuilder_RouteCapability_Response</a></code>
@@ -2132,7 +2132,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="RealmBuilder_RouteCapability_Result.err">
-            <td>2</td>
+            <td><h3 id="RealmBuilder_RouteCapability_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -2147,8 +2147,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_SetComponent_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_SetComponent_Result.response">
+            <td><h3 id="RealmBuilder_SetComponent_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilder_SetComponent_Response'>RealmBuilder_SetComponent_Response</a></code>
@@ -2156,7 +2156,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="RealmBuilder_SetComponent_Result.err">
-            <td>2</td>
+            <td><h3 id="RealmBuilder_SetComponent_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -2171,8 +2171,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_SetMockComponent_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RealmBuilder_SetMockComponent_Result.response">
+            <td><h3 id="RealmBuilder_SetMockComponent_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilder_SetMockComponent_Response'>RealmBuilder_SetMockComponent_Response</a></code>
@@ -2180,7 +2180,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="RealmBuilder_SetMockComponent_Result.err">
-            <td>2</td>
+            <td><h3 id="RealmBuilder_SetMockComponent_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError'>RealmBuilderError</a></code>
@@ -2195,8 +2195,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddChildFromDecl_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddChildFromDecl_Result.response">
+            <td><h3 id="Realm_AddChildFromDecl_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddChildFromDecl_Response'>Realm_AddChildFromDecl_Response</a></code>
@@ -2204,7 +2204,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Realm_AddChildFromDecl_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_AddChildFromDecl_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -2219,8 +2219,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddChildRealm_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddChildRealm_Result.response">
+            <td><h3 id="Realm_AddChildRealm_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddChildRealm_Response'>Realm_AddChildRealm_Response</a></code>
@@ -2228,7 +2228,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Realm_AddChildRealm_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_AddChildRealm_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -2243,8 +2243,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddChild_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddChild_Result.response">
+            <td><h3 id="Realm_AddChild_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddChild_Response'>Realm_AddChild_Response</a></code>
@@ -2252,7 +2252,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Realm_AddChild_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_AddChild_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -2267,8 +2267,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddLegacyChild_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddLegacyChild_Result.response">
+            <td><h3 id="Realm_AddLegacyChild_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddLegacyChild_Response'>Realm_AddLegacyChild_Response</a></code>
@@ -2276,7 +2276,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Realm_AddLegacyChild_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_AddLegacyChild_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -2291,8 +2291,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddLocalChild_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddLocalChild_Result.response">
+            <td><h3 id="Realm_AddLocalChild_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddLocalChild_Response'>Realm_AddLocalChild_Response</a></code>
@@ -2300,7 +2300,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Realm_AddLocalChild_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_AddLocalChild_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -2315,8 +2315,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddRoute_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_AddRoute_Result.response">
+            <td><h3 id="Realm_AddRoute_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_AddRoute_Response'>Realm_AddRoute_Response</a></code>
@@ -2324,7 +2324,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Realm_AddRoute_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_AddRoute_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -2339,8 +2339,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_GetComponentDecl_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_GetComponentDecl_Result.response">
+            <td><h3 id="Realm_GetComponentDecl_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_GetComponentDecl_Response'>Realm_GetComponentDecl_Response</a></code>
@@ -2348,7 +2348,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Realm_GetComponentDecl_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_GetComponentDecl_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -2363,8 +2363,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_GetRealmDecl_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_GetRealmDecl_Result.response">
+            <td><h3 id="Realm_GetRealmDecl_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_GetRealmDecl_Response'>Realm_GetRealmDecl_Response</a></code>
@@ -2372,7 +2372,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Realm_GetRealmDecl_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_GetRealmDecl_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -2387,8 +2387,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ReadOnlyDirectory_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ReadOnlyDirectory_Result.response">
+            <td><h3 id="Realm_ReadOnlyDirectory_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_ReadOnlyDirectory_Response'>Realm_ReadOnlyDirectory_Response</a></code>
@@ -2396,7 +2396,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Realm_ReadOnlyDirectory_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_ReadOnlyDirectory_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -2411,8 +2411,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ReplaceComponentDecl_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ReplaceComponentDecl_Result.response">
+            <td><h3 id="Realm_ReplaceComponentDecl_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_ReplaceComponentDecl_Response'>Realm_ReplaceComponentDecl_Response</a></code>
@@ -2420,7 +2420,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Realm_ReplaceComponentDecl_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_ReplaceComponentDecl_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -2435,8 +2435,8 @@ be referenced in a child decl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ReplaceRealmDecl_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ReplaceRealmDecl_Result.response">
+            <td><h3 id="Realm_ReplaceRealmDecl_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_ReplaceRealmDecl_Response'>Realm_ReplaceRealmDecl_Response</a></code>
@@ -2444,7 +2444,7 @@ be referenced in a child decl.</p>
             <td>
 </td>
         </tr><tr id="Realm_ReplaceRealmDecl_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_ReplaceRealmDecl_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
@@ -2461,8 +2461,8 @@ consumer of a capability.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RouteEndpoint.component">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RouteEndpoint.component">
+            <td><h3 id="RouteEndpoint.component" class="add-link hide-from-toc">1</h3></td>
             <td><code>component</code></td>
             <td>
                 <code>string[1024]</code>
@@ -2470,7 +2470,7 @@ consumer of a capability.</p>
             <td>
 </td>
         </tr><tr id="RouteEndpoint.above_root">
-            <td>2</td>
+            <td><h3 id="RouteEndpoint.above_root" class="add-link hide-from-toc">2</h3></td>
             <td><code>above_root</code></td>
             <td>
                 <code><a class='link' href='#AboveRoot'>AboveRoot</a></code>
@@ -2478,7 +2478,7 @@ consumer of a capability.</p>
             <td>
 </td>
         </tr><tr id="RouteEndpoint.debug">
-            <td>3</td>
+            <td><h3 id="RouteEndpoint.debug" class="add-link hide-from-toc">3</h3></td>
             <td><code>debug</code></td>
             <td>
                 <code><a class='link' href='#Debug'>Debug</a></code>

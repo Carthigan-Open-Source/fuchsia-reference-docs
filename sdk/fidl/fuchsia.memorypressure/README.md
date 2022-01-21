@@ -118,7 +118,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Level.NORMAL">
-            <td><code>NORMAL</code></td>
+            <td><h3 id="Level.NORMAL" class="add-link hide-from-toc">NORMAL</h3></td>
             <td><code>1</code></td>
             <td><p>The memory pressure level is healthy.</p>
 <p>Registered clients are free to hold on to caches and allocate memory
@@ -129,7 +129,7 @@ pushes the level over to WARNING again.</p>
 
 </td>
         </tr><tr id="Level.WARNING">
-            <td><code>WARNING</code></td>
+            <td><h3 id="Level.WARNING" class="add-link hide-from-toc">WARNING</h3></td>
             <td><code>2</code></td>
             <td><p>The memory pressure level is somewhat constrained, and might cross over to
 the critical pressure range if left unchecked.</p>
@@ -143,7 +143,7 @@ to justify trading off user responsiveness to reclaim memory.</p>
 
 </td>
         </tr><tr id="Level.CRITICAL">
-            <td><code>CRITICAL</code></td>
+            <td><h3 id="Level.CRITICAL" class="add-link hide-from-toc">CRITICAL</h3></td>
             <td><code>3</code></td>
             <td><p>The memory pressure level is very constrained.</p>
 <p>Registered clients are expected to drop all non-essential memory, and refrain

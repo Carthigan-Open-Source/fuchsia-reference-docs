@@ -291,7 +291,7 @@ check for an update.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CheckNotStartedReason.INTERNAL">
-            <td><code>INTERNAL</code></td>
+            <td><h3 id="CheckNotStartedReason.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
             <td><code>1</code></td>
             <td><p>There was an internal error in starting the update check.  The client
 is not expected to be able to do something meaningful about this error,
@@ -300,7 +300,7 @@ the event of multiple errors.</p>
 
 </td>
         </tr><tr id="CheckNotStartedReason.INVALID_OPTIONS">
-            <td><code>INVALID_OPTIONS</code></td>
+            <td><h3 id="CheckNotStartedReason.INVALID_OPTIONS" class="add-link hide-from-toc">INVALID_OPTIONS</h3></td>
             <td><code>2</code></td>
             <td><p>If there are required arguments or options (or option values in
 conflict), provided via the CheckOptions table to CheckNow, this error
@@ -308,14 +308,14 @@ will be returned.</p>
 
 </td>
         </tr><tr id="CheckNotStartedReason.ALREADY_IN_PROGRESS">
-            <td><code>ALREADY_IN_PROGRESS</code></td>
+            <td><h3 id="CheckNotStartedReason.ALREADY_IN_PROGRESS" class="add-link hide-from-toc">ALREADY_IN_PROGRESS</h3></td>
             <td><code>3</code></td>
             <td><p>There was already another update check in progress when this request was
 made.  A new update check will not be started.</p>
 
 </td>
         </tr><tr id="CheckNotStartedReason.THROTTLED">
-            <td><code>THROTTLED</code></td>
+            <td><h3 id="CheckNotStartedReason.THROTTLED" class="add-link hide-from-toc">THROTTLED</h3></td>
             <td><code>4</code></td>
             <td><p>The update check was not started, because too many requests to check for
 updates have been made by clients in a short period of time.</p>
@@ -338,7 +338,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Initiator.USER">
-            <td><code>USER</code></td>
+            <td><h3 id="Initiator.USER" class="add-link hide-from-toc">USER</h3></td>
             <td><code>1</code></td>
             <td><p>The update check was initiated by an interactive user, or the user is
 otherwise blocked and waiting for the result of this update check.  This
@@ -347,7 +347,7 @@ interacted with which has initiated this update check.</p>
 
 </td>
         </tr><tr id="Initiator.SERVICE">
-            <td><code>SERVICE</code></td>
+            <td><h3 id="Initiator.SERVICE" class="add-link hide-from-toc">SERVICE</h3></td>
             <td><code>2</code></td>
             <td><p>The update check was initiated by a service, not a user-facing aspect
 of the system.</p>
@@ -367,7 +367,7 @@ is deferred.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InstallationDeferralReason.CURRENT_SYSTEM_NOT_COMMITTED">
-            <td><code>CURRENT_SYSTEM_NOT_COMMITTED</code></td>
+            <td><h3 id="InstallationDeferralReason.CURRENT_SYSTEM_NOT_COMMITTED" class="add-link hide-from-toc">CURRENT_SYSTEM_NOT_COMMITTED</h3></td>
             <td><code>1</code></td>
             <td><p>The update was not installed because the currently booted system is not
 committed. Consumers are encouraged to use the <a class='link' href='#CommitStatusProvider'>CommitStatusProvider</a>
@@ -393,7 +393,7 @@ be installed.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AttemptOptions.initiator">
-            <td>1</td>
+            <td><h3 id="AttemptOptions.initiator" class="add-link hide-from-toc">1</h3></td>
             <td><code>initiator</code></td>
             <td>
                 <code><a class='link' href='#Initiator'>Initiator</a></code>
@@ -416,7 +416,7 @@ update check is performed.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CheckOptions.initiator">
-            <td>1</td>
+            <td><h3 id="CheckOptions.initiator" class="add-link hide-from-toc">1</h3></td>
             <td><code>initiator</code></td>
             <td>
                 <code><a class='link' href='#Initiator'>Initiator</a></code>
@@ -427,7 +427,7 @@ Policy, and may influence how the update check is performed.</p>
 
 </td>
         </tr><tr id="CheckOptions.allow_attaching_to_existing_update_check">
-            <td>2</td>
+            <td><h3 id="CheckOptions.allow_attaching_to_existing_update_check" class="add-link hide-from-toc">2</h3></td>
             <td><code>allow_attaching_to_existing_update_check</code></td>
             <td>
                 <code>bool</code>
@@ -483,7 +483,7 @@ state.
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallationDeferredData.update">
-            <td>1</td>
+            <td><h3 id="InstallationDeferredData.update" class="add-link hide-from-toc">1</h3></td>
             <td><code>update</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
@@ -491,7 +491,7 @@ state.
             <td>
 </td>
         </tr><tr id="InstallationDeferredData.deferral_reason">
-            <td>2</td>
+            <td><h3 id="InstallationDeferredData.deferral_reason" class="add-link hide-from-toc">2</h3></td>
             <td><code>deferral_reason</code></td>
             <td>
                 <code><a class='link' href='#InstallationDeferralReason'>InstallationDeferralReason</a></code>
@@ -513,7 +513,7 @@ state.
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallationErrorData.update">
-            <td>1</td>
+            <td><h3 id="InstallationErrorData.update" class="add-link hide-from-toc">1</h3></td>
             <td><code>update</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
@@ -521,7 +521,7 @@ state.
             <td>
 </td>
         </tr><tr id="InstallationErrorData.installation_progress">
-            <td>2</td>
+            <td><h3 id="InstallationErrorData.installation_progress" class="add-link hide-from-toc">2</h3></td>
             <td><code>installation_progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
@@ -542,7 +542,7 @@ state.
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallationProgress.fraction_completed">
-            <td>1</td>
+            <td><h3 id="InstallationProgress.fraction_completed" class="add-link hide-from-toc">1</h3></td>
             <td><code>fraction_completed</code></td>
             <td>
                 <code>float32</code>
@@ -569,7 +569,7 @@ an update:</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InstallingData.update">
-            <td>1</td>
+            <td><h3 id="InstallingData.update" class="add-link hide-from-toc">1</h3></td>
             <td><code>update</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
@@ -577,7 +577,7 @@ an update:</p>
             <td>
 </td>
         </tr><tr id="InstallingData.installation_progress">
-            <td>2</td>
+            <td><h3 id="InstallingData.installation_progress" class="add-link hide-from-toc">2</h3></td>
             <td><code>installation_progress</code></td>
             <td>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
@@ -612,7 +612,7 @@ an update:</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UpdateInfo.version_available">
-            <td>1</td>
+            <td><h3 id="UpdateInfo.version_available" class="add-link hide-from-toc">1</h3></td>
             <td><code>version_available</code></td>
             <td>
                 <code>string[128]</code>
@@ -623,7 +623,7 @@ not attempt to inspect this value, it is for display purposes only.</p>
 
 </td>
         </tr><tr id="UpdateInfo.download_size">
-            <td>2</td>
+            <td><h3 id="UpdateInfo.download_size" class="add-link hide-from-toc">2</h3></td>
             <td><code>download_size</code></td>
             <td>
                 <code>uint64</code>
@@ -632,7 +632,7 @@ not attempt to inspect this value, it is for display purposes only.</p>
 
 </td>
         </tr><tr id="UpdateInfo.urgent">
-            <td>3</td>
+            <td><h3 id="UpdateInfo.urgent" class="add-link hide-from-toc">3</h3></td>
             <td><code>urgent</code></td>
             <td>
                 <code>bool</code>
@@ -652,8 +652,8 @@ not attempt to inspect this value, it is for display purposes only.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Manager_CheckNow_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Manager_CheckNow_Result.response">
+            <td><h3 id="Manager_CheckNow_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Manager_CheckNow_Response'>Manager_CheckNow_Response</a></code>
@@ -661,7 +661,7 @@ not attempt to inspect this value, it is for display purposes only.</p>
             <td>
 </td>
         </tr><tr id="Manager_CheckNow_Result.err">
-            <td>2</td>
+            <td><h3 id="Manager_CheckNow_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#CheckNotStartedReason'>CheckNotStartedReason</a></code>
@@ -701,8 +701,8 @@ them.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="State.checking_for_updates">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="State.checking_for_updates">
+            <td><h3 id="State.checking_for_updates" class="add-link hide-from-toc">1</h3></td>
             <td><code>checking_for_updates</code></td>
             <td>
                 <code><a class='link' href='#CheckingForUpdatesData'>CheckingForUpdatesData</a></code>
@@ -717,7 +717,7 @@ them.</p>
 
 </td>
         </tr><tr id="State.error_checking_for_update">
-            <td>2</td>
+            <td><h3 id="State.error_checking_for_update" class="add-link hide-from-toc">2</h3></td>
             <td><code>error_checking_for_update</code></td>
             <td>
                 <code><a class='link' href='#ErrorCheckingForUpdateData'>ErrorCheckingForUpdateData</a></code>
@@ -728,7 +728,7 @@ a new update.</p>
 
 </td>
         </tr><tr id="State.no_update_available">
-            <td>3</td>
+            <td><h3 id="State.no_update_available" class="add-link hide-from-toc">3</h3></td>
             <td><code>no_update_available</code></td>
             <td>
                 <code><a class='link' href='#NoUpdateAvailableData'>NoUpdateAvailableData</a></code>
@@ -738,7 +738,7 @@ a new update.</p>
 
 </td>
         </tr><tr id="State.installation_deferred_by_policy">
-            <td>4</td>
+            <td><h3 id="State.installation_deferred_by_policy" class="add-link hide-from-toc">4</h3></td>
             <td><code>installation_deferred_by_policy</code></td>
             <td>
                 <code><a class='link' href='#InstallationDeferredData'>InstallationDeferredData</a></code>
@@ -749,7 +749,7 @@ this time due to policy restrictions.</p>
 
 </td>
         </tr><tr id="State.installing_update">
-            <td>5</td>
+            <td><h3 id="State.installing_update" class="add-link hide-from-toc">5</h3></td>
             <td><code>installing_update</code></td>
             <td>
                 <code><a class='link' href='#InstallingData'>InstallingData</a></code>
@@ -763,7 +763,7 @@ this time due to policy restrictions.</p>
 
 </td>
         </tr><tr id="State.waiting_for_reboot">
-            <td>6</td>
+            <td><h3 id="State.waiting_for_reboot" class="add-link hide-from-toc">6</h3></td>
             <td><code>waiting_for_reboot</code></td>
             <td>
                 <code><a class='link' href='#InstallingData'>InstallingData</a></code>
@@ -777,7 +777,7 @@ this time due to policy restrictions.</p>
 
 </td>
         </tr><tr id="State.installation_error">
-            <td>7</td>
+            <td><h3 id="State.installation_error" class="add-link hide-from-toc">7</h3></td>
             <td><code>installation_error</code></td>
             <td>
                 <code><a class='link' href='#InstallationErrorData'>InstallationErrorData</a></code>

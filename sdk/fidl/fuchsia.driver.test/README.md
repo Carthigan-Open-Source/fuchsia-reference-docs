@@ -100,7 +100,7 @@ Calling <code>Start</code> while the realm is already started will return ZX_ERR
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RealmArgs.boot">
-            <td>1</td>
+            <td><h3 id="RealmArgs.boot" class="add-link hide-from-toc">1</h3></td>
             <td><code>boot</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
@@ -110,7 +110,7 @@ Default: DriverTestRealm's package directory</p>
 
 </td>
         </tr><tr id="RealmArgs.root_driver">
-            <td>2</td>
+            <td><h3 id="RealmArgs.root_driver" class="add-link hide-from-toc">2</h3></td>
             <td><code>root_driver</code></td>
             <td>
                 <code>string</code>
@@ -122,7 +122,7 @@ be included in your package to work correctly.</p>
 
 </td>
         </tr><tr id="RealmArgs.use_driver_framework_v2">
-            <td>3</td>
+            <td><h3 id="RealmArgs.use_driver_framework_v2" class="add-link hide-from-toc">3</h3></td>
             <td><code>use_driver_framework_v2</code></td>
             <td>
                 <code>bool</code>
@@ -132,7 +132,7 @@ Default: false</p>
 
 </td>
         </tr><tr id="RealmArgs.driver_tests_enable_all">
-            <td>4</td>
+            <td><h3 id="RealmArgs.driver_tests_enable_all" class="add-link hide-from-toc">4</h3></td>
             <td><code>driver_tests_enable_all</code></td>
             <td>
                 <code>bool</code>
@@ -143,7 +143,7 @@ Default: false</p>
 
 </td>
         </tr><tr id="RealmArgs.driver_tests_enable">
-            <td>5</td>
+            <td><h3 id="RealmArgs.driver_tests_enable" class="add-link hide-from-toc">5</h3></td>
             <td><code>driver_tests_enable</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -154,7 +154,7 @@ Default: empty</p>
 
 </td>
         </tr><tr id="RealmArgs.driver_tests_disable">
-            <td>6</td>
+            <td><h3 id="RealmArgs.driver_tests_disable" class="add-link hide-from-toc">6</h3></td>
             <td><code>driver_tests_disable</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -167,7 +167,7 @@ Default: empty</p>
 
 </td>
         </tr><tr id="RealmArgs.driver_log_level">
-            <td>7</td>
+            <td><h3 id="RealmArgs.driver_log_level" class="add-link hide-from-toc">7</h3></td>
             <td><code>driver_log_level</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DriverLog'>DriverLog</a>&gt;</code>
@@ -177,7 +177,7 @@ Default: Log levels are set to INFO</p>
 
 </td>
         </tr><tr id="RealmArgs.driver_disable">
-            <td>8</td>
+            <td><h3 id="RealmArgs.driver_disable" class="add-link hide-from-toc">8</h3></td>
             <td><code>driver_disable</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -187,7 +187,7 @@ Default: empty</p>
 
 </td>
         </tr><tr id="RealmArgs.driver_bind_eager">
-            <td>9</td>
+            <td><h3 id="RealmArgs.driver_bind_eager" class="add-link hide-from-toc">9</h3></td>
             <td><code>driver_bind_eager</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -198,7 +198,7 @@ Default: empty</p>
 
 </td>
         </tr><tr id="RealmArgs.board_name">
-            <td>10</td>
+            <td><h3 id="RealmArgs.board_name" class="add-link hide-from-toc">10</h3></td>
             <td><code>board_name</code></td>
             <td>
                 <code>string</code>
@@ -219,8 +219,8 @@ Default: driver-integration-test</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_Start_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_Start_Result.response">
+            <td><h3 id="Realm_Start_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_Start_Response'>Realm_Start_Response</a></code>
@@ -228,7 +228,7 @@ Default: driver-integration-test</p>
             <td>
 </td>
         </tr><tr id="Realm_Start_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_Start_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

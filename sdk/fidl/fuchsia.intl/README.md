@@ -302,37 +302,37 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DayOfWeek.SUNDAY">
-            <td><code>SUNDAY</code></td>
+            <td><h3 id="DayOfWeek.SUNDAY" class="add-link hide-from-toc">SUNDAY</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="DayOfWeek.MONDAY">
-            <td><code>MONDAY</code></td>
+            <td><h3 id="DayOfWeek.MONDAY" class="add-link hide-from-toc">MONDAY</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="DayOfWeek.TUESDAY">
-            <td><code>TUESDAY</code></td>
+            <td><h3 id="DayOfWeek.TUESDAY" class="add-link hide-from-toc">TUESDAY</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="DayOfWeek.WEDNESDAY">
-            <td><code>WEDNESDAY</code></td>
+            <td><h3 id="DayOfWeek.WEDNESDAY" class="add-link hide-from-toc">WEDNESDAY</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="DayOfWeek.THURSDAY">
-            <td><code>THURSDAY</code></td>
+            <td><h3 id="DayOfWeek.THURSDAY" class="add-link hide-from-toc">THURSDAY</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="DayOfWeek.FRIDAY">
-            <td><code>FRIDAY</code></td>
+            <td><h3 id="DayOfWeek.FRIDAY" class="add-link hide-from-toc">FRIDAY</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
         </tr><tr id="DayOfWeek.SATURDAY">
-            <td><code>SATURDAY</code></td>
+            <td><h3 id="DayOfWeek.SATURDAY" class="add-link hide-from-toc">SATURDAY</h3></td>
             <td><code>7</code></td>
             <td>
 </td>
@@ -349,62 +349,62 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Month.JANUARY">
-            <td><code>JANUARY</code></td>
+            <td><h3 id="Month.JANUARY" class="add-link hide-from-toc">JANUARY</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="Month.FEBRUARY">
-            <td><code>FEBRUARY</code></td>
+            <td><h3 id="Month.FEBRUARY" class="add-link hide-from-toc">FEBRUARY</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="Month.MARCH">
-            <td><code>MARCH</code></td>
+            <td><h3 id="Month.MARCH" class="add-link hide-from-toc">MARCH</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="Month.APRIL">
-            <td><code>APRIL</code></td>
+            <td><h3 id="Month.APRIL" class="add-link hide-from-toc">APRIL</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="Month.MAY">
-            <td><code>MAY</code></td>
+            <td><h3 id="Month.MAY" class="add-link hide-from-toc">MAY</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="Month.JUNE">
-            <td><code>JUNE</code></td>
+            <td><h3 id="Month.JUNE" class="add-link hide-from-toc">JUNE</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
         </tr><tr id="Month.JULY">
-            <td><code>JULY</code></td>
+            <td><h3 id="Month.JULY" class="add-link hide-from-toc">JULY</h3></td>
             <td><code>7</code></td>
             <td>
 </td>
         </tr><tr id="Month.AUGUST">
-            <td><code>AUGUST</code></td>
+            <td><h3 id="Month.AUGUST" class="add-link hide-from-toc">AUGUST</h3></td>
             <td><code>8</code></td>
             <td>
 </td>
         </tr><tr id="Month.SEPTEMBER">
-            <td><code>SEPTEMBER</code></td>
+            <td><h3 id="Month.SEPTEMBER" class="add-link hide-from-toc">SEPTEMBER</h3></td>
             <td><code>9</code></td>
             <td>
 </td>
         </tr><tr id="Month.OCTOBER">
-            <td><code>OCTOBER</code></td>
+            <td><h3 id="Month.OCTOBER" class="add-link hide-from-toc">OCTOBER</h3></td>
             <td><code>10</code></td>
             <td>
 </td>
         </tr><tr id="Month.NOVEMBER">
-            <td><code>NOVEMBER</code></td>
+            <td><h3 id="Month.NOVEMBER" class="add-link hide-from-toc">NOVEMBER</h3></td>
             <td><code>11</code></td>
             <td>
 </td>
         </tr><tr id="Month.DECEMBER">
-            <td><code>DECEMBER</code></td>
+            <td><h3 id="Month.DECEMBER" class="add-link hide-from-toc">DECEMBER</h3></td>
             <td><code>12</code></td>
             <td>
 </td>
@@ -424,7 +424,7 @@ times should be assumed during the conversion to absolute time.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RepeatedTimeConversion.BEFORE_TRANSITION">
-            <td><code>BEFORE_TRANSITION</code></td>
+            <td><h3 id="RepeatedTimeConversion.BEFORE_TRANSITION" class="add-link hide-from-toc">BEFORE_TRANSITION</h3></td>
             <td><code>1</code></td>
             <td><p>Returns the wall clock time before the transition.</p>
 <p>For example, in &quot;America/New_York&quot; on the night of the fall transition to standard time,
@@ -447,13 +447,13 @@ invalid civil times within this span should be treated.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SkippedTimeConversion.REJECT">
-            <td><code>REJECT</code></td>
+            <td><h3 id="SkippedTimeConversion.REJECT" class="add-link hide-from-toc">REJECT</h3></td>
             <td><code>1</code></td>
             <td><p>Returns <code>TimeZonesError::INVALID_DATE</code> when trying to convert a skipped civil time.</p>
 
 </td>
         </tr><tr id="SkippedTimeConversion.NEXT_VALID_TIME">
-            <td><code>NEXT_VALID_TIME</code></td>
+            <td><h3 id="SkippedTimeConversion.NEXT_VALID_TIME" class="add-link hide-from-toc">NEXT_VALID_TIME</h3></td>
             <td><code>2</code></td>
             <td><p>Returns the closest valid time after the requested time.</p>
 <p>For example, in &quot;America/New_York&quot; on the night of the spring transition to daylight savings
@@ -473,13 +473,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TemperatureUnit.CELSIUS">
-            <td><code>CELSIUS</code></td>
+            <td><h3 id="TemperatureUnit.CELSIUS" class="add-link hide-from-toc">CELSIUS</h3></td>
             <td><code>0</code></td>
             <td><p>The temperature should be formatted to show temperature in degrees Celsius.</p>
 
 </td>
         </tr><tr id="TemperatureUnit.FAHRENHEIT">
-            <td><code>FAHRENHEIT</code></td>
+            <td><h3 id="TemperatureUnit.FAHRENHEIT" class="add-link hide-from-toc">FAHRENHEIT</h3></td>
             <td><code>1</code></td>
             <td><p>The temperature should be formatted to show temperature in degrees Fahrenheit.</p>
 
@@ -496,19 +496,19 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TimeZonesError.INTERNAL_ERROR">
-            <td><code>INTERNAL_ERROR</code></td>
+            <td><h3 id="TimeZonesError.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
             <td><code>1</code></td>
             <td><p>An internal error has occurred within the service.</p>
 
 </td>
         </tr><tr id="TimeZonesError.UNKNOWN_TIME_ZONE">
-            <td><code>UNKNOWN_TIME_ZONE</code></td>
+            <td><h3 id="TimeZonesError.UNKNOWN_TIME_ZONE" class="add-link hide-from-toc">UNKNOWN_TIME_ZONE</h3></td>
             <td><code>2</code></td>
             <td><p>The requested time zone ID is invalid.</p>
 
 </td>
         </tr><tr id="TimeZonesError.INVALID_DATE">
-            <td><code>INVALID_DATE</code></td>
+            <td><h3 id="TimeZonesError.INVALID_DATE" class="add-link hide-from-toc">INVALID_DATE</h3></td>
             <td><code>3</code></td>
             <td><p>The provided date is out of range or invalid.</p>
 
@@ -533,7 +533,7 @@ structured intermediate format for printing or parsing dates.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CivilTime.year">
-            <td>1</td>
+            <td><h3 id="CivilTime.year" class="add-link hide-from-toc">1</h3></td>
             <td><code>year</code></td>
             <td>
                 <code>uint16</code>
@@ -542,7 +542,7 @@ structured intermediate format for printing or parsing dates.</p>
 
 </td>
         </tr><tr id="CivilTime.month">
-            <td>2</td>
+            <td><h3 id="CivilTime.month" class="add-link hide-from-toc">2</h3></td>
             <td><code>month</code></td>
             <td>
                 <code><a class='link' href='#Month'>Month</a></code>
@@ -551,7 +551,7 @@ structured intermediate format for printing or parsing dates.</p>
 
 </td>
         </tr><tr id="CivilTime.day">
-            <td>3</td>
+            <td><h3 id="CivilTime.day" class="add-link hide-from-toc">3</h3></td>
             <td><code>day</code></td>
             <td>
                 <code>uint8</code>
@@ -560,7 +560,7 @@ structured intermediate format for printing or parsing dates.</p>
 
 </td>
         </tr><tr id="CivilTime.hour">
-            <td>4</td>
+            <td><h3 id="CivilTime.hour" class="add-link hide-from-toc">4</h3></td>
             <td><code>hour</code></td>
             <td>
                 <code>uint8</code>
@@ -569,7 +569,7 @@ structured intermediate format for printing or parsing dates.</p>
 
 </td>
         </tr><tr id="CivilTime.minute">
-            <td>5</td>
+            <td><h3 id="CivilTime.minute" class="add-link hide-from-toc">5</h3></td>
             <td><code>minute</code></td>
             <td>
                 <code>uint8</code>
@@ -578,7 +578,7 @@ structured intermediate format for printing or parsing dates.</p>
 
 </td>
         </tr><tr id="CivilTime.second">
-            <td>6</td>
+            <td><h3 id="CivilTime.second" class="add-link hide-from-toc">6</h3></td>
             <td><code>second</code></td>
             <td>
                 <code>uint8</code>
@@ -588,7 +588,7 @@ structured intermediate format for printing or parsing dates.</p>
 
 </td>
         </tr><tr id="CivilTime.nanos">
-            <td>7</td>
+            <td><h3 id="CivilTime.nanos" class="add-link hide-from-toc">7</h3></td>
             <td><code>nanos</code></td>
             <td>
                 <code>uint64</code>
@@ -597,7 +597,7 @@ structured intermediate format for printing or parsing dates.</p>
 
 </td>
         </tr><tr id="CivilTime.weekday">
-            <td>8</td>
+            <td><h3 id="CivilTime.weekday" class="add-link hide-from-toc">8</h3></td>
             <td><code>weekday</code></td>
             <td>
                 <code><a class='link' href='#DayOfWeek'>DayOfWeek</a></code>
@@ -606,7 +606,7 @@ structured intermediate format for printing or parsing dates.</p>
 
 </td>
         </tr><tr id="CivilTime.year_day">
-            <td>9</td>
+            <td><h3 id="CivilTime.year_day" class="add-link hide-from-toc">9</h3></td>
             <td><code>year_day</code></td>
             <td>
                 <code>uint16</code>
@@ -615,7 +615,7 @@ structured intermediate format for printing or parsing dates.</p>
 
 </td>
         </tr><tr id="CivilTime.time_zone_id">
-            <td>10</td>
+            <td><h3 id="CivilTime.time_zone_id" class="add-link hide-from-toc">10</h3></td>
             <td><code>time_zone_id</code></td>
             <td>
                 <code><a class='link' href='#TimeZoneId'>TimeZoneId</a></code>
@@ -637,7 +637,7 @@ structured intermediate format for printing or parsing dates.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CivilToAbsoluteTimeOptions.repeated_time_conversion">
-            <td>1</td>
+            <td><h3 id="CivilToAbsoluteTimeOptions.repeated_time_conversion" class="add-link hide-from-toc">1</h3></td>
             <td><code>repeated_time_conversion</code></td>
             <td>
                 <code><a class='link' href='#RepeatedTimeConversion'>RepeatedTimeConversion</a></code>
@@ -648,7 +648,7 @@ transitions.</p>
 
 </td>
         </tr><tr id="CivilToAbsoluteTimeOptions.skipped_time_conversion">
-            <td>2</td>
+            <td><h3 id="CivilToAbsoluteTimeOptions.skipped_time_conversion" class="add-link hide-from-toc">2</h3></td>
             <td><code>skipped_time_conversion</code></td>
             <td>
                 <code><a class='link' href='#SkippedTimeConversion'>SkippedTimeConversion</a></code>
@@ -676,7 +676,7 @@ first-day-of-week, time zone) are denormalized into the locale IDs in <code>loca
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Profile.locales">
-            <td>1</td>
+            <td><h3 id="Profile.locales" class="add-link hide-from-toc">1</h3></td>
             <td><code>locales</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#LocaleId'>LocaleId</a>&gt;</code>
@@ -687,7 +687,7 @@ locales = [ LocaleId(&quot;en-US&quot;) ] is valid, but locales = [], or locales
 
 </td>
         </tr><tr id="Profile.calendars">
-            <td>2</td>
+            <td><h3 id="Profile.calendars" class="add-link hide-from-toc">2</h3></td>
             <td><code>calendars</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#CalendarId'>CalendarId</a>&gt;</code>
@@ -701,7 +701,7 @@ by applications that can display multiple calendar systems.</p>
 
 </td>
         </tr><tr id="Profile.time_zones">
-            <td>3</td>
+            <td><h3 id="Profile.time_zones" class="add-link hide-from-toc">3</h3></td>
             <td><code>time_zones</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#TimeZoneId'>TimeZoneId</a>&gt;</code>
@@ -717,7 +717,7 @@ no more specific time zones have been defined or selected.</p>
 
 </td>
         </tr><tr id="Profile.temperature_unit">
-            <td>4</td>
+            <td><h3 id="Profile.temperature_unit" class="add-link hide-from-toc">4</h3></td>
             <td><code>temperature_unit</code></td>
             <td>
                 <code><a class='link' href='#TemperatureUnit'>TemperatureUnit</a></code>
@@ -741,7 +741,7 @@ used.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RegulatoryDomain.country_code">
-            <td>1</td>
+            <td><h3 id="RegulatoryDomain.country_code" class="add-link hide-from-toc">1</h3></td>
             <td><code>country_code</code></td>
             <td>
                 <code>string</code>
@@ -765,7 +765,7 @@ used.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TimeZoneInfo.id">
-            <td>1</td>
+            <td><h3 id="TimeZoneInfo.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#TimeZoneId'>TimeZoneId</a></code>
@@ -774,7 +774,7 @@ used.</p>
 
 </td>
         </tr><tr id="TimeZoneInfo.total_offset_at_time">
-            <td>2</td>
+            <td><h3 id="TimeZoneInfo.total_offset_at_time" class="add-link hide-from-toc">2</h3></td>
             <td><code>total_offset_at_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -796,8 +796,8 @@ positive value; if behind UTC, a negative value.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_AbsoluteToCivilTime_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_AbsoluteToCivilTime_Result.response">
+            <td><h3 id="TimeZones_AbsoluteToCivilTime_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TimeZones_AbsoluteToCivilTime_Response'>TimeZones_AbsoluteToCivilTime_Response</a></code>
@@ -805,7 +805,7 @@ positive value; if behind UTC, a negative value.</p>
             <td>
 </td>
         </tr><tr id="TimeZones_AbsoluteToCivilTime_Result.err">
-            <td>2</td>
+            <td><h3 id="TimeZones_AbsoluteToCivilTime_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TimeZonesError'>TimeZonesError</a></code>
@@ -820,8 +820,8 @@ positive value; if behind UTC, a negative value.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_CivilToAbsoluteTime_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_CivilToAbsoluteTime_Result.response">
+            <td><h3 id="TimeZones_CivilToAbsoluteTime_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TimeZones_CivilToAbsoluteTime_Response'>TimeZones_CivilToAbsoluteTime_Response</a></code>
@@ -829,7 +829,7 @@ positive value; if behind UTC, a negative value.</p>
             <td>
 </td>
         </tr><tr id="TimeZones_CivilToAbsoluteTime_Result.err">
-            <td>2</td>
+            <td><h3 id="TimeZones_CivilToAbsoluteTime_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TimeZonesError'>TimeZonesError</a></code>
@@ -844,8 +844,8 @@ positive value; if behind UTC, a negative value.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_GetTimeZoneInfo_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TimeZones_GetTimeZoneInfo_Result.response">
+            <td><h3 id="TimeZones_GetTimeZoneInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TimeZones_GetTimeZoneInfo_Response'>TimeZones_GetTimeZoneInfo_Response</a></code>
@@ -853,7 +853,7 @@ positive value; if behind UTC, a negative value.</p>
             <td>
 </td>
         </tr><tr id="TimeZones_GetTimeZoneInfo_Result.err">
-            <td>2</td>
+            <td><h3 id="TimeZones_GetTimeZoneInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TimeZonesError'>TimeZonesError</a></code>

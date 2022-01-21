@@ -577,12 +577,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FrameStatus.OK">
-            <td><code>OK</code></td>
+            <td><h3 id="FrameStatus.OK" class="add-link hide-from-toc">OK</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="FrameStatus.ERROR_FRAME">
-            <td><code>ERROR_FRAME</code></td>
+            <td><h3 id="FrameStatus.ERROR_FRAME" class="add-link hide-from-toc">ERROR_FRAME</h3></td>
             <td><code>1</code></td>
             <td><p>An error occurred during the production of a frame.
 No data will be available in the data buffer corresponding to this
@@ -590,7 +590,7 @@ notification.</p>
 
 </td>
         </tr><tr id="FrameStatus.ERROR_BUFFER_FULL">
-            <td><code>ERROR_BUFFER_FULL</code></td>
+            <td><h3 id="FrameStatus.ERROR_BUFFER_FULL" class="add-link hide-from-toc">ERROR_BUFFER_FULL</h3></td>
             <td><code>2</code></td>
             <td><p>No space was available in the data buffer, resulting in a dropped frame.</p>
 

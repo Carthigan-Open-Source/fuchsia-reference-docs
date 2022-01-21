@@ -482,7 +482,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InterestChangeError.CALLED_TWICE">
-            <td><code>CALLED_TWICE</code></td>
+            <td><h3 id="InterestChangeError.CALLED_TWICE" class="add-link hide-from-toc">CALLED_TWICE</h3></td>
             <td><code>1</code></td>
             <td><p>Incorrectly called WaitForInterestChange twice
 without waiting for the first call to return.</p>
@@ -505,67 +505,67 @@ printable logs.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LogLevelFilter.DEPRECATED_NONE">
-            <td><code>DEPRECATED_NONE</code></td>
+            <td><h3 id="LogLevelFilter.DEPRECATED_NONE" class="add-link hide-from-toc">DEPRECATED_NONE</h3></td>
             <td><code>-1</code></td>
             <td><p><b>DEPRECATED </b>- Use NONE instead</p>
 </td>
         </tr><tr id="LogLevelFilter.DEPRECATED_INFO">
-            <td><code>DEPRECATED_INFO</code></td>
+            <td><h3 id="LogLevelFilter.DEPRECATED_INFO" class="add-link hide-from-toc">DEPRECATED_INFO</h3></td>
             <td><code>0</code></td>
             <td><p><b>DEPRECATED </b>- Use INFO instead</p>
 </td>
         </tr><tr id="LogLevelFilter.DEPRECATED_WARN">
-            <td><code>DEPRECATED_WARN</code></td>
+            <td><h3 id="LogLevelFilter.DEPRECATED_WARN" class="add-link hide-from-toc">DEPRECATED_WARN</h3></td>
             <td><code>1</code></td>
             <td><p><b>DEPRECATED </b>- Use WARN instead</p>
 </td>
         </tr><tr id="LogLevelFilter.DEPRECATED_ERROR">
-            <td><code>DEPRECATED_ERROR</code></td>
+            <td><h3 id="LogLevelFilter.DEPRECATED_ERROR" class="add-link hide-from-toc">DEPRECATED_ERROR</h3></td>
             <td><code>2</code></td>
             <td><p><b>DEPRECATED </b>- Use ERROR instead</p>
 </td>
         </tr><tr id="LogLevelFilter.DEPRECATED_FATAL">
-            <td><code>DEPRECATED_FATAL</code></td>
+            <td><h3 id="LogLevelFilter.DEPRECATED_FATAL" class="add-link hide-from-toc">DEPRECATED_FATAL</h3></td>
             <td><code>3</code></td>
             <td><p><b>DEPRECATED </b>- Use FATAL instead</p>
 </td>
         </tr><tr id="LogLevelFilter.ALL">
-            <td><code>ALL</code></td>
+            <td><h3 id="LogLevelFilter.ALL" class="add-link hide-from-toc">ALL</h3></td>
             <td><code>-127</code></td>
             <td>
 </td>
         </tr><tr id="LogLevelFilter.TRACE">
-            <td><code>TRACE</code></td>
+            <td><h3 id="LogLevelFilter.TRACE" class="add-link hide-from-toc">TRACE</h3></td>
             <td><code>16</code></td>
             <td>
 </td>
         </tr><tr id="LogLevelFilter.DEBUG">
-            <td><code>DEBUG</code></td>
+            <td><h3 id="LogLevelFilter.DEBUG" class="add-link hide-from-toc">DEBUG</h3></td>
             <td><code>32</code></td>
             <td>
 </td>
         </tr><tr id="LogLevelFilter.INFO">
-            <td><code>INFO</code></td>
+            <td><h3 id="LogLevelFilter.INFO" class="add-link hide-from-toc">INFO</h3></td>
             <td><code>48</code></td>
             <td>
 </td>
         </tr><tr id="LogLevelFilter.WARN">
-            <td><code>WARN</code></td>
+            <td><h3 id="LogLevelFilter.WARN" class="add-link hide-from-toc">WARN</h3></td>
             <td><code>64</code></td>
             <td>
 </td>
         </tr><tr id="LogLevelFilter.ERROR">
-            <td><code>ERROR</code></td>
+            <td><h3 id="LogLevelFilter.ERROR" class="add-link hide-from-toc">ERROR</h3></td>
             <td><code>80</code></td>
             <td>
 </td>
         </tr><tr id="LogLevelFilter.FATAL">
-            <td><code>FATAL</code></td>
+            <td><h3 id="LogLevelFilter.FATAL" class="add-link hide-from-toc">FATAL</h3></td>
             <td><code>96</code></td>
             <td>
 </td>
         </tr><tr id="LogLevelFilter.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="LogLevelFilter.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>127</code></td>
             <td>
 </td>
@@ -583,8 +583,8 @@ printable logs.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LogSink_WaitForInterestChange_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LogSink_WaitForInterestChange_Result.response">
+            <td><h3 id="LogSink_WaitForInterestChange_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LogSink_WaitForInterestChange_Response'>LogSink_WaitForInterestChange_Response</a></code>
@@ -592,7 +592,7 @@ printable logs.</p>
             <td>
 </td>
         </tr><tr id="LogSink_WaitForInterestChange_Result.err">
-            <td>2</td>
+            <td><h3 id="LogSink_WaitForInterestChange_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#InterestChangeError'>InterestChangeError</a></code>

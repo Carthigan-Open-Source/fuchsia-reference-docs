@@ -1595,12 +1595,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AxisScale.LINEAR">
-            <td><code>LINEAR</code></td>
+            <td><h3 id="AxisScale.LINEAR" class="add-link hide-from-toc">LINEAR</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="AxisScale.LOGARITHMIC">
-            <td><code>LOGARITHMIC</code></td>
+            <td><h3 id="AxisScale.LOGARITHMIC" class="add-link hide-from-toc">LOGARITHMIC</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
@@ -1616,42 +1616,42 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InputMethodAction.UNSPECIFIED">
-            <td><code>UNSPECIFIED</code></td>
+            <td><h3 id="InputMethodAction.UNSPECIFIED" class="add-link hide-from-toc">UNSPECIFIED</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="InputMethodAction.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="InputMethodAction.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="InputMethodAction.GO">
-            <td><code>GO</code></td>
+            <td><h3 id="InputMethodAction.GO" class="add-link hide-from-toc">GO</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="InputMethodAction.SEARCH">
-            <td><code>SEARCH</code></td>
+            <td><h3 id="InputMethodAction.SEARCH" class="add-link hide-from-toc">SEARCH</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="InputMethodAction.SEND">
-            <td><code>SEND</code></td>
+            <td><h3 id="InputMethodAction.SEND" class="add-link hide-from-toc">SEND</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="InputMethodAction.NEXT">
-            <td><code>NEXT</code></td>
+            <td><h3 id="InputMethodAction.NEXT" class="add-link hide-from-toc">NEXT</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="InputMethodAction.DONE">
-            <td><code>DONE</code></td>
+            <td><h3 id="InputMethodAction.DONE" class="add-link hide-from-toc">DONE</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
         </tr><tr id="InputMethodAction.PREVIOUS">
-            <td><code>PREVIOUS</code></td>
+            <td><h3 id="InputMethodAction.PREVIOUS" class="add-link hide-from-toc">PREVIOUS</h3></td>
             <td><code>7</code></td>
             <td>
 </td>
@@ -1667,25 +1667,25 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyboardEventPhase.PRESSED">
-            <td><code>PRESSED</code></td>
+            <td><h3 id="KeyboardEventPhase.PRESSED" class="add-link hide-from-toc">PRESSED</h3></td>
             <td><code>0</code></td>
             <td><p>When key is pressed down.</p>
 
 </td>
         </tr><tr id="KeyboardEventPhase.RELEASED">
-            <td><code>RELEASED</code></td>
+            <td><h3 id="KeyboardEventPhase.RELEASED" class="add-link hide-from-toc">RELEASED</h3></td>
             <td><code>1</code></td>
             <td><p>When key is released.</p>
 
 </td>
         </tr><tr id="KeyboardEventPhase.CANCELLED">
-            <td><code>CANCELLED</code></td>
+            <td><h3 id="KeyboardEventPhase.CANCELLED" class="add-link hide-from-toc">CANCELLED</h3></td>
             <td><code>2</code></td>
             <td><p>This key <code>PRESSED</code> is not directed to this input client anymore.</p>
 
 </td>
         </tr><tr id="KeyboardEventPhase.REPEAT">
-            <td><code>REPEAT</code></td>
+            <td><h3 id="KeyboardEventPhase.REPEAT" class="add-link hide-from-toc">REPEAT</h3></td>
             <td><code>3</code></td>
             <td><p>Whether this is an automatically generated key repeat</p>
 
@@ -1702,22 +1702,22 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyboardType.TEXT">
-            <td><code>TEXT</code></td>
+            <td><h3 id="KeyboardType.TEXT" class="add-link hide-from-toc">TEXT</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="KeyboardType.NUMBER">
-            <td><code>NUMBER</code></td>
+            <td><h3 id="KeyboardType.NUMBER" class="add-link hide-from-toc">NUMBER</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="KeyboardType.PHONE">
-            <td><code>PHONE</code></td>
+            <td><h3 id="KeyboardType.PHONE" class="add-link hide-from-toc">PHONE</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="KeyboardType.DATETIME">
-            <td><code>DATETIME</code></td>
+            <td><h3 id="KeyboardType.DATETIME" class="add-link hide-from-toc">DATETIME</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
@@ -1733,7 +1733,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PointerEventPhase.ADD">
-            <td><code>ADD</code></td>
+            <td><h3 id="PointerEventPhase.ADD" class="add-link hide-from-toc">ADD</h3></td>
             <td><code>0</code></td>
             <td><p>The device has started tracking the pointer.</p>
 <p>For example, the pointer might be hovering above the device, having not yet
@@ -1741,14 +1741,14 @@ made contact with the surface of the device.</p>
 
 </td>
         </tr><tr id="PointerEventPhase.HOVER">
-            <td><code>HOVER</code></td>
+            <td><h3 id="PointerEventPhase.HOVER" class="add-link hide-from-toc">HOVER</h3></td>
             <td><code>1</code></td>
             <td><p>The pointer has moved with respect to the device while not in contact with
 the device.</p>
 
 </td>
         </tr><tr id="PointerEventPhase.DOWN">
-            <td><code>DOWN</code></td>
+            <td><h3 id="PointerEventPhase.DOWN" class="add-link hide-from-toc">DOWN</h3></td>
             <td><code>2</code></td>
             <td><p>The pointer has made contact with the device.</p>
 <p>For <code>MOUSE</code> devices, this is triggered when the primary button is pressed
@@ -1756,14 +1756,14 @@ down to emulate a touch on the screen.</p>
 
 </td>
         </tr><tr id="PointerEventPhase.MOVE">
-            <td><code>MOVE</code></td>
+            <td><h3 id="PointerEventPhase.MOVE" class="add-link hide-from-toc">MOVE</h3></td>
             <td><code>3</code></td>
             <td><p>The pointer has moved with respect to the device while in contact with the
 device.</p>
 
 </td>
         </tr><tr id="PointerEventPhase.UP">
-            <td><code>UP</code></td>
+            <td><h3 id="PointerEventPhase.UP" class="add-link hide-from-toc">UP</h3></td>
             <td><code>4</code></td>
             <td><p>The pointer has stopped making contact with the device.</p>
 <p>For <code>MOUSE</code> devices, this is triggered when the primary button is
@@ -1771,7 +1771,7 @@ released.</p>
 
 </td>
         </tr><tr id="PointerEventPhase.REMOVE">
-            <td><code>REMOVE</code></td>
+            <td><h3 id="PointerEventPhase.REMOVE" class="add-link hide-from-toc">REMOVE</h3></td>
             <td><code>5</code></td>
             <td><p>The device is no longer tracking the pointer.</p>
 <p>For example, the pointer might have drifted out of the device's hover
@@ -1779,7 +1779,7 @@ detection range or might have been disconnected from the system entirely.</p>
 
 </td>
         </tr><tr id="PointerEventPhase.CANCEL">
-            <td><code>CANCEL</code></td>
+            <td><h3 id="PointerEventPhase.CANCEL" class="add-link hide-from-toc">CANCEL</h3></td>
             <td><code>6</code></td>
             <td><p>The input from the pointer is no longer directed towards this receiver.</p>
 
@@ -1796,25 +1796,25 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PointerEventType.TOUCH">
-            <td><code>TOUCH</code></td>
+            <td><h3 id="PointerEventType.TOUCH" class="add-link hide-from-toc">TOUCH</h3></td>
             <td><code>0</code></td>
             <td><p>A touch-based pointer device.</p>
 
 </td>
         </tr><tr id="PointerEventType.STYLUS">
-            <td><code>STYLUS</code></td>
+            <td><h3 id="PointerEventType.STYLUS" class="add-link hide-from-toc">STYLUS</h3></td>
             <td><code>1</code></td>
             <td><p>A pointer device with a stylus.</p>
 
 </td>
         </tr><tr id="PointerEventType.INVERTED_STYLUS">
-            <td><code>INVERTED_STYLUS</code></td>
+            <td><h3 id="PointerEventType.INVERTED_STYLUS" class="add-link hide-from-toc">INVERTED_STYLUS</h3></td>
             <td><code>2</code></td>
             <td><p>A pointer device with a stylus that has been inverted.</p>
 
 </td>
         </tr><tr id="PointerEventType.MOUSE">
-            <td><code>MOUSE</code></td>
+            <td><h3 id="PointerEventType.MOUSE" class="add-link hide-from-toc">MOUSE</h3></td>
             <td><code>3</code></td>
             <td><p>A pointer device without a stylus.</p>
 
@@ -1831,17 +1831,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SensorLocation.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="SensorLocation.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="SensorLocation.BASE">
-            <td><code>BASE</code></td>
+            <td><h3 id="SensorLocation.BASE" class="add-link hide-from-toc">BASE</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="SensorLocation.LID">
-            <td><code>LID</code></td>
+            <td><h3 id="SensorLocation.LID" class="add-link hide-from-toc">LID</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -1857,22 +1857,22 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SensorType.ACCELEROMETER">
-            <td><code>ACCELEROMETER</code></td>
+            <td><h3 id="SensorType.ACCELEROMETER" class="add-link hide-from-toc">ACCELEROMETER</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="SensorType.GYROSCOPE">
-            <td><code>GYROSCOPE</code></td>
+            <td><h3 id="SensorType.GYROSCOPE" class="add-link hide-from-toc">GYROSCOPE</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="SensorType.MAGNETOMETER">
-            <td><code>MAGNETOMETER</code></td>
+            <td><h3 id="SensorType.MAGNETOMETER" class="add-link hide-from-toc">MAGNETOMETER</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="SensorType.LIGHTMETER">
-            <td><code>LIGHTMETER</code></td>
+            <td><h3 id="SensorType.LIGHTMETER" class="add-link hide-from-toc">LIGHTMETER</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
@@ -1894,7 +1894,7 @@ between runs of bidirectional text.)</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TextAffinity.UPSTREAM">
-            <td><code>UPSTREAM</code></td>
+            <td><h3 id="TextAffinity.UPSTREAM" class="add-link hide-from-toc">UPSTREAM</h3></td>
             <td><code>0</code></td>
             <td><p>The position has affinity for the upstream side of the text position.</p>
 <p>For example, if the offset of the text position is a line break, the
@@ -1902,7 +1902,7 @@ position represents the end of the first line.</p>
 
 </td>
         </tr><tr id="TextAffinity.DOWNSTREAM">
-            <td><code>DOWNSTREAM</code></td>
+            <td><h3 id="TextAffinity.DOWNSTREAM" class="add-link hide-from-toc">DOWNSTREAM</h3></td>
             <td><code>1</code></td>
             <td><p>The position has affinity for the downstream side of the text position.</p>
 <p>For example, if the offset of the text position is a line break, the
@@ -1926,7 +1926,7 @@ position represents the start of the second line.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MediaButtonsEvent.volume">
-            <td>1</td>
+            <td><h3 id="MediaButtonsEvent.volume" class="add-link hide-from-toc">1</h3></td>
             <td><code>volume</code></td>
             <td>
                 <code>int8</code>
@@ -1934,7 +1934,7 @@ position represents the start of the second line.</p>
             <td>
 </td>
         </tr><tr id="MediaButtonsEvent.mic_mute">
-            <td>2</td>
+            <td><h3 id="MediaButtonsEvent.mic_mute" class="add-link hide-from-toc">2</h3></td>
             <td><code>mic_mute</code></td>
             <td>
                 <code>bool</code>
@@ -1942,7 +1942,7 @@ position represents the start of the second line.</p>
             <td>
 </td>
         </tr><tr id="MediaButtonsEvent.pause">
-            <td>3</td>
+            <td><h3 id="MediaButtonsEvent.pause" class="add-link hide-from-toc">3</h3></td>
             <td><code>pause</code></td>
             <td>
                 <code>bool</code>
@@ -1950,7 +1950,7 @@ position represents the start of the second line.</p>
             <td>
 </td>
         </tr><tr id="MediaButtonsEvent.camera_disable">
-            <td>4</td>
+            <td><h3 id="MediaButtonsEvent.camera_disable" class="add-link hide-from-toc">4</h3></td>
             <td><code>camera_disable</code></td>
             <td>
                 <code>bool</code>
@@ -1969,8 +1969,8 @@ position represents the start of the second line.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.send_keyboard_input">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.send_keyboard_input">
+            <td><h3 id="Command.send_keyboard_input" class="add-link hide-from-toc">1</h3></td>
             <td><code>send_keyboard_input</code></td>
             <td>
                 <code><a class='link' href='#SendKeyboardInputCmd'>SendKeyboardInputCmd</a></code>
@@ -1980,7 +1980,7 @@ Structs defined in input_events.fidl.</p>
 
 </td>
         </tr><tr id="Command.send_pointer_input">
-            <td>2</td>
+            <td><h3 id="Command.send_pointer_input" class="add-link hide-from-toc">2</h3></td>
             <td><code>send_pointer_input</code></td>
             <td>
                 <code><a class='link' href='#SendPointerInputCmd'>SendPointerInputCmd</a></code>
@@ -1988,7 +1988,7 @@ Structs defined in input_events.fidl.</p>
             <td>
 </td>
         </tr><tr id="Command.set_hard_keyboard_delivery">
-            <td>3</td>
+            <td><h3 id="Command.set_hard_keyboard_delivery" class="add-link hide-from-toc">3</h3></td>
             <td><code>set_hard_keyboard_delivery</code></td>
             <td>
                 <code><a class='link' href='#SetHardKeyboardDeliveryCmd'>SetHardKeyboardDeliveryCmd</a></code>
@@ -1997,7 +1997,7 @@ Structs defined in input_events.fidl.</p>
 
 </td>
         </tr><tr id="Command.set_parallel_dispatch">
-            <td>4</td>
+            <td><h3 id="Command.set_parallel_dispatch" class="add-link hide-from-toc">4</h3></td>
             <td><code>set_parallel_dispatch</code></td>
             <td>
                 <code><a class='link' href='#SetParallelDispatchCmd'>SetParallelDispatchCmd</a></code>
@@ -2014,8 +2014,8 @@ Structs defined in input_events.fidl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputEvent.pointer">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InputEvent.pointer">
+            <td><h3 id="InputEvent.pointer" class="add-link hide-from-toc">1</h3></td>
             <td><code>pointer</code></td>
             <td>
                 <code><a class='link' href='#PointerEvent'>PointerEvent</a></code>
@@ -2023,7 +2023,7 @@ Structs defined in input_events.fidl.</p>
             <td>
 </td>
         </tr><tr id="InputEvent.keyboard">
-            <td>2</td>
+            <td><h3 id="InputEvent.keyboard" class="add-link hide-from-toc">2</h3></td>
             <td><code>keyboard</code></td>
             <td>
                 <code><a class='link' href='#KeyboardEvent'>KeyboardEvent</a></code>
@@ -2031,7 +2031,7 @@ Structs defined in input_events.fidl.</p>
             <td>
 </td>
         </tr><tr id="InputEvent.focus">
-            <td>3</td>
+            <td><h3 id="InputEvent.focus" class="add-link hide-from-toc">3</h3></td>
             <td><code>focus</code></td>
             <td>
                 <code><a class='link' href='#FocusEvent'>FocusEvent</a></code>
@@ -2046,8 +2046,8 @@ Structs defined in input_events.fidl.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SensorReport.vector">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SensorReport.vector">
+            <td><h3 id="SensorReport.vector" class="add-link hide-from-toc">1</h3></td>
             <td><code>vector</code></td>
             <td>
                 <code>int16[3]</code>
@@ -2055,7 +2055,7 @@ Structs defined in input_events.fidl.</p>
             <td>
 </td>
         </tr><tr id="SensorReport.scalar">
-            <td>2</td>
+            <td><h3 id="SensorReport.scalar" class="add-link hide-from-toc">2</h3></td>
             <td><code>scalar</code></td>
             <td>
                 <code>uint16</code>

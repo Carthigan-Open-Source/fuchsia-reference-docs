@@ -2115,37 +2115,37 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.OK">
-            <td><code>OK</code></td>
+            <td><h3 id="Status.OK" class="add-link hide-from-toc">OK</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="Status.INVALID_ARGUMENTS">
-            <td><code>INVALID_ARGUMENTS</code></td>
+            <td><h3 id="Status.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
             <td><code>1</code></td>
             <td><p>For example the supplied metric id is invalid.</p>
 
 </td>
         </tr><tr id="Status.EVENT_TOO_BIG">
-            <td><code>EVENT_TOO_BIG</code></td>
+            <td><h3 id="Status.EVENT_TOO_BIG" class="add-link hide-from-toc">EVENT_TOO_BIG</h3></td>
             <td><code>2</code></td>
             <td><p>An attempt was made to log an Event whose serialized size exceeds
 MAX_BYTES_PER_EVENT.</p>
 
 </td>
         </tr><tr id="Status.BUFFER_FULL">
-            <td><code>BUFFER_FULL</code></td>
+            <td><h3 id="Status.BUFFER_FULL" class="add-link hide-from-toc">BUFFER_FULL</h3></td>
             <td><code>3</code></td>
             <td><p>Cobalt's local buffer is temporarily full and cannot handle any more
 Events at this time. Try again later. This condition should be rare</p>
 
 </td>
         </tr><tr id="Status.SHUT_DOWN">
-            <td><code>SHUT_DOWN</code></td>
+            <td><h3 id="Status.SHUT_DOWN" class="add-link hide-from-toc">SHUT_DOWN</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="Status.INTERNAL_ERROR">
-            <td><code>INTERNAL_ERROR</code></td>
+            <td><h3 id="Status.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
             <td><code>-1</code></td>
             <td><p>Catch-all for unexpected errors.</p>
 
@@ -2168,7 +2168,7 @@ Events at this time. Try again later. This condition should be rare</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReportSpec.customer_id">
-            <td>1</td>
+            <td><h3 id="ReportSpec.customer_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>customer_id</code></td>
             <td>
                 <code>uint32</code>
@@ -2177,7 +2177,7 @@ Events at this time. Try again later. This condition should be rare</p>
 
 </td>
         </tr><tr id="ReportSpec.project_id">
-            <td>2</td>
+            <td><h3 id="ReportSpec.project_id" class="add-link hide-from-toc">2</h3></td>
             <td><code>project_id</code></td>
             <td>
                 <code>uint32</code>
@@ -2186,7 +2186,7 @@ Events at this time. Try again later. This condition should be rare</p>
 
 </td>
         </tr><tr id="ReportSpec.metric_id">
-            <td>3</td>
+            <td><h3 id="ReportSpec.metric_id" class="add-link hide-from-toc">3</h3></td>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
@@ -2195,7 +2195,7 @@ Events at this time. Try again later. This condition should be rare</p>
 
 </td>
         </tr><tr id="ReportSpec.report_id">
-            <td>4</td>
+            <td><h3 id="ReportSpec.report_id" class="add-link hide-from-toc">4</h3></td>
             <td><code>report_id</code></td>
             <td>
                 <code>uint32</code>
@@ -2217,7 +2217,7 @@ Events at this time. Try again later. This condition should be rare</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SoftwareDistributionInfo.current_channel">
-            <td>1</td>
+            <td><h3 id="SoftwareDistributionInfo.current_channel" class="add-link hide-from-toc">1</h3></td>
             <td><code>current_channel</code></td>
             <td>
                 <code>string[256]</code>
@@ -2228,7 +2228,7 @@ with any channel.</p>
 
 </td>
         </tr><tr id="SoftwareDistributionInfo.current_realm">
-            <td>2</td>
+            <td><h3 id="SoftwareDistributionInfo.current_realm" class="add-link hide-from-toc">2</h3></td>
             <td><code>current_realm</code></td>
             <td>
                 <code>string[256]</code>
@@ -2251,8 +2251,8 @@ with any realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.event">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.event">
+            <td><h3 id="EventPayload.event" class="add-link hide-from-toc">1</h3></td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#Event'>Event</a></code>
@@ -2261,7 +2261,7 @@ with any realm.</p>
 
 </td>
         </tr><tr id="EventPayload.event_count">
-            <td>2</td>
+            <td><h3 id="EventPayload.event_count" class="add-link hide-from-toc">2</h3></td>
             <td><code>event_count</code></td>
             <td>
                 <code><a class='link' href='#CountEvent'>CountEvent</a></code>
@@ -2270,7 +2270,7 @@ with any realm.</p>
 
 </td>
         </tr><tr id="EventPayload.elapsed_micros">
-            <td>3</td>
+            <td><h3 id="EventPayload.elapsed_micros" class="add-link hide-from-toc">3</h3></td>
             <td><code>elapsed_micros</code></td>
             <td>
                 <code>int64</code>
@@ -2279,7 +2279,7 @@ with any realm.</p>
 
 </td>
         </tr><tr id="EventPayload.fps">
-            <td>4</td>
+            <td><h3 id="EventPayload.fps" class="add-link hide-from-toc">4</h3></td>
             <td><code>fps</code></td>
             <td>
                 <code>float32</code>
@@ -2288,7 +2288,7 @@ with any realm.</p>
 
 </td>
         </tr><tr id="EventPayload.memory_bytes_used">
-            <td>5</td>
+            <td><h3 id="EventPayload.memory_bytes_used" class="add-link hide-from-toc">5</h3></td>
             <td><code>memory_bytes_used</code></td>
             <td>
                 <code>int64</code>
@@ -2297,7 +2297,7 @@ with any realm.</p>
 
 </td>
         </tr><tr id="EventPayload.">
-            <td>6</td>
+            <td><h3 id="EventPayload." class="add-link hide-from-toc">6</h3></td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -2305,7 +2305,7 @@ with any realm.</p>
             <td>
 </td>
         </tr><tr id="EventPayload.int_histogram">
-            <td>7</td>
+            <td><h3 id="EventPayload.int_histogram" class="add-link hide-from-toc">7</h3></td>
             <td><code>int_histogram</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HistogramBucket'>HistogramBucket</a>&gt;[500]</code>
@@ -2322,8 +2322,8 @@ with any realm.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.string_value">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.string_value">
+            <td><h3 id="Value.string_value" class="add-link hide-from-toc">1</h3></td>
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
@@ -2331,7 +2331,7 @@ with any realm.</p>
             <td>
 </td>
         </tr><tr id="Value.int_value">
-            <td>2</td>
+            <td><h3 id="Value.int_value" class="add-link hide-from-toc">2</h3></td>
             <td><code>int_value</code></td>
             <td>
                 <code>int64</code>
@@ -2339,7 +2339,7 @@ with any realm.</p>
             <td>
 </td>
         </tr><tr id="Value.double_value">
-            <td>3</td>
+            <td><h3 id="Value.double_value" class="add-link hide-from-toc">3</h3></td>
             <td><code>double_value</code></td>
             <td>
                 <code>float64</code>
@@ -2347,7 +2347,7 @@ with any realm.</p>
             <td>
 </td>
         </tr><tr id="Value.index_value">
-            <td>4</td>
+            <td><h3 id="Value.index_value" class="add-link hide-from-toc">4</h3></td>
             <td><code>index_value</code></td>
             <td>
                 <code>uint32</code>

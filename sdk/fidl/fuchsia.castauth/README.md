@@ -122,13 +122,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.FILE_NOT_FOUND">
-            <td><code>FILE_NOT_FOUND</code></td>
+            <td><h3 id="ErrorCode.FILE_NOT_FOUND" class="add-link hide-from-toc">FILE_NOT_FOUND</h3></td>
             <td><code>1</code></td>
             <td><p>Key/cert not found in storage.</p>
 
 </td>
         </tr><tr id="ErrorCode.CRYPTO_ERROR">
-            <td><code>CRYPTO_ERROR</code></td>
+            <td><h3 id="ErrorCode.CRYPTO_ERROR" class="add-link hide-from-toc">CRYPTO_ERROR</h3></td>
             <td><code>2</code></td>
             <td><p>Error occurred during signing operation.</p>
 
@@ -149,8 +149,8 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Asn1EncodedHash.sha1">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Asn1EncodedHash.sha1">
+            <td><h3 id="Asn1EncodedHash.sha1" class="add-link hide-from-toc">1</h3></td>
             <td><code>sha1</code></td>
             <td>
                 <code>uint8[35]</code>
@@ -158,7 +158,7 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
             <td>
 </td>
         </tr><tr id="Asn1EncodedHash.sha256">
-            <td>2</td>
+            <td><h3 id="Asn1EncodedHash.sha256" class="add-link hide-from-toc">2</h3></td>
             <td><code>sha256</code></td>
             <td>
                 <code>uint8[51]</code>
@@ -173,8 +173,8 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CastKeySigner_GetCertificateChain_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CastKeySigner_GetCertificateChain_Result.response">
+            <td><h3 id="CastKeySigner_GetCertificateChain_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CastKeySigner_GetCertificateChain_Response'>CastKeySigner_GetCertificateChain_Response</a></code>
@@ -182,7 +182,7 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
             <td>
 </td>
         </tr><tr id="CastKeySigner_GetCertificateChain_Result.err">
-            <td>2</td>
+            <td><h3 id="CastKeySigner_GetCertificateChain_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -197,8 +197,8 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CastKeySigner_SignHash_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CastKeySigner_SignHash_Result.response">
+            <td><h3 id="CastKeySigner_SignHash_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CastKeySigner_SignHash_Response'>CastKeySigner_SignHash_Response</a></code>
@@ -206,7 +206,7 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
             <td>
 </td>
         </tr><tr id="CastKeySigner_SignHash_Result.err">
-            <td>2</td>
+            <td><h3 id="CastKeySigner_SignHash_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>

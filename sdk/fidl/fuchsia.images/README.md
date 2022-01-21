@@ -647,21 +647,21 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AlphaFormat.OPAQUE">
-            <td><code>OPAQUE</code></td>
+            <td><h3 id="AlphaFormat.OPAQUE" class="add-link hide-from-toc">OPAQUE</h3></td>
             <td><code>0</code></td>
             <td><p>Image is considered to be opaque.  Alpha channel is ignored.
 Blend function is: src.RGB</p>
 
 </td>
         </tr><tr id="AlphaFormat.PREMULTIPLIED">
-            <td><code>PREMULTIPLIED</code></td>
+            <td><h3 id="AlphaFormat.PREMULTIPLIED" class="add-link hide-from-toc">PREMULTIPLIED</h3></td>
             <td><code>1</code></td>
             <td><p>Color channels have been premultiplied by alpha.
 Blend function is: src.RGB + (dest.RGB * (1 - src.A))</p>
 
 </td>
         </tr><tr id="AlphaFormat.NON_PREMULTIPLIED">
-            <td><code>NON_PREMULTIPLIED</code></td>
+            <td><h3 id="AlphaFormat.NON_PREMULTIPLIED" class="add-link hide-from-toc">NON_PREMULTIPLIED</h3></td>
             <td><code>2</code></td>
             <td><p>Color channels have not been premultiplied by alpha.
 Blend function is: (src.RGB * src.A) + (dest.RGB * (1 - src.A))</p>
@@ -680,7 +680,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorSpace.SRGB">
-            <td><code>SRGB</code></td>
+            <td><h3 id="ColorSpace.SRGB" class="add-link hide-from-toc">SRGB</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
@@ -697,13 +697,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MemoryType.HOST_MEMORY">
-            <td><code>HOST_MEMORY</code></td>
+            <td><h3 id="MemoryType.HOST_MEMORY" class="add-link hide-from-toc">HOST_MEMORY</h3></td>
             <td><code>0</code></td>
             <td><p>VMO is regular host CPU memory.</p>
 
 </td>
         </tr><tr id="MemoryType.VK_DEVICE_MEMORY">
-            <td><code>VK_DEVICE_MEMORY</code></td>
+            <td><h3 id="MemoryType.VK_DEVICE_MEMORY" class="add-link hide-from-toc">VK_DEVICE_MEMORY</h3></td>
             <td><code>1</code></td>
             <td><p>VMO can be imported as a VkDeviceMemory by calling VkAllocateMemory with a
 VkImportMemoryFuchsiaHandleInfoKHR wrapped in a VkMemoryAllocateInfo.</p>
@@ -722,7 +722,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelFormat.BGRA_8">
-            <td><code>BGRA_8</code></td>
+            <td><h3 id="PixelFormat.BGRA_8" class="add-link hide-from-toc">BGRA_8</h3></td>
             <td><code>0</code></td>
             <td><p>BGRA_8</p>
 <p>A 32-bit four-component unsigned integer format.
@@ -732,7 +732,7 @@ Equivalent to Zircon <code>ARGB_8888</code> pixel format on little-endian arch.<
 
 </td>
         </tr><tr id="PixelFormat.YUY2">
-            <td><code>YUY2</code></td>
+            <td><h3 id="PixelFormat.YUY2" class="add-link hide-from-toc">YUY2</h3></td>
             <td><code>1</code></td>
             <td><p>YUY2</p>
 <p>4:2:2 (2x down-sampled UV horizontally; full res UV vertically)</p>
@@ -744,7 +744,7 @@ Equivalent to YUV422</p>
 
 </td>
         </tr><tr id="PixelFormat.NV12">
-            <td><code>NV12</code></td>
+            <td><h3 id="PixelFormat.NV12" class="add-link hide-from-toc">NV12</h3></td>
             <td><code>2</code></td>
             <td><p>NV12</p>
 <p>4:2:0 (2x down-sampled UV in both directions)</p>
@@ -767,7 +767,7 @@ not presently conveyed.</p>
 
 </td>
         </tr><tr id="PixelFormat.YV12">
-            <td><code>YV12</code></td>
+            <td><h3 id="PixelFormat.YV12" class="add-link hide-from-toc">YV12</h3></td>
             <td><code>3</code></td>
             <td><p>YV12</p>
 <p>Like I420, except with V and U swapped.</p>
@@ -783,7 +783,7 @@ Offset height * stride + uv_stride * height / 2:
 
 </td>
         </tr><tr id="PixelFormat.R8G8B8A8">
-            <td><code>R8G8B8A8</code></td>
+            <td><h3 id="PixelFormat.R8G8B8A8" class="add-link hide-from-toc">R8G8B8A8</h3></td>
             <td><code>4</code></td>
             <td><p>R8G8B8A8</p>
 <p>A 32-bit four-component unsigned integer format.
@@ -806,14 +806,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Tiling.LINEAR">
-            <td><code>LINEAR</code></td>
+            <td><h3 id="Tiling.LINEAR" class="add-link hide-from-toc">LINEAR</h3></td>
             <td><code>0</code></td>
             <td><p>Pixels are packed linearly.
 Equivalent to <code>VK_IMAGE_TILING_LINEAR</code>.</p>
 
 </td>
         </tr><tr id="Tiling.GPU_OPTIMAL">
-            <td><code>GPU_OPTIMAL</code></td>
+            <td><h3 id="Tiling.GPU_OPTIMAL" class="add-link hide-from-toc">GPU_OPTIMAL</h3></td>
             <td><code>1</code></td>
             <td><p>Pixels are packed in a GPU-dependent optimal format.
 Equivalent to <code>VK_IMAGE_TILING_OPTIMAL</code>.</p>
@@ -831,25 +831,25 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Transform.NORMAL">
-            <td><code>NORMAL</code></td>
+            <td><h3 id="Transform.NORMAL" class="add-link hide-from-toc">NORMAL</h3></td>
             <td><code>0</code></td>
             <td><p>Pixels are displayed normally.</p>
 
 </td>
         </tr><tr id="Transform.FLIP_HORIZONTAL">
-            <td><code>FLIP_HORIZONTAL</code></td>
+            <td><h3 id="Transform.FLIP_HORIZONTAL" class="add-link hide-from-toc">FLIP_HORIZONTAL</h3></td>
             <td><code>1</code></td>
             <td><p>Pixels are mirrored left-right.</p>
 
 </td>
         </tr><tr id="Transform.FLIP_VERTICAL">
-            <td><code>FLIP_VERTICAL</code></td>
+            <td><h3 id="Transform.FLIP_VERTICAL" class="add-link hide-from-toc">FLIP_VERTICAL</h3></td>
             <td><code>2</code></td>
             <td><p>Pixels are flipped vertically.</p>
 
 </td>
         </tr><tr id="Transform.FLIP_VERTICAL_AND_HORIZONTAL">
-            <td><code>FLIP_VERTICAL_AND_HORIZONTAL</code></td>
+            <td><h3 id="Transform.FLIP_VERTICAL_AND_HORIZONTAL" class="add-link hide-from-toc">FLIP_VERTICAL_AND_HORIZONTAL</h3></td>
             <td><code>3</code></td>
             <td><p>Pixels are flipped vertically and mirrored left-right.</p>
 

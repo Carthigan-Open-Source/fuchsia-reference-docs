@@ -310,52 +310,52 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RebootReason.USER_REQUEST">
-            <td><code>USER_REQUEST</code></td>
+            <td><h3 id="RebootReason.USER_REQUEST" class="add-link hide-from-toc">USER_REQUEST</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="RebootReason.SYSTEM_UPDATE">
-            <td><code>SYSTEM_UPDATE</code></td>
+            <td><h3 id="RebootReason.SYSTEM_UPDATE" class="add-link hide-from-toc">SYSTEM_UPDATE</h3></td>
             <td><code>2</code></td>
             <td><p>A new system update has been downloaded.</p>
 
 </td>
         </tr><tr id="RebootReason.RETRY_SYSTEM_UPDATE">
-            <td><code>RETRY_SYSTEM_UPDATE</code></td>
+            <td><h3 id="RebootReason.RETRY_SYSTEM_UPDATE" class="add-link hide-from-toc">RETRY_SYSTEM_UPDATE</h3></td>
             <td><code>8</code></td>
             <td><p>Applying the system update has failed.</p>
 
 </td>
         </tr><tr id="RebootReason.HIGH_TEMPERATURE">
-            <td><code>HIGH_TEMPERATURE</code></td>
+            <td><h3 id="RebootReason.HIGH_TEMPERATURE" class="add-link hide-from-toc">HIGH_TEMPERATURE</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="RebootReason.FACTORY_DATA_RESET">
-            <td><code>FACTORY_DATA_RESET</code></td>
+            <td><h3 id="RebootReason.FACTORY_DATA_RESET" class="add-link hide-from-toc">FACTORY_DATA_RESET</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
         </tr><tr id="RebootReason.SESSION_FAILURE">
-            <td><code>SESSION_FAILURE</code></td>
+            <td><h3 id="RebootReason.SESSION_FAILURE" class="add-link hide-from-toc">SESSION_FAILURE</h3></td>
             <td><code>4</code></td>
             <td><p>Sessionmgr has failed.</p>
 
 </td>
         </tr><tr id="RebootReason.SYSMGR_FAILURE">
-            <td><code>SYSMGR_FAILURE</code></td>
+            <td><h3 id="RebootReason.SYSMGR_FAILURE" class="add-link hide-from-toc">SYSMGR_FAILURE</h3></td>
             <td><code>5</code></td>
             <td><p>sysmgr crashed.</p>
 
 </td>
         </tr><tr id="RebootReason.CRITICAL_COMPONENT_FAILURE">
-            <td><code>CRITICAL_COMPONENT_FAILURE</code></td>
+            <td><h3 id="RebootReason.CRITICAL_COMPONENT_FAILURE" class="add-link hide-from-toc">CRITICAL_COMPONENT_FAILURE</h3></td>
             <td><code>7</code></td>
             <td><p>A critical system component has failed.</p>
 
 </td>
         </tr><tr id="RebootReason.ZBI_SWAP">
-            <td><code>ZBI_SWAP</code></td>
+            <td><h3 id="RebootReason.ZBI_SWAP" class="add-link hide-from-toc">ZBI_SWAP</h3></td>
             <td><code>9</code></td>
             <td><p>A boot partition change was effected.</p>
 
@@ -372,37 +372,37 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SystemPowerState.FULLY_ON">
-            <td><code>FULLY_ON</code></td>
+            <td><h3 id="SystemPowerState.FULLY_ON" class="add-link hide-from-toc">FULLY_ON</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="SystemPowerState.REBOOT">
-            <td><code>REBOOT</code></td>
+            <td><h3 id="SystemPowerState.REBOOT" class="add-link hide-from-toc">REBOOT</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="SystemPowerState.REBOOT_BOOTLOADER">
-            <td><code>REBOOT_BOOTLOADER</code></td>
+            <td><h3 id="SystemPowerState.REBOOT_BOOTLOADER" class="add-link hide-from-toc">REBOOT_BOOTLOADER</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="SystemPowerState.REBOOT_RECOVERY">
-            <td><code>REBOOT_RECOVERY</code></td>
+            <td><h3 id="SystemPowerState.REBOOT_RECOVERY" class="add-link hide-from-toc">REBOOT_RECOVERY</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="SystemPowerState.POWEROFF">
-            <td><code>POWEROFF</code></td>
+            <td><h3 id="SystemPowerState.POWEROFF" class="add-link hide-from-toc">POWEROFF</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="SystemPowerState.MEXEC">
-            <td><code>MEXEC</code></td>
+            <td><h3 id="SystemPowerState.MEXEC" class="add-link hide-from-toc">MEXEC</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
         </tr><tr id="SystemPowerState.SUSPEND_RAM">
-            <td><code>SUSPEND_RAM</code></td>
+            <td><h3 id="SystemPowerState.SUSPEND_RAM" class="add-link hide-from-toc">SUSPEND_RAM</h3></td>
             <td><code>7</code></td>
             <td>
 </td>
@@ -420,8 +420,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_Mexec_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_Mexec_Result.response">
+            <td><h3 id="Admin_Mexec_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Admin_Mexec_Response'>Admin_Mexec_Response</a></code>
@@ -429,7 +429,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Admin_Mexec_Result.err">
-            <td>2</td>
+            <td><h3 id="Admin_Mexec_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -444,8 +444,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_PowerFullyOn_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_PowerFullyOn_Result.response">
+            <td><h3 id="Admin_PowerFullyOn_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Admin_PowerFullyOn_Response'>Admin_PowerFullyOn_Response</a></code>
@@ -453,7 +453,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Admin_PowerFullyOn_Result.err">
-            <td>2</td>
+            <td><h3 id="Admin_PowerFullyOn_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -468,8 +468,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_Poweroff_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_Poweroff_Result.response">
+            <td><h3 id="Admin_Poweroff_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Admin_Poweroff_Response'>Admin_Poweroff_Response</a></code>
@@ -477,7 +477,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Admin_Poweroff_Result.err">
-            <td>2</td>
+            <td><h3 id="Admin_Poweroff_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -492,8 +492,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_RebootToBootloader_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_RebootToBootloader_Result.response">
+            <td><h3 id="Admin_RebootToBootloader_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Admin_RebootToBootloader_Response'>Admin_RebootToBootloader_Response</a></code>
@@ -501,7 +501,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Admin_RebootToBootloader_Result.err">
-            <td>2</td>
+            <td><h3 id="Admin_RebootToBootloader_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -516,8 +516,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_RebootToRecovery_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_RebootToRecovery_Result.response">
+            <td><h3 id="Admin_RebootToRecovery_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Admin_RebootToRecovery_Response'>Admin_RebootToRecovery_Response</a></code>
@@ -525,7 +525,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Admin_RebootToRecovery_Result.err">
-            <td>2</td>
+            <td><h3 id="Admin_RebootToRecovery_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -540,8 +540,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_Reboot_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_Reboot_Result.response">
+            <td><h3 id="Admin_Reboot_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Admin_Reboot_Response'>Admin_Reboot_Response</a></code>
@@ -549,7 +549,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Admin_Reboot_Result.err">
-            <td>2</td>
+            <td><h3 id="Admin_Reboot_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -564,8 +564,8 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_SuspendToRam_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Admin_SuspendToRam_Result.response">
+            <td><h3 id="Admin_SuspendToRam_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Admin_SuspendToRam_Response'>Admin_SuspendToRam_Response</a></code>
@@ -573,7 +573,7 @@ Type: <code>uint8</code>
             <td>
 </td>
         </tr><tr id="Admin_SuspendToRam_Result.err">
-            <td>2</td>
+            <td><h3 id="Admin_SuspendToRam_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

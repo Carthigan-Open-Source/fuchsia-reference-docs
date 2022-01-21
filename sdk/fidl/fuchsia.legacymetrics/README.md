@@ -109,7 +109,7 @@ requests.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Histogram.name">
-            <td>1</td>
+            <td><h3 id="Histogram.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -119,7 +119,7 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histogra
 
 </td>
         </tr><tr id="Histogram.buckets">
-            <td>2</td>
+            <td><h3 id="Histogram.buckets" class="add-link hide-from-toc">2</h3></td>
             <td><code>buckets</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HistogramBucket'>HistogramBucket</a>&gt;</code>
@@ -127,7 +127,7 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histogra
             <td>
 </td>
         </tr><tr id="Histogram.sum">
-            <td>3</td>
+            <td><h3 id="Histogram.sum" class="add-link hide-from-toc">3</h3></td>
             <td><code>sum</code></td>
             <td>
                 <code>int64</code>
@@ -149,7 +149,7 @@ MetricsRecorder implementation for more details on the payload structure.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ImplementationDefinedEvent.data">
-            <td>1</td>
+            <td><h3 id="ImplementationDefinedEvent.data" class="add-link hide-from-toc">1</h3></td>
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -160,7 +160,7 @@ buffer serialized to its wire format.</p>
 
 </td>
         </tr><tr id="ImplementationDefinedEvent.name">
-            <td>2</td>
+            <td><h3 id="ImplementationDefinedEvent.name" class="add-link hide-from-toc">2</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -185,7 +185,7 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="UserActionEvent.name">
-            <td>1</td>
+            <td><h3 id="UserActionEvent.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -193,7 +193,7 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/
             <td>
 </td>
         </tr><tr id="UserActionEvent.time">
-            <td>2</td>
+            <td><h3 id="UserActionEvent.time" class="add-link hide-from-toc">2</h3></td>
             <td><code>time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -215,8 +215,8 @@ https://cs.chromium.org/chromium/src/base/time/time.h</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Event.user_action_event">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Event.user_action_event">
+            <td><h3 id="Event.user_action_event" class="add-link hide-from-toc">1</h3></td>
             <td><code>user_action_event</code></td>
             <td>
                 <code><a class='link' href='#UserActionEvent'>UserActionEvent</a></code>
@@ -224,7 +224,7 @@ https://cs.chromium.org/chromium/src/base/time/time.h</p>
             <td>
 </td>
         </tr><tr id="Event.histogram">
-            <td>2</td>
+            <td><h3 id="Event.histogram" class="add-link hide-from-toc">2</h3></td>
             <td><code>histogram</code></td>
             <td>
                 <code><a class='link' href='#Histogram'>Histogram</a></code>
@@ -232,7 +232,7 @@ https://cs.chromium.org/chromium/src/base/time/time.h</p>
             <td>
 </td>
         </tr><tr id="Event.impl_defined_event">
-            <td>3</td>
+            <td><h3 id="Event.impl_defined_event" class="add-link hide-from-toc">3</h3></td>
             <td><code>impl_defined_event</code></td>
             <td>
                 <code><a class='link' href='#ImplementationDefinedEvent'>ImplementationDefinedEvent</a></code>

@@ -56,7 +56,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Dictionary.entries">
-            <td>1</td>
+            <td><h3 id="Dictionary.entries" class="add-link hide-from-toc">1</h3></td>
             <td><code>entries</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DictionaryEntry'>DictionaryEntry</a>&gt;[1024]</code>
@@ -76,8 +76,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DictionaryValue.str">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DictionaryValue.str">
+            <td><h3 id="DictionaryValue.str" class="add-link hide-from-toc">1</h3></td>
             <td><code>str</code></td>
             <td>
                 <code>string[1024]</code>
@@ -85,7 +85,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
             <td>
 </td>
         </tr><tr id="DictionaryValue.str_vec">
-            <td>2</td>
+            <td><h3 id="DictionaryValue.str_vec" class="add-link hide-from-toc">2</h3></td>
             <td><code>str_vec</code></td>
             <td>
                 <code>vector&lt;string&gt;[1024]</code>

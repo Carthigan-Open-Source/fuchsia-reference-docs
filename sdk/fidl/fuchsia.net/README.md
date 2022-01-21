@@ -248,12 +248,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="IpVersion.V4">
-            <td><code>V4</code></td>
+            <td><h3 id="IpVersion.V4" class="add-link hide-from-toc">V4</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="IpVersion.V6">
-            <td><code>V6</code></td>
+            <td><h3 id="IpVersion.V6" class="add-link hide-from-toc">V6</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -272,8 +272,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InterfaceAddress.ipv4">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="InterfaceAddress.ipv4">
+            <td><h3 id="InterfaceAddress.ipv4" class="add-link hide-from-toc">1</h3></td>
             <td><code>ipv4</code></td>
             <td>
                 <code><a class='link' href='#Ipv4AddressWithPrefix'>Ipv4AddressWithPrefix</a></code>
@@ -284,7 +284,7 @@ IPv4 address belongs so that the broadcast address can be inferred.</p>
 
 </td>
         </tr><tr id="InterfaceAddress.ipv6">
-            <td>2</td>
+            <td><h3 id="InterfaceAddress.ipv6" class="add-link hide-from-toc">2</h3></td>
             <td><code>ipv6</code></td>
             <td>
                 <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
@@ -304,8 +304,8 @@ through NDP messages.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="IpAddress.ipv4">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="IpAddress.ipv4">
+            <td><h3 id="IpAddress.ipv4" class="add-link hide-from-toc">1</h3></td>
             <td><code>ipv4</code></td>
             <td>
                 <code><a class='link' href='#Ipv4Address'>Ipv4Address</a></code>
@@ -313,7 +313,7 @@ through NDP messages.</p>
             <td>
 </td>
         </tr><tr id="IpAddress.ipv6">
-            <td>2</td>
+            <td><h3 id="IpAddress.ipv6" class="add-link hide-from-toc">2</h3></td>
             <td><code>ipv6</code></td>
             <td>
                 <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
@@ -329,8 +329,8 @@ through NDP messages.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SocketAddress.ipv4">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SocketAddress.ipv4">
+            <td><h3 id="SocketAddress.ipv4" class="add-link hide-from-toc">1</h3></td>
             <td><code>ipv4</code></td>
             <td>
                 <code><a class='link' href='#Ipv4SocketAddress'>Ipv4SocketAddress</a></code>
@@ -338,7 +338,7 @@ through NDP messages.</p>
             <td>
 </td>
         </tr><tr id="SocketAddress.ipv6">
-            <td>2</td>
+            <td><h3 id="SocketAddress.ipv6" class="add-link hide-from-toc">2</h3></td>
             <td><code>ipv6</code></td>
             <td>
                 <code><a class='link' href='#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>

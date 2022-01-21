@@ -845,32 +845,32 @@ available.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceClass.VIRTUAL">
-            <td><code>VIRTUAL</code></td>
+            <td><h3 id="DeviceClass.VIRTUAL" class="add-link hide-from-toc">VIRTUAL</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="DeviceClass.ETHERNET">
-            <td><code>ETHERNET</code></td>
+            <td><h3 id="DeviceClass.ETHERNET" class="add-link hide-from-toc">ETHERNET</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="DeviceClass.WLAN">
-            <td><code>WLAN</code></td>
+            <td><h3 id="DeviceClass.WLAN" class="add-link hide-from-toc">WLAN</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="DeviceClass.PPP">
-            <td><code>PPP</code></td>
+            <td><h3 id="DeviceClass.PPP" class="add-link hide-from-toc">PPP</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="DeviceClass.BRIDGE">
-            <td><code>BRIDGE</code></td>
+            <td><h3 id="DeviceClass.BRIDGE" class="add-link hide-from-toc">BRIDGE</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="DeviceClass.WLAN_AP">
-            <td><code>WLAN_AP</code></td>
+            <td><h3 id="DeviceClass.WLAN_AP" class="add-link hide-from-toc">WLAN_AP</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
@@ -887,17 +887,17 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FrameType.ETHERNET">
-            <td><code>ETHERNET</code></td>
+            <td><h3 id="FrameType.ETHERNET" class="add-link hide-from-toc">ETHERNET</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="FrameType.IPV4">
-            <td><code>IPV4</code></td>
+            <td><h3 id="FrameType.IPV4" class="add-link hide-from-toc">IPV4</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="FrameType.IPV6">
-            <td><code>IPV6</code></td>
+            <td><h3 id="FrameType.IPV6" class="add-link hide-from-toc">IPV6</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
@@ -914,7 +914,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InfoType.NO_INFO">
-            <td><code>NO_INFO</code></td>
+            <td><h3 id="InfoType.NO_INFO" class="add-link hide-from-toc">NO_INFO</h3></td>
             <td><code>0</code></td>
             <td><p>No extra information is available.</p>
 
@@ -932,21 +932,21 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MacFilterMode.MULTICAST_FILTER">
-            <td><code>MULTICAST_FILTER</code></td>
+            <td><h3 id="MacFilterMode.MULTICAST_FILTER" class="add-link hide-from-toc">MULTICAST_FILTER</h3></td>
             <td><code>0</code></td>
             <td><p>Device accepts only unicast frames addressed to its own unicast address,
 or multicast frames that are part of the multicast address filter list.</p>
 
 </td>
         </tr><tr id="MacFilterMode.MULTICAST_PROMISCUOUS">
-            <td><code>MULTICAST_PROMISCUOUS</code></td>
+            <td><h3 id="MacFilterMode.MULTICAST_PROMISCUOUS" class="add-link hide-from-toc">MULTICAST_PROMISCUOUS</h3></td>
             <td><code>1</code></td>
             <td><p>Device accepts unicast frames addressed to its own unicast address, or
 any multicast frames.</p>
 
 </td>
         </tr><tr id="MacFilterMode.PROMISCUOUS">
-            <td><code>PROMISCUOUS</code></td>
+            <td><h3 id="MacFilterMode.PROMISCUOUS" class="add-link hide-from-toc">PROMISCUOUS</h3></td>
             <td><code>2</code></td>
             <td><p>Device accepts all frames.</p>
 
@@ -966,25 +966,25 @@ values reported in <a class='link' href='#Info.rx_accel'>Info.rx_accel</a>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RxAcceleration.VALIDATED_ETHERNET_FCS">
-            <td><code>VALIDATED_ETHERNET_FCS</code></td>
+            <td><h3 id="RxAcceleration.VALIDATED_ETHERNET_FCS" class="add-link hide-from-toc">VALIDATED_ETHERNET_FCS</h3></td>
             <td><code>0</code></td>
             <td><p>Inbound rx frame validated the Ethernet Frame Check Sequence.</p>
 
 </td>
         </tr><tr id="RxAcceleration.VALIDATED_IPV4_CHECKSUM">
-            <td><code>VALIDATED_IPV4_CHECKSUM</code></td>
+            <td><h3 id="RxAcceleration.VALIDATED_IPV4_CHECKSUM" class="add-link hide-from-toc">VALIDATED_IPV4_CHECKSUM</h3></td>
             <td><code>1</code></td>
             <td><p>Inbound rx frame validated the IPv4 checksum.</p>
 
 </td>
         </tr><tr id="RxAcceleration.VALIDATED_TCP_CHECKSUM">
-            <td><code>VALIDATED_TCP_CHECKSUM</code></td>
+            <td><h3 id="RxAcceleration.VALIDATED_TCP_CHECKSUM" class="add-link hide-from-toc">VALIDATED_TCP_CHECKSUM</h3></td>
             <td><code>2</code></td>
             <td><p>Inbound rx frame validated the TCP checksum.</p>
 
 </td>
         </tr><tr id="RxAcceleration.VALIDATED_UDP_CHECKSUM">
-            <td><code>VALIDATED_UDP_CHECKSUM</code></td>
+            <td><h3 id="RxAcceleration.VALIDATED_UDP_CHECKSUM" class="add-link hide-from-toc">VALIDATED_UDP_CHECKSUM</h3></td>
             <td><code>3</code></td>
             <td><p>Inbound rx frame validated the UDP checksum.</p>
 
@@ -1004,28 +1004,28 @@ values reported in <a class='link' href='#Info.tx_accel'>Info.tx_accel</a>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TxAcceleration.COMPUTE_ETHERNET_FCS">
-            <td><code>COMPUTE_ETHERNET_FCS</code></td>
+            <td><h3 id="TxAcceleration.COMPUTE_ETHERNET_FCS" class="add-link hide-from-toc">COMPUTE_ETHERNET_FCS</h3></td>
             <td><code>0</code></td>
             <td><p>Request that device calculate the Ethernet Frame Check Sequence and
 write it in place.</p>
 
 </td>
         </tr><tr id="TxAcceleration.COMPUTE_IPV4_CHECKSUM">
-            <td><code>COMPUTE_IPV4_CHECKSUM</code></td>
+            <td><h3 id="TxAcceleration.COMPUTE_IPV4_CHECKSUM" class="add-link hide-from-toc">COMPUTE_IPV4_CHECKSUM</h3></td>
             <td><code>1</code></td>
             <td><p>Request that the device calculate the IPv4 checksum and write it in
 place.</p>
 
 </td>
         </tr><tr id="TxAcceleration.COMPUTE_TCP_CHECKSUM">
-            <td><code>COMPUTE_TCP_CHECKSUM</code></td>
+            <td><h3 id="TxAcceleration.COMPUTE_TCP_CHECKSUM" class="add-link hide-from-toc">COMPUTE_TCP_CHECKSUM</h3></td>
             <td><code>2</code></td>
             <td><p>Request that the device calculate the TCP checksum and write it in
 place.</p>
 
 </td>
         </tr><tr id="TxAcceleration.COMPUTE_UDP_CHECKSUM">
-            <td><code>COMPUTE_UDP_CHECKSUM</code></td>
+            <td><h3 id="TxAcceleration.COMPUTE_UDP_CHECKSUM" class="add-link hide-from-toc">COMPUTE_UDP_CHECKSUM</h3></td>
             <td><code>3</code></td>
             <td><p>Request that the device calculate the UDP checksum and write it in
 place.</p>
@@ -1049,7 +1049,7 @@ place.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceInfo.min_descriptor_length">
-            <td>1</td>
+            <td><h3 id="DeviceInfo.min_descriptor_length" class="add-link hide-from-toc">1</h3></td>
             <td><code>min_descriptor_length</code></td>
             <td>
                 <code>uint8</code>
@@ -1062,7 +1062,7 @@ needed to be able to store frame metadata.</p>
 
 </td>
         </tr><tr id="DeviceInfo.descriptor_version">
-            <td>2</td>
+            <td><h3 id="DeviceInfo.descriptor_version" class="add-link hide-from-toc">2</h3></td>
             <td><code>descriptor_version</code></td>
             <td>
                 <code>uint8</code>
@@ -1071,7 +1071,7 @@ needed to be able to store frame metadata.</p>
 
 </td>
         </tr><tr id="DeviceInfo.rx_depth">
-            <td>3</td>
+            <td><h3 id="DeviceInfo.rx_depth" class="add-link hide-from-toc">3</h3></td>
             <td><code>rx_depth</code></td>
             <td>
                 <code>uint16</code>
@@ -1082,7 +1082,7 @@ hardware rx queue.</p>
 
 </td>
         </tr><tr id="DeviceInfo.tx_depth">
-            <td>4</td>
+            <td><h3 id="DeviceInfo.tx_depth" class="add-link hide-from-toc">4</h3></td>
             <td><code>tx_depth</code></td>
             <td>
                 <code>uint16</code>
@@ -1093,7 +1093,7 @@ hardware tx queue.</p>
 
 </td>
         </tr><tr id="DeviceInfo.buffer_alignment">
-            <td>5</td>
+            <td><h3 id="DeviceInfo.buffer_alignment" class="add-link hide-from-toc">5</h3></td>
             <td><code>buffer_alignment</code></td>
             <td>
                 <code>uint32</code>
@@ -1105,7 +1105,7 @@ reported. Required.</p>
 
 </td>
         </tr><tr id="DeviceInfo.max_buffer_length">
-            <td>6</td>
+            <td><h3 id="DeviceInfo.max_buffer_length" class="add-link hide-from-toc">6</h3></td>
             <td><code>max_buffer_length</code></td>
             <td>
                 <code>uint32</code>
@@ -1115,7 +1115,7 @@ reported. Required.</p>
 
 </td>
         </tr><tr id="DeviceInfo.min_rx_buffer_length">
-            <td>7</td>
+            <td><h3 id="DeviceInfo.min_rx_buffer_length" class="add-link hide-from-toc">7</h3></td>
             <td><code>min_rx_buffer_length</code></td>
             <td>
                 <code>uint32</code>
@@ -1124,7 +1124,7 @@ reported. Required.</p>
 
 </td>
         </tr><tr id="DeviceInfo.min_tx_buffer_length">
-            <td>8</td>
+            <td><h3 id="DeviceInfo.min_tx_buffer_length" class="add-link hide-from-toc">8</h3></td>
             <td><code>min_tx_buffer_length</code></td>
             <td>
                 <code>uint32</code>
@@ -1137,7 +1137,7 @@ length.</p>
 
 </td>
         </tr><tr id="DeviceInfo.min_tx_buffer_head">
-            <td>9</td>
+            <td><h3 id="DeviceInfo.min_tx_buffer_head" class="add-link hide-from-toc">9</h3></td>
             <td><code>min_tx_buffer_head</code></td>
             <td>
                 <code>uint16</code>
@@ -1147,7 +1147,7 @@ buffer. Required.</p>
 
 </td>
         </tr><tr id="DeviceInfo.min_tx_buffer_tail">
-            <td>10</td>
+            <td><h3 id="DeviceInfo.min_tx_buffer_tail" class="add-link hide-from-toc">10</h3></td>
             <td><code>min_tx_buffer_tail</code></td>
             <td>
                 <code>uint16</code>
@@ -1157,7 +1157,7 @@ buffer. Required.</p>
 
 </td>
         </tr><tr id="DeviceInfo.max_buffer_parts">
-            <td>11</td>
+            <td><h3 id="DeviceInfo.max_buffer_parts" class="add-link hide-from-toc">11</h3></td>
             <td><code>max_buffer_parts</code></td>
             <td>
                 <code>uint8</code>
@@ -1166,7 +1166,7 @@ buffer. Required.</p>
 
 </td>
         </tr><tr id="DeviceInfo.rx_accel">
-            <td>12</td>
+            <td><h3 id="DeviceInfo.rx_accel" class="add-link hide-from-toc">12</h3></td>
             <td><code>rx_accel</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#RxAcceleration'>RxAcceleration</a>&gt;[16]</code>
@@ -1179,7 +1179,7 @@ semantic acceleration features described by <a class='link' href='#RxAcceleratio
 
 </td>
         </tr><tr id="DeviceInfo.tx_accel">
-            <td>13</td>
+            <td><h3 id="DeviceInfo.tx_accel" class="add-link hide-from-toc">13</h3></td>
             <td><code>tx_accel</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#TxAcceleration'>TxAcceleration</a>&gt;[16]</code>
@@ -1205,7 +1205,7 @@ semantic acceleration features described by <a class='link' href='#TxAcceleratio
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PortInfo.id">
-            <td>1</td>
+            <td><h3 id="PortInfo.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#PortId'>PortId</a></code>
@@ -1214,7 +1214,7 @@ semantic acceleration features described by <a class='link' href='#TxAcceleratio
 
 </td>
         </tr><tr id="PortInfo.class">
-            <td>2</td>
+            <td><h3 id="PortInfo.class" class="add-link hide-from-toc">2</h3></td>
             <td><code>class</code></td>
             <td>
                 <code><a class='link' href='#PortClass'>PortClass</a></code>
@@ -1223,7 +1223,7 @@ semantic acceleration features described by <a class='link' href='#TxAcceleratio
 
 </td>
         </tr><tr id="PortInfo.rx_types">
-            <td>3</td>
+            <td><h3 id="PortInfo.rx_types" class="add-link hide-from-toc">3</h3></td>
             <td><code>rx_types</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#FrameType'>FrameType</a>&gt;[4]</code>
@@ -1234,7 +1234,7 @@ types on this port.</p>
 
 </td>
         </tr><tr id="PortInfo.tx_types">
-            <td>4</td>
+            <td><h3 id="PortInfo.tx_types" class="add-link hide-from-toc">4</h3></td>
             <td><code>tx_types</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#FrameTypeSupport'>FrameTypeSupport</a>&gt;[4]</code>
@@ -1264,7 +1264,7 @@ not any &quot;raw&quot; Ethernet frame.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PortStatus.flags">
-            <td>1</td>
+            <td><h3 id="PortStatus.flags" class="add-link hide-from-toc">1</h3></td>
             <td><code>flags</code></td>
             <td>
                 <code><a class='link' href='#StatusFlags'>StatusFlags</a></code>
@@ -1273,7 +1273,7 @@ not any &quot;raw&quot; Ethernet frame.</p>
 
 </td>
         </tr><tr id="PortStatus.mtu">
-            <td>2</td>
+            <td><h3 id="PortStatus.mtu" class="add-link hide-from-toc">2</h3></td>
             <td><code>mtu</code></td>
             <td>
                 <code>uint32</code>
@@ -1297,7 +1297,7 @@ and trailer bytes for whatever protocols this port supports.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionInfo.descriptors">
-            <td>1</td>
+            <td><h3 id="SessionInfo.descriptors" class="add-link hide-from-toc">1</h3></td>
             <td><code>descriptors</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -1308,7 +1308,7 @@ and trailer bytes for whatever protocols this port supports.</p>
 
 </td>
         </tr><tr id="SessionInfo.data">
-            <td>2</td>
+            <td><h3 id="SessionInfo.data" class="add-link hide-from-toc">2</h3></td>
             <td><code>data</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -1319,7 +1319,7 @@ regions in <code>data</code>.</p>
 
 </td>
         </tr><tr id="SessionInfo.descriptor_version">
-            <td>3</td>
+            <td><h3 id="SessionInfo.descriptor_version" class="add-link hide-from-toc">3</h3></td>
             <td><code>descriptor_version</code></td>
             <td>
                 <code>uint8</code>
@@ -1330,7 +1330,7 @@ regions in <code>data</code>.</p>
 
 </td>
         </tr><tr id="SessionInfo.descriptor_length">
-            <td>4</td>
+            <td><h3 id="SessionInfo.descriptor_length" class="add-link hide-from-toc">4</h3></td>
             <td><code>descriptor_length</code></td>
             <td>
                 <code>uint8</code>
@@ -1342,7 +1342,7 @@ index passed through the rx or tx FIFOs.</p>
 
 </td>
         </tr><tr id="SessionInfo.descriptor_count">
-            <td>5</td>
+            <td><h3 id="SessionInfo.descriptor_count" class="add-link hide-from-toc">5</h3></td>
             <td><code>descriptor_count</code></td>
             <td>
                 <code>uint16</code>
@@ -1353,7 +1353,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 </td>
         </tr><tr id="SessionInfo.options">
-            <td>6</td>
+            <td><h3 id="SessionInfo.options" class="add-link hide-from-toc">6</h3></td>
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#SessionFlags'>SessionFlags</a></code>
@@ -1374,8 +1374,8 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DevicePortEvent.existing">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DevicePortEvent.existing">
+            <td><h3 id="DevicePortEvent.existing" class="add-link hide-from-toc">1</h3></td>
             <td><code>existing</code></td>
             <td>
                 <code><a class='link' href='#PortId'>PortId</a></code>
@@ -1384,7 +1384,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 </td>
         </tr><tr id="DevicePortEvent.added">
-            <td>2</td>
+            <td><h3 id="DevicePortEvent.added" class="add-link hide-from-toc">2</h3></td>
             <td><code>added</code></td>
             <td>
                 <code><a class='link' href='#PortId'>PortId</a></code>
@@ -1393,7 +1393,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 </td>
         </tr><tr id="DevicePortEvent.removed">
-            <td>3</td>
+            <td><h3 id="DevicePortEvent.removed" class="add-link hide-from-toc">3</h3></td>
             <td><code>removed</code></td>
             <td>
                 <code><a class='link' href='#PortId'>PortId</a></code>
@@ -1402,7 +1402,7 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 </td>
         </tr><tr id="DevicePortEvent.idle">
-            <td>4</td>
+            <td><h3 id="DevicePortEvent.idle" class="add-link hide-from-toc">4</h3></td>
             <td><code>idle</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1418,8 +1418,8 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_OpenSession_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_OpenSession_Result.response">
+            <td><h3 id="Device_OpenSession_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_OpenSession_Response'>Device_OpenSession_Response</a></code>
@@ -1427,7 +1427,7 @@ in the range [0, <code>descriptor_count</code>).</p>
             <td>
 </td>
         </tr><tr id="Device_OpenSession_Result.err">
-            <td>2</td>
+            <td><h3 id="Device_OpenSession_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1442,8 +1442,8 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Session_Attach_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Session_Attach_Result.response">
+            <td><h3 id="Session_Attach_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Session_Attach_Response'>Session_Attach_Response</a></code>
@@ -1451,7 +1451,7 @@ in the range [0, <code>descriptor_count</code>).</p>
             <td>
 </td>
         </tr><tr id="Session_Attach_Result.err">
-            <td>2</td>
+            <td><h3 id="Session_Attach_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1466,8 +1466,8 @@ in the range [0, <code>descriptor_count</code>).</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Session_Detach_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Session_Detach_Result.response">
+            <td><h3 id="Session_Detach_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Session_Detach_Response'>Session_Detach_Response</a></code>
@@ -1475,7 +1475,7 @@ in the range [0, <code>descriptor_count</code>).</p>
             <td>
 </td>
         </tr><tr id="Session_Detach_Result.err">
-            <td>2</td>
+            <td><h3 id="Session_Detach_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1499,7 +1499,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EthernetFeatures.RAW">
-            <td>RAW</td>
+            <td><h3 id="EthernetFeatures.RAW" class="add-link hide-from-toc">RAW</h3></td>
             <td>1</td>
             <td><p>Device supports any type of ethernet frame.</p>
 <p>Same as specifying all other flags. Used by devices that do not inspect
@@ -1507,26 +1507,26 @@ or parse outbound traffic.</p>
 
 </td>
         </tr><tr id="EthernetFeatures.ETHERNET_II">
-            <td>ETHERNET_II</td>
+            <td><h3 id="EthernetFeatures.ETHERNET_II" class="add-link hide-from-toc">ETHERNET_II</h3></td>
             <td>2</td>
             <td><p>Device supports EthernetII frames.</p>
 
 </td>
         </tr><tr id="EthernetFeatures.E_802_1_Q">
-            <td>E_802_1_Q</td>
+            <td><h3 id="EthernetFeatures.E_802_1_Q" class="add-link hide-from-toc">E_802_1_Q</h3></td>
             <td>4</td>
             <td><p>Device supports 802.1q VLAN additions.</p>
 
 </td>
         </tr><tr id="EthernetFeatures.E_802_1_Q_IN_Q">
-            <td>E_802_1_Q_IN_Q</td>
+            <td><h3 id="EthernetFeatures.E_802_1_Q_IN_Q" class="add-link hide-from-toc">E_802_1_Q_IN_Q</h3></td>
             <td>8</td>
             <td><p>Device supports 802.1 q-in-q Multiple VLAN tagging additions.</p>
 <p>Only meaningful if <code>E_802_1_Q</code> is also present.</p>
 
 </td>
         </tr><tr id="EthernetFeatures.E_802_3_LLC_SNAP">
-            <td>E_802_3_LLC_SNAP</td>
+            <td><h3 id="EthernetFeatures.E_802_3_LLC_SNAP" class="add-link hide-from-toc">E_802_3_LLC_SNAP</h3></td>
             <td>16</td>
             <td><p>Device supports 802.3 LLC + SNAP Ethernet frame format.</p>
 
@@ -1545,7 +1545,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RxFlags.RX_ACCEL_0">
-            <td>RX_ACCEL_0</td>
+            <td><h3 id="RxFlags.RX_ACCEL_0" class="add-link hide-from-toc">RX_ACCEL_0</h3></td>
             <td>1</td>
             <td><p>Acceleration flag 0.</p>
 <p>Acceleration flags are mapped to the acceleration features reported by
@@ -1554,82 +1554,82 @@ to the <code>RX_ACCEL_n</code> <code>RxFlag</code>.</p>
 
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_1">
-            <td>RX_ACCEL_1</td>
+            <td><h3 id="RxFlags.RX_ACCEL_1" class="add-link hide-from-toc">RX_ACCEL_1</h3></td>
             <td>2</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_2">
-            <td>RX_ACCEL_2</td>
+            <td><h3 id="RxFlags.RX_ACCEL_2" class="add-link hide-from-toc">RX_ACCEL_2</h3></td>
             <td>4</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_3">
-            <td>RX_ACCEL_3</td>
+            <td><h3 id="RxFlags.RX_ACCEL_3" class="add-link hide-from-toc">RX_ACCEL_3</h3></td>
             <td>8</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_4">
-            <td>RX_ACCEL_4</td>
+            <td><h3 id="RxFlags.RX_ACCEL_4" class="add-link hide-from-toc">RX_ACCEL_4</h3></td>
             <td>16</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_5">
-            <td>RX_ACCEL_5</td>
+            <td><h3 id="RxFlags.RX_ACCEL_5" class="add-link hide-from-toc">RX_ACCEL_5</h3></td>
             <td>32</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_6">
-            <td>RX_ACCEL_6</td>
+            <td><h3 id="RxFlags.RX_ACCEL_6" class="add-link hide-from-toc">RX_ACCEL_6</h3></td>
             <td>64</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_7">
-            <td>RX_ACCEL_7</td>
+            <td><h3 id="RxFlags.RX_ACCEL_7" class="add-link hide-from-toc">RX_ACCEL_7</h3></td>
             <td>128</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_8">
-            <td>RX_ACCEL_8</td>
+            <td><h3 id="RxFlags.RX_ACCEL_8" class="add-link hide-from-toc">RX_ACCEL_8</h3></td>
             <td>256</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_9">
-            <td>RX_ACCEL_9</td>
+            <td><h3 id="RxFlags.RX_ACCEL_9" class="add-link hide-from-toc">RX_ACCEL_9</h3></td>
             <td>512</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_10">
-            <td>RX_ACCEL_10</td>
+            <td><h3 id="RxFlags.RX_ACCEL_10" class="add-link hide-from-toc">RX_ACCEL_10</h3></td>
             <td>1024</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_11">
-            <td>RX_ACCEL_11</td>
+            <td><h3 id="RxFlags.RX_ACCEL_11" class="add-link hide-from-toc">RX_ACCEL_11</h3></td>
             <td>2048</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_12">
-            <td>RX_ACCEL_12</td>
+            <td><h3 id="RxFlags.RX_ACCEL_12" class="add-link hide-from-toc">RX_ACCEL_12</h3></td>
             <td>4096</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_13">
-            <td>RX_ACCEL_13</td>
+            <td><h3 id="RxFlags.RX_ACCEL_13" class="add-link hide-from-toc">RX_ACCEL_13</h3></td>
             <td>8192</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_14">
-            <td>RX_ACCEL_14</td>
+            <td><h3 id="RxFlags.RX_ACCEL_14" class="add-link hide-from-toc">RX_ACCEL_14</h3></td>
             <td>16384</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_ACCEL_15">
-            <td>RX_ACCEL_15</td>
+            <td><h3 id="RxFlags.RX_ACCEL_15" class="add-link hide-from-toc">RX_ACCEL_15</h3></td>
             <td>32768</td>
             <td>
 </td>
         </tr><tr id="RxFlags.RX_OVERRUN">
-            <td>RX_OVERRUN</td>
+            <td><h3 id="RxFlags.RX_OVERRUN" class="add-link hide-from-toc">RX_OVERRUN</h3></td>
             <td>536870912</td>
             <td><p>Device experienced a hardware rx overrun.</p>
 <p>Rx overruns are typically set by hardware controllers when a frame event
@@ -1639,7 +1639,7 @@ future overruns can be detected and reported.</p>
 
 </td>
         </tr><tr id="RxFlags.RX_VALIDATION_ERROR">
-            <td>RX_VALIDATION_ERROR</td>
+            <td><h3 id="RxFlags.RX_VALIDATION_ERROR" class="add-link hide-from-toc">RX_VALIDATION_ERROR</h3></td>
             <td>1073741824</td>
             <td><p>This bit is set if frame validation is performed (such as by hardware
 acceleration features) and fails.</p>
@@ -1651,7 +1651,7 @@ session.</p>
 
 </td>
         </tr><tr id="RxFlags.RX_ECHOED_TX">
-            <td>RX_ECHOED_TX</td>
+            <td><h3 id="RxFlags.RX_ECHOED_TX" class="add-link hide-from-toc">RX_ECHOED_TX</h3></td>
             <td>2147483648</td>
             <td><p>This is an echoed tx frame, created by a tx request.</p>
 <p>Can only be set in sessions that have the <code>LISTEN_TX</code> flag.</p>
@@ -1670,7 +1670,7 @@ Type: <code>uint16</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SessionFlags.PRIMARY">
-            <td>PRIMARY</td>
+            <td><h3 id="SessionFlags.PRIMARY" class="add-link hide-from-toc">PRIMARY</h3></td>
             <td>1</td>
             <td><p>Attach as primary session.</p>
 <p>Sessions marked with the <code>PRIMARY</code> bit get the following different
@@ -1685,7 +1685,7 @@ implementation supports it.</li>
 
 </td>
         </tr><tr id="SessionFlags.LISTEN_TX">
-            <td>LISTEN_TX</td>
+            <td><h3 id="SessionFlags.LISTEN_TX" class="add-link hide-from-toc">LISTEN_TX</h3></td>
             <td>2</td>
             <td><p>Listen for outgoing frames.</p>
 <p><code>LISTEN_TX</code> sessions receive any outgoing frames (from all sessions) on
@@ -1696,7 +1696,7 @@ session filtering is performed).</p>
 
 </td>
         </tr><tr id="SessionFlags.REPORT_INVALID_RX">
-            <td>REPORT_INVALID_RX</td>
+            <td><h3 id="SessionFlags.REPORT_INVALID_RX" class="add-link hide-from-toc">REPORT_INVALID_RX</h3></td>
             <td>4</td>
             <td><p>Receive invalid rx frames.</p>
 <p>Sessions marked with <code>REPORT_INVALID_RX</code> are interested in receiving
@@ -1722,7 +1722,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StatusFlags.ONLINE">
-            <td>ONLINE</td>
+            <td><h3 id="StatusFlags.ONLINE" class="add-link hide-from-toc">ONLINE</h3></td>
             <td>1</td>
             <td><p>Port is online, i.e., data path is open and any ongoing sessions may
 send and receive frames.</p>
@@ -1742,7 +1742,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TxFlags.TX_ACCEL_0">
-            <td>TX_ACCEL_0</td>
+            <td><h3 id="TxFlags.TX_ACCEL_0" class="add-link hide-from-toc">TX_ACCEL_0</h3></td>
             <td>1</td>
             <td><p>Acceleration flag 0.</p>
 <p>Acceleration flags are mapped to the acceleration features reported by
@@ -1751,77 +1751,77 @@ to the <code>TX_ACCEL_n</code> <code>TxFlag</code>.</p>
 
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_1">
-            <td>TX_ACCEL_1</td>
+            <td><h3 id="TxFlags.TX_ACCEL_1" class="add-link hide-from-toc">TX_ACCEL_1</h3></td>
             <td>2</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_2">
-            <td>TX_ACCEL_2</td>
+            <td><h3 id="TxFlags.TX_ACCEL_2" class="add-link hide-from-toc">TX_ACCEL_2</h3></td>
             <td>4</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_3">
-            <td>TX_ACCEL_3</td>
+            <td><h3 id="TxFlags.TX_ACCEL_3" class="add-link hide-from-toc">TX_ACCEL_3</h3></td>
             <td>8</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_4">
-            <td>TX_ACCEL_4</td>
+            <td><h3 id="TxFlags.TX_ACCEL_4" class="add-link hide-from-toc">TX_ACCEL_4</h3></td>
             <td>16</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_5">
-            <td>TX_ACCEL_5</td>
+            <td><h3 id="TxFlags.TX_ACCEL_5" class="add-link hide-from-toc">TX_ACCEL_5</h3></td>
             <td>32</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_6">
-            <td>TX_ACCEL_6</td>
+            <td><h3 id="TxFlags.TX_ACCEL_6" class="add-link hide-from-toc">TX_ACCEL_6</h3></td>
             <td>64</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_7">
-            <td>TX_ACCEL_7</td>
+            <td><h3 id="TxFlags.TX_ACCEL_7" class="add-link hide-from-toc">TX_ACCEL_7</h3></td>
             <td>128</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_8">
-            <td>TX_ACCEL_8</td>
+            <td><h3 id="TxFlags.TX_ACCEL_8" class="add-link hide-from-toc">TX_ACCEL_8</h3></td>
             <td>256</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_9">
-            <td>TX_ACCEL_9</td>
+            <td><h3 id="TxFlags.TX_ACCEL_9" class="add-link hide-from-toc">TX_ACCEL_9</h3></td>
             <td>512</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_10">
-            <td>TX_ACCEL_10</td>
+            <td><h3 id="TxFlags.TX_ACCEL_10" class="add-link hide-from-toc">TX_ACCEL_10</h3></td>
             <td>1024</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_11">
-            <td>TX_ACCEL_11</td>
+            <td><h3 id="TxFlags.TX_ACCEL_11" class="add-link hide-from-toc">TX_ACCEL_11</h3></td>
             <td>2048</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_12">
-            <td>TX_ACCEL_12</td>
+            <td><h3 id="TxFlags.TX_ACCEL_12" class="add-link hide-from-toc">TX_ACCEL_12</h3></td>
             <td>4096</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_13">
-            <td>TX_ACCEL_13</td>
+            <td><h3 id="TxFlags.TX_ACCEL_13" class="add-link hide-from-toc">TX_ACCEL_13</h3></td>
             <td>8192</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_14">
-            <td>TX_ACCEL_14</td>
+            <td><h3 id="TxFlags.TX_ACCEL_14" class="add-link hide-from-toc">TX_ACCEL_14</h3></td>
             <td>16384</td>
             <td>
 </td>
         </tr><tr id="TxFlags.TX_ACCEL_15">
-            <td>TX_ACCEL_15</td>
+            <td><h3 id="TxFlags.TX_ACCEL_15" class="add-link hide-from-toc">TX_ACCEL_15</h3></td>
             <td>32768</td>
             <td>
 </td>
@@ -1839,7 +1839,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TxReturnFlags.TX_RET_NOT_SUPPORTED">
-            <td>TX_RET_NOT_SUPPORTED</td>
+            <td><h3 id="TxReturnFlags.TX_RET_NOT_SUPPORTED" class="add-link hide-from-toc">TX_RET_NOT_SUPPORTED</h3></td>
             <td>1</td>
             <td><p>Requested operation in <code>inbound_flags</code> is not supported; the frame was
 not sent.</p>
@@ -1847,14 +1847,14 @@ not sent.</p>
 
 </td>
         </tr><tr id="TxReturnFlags.TX_RET_OUT_OF_RESOURCES">
-            <td>TX_RET_OUT_OF_RESOURCES</td>
+            <td><h3 id="TxReturnFlags.TX_RET_OUT_OF_RESOURCES" class="add-link hide-from-toc">TX_RET_OUT_OF_RESOURCES</h3></td>
             <td>2</td>
             <td><p>Could not allocate resources to send frame.</p>
 <p>Always set in conjunction with <code>TX_RET_ERROR</code>.</p>
 
 </td>
         </tr><tr id="TxReturnFlags.TX_RET_NOT_AVAILABLE">
-            <td>TX_RET_NOT_AVAILABLE</td>
+            <td><h3 id="TxReturnFlags.TX_RET_NOT_AVAILABLE" class="add-link hide-from-toc">TX_RET_NOT_AVAILABLE</h3></td>
             <td>4</td>
             <td><p>Device is not available (offline or disconnected); the frame was not
 sent.</p>
@@ -1862,7 +1862,7 @@ sent.</p>
 
 </td>
         </tr><tr id="TxReturnFlags.TX_RET_ERROR">
-            <td>TX_RET_ERROR</td>
+            <td><h3 id="TxReturnFlags.TX_RET_ERROR" class="add-link hide-from-toc">TX_RET_ERROR</h3></td>
             <td>2147483648</td>
             <td>
 </td>

@@ -260,12 +260,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CodecType.DECODER">
-            <td><code>DECODER</code></td>
+            <td><h3 id="CodecType.DECODER" class="add-link hide-from-toc">DECODER</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="CodecType.ENCODER">
-            <td><code>ENCODER</code></td>
+            <td><h3 id="CodecType.ENCODER" class="add-link hide-from-toc">ENCODER</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
@@ -286,12 +286,12 @@ warnings/errors when a new value is added.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SecureMemoryMode.OFF">
-            <td><code>OFF</code></td>
+            <td><h3 id="SecureMemoryMode.OFF" class="add-link hide-from-toc">OFF</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="SecureMemoryMode.ON">
-            <td><code>ON</code></td>
+            <td><h3 id="SecureMemoryMode.ON" class="add-link hide-from-toc">ON</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
@@ -312,7 +312,7 @@ warnings/errors when a new value is added.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateDecoder_Params.input_details">
-            <td>1</td>
+            <td><h3 id="CreateDecoder_Params.input_details" class="add-link hide-from-toc">1</h3></td>
             <td><code>input_details</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#FormatDetails'>FormatDetails</a></code>
@@ -330,7 +330,7 @@ for SBC as defined by the A2DP spec.</p>
 
 </td>
         </tr><tr id="CreateDecoder_Params.promise_separate_access_units_on_input">
-            <td>2</td>
+            <td><h3 id="CreateDecoder_Params.promise_separate_access_units_on_input" class="add-link hide-from-toc">2</h3></td>
             <td><code>promise_separate_access_units_on_input</code></td>
             <td>
                 <code>bool</code>
@@ -347,7 +347,7 @@ channel will close.</p>
 
 </td>
         </tr><tr id="CreateDecoder_Params.require_can_stream_bytes_input">
-            <td>3</td>
+            <td><h3 id="CreateDecoder_Params.require_can_stream_bytes_input" class="add-link hide-from-toc">3</h3></td>
             <td><code>require_can_stream_bytes_input</code></td>
             <td>
                 <code>bool</code>
@@ -372,7 +372,7 @@ in the same packet, unless require_can_stream_bytes_input is true.</p>
 
 </td>
         </tr><tr id="CreateDecoder_Params.require_can_find_start">
-            <td>4</td>
+            <td><h3 id="CreateDecoder_Params.require_can_find_start" class="add-link hide-from-toc">4</h3></td>
             <td><code>require_can_find_start</code></td>
             <td>
                 <code>bool</code>
@@ -388,7 +388,7 @@ send a stream of bytes after that.</p>
 
 </td>
         </tr><tr id="CreateDecoder_Params.require_can_re_sync">
-            <td>5</td>
+            <td><h3 id="CreateDecoder_Params.require_can_re_sync" class="add-link hide-from-toc">5</h3></td>
             <td><code>require_can_re_sync</code></td>
             <td>
                 <code>bool</code>
@@ -404,7 +404,7 @@ require_report_all_detected_errors.</p>
 
 </td>
         </tr><tr id="CreateDecoder_Params.require_report_all_detected_errors">
-            <td>6</td>
+            <td><h3 id="CreateDecoder_Params.require_report_all_detected_errors" class="add-link hide-from-toc">6</h3></td>
             <td><code>require_report_all_detected_errors</code></td>
             <td>
                 <code>bool</code>
@@ -440,7 +440,7 @@ are guaranteed to show up on output.</p>
 
 </td>
         </tr><tr id="CreateDecoder_Params.require_hw">
-            <td>7</td>
+            <td><h3 id="CreateDecoder_Params.require_hw" class="add-link hide-from-toc">7</h3></td>
             <td><code>require_hw</code></td>
             <td>
                 <code>bool</code>
@@ -451,7 +451,7 @@ are guaranteed to show up on output.</p>
 
 </td>
         </tr><tr id="CreateDecoder_Params.permit_lack_of_split_header_handling">
-            <td>8</td>
+            <td><h3 id="CreateDecoder_Params.permit_lack_of_split_header_handling" class="add-link hide-from-toc">8</h3></td>
             <td><code>permit_lack_of_split_header_handling</code></td>
             <td>
                 <code>bool</code>
@@ -484,7 +484,7 @@ codec that doesn't handle split headers.</p>
 
 </td>
         </tr><tr id="CreateDecoder_Params.secure_output_mode">
-            <td>9</td>
+            <td><h3 id="CreateDecoder_Params.secure_output_mode" class="add-link hide-from-toc">9</h3></td>
             <td><code>secure_output_mode</code></td>
             <td>
                 <code><a class='link' href='#SecureMemoryMode'>SecureMemoryMode</a></code>
@@ -497,7 +497,7 @@ on output by closing the StreamProcessor channel.</p>
 
 </td>
         </tr><tr id="CreateDecoder_Params.secure_input_mode">
-            <td>10</td>
+            <td><h3 id="CreateDecoder_Params.secure_input_mode" class="add-link hide-from-toc">10</h3></td>
             <td><code>secure_input_mode</code></td>
             <td>
                 <code><a class='link' href='#SecureMemoryMode'>SecureMemoryMode</a></code>
@@ -510,7 +510,7 @@ on input by closing the StreamProcessor channel.</p>
 
 </td>
         </tr><tr id="CreateDecoder_Params.require_sw">
-            <td>11</td>
+            <td><h3 id="CreateDecoder_Params.require_sw" class="add-link hide-from-toc">11</h3></td>
             <td><code>require_sw</code></td>
             <td>
                 <code>bool</code>
@@ -538,7 +538,7 @@ builds may lack a SW-based decoder for some formats.  See also
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateEncoder_Params.input_details">
-            <td>1</td>
+            <td><h3 id="CreateEncoder_Params.input_details" class="add-link hide-from-toc">1</h3></td>
             <td><code>input_details</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#FormatDetails'>FormatDetails</a></code>
@@ -550,7 +550,7 @@ format details for the encoder to use when reading buffers.</p>
 
 </td>
         </tr><tr id="CreateEncoder_Params.require_hw">
-            <td>2</td>
+            <td><h3 id="CreateEncoder_Params.require_hw" class="add-link hide-from-toc">2</h3></td>
             <td><code>require_hw</code></td>
             <td>
                 <code>bool</code>

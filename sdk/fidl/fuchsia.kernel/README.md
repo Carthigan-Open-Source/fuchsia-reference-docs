@@ -571,7 +571,7 @@ for all CPUs.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MemoryStats.total_bytes">
-            <td>1</td>
+            <td><h3 id="MemoryStats.total_bytes" class="add-link hide-from-toc">1</h3></td>
             <td><code>total_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -579,7 +579,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStats.free_bytes">
-            <td>2</td>
+            <td><h3 id="MemoryStats.free_bytes" class="add-link hide-from-toc">2</h3></td>
             <td><code>free_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -587,7 +587,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStats.wired_bytes">
-            <td>3</td>
+            <td><h3 id="MemoryStats.wired_bytes" class="add-link hide-from-toc">3</h3></td>
             <td><code>wired_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -595,7 +595,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStats.total_heap_bytes">
-            <td>4</td>
+            <td><h3 id="MemoryStats.total_heap_bytes" class="add-link hide-from-toc">4</h3></td>
             <td><code>total_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -603,7 +603,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStats.free_heap_bytes">
-            <td>5</td>
+            <td><h3 id="MemoryStats.free_heap_bytes" class="add-link hide-from-toc">5</h3></td>
             <td><code>free_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -611,7 +611,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStats.vmo_bytes">
-            <td>6</td>
+            <td><h3 id="MemoryStats.vmo_bytes" class="add-link hide-from-toc">6</h3></td>
             <td><code>vmo_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -619,7 +619,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStats.mmu_overhead_bytes">
-            <td>7</td>
+            <td><h3 id="MemoryStats.mmu_overhead_bytes" class="add-link hide-from-toc">7</h3></td>
             <td><code>mmu_overhead_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -627,7 +627,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStats.ipc_bytes">
-            <td>8</td>
+            <td><h3 id="MemoryStats.ipc_bytes" class="add-link hide-from-toc">8</h3></td>
             <td><code>ipc_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -635,7 +635,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStats.other_bytes">
-            <td>9</td>
+            <td><h3 id="MemoryStats.other_bytes" class="add-link hide-from-toc">9</h3></td>
             <td><code>other_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -655,7 +655,7 @@ for all CPUs.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MemoryStatsExtended.total_bytes">
-            <td>1</td>
+            <td><h3 id="MemoryStatsExtended.total_bytes" class="add-link hide-from-toc">1</h3></td>
             <td><code>total_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -663,7 +663,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.free_bytes">
-            <td>2</td>
+            <td><h3 id="MemoryStatsExtended.free_bytes" class="add-link hide-from-toc">2</h3></td>
             <td><code>free_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -671,7 +671,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.wired_bytes">
-            <td>3</td>
+            <td><h3 id="MemoryStatsExtended.wired_bytes" class="add-link hide-from-toc">3</h3></td>
             <td><code>wired_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -679,7 +679,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.total_heap_bytes">
-            <td>4</td>
+            <td><h3 id="MemoryStatsExtended.total_heap_bytes" class="add-link hide-from-toc">4</h3></td>
             <td><code>total_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -687,7 +687,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.free_heap_bytes">
-            <td>5</td>
+            <td><h3 id="MemoryStatsExtended.free_heap_bytes" class="add-link hide-from-toc">5</h3></td>
             <td><code>free_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -695,7 +695,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.vmo_bytes">
-            <td>6</td>
+            <td><h3 id="MemoryStatsExtended.vmo_bytes" class="add-link hide-from-toc">6</h3></td>
             <td><code>vmo_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -703,7 +703,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.vmo_pager_total_bytes">
-            <td>7</td>
+            <td><h3 id="MemoryStatsExtended.vmo_pager_total_bytes" class="add-link hide-from-toc">7</h3></td>
             <td><code>vmo_pager_total_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -711,7 +711,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.vmo_pager_newest_bytes">
-            <td>8</td>
+            <td><h3 id="MemoryStatsExtended.vmo_pager_newest_bytes" class="add-link hide-from-toc">8</h3></td>
             <td><code>vmo_pager_newest_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -719,7 +719,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.vmo_pager_oldest_bytes">
-            <td>9</td>
+            <td><h3 id="MemoryStatsExtended.vmo_pager_oldest_bytes" class="add-link hide-from-toc">9</h3></td>
             <td><code>vmo_pager_oldest_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -727,7 +727,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.vmo_discardable_locked_bytes">
-            <td>10</td>
+            <td><h3 id="MemoryStatsExtended.vmo_discardable_locked_bytes" class="add-link hide-from-toc">10</h3></td>
             <td><code>vmo_discardable_locked_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -735,7 +735,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.vmo_discardable_unlocked_bytes">
-            <td>11</td>
+            <td><h3 id="MemoryStatsExtended.vmo_discardable_unlocked_bytes" class="add-link hide-from-toc">11</h3></td>
             <td><code>vmo_discardable_unlocked_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -743,7 +743,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.mmu_overhead_bytes">
-            <td>12</td>
+            <td><h3 id="MemoryStatsExtended.mmu_overhead_bytes" class="add-link hide-from-toc">12</h3></td>
             <td><code>mmu_overhead_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -751,7 +751,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.ipc_bytes">
-            <td>13</td>
+            <td><h3 id="MemoryStatsExtended.ipc_bytes" class="add-link hide-from-toc">13</h3></td>
             <td><code>ipc_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -759,7 +759,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="MemoryStatsExtended.other_bytes">
-            <td>14</td>
+            <td><h3 id="MemoryStatsExtended.other_bytes" class="add-link hide-from-toc">14</h3></td>
             <td><code>other_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -779,7 +779,7 @@ for all CPUs.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PerCpuStats.cpu_number">
-            <td>1</td>
+            <td><h3 id="PerCpuStats.cpu_number" class="add-link hide-from-toc">1</h3></td>
             <td><code>cpu_number</code></td>
             <td>
                 <code>uint32</code>
@@ -787,7 +787,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.flags">
-            <td>2</td>
+            <td><h3 id="PerCpuStats.flags" class="add-link hide-from-toc">2</h3></td>
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
@@ -795,7 +795,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.idle_time">
-            <td>3</td>
+            <td><h3 id="PerCpuStats.idle_time" class="add-link hide-from-toc">3</h3></td>
             <td><code>idle_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -803,7 +803,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.reschedules">
-            <td>4</td>
+            <td><h3 id="PerCpuStats.reschedules" class="add-link hide-from-toc">4</h3></td>
             <td><code>reschedules</code></td>
             <td>
                 <code>uint64</code>
@@ -811,7 +811,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.context_switches">
-            <td>5</td>
+            <td><h3 id="PerCpuStats.context_switches" class="add-link hide-from-toc">5</h3></td>
             <td><code>context_switches</code></td>
             <td>
                 <code>uint64</code>
@@ -819,7 +819,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.irq_preempts">
-            <td>6</td>
+            <td><h3 id="PerCpuStats.irq_preempts" class="add-link hide-from-toc">6</h3></td>
             <td><code>irq_preempts</code></td>
             <td>
                 <code>uint64</code>
@@ -827,7 +827,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.yields">
-            <td>7</td>
+            <td><h3 id="PerCpuStats.yields" class="add-link hide-from-toc">7</h3></td>
             <td><code>yields</code></td>
             <td>
                 <code>uint64</code>
@@ -835,7 +835,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.ints">
-            <td>8</td>
+            <td><h3 id="PerCpuStats.ints" class="add-link hide-from-toc">8</h3></td>
             <td><code>ints</code></td>
             <td>
                 <code>uint64</code>
@@ -843,7 +843,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.timer_ints">
-            <td>9</td>
+            <td><h3 id="PerCpuStats.timer_ints" class="add-link hide-from-toc">9</h3></td>
             <td><code>timer_ints</code></td>
             <td>
                 <code>uint64</code>
@@ -851,7 +851,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.timers">
-            <td>10</td>
+            <td><h3 id="PerCpuStats.timers" class="add-link hide-from-toc">10</h3></td>
             <td><code>timers</code></td>
             <td>
                 <code>uint64</code>
@@ -859,7 +859,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.page_faults">
-            <td>11</td>
+            <td><h3 id="PerCpuStats.page_faults" class="add-link hide-from-toc">11</h3></td>
             <td><code>page_faults</code></td>
             <td>
                 <code>uint64</code>
@@ -867,7 +867,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.exceptions">
-            <td>12</td>
+            <td><h3 id="PerCpuStats.exceptions" class="add-link hide-from-toc">12</h3></td>
             <td><code>exceptions</code></td>
             <td>
                 <code>uint64</code>
@@ -875,7 +875,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.syscalls">
-            <td>13</td>
+            <td><h3 id="PerCpuStats.syscalls" class="add-link hide-from-toc">13</h3></td>
             <td><code>syscalls</code></td>
             <td>
                 <code>uint64</code>
@@ -883,7 +883,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.reschedule_ipis">
-            <td>14</td>
+            <td><h3 id="PerCpuStats.reschedule_ipis" class="add-link hide-from-toc">14</h3></td>
             <td><code>reschedule_ipis</code></td>
             <td>
                 <code>uint64</code>
@@ -891,7 +891,7 @@ for all CPUs.</p>
             <td>
 </td>
         </tr><tr id="PerCpuStats.generic_ipis">
-            <td>15</td>
+            <td><h3 id="PerCpuStats.generic_ipis" class="add-link hide-from-toc">15</h3></td>
             <td><code>generic_ipis</code></td>
             <td>
                 <code>uint64</code>

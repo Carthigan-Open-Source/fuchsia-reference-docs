@@ -151,13 +151,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.FAILED">
-            <td><code>FAILED</code></td>
+            <td><h3 id="Error.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>1</code></td>
             <td><p>Generic internal failure.</p>
 
 </td>
         </tr><tr id="Error.UNKNOWN_POLICY">
-            <td><code>UNKNOWN_POLICY</code></td>
+            <td><h3 id="Error.UNKNOWN_POLICY" class="add-link hide-from-toc">UNKNOWN_POLICY</h3></td>
             <td><code>2</code></td>
             <td><p>The specified policy ID is not known.</p>
 <p>This may happen if another client removed a policy between a Get call
@@ -165,7 +165,7 @@ and a RemovePolicy call.</p>
 
 </td>
         </tr><tr id="Error.INVALID_POLICY">
-            <td><code>INVALID_POLICY</code></td>
+            <td><h3 id="Error.INVALID_POLICY" class="add-link hide-from-toc">INVALID_POLICY</h3></td>
             <td><code>3</code></td>
             <td><p>The specified policy contradicts an existing policy.</p>
 <p>This may happen if another client added a policy between a Get call
@@ -188,7 +188,7 @@ be active for a single property.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Transform.MAX">
-            <td><code>MAX</code></td>
+            <td><h3 id="Transform.MAX" class="add-link hide-from-toc">MAX</h3></td>
             <td><code>1</code></td>
             <td><p>Limits the maximum value of an audio stream to a certain level.</p>
 <p>Max volume limits are transparent to clients of fuchsia.settings.Audio.
@@ -209,7 +209,7 @@ at 0% but still being able to hear audio.</p>
 
 </td>
         </tr><tr id="Transform.MIN">
-            <td><code>MIN</code></td>
+            <td><h3 id="Transform.MIN" class="add-link hide-from-toc">MIN</h3></td>
             <td><code>2</code></td>
             <td><p>Limits the minimum value of an audio stream to a certain level.</p>
 <p>If the volume is below the specified minimum level when the policy is
@@ -240,7 +240,7 @@ documentation of the MAX volume transform for more information.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Policy.policy_id">
-            <td>1</td>
+            <td><h3 id="Policy.policy_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>policy_id</code></td>
             <td>
                 <code><a class='link' href='#PolicyId'>PolicyId</a></code>
@@ -250,7 +250,7 @@ documentation of the MAX volume transform for more information.</p>
 
 </td>
         </tr><tr id="Policy.parameters">
-            <td>2</td>
+            <td><h3 id="Policy.parameters" class="add-link hide-from-toc">2</h3></td>
             <td><code>parameters</code></td>
             <td>
                 <code><a class='link' href='#PolicyParameters'>PolicyParameters</a></code>
@@ -273,7 +273,7 @@ transforms applied to it.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Property.target">
-            <td>1</td>
+            <td><h3 id="Property.target" class="add-link hide-from-toc">1</h3></td>
             <td><code>target</code></td>
             <td>
                 <code><a class='link' href='#Target'>Target</a></code>
@@ -283,7 +283,7 @@ transforms applied to it.</p>
 
 </td>
         </tr><tr id="Property.available_transforms">
-            <td>2</td>
+            <td><h3 id="Property.available_transforms" class="add-link hide-from-toc">2</h3></td>
             <td><code>available_transforms</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Transform'>Transform</a>&gt;</code>
@@ -292,7 +292,7 @@ transforms applied to it.</p>
 
 </td>
         </tr><tr id="Property.active_policies">
-            <td>3</td>
+            <td><h3 id="Property.active_policies" class="add-link hide-from-toc">3</h3></td>
             <td><code>active_policies</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Policy'>Policy</a>&gt;</code>
@@ -313,7 +313,7 @@ transforms applied to it.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Volume.volume">
-            <td>1</td>
+            <td><h3 id="Volume.volume" class="add-link hide-from-toc">1</h3></td>
             <td><code>volume</code></td>
             <td>
                 <code>float32</code>
@@ -336,8 +336,8 @@ apply to.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PolicyParameters.min">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="PolicyParameters.min">
+            <td><h3 id="PolicyParameters.min" class="add-link hide-from-toc">1</h3></td>
             <td><code>min</code></td>
             <td>
                 <code><a class='link' href='#Volume'>Volume</a></code>
@@ -347,7 +347,7 @@ the volume level to clamp the audio stream to.</p>
 
 </td>
         </tr><tr id="PolicyParameters.max">
-            <td>2</td>
+            <td><h3 id="PolicyParameters.max" class="add-link hide-from-toc">2</h3></td>
             <td><code>max</code></td>
             <td>
                 <code><a class='link' href='#Volume'>Volume</a></code>
@@ -365,8 +365,8 @@ the volume level to clamp the audio stream to.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Target.stream">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Target.stream">
+            <td><h3 id="Target.stream" class="add-link hide-from-toc">1</h3></td>
             <td><code>stream</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a></code>
@@ -382,8 +382,8 @@ the volume level to clamp the audio stream to.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VolumePolicyController_AddPolicy_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VolumePolicyController_AddPolicy_Result.response">
+            <td><h3 id="VolumePolicyController_AddPolicy_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#VolumePolicyController_AddPolicy_Response'>VolumePolicyController_AddPolicy_Response</a></code>
@@ -391,7 +391,7 @@ the volume level to clamp the audio stream to.</p>
             <td>
 </td>
         </tr><tr id="VolumePolicyController_AddPolicy_Result.err">
-            <td>2</td>
+            <td><h3 id="VolumePolicyController_AddPolicy_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -406,8 +406,8 @@ the volume level to clamp the audio stream to.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VolumePolicyController_RemovePolicy_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VolumePolicyController_RemovePolicy_Result.response">
+            <td><h3 id="VolumePolicyController_RemovePolicy_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#VolumePolicyController_RemovePolicy_Response'>VolumePolicyController_RemovePolicy_Response</a></code>
@@ -415,7 +415,7 @@ the volume level to clamp the audio stream to.</p>
             <td>
 </td>
         </tr><tr id="VolumePolicyController_RemovePolicy_Result.err">
-            <td>2</td>
+            <td><h3 id="VolumePolicyController_RemovePolicy_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

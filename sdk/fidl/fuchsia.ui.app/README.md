@@ -239,7 +239,7 @@ night mode, high contrast mode, etc.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateView2Args.view_creation_token">
-            <td>1</td>
+            <td><h3 id="CreateView2Args.view_creation_token" class="add-link hide-from-toc">1</h3></td>
             <td><code>view_creation_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewCreationToken'>ViewCreationToken</a></code>

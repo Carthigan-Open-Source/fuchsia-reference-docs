@@ -171,7 +171,7 @@ name is up to the implementor.</li>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputConfiguration.format">
-            <td>1</td>
+            <td><h3 id="InputConfiguration.format" class="add-link hide-from-toc">1</h3></td>
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mediastreams/'>fuchsia.mediastreams</a>/<a class='link' href='../fuchsia.mediastreams/#AudioFormat'>AudioFormat</a></code>
@@ -181,7 +181,7 @@ Required.</p>
 
 </td>
         </tr><tr id="InputConfiguration.buffer">
-            <td>2</td>
+            <td><h3 id="InputConfiguration.buffer" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
@@ -205,7 +205,7 @@ enough space for <code>ProcessorConfiguration.max_frames_per_call</code>.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="OutputConfiguration.format">
-            <td>1</td>
+            <td><h3 id="OutputConfiguration.format" class="add-link hide-from-toc">1</h3></td>
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mediastreams/'>fuchsia.mediastreams</a>/<a class='link' href='../fuchsia.mediastreams/#AudioFormat'>AudioFormat</a></code>
@@ -215,7 +215,7 @@ Required.</p>
 
 </td>
         </tr><tr id="OutputConfiguration.buffer">
-            <td>2</td>
+            <td><h3 id="OutputConfiguration.buffer" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
@@ -230,7 +230,7 @@ range as an input buffer.</p>
 
 </td>
         </tr><tr id="OutputConfiguration.latency_frames">
-            <td>3</td>
+            <td><h3 id="OutputConfiguration.latency_frames" class="add-link hide-from-toc">3</h3></td>
             <td><code>latency_frames</code></td>
             <td>
                 <code>uint64</code>
@@ -241,7 +241,7 @@ See the explanation at <code>[fuchsia.audio.effects/Processor.Process]</code>.</
 
 </td>
         </tr><tr id="OutputConfiguration.ring_out_frames">
-            <td>4</td>
+            <td><h3 id="OutputConfiguration.ring_out_frames" class="add-link hide-from-toc">4</h3></td>
             <td><code>ring_out_frames</code></td>
             <td>
                 <code>uint64</code>
@@ -268,7 +268,7 @@ All fields are optional.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProcessMetrics.name">
-            <td>1</td>
+            <td><h3 id="ProcessMetrics.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string[64]</code>
@@ -279,7 +279,7 @@ by this table.</p>
 
 </td>
         </tr><tr id="ProcessMetrics.wall_time">
-            <td>2</td>
+            <td><h3 id="ProcessMetrics.wall_time" class="add-link hide-from-toc">2</h3></td>
             <td><code>wall_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -289,7 +289,7 @@ the moment a response is returned.</p>
 
 </td>
         </tr><tr id="ProcessMetrics.cpu_time">
-            <td>3</td>
+            <td><h3 id="ProcessMetrics.cpu_time" class="add-link hide-from-toc">3</h3></td>
             <td><code>cpu_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -299,7 +299,7 @@ See zx_info_task_runtime.cpu_time.</p>
 
 </td>
         </tr><tr id="ProcessMetrics.queue_time">
-            <td>4</td>
+            <td><h3 id="ProcessMetrics.queue_time" class="add-link hide-from-toc">4</h3></td>
             <td><code>queue_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -309,7 +309,7 @@ See zx_info_task_runtime.queue_time.</p>
 
 </td>
         </tr><tr id="ProcessMetrics.page_fault_time">
-            <td>5</td>
+            <td><h3 id="ProcessMetrics.page_fault_time" class="add-link hide-from-toc">5</h3></td>
             <td><code>page_fault_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -319,7 +319,7 @@ See zx_info_task_runtime.page_fault_time.</p>
 
 </td>
         </tr><tr id="ProcessMetrics.kernel_lock_contention_time">
-            <td>6</td>
+            <td><h3 id="ProcessMetrics.kernel_lock_contention_time" class="add-link hide-from-toc">6</h3></td>
             <td><code>kernel_lock_contention_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -342,7 +342,7 @@ See zx_info_task_runtime.lock_contention_time.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProcessOptions.total_applied_gain_db_per_input">
-            <td>1</td>
+            <td><h3 id="ProcessOptions.total_applied_gain_db_per_input" class="add-link hide-from-toc">1</h3></td>
             <td><code>total_applied_gain_db_per_input</code></td>
             <td>
                 <code>vector&lt;float32&gt;[8]</code>
@@ -357,7 +357,7 @@ should contain a sine wave with amplitude -5.0dB.</p>
 
 </td>
         </tr><tr id="ProcessOptions.usage_mask_per_input">
-            <td>2</td>
+            <td><h3 id="ProcessOptions.usage_mask_per_input" class="add-link hide-from-toc">2</h3></td>
             <td><code>usage_mask_per_input</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[8]</code>
@@ -384,7 +384,7 @@ Fuchsia media APIs.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ProcessorConfiguration.processor">
-            <td>1</td>
+            <td><h3 id="ProcessorConfiguration.processor" class="add-link hide-from-toc">1</h3></td>
             <td><code>processor</code></td>
             <td>
                 <code><a class='link' href='#Processor'>Processor</a></code>
@@ -394,7 +394,7 @@ Required.</p>
 
 </td>
         </tr><tr id="ProcessorConfiguration.inputs">
-            <td>2</td>
+            <td><h3 id="ProcessorConfiguration.inputs" class="add-link hide-from-toc">2</h3></td>
             <td><code>inputs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#InputConfiguration'>InputConfiguration</a>&gt;[8]</code>
@@ -406,7 +406,7 @@ all inputs must have the same frame rate.</p>
 
 </td>
         </tr><tr id="ProcessorConfiguration.outputs">
-            <td>3</td>
+            <td><h3 id="ProcessorConfiguration.outputs" class="add-link hide-from-toc">3</h3></td>
             <td><code>outputs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#OutputConfiguration'>OutputConfiguration</a>&gt;[8]</code>
@@ -420,7 +420,7 @@ long as the frame rate does not change.</p>
 
 </td>
         </tr><tr id="ProcessorConfiguration.max_frames_per_call">
-            <td>4</td>
+            <td><h3 id="ProcessorConfiguration.max_frames_per_call" class="add-link hide-from-toc">4</h3></td>
             <td><code>max_frames_per_call</code></td>
             <td>
                 <code>uint64</code>
@@ -432,7 +432,7 @@ this must be smaller than the default limit.</p>
 
 </td>
         </tr><tr id="ProcessorConfiguration.block_size_frames">
-            <td>5</td>
+            <td><h3 id="ProcessorConfiguration.block_size_frames" class="add-link hide-from-toc">5</h3></td>
             <td><code>block_size_frames</code></td>
             <td>
                 <code>uint64</code>
@@ -455,8 +455,8 @@ allowed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessorCreator_Create_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessorCreator_Create_Result.response">
+            <td><h3 id="ProcessorCreator_Create_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ProcessorCreator_Create_Response'>ProcessorCreator_Create_Response</a></code>
@@ -464,7 +464,7 @@ allowed.</p>
             <td>
 </td>
         </tr><tr id="ProcessorCreator_Create_Result.err">
-            <td>2</td>
+            <td><h3 id="ProcessorCreator_Create_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -479,8 +479,8 @@ allowed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Processor_Process_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Processor_Process_Result.response">
+            <td><h3 id="Processor_Process_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Processor_Process_Response'>Processor_Process_Response</a></code>
@@ -488,7 +488,7 @@ allowed.</p>
             <td>
 </td>
         </tr><tr id="Processor_Process_Result.err">
-            <td>2</td>
+            <td><h3 id="Processor_Process_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

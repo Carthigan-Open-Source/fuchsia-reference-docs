@@ -107,7 +107,7 @@ OnFramePresented() event.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PresentReceivedInfo.present_received_time">
-            <td>1</td>
+            <td><h3 id="PresentReceivedInfo.present_received_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>present_received_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -116,7 +116,7 @@ OnFramePresented() event.</p>
 
 </td>
         </tr><tr id="PresentReceivedInfo.latched_time">
-            <td>2</td>
+            <td><h3 id="PresentReceivedInfo.latched_time" class="add-link hide-from-toc">2</h3></td>
             <td><code>latched_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -140,7 +140,7 @@ the <code>CLOCK_MONOTONIC</code> timebase.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PresentationInfo.latch_point">
-            <td>1</td>
+            <td><h3 id="PresentationInfo.latch_point" class="add-link hide-from-toc">1</h3></td>
             <td><code>latch_point</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -153,7 +153,7 @@ is guaranteed to be less than <code>presentation_time</code>.</p>
 
 </td>
         </tr><tr id="PresentationInfo.presentation_time">
-            <td>2</td>
+            <td><h3 id="PresentationInfo.presentation_time" class="add-link hide-from-toc">2</h3></td>
             <td><code>presentation_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>

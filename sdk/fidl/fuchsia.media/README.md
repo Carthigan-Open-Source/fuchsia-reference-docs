@@ -4538,13 +4538,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AacAudioObjectType.MPEG2_AAC_LC">
-            <td><code>MPEG2_AAC_LC</code></td>
+            <td><h3 id="AacAudioObjectType.MPEG2_AAC_LC" class="add-link hide-from-toc">MPEG2_AAC_LC</h3></td>
             <td><code>0</code></td>
             <td><p>MPEG-2 Low Complexity</p>
 
 </td>
         </tr><tr id="AacAudioObjectType.MPEG4_AAC_LC">
-            <td><code>MPEG4_AAC_LC</code></td>
+            <td><h3 id="AacAudioObjectType.MPEG4_AAC_LC" class="add-link hide-from-toc">MPEG4_AAC_LC</h3></td>
             <td><code>1</code></td>
             <td><p>MPEG-4 Low Complexity</p>
 
@@ -4561,12 +4561,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AacChannelMode.MONO">
-            <td><code>MONO</code></td>
+            <td><h3 id="AacChannelMode.MONO" class="add-link hide-from-toc">MONO</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="AacChannelMode.STEREO">
-            <td><code>STEREO</code></td>
+            <td><h3 id="AacChannelMode.STEREO" class="add-link hide-from-toc">STEREO</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -4585,27 +4585,27 @@ varies based on input signal and other encoding settings.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AacVariableBitRate.V1">
-            <td><code>V1</code></td>
+            <td><h3 id="AacVariableBitRate.V1" class="add-link hide-from-toc">V1</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="AacVariableBitRate.V2">
-            <td><code>V2</code></td>
+            <td><h3 id="AacVariableBitRate.V2" class="add-link hide-from-toc">V2</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="AacVariableBitRate.V3">
-            <td><code>V3</code></td>
+            <td><h3 id="AacVariableBitRate.V3" class="add-link hide-from-toc">V3</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="AacVariableBitRate.V4">
-            <td><code>V4</code></td>
+            <td><h3 id="AacVariableBitRate.V4" class="add-link hide-from-toc">V4</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="AacVariableBitRate.V5">
-            <td><code>V5</code></td>
+            <td><h3 id="AacVariableBitRate.V5" class="add-link hide-from-toc">V5</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
@@ -4621,17 +4621,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioBitrateMode.UNSPECIFIED">
-            <td><code>UNSPECIFIED</code></td>
+            <td><h3 id="AudioBitrateMode.UNSPECIFIED" class="add-link hide-from-toc">UNSPECIFIED</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="AudioBitrateMode.CBR">
-            <td><code>CBR</code></td>
+            <td><h3 id="AudioBitrateMode.CBR" class="add-link hide-from-toc">CBR</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="AudioBitrateMode.VBR">
-            <td><code>VBR</code></td>
+            <td><h3 id="AudioBitrateMode.VBR" class="add-link hide-from-toc">VBR</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -4650,7 +4650,7 @@ interact with each other.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioCaptureUsage.BACKGROUND">
-            <td><code>BACKGROUND</code></td>
+            <td><h3 id="AudioCaptureUsage.BACKGROUND" class="add-link hide-from-toc">BACKGROUND</h3></td>
             <td><code>0</code></td>
             <td><p>Stream is used to capture audio while in the background.  These streams
 may be active at any the time and are considered privileged.
@@ -4658,7 +4658,7 @@ Example: Listening for Hotwords</p>
 
 </td>
         </tr><tr id="AudioCaptureUsage.FOREGROUND">
-            <td><code>FOREGROUND</code></td>
+            <td><h3 id="AudioCaptureUsage.FOREGROUND" class="add-link hide-from-toc">FOREGROUND</h3></td>
             <td><code>1</code></td>
             <td><p>Stream is intended to be used for normal capture functionality. Streams
 that are used for audio capture while the stream creator is in the
@@ -4667,7 +4667,7 @@ Example: Voice Recorder</p>
 
 </td>
         </tr><tr id="AudioCaptureUsage.SYSTEM_AGENT">
-            <td><code>SYSTEM_AGENT</code></td>
+            <td><h3 id="AudioCaptureUsage.SYSTEM_AGENT" class="add-link hide-from-toc">SYSTEM_AGENT</h3></td>
             <td><code>2</code></td>
             <td><p>Stream is for interaction with a system agent.  This should only be used
 once a user has signalled their intent to have the interaction with an
@@ -4676,7 +4676,7 @@ Examples: Assistant, Siri, Alexa</p>
 
 </td>
         </tr><tr id="AudioCaptureUsage.COMMUNICATION">
-            <td><code>COMMUNICATION</code></td>
+            <td><h3 id="AudioCaptureUsage.COMMUNICATION" class="add-link hide-from-toc">COMMUNICATION</h3></td>
             <td><code>3</code></td>
             <td><p>Stream is intended to be used for some form of real time user to user
 communication. Voice/Video chat should use this.</p>
@@ -4697,67 +4697,67 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioChannelId.SKIP">
-            <td><code>SKIP</code></td>
+            <td><h3 id="AudioChannelId.SKIP" class="add-link hide-from-toc">SKIP</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.LF">
-            <td><code>LF</code></td>
+            <td><h3 id="AudioChannelId.LF" class="add-link hide-from-toc">LF</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.RF">
-            <td><code>RF</code></td>
+            <td><h3 id="AudioChannelId.RF" class="add-link hide-from-toc">RF</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.CF">
-            <td><code>CF</code></td>
+            <td><h3 id="AudioChannelId.CF" class="add-link hide-from-toc">CF</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.LS">
-            <td><code>LS</code></td>
+            <td><h3 id="AudioChannelId.LS" class="add-link hide-from-toc">LS</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.RS">
-            <td><code>RS</code></td>
+            <td><h3 id="AudioChannelId.RS" class="add-link hide-from-toc">RS</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.LFE">
-            <td><code>LFE</code></td>
+            <td><h3 id="AudioChannelId.LFE" class="add-link hide-from-toc">LFE</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.CS">
-            <td><code>CS</code></td>
+            <td><h3 id="AudioChannelId.CS" class="add-link hide-from-toc">CS</h3></td>
             <td><code>7</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.LR">
-            <td><code>LR</code></td>
+            <td><h3 id="AudioChannelId.LR" class="add-link hide-from-toc">LR</h3></td>
             <td><code>8</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.RR">
-            <td><code>RR</code></td>
+            <td><h3 id="AudioChannelId.RR" class="add-link hide-from-toc">RR</h3></td>
             <td><code>9</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.END_DEFINED">
-            <td><code>END_DEFINED</code></td>
+            <td><h3 id="AudioChannelId.END_DEFINED" class="add-link hide-from-toc">END_DEFINED</h3></td>
             <td><code>10</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.EXTENDED_CHANNEL_ID_BASE">
-            <td><code>EXTENDED_CHANNEL_ID_BASE</code></td>
+            <td><h3 id="AudioChannelId.EXTENDED_CHANNEL_ID_BASE" class="add-link hide-from-toc">EXTENDED_CHANNEL_ID_BASE</h3></td>
             <td><code>1862270976</code></td>
             <td>
 </td>
         </tr><tr id="AudioChannelId.MAX">
-            <td><code>MAX</code></td>
+            <td><h3 id="AudioChannelId.MAX" class="add-link hide-from-toc">MAX</h3></td>
             <td><code>2147483647</code></td>
             <td>
 </td>
@@ -4773,12 +4773,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioOutputRoutingPolicy.ALL_PLUGGED_OUTPUTS">
-            <td><code>ALL_PLUGGED_OUTPUTS</code></td>
+            <td><h3 id="AudioOutputRoutingPolicy.ALL_PLUGGED_OUTPUTS" class="add-link hide-from-toc">ALL_PLUGGED_OUTPUTS</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="AudioOutputRoutingPolicy.LAST_PLUGGED_OUTPUT">
-            <td><code>LAST_PLUGGED_OUTPUT</code></td>
+            <td><h3 id="AudioOutputRoutingPolicy.LAST_PLUGGED_OUTPUT" class="add-link hide-from-toc">LAST_PLUGGED_OUTPUT</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
@@ -4795,17 +4795,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioPcmMode.LINEAR">
-            <td><code>LINEAR</code></td>
+            <td><h3 id="AudioPcmMode.LINEAR" class="add-link hide-from-toc">LINEAR</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="AudioPcmMode.ALAW">
-            <td><code>ALAW</code></td>
+            <td><h3 id="AudioPcmMode.ALAW" class="add-link hide-from-toc">ALAW</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="AudioPcmMode.MULAW">
-            <td><code>MULAW</code></td>
+            <td><h3 id="AudioPcmMode.MULAW" class="add-link hide-from-toc">MULAW</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -4825,21 +4825,21 @@ interact with each other.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioRenderUsage.BACKGROUND">
-            <td><code>BACKGROUND</code></td>
+            <td><h3 id="AudioRenderUsage.BACKGROUND" class="add-link hide-from-toc">BACKGROUND</h3></td>
             <td><code>0</code></td>
             <td><p>Stream is intended to be used for ambient or background sound. Streams
 that can be interrupted without consequence should use this.</p>
 
 </td>
         </tr><tr id="AudioRenderUsage.MEDIA">
-            <td><code>MEDIA</code></td>
+            <td><h3 id="AudioRenderUsage.MEDIA" class="add-link hide-from-toc">MEDIA</h3></td>
             <td><code>1</code></td>
             <td><p>Stream is intended to be used for normal functionality. Streams that
 are part of normal functionality should use this.</p>
 
 </td>
         </tr><tr id="AudioRenderUsage.INTERRUPTION">
-            <td><code>INTERRUPTION</code></td>
+            <td><h3 id="AudioRenderUsage.INTERRUPTION" class="add-link hide-from-toc">INTERRUPTION</h3></td>
             <td><code>2</code></td>
             <td><p>Stream is intended to interrupt any ongoing function of the device.
 Streams that are used for interruptions like notifications should use
@@ -4847,14 +4847,14 @@ this.</p>
 
 </td>
         </tr><tr id="AudioRenderUsage.SYSTEM_AGENT">
-            <td><code>SYSTEM_AGENT</code></td>
+            <td><h3 id="AudioRenderUsage.SYSTEM_AGENT" class="add-link hide-from-toc">SYSTEM_AGENT</h3></td>
             <td><code>3</code></td>
             <td><p>Stream is for interaction with a system agent.  This should be used
 in response to a user initiated trigger.</p>
 
 </td>
         </tr><tr id="AudioRenderUsage.COMMUNICATION">
-            <td><code>COMMUNICATION</code></td>
+            <td><h3 id="AudioRenderUsage.COMMUNICATION" class="add-link hide-from-toc">COMMUNICATION</h3></td>
             <td><code>4</code></td>
             <td><p>Stream is intended to be used for some form of real time user to user
 communication. Voice/Video chat should use this.</p>
@@ -4873,25 +4873,25 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioSampleFormat.UNSIGNED_8">
-            <td><code>UNSIGNED_8</code></td>
+            <td><h3 id="AudioSampleFormat.UNSIGNED_8" class="add-link hide-from-toc">UNSIGNED_8</h3></td>
             <td><code>1</code></td>
             <td><p>8-bit unsigned samples, sample size 1 byte.</p>
 
 </td>
         </tr><tr id="AudioSampleFormat.SIGNED_16">
-            <td><code>SIGNED_16</code></td>
+            <td><h3 id="AudioSampleFormat.SIGNED_16" class="add-link hide-from-toc">SIGNED_16</h3></td>
             <td><code>2</code></td>
             <td><p>16-bit signed samples, host-endian, sample size 2 bytes.</p>
 
 </td>
         </tr><tr id="AudioSampleFormat.SIGNED_24_IN_32">
-            <td><code>SIGNED_24_IN_32</code></td>
+            <td><h3 id="AudioSampleFormat.SIGNED_24_IN_32" class="add-link hide-from-toc">SIGNED_24_IN_32</h3></td>
             <td><code>3</code></td>
             <td><p>24-bit signed samples in 32 bits, host-endian, sample size 4 bytes.</p>
 
 </td>
         </tr><tr id="AudioSampleFormat.FLOAT">
-            <td><code>FLOAT</code></td>
+            <td><h3 id="AudioSampleFormat.FLOAT" class="add-link hide-from-toc">FLOAT</h3></td>
             <td><code>4</code></td>
             <td><p>32-bit floating-point samples, sample size 4 bytes.</p>
 
@@ -4909,19 +4909,19 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Behavior.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="Behavior.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>0</code></td>
             <td><p>Mix the streams.</p>
 
 </td>
         </tr><tr id="Behavior.DUCK">
-            <td><code>DUCK</code></td>
+            <td><h3 id="Behavior.DUCK" class="add-link hide-from-toc">DUCK</h3></td>
             <td><code>1</code></td>
             <td><p>Apply a gain to duck the volume of one of the streams. (-14.0db)</p>
 
 </td>
         </tr><tr id="Behavior.MUTE">
-            <td><code>MUTE</code></td>
+            <td><h3 id="Behavior.MUTE" class="add-link hide-from-toc">MUTE</h3></td>
             <td><code>2</code></td>
             <td><p>Apply a gain to mute one of the streams. (-160.0db)</p>
 
@@ -4938,27 +4938,27 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorSpace.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="ColorSpace.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="ColorSpace.NOT_APPLICABLE">
-            <td><code>NOT_APPLICABLE</code></td>
+            <td><h3 id="ColorSpace.NOT_APPLICABLE" class="add-link hide-from-toc">NOT_APPLICABLE</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="ColorSpace.JPEG">
-            <td><code>JPEG</code></td>
+            <td><h3 id="ColorSpace.JPEG" class="add-link hide-from-toc">JPEG</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="ColorSpace.HD_REC709">
-            <td><code>HD_REC709</code></td>
+            <td><h3 id="ColorSpace.HD_REC709" class="add-link hide-from-toc">HD_REC709</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="ColorSpace.SD_REC601">
-            <td><code>SD_REC601</code></td>
+            <td><h3 id="ColorSpace.SD_REC601" class="add-link hide-from-toc">SD_REC601</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
@@ -4974,12 +4974,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SbcAllocation.ALLOC_LOUDNESS">
-            <td><code>ALLOC_LOUDNESS</code></td>
+            <td><h3 id="SbcAllocation.ALLOC_LOUDNESS" class="add-link hide-from-toc">ALLOC_LOUDNESS</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="SbcAllocation.ALLOC_SNR">
-            <td><code>ALLOC_SNR</code></td>
+            <td><h3 id="SbcAllocation.ALLOC_SNR" class="add-link hide-from-toc">ALLOC_SNR</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
@@ -4995,22 +4995,22 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SbcBlockCount.BLOCK_COUNT_4">
-            <td><code>BLOCK_COUNT_4</code></td>
+            <td><h3 id="SbcBlockCount.BLOCK_COUNT_4" class="add-link hide-from-toc">BLOCK_COUNT_4</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="SbcBlockCount.BLOCK_COUNT_8">
-            <td><code>BLOCK_COUNT_8</code></td>
+            <td><h3 id="SbcBlockCount.BLOCK_COUNT_8" class="add-link hide-from-toc">BLOCK_COUNT_8</h3></td>
             <td><code>8</code></td>
             <td>
 </td>
         </tr><tr id="SbcBlockCount.BLOCK_COUNT_12">
-            <td><code>BLOCK_COUNT_12</code></td>
+            <td><h3 id="SbcBlockCount.BLOCK_COUNT_12" class="add-link hide-from-toc">BLOCK_COUNT_12</h3></td>
             <td><code>12</code></td>
             <td>
 </td>
         </tr><tr id="SbcBlockCount.BLOCK_COUNT_16">
-            <td><code>BLOCK_COUNT_16</code></td>
+            <td><h3 id="SbcBlockCount.BLOCK_COUNT_16" class="add-link hide-from-toc">BLOCK_COUNT_16</h3></td>
             <td><code>16</code></td>
             <td>
 </td>
@@ -5026,22 +5026,22 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SbcChannelMode.MONO">
-            <td><code>MONO</code></td>
+            <td><h3 id="SbcChannelMode.MONO" class="add-link hide-from-toc">MONO</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="SbcChannelMode.DUAL">
-            <td><code>DUAL</code></td>
+            <td><h3 id="SbcChannelMode.DUAL" class="add-link hide-from-toc">DUAL</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="SbcChannelMode.STEREO">
-            <td><code>STEREO</code></td>
+            <td><h3 id="SbcChannelMode.STEREO" class="add-link hide-from-toc">STEREO</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="SbcChannelMode.JOINT_STEREO">
-            <td><code>JOINT_STEREO</code></td>
+            <td><h3 id="SbcChannelMode.JOINT_STEREO" class="add-link hide-from-toc">JOINT_STEREO</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
@@ -5057,12 +5057,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SbcSubBands.SUB_BANDS_4">
-            <td><code>SUB_BANDS_4</code></td>
+            <td><h3 id="SbcSubBands.SUB_BANDS_4" class="add-link hide-from-toc">SUB_BANDS_4</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="SbcSubBands.SUB_BANDS_8">
-            <td><code>SUB_BANDS_8</code></td>
+            <td><h3 id="SbcSubBands.SUB_BANDS_8" class="add-link hide-from-toc">SUB_BANDS_8</h3></td>
             <td><code>8</code></td>
             <td>
 </td>
@@ -5082,19 +5082,19 @@ as an epitaph for the channel.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StreamError.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="StreamError.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>1</code></td>
             <td><p>An internal error with an unspecified reason.</p>
 
 </td>
         </tr><tr id="StreamError.INVALID_INPUT_FORMAT_DETAILS">
-            <td><code>INVALID_INPUT_FORMAT_DETAILS</code></td>
+            <td><h3 id="StreamError.INVALID_INPUT_FORMAT_DETAILS" class="add-link hide-from-toc">INVALID_INPUT_FORMAT_DETAILS</h3></td>
             <td><code>2</code></td>
             <td><p>The client provided invalid input format details.</p>
 
 </td>
         </tr><tr id="StreamError.INCOMPATIBLE_BUFFERS_PROVIDED">
-            <td><code>INCOMPATIBLE_BUFFERS_PROVIDED</code></td>
+            <td><h3 id="StreamError.INCOMPATIBLE_BUFFERS_PROVIDED" class="add-link hide-from-toc">INCOMPATIBLE_BUFFERS_PROVIDED</h3></td>
             <td><code>3</code></td>
             <td><p>The server received buffers that are not suitable for the operation to
 be performed. An example of this would be if a Decoder received output
@@ -5102,7 +5102,7 @@ buffers that are too small to decode a frame into.</p>
 
 </td>
         </tr><tr id="StreamError.EOS_PROCESSING">
-            <td><code>EOS_PROCESSING</code></td>
+            <td><h3 id="StreamError.EOS_PROCESSING" class="add-link hide-from-toc">EOS_PROCESSING</h3></td>
             <td><code>4</code></td>
             <td><p>Processing of input EOS (end of stream) failed, so the stream failed.
 Currently this can occur if a core codec watchdog fires while processing
@@ -5110,13 +5110,13 @@ EOS.</p>
 
 </td>
         </tr><tr id="StreamError.DECODER_UNKNOWN">
-            <td><code>DECODER_UNKNOWN</code></td>
+            <td><h3 id="StreamError.DECODER_UNKNOWN" class="add-link hide-from-toc">DECODER_UNKNOWN</h3></td>
             <td><code>16777217</code></td>
             <td><p>An internal decoder error with an unspecified reason.</p>
 
 </td>
         </tr><tr id="StreamError.DECODER_DATA_PARSING">
-            <td><code>DECODER_DATA_PARSING</code></td>
+            <td><h3 id="StreamError.DECODER_DATA_PARSING" class="add-link hide-from-toc">DECODER_DATA_PARSING</h3></td>
             <td><code>16777218</code></td>
             <td><p>Input data that can't be parsed.  Only some parsing problems/errors are
 reported this way.  Corrupt input data may be reported as other
@@ -5124,19 +5124,19 @@ StreamError, or may not cause a StreamError.</p>
 
 </td>
         </tr><tr id="StreamError.ENCODER_UNKNOWN">
-            <td><code>ENCODER_UNKNOWN</code></td>
+            <td><h3 id="StreamError.ENCODER_UNKNOWN" class="add-link hide-from-toc">ENCODER_UNKNOWN</h3></td>
             <td><code>33554433</code></td>
             <td><p>An internal encoder error with an unspecified reason.</p>
 
 </td>
         </tr><tr id="StreamError.DECRYPTOR_UNKNOWN">
-            <td><code>DECRYPTOR_UNKNOWN</code></td>
+            <td><h3 id="StreamError.DECRYPTOR_UNKNOWN" class="add-link hide-from-toc">DECRYPTOR_UNKNOWN</h3></td>
             <td><code>50331649</code></td>
             <td><p>An internal decryptor error with an unspecified reason.</p>
 
 </td>
         </tr><tr id="StreamError.DECRYPTOR_NO_KEY">
-            <td><code>DECRYPTOR_NO_KEY</code></td>
+            <td><h3 id="StreamError.DECRYPTOR_NO_KEY" class="add-link hide-from-toc">DECRYPTOR_NO_KEY</h3></td>
             <td><code>50331650</code></td>
             <td><p>The requested KeyId is not available for use by the Decryptor. The
 client may try again later if that key becomes available.</p>
@@ -5154,7 +5154,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VideoColorSpace.INVALID">
-            <td><code>INVALID</code></td>
+            <td><h3 id="VideoColorSpace.INVALID" class="add-link hide-from-toc">INVALID</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
@@ -5177,7 +5177,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AudioConsumerStatus.error">
-            <td>1</td>
+            <td><h3 id="AudioConsumerStatus.error" class="add-link hide-from-toc">1</h3></td>
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#AudioConsumerError'>AudioConsumerError</a></code>
@@ -5186,7 +5186,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="AudioConsumerStatus.presentation_timeline">
-            <td>2</td>
+            <td><h3 id="AudioConsumerStatus.presentation_timeline" class="add-link hide-from-toc">2</h3></td>
             <td><code>presentation_timeline</code></td>
             <td>
                 <code><a class='link' href='#TimelineFunction'>TimelineFunction</a></code>
@@ -5200,7 +5200,7 @@ packet will be presented based on that packet's <code>pts</code> value.</p>
 
 </td>
         </tr><tr id="AudioConsumerStatus.min_lead_time">
-            <td>3</td>
+            <td><h3 id="AudioConsumerStatus.min_lead_time" class="add-link hide-from-toc">3</h3></td>
             <td><code>min_lead_time</code></td>
             <td>
                 <code>uint64</code>
@@ -5212,7 +5212,7 @@ packet can be. Values outside this range will be clipped.</p>
 
 </td>
         </tr><tr id="AudioConsumerStatus.max_lead_time">
-            <td>4</td>
+            <td><h3 id="AudioConsumerStatus.max_lead_time" class="add-link hide-from-toc">4</h3></td>
             <td><code>max_lead_time</code></td>
             <td>
                 <code>uint64</code>
@@ -5240,7 +5240,7 @@ Currently, there is no additional format details for decrypted output.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DecryptedFormat.ignore_this_field">
-            <td>1</td>
+            <td><h3 id="DecryptedFormat.ignore_this_field" class="add-link hide-from-toc">1</h3></td>
             <td><code>ignore_this_field</code></td>
             <td>
                 <code>bool</code>
@@ -5265,7 +5265,7 @@ changed, but not an error if the same value is repeated.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="EncryptedFormat.">
-            <td>1</td>
+            <td><h3 id="EncryptedFormat." class="add-link hide-from-toc">1</h3></td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
@@ -5273,7 +5273,7 @@ changed, but not an error if the same value is repeated.</p>
             <td>
 </td>
         </tr><tr id="EncryptedFormat.">
-            <td>2</td>
+            <td><h3 id="EncryptedFormat." class="add-link hide-from-toc">2</h3></td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
@@ -5281,7 +5281,7 @@ changed, but not an error if the same value is repeated.</p>
             <td>
 </td>
         </tr><tr id="EncryptedFormat.">
-            <td>7</td>
+            <td><h3 id="EncryptedFormat." class="add-link hide-from-toc">7</h3></td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
@@ -5289,7 +5289,7 @@ changed, but not an error if the same value is repeated.</p>
             <td>
 </td>
         </tr><tr id="EncryptedFormat.scheme">
-            <td>6</td>
+            <td><h3 id="EncryptedFormat.scheme" class="add-link hide-from-toc">6</h3></td>
             <td><code>scheme</code></td>
             <td>
                 <code>string</code>
@@ -5308,7 +5308,7 @@ same initial encrypted scheme. The scheme may be set to
 
 </td>
         </tr><tr id="EncryptedFormat.key_id">
-            <td>8</td>
+            <td><h3 id="EncryptedFormat.key_id" class="add-link hide-from-toc">8</h3></td>
             <td><code>key_id</code></td>
             <td>
                 <code><a class='link' href='#KeyId'>KeyId</a></code>
@@ -5324,7 +5324,7 @@ decryptor.</li>
 
 </td>
         </tr><tr id="EncryptedFormat.init_vector">
-            <td>3</td>
+            <td><h3 id="EncryptedFormat.init_vector" class="add-link hide-from-toc">3</h3></td>
             <td><code>init_vector</code></td>
             <td>
                 <code><a class='link' href='#InitVector'>InitVector</a></code>
@@ -5341,7 +5341,7 @@ decryptor.</li>
 
 </td>
         </tr><tr id="EncryptedFormat.subsamples">
-            <td>4</td>
+            <td><h3 id="EncryptedFormat.subsamples" class="add-link hide-from-toc">4</h3></td>
             <td><code>subsamples</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SubsampleEntry'>SubsampleEntry</a>&gt;</code>
@@ -5356,7 +5356,7 @@ Usage:</p>
 
 </td>
         </tr><tr id="EncryptedFormat.pattern">
-            <td>5</td>
+            <td><h3 id="EncryptedFormat.pattern" class="add-link hide-from-toc">5</h3></td>
             <td><code>pattern</code></td>
             <td>
                 <code><a class='link' href='#EncryptionPattern'>EncryptionPattern</a></code>
@@ -5388,7 +5388,7 @@ a decryptor.</li>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FormatDetails.format_details_version_ordinal">
-            <td>1</td>
+            <td><h3 id="FormatDetails.format_details_version_ordinal" class="add-link hide-from-toc">1</h3></td>
             <td><code>format_details_version_ordinal</code></td>
             <td>
                 <code>uint64</code>
@@ -5396,7 +5396,7 @@ a decryptor.</li>
             <td>
 </td>
         </tr><tr id="FormatDetails.mime_type">
-            <td>2</td>
+            <td><h3 id="FormatDetails.mime_type" class="add-link hide-from-toc">2</h3></td>
             <td><code>mime_type</code></td>
             <td>
                 <code>string</code>
@@ -5404,7 +5404,7 @@ a decryptor.</li>
             <td>
 </td>
         </tr><tr id="FormatDetails.oob_bytes">
-            <td>3</td>
+            <td><h3 id="FormatDetails.oob_bytes" class="add-link hide-from-toc">3</h3></td>
             <td><code>oob_bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -5412,7 +5412,7 @@ a decryptor.</li>
             <td>
 </td>
         </tr><tr id="FormatDetails.domain">
-            <td>4</td>
+            <td><h3 id="FormatDetails.domain" class="add-link hide-from-toc">4</h3></td>
             <td><code>domain</code></td>
             <td>
                 <code><a class='link' href='#DomainFormat'>DomainFormat</a></code>
@@ -5420,7 +5420,7 @@ a decryptor.</li>
             <td>
 </td>
         </tr><tr id="FormatDetails.pass_through_parameters">
-            <td>5</td>
+            <td><h3 id="FormatDetails.pass_through_parameters" class="add-link hide-from-toc">5</h3></td>
             <td><code>pass_through_parameters</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Parameter'>Parameter</a>&gt;</code>
@@ -5428,7 +5428,7 @@ a decryptor.</li>
             <td>
 </td>
         </tr><tr id="FormatDetails.encoder_settings">
-            <td>6</td>
+            <td><h3 id="FormatDetails.encoder_settings" class="add-link hide-from-toc">6</h3></td>
             <td><code>encoder_settings</code></td>
             <td>
                 <code><a class='link' href='#EncoderSettings'>EncoderSettings</a></code>
@@ -5439,7 +5439,7 @@ this field set because it doesn't make sense.</p>
 
 </td>
         </tr><tr id="FormatDetails.timebase">
-            <td>7</td>
+            <td><h3 id="FormatDetails.timebase" class="add-link hide-from-toc">7</h3></td>
             <td><code>timebase</code></td>
             <td>
                 <code>uint64</code>
@@ -5471,7 +5471,7 @@ needed or known to be acceptable to the client.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="H264EncoderSettings.bit_rate">
-            <td>1</td>
+            <td><h3 id="H264EncoderSettings.bit_rate" class="add-link hide-from-toc">1</h3></td>
             <td><code>bit_rate</code></td>
             <td>
                 <code>uint32</code>
@@ -5481,7 +5481,7 @@ If omitted, interpreted as 200,000.</p>
 
 </td>
         </tr><tr id="H264EncoderSettings.frame_rate">
-            <td>2</td>
+            <td><h3 id="H264EncoderSettings.frame_rate" class="add-link hide-from-toc">2</h3></td>
             <td><code>frame_rate</code></td>
             <td>
                 <code>uint32</code>
@@ -5491,7 +5491,7 @@ If omitted, interpreted as 30.</p>
 
 </td>
         </tr><tr id="H264EncoderSettings.gop_size">
-            <td>3</td>
+            <td><h3 id="H264EncoderSettings.gop_size" class="add-link hide-from-toc">3</h3></td>
             <td><code>gop_size</code></td>
             <td>
                 <code>uint32</code>
@@ -5502,7 +5502,7 @@ If omitted, interpreted as 8.</p>
 
 </td>
         </tr><tr id="H264EncoderSettings.variable_frame_rate">
-            <td>4</td>
+            <td><h3 id="H264EncoderSettings.variable_frame_rate" class="add-link hide-from-toc">4</h3></td>
             <td><code>variable_frame_rate</code></td>
             <td>
                 <code>bool</code>
@@ -5512,7 +5512,7 @@ If omitted, interpreted as false.</p>
 
 </td>
         </tr><tr id="H264EncoderSettings.min_frame_rate">
-            <td>5</td>
+            <td><h3 id="H264EncoderSettings.min_frame_rate" class="add-link hide-from-toc">5</h3></td>
             <td><code>min_frame_rate</code></td>
             <td>
                 <code>uint32</code>
@@ -5522,7 +5522,7 @@ omitted, interpreted as 10.</p>
 
 </td>
         </tr><tr id="H264EncoderSettings.force_key_frame">
-            <td>6</td>
+            <td><h3 id="H264EncoderSettings.force_key_frame" class="add-link hide-from-toc">6</h3></td>
             <td><code>force_key_frame</code></td>
             <td>
                 <code>bool</code>
@@ -5532,7 +5532,7 @@ as false.</p>
 
 </td>
         </tr><tr id="H264EncoderSettings.quantization_params">
-            <td>7</td>
+            <td><h3 id="H264EncoderSettings.quantization_params" class="add-link hide-from-toc">7</h3></td>
             <td><code>quantization_params</code></td>
             <td>
                 <code><a class='link' href='#H264QuantizationParameters'>H264QuantizationParameters</a></code>
@@ -5563,7 +5563,7 @@ the requested bitrate.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="H264QuantizationParameters.i_base">
-            <td>1</td>
+            <td><h3 id="H264QuantizationParameters.i_base" class="add-link hide-from-toc">1</h3></td>
             <td><code>i_base</code></td>
             <td>
                 <code>uint32</code>
@@ -5572,7 +5572,7 @@ the requested bitrate.</p>
 
 </td>
         </tr><tr id="H264QuantizationParameters.i_min">
-            <td>2</td>
+            <td><h3 id="H264QuantizationParameters.i_min" class="add-link hide-from-toc">2</h3></td>
             <td><code>i_min</code></td>
             <td>
                 <code>uint32</code>
@@ -5581,7 +5581,7 @@ the requested bitrate.</p>
 
 </td>
         </tr><tr id="H264QuantizationParameters.i_max">
-            <td>3</td>
+            <td><h3 id="H264QuantizationParameters.i_max" class="add-link hide-from-toc">3</h3></td>
             <td><code>i_max</code></td>
             <td>
                 <code>uint32</code>
@@ -5590,7 +5590,7 @@ the requested bitrate.</p>
 
 </td>
         </tr><tr id="H264QuantizationParameters.p_base">
-            <td>4</td>
+            <td><h3 id="H264QuantizationParameters.p_base" class="add-link hide-from-toc">4</h3></td>
             <td><code>p_base</code></td>
             <td>
                 <code>uint32</code>
@@ -5599,7 +5599,7 @@ the requested bitrate.</p>
 
 </td>
         </tr><tr id="H264QuantizationParameters.p_min">
-            <td>5</td>
+            <td><h3 id="H264QuantizationParameters.p_min" class="add-link hide-from-toc">5</h3></td>
             <td><code>p_min</code></td>
             <td>
                 <code>uint32</code>
@@ -5608,7 +5608,7 @@ the requested bitrate.</p>
 
 </td>
         </tr><tr id="H264QuantizationParameters.p_max">
-            <td>6</td>
+            <td><h3 id="H264QuantizationParameters.p_max" class="add-link hide-from-toc">6</h3></td>
             <td><code>p_max</code></td>
             <td>
                 <code>uint32</code>
@@ -5630,7 +5630,7 @@ the requested bitrate.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="HevcEncoderSettings.bit_rate">
-            <td>1</td>
+            <td><h3 id="HevcEncoderSettings.bit_rate" class="add-link hide-from-toc">1</h3></td>
             <td><code>bit_rate</code></td>
             <td>
                 <code>uint32</code>
@@ -5640,7 +5640,7 @@ omitted.</p>
 
 </td>
         </tr><tr id="HevcEncoderSettings.frame_rate">
-            <td>2</td>
+            <td><h3 id="HevcEncoderSettings.frame_rate" class="add-link hide-from-toc">2</h3></td>
             <td><code>frame_rate</code></td>
             <td>
                 <code>uint32</code>
@@ -5649,7 +5649,7 @@ omitted.</p>
 
 </td>
         </tr><tr id="HevcEncoderSettings.gop_size">
-            <td>3</td>
+            <td><h3 id="HevcEncoderSettings.gop_size" class="add-link hide-from-toc">3</h3></td>
             <td><code>gop_size</code></td>
             <td>
                 <code>uint32</code>
@@ -5672,7 +5672,7 @@ input device.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputAudioCapturerConfiguration.usage">
-            <td>1</td>
+            <td><h3 id="InputAudioCapturerConfiguration.usage" class="add-link hide-from-toc">1</h3></td>
             <td><code>usage</code></td>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
@@ -5718,7 +5718,7 @@ and OnFreeInputPacket().</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Packet.header">
-            <td>1</td>
+            <td><h3 id="Packet.header" class="add-link hide-from-toc">1</h3></td>
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#PacketHeader'>PacketHeader</a></code>
@@ -5726,7 +5726,7 @@ and OnFreeInputPacket().</p>
             <td>
 </td>
         </tr><tr id="Packet.buffer_index">
-            <td>2</td>
+            <td><h3 id="Packet.buffer_index" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer_index</code></td>
             <td>
                 <code>uint32</code>
@@ -5745,7 +5745,7 @@ specified here does nothing.</p>
 
 </td>
         </tr><tr id="Packet.stream_lifetime_ordinal">
-            <td>3</td>
+            <td><h3 id="Packet.stream_lifetime_ordinal" class="add-link hide-from-toc">3</h3></td>
             <td><code>stream_lifetime_ordinal</code></td>
             <td>
                 <code>uint64</code>
@@ -5760,7 +5760,7 @@ stream.</p>
 
 </td>
         </tr><tr id="Packet.start_offset">
-            <td>4</td>
+            <td><h3 id="Packet.start_offset" class="add-link hide-from-toc">4</h3></td>
             <td><code>start_offset</code></td>
             <td>
                 <code>uint32</code>
@@ -5783,7 +5783,7 @@ imply there's any way for the CPU to read an uncompressed frame.</p>
 
 </td>
         </tr><tr id="Packet.valid_length_bytes">
-            <td>5</td>
+            <td><h3 id="Packet.valid_length_bytes" class="add-link hide-from-toc">5</h3></td>
             <td><code>valid_length_bytes</code></td>
             <td>
                 <code>uint32</code>
@@ -5808,7 +5808,7 @@ fill each output packet's buffer.</p>
 
 </td>
         </tr><tr id="Packet.timestamp_ish">
-            <td>6</td>
+            <td><h3 id="Packet.timestamp_ish" class="add-link hide-from-toc">6</h3></td>
             <td><code>timestamp_ish</code></td>
             <td>
                 <code>uint64</code>
@@ -5836,7 +5836,7 @@ input but never show up on output, at least to a reasonable degree
 
 </td>
         </tr><tr id="Packet.start_access_unit">
-            <td>7</td>
+            <td><h3 id="Packet.start_access_unit" class="add-link hide-from-toc">7</h3></td>
             <td><code>start_access_unit</code></td>
             <td>
                 <code>bool</code>
@@ -5853,7 +5853,7 @@ ignored.</p>
 
 </td>
         </tr><tr id="Packet.known_end_access_unit">
-            <td>8</td>
+            <td><h3 id="Packet.known_end_access_unit" class="add-link hide-from-toc">8</h3></td>
             <td><code>known_end_access_unit</code></td>
             <td>
                 <code>bool</code>
@@ -5870,7 +5870,7 @@ ignored.</p>
 
 </td>
         </tr><tr id="Packet.key_frame">
-            <td>9</td>
+            <td><h3 id="Packet.key_frame" class="add-link hide-from-toc">9</h3></td>
             <td><code>key_frame</code></td>
             <td>
                 <code>bool</code>
@@ -5898,7 +5898,7 @@ offset or length etc.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PacketHeader.buffer_lifetime_ordinal">
-            <td>1</td>
+            <td><h3 id="PacketHeader.buffer_lifetime_ordinal" class="add-link hide-from-toc">1</h3></td>
             <td><code>buffer_lifetime_ordinal</code></td>
             <td>
                 <code>uint64</code>
@@ -5914,7 +5914,7 @@ or server) must ignore a message with stale buffer_lifetime_ordinal.</p>
 
 </td>
         </tr><tr id="PacketHeader.packet_index">
-            <td>2</td>
+            <td><h3 id="PacketHeader.packet_index" class="add-link hide-from-toc">2</h3></td>
             <td><code>packet_index</code></td>
             <td>
                 <code>uint32</code>
@@ -5957,7 +5957,7 @@ separate buffers (buffer-per-packet mode) are always a requirement.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamBufferConstraints.buffer_constraints_version_ordinal">
-            <td>1</td>
+            <td><h3 id="StreamBufferConstraints.buffer_constraints_version_ordinal" class="add-link hide-from-toc">1</h3></td>
             <td><code>buffer_constraints_version_ordinal</code></td>
             <td>
                 <code>uint64</code>
@@ -5978,7 +5978,7 @@ stale, so there would be no benefit to disallowing even values).</p>
 
 </td>
         </tr><tr id="StreamBufferConstraints.single_buffer_mode_allowed">
-            <td>12</td>
+            <td><h3 id="StreamBufferConstraints.single_buffer_mode_allowed" class="add-link hide-from-toc">12</h3></td>
             <td><code>single_buffer_mode_allowed</code></td>
             <td>
                 <code>bool</code>
@@ -5986,7 +5986,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Obsolete.</p>
 </td>
         </tr><tr id="StreamBufferConstraints.default_settings">
-            <td>2</td>
+            <td><h3 id="StreamBufferConstraints.default_settings" class="add-link hide-from-toc">2</h3></td>
             <td><code>default_settings</code></td>
             <td>
                 <code><a class='link' href='#StreamBufferSettings'>StreamBufferSettings</a></code>
@@ -5994,7 +5994,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p>
 </td>
         </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_min">
-            <td>3</td>
+            <td><h3 id="StreamBufferConstraints.per_packet_buffer_bytes_min" class="add-link hide-from-toc">3</h3></td>
             <td><code>per_packet_buffer_bytes_min</code></td>
             <td>
                 <code>uint32</code>
@@ -6002,7 +6002,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p>
 </td>
         </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_recommended">
-            <td>4</td>
+            <td><h3 id="StreamBufferConstraints.per_packet_buffer_bytes_recommended" class="add-link hide-from-toc">4</h3></td>
             <td><code>per_packet_buffer_bytes_recommended</code></td>
             <td>
                 <code>uint32</code>
@@ -6010,7 +6010,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p>
 </td>
         </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_max">
-            <td>5</td>
+            <td><h3 id="StreamBufferConstraints.per_packet_buffer_bytes_max" class="add-link hide-from-toc">5</h3></td>
             <td><code>per_packet_buffer_bytes_max</code></td>
             <td>
                 <code>uint32</code>
@@ -6018,7 +6018,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p>
 </td>
         </tr><tr id="StreamBufferConstraints.packet_count_for_server_min">
-            <td>6</td>
+            <td><h3 id="StreamBufferConstraints.packet_count_for_server_min" class="add-link hide-from-toc">6</h3></td>
             <td><code>packet_count_for_server_min</code></td>
             <td>
                 <code>uint32</code>
@@ -6026,7 +6026,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p>
 </td>
         </tr><tr id="StreamBufferConstraints.packet_count_for_server_recommended">
-            <td>7</td>
+            <td><h3 id="StreamBufferConstraints.packet_count_for_server_recommended" class="add-link hide-from-toc">7</h3></td>
             <td><code>packet_count_for_server_recommended</code></td>
             <td>
                 <code>uint32</code>
@@ -6034,7 +6034,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p>
 </td>
         </tr><tr id="StreamBufferConstraints.packet_count_for_server_recommended_max">
-            <td>8</td>
+            <td><h3 id="StreamBufferConstraints.packet_count_for_server_recommended_max" class="add-link hide-from-toc">8</h3></td>
             <td><code>packet_count_for_server_recommended_max</code></td>
             <td>
                 <code>uint32</code>
@@ -6042,7 +6042,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p>
 </td>
         </tr><tr id="StreamBufferConstraints.packet_count_for_server_max">
-            <td>9</td>
+            <td><h3 id="StreamBufferConstraints.packet_count_for_server_max" class="add-link hide-from-toc">9</h3></td>
             <td><code>packet_count_for_server_max</code></td>
             <td>
                 <code>uint32</code>
@@ -6050,7 +6050,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p>
 </td>
         </tr><tr id="StreamBufferConstraints.packet_count_for_client_min">
-            <td>10</td>
+            <td><h3 id="StreamBufferConstraints.packet_count_for_client_min" class="add-link hide-from-toc">10</h3></td>
             <td><code>packet_count_for_client_min</code></td>
             <td>
                 <code>uint32</code>
@@ -6058,7 +6058,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p>
 </td>
         </tr><tr id="StreamBufferConstraints.packet_count_for_client_max">
-            <td>11</td>
+            <td><h3 id="StreamBufferConstraints.packet_count_for_client_max" class="add-link hide-from-toc">11</h3></td>
             <td><code>packet_count_for_client_max</code></td>
             <td>
                 <code>uint32</code>
@@ -6066,7 +6066,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p>
 </td>
         </tr><tr id="StreamBufferConstraints.is_physically_contiguous_required">
-            <td>13</td>
+            <td><h3 id="StreamBufferConstraints.is_physically_contiguous_required" class="add-link hide-from-toc">13</h3></td>
             <td><code>is_physically_contiguous_required</code></td>
             <td>
                 <code>bool</code>
@@ -6086,7 +6086,7 @@ stale, so there would be no benefit to disallowing even values).</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamBufferPartialSettings.buffer_lifetime_ordinal">
-            <td>1</td>
+            <td><h3 id="StreamBufferPartialSettings.buffer_lifetime_ordinal" class="add-link hide-from-toc">1</h3></td>
             <td><code>buffer_lifetime_ordinal</code></td>
             <td>
                 <code>uint64</code>
@@ -6103,7 +6103,7 @@ case of mid-stream output config change.</p>
 
 </td>
         </tr><tr id="StreamBufferPartialSettings.buffer_constraints_version_ordinal">
-            <td>2</td>
+            <td><h3 id="StreamBufferPartialSettings.buffer_constraints_version_ordinal" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer_constraints_version_ordinal</code></td>
             <td>
                 <code>uint64</code>
@@ -6120,7 +6120,7 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
 
 </td>
         </tr><tr id="StreamBufferPartialSettings.sysmem_token">
-            <td>6</td>
+            <td><h3 id="StreamBufferPartialSettings.sysmem_token" class="add-link hide-from-toc">6</h3></td>
             <td><code>sysmem_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
@@ -6134,7 +6134,7 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
 
 </td>
         </tr><tr id="StreamBufferPartialSettings.single_buffer_mode">
-            <td>3</td>
+            <td><h3 id="StreamBufferPartialSettings.single_buffer_mode" class="add-link hide-from-toc">3</h3></td>
             <td><code>single_buffer_mode</code></td>
             <td>
                 <code>bool</code>
@@ -6142,7 +6142,7 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Obsolete.</p>
 </td>
         </tr><tr id="StreamBufferPartialSettings.packet_count_for_server">
-            <td>4</td>
+            <td><h3 id="StreamBufferPartialSettings.packet_count_for_server" class="add-link hide-from-toc">4</h3></td>
             <td><code>packet_count_for_server</code></td>
             <td>
                 <code>uint32</code>
@@ -6150,7 +6150,7 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p>
 </td>
         </tr><tr id="StreamBufferPartialSettings.packet_count_for_client">
-            <td>5</td>
+            <td><h3 id="StreamBufferPartialSettings.packet_count_for_client" class="add-link hide-from-toc">5</h3></td>
             <td><code>packet_count_for_client</code></td>
             <td>
                 <code>uint32</code>
@@ -6172,7 +6172,7 @@ StreamBufferPartialSettings instead.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamBufferSettings.buffer_lifetime_ordinal">
-            <td>1</td>
+            <td><h3 id="StreamBufferSettings.buffer_lifetime_ordinal" class="add-link hide-from-toc">1</h3></td>
             <td><code>buffer_lifetime_ordinal</code></td>
             <td>
                 <code>uint64</code>
@@ -6180,7 +6180,7 @@ StreamBufferPartialSettings instead.</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use SetStreamBufferPartialSettings instead.</p>
 </td>
         </tr><tr id="StreamBufferSettings.buffer_constraints_version_ordinal">
-            <td>2</td>
+            <td><h3 id="StreamBufferSettings.buffer_constraints_version_ordinal" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer_constraints_version_ordinal</code></td>
             <td>
                 <code>uint64</code>
@@ -6188,7 +6188,7 @@ StreamBufferPartialSettings instead.</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use SetStreamBufferPartialSettings instead.</p>
 </td>
         </tr><tr id="StreamBufferSettings.packet_count_for_server">
-            <td>3</td>
+            <td><h3 id="StreamBufferSettings.packet_count_for_server" class="add-link hide-from-toc">3</h3></td>
             <td><code>packet_count_for_server</code></td>
             <td>
                 <code>uint32</code>
@@ -6196,7 +6196,7 @@ StreamBufferPartialSettings instead.</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use SetStreamBufferPartialSettings instead.</p>
 </td>
         </tr><tr id="StreamBufferSettings.packet_count_for_client">
-            <td>4</td>
+            <td><h3 id="StreamBufferSettings.packet_count_for_client" class="add-link hide-from-toc">4</h3></td>
             <td><code>packet_count_for_client</code></td>
             <td>
                 <code>uint32</code>
@@ -6204,7 +6204,7 @@ StreamBufferPartialSettings instead.</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use SetStreamBufferPartialSettings instead.</p>
 </td>
         </tr><tr id="StreamBufferSettings.per_packet_buffer_bytes">
-            <td>5</td>
+            <td><h3 id="StreamBufferSettings.per_packet_buffer_bytes" class="add-link hide-from-toc">5</h3></td>
             <td><code>per_packet_buffer_bytes</code></td>
             <td>
                 <code>uint32</code>
@@ -6212,7 +6212,7 @@ StreamBufferPartialSettings instead.</p>
             <td><p><b>DEPRECATED </b>- Ignore. Use SetStreamBufferPartialSettings instead.</p>
 </td>
         </tr><tr id="StreamBufferSettings.single_buffer_mode">
-            <td>6</td>
+            <td><h3 id="StreamBufferSettings.single_buffer_mode" class="add-link hide-from-toc">6</h3></td>
             <td><code>single_buffer_mode</code></td>
             <td>
                 <code>bool</code>
@@ -6234,7 +6234,7 @@ StreamBufferConstraints for the output and FormatDetails for the output.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamOutputConstraints.stream_lifetime_ordinal">
-            <td>1</td>
+            <td><h3 id="StreamOutputConstraints.stream_lifetime_ordinal" class="add-link hide-from-toc">1</h3></td>
             <td><code>stream_lifetime_ordinal</code></td>
             <td>
                 <code>uint64</code>
@@ -6254,7 +6254,7 @@ new stream.</p>
 
 </td>
         </tr><tr id="StreamOutputConstraints.buffer_constraints_action_required">
-            <td>2</td>
+            <td><h3 id="StreamOutputConstraints.buffer_constraints_action_required" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer_constraints_action_required</code></td>
             <td>
                 <code>bool</code>
@@ -6286,7 +6286,7 @@ deliver more output data until after output buffers have been configured
 
 </td>
         </tr><tr id="StreamOutputConstraints.buffer_constraints">
-            <td>3</td>
+            <td><h3 id="StreamOutputConstraints.buffer_constraints" class="add-link hide-from-toc">3</h3></td>
             <td><code>buffer_constraints</code></td>
             <td>
                 <code><a class='link' href='#StreamBufferConstraints'>StreamBufferConstraints</a></code>
@@ -6306,7 +6306,7 @@ deliver more output data until after output buffers have been configured
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamOutputFormat.stream_lifetime_ordinal">
-            <td>1</td>
+            <td><h3 id="StreamOutputFormat.stream_lifetime_ordinal" class="add-link hide-from-toc">1</h3></td>
             <td><code>stream_lifetime_ordinal</code></td>
             <td>
                 <code>uint64</code>
@@ -6325,7 +6325,7 @@ output packet of a stream.</p>
 
 </td>
         </tr><tr id="StreamOutputFormat.format_details">
-            <td>2</td>
+            <td><h3 id="StreamOutputFormat.format_details" class="add-link hide-from-toc">2</h3></td>
             <td><code>format_details</code></td>
             <td>
                 <code><a class='link' href='#FormatDetails'>FormatDetails</a></code>
@@ -6437,8 +6437,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AacBitRate.constant">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AacBitRate.constant">
+            <td><h3 id="AacBitRate.constant" class="add-link hide-from-toc">1</h3></td>
             <td><code>constant</code></td>
             <td>
                 <code><a class='link' href='#AacConstantBitRate'>AacConstantBitRate</a></code>
@@ -6446,7 +6446,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AacBitRate.variable">
-            <td>2</td>
+            <td><h3 id="AacBitRate.variable" class="add-link hide-from-toc">2</h3></td>
             <td><code>variable</code></td>
             <td>
                 <code><a class='link' href='#AacVariableBitRate'>AacVariableBitRate</a></code>
@@ -6461,8 +6461,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AacTransport.raw">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AacTransport.raw">
+            <td><h3 id="AacTransport.raw" class="add-link hide-from-toc">1</h3></td>
             <td><code>raw</code></td>
             <td>
                 <code><a class='link' href='#AacTransportRaw'>AacTransportRaw</a></code>
@@ -6470,7 +6470,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AacTransport.latm">
-            <td>2</td>
+            <td><h3 id="AacTransport.latm" class="add-link hide-from-toc">2</h3></td>
             <td><code>latm</code></td>
             <td>
                 <code><a class='link' href='#AacTransportLatm'>AacTransportLatm</a></code>
@@ -6478,7 +6478,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AacTransport.adts">
-            <td>3</td>
+            <td><h3 id="AacTransport.adts" class="add-link hide-from-toc">3</h3></td>
             <td><code>adts</code></td>
             <td>
                 <code><a class='link' href='#AacTransportAdts'>AacTransportAdts</a></code>
@@ -6494,8 +6494,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioCapturerConfiguration.loopback">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioCapturerConfiguration.loopback">
+            <td><h3 id="AudioCapturerConfiguration.loopback" class="add-link hide-from-toc">1</h3></td>
             <td><code>loopback</code></td>
             <td>
                 <code><a class='link' href='#LoopbackAudioCapturerConfiguration'>LoopbackAudioCapturerConfiguration</a></code>
@@ -6503,7 +6503,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AudioCapturerConfiguration.input">
-            <td>2</td>
+            <td><h3 id="AudioCapturerConfiguration.input" class="add-link hide-from-toc">2</h3></td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='#InputAudioCapturerConfiguration'>InputAudioCapturerConfiguration</a></code>
@@ -6518,8 +6518,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioCompressedFormat.aac">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioCompressedFormat.aac">
+            <td><h3 id="AudioCompressedFormat.aac" class="add-link hide-from-toc">1</h3></td>
             <td><code>aac</code></td>
             <td>
                 <code><a class='link' href='#AudioCompressedFormatAac'>AudioCompressedFormatAac</a></code>
@@ -6527,7 +6527,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AudioCompressedFormat.sbc">
-            <td>2</td>
+            <td><h3 id="AudioCompressedFormat.sbc" class="add-link hide-from-toc">2</h3></td>
             <td><code>sbc</code></td>
             <td>
                 <code><a class='link' href='#AudioCompressedFormatSbc'>AudioCompressedFormatSbc</a></code>
@@ -6543,8 +6543,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioConsumerError.place_holder">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioConsumerError.place_holder">
+            <td><h3 id="AudioConsumerError.place_holder" class="add-link hide-from-toc">1</h3></td>
             <td><code>place_holder</code></td>
             <td>
                 <code><a class='link' href='#Void'>Void</a></code>
@@ -6560,8 +6560,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioFormat.compressed">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioFormat.compressed">
+            <td><h3 id="AudioFormat.compressed" class="add-link hide-from-toc">1</h3></td>
             <td><code>compressed</code></td>
             <td>
                 <code><a class='link' href='#AudioCompressedFormat'>AudioCompressedFormat</a></code>
@@ -6569,7 +6569,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="AudioFormat.uncompressed">
-            <td>2</td>
+            <td><h3 id="AudioFormat.uncompressed" class="add-link hide-from-toc">2</h3></td>
             <td><code>uncompressed</code></td>
             <td>
                 <code><a class='link' href='#AudioUncompressedFormat'>AudioUncompressedFormat</a></code>
@@ -6585,8 +6585,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioUncompressedFormat.pcm">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AudioUncompressedFormat.pcm">
+            <td><h3 id="AudioUncompressedFormat.pcm" class="add-link hide-from-toc">1</h3></td>
             <td><code>pcm</code></td>
             <td>
                 <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
@@ -6603,8 +6603,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CryptoFormat.encrypted">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CryptoFormat.encrypted">
+            <td><h3 id="CryptoFormat.encrypted" class="add-link hide-from-toc">1</h3></td>
             <td><code>encrypted</code></td>
             <td>
                 <code><a class='link' href='#EncryptedFormat'>EncryptedFormat</a></code>
@@ -6612,7 +6612,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="CryptoFormat.decrypted">
-            <td>2</td>
+            <td><h3 id="CryptoFormat.decrypted" class="add-link hide-from-toc">2</h3></td>
             <td><code>decrypted</code></td>
             <td>
                 <code><a class='link' href='#DecryptedFormat'>DecryptedFormat</a></code>
@@ -6628,8 +6628,8 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DomainFormat.audio">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DomainFormat.audio">
+            <td><h3 id="DomainFormat.audio" class="add-link hide-from-toc">1</h3></td>
             <td><code>audio</code></td>
             <td>
                 <code><a class='link' href='#AudioFormat'>AudioFormat</a></code>
@@ -6637,7 +6637,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="DomainFormat.video">
-            <td>2</td>
+            <td><h3 id="DomainFormat.video" class="add-link hide-from-toc">2</h3></td>
             <td><code>video</code></td>
             <td>
                 <code><a class='link' href='#VideoFormat'>VideoFormat</a></code>
@@ -6645,7 +6645,7 @@ mute the volume of all streams with this usage.</p>
             <td>
 </td>
         </tr><tr id="DomainFormat.crypto">
-            <td>3</td>
+            <td><h3 id="DomainFormat.crypto" class="add-link hide-from-toc">3</h3></td>
             <td><code>crypto</code></td>
             <td>
                 <code><a class='link' href='#CryptoFormat'>CryptoFormat</a></code>
@@ -6662,8 +6662,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EncoderSettings.sbc">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EncoderSettings.sbc">
+            <td><h3 id="EncoderSettings.sbc" class="add-link hide-from-toc">1</h3></td>
             <td><code>sbc</code></td>
             <td>
                 <code><a class='link' href='#SbcEncoderSettings'>SbcEncoderSettings</a></code>
@@ -6671,7 +6671,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="EncoderSettings.aac">
-            <td>2</td>
+            <td><h3 id="EncoderSettings.aac" class="add-link hide-from-toc">2</h3></td>
             <td><code>aac</code></td>
             <td>
                 <code><a class='link' href='#AacEncoderSettings'>AacEncoderSettings</a></code>
@@ -6679,7 +6679,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="EncoderSettings.h264">
-            <td>3</td>
+            <td><h3 id="EncoderSettings.h264" class="add-link hide-from-toc">3</h3></td>
             <td><code>h264</code></td>
             <td>
                 <code><a class='link' href='#H264EncoderSettings'>H264EncoderSettings</a></code>
@@ -6687,7 +6687,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="EncoderSettings.hevc">
-            <td>4</td>
+            <td><h3 id="EncoderSettings.hevc" class="add-link hide-from-toc">4</h3></td>
             <td><code>hevc</code></td>
             <td>
                 <code><a class='link' href='#HevcEncoderSettings'>HevcEncoderSettings</a></code>
@@ -6703,8 +6703,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MediumSpecificStreamType.audio">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="MediumSpecificStreamType.audio">
+            <td><h3 id="MediumSpecificStreamType.audio" class="add-link hide-from-toc">1</h3></td>
             <td><code>audio</code></td>
             <td>
                 <code><a class='link' href='#AudioStreamType'>AudioStreamType</a></code>
@@ -6712,7 +6712,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="MediumSpecificStreamType.video">
-            <td>2</td>
+            <td><h3 id="MediumSpecificStreamType.video" class="add-link hide-from-toc">2</h3></td>
             <td><code>video</code></td>
             <td>
                 <code><a class='link' href='#VideoStreamType'>VideoStreamType</a></code>
@@ -6720,7 +6720,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="MediumSpecificStreamType.text">
-            <td>3</td>
+            <td><h3 id="MediumSpecificStreamType.text" class="add-link hide-from-toc">3</h3></td>
             <td><code>text</code></td>
             <td>
                 <code><a class='link' href='#TextStreamType'>TextStreamType</a></code>
@@ -6728,7 +6728,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="MediumSpecificStreamType.subpicture">
-            <td>4</td>
+            <td><h3 id="MediumSpecificStreamType.subpicture" class="add-link hide-from-toc">4</h3></td>
             <td><code>subpicture</code></td>
             <td>
                 <code><a class='link' href='#SubpictureStreamType'>SubpictureStreamType</a></code>
@@ -6743,8 +6743,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Usage.render_usage">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Usage.render_usage">
+            <td><h3 id="Usage.render_usage" class="add-link hide-from-toc">1</h3></td>
             <td><code>render_usage</code></td>
             <td>
                 <code><a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a></code>
@@ -6752,7 +6752,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="Usage.capture_usage">
-            <td>2</td>
+            <td><h3 id="Usage.capture_usage" class="add-link hide-from-toc">2</h3></td>
             <td><code>capture_usage</code></td>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
@@ -6768,8 +6768,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UsageState.unadjusted">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="UsageState.unadjusted">
+            <td><h3 id="UsageState.unadjusted" class="add-link hide-from-toc">1</h3></td>
             <td><code>unadjusted</code></td>
             <td>
                 <code><a class='link' href='#UsageStateUnadjusted'>UsageStateUnadjusted</a></code>
@@ -6777,7 +6777,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="UsageState.ducked">
-            <td>2</td>
+            <td><h3 id="UsageState.ducked" class="add-link hide-from-toc">2</h3></td>
             <td><code>ducked</code></td>
             <td>
                 <code><a class='link' href='#UsageStateDucked'>UsageStateDucked</a></code>
@@ -6785,7 +6785,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="UsageState.muted">
-            <td>3</td>
+            <td><h3 id="UsageState.muted" class="add-link hide-from-toc">3</h3></td>
             <td><code>muted</code></td>
             <td>
                 <code><a class='link' href='#UsageStateMuted'>UsageStateMuted</a></code>
@@ -6802,8 +6802,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.bool_value">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.bool_value">
+            <td><h3 id="Value.bool_value" class="add-link hide-from-toc">1</h3></td>
             <td><code>bool_value</code></td>
             <td>
                 <code>bool</code>
@@ -6811,7 +6811,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="Value.uint64_value">
-            <td>2</td>
+            <td><h3 id="Value.uint64_value" class="add-link hide-from-toc">2</h3></td>
             <td><code>uint64_value</code></td>
             <td>
                 <code>uint64</code>
@@ -6819,7 +6819,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="Value.int64_value">
-            <td>3</td>
+            <td><h3 id="Value.int64_value" class="add-link hide-from-toc">3</h3></td>
             <td><code>int64_value</code></td>
             <td>
                 <code>int64</code>
@@ -6827,7 +6827,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="Value.string_value">
-            <td>4</td>
+            <td><h3 id="Value.string_value" class="add-link hide-from-toc">4</h3></td>
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
@@ -6835,7 +6835,7 @@ formats.</p>
             <td>
 </td>
         </tr><tr id="Value.bytes_value">
-            <td>5</td>
+            <td><h3 id="Value.bytes_value" class="add-link hide-from-toc">5</h3></td>
             <td><code>bytes_value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -6852,8 +6852,8 @@ formats.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VideoCompressedFormat.temp_field_todo_remove">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VideoCompressedFormat.temp_field_todo_remove">
+            <td><h3 id="VideoCompressedFormat.temp_field_todo_remove" class="add-link hide-from-toc">1</h3></td>
             <td><code>temp_field_todo_remove</code></td>
             <td>
                 <code>uint32</code>
@@ -6872,8 +6872,8 @@ permit fairly fast random access to image data.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VideoFormat.compressed">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="VideoFormat.compressed">
+            <td><h3 id="VideoFormat.compressed" class="add-link hide-from-toc">1</h3></td>
             <td><code>compressed</code></td>
             <td>
                 <code><a class='link' href='#VideoCompressedFormat'>VideoCompressedFormat</a></code>
@@ -6881,7 +6881,7 @@ permit fairly fast random access to image data.</p>
             <td>
 </td>
         </tr><tr id="VideoFormat.uncompressed">
-            <td>2</td>
+            <td><h3 id="VideoFormat.uncompressed" class="add-link hide-from-toc">2</h3></td>
             <td><code>uncompressed</code></td>
             <td>
                 <code><a class='link' href='#VideoUncompressedFormat'>VideoUncompressedFormat</a></code>
@@ -6905,13 +6905,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioConsumerStartFlags.LOW_LATENCY">
-            <td>LOW_LATENCY</td>
+            <td><h3 id="AudioConsumerStartFlags.LOW_LATENCY" class="add-link hide-from-toc">LOW_LATENCY</h3></td>
             <td>1</td>
             <td><p>Indicates that latency should be kept as low as possible.</p>
 
 </td>
         </tr><tr id="AudioConsumerStartFlags.SUPPLY_DRIVEN">
-            <td>SUPPLY_DRIVEN</td>
+            <td><h3 id="AudioConsumerStartFlags.SUPPLY_DRIVEN" class="add-link hide-from-toc">SUPPLY_DRIVEN</h3></td>
             <td>2</td>
             <td><p>Indicates that the timing of packet delivery is determined by an external process rather
 than being demand-based. When this flag is set, the service should expect underflow or
@@ -6931,17 +6931,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioGainInfoFlags.MUTE">
-            <td>MUTE</td>
+            <td><h3 id="AudioGainInfoFlags.MUTE" class="add-link hide-from-toc">MUTE</h3></td>
             <td>1</td>
             <td>
 </td>
         </tr><tr id="AudioGainInfoFlags.AGC_SUPPORTED">
-            <td>AGC_SUPPORTED</td>
+            <td><h3 id="AudioGainInfoFlags.AGC_SUPPORTED" class="add-link hide-from-toc">AGC_SUPPORTED</h3></td>
             <td>2</td>
             <td>
 </td>
         </tr><tr id="AudioGainInfoFlags.AGC_ENABLED">
-            <td>AGC_ENABLED</td>
+            <td><h3 id="AudioGainInfoFlags.AGC_ENABLED" class="add-link hide-from-toc">AGC_ENABLED</h3></td>
             <td>4</td>
             <td>
 </td>
@@ -6957,17 +6957,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioGainValidFlags.GAIN_VALID">
-            <td>GAIN_VALID</td>
+            <td><h3 id="AudioGainValidFlags.GAIN_VALID" class="add-link hide-from-toc">GAIN_VALID</h3></td>
             <td>1</td>
             <td>
 </td>
         </tr><tr id="AudioGainValidFlags.MUTE_VALID">
-            <td>MUTE_VALID</td>
+            <td><h3 id="AudioGainValidFlags.MUTE_VALID" class="add-link hide-from-toc">MUTE_VALID</h3></td>
             <td>2</td>
             <td>
 </td>
         </tr><tr id="AudioGainValidFlags.AGC_VALID">
-            <td>AGC_VALID</td>
+            <td><h3 id="AudioGainValidFlags.AGC_VALID" class="add-link hide-from-toc">AGC_VALID</h3></td>
             <td>4</td>
             <td>
 </td>

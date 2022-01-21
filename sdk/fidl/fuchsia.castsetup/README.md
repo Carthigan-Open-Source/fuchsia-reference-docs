@@ -135,12 +135,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ApiMode.ACCEPTS_NO_DATA">
-            <td><code>ACCEPTS_NO_DATA</code></td>
+            <td><h3 id="ApiMode.ACCEPTS_NO_DATA" class="add-link hide-from-toc">ACCEPTS_NO_DATA</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="ApiMode.ACCEPTS_DATA">
-            <td><code>ACCEPTS_DATA</code></td>
+            <td><h3 id="ApiMode.ACCEPTS_DATA" class="add-link hide-from-toc">ACCEPTS_DATA</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -157,17 +157,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SecurityState.SECURITY_STATE_NONE">
-            <td><code>SECURITY_STATE_NONE</code></td>
+            <td><h3 id="SecurityState.SECURITY_STATE_NONE" class="add-link hide-from-toc">SECURITY_STATE_NONE</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="SecurityState.SECURITY_STATE_ENCRYPTED">
-            <td><code>SECURITY_STATE_ENCRYPTED</code></td>
+            <td><h3 id="SecurityState.SECURITY_STATE_ENCRYPTED" class="add-link hide-from-toc">SECURITY_STATE_ENCRYPTED</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="SecurityState.SECURITY_STATE_TRUSTED">
-            <td><code>SECURITY_STATE_TRUSTED</code></td>
+            <td><h3 id="SecurityState.SECURITY_STATE_TRUSTED" class="add-link hide-from-toc">SECURITY_STATE_TRUSTED</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -184,25 +184,25 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="State.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="State.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>0</code></td>
             <td><p>State is not determined.</p>
 
 </td>
         </tr><tr id="State.IN_PROGRESS">
-            <td><code>IN_PROGRESS</code></td>
+            <td><h3 id="State.IN_PROGRESS" class="add-link hide-from-toc">IN_PROGRESS</h3></td>
             <td><code>1</code></td>
             <td><p>Setup is not complete and is in progress.</p>
 
 </td>
         </tr><tr id="State.OFFLINE">
-            <td><code>OFFLINE</code></td>
+            <td><h3 id="State.OFFLINE" class="add-link hide-from-toc">OFFLINE</h3></td>
             <td><code>2</code></td>
             <td><p>Configured once but disconnected for now.</p>
 
 </td>
         </tr><tr id="State.COMPLETE">
-            <td><code>COMPLETE</code></td>
+            <td><h3 id="State.COMPLETE" class="add-link hide-from-toc">COMPLETE</h3></td>
             <td><code>3</code></td>
             <td><p>Setup is complete and device is connected.</p>
 

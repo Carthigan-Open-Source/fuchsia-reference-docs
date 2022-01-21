@@ -122,7 +122,7 @@ motion compensation.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PositionExtras.accuracy_meters">
-            <td>1</td>
+            <td><h3 id="PositionExtras.accuracy_meters" class="add-link hide-from-toc">1</h3></td>
             <td><code>accuracy_meters</code></td>
             <td>
                 <code>float64</code>
@@ -130,7 +130,7 @@ motion compensation.</p>
             <td>
 </td>
         </tr><tr id="PositionExtras.altitude_meters">
-            <td>2</td>
+            <td><h3 id="PositionExtras.altitude_meters" class="add-link hide-from-toc">2</h3></td>
             <td><code>altitude_meters</code></td>
             <td>
                 <code>float64</code>
@@ -149,8 +149,8 @@ motion compensation.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EmergencyProvider_GetCurrent_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EmergencyProvider_GetCurrent_Result.response">
+            <td><h3 id="EmergencyProvider_GetCurrent_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EmergencyProvider_GetCurrent_Response'>EmergencyProvider_GetCurrent_Response</a></code>
@@ -158,7 +158,7 @@ motion compensation.</p>
             <td>
 </td>
         </tr><tr id="EmergencyProvider_GetCurrent_Result.err">
-            <td>2</td>
+            <td><h3 id="EmergencyProvider_GetCurrent_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.location/'>fuchsia.location</a>/<a class='link' href='../fuchsia.location/#Error'>Error</a></code>

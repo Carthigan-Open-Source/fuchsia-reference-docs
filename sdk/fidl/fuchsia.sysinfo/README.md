@@ -145,22 +145,22 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InterruptControllerType.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="InterruptControllerType.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="InterruptControllerType.APIC">
-            <td><code>APIC</code></td>
+            <td><h3 id="InterruptControllerType.APIC" class="add-link hide-from-toc">APIC</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="InterruptControllerType.GIC_V2">
-            <td><code>GIC_V2</code></td>
+            <td><h3 id="InterruptControllerType.GIC_V2" class="add-link hide-from-toc">GIC_V2</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="InterruptControllerType.GIC_V3">
-            <td><code>GIC_V3</code></td>
+            <td><h3 id="InterruptControllerType.GIC_V3" class="add-link hide-from-toc">GIC_V3</h3></td>
             <td><code>3</code></td>
             <td>
 </td>

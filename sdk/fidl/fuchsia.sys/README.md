@@ -821,67 +821,67 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TerminationReason.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="TerminationReason.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>0</code></td>
             <td><p>The channel closed without giving a termination reason.</p>
 
 </td>
         </tr><tr id="TerminationReason.EXITED">
-            <td><code>EXITED</code></td>
+            <td><h3 id="TerminationReason.EXITED" class="add-link hide-from-toc">EXITED</h3></td>
             <td><code>1</code></td>
             <td><p>Component ran and exited with a given return_code.</p>
 
 </td>
         </tr><tr id="TerminationReason.URL_INVALID">
-            <td><code>URL_INVALID</code></td>
+            <td><h3 id="TerminationReason.URL_INVALID" class="add-link hide-from-toc">URL_INVALID</h3></td>
             <td><code>2</code></td>
             <td><p>The given URL given to launch was invalid.</p>
 
 </td>
         </tr><tr id="TerminationReason.PACKAGE_NOT_FOUND">
-            <td><code>PACKAGE_NOT_FOUND</code></td>
+            <td><h3 id="TerminationReason.PACKAGE_NOT_FOUND" class="add-link hide-from-toc">PACKAGE_NOT_FOUND</h3></td>
             <td><code>3</code></td>
             <td><p>The requested package could not be found.</p>
 
 </td>
         </tr><tr id="TerminationReason.INTERNAL_ERROR">
-            <td><code>INTERNAL_ERROR</code></td>
+            <td><h3 id="TerminationReason.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
             <td><code>4</code></td>
             <td><p>An internal error happened during the launch process.</p>
 
 </td>
         </tr><tr id="TerminationReason.PROCESS_CREATION_ERROR">
-            <td><code>PROCESS_CREATION_ERROR</code></td>
+            <td><h3 id="TerminationReason.PROCESS_CREATION_ERROR" class="add-link hide-from-toc">PROCESS_CREATION_ERROR</h3></td>
             <td><code>5</code></td>
             <td><p>Process creation failed.</p>
 
 </td>
         </tr><tr id="TerminationReason.RUNNER_FAILED">
-            <td><code>RUNNER_FAILED</code></td>
+            <td><h3 id="TerminationReason.RUNNER_FAILED" class="add-link hide-from-toc">RUNNER_FAILED</h3></td>
             <td><code>6</code></td>
             <td><p>A Runner failed to start.</p>
 
 </td>
         </tr><tr id="TerminationReason.RUNNER_TERMINATED">
-            <td><code>RUNNER_TERMINATED</code></td>
+            <td><h3 id="TerminationReason.RUNNER_TERMINATED" class="add-link hide-from-toc">RUNNER_TERMINATED</h3></td>
             <td><code>7</code></td>
             <td><p>A Runner terminated while attempting to run a component.</p>
 
 </td>
         </tr><tr id="TerminationReason.UNSUPPORTED">
-            <td><code>UNSUPPORTED</code></td>
+            <td><h3 id="TerminationReason.UNSUPPORTED" class="add-link hide-from-toc">UNSUPPORTED</h3></td>
             <td><code>8</code></td>
             <td><p>Attempted to use an unsupported feature.</p>
 
 </td>
         </tr><tr id="TerminationReason.REALM_SHUTTING_DOWN">
-            <td><code>REALM_SHUTTING_DOWN</code></td>
+            <td><h3 id="TerminationReason.REALM_SHUTTING_DOWN" class="add-link hide-from-toc">REALM_SHUTTING_DOWN</h3></td>
             <td><code>9</code></td>
             <td><p>Attempted to create a component in a realm which is shutting down.</p>
 
 </td>
         </tr><tr id="TerminationReason.ACCESS_DENIED">
-            <td><code>ACCESS_DENIED</code></td>
+            <td><h3 id="TerminationReason.ACCESS_DENIED" class="add-link hide-from-toc">ACCESS_DENIED</h3></td>
             <td><code>10</code></td>
             <td><p>Insufficient privilege to start the component.</p>
 

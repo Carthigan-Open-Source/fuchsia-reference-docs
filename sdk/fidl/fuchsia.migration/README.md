@@ -230,22 +230,22 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MigrationStatus.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="MigrationStatus.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="MigrationStatus.IN_PROGRESS">
-            <td><code>IN_PROGRESS</code></td>
+            <td><h3 id="MigrationStatus.IN_PROGRESS" class="add-link hide-from-toc">IN_PROGRESS</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="MigrationStatus.COMPLETE">
-            <td><code>COMPLETE</code></td>
+            <td><h3 id="MigrationStatus.COMPLETE" class="add-link hide-from-toc">COMPLETE</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="MigrationStatus.ENCOUNTERED_ERROR">
-            <td><code>ENCOUNTERED_ERROR</code></td>
+            <td><h3 id="MigrationStatus.ENCOUNTERED_ERROR" class="add-link hide-from-toc">ENCOUNTERED_ERROR</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
@@ -267,7 +267,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MigrationState.status">
-            <td>1</td>
+            <td><h3 id="MigrationState.status" class="add-link hide-from-toc">1</h3></td>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#MigrationStatus'>MigrationStatus</a></code>
@@ -275,7 +275,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MigrationState.progress_percentage">
-            <td>2</td>
+            <td><h3 id="MigrationState.progress_percentage" class="add-link hide-from-toc">2</h3></td>
             <td><code>progress_percentage</code></td>
             <td>
                 <code>uint8</code>

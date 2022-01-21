@@ -282,36 +282,36 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DisplayUsage.kUnknown">
-            <td><code>kUnknown</code></td>
+            <td><h3 id="DisplayUsage.kUnknown" class="add-link hide-from-toc">kUnknown</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="DisplayUsage.kHandheld">
-            <td><code>kHandheld</code></td>
+            <td><h3 id="DisplayUsage.kHandheld" class="add-link hide-from-toc">kHandheld</h3></td>
             <td><code>1</code></td>
             <td><p>Display is held in one or both hands.</p>
 
 </td>
         </tr><tr id="DisplayUsage.kClose">
-            <td><code>kClose</code></td>
+            <td><h3 id="DisplayUsage.kClose" class="add-link hide-from-toc">kClose</h3></td>
             <td><code>2</code></td>
             <td><p>Display is used well within arm's reach.</p>
 
 </td>
         </tr><tr id="DisplayUsage.kNear">
-            <td><code>kNear</code></td>
+            <td><h3 id="DisplayUsage.kNear" class="add-link hide-from-toc">kNear</h3></td>
             <td><code>3</code></td>
             <td><p>Display is used at arm's reach.</p>
 
 </td>
         </tr><tr id="DisplayUsage.kMidrange">
-            <td><code>kMidrange</code></td>
+            <td><h3 id="DisplayUsage.kMidrange" class="add-link hide-from-toc">kMidrange</h3></td>
             <td><code>4</code></td>
             <td><p>Display is used beyond arm's reach.</p>
 
 </td>
         </tr><tr id="DisplayUsage.kFar">
-            <td><code>kFar</code></td>
+            <td><h3 id="DisplayUsage.kFar" class="add-link hide-from-toc">kFar</h3></td>
             <td><code>5</code></td>
             <td><p>Display is used well beyond arm's reach.</p>
 

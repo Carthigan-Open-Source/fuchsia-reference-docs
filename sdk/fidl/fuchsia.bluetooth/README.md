@@ -243,13 +243,13 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AddressType.PUBLIC">
-            <td><code>PUBLIC</code></td>
+            <td><h3 id="AddressType.PUBLIC" class="add-link hide-from-toc">PUBLIC</h3></td>
             <td><code>1</code></td>
             <td><p>LE public device address or <code>BR/EDR</code> <code>BD_ADDR</code>.</p>
 
 </td>
         </tr><tr id="AddressType.RANDOM">
-            <td><code>RANDOM</code></td>
+            <td><h3 id="AddressType.RANDOM" class="add-link hide-from-toc">RANDOM</h3></td>
             <td><code>2</code></td>
             <td><p>LE private or static random device address.</p>
 
@@ -272,267 +272,267 @@ assigned numbers document may have additional entries.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Appearance.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="Appearance.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.PHONE">
-            <td><code>PHONE</code></td>
+            <td><h3 id="Appearance.PHONE" class="add-link hide-from-toc">PHONE</h3></td>
             <td><code>64</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.COMPUTER">
-            <td><code>COMPUTER</code></td>
+            <td><h3 id="Appearance.COMPUTER" class="add-link hide-from-toc">COMPUTER</h3></td>
             <td><code>128</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.WATCH">
-            <td><code>WATCH</code></td>
+            <td><h3 id="Appearance.WATCH" class="add-link hide-from-toc">WATCH</h3></td>
             <td><code>192</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.WATCH_SPORTS">
-            <td><code>WATCH_SPORTS</code></td>
+            <td><h3 id="Appearance.WATCH_SPORTS" class="add-link hide-from-toc">WATCH_SPORTS</h3></td>
             <td><code>193</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.CLOCK">
-            <td><code>CLOCK</code></td>
+            <td><h3 id="Appearance.CLOCK" class="add-link hide-from-toc">CLOCK</h3></td>
             <td><code>256</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.DISPLAY">
-            <td><code>DISPLAY</code></td>
+            <td><h3 id="Appearance.DISPLAY" class="add-link hide-from-toc">DISPLAY</h3></td>
             <td><code>320</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.REMOTE_CONTROL">
-            <td><code>REMOTE_CONTROL</code></td>
+            <td><h3 id="Appearance.REMOTE_CONTROL" class="add-link hide-from-toc">REMOTE_CONTROL</h3></td>
             <td><code>384</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.EYE_GLASSES">
-            <td><code>EYE_GLASSES</code></td>
+            <td><h3 id="Appearance.EYE_GLASSES" class="add-link hide-from-toc">EYE_GLASSES</h3></td>
             <td><code>448</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.TAG">
-            <td><code>TAG</code></td>
+            <td><h3 id="Appearance.TAG" class="add-link hide-from-toc">TAG</h3></td>
             <td><code>512</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.KEYRING">
-            <td><code>KEYRING</code></td>
+            <td><h3 id="Appearance.KEYRING" class="add-link hide-from-toc">KEYRING</h3></td>
             <td><code>576</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.MEDIA_PLAYER">
-            <td><code>MEDIA_PLAYER</code></td>
+            <td><h3 id="Appearance.MEDIA_PLAYER" class="add-link hide-from-toc">MEDIA_PLAYER</h3></td>
             <td><code>640</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.BARCODE_SCANNER">
-            <td><code>BARCODE_SCANNER</code></td>
+            <td><h3 id="Appearance.BARCODE_SCANNER" class="add-link hide-from-toc">BARCODE_SCANNER</h3></td>
             <td><code>704</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.THERMOMETER">
-            <td><code>THERMOMETER</code></td>
+            <td><h3 id="Appearance.THERMOMETER" class="add-link hide-from-toc">THERMOMETER</h3></td>
             <td><code>768</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.THERMOMETER_EAR">
-            <td><code>THERMOMETER_EAR</code></td>
+            <td><h3 id="Appearance.THERMOMETER_EAR" class="add-link hide-from-toc">THERMOMETER_EAR</h3></td>
             <td><code>769</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.HEART_RATE_SENSOR">
-            <td><code>HEART_RATE_SENSOR</code></td>
+            <td><h3 id="Appearance.HEART_RATE_SENSOR" class="add-link hide-from-toc">HEART_RATE_SENSOR</h3></td>
             <td><code>832</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.HEART_RATE_SENSOR_BELT">
-            <td><code>HEART_RATE_SENSOR_BELT</code></td>
+            <td><h3 id="Appearance.HEART_RATE_SENSOR_BELT" class="add-link hide-from-toc">HEART_RATE_SENSOR_BELT</h3></td>
             <td><code>833</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.BLOOD_PRESSURE">
-            <td><code>BLOOD_PRESSURE</code></td>
+            <td><h3 id="Appearance.BLOOD_PRESSURE" class="add-link hide-from-toc">BLOOD_PRESSURE</h3></td>
             <td><code>896</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.BLOOD_PRESSURE_ARM">
-            <td><code>BLOOD_PRESSURE_ARM</code></td>
+            <td><h3 id="Appearance.BLOOD_PRESSURE_ARM" class="add-link hide-from-toc">BLOOD_PRESSURE_ARM</h3></td>
             <td><code>897</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.BLOOD_PRESSURE_WRIST">
-            <td><code>BLOOD_PRESSURE_WRIST</code></td>
+            <td><h3 id="Appearance.BLOOD_PRESSURE_WRIST" class="add-link hide-from-toc">BLOOD_PRESSURE_WRIST</h3></td>
             <td><code>898</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.HID">
-            <td><code>HID</code></td>
+            <td><h3 id="Appearance.HID" class="add-link hide-from-toc">HID</h3></td>
             <td><code>960</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.HID_KEYBOARD">
-            <td><code>HID_KEYBOARD</code></td>
+            <td><h3 id="Appearance.HID_KEYBOARD" class="add-link hide-from-toc">HID_KEYBOARD</h3></td>
             <td><code>961</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.HID_MOUSE">
-            <td><code>HID_MOUSE</code></td>
+            <td><h3 id="Appearance.HID_MOUSE" class="add-link hide-from-toc">HID_MOUSE</h3></td>
             <td><code>962</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.HID_JOYSTICK">
-            <td><code>HID_JOYSTICK</code></td>
+            <td><h3 id="Appearance.HID_JOYSTICK" class="add-link hide-from-toc">HID_JOYSTICK</h3></td>
             <td><code>963</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.HID_GAMEPAD">
-            <td><code>HID_GAMEPAD</code></td>
+            <td><h3 id="Appearance.HID_GAMEPAD" class="add-link hide-from-toc">HID_GAMEPAD</h3></td>
             <td><code>964</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.HID_DIGITIZER_TABLET">
-            <td><code>HID_DIGITIZER_TABLET</code></td>
+            <td><h3 id="Appearance.HID_DIGITIZER_TABLET" class="add-link hide-from-toc">HID_DIGITIZER_TABLET</h3></td>
             <td><code>965</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.HID_CARD_READER">
-            <td><code>HID_CARD_READER</code></td>
+            <td><h3 id="Appearance.HID_CARD_READER" class="add-link hide-from-toc">HID_CARD_READER</h3></td>
             <td><code>966</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.HID_DIGITAL_PEN">
-            <td><code>HID_DIGITAL_PEN</code></td>
+            <td><h3 id="Appearance.HID_DIGITAL_PEN" class="add-link hide-from-toc">HID_DIGITAL_PEN</h3></td>
             <td><code>967</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.HID_BARCODE_SCANNER">
-            <td><code>HID_BARCODE_SCANNER</code></td>
+            <td><h3 id="Appearance.HID_BARCODE_SCANNER" class="add-link hide-from-toc">HID_BARCODE_SCANNER</h3></td>
             <td><code>968</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.GLUCOSE_METER">
-            <td><code>GLUCOSE_METER</code></td>
+            <td><h3 id="Appearance.GLUCOSE_METER" class="add-link hide-from-toc">GLUCOSE_METER</h3></td>
             <td><code>1024</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.RUNNING_WALKING_SENSOR">
-            <td><code>RUNNING_WALKING_SENSOR</code></td>
+            <td><h3 id="Appearance.RUNNING_WALKING_SENSOR" class="add-link hide-from-toc">RUNNING_WALKING_SENSOR</h3></td>
             <td><code>1088</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.RUNNING_WALKING_SENSOR_IN_SHOE">
-            <td><code>RUNNING_WALKING_SENSOR_IN_SHOE</code></td>
+            <td><h3 id="Appearance.RUNNING_WALKING_SENSOR_IN_SHOE" class="add-link hide-from-toc">RUNNING_WALKING_SENSOR_IN_SHOE</h3></td>
             <td><code>1089</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.RUNNING_WALKING_SENSOR_ON_SHOE">
-            <td><code>RUNNING_WALKING_SENSOR_ON_SHOE</code></td>
+            <td><h3 id="Appearance.RUNNING_WALKING_SENSOR_ON_SHOE" class="add-link hide-from-toc">RUNNING_WALKING_SENSOR_ON_SHOE</h3></td>
             <td><code>1090</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.RUNNING_WALKING_SENSOR_ON_HIP">
-            <td><code>RUNNING_WALKING_SENSOR_ON_HIP</code></td>
+            <td><h3 id="Appearance.RUNNING_WALKING_SENSOR_ON_HIP" class="add-link hide-from-toc">RUNNING_WALKING_SENSOR_ON_HIP</h3></td>
             <td><code>1091</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.CYCLING">
-            <td><code>CYCLING</code></td>
+            <td><h3 id="Appearance.CYCLING" class="add-link hide-from-toc">CYCLING</h3></td>
             <td><code>1152</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.CYCLING_COMPUTER">
-            <td><code>CYCLING_COMPUTER</code></td>
+            <td><h3 id="Appearance.CYCLING_COMPUTER" class="add-link hide-from-toc">CYCLING_COMPUTER</h3></td>
             <td><code>1153</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.CYCLING_SPEED_SENSOR">
-            <td><code>CYCLING_SPEED_SENSOR</code></td>
+            <td><h3 id="Appearance.CYCLING_SPEED_SENSOR" class="add-link hide-from-toc">CYCLING_SPEED_SENSOR</h3></td>
             <td><code>1154</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.CYCLING_CADENCE_SENSOR">
-            <td><code>CYCLING_CADENCE_SENSOR</code></td>
+            <td><h3 id="Appearance.CYCLING_CADENCE_SENSOR" class="add-link hide-from-toc">CYCLING_CADENCE_SENSOR</h3></td>
             <td><code>1155</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.CYCLING_POWER_SENSOR">
-            <td><code>CYCLING_POWER_SENSOR</code></td>
+            <td><h3 id="Appearance.CYCLING_POWER_SENSOR" class="add-link hide-from-toc">CYCLING_POWER_SENSOR</h3></td>
             <td><code>1156</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.CYCLING_SPEED_AND_CADENCE_SENSOR">
-            <td><code>CYCLING_SPEED_AND_CADENCE_SENSOR</code></td>
+            <td><h3 id="Appearance.CYCLING_SPEED_AND_CADENCE_SENSOR" class="add-link hide-from-toc">CYCLING_SPEED_AND_CADENCE_SENSOR</h3></td>
             <td><code>1157</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.PULSE_OXIMETER">
-            <td><code>PULSE_OXIMETER</code></td>
+            <td><h3 id="Appearance.PULSE_OXIMETER" class="add-link hide-from-toc">PULSE_OXIMETER</h3></td>
             <td><code>3136</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.PULSE_OXIMETER_FINGERTIP">
-            <td><code>PULSE_OXIMETER_FINGERTIP</code></td>
+            <td><h3 id="Appearance.PULSE_OXIMETER_FINGERTIP" class="add-link hide-from-toc">PULSE_OXIMETER_FINGERTIP</h3></td>
             <td><code>3137</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.PULSE_OXIMETER_WRIST">
-            <td><code>PULSE_OXIMETER_WRIST</code></td>
+            <td><h3 id="Appearance.PULSE_OXIMETER_WRIST" class="add-link hide-from-toc">PULSE_OXIMETER_WRIST</h3></td>
             <td><code>3138</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.WEIGHT_SCALE">
-            <td><code>WEIGHT_SCALE</code></td>
+            <td><h3 id="Appearance.WEIGHT_SCALE" class="add-link hide-from-toc">WEIGHT_SCALE</h3></td>
             <td><code>3200</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.PERSONAL_MOBILITY">
-            <td><code>PERSONAL_MOBILITY</code></td>
+            <td><h3 id="Appearance.PERSONAL_MOBILITY" class="add-link hide-from-toc">PERSONAL_MOBILITY</h3></td>
             <td><code>3264</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.PERSONAL_MOBILITY_WHEELCHAIR">
-            <td><code>PERSONAL_MOBILITY_WHEELCHAIR</code></td>
+            <td><h3 id="Appearance.PERSONAL_MOBILITY_WHEELCHAIR" class="add-link hide-from-toc">PERSONAL_MOBILITY_WHEELCHAIR</h3></td>
             <td><code>3265</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.PERSONAL_MOBILITY_SCOOTER">
-            <td><code>PERSONAL_MOBILITY_SCOOTER</code></td>
+            <td><h3 id="Appearance.PERSONAL_MOBILITY_SCOOTER" class="add-link hide-from-toc">PERSONAL_MOBILITY_SCOOTER</h3></td>
             <td><code>3266</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.GLUCOSE_MONITOR">
-            <td><code>GLUCOSE_MONITOR</code></td>
+            <td><h3 id="Appearance.GLUCOSE_MONITOR" class="add-link hide-from-toc">GLUCOSE_MONITOR</h3></td>
             <td><code>3328</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.SPORTS_ACTIVITY">
-            <td><code>SPORTS_ACTIVITY</code></td>
+            <td><h3 id="Appearance.SPORTS_ACTIVITY" class="add-link hide-from-toc">SPORTS_ACTIVITY</h3></td>
             <td><code>5184</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.SPORTS_ACTIVITY_LOCATION_DISPLAY">
-            <td><code>SPORTS_ACTIVITY_LOCATION_DISPLAY</code></td>
+            <td><h3 id="Appearance.SPORTS_ACTIVITY_LOCATION_DISPLAY" class="add-link hide-from-toc">SPORTS_ACTIVITY_LOCATION_DISPLAY</h3></td>
             <td><code>5185</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.SPORTS_ACTIVITY_LOCATION_AND_NAV_DISPLAY">
-            <td><code>SPORTS_ACTIVITY_LOCATION_AND_NAV_DISPLAY</code></td>
+            <td><h3 id="Appearance.SPORTS_ACTIVITY_LOCATION_AND_NAV_DISPLAY" class="add-link hide-from-toc">SPORTS_ACTIVITY_LOCATION_AND_NAV_DISPLAY</h3></td>
             <td><code>5186</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.SPORTS_ACTIVITY_LOCATION_POD">
-            <td><code>SPORTS_ACTIVITY_LOCATION_POD</code></td>
+            <td><h3 id="Appearance.SPORTS_ACTIVITY_LOCATION_POD" class="add-link hide-from-toc">SPORTS_ACTIVITY_LOCATION_POD</h3></td>
             <td><code>5187</code></td>
             <td>
 </td>
         </tr><tr id="Appearance.SPORTS_ACTIVITY_LOCATION_AND_NAV_POD">
-            <td><code>SPORTS_ACTIVITY_LOCATION_AND_NAV_POD</code></td>
+            <td><h3 id="Appearance.SPORTS_ACTIVITY_LOCATION_AND_NAV_POD" class="add-link hide-from-toc">SPORTS_ACTIVITY_LOCATION_AND_NAV_POD</h3></td>
             <td><code>5188</code></td>
             <td>
 </td>
@@ -551,14 +551,14 @@ for more information.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectionRole.LEADER">
-            <td><code>LEADER</code></td>
+            <td><h3 id="ConnectionRole.LEADER" class="add-link hide-from-toc">LEADER</h3></td>
             <td><code>1</code></td>
             <td><p>The role of the device that defines the piconet physical channel in BR/EDR or the
 &quot;initiating&quot; device in LE.</p>
 
 </td>
         </tr><tr id="ConnectionRole.FOLLOWER">
-            <td><code>FOLLOWER</code></td>
+            <td><h3 id="ConnectionRole.FOLLOWER" class="add-link hide-from-toc">FOLLOWER</h3></td>
             <td><code>2</code></td>
             <td><p>The role of a device that synchronizes to the piconet physical channel in BR/EDR or the
 &quot;advertising&quot; device in LE.</p>
@@ -576,62 +576,62 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="ErrorCode.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="ErrorCode.FAILED">
-            <td><code>FAILED</code></td>
+            <td><h3 id="ErrorCode.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="ErrorCode.CANCELED">
-            <td><code>CANCELED</code></td>
+            <td><h3 id="ErrorCode.CANCELED" class="add-link hide-from-toc">CANCELED</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="ErrorCode.IN_PROGRESS">
-            <td><code>IN_PROGRESS</code></td>
+            <td><h3 id="ErrorCode.IN_PROGRESS" class="add-link hide-from-toc">IN_PROGRESS</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="ErrorCode.TIMED_OUT">
-            <td><code>TIMED_OUT</code></td>
+            <td><h3 id="ErrorCode.TIMED_OUT" class="add-link hide-from-toc">TIMED_OUT</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="ErrorCode.NOT_FOUND">
-            <td><code>NOT_FOUND</code></td>
+            <td><h3 id="ErrorCode.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="ErrorCode.NOT_SUPPORTED">
-            <td><code>NOT_SUPPORTED</code></td>
+            <td><h3 id="ErrorCode.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
         </tr><tr id="ErrorCode.BLUETOOTH_NOT_AVAILABLE">
-            <td><code>BLUETOOTH_NOT_AVAILABLE</code></td>
+            <td><h3 id="ErrorCode.BLUETOOTH_NOT_AVAILABLE" class="add-link hide-from-toc">BLUETOOTH_NOT_AVAILABLE</h3></td>
             <td><code>7</code></td>
             <td>
 </td>
         </tr><tr id="ErrorCode.BAD_STATE">
-            <td><code>BAD_STATE</code></td>
+            <td><h3 id="ErrorCode.BAD_STATE" class="add-link hide-from-toc">BAD_STATE</h3></td>
             <td><code>8</code></td>
             <td>
 </td>
         </tr><tr id="ErrorCode.INVALID_ARGUMENTS">
-            <td><code>INVALID_ARGUMENTS</code></td>
+            <td><h3 id="ErrorCode.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
             <td><code>9</code></td>
             <td>
 </td>
         </tr><tr id="ErrorCode.ALREADY">
-            <td><code>ALREADY</code></td>
+            <td><h3 id="ErrorCode.ALREADY" class="add-link hide-from-toc">ALREADY</h3></td>
             <td><code>10</code></td>
             <td>
 </td>
         </tr><tr id="ErrorCode.PROTOCOL_ERROR">
-            <td><code>PROTOCOL_ERROR</code></td>
+            <td><h3 id="ErrorCode.PROTOCOL_ERROR" class="add-link hide-from-toc">PROTOCOL_ERROR</h3></td>
             <td><code>11</code></td>
             <td>
 </td>

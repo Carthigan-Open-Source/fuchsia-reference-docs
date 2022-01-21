@@ -176,19 +176,19 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="State.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="State.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="State.IDLE">
-            <td><code>IDLE</code></td>
+            <td><h3 id="State.IDLE" class="add-link hide-from-toc">IDLE</h3></td>
             <td><code>1</code></td>
             <td><p>IDLE implies that the system is not currently being used by a user.
 In other words, the system is not ACTIVE.</p>
 
 </td>
         </tr><tr id="State.ACTIVE">
-            <td><code>ACTIVE</code></td>
+            <td><h3 id="State.ACTIVE" class="add-link hide-from-toc">ACTIVE</h3></td>
             <td><code>2</code></td>
             <td><p>ACTIVE implies that a user has recently or is currently using the
 system.</p>
@@ -217,7 +217,7 @@ a keyboard press or an alarm going off.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GenericActivity.label">
-            <td>1</td>
+            <td><h3 id="GenericActivity.label" class="add-link hide-from-toc">1</h3></td>
             <td><code>label</code></td>
             <td>
                 <code>string</code>
@@ -239,8 +239,8 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DiscreteActivity.generic">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DiscreteActivity.generic">
+            <td><h3 id="DiscreteActivity.generic" class="add-link hide-from-toc">1</h3></td>
             <td><code>generic</code></td>
             <td>
                 <code><a class='link' href='#GenericActivity'>GenericActivity</a></code>
@@ -257,8 +257,8 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OngoingActivity.generic">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="OngoingActivity.generic">
+            <td><h3 id="OngoingActivity.generic" class="add-link hide-from-toc">1</h3></td>
             <td><code>generic</code></td>
             <td>
                 <code><a class='link' href='#GenericActivity'>GenericActivity</a></code>

@@ -805,20 +805,20 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Capability.BRIGHTNESS">
-            <td><code>BRIGHTNESS</code></td>
+            <td><h3 id="Capability.BRIGHTNESS" class="add-link hide-from-toc">BRIGHTNESS</h3></td>
             <td><code>1</code></td>
             <td><p>This capability indicates that the light supports setting brightness to a uint8_t value.
 If this capability is not supported, the light only supports off and on state.</p>
 
 </td>
         </tr><tr id="Capability.RGB">
-            <td><code>RGB</code></td>
+            <td><h3 id="Capability.RGB" class="add-link hide-from-toc">RGB</h3></td>
             <td><code>2</code></td>
             <td><p>This capability indicates that the light supports setting an RGB value.</p>
 
 </td>
         </tr><tr id="Capability.SIMPLE">
-            <td><code>SIMPLE</code></td>
+            <td><h3 id="Capability.SIMPLE" class="add-link hide-from-toc">SIMPLE</h3></td>
             <td><code>3</code></td>
             <td><p>No capabilities</p>
 
@@ -835,22 +835,22 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LightError.OK">
-            <td><code>OK</code></td>
+            <td><h3 id="LightError.OK" class="add-link hide-from-toc">OK</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="LightError.NOT_SUPPORTED">
-            <td><code>NOT_SUPPORTED</code></td>
+            <td><h3 id="LightError.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="LightError.INVALID_INDEX">
-            <td><code>INVALID_INDEX</code></td>
+            <td><h3 id="LightError.INVALID_INDEX" class="add-link hide-from-toc">INVALID_INDEX</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="LightError.FAILED">
-            <td><code>FAILED</code></td>
+            <td><h3 id="LightError.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
@@ -868,8 +868,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetCurrentBrightnessValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetCurrentBrightnessValue_Result.response">
+            <td><h3 id="Light_GetCurrentBrightnessValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetCurrentBrightnessValue_Response'>Light_GetCurrentBrightnessValue_Response</a></code>
@@ -877,7 +877,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_GetCurrentBrightnessValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_GetCurrentBrightnessValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -892,8 +892,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetCurrentRgbValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetCurrentRgbValue_Result.response">
+            <td><h3 id="Light_GetCurrentRgbValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetCurrentRgbValue_Response'>Light_GetCurrentRgbValue_Response</a></code>
@@ -901,7 +901,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_GetCurrentRgbValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_GetCurrentRgbValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -916,8 +916,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetCurrentSimpleValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetCurrentSimpleValue_Result.response">
+            <td><h3 id="Light_GetCurrentSimpleValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetCurrentSimpleValue_Response'>Light_GetCurrentSimpleValue_Response</a></code>
@@ -925,7 +925,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_GetCurrentSimpleValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_GetCurrentSimpleValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -940,8 +940,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupCurrentBrightnessValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupCurrentBrightnessValue_Result.response">
+            <td><h3 id="Light_GetGroupCurrentBrightnessValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentBrightnessValue_Response'>Light_GetGroupCurrentBrightnessValue_Response</a></code>
@@ -949,7 +949,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_GetGroupCurrentBrightnessValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_GetGroupCurrentBrightnessValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -964,8 +964,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupCurrentRgbValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupCurrentRgbValue_Result.response">
+            <td><h3 id="Light_GetGroupCurrentRgbValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentRgbValue_Response'>Light_GetGroupCurrentRgbValue_Response</a></code>
@@ -973,7 +973,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_GetGroupCurrentRgbValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_GetGroupCurrentRgbValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -988,8 +988,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupCurrentSimpleValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupCurrentSimpleValue_Result.response">
+            <td><h3 id="Light_GetGroupCurrentSimpleValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentSimpleValue_Response'>Light_GetGroupCurrentSimpleValue_Response</a></code>
@@ -997,7 +997,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_GetGroupCurrentSimpleValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_GetGroupCurrentSimpleValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1012,8 +1012,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupInfo_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupInfo_Result.response">
+            <td><h3 id="Light_GetGroupInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupInfo_Response'>Light_GetGroupInfo_Response</a></code>
@@ -1021,7 +1021,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_GetGroupInfo_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_GetGroupInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1036,8 +1036,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetInfo_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_GetInfo_Result.response">
+            <td><h3 id="Light_GetInfo_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetInfo_Response'>Light_GetInfo_Response</a></code>
@@ -1045,7 +1045,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_GetInfo_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_GetInfo_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1060,8 +1060,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetBrightnessValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetBrightnessValue_Result.response">
+            <td><h3 id="Light_SetBrightnessValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetBrightnessValue_Response'>Light_SetBrightnessValue_Response</a></code>
@@ -1069,7 +1069,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_SetBrightnessValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_SetBrightnessValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1084,8 +1084,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetGroupBrightnessValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetGroupBrightnessValue_Result.response">
+            <td><h3 id="Light_SetGroupBrightnessValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetGroupBrightnessValue_Response'>Light_SetGroupBrightnessValue_Response</a></code>
@@ -1093,7 +1093,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_SetGroupBrightnessValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_SetGroupBrightnessValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1108,8 +1108,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetGroupRgbValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetGroupRgbValue_Result.response">
+            <td><h3 id="Light_SetGroupRgbValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetGroupRgbValue_Response'>Light_SetGroupRgbValue_Response</a></code>
@@ -1117,7 +1117,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_SetGroupRgbValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_SetGroupRgbValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1132,8 +1132,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetGroupSimpleValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetGroupSimpleValue_Result.response">
+            <td><h3 id="Light_SetGroupSimpleValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetGroupSimpleValue_Response'>Light_SetGroupSimpleValue_Response</a></code>
@@ -1141,7 +1141,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_SetGroupSimpleValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_SetGroupSimpleValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1156,8 +1156,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetRgbValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetRgbValue_Result.response">
+            <td><h3 id="Light_SetRgbValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetRgbValue_Response'>Light_SetRgbValue_Response</a></code>
@@ -1165,7 +1165,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_SetRgbValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_SetRgbValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1180,8 +1180,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetSimpleValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetSimpleValue_Result.response">
+            <td><h3 id="Light_SetSimpleValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetSimpleValue_Response'>Light_SetSimpleValue_Response</a></code>
@@ -1189,7 +1189,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Light_SetSimpleValue_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_SetSimpleValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>

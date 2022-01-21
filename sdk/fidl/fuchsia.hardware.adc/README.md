@@ -142,8 +142,8 @@
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetNormalizedSample_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetNormalizedSample_Result.response">
+            <td><h3 id="Device_GetNormalizedSample_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetNormalizedSample_Response'>Device_GetNormalizedSample_Response</a></code>
@@ -151,7 +151,7 @@
             <td>
 </td>
         </tr><tr id="Device_GetNormalizedSample_Result.err">
-            <td>2</td>
+            <td><h3 id="Device_GetNormalizedSample_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -166,8 +166,8 @@
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetResolution_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetResolution_Result.response">
+            <td><h3 id="Device_GetResolution_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetResolution_Response'>Device_GetResolution_Response</a></code>
@@ -175,7 +175,7 @@
             <td>
 </td>
         </tr><tr id="Device_GetResolution_Result.err">
-            <td>2</td>
+            <td><h3 id="Device_GetResolution_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -190,8 +190,8 @@
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetSample_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Device_GetSample_Result.response">
+            <td><h3 id="Device_GetSample_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetSample_Response'>Device_GetSample_Response</a></code>
@@ -199,7 +199,7 @@
             <td>
 </td>
         </tr><tr id="Device_GetSample_Result.err">
-            <td>2</td>
+            <td><h3 id="Device_GetSample_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

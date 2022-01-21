@@ -1073,21 +1073,21 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioStreamSettingSource.USER">
-            <td><code>USER</code></td>
+            <td><h3 id="AudioStreamSettingSource.USER" class="add-link hide-from-toc">USER</h3></td>
             <td><code>0</code></td>
             <td><p>The volume is set by the user. When the <code>source</code> in AudioStreamSettings is
 set to this, the audio volume is set to <code>user_volume</code>.</p>
 
 </td>
         </tr><tr id="AudioStreamSettingSource.SYSTEM">
-            <td><code>SYSTEM</code></td>
+            <td><h3 id="AudioStreamSettingSource.SYSTEM" class="add-link hide-from-toc">SYSTEM</h3></td>
             <td><code>1</code></td>
             <td><p>The system takes control of the volume. This is used when the system constantly
 calculates and changes the volume. The volume is not stored for this source.</p>
 
 </td>
         </tr><tr id="AudioStreamSettingSource.SYSTEM_WITH_FEEDBACK">
-            <td><code>SYSTEM_WITH_FEEDBACK</code></td>
+            <td><h3 id="AudioStreamSettingSource.SYSTEM_WITH_FEEDBACK" class="add-link hide-from-toc">SYSTEM_WITH_FEEDBACK</h3></td>
             <td><code>2</code></td>
             <td><p>The system takes control of the volume. This is used when the system changes
 the volume, but we still want to play feedback sounds for these changes. The
@@ -1107,42 +1107,42 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CaptionFontFamily.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="CaptionFontFamily.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="CaptionFontFamily.MONOSPACED_SERIF">
-            <td><code>MONOSPACED_SERIF</code></td>
+            <td><h3 id="CaptionFontFamily.MONOSPACED_SERIF" class="add-link hide-from-toc">MONOSPACED_SERIF</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="CaptionFontFamily.PROPORTIONAL_SERIF">
-            <td><code>PROPORTIONAL_SERIF</code></td>
+            <td><h3 id="CaptionFontFamily.PROPORTIONAL_SERIF" class="add-link hide-from-toc">PROPORTIONAL_SERIF</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="CaptionFontFamily.MONOSPACED_SANS_SERIF">
-            <td><code>MONOSPACED_SANS_SERIF</code></td>
+            <td><h3 id="CaptionFontFamily.MONOSPACED_SANS_SERIF" class="add-link hide-from-toc">MONOSPACED_SANS_SERIF</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="CaptionFontFamily.PROPORTIONAL_SANS_SERIF">
-            <td><code>PROPORTIONAL_SANS_SERIF</code></td>
+            <td><h3 id="CaptionFontFamily.PROPORTIONAL_SANS_SERIF" class="add-link hide-from-toc">PROPORTIONAL_SANS_SERIF</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="CaptionFontFamily.CASUAL">
-            <td><code>CASUAL</code></td>
+            <td><h3 id="CaptionFontFamily.CASUAL" class="add-link hide-from-toc">CASUAL</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="CaptionFontFamily.CURSIVE">
-            <td><code>CURSIVE</code></td>
+            <td><h3 id="CaptionFontFamily.CURSIVE" class="add-link hide-from-toc">CURSIVE</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
         </tr><tr id="CaptionFontFamily.SMALL_CAPITALS">
-            <td><code>SMALL_CAPITALS</code></td>
+            <td><h3 id="CaptionFontFamily.SMALL_CAPITALS" class="add-link hide-from-toc">SMALL_CAPITALS</h3></td>
             <td><code>7</code></td>
             <td>
 </td>
@@ -1158,25 +1158,25 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorBlindnessType.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="ColorBlindnessType.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>0</code></td>
             <td><p>No color blindness.</p>
 
 </td>
         </tr><tr id="ColorBlindnessType.PROTANOMALY">
-            <td><code>PROTANOMALY</code></td>
+            <td><h3 id="ColorBlindnessType.PROTANOMALY" class="add-link hide-from-toc">PROTANOMALY</h3></td>
             <td><code>1</code></td>
             <td><p>Red-green color blindness due to reduced sensitivity to red light.</p>
 
 </td>
         </tr><tr id="ColorBlindnessType.DEUTERANOMALY">
-            <td><code>DEUTERANOMALY</code></td>
+            <td><h3 id="ColorBlindnessType.DEUTERANOMALY" class="add-link hide-from-toc">DEUTERANOMALY</h3></td>
             <td><code>2</code></td>
             <td><p>Red-green color blindness due to reduced sensitivity to green light.</p>
 
 </td>
         </tr><tr id="ColorBlindnessType.TRITANOMALY">
-            <td><code>TRITANOMALY</code></td>
+            <td><h3 id="ColorBlindnessType.TRITANOMALY" class="add-link hide-from-toc">TRITANOMALY</h3></td>
             <td><code>3</code></td>
             <td><p>Blue-yellow color blindness. It is due to reduced sensitivity to blue
 light.</p>
@@ -1194,12 +1194,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceStateSource.HARDWARE">
-            <td><code>HARDWARE</code></td>
+            <td><h3 id="DeviceStateSource.HARDWARE" class="add-link hide-from-toc">HARDWARE</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="DeviceStateSource.SOFTWARE">
-            <td><code>SOFTWARE</code></td>
+            <td><h3 id="DeviceStateSource.SOFTWARE" class="add-link hide-from-toc">SOFTWARE</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -1215,12 +1215,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceType.MICROPHONE">
-            <td><code>MICROPHONE</code></td>
+            <td><h3 id="DeviceType.MICROPHONE" class="add-link hide-from-toc">MICROPHONE</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="DeviceType.CAMERA">
-            <td><code>CAMERA</code></td>
+            <td><h3 id="DeviceType.CAMERA" class="add-link hide-from-toc">CAMERA</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -1237,31 +1237,31 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EdgeStyle.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="EdgeStyle.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>0</code></td>
             <td><p>No border around fonts.</p>
 
 </td>
         </tr><tr id="EdgeStyle.DROP_SHADOW">
-            <td><code>DROP_SHADOW</code></td>
+            <td><h3 id="EdgeStyle.DROP_SHADOW" class="add-link hide-from-toc">DROP_SHADOW</h3></td>
             <td><code>1</code></td>
             <td><p>A shadow &quot;behind&quot; and slightly offset from each edge.</p>
 
 </td>
         </tr><tr id="EdgeStyle.RAISED">
-            <td><code>RAISED</code></td>
+            <td><h3 id="EdgeStyle.RAISED" class="add-link hide-from-toc">RAISED</h3></td>
             <td><code>2</code></td>
             <td><p>A bevel that mimics a 3D raised effect.</p>
 
 </td>
         </tr><tr id="EdgeStyle.DEPRESSED">
-            <td><code>DEPRESSED</code></td>
+            <td><h3 id="EdgeStyle.DEPRESSED" class="add-link hide-from-toc">DEPRESSED</h3></td>
             <td><code>3</code></td>
             <td><p>A bevel that mimics a 3D depressed effect.</p>
 
 </td>
         </tr><tr id="EdgeStyle.OUTLINE">
-            <td><code>OUTLINE</code></td>
+            <td><h3 id="EdgeStyle.OUTLINE" class="add-link hide-from-toc">OUTLINE</h3></td>
             <td><code>4</code></td>
             <td><p>A plain border around each shapes.</p>
 
@@ -1279,12 +1279,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.FAILED">
-            <td><code>FAILED</code></td>
+            <td><h3 id="Error.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="Error.UNSUPPORTED">
-            <td><code>UNSUPPORTED</code></td>
+            <td><h3 id="Error.UNSUPPORTED" class="add-link hide-from-toc">UNSUPPORTED</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -1302,30 +1302,30 @@ maximum number that the hour indicator will ever show.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HourCycle.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="HourCycle.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="HourCycle.H11">
-            <td><code>H11</code></td>
+            <td><h3 id="HourCycle.H11" class="add-link hide-from-toc">H11</h3></td>
             <td><code>1</code></td>
             <td><p>12-hour clock, 0:10am after midnight.</p>
 
 </td>
         </tr><tr id="HourCycle.H12">
-            <td><code>H12</code></td>
+            <td><h3 id="HourCycle.H12" class="add-link hide-from-toc">H12</h3></td>
             <td><code>2</code></td>
             <td><p>12-hour clock, 12:10am after midnight.</p>
 
 </td>
         </tr><tr id="HourCycle.H23">
-            <td><code>H23</code></td>
+            <td><h3 id="HourCycle.H23" class="add-link hide-from-toc">H23</h3></td>
             <td><code>3</code></td>
             <td><p>24-hour clock, 0:10 after midnight.</p>
 
 </td>
         </tr><tr id="HourCycle.H24">
-            <td><code>H24</code></td>
+            <td><h3 id="HourCycle.H24" class="add-link hide-from-toc">H24</h3></td>
             <td><code>4</code></td>
             <td><p>24-hour clock, 24:10 after midnight.</p>
 
@@ -1342,25 +1342,25 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LightError.FAILED">
-            <td><code>FAILED</code></td>
+            <td><h3 id="LightError.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>1</code></td>
             <td><p>Call failed for unspecified reasons.</p>
 
 </td>
         </tr><tr id="LightError.UNSUPPORTED">
-            <td><code>UNSUPPORTED</code></td>
+            <td><h3 id="LightError.UNSUPPORTED" class="add-link hide-from-toc">UNSUPPORTED</h3></td>
             <td><code>2</code></td>
             <td><p>Call not supported, this setting may not be present on this .</p>
 
 </td>
         </tr><tr id="LightError.INVALID_NAME">
-            <td><code>INVALID_NAME</code></td>
+            <td><h3 id="LightError.INVALID_NAME" class="add-link hide-from-toc">INVALID_NAME</h3></td>
             <td><code>3</code></td>
             <td><p>An invalid/unknown light group name was provided.</p>
 
 </td>
         </tr><tr id="LightError.INVALID_VALUE">
-            <td><code>INVALID_VALUE</code></td>
+            <td><h3 id="LightError.INVALID_VALUE" class="add-link hide-from-toc">INVALID_VALUE</h3></td>
             <td><code>4</code></td>
             <td><p>An invalid LightValue was provided that did not match the light group's
 LightType or did not match the requirements for the value type.</p>
@@ -1379,19 +1379,19 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LightType.BRIGHTNESS">
-            <td><code>BRIGHTNESS</code></td>
+            <td><h3 id="LightType.BRIGHTNESS" class="add-link hide-from-toc">BRIGHTNESS</h3></td>
             <td><code>1</code></td>
             <td><p>This type of light supports setting brightness to a uint8_t value.</p>
 
 </td>
         </tr><tr id="LightType.RGB">
-            <td><code>RGB</code></td>
+            <td><h3 id="LightType.RGB" class="add-link hide-from-toc">RGB</h3></td>
             <td><code>2</code></td>
             <td><p>This type of light supports setting an RGB value.</p>
 
 </td>
         </tr><tr id="LightType.SIMPLE">
-            <td><code>SIMPLE</code></td>
+            <td><h3 id="LightType.SIMPLE" class="add-link hide-from-toc">SIMPLE</h3></td>
             <td><code>3</code></td>
             <td><p>Light can only be turned on or off.</p>
 
@@ -1408,20 +1408,20 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LowLightMode.DISABLE">
-            <td><code>DISABLE</code></td>
+            <td><h3 id="LowLightMode.DISABLE" class="add-link hide-from-toc">DISABLE</h3></td>
             <td><code>0</code></td>
             <td><p>Device should not be in low-light mode.</p>
 
 </td>
         </tr><tr id="LowLightMode.DISABLE_IMMEDIATELY">
-            <td><code>DISABLE_IMMEDIATELY</code></td>
+            <td><h3 id="LowLightMode.DISABLE_IMMEDIATELY" class="add-link hide-from-toc">DISABLE_IMMEDIATELY</h3></td>
             <td><code>1</code></td>
             <td><p>Device should not be in low-light mode and should transition
 out of it immediately.</p>
 
 </td>
         </tr><tr id="LowLightMode.ENABLE">
-            <td><code>ENABLE</code></td>
+            <td><h3 id="LowLightMode.ENABLE" class="add-link hide-from-toc">ENABLE</h3></td>
             <td><code>2</code></td>
             <td><p>Device should be in low-light mode.</p>
 
@@ -1439,22 +1439,22 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SettingsEpitaph.REQUEST_NOT_SUPPORTED">
-            <td><code>REQUEST_NOT_SUPPORTED</code></td>
+            <td><h3 id="SettingsEpitaph.REQUEST_NOT_SUPPORTED" class="add-link hide-from-toc">REQUEST_NOT_SUPPORTED</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="SettingsEpitaph.INTERNAL_SERVICE_ERROR">
-            <td><code>INTERNAL_SERVICE_ERROR</code></td>
+            <td><h3 id="SettingsEpitaph.INTERNAL_SERVICE_ERROR" class="add-link hide-from-toc">INTERNAL_SERVICE_ERROR</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="SettingsEpitaph.PERSISTENT_STORAGE_ERROR">
-            <td><code>PERSISTENT_STORAGE_ERROR</code></td>
+            <td><h3 id="SettingsEpitaph.PERSISTENT_STORAGE_ERROR" class="add-link hide-from-toc">PERSISTENT_STORAGE_ERROR</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="SettingsEpitaph.FILE_READ_ERROR">
-            <td><code>FILE_READ_ERROR</code></td>
+            <td><h3 id="SettingsEpitaph.FILE_READ_ERROR" class="add-link hide-from-toc">FILE_READ_ERROR</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
@@ -1470,7 +1470,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ThemeType.DEFAULT">
-            <td><code>DEFAULT</code></td>
+            <td><h3 id="ThemeType.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
             <td><code>0</code></td>
             <td><p>When <code>ThemeType</code> is set to <code>DEFAULT</code> it is up to the specific
 <a href="https://fuchsia.dev/fuchsia-src/concepts/build_system/boards_and_products#products">product</a>
@@ -1478,12 +1478,12 @@ to determine what that actually means.</p>
 
 </td>
         </tr><tr id="ThemeType.LIGHT">
-            <td><code>LIGHT</code></td>
+            <td><h3 id="ThemeType.LIGHT" class="add-link hide-from-toc">LIGHT</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="ThemeType.DARK">
-            <td><code>DARK</code></td>
+            <td><h3 id="ThemeType.DARK" class="add-link hide-from-toc">DARK</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -1505,7 +1505,7 @@ to determine what that actually means.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AccessibilitySettings.audio_description">
-            <td>1</td>
+            <td><h3 id="AccessibilitySettings.audio_description" class="add-link hide-from-toc">1</h3></td>
             <td><code>audio_description</code></td>
             <td>
                 <code>bool</code>
@@ -1515,7 +1515,7 @@ that explains what is happening visually while there is no dialogue.</p>
 
 </td>
         </tr><tr id="AccessibilitySettings.screen_reader">
-            <td>2</td>
+            <td><h3 id="AccessibilitySettings.screen_reader" class="add-link hide-from-toc">2</h3></td>
             <td><code>screen_reader</code></td>
             <td>
                 <code>bool</code>
@@ -1524,7 +1524,7 @@ that explains what is happening visually while there is no dialogue.</p>
 
 </td>
         </tr><tr id="AccessibilitySettings.color_inversion">
-            <td>3</td>
+            <td><h3 id="AccessibilitySettings.color_inversion" class="add-link hide-from-toc">3</h3></td>
             <td><code>color_inversion</code></td>
             <td>
                 <code>bool</code>
@@ -1533,7 +1533,7 @@ that explains what is happening visually while there is no dialogue.</p>
 
 </td>
         </tr><tr id="AccessibilitySettings.enable_magnification">
-            <td>4</td>
+            <td><h3 id="AccessibilitySettings.enable_magnification" class="add-link hide-from-toc">4</h3></td>
             <td><code>enable_magnification</code></td>
             <td>
                 <code>bool</code>
@@ -1542,7 +1542,7 @@ that explains what is happening visually while there is no dialogue.</p>
 
 </td>
         </tr><tr id="AccessibilitySettings.color_correction">
-            <td>5</td>
+            <td><h3 id="AccessibilitySettings.color_correction" class="add-link hide-from-toc">5</h3></td>
             <td><code>color_correction</code></td>
             <td>
                 <code><a class='link' href='#ColorBlindnessType'>ColorBlindnessType</a></code>
@@ -1551,7 +1551,7 @@ that explains what is happening visually while there is no dialogue.</p>
 
 </td>
         </tr><tr id="AccessibilitySettings.captions_settings">
-            <td>6</td>
+            <td><h3 id="AccessibilitySettings.captions_settings" class="add-link hide-from-toc">6</h3></td>
             <td><code>captions_settings</code></td>
             <td>
                 <code><a class='link' href='#CaptionsSettings'>CaptionsSettings</a></code>
@@ -1572,7 +1572,7 @@ that explains what is happening visually while there is no dialogue.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AudioInput.muted">
-            <td>1</td>
+            <td><h3 id="AudioInput.muted" class="add-link hide-from-toc">1</h3></td>
             <td><code>muted</code></td>
             <td>
                 <code>bool</code>
@@ -1593,7 +1593,7 @@ that explains what is happening visually while there is no dialogue.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AudioSettings.streams">
-            <td>1</td>
+            <td><h3 id="AudioSettings.streams" class="add-link hide-from-toc">1</h3></td>
             <td><code>streams</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AudioStreamSettings'>AudioStreamSettings</a>&gt;[5]</code>
@@ -1603,7 +1603,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 
 </td>
         </tr><tr id="AudioSettings.input">
-            <td>2</td>
+            <td><h3 id="AudioSettings.input" class="add-link hide-from-toc">2</h3></td>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='#AudioInput'>AudioInput</a></code>
@@ -1624,7 +1624,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AudioStreamSettings.stream">
-            <td>1</td>
+            <td><h3 id="AudioStreamSettings.stream" class="add-link hide-from-toc">1</h3></td>
             <td><code>stream</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a></code>
@@ -1633,7 +1633,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 
 </td>
         </tr><tr id="AudioStreamSettings.source">
-            <td>2</td>
+            <td><h3 id="AudioStreamSettings.source" class="add-link hide-from-toc">2</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#AudioStreamSettingSource'>AudioStreamSettingSource</a></code>
@@ -1642,7 +1642,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 
 </td>
         </tr><tr id="AudioStreamSettings.user_volume">
-            <td>3</td>
+            <td><h3 id="AudioStreamSettings.user_volume" class="add-link hide-from-toc">3</h3></td>
             <td><code>user_volume</code></td>
             <td>
                 <code><a class='link' href='#Volume'>Volume</a></code>
@@ -1665,7 +1665,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CaptionFontStyle.family">
-            <td>1</td>
+            <td><h3 id="CaptionFontStyle.family" class="add-link hide-from-toc">1</h3></td>
             <td><code>family</code></td>
             <td>
                 <code><a class='link' href='#CaptionFontFamily'>CaptionFontFamily</a></code>
@@ -1673,7 +1673,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
             <td>
 </td>
         </tr><tr id="CaptionFontStyle.color">
-            <td>2</td>
+            <td><h3 id="CaptionFontStyle.color" class="add-link hide-from-toc">2</h3></td>
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgba'>ColorRgba</a></code>
@@ -1685,7 +1685,7 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 
 </td>
         </tr><tr id="CaptionFontStyle.relative_size">
-            <td>3</td>
+            <td><h3 id="CaptionFontStyle.relative_size" class="add-link hide-from-toc">3</h3></td>
             <td><code>relative_size</code></td>
             <td>
                 <code>float32</code>
@@ -1696,7 +1696,7 @@ establishes). Size should be a finite number.</p>
 
 </td>
         </tr><tr id="CaptionFontStyle.char_edge_style">
-            <td>4</td>
+            <td><h3 id="CaptionFontStyle.char_edge_style" class="add-link hide-from-toc">4</h3></td>
             <td><code>char_edge_style</code></td>
             <td>
                 <code><a class='link' href='#EdgeStyle'>EdgeStyle</a></code>
@@ -1717,7 +1717,7 @@ establishes). Size should be a finite number.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CaptionsSettings.for_media">
-            <td>1</td>
+            <td><h3 id="CaptionsSettings.for_media" class="add-link hide-from-toc">1</h3></td>
             <td><code>for_media</code></td>
             <td>
                 <code>bool</code>
@@ -1726,7 +1726,7 @@ establishes). Size should be a finite number.</p>
 
 </td>
         </tr><tr id="CaptionsSettings.for_tts">
-            <td>2</td>
+            <td><h3 id="CaptionsSettings.for_tts" class="add-link hide-from-toc">2</h3></td>
             <td><code>for_tts</code></td>
             <td>
                 <code>bool</code>
@@ -1735,7 +1735,7 @@ establishes). Size should be a finite number.</p>
 
 </td>
         </tr><tr id="CaptionsSettings.font_style">
-            <td>3</td>
+            <td><h3 id="CaptionsSettings.font_style" class="add-link hide-from-toc">3</h3></td>
             <td><code>font_style</code></td>
             <td>
                 <code><a class='link' href='#CaptionFontStyle'>CaptionFontStyle</a></code>
@@ -1744,7 +1744,7 @@ establishes). Size should be a finite number.</p>
 
 </td>
         </tr><tr id="CaptionsSettings.window_color">
-            <td>4</td>
+            <td><h3 id="CaptionsSettings.window_color" class="add-link hide-from-toc">4</h3></td>
             <td><code>window_color</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgba'>ColorRgba</a></code>
@@ -1755,7 +1755,7 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 
 </td>
         </tr><tr id="CaptionsSettings.background_color">
-            <td>5</td>
+            <td><h3 id="CaptionsSettings.background_color" class="add-link hide-from-toc">5</h3></td>
             <td><code>background_color</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgba'>ColorRgba</a></code>
@@ -1779,7 +1779,7 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceState.toggle_flags">
-            <td>1</td>
+            <td><h3 id="DeviceState.toggle_flags" class="add-link hide-from-toc">1</h3></td>
             <td><code>toggle_flags</code></td>
             <td>
                 <code><a class='link' href='#ToggleStateFlags'>ToggleStateFlags</a></code>
@@ -1808,7 +1808,7 @@ for the screen. This level will be maintained while in manual mode.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DisplaySettings.auto_brightness">
-            <td>1</td>
+            <td><h3 id="DisplaySettings.auto_brightness" class="add-link hide-from-toc">1</h3></td>
             <td><code>auto_brightness</code></td>
             <td>
                 <code>bool</code>
@@ -1817,7 +1817,7 @@ for the screen. This level will be maintained while in manual mode.</p>
 
 </td>
         </tr><tr id="DisplaySettings.brightness_value">
-            <td>2</td>
+            <td><h3 id="DisplaySettings.brightness_value" class="add-link hide-from-toc">2</h3></td>
             <td><code>brightness_value</code></td>
             <td>
                 <code>float32</code>
@@ -1827,7 +1827,7 @@ negative infinity will cause SetDisplayInfo to fail with INVALID_VALUE.</p>
 
 </td>
         </tr><tr id="DisplaySettings.">
-            <td>3</td>
+            <td><h3 id="DisplaySettings." class="add-link hide-from-toc">3</h3></td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
@@ -1835,7 +1835,7 @@ negative infinity will cause SetDisplayInfo to fail with INVALID_VALUE.</p>
             <td>
 </td>
         </tr><tr id="DisplaySettings.low_light_mode">
-            <td>4</td>
+            <td><h3 id="DisplaySettings.low_light_mode" class="add-link hide-from-toc">4</h3></td>
             <td><code>low_light_mode</code></td>
             <td>
                 <code><a class='link' href='#LowLightMode'>LowLightMode</a></code>
@@ -1844,7 +1844,7 @@ negative infinity will cause SetDisplayInfo to fail with INVALID_VALUE.</p>
 
 </td>
         </tr><tr id="DisplaySettings.screen_enabled">
-            <td>5</td>
+            <td><h3 id="DisplaySettings.screen_enabled" class="add-link hide-from-toc">5</h3></td>
             <td><code>screen_enabled</code></td>
             <td>
                 <code>bool</code>
@@ -1853,7 +1853,7 @@ negative infinity will cause SetDisplayInfo to fail with INVALID_VALUE.</p>
 
 </td>
         </tr><tr id="DisplaySettings.theme">
-            <td>6</td>
+            <td><h3 id="DisplaySettings.theme" class="add-link hide-from-toc">6</h3></td>
             <td><code>theme</code></td>
             <td>
                 <code><a class='link' href='#Theme'>Theme</a></code>
@@ -1862,7 +1862,7 @@ negative infinity will cause SetDisplayInfo to fail with INVALID_VALUE.</p>
 
 </td>
         </tr><tr id="DisplaySettings.adjusted_auto_brightness">
-            <td>7</td>
+            <td><h3 id="DisplaySettings.adjusted_auto_brightness" class="add-link hide-from-toc">7</h3></td>
             <td><code>adjusted_auto_brightness</code></td>
             <td>
                 <code>float32</code>
@@ -1884,7 +1884,7 @@ negative infinity will cause SetDisplayInfo to fail with INVALID_VALUE.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DoNotDisturbSettings.user_initiated_do_not_disturb">
-            <td>1</td>
+            <td><h3 id="DoNotDisturbSettings.user_initiated_do_not_disturb" class="add-link hide-from-toc">1</h3></td>
             <td><code>user_initiated_do_not_disturb</code></td>
             <td>
                 <code>bool</code>
@@ -1899,7 +1899,7 @@ fields.</p>
 
 </td>
         </tr><tr id="DoNotDisturbSettings.night_mode_initiated_do_not_disturb">
-            <td>2</td>
+            <td><h3 id="DoNotDisturbSettings.night_mode_initiated_do_not_disturb" class="add-link hide-from-toc">2</h3></td>
             <td><code>night_mode_initiated_do_not_disturb</code></td>
             <td>
                 <code>bool</code>
@@ -1928,7 +1928,7 @@ fields.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FactoryResetSettings.is_local_reset_allowed">
-            <td>1</td>
+            <td><h3 id="FactoryResetSettings.is_local_reset_allowed" class="add-link hide-from-toc">1</h3></td>
             <td><code>is_local_reset_allowed</code></td>
             <td>
                 <code>bool</code>
@@ -1952,7 +1952,7 @@ by the combination of device_name and device_type.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputDevice.device_name">
-            <td>1</td>
+            <td><h3 id="InputDevice.device_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>device_name</code></td>
             <td>
                 <code>string</code>
@@ -1961,7 +1961,7 @@ by the combination of device_name and device_type.</p>
 
 </td>
         </tr><tr id="InputDevice.device_type">
-            <td>2</td>
+            <td><h3 id="InputDevice.device_type" class="add-link hide-from-toc">2</h3></td>
             <td><code>device_type</code></td>
             <td>
                 <code><a class='link' href='#DeviceType'>DeviceType</a></code>
@@ -1970,7 +1970,7 @@ by the combination of device_name and device_type.</p>
 
 </td>
         </tr><tr id="InputDevice.source_states">
-            <td>3</td>
+            <td><h3 id="InputDevice.source_states" class="add-link hide-from-toc">3</h3></td>
             <td><code>source_states</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SourceState'>SourceState</a>&gt;</code>
@@ -1979,7 +1979,7 @@ by the combination of device_name and device_type.</p>
 
 </td>
         </tr><tr id="InputDevice.mutable_toggle_state">
-            <td>4</td>
+            <td><h3 id="InputDevice.mutable_toggle_state" class="add-link hide-from-toc">4</h3></td>
             <td><code>mutable_toggle_state</code></td>
             <td>
                 <code><a class='link' href='#ToggleStateFlags'>ToggleStateFlags</a></code>
@@ -1988,7 +1988,7 @@ by the combination of device_name and device_type.</p>
 
 </td>
         </tr><tr id="InputDevice.state">
-            <td>5</td>
+            <td><h3 id="InputDevice.state" class="add-link hide-from-toc">5</h3></td>
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#DeviceState'>DeviceState</a></code>
@@ -2016,7 +2016,7 @@ DeviceType::Microphone -&gt; &quot;microphone&quot;.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputSettings.devices">
-            <td>1</td>
+            <td><h3 id="InputSettings.devices" class="add-link hide-from-toc">1</h3></td>
             <td><code>devices</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#InputDevice'>InputDevice</a>&gt;</code>
@@ -2038,7 +2038,7 @@ software state of an InputDevice.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="InputState.name">
-            <td>1</td>
+            <td><h3 id="InputState.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -2046,7 +2046,7 @@ software state of an InputDevice.</p>
             <td>
 </td>
         </tr><tr id="InputState.device_type">
-            <td>2</td>
+            <td><h3 id="InputState.device_type" class="add-link hide-from-toc">2</h3></td>
             <td><code>device_type</code></td>
             <td>
                 <code><a class='link' href='#DeviceType'>DeviceType</a></code>
@@ -2054,7 +2054,7 @@ software state of an InputDevice.</p>
             <td>
 </td>
         </tr><tr id="InputState.state">
-            <td>3</td>
+            <td><h3 id="InputState.state" class="add-link hide-from-toc">3</h3></td>
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#DeviceState'>DeviceState</a></code>
@@ -2075,7 +2075,7 @@ software state of an InputDevice.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="IntlSettings.locales">
-            <td>1</td>
+            <td><h3 id="IntlSettings.locales" class="add-link hide-from-toc">1</h3></td>
             <td><code>locales</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#LocaleId'>LocaleId</a>&gt;[10]</code>
@@ -2084,7 +2084,7 @@ software state of an InputDevice.</p>
 
 </td>
         </tr><tr id="IntlSettings.temperature_unit">
-            <td>2</td>
+            <td><h3 id="IntlSettings.temperature_unit" class="add-link hide-from-toc">2</h3></td>
             <td><code>temperature_unit</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#TemperatureUnit'>TemperatureUnit</a></code>
@@ -2093,7 +2093,7 @@ software state of an InputDevice.</p>
 
 </td>
         </tr><tr id="IntlSettings.time_zone_id">
-            <td>3</td>
+            <td><h3 id="IntlSettings.time_zone_id" class="add-link hide-from-toc">3</h3></td>
             <td><code>time_zone_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#TimeZoneId'>TimeZoneId</a></code>
@@ -2102,7 +2102,7 @@ software state of an InputDevice.</p>
 
 </td>
         </tr><tr id="IntlSettings.hour_cycle">
-            <td>4</td>
+            <td><h3 id="IntlSettings.hour_cycle" class="add-link hide-from-toc">4</h3></td>
             <td><code>hour_cycle</code></td>
             <td>
                 <code><a class='link' href='#HourCycle'>HourCycle</a></code>
@@ -2124,7 +2124,7 @@ software state of an InputDevice.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardSettings.keymap">
-            <td>1</td>
+            <td><h3 id="KeyboardSettings.keymap" class="add-link hide-from-toc">1</h3></td>
             <td><code>keymap</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#KeymapId'>KeymapId</a></code>
@@ -2132,7 +2132,7 @@ software state of an InputDevice.</p>
             <td>
 </td>
         </tr><tr id="KeyboardSettings.autorepeat">
-            <td>2</td>
+            <td><h3 id="KeyboardSettings.autorepeat" class="add-link hide-from-toc">2</h3></td>
             <td><code>autorepeat</code></td>
             <td>
                 <code><a class='link' href='#Autorepeat'>Autorepeat</a></code>
@@ -2154,7 +2154,7 @@ lights.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LightGroup.name">
-            <td>1</td>
+            <td><h3 id="LightGroup.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
@@ -2164,7 +2164,7 @@ service to set the group's light values.</p>
 
 </td>
         </tr><tr id="LightGroup.enabled">
-            <td>2</td>
+            <td><h3 id="LightGroup.enabled" class="add-link hide-from-toc">2</h3></td>
             <td><code>enabled</code></td>
             <td>
                 <code>bool</code>
@@ -2176,7 +2176,7 @@ visible until the light group is back on.</p>
 
 </td>
         </tr><tr id="LightGroup.type">
-            <td>3</td>
+            <td><h3 id="LightGroup.type" class="add-link hide-from-toc">3</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#LightType'>LightType</a></code>
@@ -2185,7 +2185,7 @@ visible until the light group is back on.</p>
 
 </td>
         </tr><tr id="LightGroup.lights">
-            <td>4</td>
+            <td><h3 id="LightGroup.lights" class="add-link hide-from-toc">4</h3></td>
             <td><code>lights</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#LightState'>LightState</a>&gt;</code>
@@ -2206,7 +2206,7 @@ visible until the light group is back on.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LightSensorData.illuminance_lux">
-            <td>1</td>
+            <td><h3 id="LightSensorData.illuminance_lux" class="add-link hide-from-toc">1</h3></td>
             <td><code>illuminance_lux</code></td>
             <td>
                 <code>float32</code>
@@ -2215,7 +2215,7 @@ visible until the light group is back on.</p>
 
 </td>
         </tr><tr id="LightSensorData.color">
-            <td>2</td>
+            <td><h3 id="LightSensorData.color" class="add-link hide-from-toc">2</h3></td>
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
@@ -2237,7 +2237,7 @@ visible until the light group is back on.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LightState.value">
-            <td>1</td>
+            <td><h3 id="LightState.value" class="add-link hide-from-toc">1</h3></td>
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#LightValue'>LightValue</a></code>
@@ -2258,7 +2258,7 @@ visible until the light group is back on.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NightModeSettings.night_mode_enabled">
-            <td>1</td>
+            <td><h3 id="NightModeSettings.night_mode_enabled" class="add-link hide-from-toc">1</h3></td>
             <td><code>night_mode_enabled</code></td>
             <td>
                 <code>bool</code>
@@ -2279,7 +2279,7 @@ visible until the light group is back on.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PrivacySettings.user_data_sharing_consent">
-            <td>1</td>
+            <td><h3 id="PrivacySettings.user_data_sharing_consent" class="add-link hide-from-toc">1</h3></td>
             <td><code>user_data_sharing_consent</code></td>
             <td>
                 <code>bool</code>
@@ -2301,7 +2301,7 @@ metrics collection and crash reporting.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SetupSettings.enabled_configuration_interfaces">
-            <td>1</td>
+            <td><h3 id="SetupSettings.enabled_configuration_interfaces" class="add-link hide-from-toc">1</h3></td>
             <td><code>enabled_configuration_interfaces</code></td>
             <td>
                 <code><a class='link' href='#ConfigurationInterfaces'>ConfigurationInterfaces</a></code>
@@ -2324,7 +2324,7 @@ over during setup.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SourceState.source">
-            <td>1</td>
+            <td><h3 id="SourceState.source" class="add-link hide-from-toc">1</h3></td>
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#DeviceStateSource'>DeviceStateSource</a></code>
@@ -2332,7 +2332,7 @@ over during setup.</p>
             <td>
 </td>
         </tr><tr id="SourceState.state">
-            <td>2</td>
+            <td><h3 id="SourceState.state" class="add-link hide-from-toc">2</h3></td>
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#DeviceState'>DeviceState</a></code>
@@ -2352,7 +2352,7 @@ over during setup.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Theme.theme_type">
-            <td>1</td>
+            <td><h3 id="Theme.theme_type" class="add-link hide-from-toc">1</h3></td>
             <td><code>theme_type</code></td>
             <td>
                 <code><a class='link' href='#ThemeType'>ThemeType</a></code>
@@ -2360,7 +2360,7 @@ over during setup.</p>
             <td>
 </td>
         </tr><tr id="Theme.theme_mode">
-            <td>2</td>
+            <td><h3 id="Theme.theme_mode" class="add-link hide-from-toc">2</h3></td>
             <td><code>theme_mode</code></td>
             <td>
                 <code><a class='link' href='#ThemeMode'>ThemeMode</a></code>
@@ -2380,7 +2380,7 @@ over during setup.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Volume.level">
-            <td>1</td>
+            <td><h3 id="Volume.level" class="add-link hide-from-toc">1</h3></td>
             <td><code>level</code></td>
             <td>
                 <code>float32</code>
@@ -2391,7 +2391,7 @@ will cause SetVolume to fail with INVALID_VALUE.</p>
 
 </td>
         </tr><tr id="Volume.muted">
-            <td>2</td>
+            <td><h3 id="Volume.muted" class="add-link hide-from-toc">2</h3></td>
             <td><code>muted</code></td>
             <td>
                 <code>bool</code>
@@ -2412,8 +2412,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Accessibility_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Accessibility_Set_Result.response">
+            <td><h3 id="Accessibility_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Accessibility_Set_Response'>Accessibility_Set_Response</a></code>
@@ -2421,7 +2421,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Accessibility_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="Accessibility_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2436,8 +2436,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Audio_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Audio_Set_Result.response">
+            <td><h3 id="Audio_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Audio_Set_Response'>Audio_Set_Response</a></code>
@@ -2445,7 +2445,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Audio_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="Audio_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2460,8 +2460,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Display_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Display_Set_Result.response">
+            <td><h3 id="Display_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Display_Set_Response'>Display_Set_Response</a></code>
@@ -2469,7 +2469,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Display_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="Display_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2484,8 +2484,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DoNotDisturb_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="DoNotDisturb_Set_Result.response">
+            <td><h3 id="DoNotDisturb_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DoNotDisturb_Set_Response'>DoNotDisturb_Set_Response</a></code>
@@ -2493,7 +2493,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="DoNotDisturb_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="DoNotDisturb_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2508,8 +2508,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FactoryReset_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FactoryReset_Set_Result.response">
+            <td><h3 id="FactoryReset_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryReset_Set_Response'>FactoryReset_Set_Response</a></code>
@@ -2517,7 +2517,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="FactoryReset_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="FactoryReset_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2532,8 +2532,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Input_SetStates_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Input_SetStates_Result.response">
+            <td><h3 id="Input_SetStates_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Input_SetStates_Response'>Input_SetStates_Response</a></code>
@@ -2541,7 +2541,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Input_SetStates_Result.err">
-            <td>2</td>
+            <td><h3 id="Input_SetStates_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2556,8 +2556,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Input_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Input_Set_Result.response">
+            <td><h3 id="Input_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Input_Set_Response'>Input_Set_Response</a></code>
@@ -2565,7 +2565,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Input_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="Input_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2580,8 +2580,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Intl_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Intl_Set_Result.response">
+            <td><h3 id="Intl_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Intl_Set_Response'>Intl_Set_Response</a></code>
@@ -2589,7 +2589,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="Intl_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="Intl_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2604,8 +2604,8 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="KeyboardSet_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="KeyboardSet_Set_Result.response">
+            <td><h3 id="KeyboardSet_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyboardSet_Set_Response'>KeyboardSet_Set_Response</a></code>
@@ -2613,7 +2613,7 @@ regardless of <code>level</code>.</p>
             <td>
 </td>
         </tr><tr id="KeyboardSet_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="KeyboardSet_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2630,8 +2630,8 @@ depending on the light's LightType.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LightValue.on">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LightValue.on">
+            <td><h3 id="LightValue.on" class="add-link hide-from-toc">1</h3></td>
             <td><code>on</code></td>
             <td>
                 <code>bool</code>
@@ -2640,7 +2640,7 @@ depending on the light's LightType.</p>
 
 </td>
         </tr><tr id="LightValue.brightness">
-            <td>2</td>
+            <td><h3 id="LightValue.brightness" class="add-link hide-from-toc">2</h3></td>
             <td><code>brightness</code></td>
             <td>
                 <code>float64</code>
@@ -2652,7 +2652,7 @@ fail with INVALID_VALUE.</p>
 
 </td>
         </tr><tr id="LightValue.color">
-            <td>3</td>
+            <td><h3 id="LightValue.color" class="add-link hide-from-toc">3</h3></td>
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
@@ -2671,8 +2671,8 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetLightGroupValues_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Light_SetLightGroupValues_Result.response">
+            <td><h3 id="Light_SetLightGroupValues_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetLightGroupValues_Response'>Light_SetLightGroupValues_Response</a></code>
@@ -2680,7 +2680,7 @@ INVALID_VALUE.</p>
             <td>
 </td>
         </tr><tr id="Light_SetLightGroupValues_Result.err">
-            <td>2</td>
+            <td><h3 id="Light_SetLightGroupValues_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -2695,8 +2695,8 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NightMode_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="NightMode_Set_Result.response">
+            <td><h3 id="NightMode_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NightMode_Set_Response'>NightMode_Set_Response</a></code>
@@ -2704,7 +2704,7 @@ INVALID_VALUE.</p>
             <td>
 </td>
         </tr><tr id="NightMode_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="NightMode_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2719,8 +2719,8 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Privacy_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Privacy_Set_Result.response">
+            <td><h3 id="Privacy_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Privacy_Set_Response'>Privacy_Set_Response</a></code>
@@ -2728,7 +2728,7 @@ INVALID_VALUE.</p>
             <td>
 </td>
         </tr><tr id="Privacy_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="Privacy_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2743,8 +2743,8 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Setup_Set_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Setup_Set_Result.response">
+            <td><h3 id="Setup_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Setup_Set_Response'>Setup_Set_Response</a></code>
@@ -2752,7 +2752,7 @@ INVALID_VALUE.</p>
             <td>
 </td>
         </tr><tr id="Setup_Set_Result.err">
-            <td>2</td>
+            <td><h3 id="Setup_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2775,12 +2775,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConfigurationInterfaces.ETHERNET">
-            <td>ETHERNET</td>
+            <td><h3 id="ConfigurationInterfaces.ETHERNET" class="add-link hide-from-toc">ETHERNET</h3></td>
             <td>1</td>
             <td>
 </td>
         </tr><tr id="ConfigurationInterfaces.WIFI">
-            <td>WIFI</td>
+            <td><h3 id="ConfigurationInterfaces.WIFI" class="add-link hide-from-toc">WIFI</h3></td>
             <td>2</td>
             <td>
 </td>
@@ -2796,7 +2796,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ThemeMode.AUTO">
-            <td>AUTO</td>
+            <td><h3 id="ThemeMode.AUTO" class="add-link hide-from-toc">AUTO</h3></td>
             <td>1</td>
             <td><p>Product can choose a theme based on ambient cues.</p>
 
@@ -2814,31 +2814,31 @@ Type: <code>uint64</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ToggleStateFlags.AVAILABLE">
-            <td>AVAILABLE</td>
+            <td><h3 id="ToggleStateFlags.AVAILABLE" class="add-link hide-from-toc">AVAILABLE</h3></td>
             <td>1</td>
             <td><p>The input device exists and is neither muted nor disabled.</p>
 
 </td>
         </tr><tr id="ToggleStateFlags.ACTIVE">
-            <td>ACTIVE</td>
+            <td><h3 id="ToggleStateFlags.ACTIVE" class="add-link hide-from-toc">ACTIVE</h3></td>
             <td>2</td>
             <td><p>The input device is being used.</p>
 
 </td>
         </tr><tr id="ToggleStateFlags.MUTED">
-            <td>MUTED</td>
+            <td><h3 id="ToggleStateFlags.MUTED" class="add-link hide-from-toc">MUTED</h3></td>
             <td>4</td>
             <td><p>The input device could be available if it was enabled, but it is muted.</p>
 
 </td>
         </tr><tr id="ToggleStateFlags.DISABLED">
-            <td>DISABLED</td>
+            <td><h3 id="ToggleStateFlags.DISABLED" class="add-link hide-from-toc">DISABLED</h3></td>
             <td>8</td>
             <td><p>The input device is permanently disabled, e.g. by policy.</p>
 
 </td>
         </tr><tr id="ToggleStateFlags.ERROR">
-            <td>ERROR</td>
+            <td><h3 id="ToggleStateFlags.ERROR" class="add-link hide-from-toc">ERROR</h3></td>
             <td>16</td>
             <td><p>The state cannot be determined.</p>
 

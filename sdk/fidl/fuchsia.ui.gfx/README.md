@@ -4180,13 +4180,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HitTestBehavior.kDefault">
-            <td><code>kDefault</code></td>
+            <td><h3 id="HitTestBehavior.kDefault" class="add-link hide-from-toc">kDefault</h3></td>
             <td><code>0</code></td>
             <td><p>Apply hit testing to the node's content, its parts, and its children.</p>
 
 </td>
         </tr><tr id="HitTestBehavior.kSuppress">
-            <td><code>kSuppress</code></td>
+            <td><h3 id="HitTestBehavior.kSuppress" class="add-link hide-from-toc">kSuppress</h3></td>
             <td><code>1</code></td>
             <td><p>Suppress hit testing of the node and everything it contains.</p>
 
@@ -4207,7 +4207,7 @@ expanded to express concepts like &quot;meshes with a particular vertex format&q
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ImportSpec.NODE">
-            <td><code>NODE</code></td>
+            <td><h3 id="ImportSpec.NODE" class="add-link hide-from-toc">NODE</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
@@ -4244,12 +4244,12 @@ kVector3, kNone and kVector2, then:</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MeshIndexFormat.kUint16">
-            <td><code>kUint16</code></td>
+            <td><h3 id="MeshIndexFormat.kUint16" class="add-link hide-from-toc">kUint16</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="MeshIndexFormat.kUint32">
-            <td><code>kUint32</code></td>
+            <td><h3 id="MeshIndexFormat.kUint32" class="add-link hide-from-toc">kUint32</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -4265,12 +4265,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RenderFrequency.WHEN_REQUESTED">
-            <td><code>WHEN_REQUESTED</code></td>
+            <td><h3 id="RenderFrequency.WHEN_REQUESTED" class="add-link hide-from-toc">WHEN_REQUESTED</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="RenderFrequency.CONTINUOUSLY">
-            <td><code>CONTINUOUSLY</code></td>
+            <td><h3 id="RenderFrequency.CONTINUOUSLY" class="add-link hide-from-toc">CONTINUOUSLY</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
@@ -4288,31 +4288,31 @@ the scene.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ShadowTechnique.UNSHADOWED">
-            <td><code>UNSHADOWED</code></td>
+            <td><h3 id="ShadowTechnique.UNSHADOWED" class="add-link hide-from-toc">UNSHADOWED</h3></td>
             <td><code>0</code></td>
             <td><p>No shadows.</p>
 
 </td>
         </tr><tr id="ShadowTechnique.SCREEN_SPACE">
-            <td><code>SCREEN_SPACE</code></td>
+            <td><h3 id="ShadowTechnique.SCREEN_SPACE" class="add-link hide-from-toc">SCREEN_SPACE</h3></td>
             <td><code>1</code></td>
             <td><p>Default.  Screen-space, depth-buffer based shadows; SSDO-ish.</p>
 
 </td>
         </tr><tr id="ShadowTechnique.SHADOW_MAP">
-            <td><code>SHADOW_MAP</code></td>
+            <td><h3 id="ShadowTechnique.SHADOW_MAP" class="add-link hide-from-toc">SHADOW_MAP</h3></td>
             <td><code>2</code></td>
             <td><p>Basic shadow map.</p>
 
 </td>
         </tr><tr id="ShadowTechnique.MOMENT_SHADOW_MAP">
-            <td><code>MOMENT_SHADOW_MAP</code></td>
+            <td><h3 id="ShadowTechnique.MOMENT_SHADOW_MAP" class="add-link hide-from-toc">MOMENT_SHADOW_MAP</h3></td>
             <td><code>3</code></td>
             <td><p>Moment shadow map (see http:///momentsingraphics.de).</p>
 
 </td>
         </tr><tr id="ShadowTechnique.STENCIL_SHADOW_VOLUME">
-            <td><code>STENCIL_SHADOW_VOLUME</code></td>
+            <td><h3 id="ShadowTechnique.STENCIL_SHADOW_VOLUME" class="add-link hide-from-toc">STENCIL_SHADOW_VOLUME</h3></td>
             <td><code>4</code></td>
             <td><p>Stencil shadow volume.</p>
 
@@ -4329,52 +4329,52 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ValueType.kNone">
-            <td><code>kNone</code></td>
+            <td><h3 id="ValueType.kNone" class="add-link hide-from-toc">kNone</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="ValueType.kVector1">
-            <td><code>kVector1</code></td>
+            <td><h3 id="ValueType.kVector1" class="add-link hide-from-toc">kVector1</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="ValueType.kVector2">
-            <td><code>kVector2</code></td>
+            <td><h3 id="ValueType.kVector2" class="add-link hide-from-toc">kVector2</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="ValueType.kVector3">
-            <td><code>kVector3</code></td>
+            <td><h3 id="ValueType.kVector3" class="add-link hide-from-toc">kVector3</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="ValueType.kVector4">
-            <td><code>kVector4</code></td>
+            <td><h3 id="ValueType.kVector4" class="add-link hide-from-toc">kVector4</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="ValueType.kMatrix4">
-            <td><code>kMatrix4</code></td>
+            <td><h3 id="ValueType.kMatrix4" class="add-link hide-from-toc">kMatrix4</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="ValueType.kColorRgb">
-            <td><code>kColorRgb</code></td>
+            <td><h3 id="ValueType.kColorRgb" class="add-link hide-from-toc">kColorRgb</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
         </tr><tr id="ValueType.kColorRgba">
-            <td><code>kColorRgba</code></td>
+            <td><h3 id="ValueType.kColorRgba" class="add-link hide-from-toc">kColorRgba</h3></td>
             <td><code>7</code></td>
             <td>
 </td>
         </tr><tr id="ValueType.kQuaternion">
-            <td><code>kQuaternion</code></td>
+            <td><h3 id="ValueType.kQuaternion" class="add-link hide-from-toc">kQuaternion</h3></td>
             <td><code>8</code></td>
             <td>
 </td>
         </tr><tr id="ValueType.kFactoredTransform">
-            <td><code>kFactoredTransform</code></td>
+            <td><h3 id="ValueType.kFactoredTransform" class="add-link hide-from-toc">kFactoredTransform</h3></td>
             <td><code>9</code></td>
             <td>
 </td>
@@ -4393,8 +4393,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.create_resource">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Command.create_resource">
+            <td><h3 id="Command.create_resource" class="add-link hide-from-toc">1</h3></td>
             <td><code>create_resource</code></td>
             <td>
                 <code><a class='link' href='#CreateResourceCmd'>CreateResourceCmd</a></code>
@@ -4402,7 +4402,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.release_resource">
-            <td>2</td>
+            <td><h3 id="Command.release_resource" class="add-link hide-from-toc">2</h3></td>
             <td><code>release_resource</code></td>
             <td>
                 <code><a class='link' href='#ReleaseResourceCmd'>ReleaseResourceCmd</a></code>
@@ -4410,7 +4410,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.export_resource">
-            <td>3</td>
+            <td><h3 id="Command.export_resource" class="add-link hide-from-toc">3</h3></td>
             <td><code>export_resource</code></td>
             <td>
                 <code><a class='link' href='#ExportResourceCmdDeprecated'>ExportResourceCmdDeprecated</a></code>
@@ -4418,7 +4418,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.import_resource">
-            <td>4</td>
+            <td><h3 id="Command.import_resource" class="add-link hide-from-toc">4</h3></td>
             <td><code>import_resource</code></td>
             <td>
                 <code><a class='link' href='#ImportResourceCmdDeprecated'>ImportResourceCmdDeprecated</a></code>
@@ -4426,7 +4426,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_tag">
-            <td>5</td>
+            <td><h3 id="Command.set_tag" class="add-link hide-from-toc">5</h3></td>
             <td><code>set_tag</code></td>
             <td>
                 <code><a class='link' href='#SetTagCmd'>SetTagCmd</a></code>
@@ -4435,7 +4435,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Command.detach">
-            <td>6</td>
+            <td><h3 id="Command.detach" class="add-link hide-from-toc">6</h3></td>
             <td><code>detach</code></td>
             <td>
                 <code><a class='link' href='#DetachCmd'>DetachCmd</a></code>
@@ -4444,7 +4444,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Command.set_translation">
-            <td>7</td>
+            <td><h3 id="Command.set_translation" class="add-link hide-from-toc">7</h3></td>
             <td><code>set_translation</code></td>
             <td>
                 <code><a class='link' href='#SetTranslationCmd'>SetTranslationCmd</a></code>
@@ -4453,7 +4453,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Command.set_scale">
-            <td>8</td>
+            <td><h3 id="Command.set_scale" class="add-link hide-from-toc">8</h3></td>
             <td><code>set_scale</code></td>
             <td>
                 <code><a class='link' href='#SetScaleCmd'>SetScaleCmd</a></code>
@@ -4461,7 +4461,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_rotation">
-            <td>9</td>
+            <td><h3 id="Command.set_rotation" class="add-link hide-from-toc">9</h3></td>
             <td><code>set_rotation</code></td>
             <td>
                 <code><a class='link' href='#SetRotationCmd'>SetRotationCmd</a></code>
@@ -4469,7 +4469,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_anchor">
-            <td>10</td>
+            <td><h3 id="Command.set_anchor" class="add-link hide-from-toc">10</h3></td>
             <td><code>set_anchor</code></td>
             <td>
                 <code><a class='link' href='#SetAnchorCmd'>SetAnchorCmd</a></code>
@@ -4477,7 +4477,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_size">
-            <td>11</td>
+            <td><h3 id="Command.set_size" class="add-link hide-from-toc">11</h3></td>
             <td><code>set_size</code></td>
             <td>
                 <code><a class='link' href='#SetSizeCmd'>SetSizeCmd</a></code>
@@ -4485,7 +4485,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_opacity">
-            <td>12</td>
+            <td><h3 id="Command.set_opacity" class="add-link hide-from-toc">12</h3></td>
             <td><code>set_opacity</code></td>
             <td>
                 <code><a class='link' href='#SetOpacityCmd'>SetOpacityCmd</a></code>
@@ -4493,7 +4493,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.send_size_change_hint_hack">
-            <td>13</td>
+            <td><h3 id="Command.send_size_change_hint_hack" class="add-link hide-from-toc">13</h3></td>
             <td><code>send_size_change_hint_hack</code></td>
             <td>
                 <code><a class='link' href='#SendSizeChangeHintCmdHACK'>SendSizeChangeHintCmdHACK</a></code>
@@ -4501,7 +4501,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.add_child">
-            <td>14</td>
+            <td><h3 id="Command.add_child" class="add-link hide-from-toc">14</h3></td>
             <td><code>add_child</code></td>
             <td>
                 <code><a class='link' href='#AddChildCmd'>AddChildCmd</a></code>
@@ -4510,7 +4510,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Command.add_part">
-            <td>15</td>
+            <td><h3 id="Command.add_part" class="add-link hide-from-toc">15</h3></td>
             <td><code>add_part</code></td>
             <td>
                 <code><a class='link' href='#AddPartCmd'>AddPartCmd</a></code>
@@ -4519,7 +4519,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Command.detach_children">
-            <td>16</td>
+            <td><h3 id="Command.detach_children" class="add-link hide-from-toc">16</h3></td>
             <td><code>detach_children</code></td>
             <td>
                 <code><a class='link' href='#DetachChildrenCmd'>DetachChildrenCmd</a></code>
@@ -4527,7 +4527,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_shape">
-            <td>17</td>
+            <td><h3 id="Command.set_shape" class="add-link hide-from-toc">17</h3></td>
             <td><code>set_shape</code></td>
             <td>
                 <code><a class='link' href='#SetShapeCmd'>SetShapeCmd</a></code>
@@ -4535,7 +4535,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_material">
-            <td>18</td>
+            <td><h3 id="Command.set_material" class="add-link hide-from-toc">18</h3></td>
             <td><code>set_material</code></td>
             <td>
                 <code><a class='link' href='#SetMaterialCmd'>SetMaterialCmd</a></code>
@@ -4543,7 +4543,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_clip">
-            <td>19</td>
+            <td><h3 id="Command.set_clip" class="add-link hide-from-toc">19</h3></td>
             <td><code>set_clip</code></td>
             <td>
                 <code><a class='link' href='#SetClipCmd'>SetClipCmd</a></code>
@@ -4551,7 +4551,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_hit_test_behavior">
-            <td>20</td>
+            <td><h3 id="Command.set_hit_test_behavior" class="add-link hide-from-toc">20</h3></td>
             <td><code>set_hit_test_behavior</code></td>
             <td>
                 <code><a class='link' href='#SetHitTestBehaviorCmd'>SetHitTestBehaviorCmd</a></code>
@@ -4559,7 +4559,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_view_properties">
-            <td>21</td>
+            <td><h3 id="Command.set_view_properties" class="add-link hide-from-toc">21</h3></td>
             <td><code>set_view_properties</code></td>
             <td>
                 <code><a class='link' href='#SetViewPropertiesCmd'>SetViewPropertiesCmd</a></code>
@@ -4567,7 +4567,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.take_snapshot_cmd">
-            <td>22</td>
+            <td><h3 id="Command.take_snapshot_cmd" class="add-link hide-from-toc">22</h3></td>
             <td><code>take_snapshot_cmd</code></td>
             <td>
                 <code><a class='link' href='#TakeSnapshotCmdDEPRECATED'>TakeSnapshotCmdDEPRECATED</a></code>
@@ -4575,7 +4575,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_camera">
-            <td>23</td>
+            <td><h3 id="Command.set_camera" class="add-link hide-from-toc">23</h3></td>
             <td><code>set_camera</code></td>
             <td>
                 <code><a class='link' href='#SetCameraCmd'>SetCameraCmd</a></code>
@@ -4584,7 +4584,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Command.set_camera_transform">
-            <td>24</td>
+            <td><h3 id="Command.set_camera_transform" class="add-link hide-from-toc">24</h3></td>
             <td><code>set_camera_transform</code></td>
             <td>
                 <code><a class='link' href='#SetCameraTransformCmd'>SetCameraTransformCmd</a></code>
@@ -4592,7 +4592,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_camera_projection">
-            <td>25</td>
+            <td><h3 id="Command.set_camera_projection" class="add-link hide-from-toc">25</h3></td>
             <td><code>set_camera_projection</code></td>
             <td>
                 <code><a class='link' href='#SetCameraProjectionCmd'>SetCameraProjectionCmd</a></code>
@@ -4600,7 +4600,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_stereo_camera_projection">
-            <td>26</td>
+            <td><h3 id="Command.set_stereo_camera_projection" class="add-link hide-from-toc">26</h3></td>
             <td><code>set_stereo_camera_projection</code></td>
             <td>
                 <code><a class='link' href='#SetStereoCameraProjectionCmd'>SetStereoCameraProjectionCmd</a></code>
@@ -4608,7 +4608,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_camera_pose_buffer">
-            <td>27</td>
+            <td><h3 id="Command.set_camera_pose_buffer" class="add-link hide-from-toc">27</h3></td>
             <td><code>set_camera_pose_buffer</code></td>
             <td>
                 <code><a class='link' href='#SetCameraPoseBufferCmd'>SetCameraPoseBufferCmd</a></code>
@@ -4616,7 +4616,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_light_color">
-            <td>28</td>
+            <td><h3 id="Command.set_light_color" class="add-link hide-from-toc">28</h3></td>
             <td><code>set_light_color</code></td>
             <td>
                 <code><a class='link' href='#SetLightColorCmd'>SetLightColorCmd</a></code>
@@ -4624,7 +4624,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_light_direction">
-            <td>29</td>
+            <td><h3 id="Command.set_light_direction" class="add-link hide-from-toc">29</h3></td>
             <td><code>set_light_direction</code></td>
             <td>
                 <code><a class='link' href='#SetLightDirectionCmd'>SetLightDirectionCmd</a></code>
@@ -4632,7 +4632,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.add_light">
-            <td>30</td>
+            <td><h3 id="Command.add_light" class="add-link hide-from-toc">30</h3></td>
             <td><code>add_light</code></td>
             <td>
                 <code><a class='link' href='#AddLightCmd'>AddLightCmd</a></code>
@@ -4640,7 +4640,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.detach_light">
-            <td>31</td>
+            <td><h3 id="Command.detach_light" class="add-link hide-from-toc">31</h3></td>
             <td><code>detach_light</code></td>
             <td>
                 <code><a class='link' href='#DetachLightCmd'>DetachLightCmd</a></code>
@@ -4648,7 +4648,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.detach_lights">
-            <td>32</td>
+            <td><h3 id="Command.detach_lights" class="add-link hide-from-toc">32</h3></td>
             <td><code>detach_lights</code></td>
             <td>
                 <code><a class='link' href='#DetachLightsCmd'>DetachLightsCmd</a></code>
@@ -4656,7 +4656,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_texture">
-            <td>33</td>
+            <td><h3 id="Command.set_texture" class="add-link hide-from-toc">33</h3></td>
             <td><code>set_texture</code></td>
             <td>
                 <code><a class='link' href='#SetTextureCmd'>SetTextureCmd</a></code>
@@ -4664,7 +4664,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_color">
-            <td>34</td>
+            <td><h3 id="Command.set_color" class="add-link hide-from-toc">34</h3></td>
             <td><code>set_color</code></td>
             <td>
                 <code><a class='link' href='#SetColorCmd'>SetColorCmd</a></code>
@@ -4672,7 +4672,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.bind_mesh_buffers">
-            <td>35</td>
+            <td><h3 id="Command.bind_mesh_buffers" class="add-link hide-from-toc">35</h3></td>
             <td><code>bind_mesh_buffers</code></td>
             <td>
                 <code><a class='link' href='#BindMeshBuffersCmd'>BindMeshBuffersCmd</a></code>
@@ -4681,7 +4681,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Command.add_layer">
-            <td>36</td>
+            <td><h3 id="Command.add_layer" class="add-link hide-from-toc">36</h3></td>
             <td><code>add_layer</code></td>
             <td>
                 <code><a class='link' href='#AddLayerCmd'>AddLayerCmd</a></code>
@@ -4690,7 +4690,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Command.remove_layer">
-            <td>37</td>
+            <td><h3 id="Command.remove_layer" class="add-link hide-from-toc">37</h3></td>
             <td><code>remove_layer</code></td>
             <td>
                 <code><a class='link' href='#RemoveLayerCmd'>RemoveLayerCmd</a></code>
@@ -4698,7 +4698,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.remove_all_layers">
-            <td>38</td>
+            <td><h3 id="Command.remove_all_layers" class="add-link hide-from-toc">38</h3></td>
             <td><code>remove_all_layers</code></td>
             <td>
                 <code><a class='link' href='#RemoveAllLayersCmd'>RemoveAllLayersCmd</a></code>
@@ -4706,7 +4706,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_layer_stack">
-            <td>39</td>
+            <td><h3 id="Command.set_layer_stack" class="add-link hide-from-toc">39</h3></td>
             <td><code>set_layer_stack</code></td>
             <td>
                 <code><a class='link' href='#SetLayerStackCmd'>SetLayerStackCmd</a></code>
@@ -4714,7 +4714,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_renderer">
-            <td>40</td>
+            <td><h3 id="Command.set_renderer" class="add-link hide-from-toc">40</h3></td>
             <td><code>set_renderer</code></td>
             <td>
                 <code><a class='link' href='#SetRendererCmd'>SetRendererCmd</a></code>
@@ -4722,7 +4722,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_renderer_param">
-            <td>41</td>
+            <td><h3 id="Command.set_renderer_param" class="add-link hide-from-toc">41</h3></td>
             <td><code>set_renderer_param</code></td>
             <td>
                 <code><a class='link' href='#SetRendererParamCmd'>SetRendererParamCmd</a></code>
@@ -4730,7 +4730,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_event_mask">
-            <td>42</td>
+            <td><h3 id="Command.set_event_mask" class="add-link hide-from-toc">42</h3></td>
             <td><code>set_event_mask</code></td>
             <td>
                 <code><a class='link' href='#SetEventMaskCmd'>SetEventMaskCmd</a></code>
@@ -4739,7 +4739,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Command.set_label">
-            <td>43</td>
+            <td><h3 id="Command.set_label" class="add-link hide-from-toc">43</h3></td>
             <td><code>set_label</code></td>
             <td>
                 <code><a class='link' href='#SetLabelCmd'>SetLabelCmd</a></code>
@@ -4748,7 +4748,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Command.set_disable_clipping">
-            <td>44</td>
+            <td><h3 id="Command.set_disable_clipping" class="add-link hide-from-toc">44</h3></td>
             <td><code>set_disable_clipping</code></td>
             <td>
                 <code><a class='link' href='#SetDisableClippingCmd'>SetDisableClippingCmd</a></code>
@@ -4757,7 +4757,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="Command.set_import_focus">
-            <td>45</td>
+            <td><h3 id="Command.set_import_focus" class="add-link hide-from-toc">45</h3></td>
             <td><code>set_import_focus</code></td>
             <td>
                 <code><a class='link' href='#SetImportFocusCmdDEPRECATED'>SetImportFocusCmdDEPRECATED</a></code>
@@ -4765,7 +4765,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_clip_planes">
-            <td>46</td>
+            <td><h3 id="Command.set_clip_planes" class="add-link hide-from-toc">46</h3></td>
             <td><code>set_clip_planes</code></td>
             <td>
                 <code><a class='link' href='#SetClipPlanesCmd'>SetClipPlanesCmd</a></code>
@@ -4773,7 +4773,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_point_light_position">
-            <td>47</td>
+            <td><h3 id="Command.set_point_light_position" class="add-link hide-from-toc">47</h3></td>
             <td><code>set_point_light_position</code></td>
             <td>
                 <code><a class='link' href='#SetPointLightPositionCmd'>SetPointLightPositionCmd</a></code>
@@ -4781,7 +4781,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_point_light_falloff">
-            <td>48</td>
+            <td><h3 id="Command.set_point_light_falloff" class="add-link hide-from-toc">48</h3></td>
             <td><code>set_point_light_falloff</code></td>
             <td>
                 <code><a class='link' href='#SetPointLightFalloffCmd'>SetPointLightFalloffCmd</a></code>
@@ -4789,7 +4789,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.scene__add_ambient_light">
-            <td>49</td>
+            <td><h3 id="Command.scene__add_ambient_light" class="add-link hide-from-toc">49</h3></td>
             <td><code>scene__add_ambient_light</code></td>
             <td>
                 <code><a class='link' href='#SceneAddAmbientLightCmd'>SceneAddAmbientLightCmd</a></code>
@@ -4797,7 +4797,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.scene__add_directional_light">
-            <td>50</td>
+            <td><h3 id="Command.scene__add_directional_light" class="add-link hide-from-toc">50</h3></td>
             <td><code>scene__add_directional_light</code></td>
             <td>
                 <code><a class='link' href='#SceneAddDirectionalLightCmd'>SceneAddDirectionalLightCmd</a></code>
@@ -4805,7 +4805,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.scene__add_point_light">
-            <td>51</td>
+            <td><h3 id="Command.scene__add_point_light" class="add-link hide-from-toc">51</h3></td>
             <td><code>scene__add_point_light</code></td>
             <td>
                 <code><a class='link' href='#SceneAddPointLightCmd'>SceneAddPointLightCmd</a></code>
@@ -4813,7 +4813,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_display_color_conversion">
-            <td>52</td>
+            <td><h3 id="Command.set_display_color_conversion" class="add-link hide-from-toc">52</h3></td>
             <td><code>set_display_color_conversion</code></td>
             <td>
                 <code><a class='link' href='#SetDisplayColorConversionCmdHACK'>SetDisplayColorConversionCmdHACK</a></code>
@@ -4821,7 +4821,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_display_rotation">
-            <td>53</td>
+            <td><h3 id="Command.set_display_rotation" class="add-link hide-from-toc">53</h3></td>
             <td><code>set_display_rotation</code></td>
             <td>
                 <code><a class='link' href='#SetDisplayRotationCmdHACK'>SetDisplayRotationCmdHACK</a></code>
@@ -4829,7 +4829,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_enable_view_debug_bounds">
-            <td>54</td>
+            <td><h3 id="Command.set_enable_view_debug_bounds" class="add-link hide-from-toc">54</h3></td>
             <td><code>set_enable_view_debug_bounds</code></td>
             <td>
                 <code><a class='link' href='#SetEnableDebugViewBoundsCmd'>SetEnableDebugViewBoundsCmd</a></code>
@@ -4837,7 +4837,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_view_holder_bounds_color">
-            <td>55</td>
+            <td><h3 id="Command.set_view_holder_bounds_color" class="add-link hide-from-toc">55</h3></td>
             <td><code>set_view_holder_bounds_color</code></td>
             <td>
                 <code><a class='link' href='#SetViewHolderBoundsColorCmd'>SetViewHolderBoundsColorCmd</a></code>
@@ -4845,7 +4845,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_camera_clip_space_transform">
-            <td>56</td>
+            <td><h3 id="Command.set_camera_clip_space_transform" class="add-link hide-from-toc">56</h3></td>
             <td><code>set_camera_clip_space_transform</code></td>
             <td>
                 <code><a class='link' href='#SetCameraClipSpaceTransformCmd'>SetCameraClipSpaceTransformCmd</a></code>
@@ -4853,7 +4853,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_display_minimum_rgb">
-            <td>57</td>
+            <td><h3 id="Command.set_display_minimum_rgb" class="add-link hide-from-toc">57</h3></td>
             <td><code>set_display_minimum_rgb</code></td>
             <td>
                 <code><a class='link' href='#SetDisplayMinimumRgbCmdHACK'>SetDisplayMinimumRgbCmdHACK</a></code>
@@ -4861,7 +4861,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Command.set_semantic_visibility">
-            <td>58</td>
+            <td><h3 id="Command.set_semantic_visibility" class="add-link hide-from-toc">58</h3></td>
             <td><code>set_semantic_visibility</code></td>
             <td>
                 <code><a class='link' href='#SetSemanticVisibilityCmd'>SetSemanticVisibilityCmd</a></code>
@@ -4878,8 +4878,8 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Event.metrics">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Event.metrics">
+            <td><h3 id="Event.metrics" class="add-link hide-from-toc">1</h3></td>
             <td><code>metrics</code></td>
             <td>
                 <code><a class='link' href='#MetricsEvent'>MetricsEvent</a></code>
@@ -4888,7 +4888,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 </td>
         </tr><tr id="Event.size_change_hint">
-            <td>2</td>
+            <td><h3 id="Event.size_change_hint" class="add-link hide-from-toc">2</h3></td>
             <td><code>size_change_hint</code></td>
             <td>
                 <code><a class='link' href='#SizeChangeHintEvent'>SizeChangeHintEvent</a></code>
@@ -4896,7 +4896,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Event.import_unbound">
-            <td>3</td>
+            <td><h3 id="Event.import_unbound" class="add-link hide-from-toc">3</h3></td>
             <td><code>import_unbound</code></td>
             <td>
                 <code><a class='link' href='#ImportUnboundEvent'>ImportUnboundEvent</a></code>
@@ -4905,7 +4905,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 </td>
         </tr><tr id="Event.view_connected">
-            <td>4</td>
+            <td><h3 id="Event.view_connected" class="add-link hide-from-toc">4</h3></td>
             <td><code>view_connected</code></td>
             <td>
                 <code><a class='link' href='#ViewConnectedEvent'>ViewConnectedEvent</a></code>
@@ -4913,7 +4913,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Event.view_disconnected">
-            <td>5</td>
+            <td><h3 id="Event.view_disconnected" class="add-link hide-from-toc">5</h3></td>
             <td><code>view_disconnected</code></td>
             <td>
                 <code><a class='link' href='#ViewDisconnectedEvent'>ViewDisconnectedEvent</a></code>
@@ -4921,7 +4921,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Event.view_holder_disconnected">
-            <td>6</td>
+            <td><h3 id="Event.view_holder_disconnected" class="add-link hide-from-toc">6</h3></td>
             <td><code>view_holder_disconnected</code></td>
             <td>
                 <code><a class='link' href='#ViewHolderDisconnectedEvent'>ViewHolderDisconnectedEvent</a></code>
@@ -4929,7 +4929,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Event.view_attached_to_scene">
-            <td>7</td>
+            <td><h3 id="Event.view_attached_to_scene" class="add-link hide-from-toc">7</h3></td>
             <td><code>view_attached_to_scene</code></td>
             <td>
                 <code><a class='link' href='#ViewAttachedToSceneEvent'>ViewAttachedToSceneEvent</a></code>
@@ -4937,7 +4937,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Event.view_detached_from_scene">
-            <td>8</td>
+            <td><h3 id="Event.view_detached_from_scene" class="add-link hide-from-toc">8</h3></td>
             <td><code>view_detached_from_scene</code></td>
             <td>
                 <code><a class='link' href='#ViewDetachedFromSceneEvent'>ViewDetachedFromSceneEvent</a></code>
@@ -4945,7 +4945,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Event.view_properties_changed">
-            <td>9</td>
+            <td><h3 id="Event.view_properties_changed" class="add-link hide-from-toc">9</h3></td>
             <td><code>view_properties_changed</code></td>
             <td>
                 <code><a class='link' href='#ViewPropertiesChangedEvent'>ViewPropertiesChangedEvent</a></code>
@@ -4953,7 +4953,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Event.view_state_changed">
-            <td>10</td>
+            <td><h3 id="Event.view_state_changed" class="add-link hide-from-toc">10</h3></td>
             <td><code>view_state_changed</code></td>
             <td>
                 <code><a class='link' href='#ViewStateChangedEvent'>ViewStateChangedEvent</a></code>
@@ -4961,7 +4961,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Event.view_holder_connected">
-            <td>11</td>
+            <td><h3 id="Event.view_holder_connected" class="add-link hide-from-toc">11</h3></td>
             <td><code>view_holder_connected</code></td>
             <td>
                 <code><a class='link' href='#ViewHolderConnectedEvent'>ViewHolderConnectedEvent</a></code>
@@ -4978,8 +4978,8 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RendererParam.shadow_technique">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RendererParam.shadow_technique">
+            <td><h3 id="RendererParam.shadow_technique" class="add-link hide-from-toc">1</h3></td>
             <td><code>shadow_technique</code></td>
             <td>
                 <code><a class='link' href='#ShadowTechnique'>ShadowTechnique</a></code>
@@ -4987,7 +4987,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="RendererParam.reserved">
-            <td>2</td>
+            <td><h3 id="RendererParam.reserved" class="add-link hide-from-toc">2</h3></td>
             <td><code>reserved</code></td>
             <td>
                 <code><a class='link' href='#RenderFrequency'>RenderFrequency</a></code>
@@ -4995,7 +4995,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td><p><b>DEPRECATED </b></p>
 </td>
         </tr><tr id="RendererParam.enable_debugging">
-            <td>3</td>
+            <td><h3 id="RendererParam.enable_debugging" class="add-link hide-from-toc">3</h3></td>
             <td><code>enable_debugging</code></td>
             <td>
                 <code>bool</code>
@@ -5012,8 +5012,8 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ResourceArgs.memory">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ResourceArgs.memory">
+            <td><h3 id="ResourceArgs.memory" class="add-link hide-from-toc">1</h3></td>
             <td><code>memory</code></td>
             <td>
                 <code><a class='link' href='#MemoryArgs'>MemoryArgs</a></code>
@@ -5021,7 +5021,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.image">
-            <td>2</td>
+            <td><h3 id="ResourceArgs.image" class="add-link hide-from-toc">2</h3></td>
             <td><code>image</code></td>
             <td>
                 <code><a class='link' href='#ImageArgs'>ImageArgs</a></code>
@@ -5029,7 +5029,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.image_pipe">
-            <td>3</td>
+            <td><h3 id="ResourceArgs.image_pipe" class="add-link hide-from-toc">3</h3></td>
             <td><code>image_pipe</code></td>
             <td>
                 <code><a class='link' href='#ImagePipeArgs'>ImagePipeArgs</a></code>
@@ -5037,7 +5037,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.buffer">
-            <td>4</td>
+            <td><h3 id="ResourceArgs.buffer" class="add-link hide-from-toc">4</h3></td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='#BufferArgs'>BufferArgs</a></code>
@@ -5045,7 +5045,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.view">
-            <td>5</td>
+            <td><h3 id="ResourceArgs.view" class="add-link hide-from-toc">5</h3></td>
             <td><code>view</code></td>
             <td>
                 <code><a class='link' href='#ViewArgs'>ViewArgs</a></code>
@@ -5053,7 +5053,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.view_holder">
-            <td>6</td>
+            <td><h3 id="ResourceArgs.view_holder" class="add-link hide-from-toc">6</h3></td>
             <td><code>view_holder</code></td>
             <td>
                 <code><a class='link' href='#ViewHolderArgs'>ViewHolderArgs</a></code>
@@ -5061,7 +5061,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.rectangle">
-            <td>7</td>
+            <td><h3 id="ResourceArgs.rectangle" class="add-link hide-from-toc">7</h3></td>
             <td><code>rectangle</code></td>
             <td>
                 <code><a class='link' href='#RectangleArgs'>RectangleArgs</a></code>
@@ -5069,7 +5069,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.rounded_rectangle">
-            <td>8</td>
+            <td><h3 id="ResourceArgs.rounded_rectangle" class="add-link hide-from-toc">8</h3></td>
             <td><code>rounded_rectangle</code></td>
             <td>
                 <code><a class='link' href='#RoundedRectangleArgs'>RoundedRectangleArgs</a></code>
@@ -5077,7 +5077,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.circle">
-            <td>9</td>
+            <td><h3 id="ResourceArgs.circle" class="add-link hide-from-toc">9</h3></td>
             <td><code>circle</code></td>
             <td>
                 <code><a class='link' href='#CircleArgs'>CircleArgs</a></code>
@@ -5085,7 +5085,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.mesh">
-            <td>10</td>
+            <td><h3 id="ResourceArgs.mesh" class="add-link hide-from-toc">10</h3></td>
             <td><code>mesh</code></td>
             <td>
                 <code><a class='link' href='#MeshArgs'>MeshArgs</a></code>
@@ -5093,7 +5093,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.shape_node">
-            <td>11</td>
+            <td><h3 id="ResourceArgs.shape_node" class="add-link hide-from-toc">11</h3></td>
             <td><code>shape_node</code></td>
             <td>
                 <code><a class='link' href='#ShapeNodeArgs'>ShapeNodeArgs</a></code>
@@ -5101,7 +5101,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.clip_node">
-            <td>12</td>
+            <td><h3 id="ResourceArgs.clip_node" class="add-link hide-from-toc">12</h3></td>
             <td><code>clip_node</code></td>
             <td>
                 <code><a class='link' href='#ClipNodeArgs'>ClipNodeArgs</a></code>
@@ -5109,7 +5109,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.entity_node">
-            <td>13</td>
+            <td><h3 id="ResourceArgs.entity_node" class="add-link hide-from-toc">13</h3></td>
             <td><code>entity_node</code></td>
             <td>
                 <code><a class='link' href='#EntityNodeArgs'>EntityNodeArgs</a></code>
@@ -5117,7 +5117,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.opacity_node">
-            <td>14</td>
+            <td><h3 id="ResourceArgs.opacity_node" class="add-link hide-from-toc">14</h3></td>
             <td><code>opacity_node</code></td>
             <td>
                 <code><a class='link' href='#OpacityNodeArgsHACK'>OpacityNodeArgsHACK</a></code>
@@ -5125,7 +5125,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.material">
-            <td>15</td>
+            <td><h3 id="ResourceArgs.material" class="add-link hide-from-toc">15</h3></td>
             <td><code>material</code></td>
             <td>
                 <code><a class='link' href='#MaterialArgs'>MaterialArgs</a></code>
@@ -5133,7 +5133,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.compositor">
-            <td>16</td>
+            <td><h3 id="ResourceArgs.compositor" class="add-link hide-from-toc">16</h3></td>
             <td><code>compositor</code></td>
             <td>
                 <code><a class='link' href='#CompositorArgs'>CompositorArgs</a></code>
@@ -5141,7 +5141,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.display_compositor">
-            <td>17</td>
+            <td><h3 id="ResourceArgs.display_compositor" class="add-link hide-from-toc">17</h3></td>
             <td><code>display_compositor</code></td>
             <td>
                 <code><a class='link' href='#DisplayCompositorArgs'>DisplayCompositorArgs</a></code>
@@ -5149,7 +5149,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.image_pipe_compositor">
-            <td>18</td>
+            <td><h3 id="ResourceArgs.image_pipe_compositor" class="add-link hide-from-toc">18</h3></td>
             <td><code>image_pipe_compositor</code></td>
             <td>
                 <code><a class='link' href='#ImagePipeCompositorArgs'>ImagePipeCompositorArgs</a></code>
@@ -5157,7 +5157,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.layer_stack">
-            <td>19</td>
+            <td><h3 id="ResourceArgs.layer_stack" class="add-link hide-from-toc">19</h3></td>
             <td><code>layer_stack</code></td>
             <td>
                 <code><a class='link' href='#LayerStackArgs'>LayerStackArgs</a></code>
@@ -5165,7 +5165,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.layer">
-            <td>20</td>
+            <td><h3 id="ResourceArgs.layer" class="add-link hide-from-toc">20</h3></td>
             <td><code>layer</code></td>
             <td>
                 <code><a class='link' href='#LayerArgs'>LayerArgs</a></code>
@@ -5173,7 +5173,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.scene">
-            <td>21</td>
+            <td><h3 id="ResourceArgs.scene" class="add-link hide-from-toc">21</h3></td>
             <td><code>scene</code></td>
             <td>
                 <code><a class='link' href='#SceneArgs'>SceneArgs</a></code>
@@ -5181,7 +5181,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.camera">
-            <td>22</td>
+            <td><h3 id="ResourceArgs.camera" class="add-link hide-from-toc">22</h3></td>
             <td><code>camera</code></td>
             <td>
                 <code><a class='link' href='#CameraArgs'>CameraArgs</a></code>
@@ -5189,7 +5189,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.stereo_camera">
-            <td>23</td>
+            <td><h3 id="ResourceArgs.stereo_camera" class="add-link hide-from-toc">23</h3></td>
             <td><code>stereo_camera</code></td>
             <td>
                 <code><a class='link' href='#StereoCameraArgs'>StereoCameraArgs</a></code>
@@ -5197,7 +5197,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.renderer">
-            <td>24</td>
+            <td><h3 id="ResourceArgs.renderer" class="add-link hide-from-toc">24</h3></td>
             <td><code>renderer</code></td>
             <td>
                 <code><a class='link' href='#RendererArgs'>RendererArgs</a></code>
@@ -5205,7 +5205,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.ambient_light">
-            <td>25</td>
+            <td><h3 id="ResourceArgs.ambient_light" class="add-link hide-from-toc">25</h3></td>
             <td><code>ambient_light</code></td>
             <td>
                 <code><a class='link' href='#AmbientLightArgs'>AmbientLightArgs</a></code>
@@ -5213,7 +5213,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.directional_light">
-            <td>26</td>
+            <td><h3 id="ResourceArgs.directional_light" class="add-link hide-from-toc">26</h3></td>
             <td><code>directional_light</code></td>
             <td>
                 <code><a class='link' href='#DirectionalLightArgs'>DirectionalLightArgs</a></code>
@@ -5221,7 +5221,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.variable">
-            <td>27</td>
+            <td><h3 id="ResourceArgs.variable" class="add-link hide-from-toc">27</h3></td>
             <td><code>variable</code></td>
             <td>
                 <code><a class='link' href='#VariableArgs'>VariableArgs</a></code>
@@ -5229,7 +5229,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.point_light">
-            <td>28</td>
+            <td><h3 id="ResourceArgs.point_light" class="add-link hide-from-toc">28</h3></td>
             <td><code>point_light</code></td>
             <td>
                 <code><a class='link' href='#PointLightArgs'>PointLightArgs</a></code>
@@ -5237,7 +5237,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.">
-            <td>29</td>
+            <td><h3 id="ResourceArgs." class="add-link hide-from-toc">29</h3></td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -5245,7 +5245,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.">
-            <td>30</td>
+            <td><h3 id="ResourceArgs." class="add-link hide-from-toc">30</h3></td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -5253,7 +5253,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.view3">
-            <td>31</td>
+            <td><h3 id="ResourceArgs.view3" class="add-link hide-from-toc">31</h3></td>
             <td><code>view3</code></td>
             <td>
                 <code><a class='link' href='#ViewArgs3'>ViewArgs3</a></code>
@@ -5261,7 +5261,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.image_pipe2">
-            <td>32</td>
+            <td><h3 id="ResourceArgs.image_pipe2" class="add-link hide-from-toc">32</h3></td>
             <td><code>image_pipe2</code></td>
             <td>
                 <code><a class='link' href='#ImagePipe2Args'>ImagePipe2Args</a></code>
@@ -5269,7 +5269,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.image2">
-            <td>33</td>
+            <td><h3 id="ResourceArgs.image2" class="add-link hide-from-toc">33</h3></td>
             <td><code>image2</code></td>
             <td>
                 <code><a class='link' href='#ImageArgs2'>ImageArgs2</a></code>
@@ -5277,7 +5277,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="ResourceArgs.image3">
-            <td>34</td>
+            <td><h3 id="ResourceArgs.image3" class="add-link hide-from-toc">34</h3></td>
             <td><code>image3</code></td>
             <td>
                 <code><a class='link' href='#ImageArgs3'>ImageArgs3</a></code>
@@ -5292,8 +5292,8 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.vector1">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.vector1">
+            <td><h3 id="Value.vector1" class="add-link hide-from-toc">1</h3></td>
             <td><code>vector1</code></td>
             <td>
                 <code>float32</code>
@@ -5301,7 +5301,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Value.vector2">
-            <td>2</td>
+            <td><h3 id="Value.vector2" class="add-link hide-from-toc">2</h3></td>
             <td><code>vector2</code></td>
             <td>
                 <code><a class='link' href='#vec2'>vec2</a></code>
@@ -5309,7 +5309,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Value.vector3">
-            <td>3</td>
+            <td><h3 id="Value.vector3" class="add-link hide-from-toc">3</h3></td>
             <td><code>vector3</code></td>
             <td>
                 <code><a class='link' href='#vec3'>vec3</a></code>
@@ -5317,7 +5317,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Value.vector4">
-            <td>4</td>
+            <td><h3 id="Value.vector4" class="add-link hide-from-toc">4</h3></td>
             <td><code>vector4</code></td>
             <td>
                 <code><a class='link' href='#vec4'>vec4</a></code>
@@ -5325,7 +5325,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Value.matrix4x4">
-            <td>5</td>
+            <td><h3 id="Value.matrix4x4" class="add-link hide-from-toc">5</h3></td>
             <td><code>matrix4x4</code></td>
             <td>
                 <code><a class='link' href='#mat4'>mat4</a></code>
@@ -5333,7 +5333,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Value.color_rgba">
-            <td>6</td>
+            <td><h3 id="Value.color_rgba" class="add-link hide-from-toc">6</h3></td>
             <td><code>color_rgba</code></td>
             <td>
                 <code><a class='link' href='#ColorRgba'>ColorRgba</a></code>
@@ -5341,7 +5341,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Value.color_rgb">
-            <td>7</td>
+            <td><h3 id="Value.color_rgb" class="add-link hide-from-toc">7</h3></td>
             <td><code>color_rgb</code></td>
             <td>
                 <code><a class='link' href='#ColorRgb'>ColorRgb</a></code>
@@ -5349,7 +5349,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Value.degrees">
-            <td>8</td>
+            <td><h3 id="Value.degrees" class="add-link hide-from-toc">8</h3></td>
             <td><code>degrees</code></td>
             <td>
                 <code>float32</code>
@@ -5358,7 +5358,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 </td>
         </tr><tr id="Value.quaternion">
-            <td>9</td>
+            <td><h3 id="Value.quaternion" class="add-link hide-from-toc">9</h3></td>
             <td><code>quaternion</code></td>
             <td>
                 <code><a class='link' href='#Quaternion'>Quaternion</a></code>
@@ -5366,7 +5366,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Value.transform">
-            <td>10</td>
+            <td><h3 id="Value.transform" class="add-link hide-from-toc">10</h3></td>
             <td><code>transform</code></td>
             <td>
                 <code><a class='link' href='#FactoredTransform'>FactoredTransform</a></code>
@@ -5374,7 +5374,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
 </td>
         </tr><tr id="Value.variable_id">
-            <td>11</td>
+            <td><h3 id="Value.variable_id" class="add-link hide-from-toc">11</h3></td>
             <td><code>variable_id</code></td>
             <td>
                 <code>uint32</code>

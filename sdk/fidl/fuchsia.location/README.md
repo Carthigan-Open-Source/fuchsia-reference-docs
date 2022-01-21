@@ -24,7 +24,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.GENERAL_ERROR">
-            <td><code>GENERAL_ERROR</code></td>
+            <td><h3 id="Error.GENERAL_ERROR" class="add-link hide-from-toc">GENERAL_ERROR</h3></td>
             <td><code>1</code></td>
             <td>
 </td>

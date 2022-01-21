@@ -187,12 +187,12 @@ leverage this extra information to thermally limit only specific subsystems as n
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ActorType.UNSPECIFIED">
-            <td><code>UNSPECIFIED</code></td>
+            <td><h3 id="ActorType.UNSPECIFIED" class="add-link hide-from-toc">UNSPECIFIED</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="ActorType.AUDIO">
-            <td><code>AUDIO</code></td>
+            <td><h3 id="ActorType.AUDIO" class="add-link hide-from-toc">AUDIO</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -209,13 +209,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INTERNAL">
-            <td><code>INTERNAL</code></td>
+            <td><h3 id="Error.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
             <td><code>1</code></td>
             <td><p>The component encountered an unspecified error while performing the operation.</p>
 
 </td>
         </tr><tr id="Error.INVALID_ARGUMENTS">
-            <td><code>INVALID_ARGUMENTS</code></td>
+            <td><h3 id="Error.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
             <td><code>2</code></td>
             <td><p>At least one argument was invalid.</p>
 
@@ -234,8 +234,8 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Subscribe_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Subscribe_Result.response">
+            <td><h3 id="Controller_Subscribe_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Subscribe_Response'>Controller_Subscribe_Response</a></code>
@@ -243,7 +243,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="Controller_Subscribe_Result.err">
-            <td>2</td>
+            <td><h3 id="Controller_Subscribe_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

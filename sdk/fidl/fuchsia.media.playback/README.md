@@ -942,7 +942,7 @@ indicates that the source is functioning as intended.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlayerOptions.silent">
-            <td>1</td>
+            <td><h3 id="PlayerOptions.silent" class="add-link hide-from-toc">1</h3></td>
             <td><code>silent</code></td>
             <td>
                 <code>bool</code>

@@ -289,75 +289,75 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INTERNAL">
-            <td><code>INTERNAL</code></td>
+            <td><h3 id="Error.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
             <td><code>1</code></td>
             <td><p>Component manager encountered an otherwise unspecified error while
 performing the operation.</p>
 
 </td>
         </tr><tr id="Error.INVALID_ARGUMENTS">
-            <td><code>INVALID_ARGUMENTS</code></td>
+            <td><h3 id="Error.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
             <td><code>2</code></td>
             <td><p>At least one argument had an invalid format.</p>
 
 </td>
         </tr><tr id="Error.UNSUPPORTED">
-            <td><code>UNSUPPORTED</code></td>
+            <td><h3 id="Error.UNSUPPORTED" class="add-link hide-from-toc">UNSUPPORTED</h3></td>
             <td><code>3</code></td>
             <td><p>The feature is not yet supported.</p>
 
 </td>
         </tr><tr id="Error.ACCESS_DENIED">
-            <td><code>ACCESS_DENIED</code></td>
+            <td><h3 id="Error.ACCESS_DENIED" class="add-link hide-from-toc">ACCESS_DENIED</h3></td>
             <td><code>4</code></td>
             <td><p>The caller did not have permission to perform the specified operation,
 or one of the handles provided to the call had insufficient rights.</p>
 
 </td>
         </tr><tr id="Error.INSTANCE_NOT_FOUND">
-            <td><code>INSTANCE_NOT_FOUND</code></td>
+            <td><h3 id="Error.INSTANCE_NOT_FOUND" class="add-link hide-from-toc">INSTANCE_NOT_FOUND</h3></td>
             <td><code>5</code></td>
             <td><p>The component instance was not found.</p>
 
 </td>
         </tr><tr id="Error.INSTANCE_ALREADY_EXISTS">
-            <td><code>INSTANCE_ALREADY_EXISTS</code></td>
+            <td><h3 id="Error.INSTANCE_ALREADY_EXISTS" class="add-link hide-from-toc">INSTANCE_ALREADY_EXISTS</h3></td>
             <td><code>6</code></td>
             <td><p>The component instance already exists.</p>
 
 </td>
         </tr><tr id="Error.INSTANCE_CANNOT_START">
-            <td><code>INSTANCE_CANNOT_START</code></td>
+            <td><h3 id="Error.INSTANCE_CANNOT_START" class="add-link hide-from-toc">INSTANCE_CANNOT_START</h3></td>
             <td><code>7</code></td>
             <td><p>The component instance could not be started.</p>
 
 </td>
         </tr><tr id="Error.INSTANCE_CANNOT_RESOLVE">
-            <td><code>INSTANCE_CANNOT_RESOLVE</code></td>
+            <td><h3 id="Error.INSTANCE_CANNOT_RESOLVE" class="add-link hide-from-toc">INSTANCE_CANNOT_RESOLVE</h3></td>
             <td><code>8</code></td>
             <td><p>Failed to resolve the component's declaration.</p>
 
 </td>
         </tr><tr id="Error.COLLECTION_NOT_FOUND">
-            <td><code>COLLECTION_NOT_FOUND</code></td>
+            <td><h3 id="Error.COLLECTION_NOT_FOUND" class="add-link hide-from-toc">COLLECTION_NOT_FOUND</h3></td>
             <td><code>9</code></td>
             <td><p>The component collection was not found.</p>
 
 </td>
         </tr><tr id="Error.RESOURCE_UNAVAILABLE">
-            <td><code>RESOURCE_UNAVAILABLE</code></td>
+            <td><h3 id="Error.RESOURCE_UNAVAILABLE" class="add-link hide-from-toc">RESOURCE_UNAVAILABLE</h3></td>
             <td><code>10</code></td>
             <td><p>There were insufficient resources to perform the operation.</p>
 
 </td>
         </tr><tr id="Error.INSTANCE_DIED">
-            <td><code>INSTANCE_DIED</code></td>
+            <td><h3 id="Error.INSTANCE_DIED" class="add-link hide-from-toc">INSTANCE_DIED</h3></td>
             <td><code>11</code></td>
             <td><p>The component instance died unexpectedly.</p>
 
 </td>
         </tr><tr id="Error.RESOURCE_NOT_FOUND">
-            <td><code>RESOURCE_NOT_FOUND</code></td>
+            <td><h3 id="Error.RESOURCE_NOT_FOUND" class="add-link hide-from-toc">RESOURCE_NOT_FOUND</h3></td>
             <td><code>12</code></td>
             <td><p>The requested resource does not exist.</p>
 
@@ -379,7 +379,7 @@ or one of the handles provided to the call had insufficient rights.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CreateChildArgs.numbered_handles">
-            <td>1</td>
+            <td><h3 id="CreateChildArgs.numbered_handles" class="add-link hide-from-toc">1</h3></td>
             <td><code>numbered_handles</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#HandleInfo'>HandleInfo</a>&gt;[128]</code>
@@ -393,7 +393,7 @@ expected to close the handles.</p>
 
 </td>
         </tr><tr id="CreateChildArgs.dynamic_offers">
-            <td>2</td>
+            <td><h3 id="CreateChildArgs.dynamic_offers" class="add-link hide-from-toc">2</h3></td>
             <td><code>dynamic_offers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#Offer'>Offer</a>&gt;[128]</code>
@@ -431,8 +431,8 @@ the child component is being created must specify
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_CreateChild_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_CreateChild_Result.response">
+            <td><h3 id="Realm_CreateChild_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_CreateChild_Response'>Realm_CreateChild_Response</a></code>
@@ -440,7 +440,7 @@ the child component is being created must specify
             <td>
 </td>
         </tr><tr id="Realm_CreateChild_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_CreateChild_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -455,8 +455,8 @@ the child component is being created must specify
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_DestroyChild_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_DestroyChild_Result.response">
+            <td><h3 id="Realm_DestroyChild_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_DestroyChild_Response'>Realm_DestroyChild_Response</a></code>
@@ -464,7 +464,7 @@ the child component is being created must specify
             <td>
 </td>
         </tr><tr id="Realm_DestroyChild_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_DestroyChild_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -479,8 +479,8 @@ the child component is being created must specify
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ListChildren_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_ListChildren_Result.response">
+            <td><h3 id="Realm_ListChildren_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_ListChildren_Response'>Realm_ListChildren_Response</a></code>
@@ -488,7 +488,7 @@ the child component is being created must specify
             <td>
 </td>
         </tr><tr id="Realm_ListChildren_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_ListChildren_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -503,8 +503,8 @@ the child component is being created must specify
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_OpenExposedDir_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Realm_OpenExposedDir_Result.response">
+            <td><h3 id="Realm_OpenExposedDir_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_OpenExposedDir_Response'>Realm_OpenExposedDir_Response</a></code>
@@ -512,7 +512,7 @@ the child component is being created must specify
             <td>
 </td>
         </tr><tr id="Realm_OpenExposedDir_Result.err">
-            <td>2</td>
+            <td><h3 id="Realm_OpenExposedDir_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

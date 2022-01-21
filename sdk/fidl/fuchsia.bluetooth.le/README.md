@@ -958,7 +958,7 @@ request, it is not guaranteed to do so.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AdvertisingModeHint.VERY_FAST">
-            <td><code>VERY_FAST</code></td>
+            <td><h3 id="AdvertisingModeHint.VERY_FAST" class="add-link hide-from-toc">VERY_FAST</h3></td>
             <td><code>1</code></td>
             <td><p>Advertise with a very short interval and window for fast discovery at the cost of higher
 power consumption. This corresponds to a 30-60ms interval on the 1M PHYs and 90-180ms on the
@@ -966,14 +966,14 @@ coded PHY.</p>
 
 </td>
         </tr><tr id="AdvertisingModeHint.FAST">
-            <td><code>FAST</code></td>
+            <td><h3 id="AdvertisingModeHint.FAST" class="add-link hide-from-toc">FAST</h3></td>
             <td><code>2</code></td>
             <td><p>Advertise with a short interval and window that uses less power than <code>VERY_FAST</code>.
 This corresponds to a 100-150ms interval on the 1M PHYs and 300-450ms on the coded PHY.</p>
 
 </td>
         </tr><tr id="AdvertisingModeHint.SLOW">
-            <td><code>SLOW</code></td>
+            <td><h3 id="AdvertisingModeHint.SLOW" class="add-link hide-from-toc">SLOW</h3></td>
             <td><code>3</code></td>
             <td><p>Advertise with a moderate interval and window. This corresponds to 1-1.2s on the 1M PHYs and 3s
 on the coded PHY.</p>
@@ -991,25 +991,25 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CentralError.ABORTED">
-            <td><code>ABORTED</code></td>
+            <td><h3 id="CentralError.ABORTED" class="add-link hide-from-toc">ABORTED</h3></td>
             <td><code>1</code></td>
             <td><p>The request was aborted.</p>
 
 </td>
         </tr><tr id="CentralError.IN_PROGRESS">
-            <td><code>IN_PROGRESS</code></td>
+            <td><h3 id="CentralError.IN_PROGRESS" class="add-link hide-from-toc">IN_PROGRESS</h3></td>
             <td><code>2</code></td>
             <td><p>The request is already in progress.</p>
 
 </td>
         </tr><tr id="CentralError.INVALID_PARAMETERS">
-            <td><code>INVALID_PARAMETERS</code></td>
+            <td><h3 id="CentralError.INVALID_PARAMETERS" class="add-link hide-from-toc">INVALID_PARAMETERS</h3></td>
             <td><code>3</code></td>
             <td><p>The provided parameters are invalid.</p>
 
 </td>
         </tr><tr id="CentralError.FAILED">
-            <td><code>FAILED</code></td>
+            <td><h3 id="CentralError.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>4</code></td>
             <td><p>Advertising could not be initiated due to a hardware or system error.</p>
 
@@ -1026,38 +1026,38 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PeripheralError.NOT_SUPPORTED">
-            <td><code>NOT_SUPPORTED</code></td>
+            <td><h3 id="PeripheralError.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
             <td><code>1</code></td>
             <td><p>The operation or parameters requested are not supported on the current hardware.</p>
 
 </td>
         </tr><tr id="PeripheralError.ADVERTISING_DATA_TOO_LONG">
-            <td><code>ADVERTISING_DATA_TOO_LONG</code></td>
+            <td><h3 id="PeripheralError.ADVERTISING_DATA_TOO_LONG" class="add-link hide-from-toc">ADVERTISING_DATA_TOO_LONG</h3></td>
             <td><code>2</code></td>
             <td><p>The provided advertising data exceeds the maximum allowed length when encoded.</p>
 
 </td>
         </tr><tr id="PeripheralError.SCAN_RESPONSE_DATA_TOO_LONG">
-            <td><code>SCAN_RESPONSE_DATA_TOO_LONG</code></td>
+            <td><h3 id="PeripheralError.SCAN_RESPONSE_DATA_TOO_LONG" class="add-link hide-from-toc">SCAN_RESPONSE_DATA_TOO_LONG</h3></td>
             <td><code>3</code></td>
             <td><p>The provided scan response data exceeds the maximum allowed length when encoded.</p>
 
 </td>
         </tr><tr id="PeripheralError.INVALID_PARAMETERS">
-            <td><code>INVALID_PARAMETERS</code></td>
+            <td><h3 id="PeripheralError.INVALID_PARAMETERS" class="add-link hide-from-toc">INVALID_PARAMETERS</h3></td>
             <td><code>4</code></td>
             <td><p>The requested parameters are invalid.</p>
 
 </td>
         </tr><tr id="PeripheralError.ABORTED">
-            <td><code>ABORTED</code></td>
+            <td><h3 id="PeripheralError.ABORTED" class="add-link hide-from-toc">ABORTED</h3></td>
             <td><code>5</code></td>
             <td><p>The request to start advertising was aborted, for example by issuing a new request with new
 parameters.</p>
 
 </td>
         </tr><tr id="PeripheralError.FAILED">
-            <td><code>FAILED</code></td>
+            <td><h3 id="PeripheralError.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>6</code></td>
             <td><p>Advertising could not be initiated due to a hardware or system error.</p>
 
@@ -1081,7 +1081,7 @@ broadcaster.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AdvertisingData.name">
-            <td>1</td>
+            <td><h3 id="AdvertisingData.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
@@ -1090,7 +1090,7 @@ broadcaster.</p>
 
 </td>
         </tr><tr id="AdvertisingData.appearance">
-            <td>2</td>
+            <td><h3 id="AdvertisingData.appearance" class="add-link hide-from-toc">2</h3></td>
             <td><code>appearance</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Appearance'>Appearance</a></code>
@@ -1099,7 +1099,7 @@ broadcaster.</p>
 
 </td>
         </tr><tr id="AdvertisingData.tx_power_level">
-            <td>3</td>
+            <td><h3 id="AdvertisingData.tx_power_level" class="add-link hide-from-toc">3</h3></td>
             <td><code>tx_power_level</code></td>
             <td>
                 <code>int8</code>
@@ -1107,7 +1107,7 @@ broadcaster.</p>
             <td><p><b>DEPRECATED </b>- Use include_tx_power_level instead. This value will be ignored.</p>
 </td>
         </tr><tr id="AdvertisingData.service_uuids">
-            <td>4</td>
+            <td><h3 id="AdvertisingData.service_uuids" class="add-link hide-from-toc">4</h3></td>
             <td><code>service_uuids</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;</code>
@@ -1116,7 +1116,7 @@ broadcaster.</p>
 
 </td>
         </tr><tr id="AdvertisingData.service_data">
-            <td>5</td>
+            <td><h3 id="AdvertisingData.service_data" class="add-link hide-from-toc">5</h3></td>
             <td><code>service_data</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ServiceData'>ServiceData</a>&gt;</code>
@@ -1125,7 +1125,7 @@ broadcaster.</p>
 
 </td>
         </tr><tr id="AdvertisingData.manufacturer_data">
-            <td>6</td>
+            <td><h3 id="AdvertisingData.manufacturer_data" class="add-link hide-from-toc">6</h3></td>
             <td><code>manufacturer_data</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ManufacturerData'>ManufacturerData</a>&gt;</code>
@@ -1134,7 +1134,7 @@ broadcaster.</p>
 
 </td>
         </tr><tr id="AdvertisingData.uris">
-            <td>7</td>
+            <td><h3 id="AdvertisingData.uris" class="add-link hide-from-toc">7</h3></td>
             <td><code>uris</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -1149,7 +1149,7 @@ for code-points used by the system to compress the scheme to save space in the p
 
 </td>
         </tr><tr id="AdvertisingData.include_tx_power_level">
-            <td>8</td>
+            <td><h3 id="AdvertisingData.include_tx_power_level" class="add-link hide-from-toc">8</h3></td>
             <td><code>include_tx_power_level</code></td>
             <td>
                 <code>bool</code>
@@ -1171,7 +1171,7 @@ for code-points used by the system to compress the scheme to save space in the p
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AdvertisingParameters.data">
-            <td>1</td>
+            <td><h3 id="AdvertisingParameters.data" class="add-link hide-from-toc">1</h3></td>
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#AdvertisingData'>AdvertisingData</a></code>
@@ -1181,7 +1181,7 @@ for code-points used by the system to compress the scheme to save space in the p
 
 </td>
         </tr><tr id="AdvertisingParameters.scan_response">
-            <td>2</td>
+            <td><h3 id="AdvertisingParameters.scan_response" class="add-link hide-from-toc">2</h3></td>
             <td><code>scan_response</code></td>
             <td>
                 <code><a class='link' href='#AdvertisingData'>AdvertisingData</a></code>
@@ -1193,7 +1193,7 @@ support the advertising data length extensions.</p>
 
 </td>
         </tr><tr id="AdvertisingParameters.mode_hint">
-            <td>3</td>
+            <td><h3 id="AdvertisingParameters.mode_hint" class="add-link hide-from-toc">3</h3></td>
             <td><code>mode_hint</code></td>
             <td>
                 <code><a class='link' href='#AdvertisingModeHint'>AdvertisingModeHint</a></code>
@@ -1203,7 +1203,7 @@ Defaults to <a class='link' href='../fuchsia.bluetooth.le/'>fuchsia.bluetooth.le
 
 </td>
         </tr><tr id="AdvertisingParameters.connectable">
-            <td>4</td>
+            <td><h3 id="AdvertisingParameters.connectable" class="add-link hide-from-toc">4</h3></td>
             <td><code>connectable</code></td>
             <td>
                 <code>bool</code>
@@ -1214,7 +1214,7 @@ not present then the advertisements will be non-connectable.</p>
 <p><b>DEPRECATED </b>- Prefer to use the connection_options field for new code.</p>
 </td>
         </tr><tr id="AdvertisingParameters.connection_options">
-            <td>5</td>
+            <td><h3 id="AdvertisingParameters.connection_options" class="add-link hide-from-toc">5</h3></td>
             <td><code>connection_options</code></td>
             <td>
                 <code><a class='link' href='#ConnectionOptions'>ConnectionOptions</a></code>
@@ -1240,7 +1240,7 @@ Low Energy connections.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ConnectionOptions.bondable_mode">
-            <td>1</td>
+            <td><h3 id="ConnectionOptions.bondable_mode" class="add-link hide-from-toc">1</h3></td>
             <td><code>bondable_mode</code></td>
             <td>
                 <code>bool</code>
@@ -1252,7 +1252,7 @@ bondable mode, which means the local device only allows pairing that does not fo
 
 </td>
         </tr><tr id="ConnectionOptions.service_filter">
-            <td>2</td>
+            <td><h3 id="ConnectionOptions.service_filter" class="add-link hide-from-toc">2</h3></td>
             <td><code>service_filter</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
@@ -1276,7 +1276,7 @@ filter if it satisfies all of the present filter parameters.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Filter.service_uuid">
-            <td>1</td>
+            <td><h3 id="Filter.service_uuid" class="add-link hide-from-toc">1</h3></td>
             <td><code>service_uuid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
@@ -1285,7 +1285,7 @@ filter if it satisfies all of the present filter parameters.</p>
 
 </td>
         </tr><tr id="Filter.service_data_uuid">
-            <td>2</td>
+            <td><h3 id="Filter.service_data_uuid" class="add-link hide-from-toc">2</h3></td>
             <td><code>service_data_uuid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
@@ -1294,7 +1294,7 @@ filter if it satisfies all of the present filter parameters.</p>
 
 </td>
         </tr><tr id="Filter.manufacturer_id">
-            <td>3</td>
+            <td><h3 id="Filter.manufacturer_id" class="add-link hide-from-toc">3</h3></td>
             <td><code>manufacturer_id</code></td>
             <td>
                 <code>uint16</code>
@@ -1307,7 +1307,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/company-identifiers/</
 
 </td>
         </tr><tr id="Filter.connectable">
-            <td>4</td>
+            <td><h3 id="Filter.connectable" class="add-link hide-from-toc">4</h3></td>
             <td><code>connectable</code></td>
             <td>
                 <code>bool</code>
@@ -1319,7 +1319,7 @@ setting this to false.</p>
 
 </td>
         </tr><tr id="Filter.name">
-            <td>5</td>
+            <td><h3 id="Filter.name" class="add-link hide-from-toc">5</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
@@ -1329,7 +1329,7 @@ Substring matches are allowed.</p>
 
 </td>
         </tr><tr id="Filter.max_path_loss">
-            <td>6</td>
+            <td><h3 id="Filter.max_path_loss" class="add-link hide-from-toc">6</h3></td>
             <td><code>max_path_loss</code></td>
             <td>
                 <code>int8</code>
@@ -1363,7 +1363,7 @@ role. The peer's role depends on whether it is obtained from the Central or Peri
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Peer.id">
-            <td>1</td>
+            <td><h3 id="Peer.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
@@ -1373,7 +1373,7 @@ role. The peer's role depends on whether it is obtained from the Central or Peri
 
 </td>
         </tr><tr id="Peer.connectable">
-            <td>2</td>
+            <td><h3 id="Peer.connectable" class="add-link hide-from-toc">2</h3></td>
             <td><code>connectable</code></td>
             <td>
                 <code>bool</code>
@@ -1384,7 +1384,7 @@ broadcaster role.</p>
 
 </td>
         </tr><tr id="Peer.rssi">
-            <td>3</td>
+            <td><h3 id="Peer.rssi" class="add-link hide-from-toc">3</h3></td>
             <td><code>rssi</code></td>
             <td>
                 <code>int8</code>
@@ -1396,7 +1396,7 @@ connected to the system.</p>
 
 </td>
         </tr><tr id="Peer.advertising_data">
-            <td>4</td>
+            <td><h3 id="Peer.advertising_data" class="add-link hide-from-toc">4</h3></td>
             <td><code>advertising_data</code></td>
             <td>
                 <code><a class='link' href='#AdvertisingData'>AdvertisingData</a></code>
@@ -1404,7 +1404,7 @@ connected to the system.</p>
             <td><p><b>DEPRECATED </b>- Use &#x60;data&#x60; instead</p>
 </td>
         </tr><tr id="Peer.name">
-            <td>5</td>
+            <td><h3 id="Peer.name" class="add-link hide-from-toc">5</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
@@ -1415,7 +1415,7 @@ updated during the name discovery procedure following a connection.</p>
 
 </td>
         </tr><tr id="Peer.data">
-            <td>6</td>
+            <td><h3 id="Peer.data" class="add-link hide-from-toc">6</h3></td>
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#ScanData'>ScanData</a></code>
@@ -1425,7 +1425,7 @@ this contains the advertising data last received from the peer.</p>
 
 </td>
         </tr><tr id="Peer.bonded">
-            <td>7</td>
+            <td><h3 id="Peer.bonded" class="add-link hide-from-toc">7</h3></td>
             <td><code>bonded</code></td>
             <td>
                 <code>bool</code>
@@ -1435,7 +1435,7 @@ this contains the advertising data last received from the peer.</p>
 
 </td>
         </tr><tr id="Peer.last_updated">
-            <td>8</td>
+            <td><h3 id="Peer.last_updated" class="add-link hide-from-toc">8</h3></td>
             <td><code>last_updated</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -1459,7 +1459,7 @@ was last updated (e.g. due to reception of an advertisement).</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ScanData.tx_power">
-            <td>1</td>
+            <td><h3 id="ScanData.tx_power" class="add-link hide-from-toc">1</h3></td>
             <td><code>tx_power</code></td>
             <td>
                 <code>int8</code>
@@ -1470,7 +1470,7 @@ is currently connected to the system obtained via the &quot;Transmit Power repor
 
 </td>
         </tr><tr id="ScanData.appearance">
-            <td>2</td>
+            <td><h3 id="ScanData.appearance" class="add-link hide-from-toc">2</h3></td>
             <td><code>appearance</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Appearance'>Appearance</a></code>
@@ -1479,7 +1479,7 @@ is currently connected to the system obtained via the &quot;Transmit Power repor
 
 </td>
         </tr><tr id="ScanData.service_uuids">
-            <td>3</td>
+            <td><h3 id="ScanData.service_uuids" class="add-link hide-from-toc">3</h3></td>
             <td><code>service_uuids</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;</code>
@@ -1488,7 +1488,7 @@ is currently connected to the system obtained via the &quot;Transmit Power repor
 
 </td>
         </tr><tr id="ScanData.service_data">
-            <td>4</td>
+            <td><h3 id="ScanData.service_data" class="add-link hide-from-toc">4</h3></td>
             <td><code>service_data</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ServiceData'>ServiceData</a>&gt;</code>
@@ -1497,7 +1497,7 @@ is currently connected to the system obtained via the &quot;Transmit Power repor
 
 </td>
         </tr><tr id="ScanData.manufacturer_data">
-            <td>5</td>
+            <td><h3 id="ScanData.manufacturer_data" class="add-link hide-from-toc">5</h3></td>
             <td><code>manufacturer_data</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ManufacturerData'>ManufacturerData</a>&gt;</code>
@@ -1506,7 +1506,7 @@ is currently connected to the system obtained via the &quot;Transmit Power repor
 
 </td>
         </tr><tr id="ScanData.uris">
-            <td>6</td>
+            <td><h3 id="ScanData.uris" class="add-link hide-from-toc">6</h3></td>
             <td><code>uris</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -1519,7 +1519,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string
 
 </td>
         </tr><tr id="ScanData.timestamp">
-            <td>7</td>
+            <td><h3 id="ScanData.timestamp" class="add-link hide-from-toc">7</h3></td>
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -1541,7 +1541,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ScanOptions.filters">
-            <td>1</td>
+            <td><h3 id="ScanOptions.filters" class="add-link hide-from-toc">1</h3></td>
             <td><code>filters</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Filter'>Filter</a>&gt;</code>
@@ -1564,8 +1564,8 @@ reported can specify an empty filter.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Peripheral_Advertise_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Peripheral_Advertise_Result.response">
+            <td><h3 id="Peripheral_Advertise_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Peripheral_Advertise_Response'>Peripheral_Advertise_Response</a></code>
@@ -1573,7 +1573,7 @@ reported can specify an empty filter.</p>
             <td>
 </td>
         </tr><tr id="Peripheral_Advertise_Result.err">
-            <td>2</td>
+            <td><h3 id="Peripheral_Advertise_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeripheralError'>PeripheralError</a></code>
@@ -1588,8 +1588,8 @@ reported can specify an empty filter.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Peripheral_StartAdvertising_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Peripheral_StartAdvertising_Result.response">
+            <td><h3 id="Peripheral_StartAdvertising_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Peripheral_StartAdvertising_Response'>Peripheral_StartAdvertising_Response</a></code>
@@ -1597,7 +1597,7 @@ reported can specify an empty filter.</p>
             <td>
 </td>
         </tr><tr id="Peripheral_StartAdvertising_Result.err">
-            <td>2</td>
+            <td><h3 id="Peripheral_StartAdvertising_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeripheralError'>PeripheralError</a></code>

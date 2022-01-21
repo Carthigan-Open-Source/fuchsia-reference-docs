@@ -340,7 +340,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorReason.DENIED">
-            <td><code>DENIED</code></td>
+            <td><h3 id="ErrorReason.DENIED" class="add-link hide-from-toc">DENIED</h3></td>
             <td><code>1</code></td>
             <td><p>The augmentation attempt was denied.</p>
 
@@ -378,7 +378,7 @@ subtree.</li>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseEventWithGlobalMouse.mouse_event">
-            <td>1</td>
+            <td><h3 id="MouseEventWithGlobalMouse.mouse_event" class="add-link hide-from-toc">1</h3></td>
             <td><code>mouse_event</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseEvent'>MouseEvent</a></code>
@@ -388,7 +388,7 @@ the client's view is obscured, <code>mouse_event</code> will be empty.</p>
 
 </td>
         </tr><tr id="MouseEventWithGlobalMouse.global_position">
-            <td>2</td>
+            <td><h3 id="MouseEventWithGlobalMouse.global_position" class="add-link hide-from-toc">2</h3></td>
             <td><code>global_position</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MousePointerSample'>MousePointerSample</a></code>
@@ -398,7 +398,7 @@ client's view, regardless of obscuring or latching.</p>
 
 </td>
         </tr><tr id="MouseEventWithGlobalMouse.global_stream_info">
-            <td>3</td>
+            <td><h3 id="MouseEventWithGlobalMouse.global_stream_info" class="add-link hide-from-toc">3</h3></td>
             <td><code>global_stream_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseEventStreamInfo'>MouseEventStreamInfo</a></code>

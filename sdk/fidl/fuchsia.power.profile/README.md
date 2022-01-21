@@ -55,14 +55,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Profile.IDLE">
-            <td><code>IDLE</code></td>
+            <td><h3 id="Profile.IDLE" class="add-link hide-from-toc">IDLE</h3></td>
             <td><code>1</code></td>
             <td><p>There is no active work in the system. On a system that supports it, the device may be put
 into a lower-power or suspended state at any time.</p>
 
 </td>
         </tr><tr id="Profile.BACKGROUND_ACTIVE">
-            <td><code>BACKGROUND_ACTIVE</code></td>
+            <td><h3 id="Profile.BACKGROUND_ACTIVE" class="add-link hide-from-toc">BACKGROUND_ACTIVE</h3></td>
             <td><code>2</code></td>
             <td><p>Some background activity is occurring that should prevent the system from dropping into a
 non-running or suspended state (example: downloading an OTA, performing a backup, or
@@ -70,7 +70,7 @@ CPU-based hotword monitoring).</p>
 
 </td>
         </tr><tr id="Profile.USER_ACTIVE">
-            <td><code>USER_ACTIVE</code></td>
+            <td><h3 id="Profile.USER_ACTIVE" class="add-link hide-from-toc">USER_ACTIVE</h3></td>
             <td><code>3</code></td>
             <td><p>The device is providing some user-visible experience such as running an app in the
 foreground or streaming audio, or has recently received interaction from a user.</p>

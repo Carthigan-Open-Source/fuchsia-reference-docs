@@ -461,7 +461,7 @@ returned in other encodings if need arises.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ImageEncoding.PNG">
-            <td><code>PNG</code></td>
+            <td><h3 id="ImageEncoding.PNG" class="add-link hide-from-toc">PNG</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
@@ -478,7 +478,7 @@ Type: <code>uint16</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RebootReason.COLD">
-            <td><code>COLD</code></td>
+            <td><h3 id="RebootReason.COLD" class="add-link hide-from-toc">COLD</h3></td>
             <td><code>2</code></td>
             <td><p>The device booted from a cold state.</p>
 <p>This is most likely the result of an extended period of time without power or a device
@@ -486,7 +486,7 @@ booting with Fuchsia for the first time.</p>
 
 </td>
         </tr><tr id="RebootReason.BRIEF_POWER_LOSS">
-            <td><code>BRIEF_POWER_LOSS</code></td>
+            <td><h3 id="RebootReason.BRIEF_POWER_LOSS" class="add-link hide-from-toc">BRIEF_POWER_LOSS</h3></td>
             <td><code>3</code></td>
             <td><p>The device rebooted due to a brief loss of power.</p>
 <p>On some hardware this could be the result of a user disconnecting, then reconnecting their
@@ -494,92 +494,92 @@ device's power supply in rapid succession.</p>
 
 </td>
         </tr><tr id="RebootReason.BROWNOUT">
-            <td><code>BROWNOUT</code></td>
+            <td><h3 id="RebootReason.BROWNOUT" class="add-link hide-from-toc">BROWNOUT</h3></td>
             <td><code>4</code></td>
             <td><p>The device rebooted because its voltage dipped below an allowable level without going to 0.</p>
 
 </td>
         </tr><tr id="RebootReason.KERNEL_PANIC">
-            <td><code>KERNEL_PANIC</code></td>
+            <td><h3 id="RebootReason.KERNEL_PANIC" class="add-link hide-from-toc">KERNEL_PANIC</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
         </tr><tr id="RebootReason.SYSTEM_OUT_OF_MEMORY">
-            <td><code>SYSTEM_OUT_OF_MEMORY</code></td>
+            <td><h3 id="RebootReason.SYSTEM_OUT_OF_MEMORY" class="add-link hide-from-toc">SYSTEM_OUT_OF_MEMORY</h3></td>
             <td><code>6</code></td>
             <td>
 </td>
         </tr><tr id="RebootReason.HARDWARE_WATCHDOG_TIMEOUT">
-            <td><code>HARDWARE_WATCHDOG_TIMEOUT</code></td>
+            <td><h3 id="RebootReason.HARDWARE_WATCHDOG_TIMEOUT" class="add-link hide-from-toc">HARDWARE_WATCHDOG_TIMEOUT</h3></td>
             <td><code>7</code></td>
             <td>
 </td>
         </tr><tr id="RebootReason.SOFTWARE_WATCHDOG_TIMEOUT">
-            <td><code>SOFTWARE_WATCHDOG_TIMEOUT</code></td>
+            <td><h3 id="RebootReason.SOFTWARE_WATCHDOG_TIMEOUT" class="add-link hide-from-toc">SOFTWARE_WATCHDOG_TIMEOUT</h3></td>
             <td><code>8</code></td>
             <td>
 </td>
         </tr><tr id="RebootReason.ROOT_JOB_TERMINATION">
-            <td><code>ROOT_JOB_TERMINATION</code></td>
+            <td><h3 id="RebootReason.ROOT_JOB_TERMINATION" class="add-link hide-from-toc">ROOT_JOB_TERMINATION</h3></td>
             <td><code>19</code></td>
             <td><p>The device rebooted because the userspace root job was terminated, most likely because one
 of its critical processes crashed.</p>
 
 </td>
         </tr><tr id="RebootReason.USER_REQUEST">
-            <td><code>USER_REQUEST</code></td>
+            <td><h3 id="RebootReason.USER_REQUEST" class="add-link hide-from-toc">USER_REQUEST</h3></td>
             <td><code>9</code></td>
             <td><p>The device rebooted because a user of the device initiated the reboot. A user can be a
 human or a program that interacts with the device on behalf of a human, such as SL4F or RCS.</p>
 
 </td>
         </tr><tr id="RebootReason.SYSTEM_UPDATE">
-            <td><code>SYSTEM_UPDATE</code></td>
+            <td><h3 id="RebootReason.SYSTEM_UPDATE" class="add-link hide-from-toc">SYSTEM_UPDATE</h3></td>
             <td><code>10</code></td>
             <td><p>The device rebooted because of an OTA.</p>
 
 </td>
         </tr><tr id="RebootReason.RETRY_SYSTEM_UPDATE">
-            <td><code>RETRY_SYSTEM_UPDATE</code></td>
+            <td><h3 id="RebootReason.RETRY_SYSTEM_UPDATE" class="add-link hide-from-toc">RETRY_SYSTEM_UPDATE</h3></td>
             <td><code>17</code></td>
             <td><p>The device rebooted because applying the OTA failed and we want to retry.</p>
 
 </td>
         </tr><tr id="RebootReason.HIGH_TEMPERATURE">
-            <td><code>HIGH_TEMPERATURE</code></td>
+            <td><h3 id="RebootReason.HIGH_TEMPERATURE" class="add-link hide-from-toc">HIGH_TEMPERATURE</h3></td>
             <td><code>11</code></td>
             <td><p>The device rebooted because it was determined to be too hot.</p>
 
 </td>
         </tr><tr id="RebootReason.SESSION_FAILURE">
-            <td><code>SESSION_FAILURE</code></td>
+            <td><h3 id="RebootReason.SESSION_FAILURE" class="add-link hide-from-toc">SESSION_FAILURE</h3></td>
             <td><code>12</code></td>
             <td><p>The device rebooted because of an issue with a session or because the session manager was
 unable to  recover from an error.</p>
 
 </td>
         </tr><tr id="RebootReason.SYSMGR_FAILURE">
-            <td><code>SYSMGR_FAILURE</code></td>
+            <td><h3 id="RebootReason.SYSMGR_FAILURE" class="add-link hide-from-toc">SYSMGR_FAILURE</h3></td>
             <td><code>15</code></td>
             <td><p>The device rebooted because the system manager (sysmgr) was unable to recover from an
 error.</p>
 
 </td>
         </tr><tr id="RebootReason.FACTORY_DATA_RESET">
-            <td><code>FACTORY_DATA_RESET</code></td>
+            <td><h3 id="RebootReason.FACTORY_DATA_RESET" class="add-link hide-from-toc">FACTORY_DATA_RESET</h3></td>
             <td><code>14</code></td>
             <td><p>The device rebooted following a data reset to factory defaults.
 See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.FactoryReset</a>.</p>
 
 </td>
         </tr><tr id="RebootReason.CRITICAL_COMPONENT_FAILURE">
-            <td><code>CRITICAL_COMPONENT_FAILURE</code></td>
+            <td><h3 id="RebootReason.CRITICAL_COMPONENT_FAILURE" class="add-link hide-from-toc">CRITICAL_COMPONENT_FAILURE</h3></td>
             <td><code>16</code></td>
             <td><p>The device rebooted because a critical component managed by sysmgr has failed.</p>
 
 </td>
         </tr><tr id="RebootReason.ZBI_SWAP">
-            <td><code>ZBI_SWAP</code></td>
+            <td><h3 id="RebootReason.ZBI_SWAP" class="add-link hide-from-toc">ZBI_SWAP</h3></td>
             <td><code>18</code></td>
             <td><p>The device rebooted to apply the swap of Zircon boot images.</p>
 
@@ -604,7 +604,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Annotations.annotations">
-            <td>1</td>
+            <td><h3 id="Annotations.annotations" class="add-link hide-from-toc">1</h3></td>
             <td><code>annotations</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[64]</code>
@@ -626,7 +626,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentData.namespace">
-            <td>1</td>
+            <td><h3 id="ComponentData.namespace" class="add-link hide-from-toc">1</h3></td>
             <td><code>namespace</code></td>
             <td>
                 <code>string[32]</code>
@@ -650,7 +650,7 @@ internal and subject to change for now.</li>
 
 </td>
         </tr><tr id="ComponentData.annotations">
-            <td>2</td>
+            <td><h3 id="ComponentData.annotations" class="add-link hide-from-toc">2</h3></td>
             <td><code>annotations</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[16]</code>
@@ -680,7 +680,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CrashReport.program_name">
-            <td>1</td>
+            <td><h3 id="CrashReport.program_name" class="add-link hide-from-toc">1</h3></td>
             <td><code>program_name</code></td>
             <td>
                 <code>string[1024]</code>
@@ -689,7 +689,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
 
 </td>
         </tr><tr id="CrashReport.program_uptime">
-            <td>6</td>
+            <td><h3 id="CrashReport.program_uptime" class="add-link hide-from-toc">6</h3></td>
             <td><code>program_uptime</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -698,7 +698,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
 
 </td>
         </tr><tr id="CrashReport.specific_report">
-            <td>2</td>
+            <td><h3 id="CrashReport.specific_report" class="add-link hide-from-toc">2</h3></td>
             <td><code>specific_report</code></td>
             <td>
                 <code><a class='link' href='#SpecificCrashReport'>SpecificCrashReport</a></code>
@@ -709,7 +709,7 @@ sent, e.g., a minidump.</p>
 
 </td>
         </tr><tr id="CrashReport.annotations">
-            <td>3</td>
+            <td><h3 id="CrashReport.annotations" class="add-link hide-from-toc">3</h3></td>
             <td><code>annotations</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[32]</code>
@@ -721,7 +721,7 @@ considered.</p>
 
 </td>
         </tr><tr id="CrashReport.attachments">
-            <td>4</td>
+            <td><h3 id="CrashReport.attachments" class="add-link hide-from-toc">4</h3></td>
             <td><code>attachments</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Attachment'>Attachment</a>&gt;[16]</code>
@@ -733,7 +733,7 @@ considered.</p>
 
 </td>
         </tr><tr id="CrashReport.event_id">
-            <td>5</td>
+            <td><h3 id="CrashReport.event_id" class="add-link hide-from-toc">5</h3></td>
             <td><code>event_id</code></td>
             <td>
                 <code>string[128]</code>
@@ -746,7 +746,7 @@ server causing a crash in a high-level UI widget.</p>
 
 </td>
         </tr><tr id="CrashReport.crash_signature">
-            <td>7</td>
+            <td><h3 id="CrashReport.crash_signature" class="add-link hide-from-toc">7</h3></td>
             <td><code>crash_signature</code></td>
             <td>
                 <code>string[128]</code>
@@ -762,7 +762,7 @@ ZX_ERR_INVALID_ARGS epitaph.</p>
 
 </td>
         </tr><tr id="CrashReport.is_fatal">
-            <td>8</td>
+            <td><h3 id="CrashReport.is_fatal" class="add-link hide-from-toc">8</h3></td>
             <td><code>is_fatal</code></td>
             <td>
                 <code>bool</code>
@@ -802,7 +802,7 @@ each corresponding to the field being set to true, set to false, or not set resp
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="CrashReportingProduct.name">
-            <td>1</td>
+            <td><h3 id="CrashReportingProduct.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -817,7 +817,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 
 </td>
         </tr><tr id="CrashReportingProduct.version">
-            <td>2</td>
+            <td><h3 id="CrashReportingProduct.version" class="add-link hide-from-toc">2</h3></td>
             <td><code>version</code></td>
             <td>
                 <code>string</code>
@@ -832,7 +832,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 
 </td>
         </tr><tr id="CrashReportingProduct.channel">
-            <td>3</td>
+            <td><h3 id="CrashReportingProduct.channel" class="add-link hide-from-toc">3</h3></td>
             <td><code>channel</code></td>
             <td>
                 <code>string</code>
@@ -855,7 +855,7 @@ characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GetAnnotationsParameters.collection_timeout_per_annotation">
-            <td>1</td>
+            <td><h3 id="GetAnnotationsParameters.collection_timeout_per_annotation" class="add-link hide-from-toc">1</h3></td>
             <td><code>collection_timeout_per_annotation</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -881,7 +881,7 @@ certain time.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="GetSnapshotParameters.collection_timeout_per_data">
-            <td>1</td>
+            <td><h3 id="GetSnapshotParameters.collection_timeout_per_data" class="add-link hide-from-toc">1</h3></td>
             <td><code>collection_timeout_per_data</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -897,7 +897,7 @@ the total time by using a timeout on the call to GetSnapshot() on their side.</p
 
 </td>
         </tr><tr id="GetSnapshotParameters.response_channel">
-            <td>2</td>
+            <td><h3 id="GetSnapshotParameters.response_channel" class="add-link hide-from-toc">2</h3></td>
             <td><code>response_channel</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
@@ -921,7 +921,7 @@ the client is on the host and does not support VMOs.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LastReboot.graceful">
-            <td>1</td>
+            <td><h3 id="LastReboot.graceful" class="add-link hide-from-toc">1</h3></td>
             <td><code>graceful</code></td>
             <td>
                 <code>bool</code>
@@ -937,7 +937,7 @@ always have a value this field is provided.</p>
 
 </td>
         </tr><tr id="LastReboot.reason">
-            <td>2</td>
+            <td><h3 id="LastReboot.reason" class="add-link hide-from-toc">2</h3></td>
             <td><code>reason</code></td>
             <td>
                 <code><a class='link' href='#RebootReason'>RebootReason</a></code>
@@ -946,7 +946,7 @@ always have a value this field is provided.</p>
 
 </td>
         </tr><tr id="LastReboot.uptime">
-            <td>3</td>
+            <td><h3 id="LastReboot.uptime" class="add-link hide-from-toc">3</h3></td>
             <td><code>uptime</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -968,7 +968,7 @@ always have a value this field is provided.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="NativeCrashReport.minidump">
-            <td>1</td>
+            <td><h3 id="NativeCrashReport.minidump" class="add-link hide-from-toc">1</h3></td>
             <td><code>minidump</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -977,7 +977,7 @@ always have a value this field is provided.</p>
 
 </td>
         </tr><tr id="NativeCrashReport.process_name">
-            <td>2</td>
+            <td><h3 id="NativeCrashReport.process_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>process_name</code></td>
             <td>
                 <code>string[64]</code>
@@ -986,7 +986,7 @@ always have a value this field is provided.</p>
 
 </td>
         </tr><tr id="NativeCrashReport.process_koid">
-            <td>3</td>
+            <td><h3 id="NativeCrashReport.process_koid" class="add-link hide-from-toc">3</h3></td>
             <td><code>process_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -995,7 +995,7 @@ always have a value this field is provided.</p>
 
 </td>
         </tr><tr id="NativeCrashReport.thread_name">
-            <td>4</td>
+            <td><h3 id="NativeCrashReport.thread_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>thread_name</code></td>
             <td>
                 <code>string[64]</code>
@@ -1004,7 +1004,7 @@ always have a value this field is provided.</p>
 
 </td>
         </tr><tr id="NativeCrashReport.thread_koid">
-            <td>5</td>
+            <td><h3 id="NativeCrashReport.thread_koid" class="add-link hide-from-toc">5</h3></td>
             <td><code>thread_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -1026,7 +1026,7 @@ always have a value this field is provided.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RuntimeCrashReport.exception_type">
-            <td>1</td>
+            <td><h3 id="RuntimeCrashReport.exception_type" class="add-link hide-from-toc">1</h3></td>
             <td><code>exception_type</code></td>
             <td>
                 <code>string[128]</code>
@@ -1035,7 +1035,7 @@ always have a value this field is provided.</p>
 
 </td>
         </tr><tr id="RuntimeCrashReport.exception_message">
-            <td>2</td>
+            <td><h3 id="RuntimeCrashReport.exception_message" class="add-link hide-from-toc">2</h3></td>
             <td><code>exception_message</code></td>
             <td>
                 <code>string[2048]</code>
@@ -1044,7 +1044,7 @@ always have a value this field is provided.</p>
 
 </td>
         </tr><tr id="RuntimeCrashReport.exception_stack_trace">
-            <td>3</td>
+            <td><h3 id="RuntimeCrashReport.exception_stack_trace" class="add-link hide-from-toc">3</h3></td>
             <td><code>exception_stack_trace</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -1068,7 +1068,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Snapshot.archive">
-            <td>1</td>
+            <td><h3 id="Snapshot.archive" class="add-link hide-from-toc">1</h3></td>
             <td><code>archive</code></td>
             <td>
                 <code><a class='link' href='#Attachment'>Attachment</a></code>
@@ -1081,7 +1081,7 @@ version, etc.) and one file per attachment (logs, Inspect data, etc.).</p>
 
 </td>
         </tr><tr id="Snapshot.annotations">
-            <td>2</td>
+            <td><h3 id="Snapshot.annotations" class="add-link hide-from-toc">2</h3></td>
             <td><code>annotations</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[64]</code>
@@ -1103,8 +1103,8 @@ separately to index or augment them so we provide them separately as well.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CrashReporter_File_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="CrashReporter_File_Result.response">
+            <td><h3 id="CrashReporter_File_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CrashReporter_File_Response'>CrashReporter_File_Response</a></code>
@@ -1112,7 +1112,7 @@ separately to index or augment them so we provide them separately as well.</p>
             <td>
 </td>
         </tr><tr id="CrashReporter_File_Result.err">
-            <td>2</td>
+            <td><h3 id="CrashReporter_File_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1130,8 +1130,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SpecificCrashReport.">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SpecificCrashReport.">
+            <td><h3 id="SpecificCrashReport." class="add-link hide-from-toc">1</h3></td>
             <td><code></code></td>
             <td>
                 <code></code>
@@ -1139,7 +1139,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td>
 </td>
         </tr><tr id="SpecificCrashReport.native">
-            <td>2</td>
+            <td><h3 id="SpecificCrashReport.native" class="add-link hide-from-toc">2</h3></td>
             <td><code>native</code></td>
             <td>
                 <code><a class='link' href='#NativeCrashReport'>NativeCrashReport</a></code>
@@ -1148,7 +1148,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 
 </td>
         </tr><tr id="SpecificCrashReport.dart">
-            <td>3</td>
+            <td><h3 id="SpecificCrashReport.dart" class="add-link hide-from-toc">3</h3></td>
             <td><code>dart</code></td>
             <td>
                 <code><a class='link' href='#RuntimeCrashReport'>RuntimeCrashReport</a></code>

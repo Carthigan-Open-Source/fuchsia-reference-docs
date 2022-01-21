@@ -921,38 +921,38 @@ in comments.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INVALID_HANDLE">
-            <td><code>INVALID_HANDLE</code></td>
+            <td><h3 id="Error.INVALID_HANDLE" class="add-link hide-from-toc">INVALID_HANDLE</h3></td>
             <td><code>1</code></td>
             <td><p>The attribute indicated by the handle is invalid. It may have been removed.</p>
 <p>This may be returned by a LocalService method.</p>
 
 </td>
         </tr><tr id="Error.READ_NOT_PERMITTED">
-            <td><code>READ_NOT_PERMITTED</code></td>
+            <td><h3 id="Error.READ_NOT_PERMITTED" class="add-link hide-from-toc">READ_NOT_PERMITTED</h3></td>
             <td><code>2</code></td>
             <td><p>This attribute is not readable.</p>
 
 </td>
         </tr><tr id="Error.WRITE_NOT_PERMITTED">
-            <td><code>WRITE_NOT_PERMITTED</code></td>
+            <td><h3 id="Error.WRITE_NOT_PERMITTED" class="add-link hide-from-toc">WRITE_NOT_PERMITTED</h3></td>
             <td><code>3</code></td>
             <td><p>This attribute is not writable.</p>
 
 </td>
         </tr><tr id="Error.INVALID_PDU">
-            <td><code>INVALID_PDU</code></td>
+            <td><h3 id="Error.INVALID_PDU" class="add-link hide-from-toc">INVALID_PDU</h3></td>
             <td><code>4</code></td>
             <td><p>Indicates that the response received from the server was invalid.</p>
 
 </td>
         </tr><tr id="Error.INSUFFICIENT_AUTHENTICATION">
-            <td><code>INSUFFICIENT_AUTHENTICATION</code></td>
+            <td><h3 id="Error.INSUFFICIENT_AUTHENTICATION" class="add-link hide-from-toc">INSUFFICIENT_AUTHENTICATION</h3></td>
             <td><code>5</code></td>
             <td><p>This attribute requires authentication, but the client is not authenticated.</p>
 
 </td>
         </tr><tr id="Error.INVALID_OFFSET">
-            <td><code>INVALID_OFFSET</code></td>
+            <td><h3 id="Error.INVALID_OFFSET" class="add-link hide-from-toc">INVALID_OFFSET</h3></td>
             <td><code>7</code></td>
             <td><p>Indicates that the offset used in a read or write request exceeds the
 bounds of the value.</p>
@@ -960,19 +960,19 @@ bounds of the value.</p>
 
 </td>
         </tr><tr id="Error.INSUFFICIENT_AUTHORIZATION">
-            <td><code>INSUFFICIENT_AUTHORIZATION</code></td>
+            <td><h3 id="Error.INSUFFICIENT_AUTHORIZATION" class="add-link hide-from-toc">INSUFFICIENT_AUTHORIZATION</h3></td>
             <td><code>8</code></td>
             <td><p>This attribute requires authorization, but the client is not authorized.</p>
 
 </td>
         </tr><tr id="Error.INSUFFICIENT_ENCRYPTION_KEY_SIZE">
-            <td><code>INSUFFICIENT_ENCRYPTION_KEY_SIZE</code></td>
+            <td><h3 id="Error.INSUFFICIENT_ENCRYPTION_KEY_SIZE" class="add-link hide-from-toc">INSUFFICIENT_ENCRYPTION_KEY_SIZE</h3></td>
             <td><code>12</code></td>
             <td><p>This attribute requires a connection encrypted by a larger encryption key.</p>
 
 </td>
         </tr><tr id="Error.INVALID_ATTRIBUTE_VALUE_LENGTH">
-            <td><code>INVALID_ATTRIBUTE_VALUE_LENGTH</code></td>
+            <td><h3 id="Error.INVALID_ATTRIBUTE_VALUE_LENGTH" class="add-link hide-from-toc">INVALID_ATTRIBUTE_VALUE_LENGTH</h3></td>
             <td><code>13</code></td>
             <td><p>Indicates that the value given in a write request would exceed the maximum
 length allowed for the destionation characteristic or descriptor.</p>
@@ -980,7 +980,7 @@ length allowed for the destionation characteristic or descriptor.</p>
 
 </td>
         </tr><tr id="Error.UNLIKELY_ERROR">
-            <td><code>UNLIKELY_ERROR</code></td>
+            <td><h3 id="Error.UNLIKELY_ERROR" class="add-link hide-from-toc">UNLIKELY_ERROR</h3></td>
             <td><code>14</code></td>
             <td><p>A general error occurred that can not be classified as one of the more
 specific errors.</p>
@@ -988,27 +988,27 @@ specific errors.</p>
 
 </td>
         </tr><tr id="Error.INSUFFICIENT_ENCRYPTION">
-            <td><code>INSUFFICIENT_ENCRYPTION</code></td>
+            <td><h3 id="Error.INSUFFICIENT_ENCRYPTION" class="add-link hide-from-toc">INSUFFICIENT_ENCRYPTION</h3></td>
             <td><code>15</code></td>
             <td><p>This attribute requires encryption, but the connection is not encrypted.</p>
 
 </td>
         </tr><tr id="Error.INSUFFICIENT_RESOURCES">
-            <td><code>INSUFFICIENT_RESOURCES</code></td>
+            <td><h3 id="Error.INSUFFICIENT_RESOURCES" class="add-link hide-from-toc">INSUFFICIENT_RESOURCES</h3></td>
             <td><code>17</code></td>
             <td><p>The server had insufficient resources to complete the task.</p>
 <p>This may be returned by a LocalService method.</p>
 
 </td>
         </tr><tr id="Error.VALUE_NOT_ALLOWED">
-            <td><code>VALUE_NOT_ALLOWED</code></td>
+            <td><h3 id="Error.VALUE_NOT_ALLOWED" class="add-link hide-from-toc">VALUE_NOT_ALLOWED</h3></td>
             <td><code>19</code></td>
             <td><p>The value was not allowed.</p>
 <p>This may be returned by a LocalService method.</p>
 
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_80">
-            <td><code>APPLICATION_ERROR_80</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_80" class="add-link hide-from-toc">APPLICATION_ERROR_80</h3></td>
             <td><code>128</code></td>
             <td><p>Application Errors.  The uses of these are specified at the application
 level.</p>
@@ -1016,194 +1016,194 @@ level.</p>
 
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_81">
-            <td><code>APPLICATION_ERROR_81</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_81" class="add-link hide-from-toc">APPLICATION_ERROR_81</h3></td>
             <td><code>129</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_82">
-            <td><code>APPLICATION_ERROR_82</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_82" class="add-link hide-from-toc">APPLICATION_ERROR_82</h3></td>
             <td><code>130</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_83">
-            <td><code>APPLICATION_ERROR_83</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_83" class="add-link hide-from-toc">APPLICATION_ERROR_83</h3></td>
             <td><code>131</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_84">
-            <td><code>APPLICATION_ERROR_84</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_84" class="add-link hide-from-toc">APPLICATION_ERROR_84</h3></td>
             <td><code>132</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_85">
-            <td><code>APPLICATION_ERROR_85</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_85" class="add-link hide-from-toc">APPLICATION_ERROR_85</h3></td>
             <td><code>133</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_86">
-            <td><code>APPLICATION_ERROR_86</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_86" class="add-link hide-from-toc">APPLICATION_ERROR_86</h3></td>
             <td><code>134</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_87">
-            <td><code>APPLICATION_ERROR_87</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_87" class="add-link hide-from-toc">APPLICATION_ERROR_87</h3></td>
             <td><code>135</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_88">
-            <td><code>APPLICATION_ERROR_88</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_88" class="add-link hide-from-toc">APPLICATION_ERROR_88</h3></td>
             <td><code>136</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_89">
-            <td><code>APPLICATION_ERROR_89</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_89" class="add-link hide-from-toc">APPLICATION_ERROR_89</h3></td>
             <td><code>137</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_8A">
-            <td><code>APPLICATION_ERROR_8A</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_8A" class="add-link hide-from-toc">APPLICATION_ERROR_8A</h3></td>
             <td><code>138</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_8B">
-            <td><code>APPLICATION_ERROR_8B</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_8B" class="add-link hide-from-toc">APPLICATION_ERROR_8B</h3></td>
             <td><code>139</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_8C">
-            <td><code>APPLICATION_ERROR_8C</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_8C" class="add-link hide-from-toc">APPLICATION_ERROR_8C</h3></td>
             <td><code>140</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_8D">
-            <td><code>APPLICATION_ERROR_8D</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_8D" class="add-link hide-from-toc">APPLICATION_ERROR_8D</h3></td>
             <td><code>141</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_8E">
-            <td><code>APPLICATION_ERROR_8E</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_8E" class="add-link hide-from-toc">APPLICATION_ERROR_8E</h3></td>
             <td><code>142</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_8F">
-            <td><code>APPLICATION_ERROR_8F</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_8F" class="add-link hide-from-toc">APPLICATION_ERROR_8F</h3></td>
             <td><code>143</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_90">
-            <td><code>APPLICATION_ERROR_90</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_90" class="add-link hide-from-toc">APPLICATION_ERROR_90</h3></td>
             <td><code>144</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_91">
-            <td><code>APPLICATION_ERROR_91</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_91" class="add-link hide-from-toc">APPLICATION_ERROR_91</h3></td>
             <td><code>145</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_92">
-            <td><code>APPLICATION_ERROR_92</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_92" class="add-link hide-from-toc">APPLICATION_ERROR_92</h3></td>
             <td><code>146</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_93">
-            <td><code>APPLICATION_ERROR_93</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_93" class="add-link hide-from-toc">APPLICATION_ERROR_93</h3></td>
             <td><code>147</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_94">
-            <td><code>APPLICATION_ERROR_94</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_94" class="add-link hide-from-toc">APPLICATION_ERROR_94</h3></td>
             <td><code>148</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_95">
-            <td><code>APPLICATION_ERROR_95</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_95" class="add-link hide-from-toc">APPLICATION_ERROR_95</h3></td>
             <td><code>149</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_96">
-            <td><code>APPLICATION_ERROR_96</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_96" class="add-link hide-from-toc">APPLICATION_ERROR_96</h3></td>
             <td><code>150</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_97">
-            <td><code>APPLICATION_ERROR_97</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_97" class="add-link hide-from-toc">APPLICATION_ERROR_97</h3></td>
             <td><code>151</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_98">
-            <td><code>APPLICATION_ERROR_98</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_98" class="add-link hide-from-toc">APPLICATION_ERROR_98</h3></td>
             <td><code>152</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_99">
-            <td><code>APPLICATION_ERROR_99</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_99" class="add-link hide-from-toc">APPLICATION_ERROR_99</h3></td>
             <td><code>153</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_9A">
-            <td><code>APPLICATION_ERROR_9A</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_9A" class="add-link hide-from-toc">APPLICATION_ERROR_9A</h3></td>
             <td><code>154</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_9B">
-            <td><code>APPLICATION_ERROR_9B</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_9B" class="add-link hide-from-toc">APPLICATION_ERROR_9B</h3></td>
             <td><code>155</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_9C">
-            <td><code>APPLICATION_ERROR_9C</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_9C" class="add-link hide-from-toc">APPLICATION_ERROR_9C</h3></td>
             <td><code>156</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_9D">
-            <td><code>APPLICATION_ERROR_9D</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_9D" class="add-link hide-from-toc">APPLICATION_ERROR_9D</h3></td>
             <td><code>157</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_9E">
-            <td><code>APPLICATION_ERROR_9E</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_9E" class="add-link hide-from-toc">APPLICATION_ERROR_9E</h3></td>
             <td><code>158</code></td>
             <td>
 </td>
         </tr><tr id="Error.APPLICATION_ERROR_9F">
-            <td><code>APPLICATION_ERROR_9F</code></td>
+            <td><h3 id="Error.APPLICATION_ERROR_9F" class="add-link hide-from-toc">APPLICATION_ERROR_9F</h3></td>
             <td><code>159</code></td>
             <td>
 </td>
         </tr><tr id="Error.WRITE_REQUEST_REJECTED">
-            <td><code>WRITE_REQUEST_REJECTED</code></td>
+            <td><h3 id="Error.WRITE_REQUEST_REJECTED" class="add-link hide-from-toc">WRITE_REQUEST_REJECTED</h3></td>
             <td><code>252</code></td>
             <td><p>Write request was rejected at the profile or service level.</p>
 
 </td>
         </tr><tr id="Error.CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED">
-            <td><code>CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED</code></td>
+            <td><h3 id="Error.CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED" class="add-link hide-from-toc">CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED</h3></td>
             <td><code>253</code></td>
             <td><p>The Client Characteristic Configuration Descriptor was improperly
 configured.</p>
 
 </td>
         </tr><tr id="Error.PROCEDURE_ALREADY_IN_PROGRESS">
-            <td><code>PROCEDURE_ALREADY_IN_PROGRESS</code></td>
+            <td><h3 id="Error.PROCEDURE_ALREADY_IN_PROGRESS" class="add-link hide-from-toc">PROCEDURE_ALREADY_IN_PROGRESS</h3></td>
             <td><code>254</code></td>
             <td><p>Profile or service procedure already in progress.</p>
 
 </td>
         </tr><tr id="Error.OUT_OF_RANGE">
-            <td><code>OUT_OF_RANGE</code></td>
+            <td><h3 id="Error.OUT_OF_RANGE" class="add-link hide-from-toc">OUT_OF_RANGE</h3></td>
             <td><code>255</code></td>
             <td><p>A value was out of range at the profile or service level.</p>
 
 </td>
         </tr><tr id="Error.INVALID_PARAMETERS">
-            <td><code>INVALID_PARAMETERS</code></td>
+            <td><h3 id="Error.INVALID_PARAMETERS" class="add-link hide-from-toc">INVALID_PARAMETERS</h3></td>
             <td><code>257</code></td>
             <td><p>One or more of the FIDL call parameters are invalid. See the parameter
 documentation.</p>
 
 </td>
         </tr><tr id="Error.TOO_MANY_RESULTS">
-            <td><code>TOO_MANY_RESULTS</code></td>
+            <td><h3 id="Error.TOO_MANY_RESULTS" class="add-link hide-from-toc">TOO_MANY_RESULTS</h3></td>
             <td><code>258</code></td>
             <td><p>Indicates that more results were read than can fit in a FIDL response.
 Consider reading attributes individually.</p>
@@ -1222,13 +1222,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PublishServiceError.INVALID_LOCAL_SERVICE">
-            <td><code>INVALID_LOCAL_SERVICE</code></td>
+            <td><h3 id="PublishServiceError.INVALID_LOCAL_SERVICE" class="add-link hide-from-toc">INVALID_LOCAL_SERVICE</h3></td>
             <td><code>1</code></td>
             <td><p>The provided LocalService client_end was not a valid instance of the protocol.</p>
 
 </td>
         </tr><tr id="PublishServiceError.INVALID_UUID">
-            <td><code>INVALID_UUID</code></td>
+            <td><h3 id="PublishServiceError.INVALID_UUID" class="add-link hide-from-toc">INVALID_UUID</h3></td>
             <td><code>2</code></td>
             <td><p>Invalid service UUID provided.</p>
 
@@ -1247,7 +1247,7 @@ descriptors to the server.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WriteMode.DEFAULT">
-            <td><code>DEFAULT</code></td>
+            <td><h3 id="WriteMode.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
             <td><code>1</code></td>
             <td><p>In <code>DEFAULT</code> mode, wait for a response from the server before returning
 and do not verify the echo response.
@@ -1255,7 +1255,7 @@ Supported for both characteristics and descriptors.</p>
 
 </td>
         </tr><tr id="WriteMode.RELIABLE">
-            <td><code>RELIABLE</code></td>
+            <td><h3 id="WriteMode.RELIABLE" class="add-link hide-from-toc">RELIABLE</h3></td>
             <td><code>2</code></td>
             <td><p>In <code>RELIABLE</code> mode, every value blob is verified against an echo
 response from the server. The procedure is aborted if a value blob has
@@ -1264,7 +1264,7 @@ Only supported for characteristics.</p>
 
 </td>
         </tr><tr id="WriteMode.WITHOUT_RESPONSE">
-            <td><code>WITHOUT_RESPONSE</code></td>
+            <td><h3 id="WriteMode.WITHOUT_RESPONSE" class="add-link hide-from-toc">WITHOUT_RESPONSE</h3></td>
             <td><code>3</code></td>
             <td><p>In <code>WITHOUT_RESPONSE</code> mode, delivery will not be confirmed before
 returning. Writing without a response is only supported for short
@@ -1293,7 +1293,7 @@ Only supported for characteristics.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AttributePermissions.read">
-            <td>1</td>
+            <td><h3 id="AttributePermissions.read" class="add-link hide-from-toc">1</h3></td>
             <td><code>read</code></td>
             <td>
                 <code><a class='link' href='#SecurityRequirements'>SecurityRequirements</a></code>
@@ -1304,7 +1304,7 @@ the permissions specified in the SecurityRequirements table are satisfied.</p>
 
 </td>
         </tr><tr id="AttributePermissions.write">
-            <td>2</td>
+            <td><h3 id="AttributePermissions.write" class="add-link hide-from-toc">2</h3></td>
             <td><code>write</code></td>
             <td>
                 <code><a class='link' href='#SecurityRequirements'>SecurityRequirements</a></code>
@@ -1315,7 +1315,7 @@ if the permissions specified in the SecurityRequirements table are satisfied.</p
 
 </td>
         </tr><tr id="AttributePermissions.update">
-            <td>3</td>
+            <td><h3 id="AttributePermissions.update" class="add-link hide-from-toc">3</h3></td>
             <td><code>update</code></td>
             <td>
                 <code><a class='link' href='#SecurityRequirements'>SecurityRequirements</a></code>
@@ -1343,7 +1343,7 @@ must be left as null.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Characteristic.handle">
-            <td>1</td>
+            <td><h3 id="Characteristic.handle" class="add-link hide-from-toc">1</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
@@ -1355,7 +1355,7 @@ all characteristic and descriptor handles in this service.</p>
 
 </td>
         </tr><tr id="Characteristic.type">
-            <td>2</td>
+            <td><h3 id="Characteristic.type" class="add-link hide-from-toc">2</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
@@ -1365,7 +1365,7 @@ Always present. Mandatory for local characteristics.</p>
 
 </td>
         </tr><tr id="Characteristic.properties">
-            <td>3</td>
+            <td><h3 id="Characteristic.properties" class="add-link hide-from-toc">3</h3></td>
             <td><code>properties</code></td>
             <td>
                 <code>uint32</code>
@@ -1376,7 +1376,7 @@ Always present. Mandatory for local characteristics.</p>
 
 </td>
         </tr><tr id="Characteristic.permissions">
-            <td>4</td>
+            <td><h3 id="Characteristic.permissions" class="add-link hide-from-toc">4</h3></td>
             <td><code>permissions</code></td>
             <td>
                 <code><a class='link' href='#AttributePermissions'>AttributePermissions</a></code>
@@ -1388,7 +1388,7 @@ discovered via read and write requests.</p>
 
 </td>
         </tr><tr id="Characteristic.descriptors">
-            <td>5</td>
+            <td><h3 id="Characteristic.descriptors" class="add-link hide-from-toc">5</h3></td>
             <td><code>descriptors</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Descriptor'>Descriptor</a>&gt;[65532]</code>
@@ -1411,7 +1411,7 @@ Present only if non-empty. Optional for local characteristics.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Descriptor.handle">
-            <td>1</td>
+            <td><h3 id="Descriptor.handle" class="add-link hide-from-toc">1</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
@@ -1423,7 +1423,7 @@ across all characteristic and descriptor handles in this service.</p>
 
 </td>
         </tr><tr id="Descriptor.type">
-            <td>2</td>
+            <td><h3 id="Descriptor.type" class="add-link hide-from-toc">2</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
@@ -1433,7 +1433,7 @@ Always present. For local descriptors, this value is mandatory.</p>
 
 </td>
         </tr><tr id="Descriptor.permissions">
-            <td>3</td>
+            <td><h3 id="Descriptor.permissions" class="add-link hide-from-toc">3</h3></td>
             <td><code>permissions</code></td>
             <td>
                 <code><a class='link' href='#AttributePermissions'>AttributePermissions</a></code>
@@ -1460,7 +1460,7 @@ message (longer than 22 bytes).</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LongReadOptions.offset">
-            <td>1</td>
+            <td><h3 id="LongReadOptions.offset" class="add-link hide-from-toc">1</h3></td>
             <td><code>offset</code></td>
             <td>
                 <code>uint16</code>
@@ -1471,7 +1471,7 @@ Default: 0</p>
 
 </td>
         </tr><tr id="LongReadOptions.max_bytes">
-            <td>2</td>
+            <td><h3 id="LongReadOptions.max_bytes" class="add-link hide-from-toc">2</h3></td>
             <td><code>max_bytes</code></td>
             <td>
                 <code>uint16</code>
@@ -1495,7 +1495,7 @@ Default: <code>MAX_VALUE_LENGTH</code></p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReadByTypeResult.handle">
-            <td>1</td>
+            <td><h3 id="ReadByTypeResult.handle" class="add-link hide-from-toc">1</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
@@ -1504,7 +1504,7 @@ Default: <code>MAX_VALUE_LENGTH</code></p>
 
 </td>
         </tr><tr id="ReadByTypeResult.value">
-            <td>2</td>
+            <td><h3 id="ReadByTypeResult.value" class="add-link hide-from-toc">2</h3></td>
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#ReadValue'>ReadValue</a></code>
@@ -1513,7 +1513,7 @@ Default: <code>MAX_VALUE_LENGTH</code></p>
 
 </td>
         </tr><tr id="ReadByTypeResult.error">
-            <td>3</td>
+            <td><h3 id="ReadByTypeResult.error" class="add-link hide-from-toc">3</h3></td>
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1535,7 +1535,7 @@ Default: <code>MAX_VALUE_LENGTH</code></p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ReadValue.handle">
-            <td>1</td>
+            <td><h3 id="ReadValue.handle" class="add-link hide-from-toc">1</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
@@ -1544,7 +1544,7 @@ Default: <code>MAX_VALUE_LENGTH</code></p>
 
 </td>
         </tr><tr id="ReadValue.value">
-            <td>2</td>
+            <td><h3 id="ReadValue.value" class="add-link hide-from-toc">2</h3></td>
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[512]</code>
@@ -1553,7 +1553,7 @@ Default: <code>MAX_VALUE_LENGTH</code></p>
 
 </td>
         </tr><tr id="ReadValue.maybe_truncated">
-            <td>3</td>
+            <td><h3 id="ReadValue.maybe_truncated" class="add-link hide-from-toc">3</h3></td>
             <td><code>maybe_truncated</code></td>
             <td>
                 <code>bool</code>
@@ -1579,7 +1579,7 @@ be assigned to a specific access permission.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SecurityRequirements.encryption_required">
-            <td>1</td>
+            <td><h3 id="SecurityRequirements.encryption_required" class="add-link hide-from-toc">1</h3></td>
             <td><code>encryption_required</code></td>
             <td>
                 <code>bool</code>
@@ -1588,7 +1588,7 @@ be assigned to a specific access permission.</p>
 
 </td>
         </tr><tr id="SecurityRequirements.authentication_required">
-            <td>2</td>
+            <td><h3 id="SecurityRequirements.authentication_required" class="add-link hide-from-toc">2</h3></td>
             <td><code>authentication_required</code></td>
             <td>
                 <code>bool</code>
@@ -1598,7 +1598,7 @@ attribute.</p>
 
 </td>
         </tr><tr id="SecurityRequirements.authorization_required">
-            <td>3</td>
+            <td><h3 id="SecurityRequirements.authorization_required" class="add-link hide-from-toc">3</h3></td>
             <td><code>authorization_required</code></td>
             <td>
                 <code>bool</code>
@@ -1621,7 +1621,7 @@ attribute.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ServiceInfo.handle">
-            <td>1</td>
+            <td><h3 id="ServiceInfo.handle" class="add-link hide-from-toc">1</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
@@ -1631,7 +1631,7 @@ a remote service. Ignored if present for local services.</p>
 
 </td>
         </tr><tr id="ServiceInfo.primary">
-            <td>2</td>
+            <td><h3 id="ServiceInfo.primary" class="add-link hide-from-toc">2</h3></td>
             <td><code>primary</code></td>
             <td>
                 <code>bool</code>
@@ -1642,7 +1642,7 @@ Default: true</p>
 
 </td>
         </tr><tr id="ServiceInfo.type">
-            <td>3</td>
+            <td><h3 id="ServiceInfo.type" class="add-link hide-from-toc">3</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
@@ -1653,7 +1653,7 @@ Always present for remote services. Required for local services.</p>
 
 </td>
         </tr><tr id="ServiceInfo.characteristics">
-            <td>4</td>
+            <td><h3 id="ServiceInfo.characteristics" class="add-link hide-from-toc">4</h3></td>
             <td><code>characteristics</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;[32767]</code>
@@ -1663,7 +1663,7 @@ Required for local services. Never present for remote services.</p>
 
 </td>
         </tr><tr id="ServiceInfo.includes">
-            <td>5</td>
+            <td><h3 id="ServiceInfo.includes" class="add-link hide-from-toc">5</h3></td>
             <td><code>includes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Handle'>Handle</a>&gt;[65535]</code>
@@ -1686,7 +1686,7 @@ Optional for local services. Never present for remote services.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ValueChangedParameters.peer_ids">
-            <td>1</td>
+            <td><h3 id="ValueChangedParameters.peer_ids" class="add-link hide-from-toc">1</h3></td>
             <td><code>peer_ids</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a>&gt;</code>
@@ -1697,7 +1697,7 @@ If empty/not present, all peers are signalled.</p>
 
 </td>
         </tr><tr id="ValueChangedParameters.handle">
-            <td>2</td>
+            <td><h3 id="ValueChangedParameters.handle" class="add-link hide-from-toc">2</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
@@ -1707,7 +1707,7 @@ Mandatory.</p>
 
 </td>
         </tr><tr id="ValueChangedParameters.value">
-            <td>3</td>
+            <td><h3 id="ValueChangedParameters.value" class="add-link hide-from-toc">3</h3></td>
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[512]</code>
@@ -1731,7 +1731,7 @@ to a server.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="WriteOptions.write_mode">
-            <td>1</td>
+            <td><h3 id="WriteOptions.write_mode" class="add-link hide-from-toc">1</h3></td>
             <td><code>write_mode</code></td>
             <td>
                 <code><a class='link' href='#WriteMode'>WriteMode</a></code>
@@ -1743,7 +1743,7 @@ Default: <a class='link' href='#WriteMode.DEFAULT'>WriteMode.DEFAULT</a></p>
 
 </td>
         </tr><tr id="WriteOptions.offset">
-            <td>2</td>
+            <td><h3 id="WriteOptions.offset" class="add-link hide-from-toc">2</h3></td>
             <td><code>offset</code></td>
             <td>
                 <code>uint16</code>
@@ -1768,7 +1768,7 @@ Default: 0</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="WriteValueParameters.peer_id">
-            <td>1</td>
+            <td><h3 id="WriteValueParameters.peer_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>peer_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
@@ -1778,7 +1778,7 @@ Always present.</p>
 
 </td>
         </tr><tr id="WriteValueParameters.handle">
-            <td>2</td>
+            <td><h3 id="WriteValueParameters.handle" class="add-link hide-from-toc">2</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
@@ -1788,7 +1788,7 @@ Always present.</p>
 
 </td>
         </tr><tr id="WriteValueParameters.offset">
-            <td>3</td>
+            <td><h3 id="WriteValueParameters.offset" class="add-link hide-from-toc">3</h3></td>
             <td><code>offset</code></td>
             <td>
                 <code>uint32</code>
@@ -1800,7 +1800,7 @@ Always present.</p>
 
 </td>
         </tr><tr id="WriteValueParameters.value">
-            <td>4</td>
+            <td><h3 id="WriteValueParameters.value" class="add-link hide-from-toc">4</h3></td>
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[512]</code>
@@ -1821,8 +1821,8 @@ Always present. May be the empty string.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LocalService_ReadValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LocalService_ReadValue_Result.response">
+            <td><h3 id="LocalService_ReadValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LocalService_ReadValue_Response'>LocalService_ReadValue_Response</a></code>
@@ -1830,7 +1830,7 @@ Always present. May be the empty string.</p>
             <td>
 </td>
         </tr><tr id="LocalService_ReadValue_Result.err">
-            <td>2</td>
+            <td><h3 id="LocalService_ReadValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1845,8 +1845,8 @@ Always present. May be the empty string.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LocalService_WriteValue_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LocalService_WriteValue_Result.response">
+            <td><h3 id="LocalService_WriteValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LocalService_WriteValue_Response'>LocalService_WriteValue_Response</a></code>
@@ -1854,7 +1854,7 @@ Always present. May be the empty string.</p>
             <td>
 </td>
         </tr><tr id="LocalService_WriteValue_Result.err">
-            <td>2</td>
+            <td><h3 id="LocalService_WriteValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1871,8 +1871,8 @@ value from a server.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ReadOptions.short_read">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ReadOptions.short_read">
+            <td><h3 id="ReadOptions.short_read" class="add-link hide-from-toc">1</h3></td>
             <td><code>short_read</code></td>
             <td>
                 <code><a class='link' href='#ShortReadOptions'>ShortReadOptions</a></code>
@@ -1883,7 +1883,7 @@ Most reads in GATT services are short reads (&lt;= 22 bytes).</p>
 
 </td>
         </tr><tr id="ReadOptions.long_read">
-            <td>2</td>
+            <td><h3 id="ReadOptions.long_read" class="add-link hide-from-toc">2</h3></td>
             <td><code>long_read</code></td>
             <td>
                 <code><a class='link' href='#LongReadOptions'>LongReadOptions</a></code>
@@ -1901,8 +1901,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadByType_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadByType_Result.response">
+            <td><h3 id="RemoteService_ReadByType_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadByType_Response'>RemoteService_ReadByType_Response</a></code>
@@ -1910,7 +1910,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_ReadByType_Result.err">
-            <td>2</td>
+            <td><h3 id="RemoteService_ReadByType_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1925,8 +1925,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadCharacteristic_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadCharacteristic_Result.response">
+            <td><h3 id="RemoteService_ReadCharacteristic_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadCharacteristic_Response'>RemoteService_ReadCharacteristic_Response</a></code>
@@ -1934,7 +1934,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_ReadCharacteristic_Result.err">
-            <td>2</td>
+            <td><h3 id="RemoteService_ReadCharacteristic_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1949,8 +1949,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadDescriptor_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadDescriptor_Result.response">
+            <td><h3 id="RemoteService_ReadDescriptor_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadDescriptor_Response'>RemoteService_ReadDescriptor_Response</a></code>
@@ -1958,7 +1958,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_ReadDescriptor_Result.err">
-            <td>2</td>
+            <td><h3 id="RemoteService_ReadDescriptor_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1973,8 +1973,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_RegisterCharacteristicNotifier_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_RegisterCharacteristicNotifier_Result.response">
+            <td><h3 id="RemoteService_RegisterCharacteristicNotifier_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_RegisterCharacteristicNotifier_Response'>RemoteService_RegisterCharacteristicNotifier_Response</a></code>
@@ -1982,7 +1982,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_RegisterCharacteristicNotifier_Result.err">
-            <td>2</td>
+            <td><h3 id="RemoteService_RegisterCharacteristicNotifier_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1997,8 +1997,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_WriteCharacteristic_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_WriteCharacteristic_Result.response">
+            <td><h3 id="RemoteService_WriteCharacteristic_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_WriteCharacteristic_Response'>RemoteService_WriteCharacteristic_Response</a></code>
@@ -2006,7 +2006,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_WriteCharacteristic_Result.err">
-            <td>2</td>
+            <td><h3 id="RemoteService_WriteCharacteristic_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2021,8 +2021,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_WriteDescriptor_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_WriteDescriptor_Result.response">
+            <td><h3 id="RemoteService_WriteDescriptor_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_WriteDescriptor_Response'>RemoteService_WriteDescriptor_Response</a></code>
@@ -2030,7 +2030,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="RemoteService_WriteDescriptor_Result.err">
-            <td>2</td>
+            <td><h3 id="RemoteService_WriteDescriptor_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2045,8 +2045,8 @@ Default: A short read will be performed.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_PublishService_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_PublishService_Result.response">
+            <td><h3 id="Server_PublishService_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_PublishService_Response'>Server_PublishService_Response</a></code>
@@ -2054,7 +2054,7 @@ Default: A short read will be performed.</p>
             <td>
 </td>
         </tr><tr id="Server_PublishService_Result.err">
-            <td>2</td>
+            <td><h3 id="Server_PublishService_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PublishServiceError'>PublishServiceError</a></code>
@@ -2079,47 +2079,47 @@ GATT procedures that are allowed for a particular characteristic.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CharacteristicPropertyBits.BROADCAST">
-            <td>BROADCAST</td>
+            <td><h3 id="CharacteristicPropertyBits.BROADCAST" class="add-link hide-from-toc">BROADCAST</h3></td>
             <td>1</td>
             <td>
 </td>
         </tr><tr id="CharacteristicPropertyBits.READ">
-            <td>READ</td>
+            <td><h3 id="CharacteristicPropertyBits.READ" class="add-link hide-from-toc">READ</h3></td>
             <td>2</td>
             <td>
 </td>
         </tr><tr id="CharacteristicPropertyBits.WRITE_WITHOUT_RESPONSE">
-            <td>WRITE_WITHOUT_RESPONSE</td>
+            <td><h3 id="CharacteristicPropertyBits.WRITE_WITHOUT_RESPONSE" class="add-link hide-from-toc">WRITE_WITHOUT_RESPONSE</h3></td>
             <td>4</td>
             <td>
 </td>
         </tr><tr id="CharacteristicPropertyBits.WRITE">
-            <td>WRITE</td>
+            <td><h3 id="CharacteristicPropertyBits.WRITE" class="add-link hide-from-toc">WRITE</h3></td>
             <td>8</td>
             <td>
 </td>
         </tr><tr id="CharacteristicPropertyBits.NOTIFY">
-            <td>NOTIFY</td>
+            <td><h3 id="CharacteristicPropertyBits.NOTIFY" class="add-link hide-from-toc">NOTIFY</h3></td>
             <td>16</td>
             <td>
 </td>
         </tr><tr id="CharacteristicPropertyBits.INDICATE">
-            <td>INDICATE</td>
+            <td><h3 id="CharacteristicPropertyBits.INDICATE" class="add-link hide-from-toc">INDICATE</h3></td>
             <td>32</td>
             <td>
 </td>
         </tr><tr id="CharacteristicPropertyBits.AUTHENTICATED_SIGNED_WRITES">
-            <td>AUTHENTICATED_SIGNED_WRITES</td>
+            <td><h3 id="CharacteristicPropertyBits.AUTHENTICATED_SIGNED_WRITES" class="add-link hide-from-toc">AUTHENTICATED_SIGNED_WRITES</h3></td>
             <td>64</td>
             <td>
 </td>
         </tr><tr id="CharacteristicPropertyBits.RELIABLE_WRITE">
-            <td>RELIABLE_WRITE</td>
+            <td><h3 id="CharacteristicPropertyBits.RELIABLE_WRITE" class="add-link hide-from-toc">RELIABLE_WRITE</h3></td>
             <td>256</td>
             <td>
 </td>
         </tr><tr id="CharacteristicPropertyBits.WRITABLE_AUXILIARIES">
-            <td>WRITABLE_AUXILIARIES</td>
+            <td><h3 id="CharacteristicPropertyBits.WRITABLE_AUXILIARIES" class="add-link hide-from-toc">WRITABLE_AUXILIARIES</h3></td>
             <td>512</td>
             <td>
 </td>

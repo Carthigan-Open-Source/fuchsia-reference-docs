@@ -900,37 +900,37 @@ applicable value.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ContentType.OTHER">
-            <td><code>OTHER</code></td>
+            <td><h3 id="ContentType.OTHER" class="add-link hide-from-toc">OTHER</h3></td>
             <td><code>1</code></td>
             <td><p>Content does not qualify for any of the other values.</p>
 
 </td>
         </tr><tr id="ContentType.AUDIO">
-            <td><code>AUDIO</code></td>
+            <td><h3 id="ContentType.AUDIO" class="add-link hide-from-toc">AUDIO</h3></td>
             <td><code>2</code></td>
             <td><p>Audio-only content that does not qualify as music.</p>
 
 </td>
         </tr><tr id="ContentType.VIDEO">
-            <td><code>VIDEO</code></td>
+            <td><h3 id="ContentType.VIDEO" class="add-link hide-from-toc">VIDEO</h3></td>
             <td><code>3</code></td>
             <td><p>Video-only or audio-video content that does not qualify as a TV show or a movie.</p>
 
 </td>
         </tr><tr id="ContentType.MUSIC">
-            <td><code>MUSIC</code></td>
+            <td><h3 id="ContentType.MUSIC" class="add-link hide-from-toc">MUSIC</h3></td>
             <td><code>4</code></td>
             <td><p>Audio-only content generally recognized as music.</p>
 
 </td>
         </tr><tr id="ContentType.TV_SHOW">
-            <td><code>TV_SHOW</code></td>
+            <td><h3 id="ContentType.TV_SHOW" class="add-link hide-from-toc">TV_SHOW</h3></td>
             <td><code>5</code></td>
             <td><p>Audio-video content that is part of a television or streaming series.</p>
 
 </td>
         </tr><tr id="ContentType.MOVIE">
-            <td><code>MOVIE</code></td>
+            <td><h3 id="ContentType.MOVIE" class="add-link hide-from-toc">MOVIE</h3></td>
             <td><code>6</code></td>
             <td><p>Audio-video content consisting of a feature film.</p>
 
@@ -947,7 +947,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.OTHER">
-            <td><code>OTHER</code></td>
+            <td><h3 id="Error.OTHER" class="add-link hide-from-toc">OTHER</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
@@ -967,14 +967,14 @@ interrupted, such as by an alarm.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InterruptionBehavior.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="InterruptionBehavior.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>0</code></td>
             <td><p>Interruptions have no effect on the player
 and it may continue in spite of reduced audibility.</p>
 
 </td>
         </tr><tr id="InterruptionBehavior.PAUSE">
-            <td><code>PAUSE</code></td>
+            <td><h3 id="InterruptionBehavior.PAUSE" class="add-link hide-from-toc">PAUSE</h3></td>
             <td><code>1</code></td>
             <td><p>With this behavior, when playback is interrupted, the player
 will be paused until the interruption is over, so the user
@@ -993,13 +993,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MediaImageType.ARTWORK">
-            <td><code>ARTWORK</code></td>
+            <td><h3 id="MediaImageType.ARTWORK" class="add-link hide-from-toc">ARTWORK</h3></td>
             <td><code>0</code></td>
             <td><p>Artwork for the playing media.</p>
 
 </td>
         </tr><tr id="MediaImageType.SOURCE_ICON">
-            <td><code>SOURCE_ICON</code></td>
+            <td><h3 id="MediaImageType.SOURCE_ICON" class="add-link hide-from-toc">SOURCE_ICON</h3></td>
             <td><code>1</code></td>
             <td><p>An icon for the source of the playing media (e.g. the player or
 streaming service).</p>
@@ -1018,31 +1018,31 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PlayerState.IDLE">
-            <td><code>IDLE</code></td>
+            <td><h3 id="PlayerState.IDLE" class="add-link hide-from-toc">IDLE</h3></td>
             <td><code>0</code></td>
             <td><p>The initial state of a session if there is no associated media.</p>
 
 </td>
         </tr><tr id="PlayerState.PLAYING">
-            <td><code>PLAYING</code></td>
+            <td><h3 id="PlayerState.PLAYING" class="add-link hide-from-toc">PLAYING</h3></td>
             <td><code>1</code></td>
             <td><p>The player is playing.</p>
 
 </td>
         </tr><tr id="PlayerState.PAUSED">
-            <td><code>PAUSED</code></td>
+            <td><h3 id="PlayerState.PAUSED" class="add-link hide-from-toc">PAUSED</h3></td>
             <td><code>2</code></td>
             <td><p>The player is paused.</p>
 
 </td>
         </tr><tr id="PlayerState.BUFFERING">
-            <td><code>BUFFERING</code></td>
+            <td><h3 id="PlayerState.BUFFERING" class="add-link hide-from-toc">BUFFERING</h3></td>
             <td><code>3</code></td>
             <td><p>The player would be playing, but is temporarily paused for buffering.</p>
 
 </td>
         </tr><tr id="PlayerState.ERROR">
-            <td><code>ERROR</code></td>
+            <td><h3 id="PlayerState.ERROR" class="add-link hide-from-toc">ERROR</h3></td>
             <td><code>4</code></td>
             <td><p>The player cannot recover from this state and will close.</p>
 
@@ -1060,19 +1060,19 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RepeatMode.OFF">
-            <td><code>OFF</code></td>
+            <td><h3 id="RepeatMode.OFF" class="add-link hide-from-toc">OFF</h3></td>
             <td><code>0</code></td>
             <td><p>No repeat.</p>
 
 </td>
         </tr><tr id="RepeatMode.GROUP">
-            <td><code>GROUP</code></td>
+            <td><h3 id="RepeatMode.GROUP" class="add-link hide-from-toc">GROUP</h3></td>
             <td><code>1</code></td>
             <td><p>Repeat the relevant group of media (e.g. playlist).</p>
 
 </td>
         </tr><tr id="RepeatMode.SINGLE">
-            <td><code>SINGLE</code></td>
+            <td><h3 id="RepeatMode.SINGLE" class="add-link hide-from-toc">SINGLE</h3></td>
             <td><code>2</code></td>
             <td><p>Repeat the currently playing media.</p>
 
@@ -1095,7 +1095,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MediaImage.image_type">
-            <td>1</td>
+            <td><h3 id="MediaImage.image_type" class="add-link hide-from-toc">1</h3></td>
             <td><code>image_type</code></td>
             <td>
                 <code><a class='link' href='#MediaImageType'>MediaImageType</a></code>
@@ -1103,7 +1103,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="MediaImage.sizes">
-            <td>2</td>
+            <td><h3 id="MediaImage.sizes" class="add-link hide-from-toc">2</h3></td>
             <td><code>sizes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ImageSizeVariant'>ImageSizeVariant</a>&gt;[16]</code>
@@ -1125,7 +1125,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlayerCapabilities.flags">
-            <td>1</td>
+            <td><h3 id="PlayerCapabilities.flags" class="add-link hide-from-toc">1</h3></td>
             <td><code>flags</code></td>
             <td>
                 <code><a class='link' href='#PlayerCapabilityFlags'>PlayerCapabilityFlags</a></code>
@@ -1149,7 +1149,7 @@ The first emission to a new client should be a snapshot.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlayerInfoDelta.local">
-            <td>1</td>
+            <td><h3 id="PlayerInfoDelta.local" class="add-link hide-from-toc">1</h3></td>
             <td><code>local</code></td>
             <td>
                 <code>bool</code>
@@ -1162,7 +1162,7 @@ receiving an audio stream to act as a speaker.</p>
 
 </td>
         </tr><tr id="PlayerInfoDelta.player_status">
-            <td>2</td>
+            <td><h3 id="PlayerInfoDelta.player_status" class="add-link hide-from-toc">2</h3></td>
             <td><code>player_status</code></td>
             <td>
                 <code><a class='link' href='#PlayerStatus'>PlayerStatus</a></code>
@@ -1174,7 +1174,7 @@ omitted, its value is unchanged. Initial values are indicated for each field in
 
 </td>
         </tr><tr id="PlayerInfoDelta.metadata">
-            <td>3</td>
+            <td><h3 id="PlayerInfoDelta.metadata" class="add-link hide-from-toc">3</h3></td>
             <td><code>metadata</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#Metadata'>Metadata</a></code>
@@ -1184,7 +1184,7 @@ omitted, its value is unchanged. Initial values are indicated for each field in
 
 </td>
         </tr><tr id="PlayerInfoDelta.media_images">
-            <td>4</td>
+            <td><h3 id="PlayerInfoDelta.media_images" class="add-link hide-from-toc">4</h3></td>
             <td><code>media_images</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#MediaImage'>MediaImage</a>&gt;[16]</code>
@@ -1195,7 +1195,7 @@ vector indicates that there are no media images, which is also the initial state
 
 </td>
         </tr><tr id="PlayerInfoDelta.player_capabilities">
-            <td>5</td>
+            <td><h3 id="PlayerInfoDelta.player_capabilities" class="add-link hide-from-toc">5</h3></td>
             <td><code>player_capabilities</code></td>
             <td>
                 <code><a class='link' href='#PlayerCapabilities'>PlayerCapabilities</a></code>
@@ -1206,7 +1206,7 @@ capabilities.</p>
 
 </td>
         </tr><tr id="PlayerInfoDelta.interruption_behavior">
-            <td>6</td>
+            <td><h3 id="PlayerInfoDelta.interruption_behavior" class="add-link hide-from-toc">6</h3></td>
             <td><code>interruption_behavior</code></td>
             <td>
                 <code><a class='link' href='#InterruptionBehavior'>InterruptionBehavior</a></code>
@@ -1232,7 +1232,7 @@ it.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlayerRegistration.domain">
-            <td>1</td>
+            <td><h3 id="PlayerRegistration.domain" class="add-link hide-from-toc">1</h3></td>
             <td><code>domain</code></td>
             <td>
                 <code><a class='link' href='#Domain'>Domain</a></code>
@@ -1242,7 +1242,7 @@ Fuchsia domain.</p>
 
 </td>
         </tr><tr id="PlayerRegistration.usage">
-            <td>2</td>
+            <td><h3 id="PlayerRegistration.usage" class="add-link hide-from-toc">2</h3></td>
             <td><code>usage</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a></code>
@@ -1265,7 +1265,7 @@ to be MEDIA.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PlayerStatus.duration">
-            <td>1</td>
+            <td><h3 id="PlayerStatus.duration" class="add-link hide-from-toc">1</h3></td>
             <td><code>duration</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -1276,7 +1276,7 @@ the duration is assumed to be unknown.</p>
 
 </td>
         </tr><tr id="PlayerStatus.is_live">
-            <td>8</td>
+            <td><h3 id="PlayerStatus.is_live" class="add-link hide-from-toc">8</h3></td>
             <td><code>is_live</code></td>
             <td>
                 <code>bool</code>
@@ -1286,7 +1286,7 @@ the duration is assumed to be unknown.</p>
 
 </td>
         </tr><tr id="PlayerStatus.player_state">
-            <td>2</td>
+            <td><h3 id="PlayerStatus.player_state" class="add-link hide-from-toc">2</h3></td>
             <td><code>player_state</code></td>
             <td>
                 <code><a class='link' href='#PlayerState'>PlayerState</a></code>
@@ -1296,7 +1296,7 @@ the duration is assumed to be unknown.</p>
 
 </td>
         </tr><tr id="PlayerStatus.timeline_function">
-            <td>3</td>
+            <td><h3 id="PlayerStatus.timeline_function" class="add-link hide-from-toc">3</h3></td>
             <td><code>timeline_function</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#TimelineFunction'>TimelineFunction</a></code>
@@ -1308,7 +1308,7 @@ the remaining constituent fields are 0.</p>
 
 </td>
         </tr><tr id="PlayerStatus.repeat_mode">
-            <td>4</td>
+            <td><h3 id="PlayerStatus.repeat_mode" class="add-link hide-from-toc">4</h3></td>
             <td><code>repeat_mode</code></td>
             <td>
                 <code><a class='link' href='#RepeatMode'>RepeatMode</a></code>
@@ -1318,7 +1318,7 @@ the remaining constituent fields are 0.</p>
 
 </td>
         </tr><tr id="PlayerStatus.shuffle_on">
-            <td>5</td>
+            <td><h3 id="PlayerStatus.shuffle_on" class="add-link hide-from-toc">5</h3></td>
             <td><code>shuffle_on</code></td>
             <td>
                 <code>bool</code>
@@ -1328,7 +1328,7 @@ the remaining constituent fields are 0.</p>
 
 </td>
         </tr><tr id="PlayerStatus.content_type">
-            <td>6</td>
+            <td><h3 id="PlayerStatus.content_type" class="add-link hide-from-toc">6</h3></td>
             <td><code>content_type</code></td>
             <td>
                 <code><a class='link' href='#ContentType'>ContentType</a></code>
@@ -1338,7 +1338,7 @@ the remaining constituent fields are 0.</p>
 
 </td>
         </tr><tr id="PlayerStatus.error">
-            <td>7</td>
+            <td><h3 id="PlayerStatus.error" class="add-link hide-from-toc">7</h3></td>
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1362,7 +1362,7 @@ be rescinded.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionInfoDelta.domain">
-            <td>1</td>
+            <td><h3 id="SessionInfoDelta.domain" class="add-link hide-from-toc">1</h3></td>
             <td><code>domain</code></td>
             <td>
                 <code><a class='link' href='#Domain'>Domain</a></code>
@@ -1374,7 +1374,7 @@ be played back on targets of the same domain.</p>
 
 </td>
         </tr><tr id="SessionInfoDelta.is_local">
-            <td>2</td>
+            <td><h3 id="SessionInfoDelta.is_local" class="add-link hide-from-toc">2</h3></td>
             <td><code>is_local</code></td>
             <td>
                 <code>bool</code>
@@ -1384,7 +1384,7 @@ be played back on targets of the same domain.</p>
 
 </td>
         </tr><tr id="SessionInfoDelta.is_locally_active">
-            <td>3</td>
+            <td><h3 id="SessionInfoDelta.is_locally_active" class="add-link hide-from-toc">3</h3></td>
             <td><code>is_locally_active</code></td>
             <td>
                 <code>bool</code>
@@ -1397,7 +1397,7 @@ session is not active.</p>
 
 </td>
         </tr><tr id="SessionInfoDelta.player_status">
-            <td>4</td>
+            <td><h3 id="SessionInfoDelta.player_status" class="add-link hide-from-toc">4</h3></td>
             <td><code>player_status</code></td>
             <td>
                 <code><a class='link' href='#PlayerStatus'>PlayerStatus</a></code>
@@ -1407,7 +1407,7 @@ session is not active.</p>
 
 </td>
         </tr><tr id="SessionInfoDelta.metadata">
-            <td>5</td>
+            <td><h3 id="SessionInfoDelta.metadata" class="add-link hide-from-toc">5</h3></td>
             <td><code>metadata</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#Metadata'>Metadata</a></code>
@@ -1417,7 +1417,7 @@ session is not active.</p>
 
 </td>
         </tr><tr id="SessionInfoDelta.media_images">
-            <td>6</td>
+            <td><h3 id="SessionInfoDelta.media_images" class="add-link hide-from-toc">6</h3></td>
             <td><code>media_images</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#MediaImage'>MediaImage</a>&gt;</code>
@@ -1427,7 +1427,7 @@ session is not active.</p>
 
 </td>
         </tr><tr id="SessionInfoDelta.player_capabilities">
-            <td>7</td>
+            <td><h3 id="SessionInfoDelta.player_capabilities" class="add-link hide-from-toc">7</h3></td>
             <td><code>player_capabilities</code></td>
             <td>
                 <code><a class='link' href='#PlayerCapabilities'>PlayerCapabilities</a></code>
@@ -1451,7 +1451,7 @@ session is not active.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="WatchOptions.only_active">
-            <td>1</td>
+            <td><h3 id="WatchOptions.only_active" class="add-link hide-from-toc">1</h3></td>
             <td><code>only_active</code></td>
             <td>
                 <code>bool</code>
@@ -1460,7 +1460,7 @@ session is not active.</p>
 
 </td>
         </tr><tr id="WatchOptions.allowed_sessions">
-            <td>2</td>
+            <td><h3 id="WatchOptions.allowed_sessions" class="add-link hide-from-toc">2</h3></td>
             <td><code>allowed_sessions</code></td>
             <td>
                 <code>vector&lt;uint64&gt;[1000]</code>
@@ -1486,71 +1486,71 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PlayerCapabilityFlags.PLAY">
-            <td>PLAY</td>
+            <td><h3 id="PlayerCapabilityFlags.PLAY" class="add-link hide-from-toc">PLAY</h3></td>
             <td>1</td>
             <td><p>If set, the player can <code>Play()</code>.</p>
 
 </td>
         </tr><tr id="PlayerCapabilityFlags.PAUSE">
-            <td>PAUSE</td>
+            <td><h3 id="PlayerCapabilityFlags.PAUSE" class="add-link hide-from-toc">PAUSE</h3></td>
             <td>4</td>
             <td><p>If set, the player can <code>Pause()</code>.</p>
 
 </td>
         </tr><tr id="PlayerCapabilityFlags.SEEK">
-            <td>SEEK</td>
+            <td><h3 id="PlayerCapabilityFlags.SEEK" class="add-link hide-from-toc">SEEK</h3></td>
             <td>8</td>
             <td><p>If set, the player can <code>Seek()</code>.</p>
 
 </td>
         </tr><tr id="PlayerCapabilityFlags.SKIP_FORWARD">
-            <td>SKIP_FORWARD</td>
+            <td><h3 id="PlayerCapabilityFlags.SKIP_FORWARD" class="add-link hide-from-toc">SKIP_FORWARD</h3></td>
             <td>16</td>
             <td><p>If set, the player can <code>SkipForward()</code>.</p>
 
 </td>
         </tr><tr id="PlayerCapabilityFlags.SKIP_REVERSE">
-            <td>SKIP_REVERSE</td>
+            <td><h3 id="PlayerCapabilityFlags.SKIP_REVERSE" class="add-link hide-from-toc">SKIP_REVERSE</h3></td>
             <td>32</td>
             <td><p>If set, the player can <code>SkipReverse()</code>.</p>
 
 </td>
         </tr><tr id="PlayerCapabilityFlags.SHUFFLE">
-            <td>SHUFFLE</td>
+            <td><h3 id="PlayerCapabilityFlags.SHUFFLE" class="add-link hide-from-toc">SHUFFLE</h3></td>
             <td>64</td>
             <td><p>If set, the player can shuffle media.</p>
 
 </td>
         </tr><tr id="PlayerCapabilityFlags.CHANGE_TO_NEXT_ITEM">
-            <td>CHANGE_TO_NEXT_ITEM</td>
+            <td><h3 id="PlayerCapabilityFlags.CHANGE_TO_NEXT_ITEM" class="add-link hide-from-toc">CHANGE_TO_NEXT_ITEM</h3></td>
             <td>128</td>
             <td>
 </td>
         </tr><tr id="PlayerCapabilityFlags.CHANGE_TO_PREV_ITEM">
-            <td>CHANGE_TO_PREV_ITEM</td>
+            <td><h3 id="PlayerCapabilityFlags.CHANGE_TO_PREV_ITEM" class="add-link hide-from-toc">CHANGE_TO_PREV_ITEM</h3></td>
             <td>256</td>
             <td>
 </td>
         </tr><tr id="PlayerCapabilityFlags.HAS_GAIN_CONTROL">
-            <td>HAS_GAIN_CONTROL</td>
+            <td><h3 id="PlayerCapabilityFlags.HAS_GAIN_CONTROL" class="add-link hide-from-toc">HAS_GAIN_CONTROL</h3></td>
             <td>512</td>
             <td><p>If set, the player can <code>BindGainControl()</code>.</p>
 
 </td>
         </tr><tr id="PlayerCapabilityFlags.REPEAT_GROUPS">
-            <td>REPEAT_GROUPS</td>
+            <td><h3 id="PlayerCapabilityFlags.REPEAT_GROUPS" class="add-link hide-from-toc">REPEAT_GROUPS</h3></td>
             <td>1024</td>
             <td><p>If set, the player can repeat groups.</p>
 
 </td>
         </tr><tr id="PlayerCapabilityFlags.REPEAT_SINGLE">
-            <td>REPEAT_SINGLE</td>
+            <td><h3 id="PlayerCapabilityFlags.REPEAT_SINGLE" class="add-link hide-from-toc">REPEAT_SINGLE</h3></td>
             <td>2048</td>
             <td><p>If set, the player can repeat single media items.</p>
 
 </td>
         </tr><tr id="PlayerCapabilityFlags.SET_PLAYBACK_RATE">
-            <td>SET_PLAYBACK_RATE</td>
+            <td><h3 id="PlayerCapabilityFlags.SET_PLAYBACK_RATE" class="add-link hide-from-toc">SET_PLAYBACK_RATE</h3></td>
             <td>4096</td>
             <td><p>If set, the player can accept playback rate changes.</p>
 

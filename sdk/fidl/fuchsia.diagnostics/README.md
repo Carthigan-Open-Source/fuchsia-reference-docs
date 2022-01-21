@@ -284,19 +284,19 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DataType.INSPECT">
-            <td><code>INSPECT</code></td>
+            <td><h3 id="DataType.INSPECT" class="add-link hide-from-toc">INSPECT</h3></td>
             <td><code>1</code></td>
             <td><p>Complete inspect hierarchies on the system.</p>
 
 </td>
         </tr><tr id="DataType.LIFECYCLE">
-            <td><code>LIFECYCLE</code></td>
+            <td><h3 id="DataType.LIFECYCLE" class="add-link hide-from-toc">LIFECYCLE</h3></td>
             <td><code>2</code></td>
             <td><p>Start|Stop|Running|DiagnosticsReady events on the system.</p>
 
 </td>
         </tr><tr id="DataType.LOGS">
-            <td><code>LOGS</code></td>
+            <td><h3 id="DataType.LOGS" class="add-link hide-from-toc">LOGS</h3></td>
             <td><code>3</code></td>
             <td><p>Log streams on the system.</p>
 
@@ -315,14 +315,14 @@ Reader results.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Format.JSON">
-            <td><code>JSON</code></td>
+            <td><h3 id="Format.JSON" class="add-link hide-from-toc">JSON</h3></td>
             <td><code>1</code></td>
             <td><p>Dump read results per the Diagnostics Json
 Schema specifications.</p>
 
 </td>
         </tr><tr id="Format.TEXT">
-            <td><code>TEXT</code></td>
+            <td><h3 id="Format.TEXT" class="add-link hide-from-toc">TEXT</h3></td>
             <td><code>2</code></td>
             <td><p>Dump read results per the Iquery text specifications.</p>
 
@@ -341,7 +341,7 @@ to the client over the result iterator.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReaderError.IO">
-            <td><code>IO</code></td>
+            <td><h3 id="ReaderError.IO" class="add-link hide-from-toc">IO</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
@@ -358,37 +358,37 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Severity.TRACE">
-            <td><code>TRACE</code></td>
+            <td><h3 id="Severity.TRACE" class="add-link hide-from-toc">TRACE</h3></td>
             <td><code>16</code></td>
             <td><p>Trace records include detailed information about program execution.</p>
 
 </td>
         </tr><tr id="Severity.DEBUG">
-            <td><code>DEBUG</code></td>
+            <td><h3 id="Severity.DEBUG" class="add-link hide-from-toc">DEBUG</h3></td>
             <td><code>32</code></td>
             <td><p>Debug records include development-facing information about program execution.</p>
 
 </td>
         </tr><tr id="Severity.INFO">
-            <td><code>INFO</code></td>
+            <td><h3 id="Severity.INFO" class="add-link hide-from-toc">INFO</h3></td>
             <td><code>48</code></td>
             <td><p>Info records include general information about program execution. (default)</p>
 
 </td>
         </tr><tr id="Severity.WARN">
-            <td><code>WARN</code></td>
+            <td><h3 id="Severity.WARN" class="add-link hide-from-toc">WARN</h3></td>
             <td><code>64</code></td>
             <td><p>Warning records include information about potentially problematic operations.</p>
 
 </td>
         </tr><tr id="Severity.ERROR">
-            <td><code>ERROR</code></td>
+            <td><h3 id="Severity.ERROR" class="add-link hide-from-toc">ERROR</h3></td>
             <td><code>80</code></td>
             <td><p>Error records include information about failed operations.</p>
 
 </td>
         </tr><tr id="Severity.FATAL">
-            <td><code>FATAL</code></td>
+            <td><h3 id="Severity.FATAL" class="add-link hide-from-toc">FATAL</h3></td>
             <td><code>96</code></td>
             <td><p>Fatal records convey information about operations which cause a program's termination.</p>
 
@@ -406,14 +406,14 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StreamMode.SNAPSHOT">
-            <td><code>SNAPSHOT</code></td>
+            <td><h3 id="StreamMode.SNAPSHOT" class="add-link hide-from-toc">SNAPSHOT</h3></td>
             <td><code>1</code></td>
             <td><p>The stream will serve a snapshot of the diagnostics data at the time of
 connection, then end.</p>
 
 </td>
         </tr><tr id="StreamMode.SNAPSHOT_THEN_SUBSCRIBE">
-            <td><code>SNAPSHOT_THEN_SUBSCRIBE</code></td>
+            <td><h3 id="StreamMode.SNAPSHOT_THEN_SUBSCRIBE" class="add-link hide-from-toc">SNAPSHOT_THEN_SUBSCRIBE</h3></td>
             <td><code>2</code></td>
             <td><p>The stream will serve a snapshot of the diagnostics data at the time of
 connection, then subsequent calls to the stream will hang until
@@ -421,7 +421,7 @@ new diagnostics data is available.</p>
 
 </td>
         </tr><tr id="StreamMode.SUBSCRIBE">
-            <td><code>SUBSCRIBE</code></td>
+            <td><h3 id="StreamMode.SUBSCRIBE" class="add-link hide-from-toc">SUBSCRIBE</h3></td>
             <td><code>3</code></td>
             <td><p>Calls to the stream will hang until new diagnostics data is available. Between calls to
 the stream, newly arrived data is buffered.</p>
@@ -460,7 +460,7 @@ The recursive wildcard is only allowed as the final segment of the selector.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="ComponentSelector.moniker_segments">
-            <td>1</td>
+            <td><h3 id="ComponentSelector.moniker_segments" class="add-link hide-from-toc">1</h3></td>
             <td><code>moniker_segments</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[25]</code>
@@ -488,7 +488,7 @@ e.g. for filtering messages or controlling their generation.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Interest.min_severity">
-            <td>1</td>
+            <td><h3 id="Interest.min_severity" class="add-link hide-from-toc">1</h3></td>
             <td><code>min_severity</code></td>
             <td>
                 <code><a class='link' href='#Severity'>Severity</a></code>
@@ -512,7 +512,7 @@ above this severity.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PerformanceConfiguration.max_aggregate_content_size_bytes">
-            <td>1</td>
+            <td><h3 id="PerformanceConfiguration.max_aggregate_content_size_bytes" class="add-link hide-from-toc">1</h3></td>
             <td><code>max_aggregate_content_size_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -525,7 +525,7 @@ NOTE: OPTIONAL</p>
 
 </td>
         </tr><tr id="PerformanceConfiguration.batch_retrieval_timeout_seconds">
-            <td>2</td>
+            <td><h3 id="PerformanceConfiguration.batch_retrieval_timeout_seconds" class="add-link hide-from-toc">2</h3></td>
             <td><code>batch_retrieval_timeout_seconds</code></td>
             <td>
                 <code>int64</code>
@@ -565,7 +565,7 @@ realm1/realm2/echo.cmx:root/active_users:user_count</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Selector.component_selector">
-            <td>1</td>
+            <td><h3 id="Selector.component_selector" class="add-link hide-from-toc">1</h3></td>
             <td><code>component_selector</code></td>
             <td>
                 <code><a class='link' href='#ComponentSelector'>ComponentSelector</a></code>
@@ -575,7 +575,7 @@ against.</p>
 
 </td>
         </tr><tr id="Selector.tree_selector">
-            <td>2</td>
+            <td><h3 id="Selector.tree_selector" class="add-link hide-from-toc">2</h3></td>
             <td><code>tree_selector</code></td>
             <td>
                 <code><a class='link' href='#TreeSelector'>TreeSelector</a></code>
@@ -599,7 +599,7 @@ within the data hierarchies owned by components matched by
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamParameters.data_type">
-            <td>1</td>
+            <td><h3 id="StreamParameters.data_type" class="add-link hide-from-toc">1</h3></td>
             <td><code>data_type</code></td>
             <td>
                 <code><a class='link' href='#DataType'>DataType</a></code>
@@ -610,7 +610,7 @@ NOTE: REQUIRED</p>
 
 </td>
         </tr><tr id="StreamParameters.stream_mode">
-            <td>2</td>
+            <td><h3 id="StreamParameters.stream_mode" class="add-link hide-from-toc">2</h3></td>
             <td><code>stream_mode</code></td>
             <td>
                 <code><a class='link' href='#StreamMode'>StreamMode</a></code>
@@ -621,7 +621,7 @@ NOTE: REQUIRED</p>
 
 </td>
         </tr><tr id="StreamParameters.format">
-            <td>3</td>
+            <td><h3 id="StreamParameters.format" class="add-link hide-from-toc">3</h3></td>
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='#Format'>Format</a></code>
@@ -632,7 +632,7 @@ NOTE: REQUIRED</p>
 
 </td>
         </tr><tr id="StreamParameters.client_selector_configuration">
-            <td>4</td>
+            <td><h3 id="StreamParameters.client_selector_configuration" class="add-link hide-from-toc">4</h3></td>
             <td><code>client_selector_configuration</code></td>
             <td>
                 <code><a class='link' href='#ClientSelectorConfiguration'>ClientSelectorConfiguration</a></code>
@@ -644,7 +644,7 @@ NOTE: REQUIRED</p>
 
 </td>
         </tr><tr id="StreamParameters.batch_retrieval_timeout_seconds">
-            <td>5</td>
+            <td><h3 id="StreamParameters.batch_retrieval_timeout_seconds" class="add-link hide-from-toc">5</h3></td>
             <td><code>batch_retrieval_timeout_seconds</code></td>
             <td>
                 <code>int64</code>
@@ -660,7 +660,7 @@ NOTE: OPTIONAL</p>
 
 </td>
         </tr><tr id="StreamParameters.performance_configuration">
-            <td>6</td>
+            <td><h3 id="StreamParameters.performance_configuration" class="add-link hide-from-toc">6</h3></td>
             <td><code>performance_configuration</code></td>
             <td>
                 <code><a class='link' href='#PerformanceConfiguration'>PerformanceConfiguration</a></code>
@@ -681,8 +681,8 @@ NOTE: OPTIONAL</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BatchIterator_GetNext_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="BatchIterator_GetNext_Result.response">
+            <td><h3 id="BatchIterator_GetNext_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BatchIterator_GetNext_Response'>BatchIterator_GetNext_Response</a></code>
@@ -690,7 +690,7 @@ NOTE: OPTIONAL</p>
             <td>
 </td>
         </tr><tr id="BatchIterator_GetNext_Result.err">
-            <td>2</td>
+            <td><h3 id="BatchIterator_GetNext_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ReaderError'>ReaderError</a></code>
@@ -705,8 +705,8 @@ NOTE: OPTIONAL</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ClientSelectorConfiguration.selectors">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ClientSelectorConfiguration.selectors">
+            <td><h3 id="ClientSelectorConfiguration.selectors" class="add-link hide-from-toc">1</h3></td>
             <td><code>selectors</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
@@ -717,7 +717,7 @@ a misconfiguration and will result in an epitaph signaling incorrect parameters.
 
 </td>
         </tr><tr id="ClientSelectorConfiguration.select_all">
-            <td>2</td>
+            <td><h3 id="ClientSelectorConfiguration.select_all" class="add-link hide-from-toc">2</h3></td>
             <td><code>select_all</code></td>
             <td>
                 <code>bool</code>
@@ -736,8 +736,8 @@ data, such that the content can be parsed into a file by itself.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FormattedContent.json">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="FormattedContent.json">
+            <td><h3 id="FormattedContent.json" class="add-link hide-from-toc">1</h3></td>
             <td><code>json</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -747,7 +747,7 @@ The VMO will contain up to 1mb of diagnostics data.</p>
 
 </td>
         </tr><tr id="FormattedContent.text">
-            <td>2</td>
+            <td><h3 id="FormattedContent.text" class="add-link hide-from-toc">2</h3></td>
             <td><code>text</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -766,8 +766,8 @@ fidl struct or string representation.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SelectorArgument.structured_selector">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SelectorArgument.structured_selector">
+            <td><h3 id="SelectorArgument.structured_selector" class="add-link hide-from-toc">1</h3></td>
             <td><code>structured_selector</code></td>
             <td>
                 <code><a class='link' href='#Selector'>Selector</a></code>
@@ -777,7 +777,7 @@ and properties in a data hierarchy namespaced by component.</p>
 
 </td>
         </tr><tr id="SelectorArgument.raw_selector">
-            <td>2</td>
+            <td><h3 id="SelectorArgument.raw_selector" class="add-link hide-from-toc">2</h3></td>
             <td><code>raw_selector</code></td>
             <td>
                 <code>string[1024]</code>
@@ -800,8 +800,8 @@ strings against.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StringSelector.string_pattern">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="StringSelector.string_pattern">
+            <td><h3 id="StringSelector.string_pattern" class="add-link hide-from-toc">1</h3></td>
             <td><code>string_pattern</code></td>
             <td>
                 <code>string[100]</code>
@@ -825,7 +825,7 @@ details.</p>
 
 </td>
         </tr><tr id="StringSelector.exact_match">
-            <td>2</td>
+            <td><h3 id="StringSelector.exact_match" class="add-link hide-from-toc">2</h3></td>
             <td><code>exact_match</code></td>
             <td>
                 <code>string[100]</code>
@@ -844,8 +844,8 @@ named properties on those nodes.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TreeSelector.subtree_selector">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="TreeSelector.subtree_selector">
+            <td><h3 id="TreeSelector.subtree_selector" class="add-link hide-from-toc">1</h3></td>
             <td><code>subtree_selector</code></td>
             <td>
                 <code><a class='link' href='#SubtreeSelector'>SubtreeSelector</a></code>
@@ -855,7 +855,7 @@ those nodes are selected.</p>
 
 </td>
         </tr><tr id="TreeSelector.property_selector">
-            <td>2</td>
+            <td><h3 id="TreeSelector.property_selector" class="add-link hide-from-toc">2</h3></td>
             <td><code>property_selector</code></td>
             <td>
                 <code><a class='link' href='#PropertySelector'>PropertySelector</a></code>

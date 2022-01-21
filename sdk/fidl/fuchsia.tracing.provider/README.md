@@ -285,7 +285,7 @@ discarded in circular buffering mode when the (non-durable) buffer fills.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferDisposition.CLEAR_ENTIRE">
-            <td><code>CLEAR_ENTIRE</code></td>
+            <td><h3 id="BufferDisposition.CLEAR_ENTIRE" class="add-link hide-from-toc">CLEAR_ENTIRE</h3></td>
             <td><code>1</code></td>
             <td><p>Clear the entire buffer, including durable buffer contents.
 N.B. If this is done mid-session, then string and thread references
@@ -296,7 +296,7 @@ preceding Stop.</p>
 
 </td>
         </tr><tr id="BufferDisposition.CLEAR_NONDURABLE">
-            <td><code>CLEAR_NONDURABLE</code></td>
+            <td><h3 id="BufferDisposition.CLEAR_NONDURABLE" class="add-link hide-from-toc">CLEAR_NONDURABLE</h3></td>
             <td><code>2</code></td>
             <td><p>Clear the non-durable portion of the buffer, retaining the durable
 portion.</p>
@@ -305,7 +305,7 @@ preceding Stop and the current contents are to be discarded.</p>
 
 </td>
         </tr><tr id="BufferDisposition.RETAIN">
-            <td><code>RETAIN</code></td>
+            <td><h3 id="BufferDisposition.RETAIN" class="add-link hide-from-toc">RETAIN</h3></td>
             <td><code>3</code></td>
             <td><p>Retain buffer contents. New trace data is added where the previous
 trace run left off.</p>
@@ -326,7 +326,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferingMode.ONESHOT">
-            <td><code>ONESHOT</code></td>
+            <td><h3 id="BufferingMode.ONESHOT" class="add-link hide-from-toc">ONESHOT</h3></td>
             <td><code>1</code></td>
             <td><p>In oneshot mode there is only one buffer that is not reused. When the
 buffer fills the provider just keeps dropping records, keeping a count,
@@ -335,14 +335,14 @@ state.</p>
 
 </td>
         </tr><tr id="BufferingMode.CIRCULAR">
-            <td><code>CIRCULAR</code></td>
+            <td><h3 id="BufferingMode.CIRCULAR" class="add-link hide-from-toc">CIRCULAR</h3></td>
             <td><code>2</code></td>
             <td><p>In circular mode, the buffer is continually written to until tracing
 stops. When the buffer fills older records are discarded as needed.</p>
 
 </td>
         </tr><tr id="BufferingMode.STREAMING">
-            <td><code>STREAMING</code></td>
+            <td><h3 id="BufferingMode.STREAMING" class="add-link hide-from-toc">STREAMING</h3></td>
             <td><code>3</code></td>
             <td><p>In streaming mode, the buffer is effectively split into two pieces.
 When one half of the buffer fills the provider notifies the trace

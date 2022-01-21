@@ -487,12 +487,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceType.BUILTIN">
-            <td><code>BUILTIN</code></td>
+            <td><h3 id="DeviceType.BUILTIN" class="add-link hide-from-toc">BUILTIN</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="DeviceType.VIRTUAL">
-            <td><code>VIRTUAL</code></td>
+            <td><h3 id="DeviceType.VIRTUAL" class="add-link hide-from-toc">VIRTUAL</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -509,12 +509,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FrameStatus.OK">
-            <td><code>OK</code></td>
+            <td><h3 id="FrameStatus.OK" class="add-link hide-from-toc">OK</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="FrameStatus.ERROR_FRAME">
-            <td><code>ERROR_FRAME</code></td>
+            <td><h3 id="FrameStatus.ERROR_FRAME" class="add-link hide-from-toc">ERROR_FRAME</h3></td>
             <td><code>1</code></td>
             <td><p>An error occurred during the production of a frame.
 No data will be available in the data buffer corresponding to this
@@ -522,7 +522,7 @@ notification.</p>
 
 </td>
         </tr><tr id="FrameStatus.ERROR_BUFFER_FULL">
-            <td><code>ERROR_BUFFER_FULL</code></td>
+            <td><h3 id="FrameStatus.ERROR_BUFFER_FULL" class="add-link hide-from-toc">ERROR_BUFFER_FULL</h3></td>
             <td><code>2</code></td>
             <td><p>No space was available in the data buffer, resulting in a dropped frame.</p>
 
@@ -545,7 +545,7 @@ notification.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="DeviceInfo.vendor_id">
-            <td>1</td>
+            <td><h3 id="DeviceInfo.vendor_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>vendor_id</code></td>
             <td>
                 <code>uint16</code>
@@ -554,7 +554,7 @@ notification.</p>
 
 </td>
         </tr><tr id="DeviceInfo.vendor_name">
-            <td>2</td>
+            <td><h3 id="DeviceInfo.vendor_name" class="add-link hide-from-toc">2</h3></td>
             <td><code>vendor_name</code></td>
             <td>
                 <code>string[255]</code>
@@ -562,7 +562,7 @@ notification.</p>
             <td>
 </td>
         </tr><tr id="DeviceInfo.product_id">
-            <td>3</td>
+            <td><h3 id="DeviceInfo.product_id" class="add-link hide-from-toc">3</h3></td>
             <td><code>product_id</code></td>
             <td>
                 <code>uint16</code>
@@ -570,7 +570,7 @@ notification.</p>
             <td>
 </td>
         </tr><tr id="DeviceInfo.product_name">
-            <td>4</td>
+            <td><h3 id="DeviceInfo.product_name" class="add-link hide-from-toc">4</h3></td>
             <td><code>product_name</code></td>
             <td>
                 <code>string[255]</code>
@@ -578,7 +578,7 @@ notification.</p>
             <td>
 </td>
         </tr><tr id="DeviceInfo.type">
-            <td>5</td>
+            <td><h3 id="DeviceInfo.type" class="add-link hide-from-toc">5</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#DeviceType'>DeviceType</a></code>
@@ -599,7 +599,7 @@ notification.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FrameMetadata.timestamp">
-            <td>1</td>
+            <td><h3 id="FrameMetadata.timestamp" class="add-link hide-from-toc">1</h3></td>
             <td><code>timestamp</code></td>
             <td>
                 <code>int64</code>
@@ -607,7 +607,7 @@ notification.</p>
             <td>
 </td>
         </tr><tr id="FrameMetadata.image_format_index">
-            <td>2</td>
+            <td><h3 id="FrameMetadata.image_format_index" class="add-link hide-from-toc">2</h3></td>
             <td><code>image_format_index</code></td>
             <td>
                 <code>uint32</code>
@@ -617,7 +617,7 @@ formats supported by the stream.</p>
 
 </td>
         </tr><tr id="FrameMetadata.capture_timestamp">
-            <td>3</td>
+            <td><h3 id="FrameMetadata.capture_timestamp" class="add-link hide-from-toc">3</h3></td>
             <td><code>capture_timestamp</code></td>
             <td>
                 <code>int64</code>
@@ -641,7 +641,7 @@ Camera Manager will use these constraints to match an appropriate stream.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamConstraints.properties">
-            <td>1</td>
+            <td><h3 id="StreamConstraints.properties" class="add-link hide-from-toc">1</h3></td>
             <td><code>properties</code></td>
             <td>
                 <code><a class='link' href='#StreamProperties'>StreamProperties</a></code>
@@ -651,7 +651,7 @@ be considered requirements for matching streams.</p>
 
 </td>
         </tr><tr id="StreamConstraints.format_index">
-            <td>2</td>
+            <td><h3 id="StreamConstraints.format_index" class="add-link hide-from-toc">2</h3></td>
             <td><code>format_index</code></td>
             <td>
                 <code>uint32</code>
@@ -673,7 +673,7 @@ If unspecified, the first stream format will be used.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="StreamProperties.stream_type">
-            <td>1</td>
+            <td><h3 id="StreamProperties.stream_type" class="add-link hide-from-toc">1</h3></td>
             <td><code>stream_type</code></td>
             <td>
                 <code><a class='link' href='#CameraStreamType'>CameraStreamType</a></code>
@@ -700,7 +700,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CameraStreamType.MACHINE_LEARNING">
-            <td>MACHINE_LEARNING</td>
+            <td><h3 id="CameraStreamType.MACHINE_LEARNING" class="add-link hide-from-toc">MACHINE_LEARNING</h3></td>
             <td>1</td>
             <td><p>ML request FR(Full Resolution) stream as well as
 a DS(Down Scaled Resolution) stream for Security Use Case
@@ -708,32 +708,32 @@ which are of fixed resolutions</p>
 
 </td>
         </tr><tr id="CameraStreamType.MONITORING">
-            <td>MONITORING</td>
+            <td><h3 id="CameraStreamType.MONITORING" class="add-link hide-from-toc">MONITORING</h3></td>
             <td>2</td>
             <td><p>This is Security Video Stream which could support multiple
 resolutions at runtime.</p>
 
 </td>
         </tr><tr id="CameraStreamType.FULL_RESOLUTION">
-            <td>FULL_RESOLUTION</td>
+            <td><h3 id="CameraStreamType.FULL_RESOLUTION" class="add-link hide-from-toc">FULL_RESOLUTION</h3></td>
             <td>4</td>
             <td>
 </td>
         </tr><tr id="CameraStreamType.DOWNSCALED_RESOLUTION">
-            <td>DOWNSCALED_RESOLUTION</td>
+            <td><h3 id="CameraStreamType.DOWNSCALED_RESOLUTION" class="add-link hide-from-toc">DOWNSCALED_RESOLUTION</h3></td>
             <td>8</td>
             <td><p>ML request a DS stream for Video Conferencing which is fixed resolution</p>
 
 </td>
         </tr><tr id="CameraStreamType.VIDEO_CONFERENCE">
-            <td>VIDEO_CONFERENCE</td>
+            <td><h3 id="CameraStreamType.VIDEO_CONFERENCE" class="add-link hide-from-toc">VIDEO_CONFERENCE</h3></td>
             <td>16</td>
             <td><p>This is Video Conferencing Stream which could support
 multiple resolutions at runtime.</p>
 
 </td>
         </tr><tr id="CameraStreamType.EXTENDED_FOV">
-            <td>EXTENDED_FOV</td>
+            <td><h3 id="CameraStreamType.EXTENDED_FOV" class="add-link hide-from-toc">EXTENDED_FOV</h3></td>
             <td>32</td>
             <td><p>Stream with extended field of view.</p>
 

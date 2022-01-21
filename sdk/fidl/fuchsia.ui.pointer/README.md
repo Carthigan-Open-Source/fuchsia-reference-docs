@@ -420,25 +420,25 @@ interactions, as fingers engage and disengage with the display.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventPhase.ADD">
-            <td><code>ADD</code></td>
+            <td><h3 id="EventPhase.ADD" class="add-link hide-from-toc">ADD</h3></td>
             <td><code>1</code></td>
             <td><p>The device has started tracking the pointer.</p>
 
 </td>
         </tr><tr id="EventPhase.CHANGE">
-            <td><code>CHANGE</code></td>
+            <td><h3 id="EventPhase.CHANGE" class="add-link hide-from-toc">CHANGE</h3></td>
             <td><code>2</code></td>
             <td><p>The device has reported an update to the pointer state.</p>
 
 </td>
         </tr><tr id="EventPhase.REMOVE">
-            <td><code>REMOVE</code></td>
+            <td><h3 id="EventPhase.REMOVE" class="add-link hide-from-toc">REMOVE</h3></td>
             <td><code>3</code></td>
             <td><p>The device has stopped tracking the pointer.</p>
 
 </td>
         </tr><tr id="EventPhase.CANCEL">
-            <td><code>CANCEL</code></td>
+            <td><h3 id="EventPhase.CANCEL" class="add-link hide-from-toc">CANCEL</h3></td>
             <td><code>4</code></td>
             <td><p>The pointer is no longer available.</p>
 
@@ -456,13 +456,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MouseViewStatus.ENTERED">
-            <td><code>ENTERED</code></td>
+            <td><h3 id="MouseViewStatus.ENTERED" class="add-link hide-from-toc">ENTERED</h3></td>
             <td><code>1</code></td>
             <td><p>The stream is directed towards this view.</p>
 
 </td>
         </tr><tr id="MouseViewStatus.EXITED">
-            <td><code>EXITED</code></td>
+            <td><h3 id="MouseViewStatus.EXITED" class="add-link hide-from-toc">EXITED</h3></td>
             <td><code>2</code></td>
             <td><p>The stream is directed away from this view.</p>
 
@@ -480,13 +480,13 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TouchInteractionStatus.DENIED">
-            <td><code>DENIED</code></td>
+            <td><h3 id="TouchInteractionStatus.DENIED" class="add-link hide-from-toc">DENIED</h3></td>
             <td><code>1</code></td>
             <td><p>The client has been denied ownership of the interaction.</p>
 
 </td>
         </tr><tr id="TouchInteractionStatus.GRANTED">
-            <td><code>GRANTED</code></td>
+            <td><h3 id="TouchInteractionStatus.GRANTED" class="add-link hide-from-toc">GRANTED</h3></td>
             <td><code>2</code></td>
             <td><p>The client has been granted ownership of the interaction.</p>
 
@@ -508,7 +508,7 @@ client's claim is granted by the server; other clients' claims are denied.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TouchResponseType.NO">
-            <td><code>NO</code></td>
+            <td><h3 id="TouchResponseType.NO" class="add-link hide-from-toc">NO</h3></td>
             <td><code>1</code></td>
             <td><p>The client has no further interest in this interaction; it declines
 ownership of the interaction. The client will stop receiving events for
@@ -516,7 +516,7 @@ this interaction.</p>
 
 </td>
         </tr><tr id="TouchResponseType.MAYBE">
-            <td><code>MAYBE</code></td>
+            <td><h3 id="TouchResponseType.MAYBE" class="add-link hide-from-toc">MAYBE</h3></td>
             <td><code>2</code></td>
             <td><p>The client is interested in this interaction, but needs to see more
 events to decide; the client has not yet claimed ownership of this
@@ -524,7 +524,7 @@ interaction.</p>
 
 </td>
         </tr><tr id="TouchResponseType.MAYBE_PRIORITIZE">
-            <td><code>MAYBE_PRIORITIZE</code></td>
+            <td><h3 id="TouchResponseType.MAYBE_PRIORITIZE" class="add-link hide-from-toc">MAYBE_PRIORITIZE</h3></td>
             <td><code>3</code></td>
             <td><p>The client is interested in this interaction, but needs to see more
 events to decide; the client has not yet claimed ownership of the
@@ -533,7 +533,7 @@ lower-priority &quot;maybe&quot; claims, but always loses to a &quot;yes&quot; c
 
 </td>
         </tr><tr id="TouchResponseType.MAYBE_SUPPRESS">
-            <td><code>MAYBE_SUPPRESS</code></td>
+            <td><h3 id="TouchResponseType.MAYBE_SUPPRESS" class="add-link hide-from-toc">MAYBE_SUPPRESS</h3></td>
             <td><code>4</code></td>
             <td><p>The client is interested in this interaction, but needs to see more
 events to decide; the client has not yet claimed ownership of the
@@ -542,7 +542,7 @@ resolve interaction ownership.</p>
 
 </td>
         </tr><tr id="TouchResponseType.MAYBE_PRIORITIZE_SUPPRESS">
-            <td><code>MAYBE_PRIORITIZE_SUPPRESS</code></td>
+            <td><h3 id="TouchResponseType.MAYBE_PRIORITIZE_SUPPRESS" class="add-link hide-from-toc">MAYBE_PRIORITIZE_SUPPRESS</h3></td>
             <td><code>5</code></td>
             <td><p>The client is interested in this interaction, but needs to see more
 events to decide; the client has not yet claimed ownership of the
@@ -553,7 +553,7 @@ its priority over lower-priority &quot;maybe&quot; claims, but always loses to a
 
 </td>
         </tr><tr id="TouchResponseType.HOLD">
-            <td><code>HOLD</code></td>
+            <td><h3 id="TouchResponseType.HOLD" class="add-link hide-from-toc">HOLD</h3></td>
             <td><code>6</code></td>
             <td><p>The client is interested in this interaction, but needs to see a
 subsequent interaction to decide; the client has not yet claimed
@@ -562,7 +562,7 @@ interaction closes.</p>
 
 </td>
         </tr><tr id="TouchResponseType.HOLD_SUPPRESS">
-            <td><code>HOLD_SUPPRESS</code></td>
+            <td><h3 id="TouchResponseType.HOLD_SUPPRESS" class="add-link hide-from-toc">HOLD_SUPPRESS</h3></td>
             <td><code>7</code></td>
             <td><p>The client is interested in this interaction, but needs to see a
 subsequent interaction to decide; the client has not yet claimed
@@ -572,7 +572,7 @@ try to resolve interaction ownership.</p>
 
 </td>
         </tr><tr id="TouchResponseType.YES">
-            <td><code>YES</code></td>
+            <td><h3 id="TouchResponseType.YES" class="add-link hide-from-toc">YES</h3></td>
             <td><code>8</code></td>
             <td><p>The client wishes exclusive access to the remaining events in this
 interaction; it claims ownership of this interaction (but that claim may
@@ -581,7 +581,7 @@ priority to lower-priority &quot;yes&quot; claims.</p>
 
 </td>
         </tr><tr id="TouchResponseType.YES_PRIORITIZE">
-            <td><code>YES_PRIORITIZE</code></td>
+            <td><h3 id="TouchResponseType.YES_PRIORITIZE" class="add-link hide-from-toc">YES_PRIORITIZE</h3></td>
             <td><code>9</code></td>
             <td><p>The client wishes exclusive access to the remaining events in this
 interaction; it claims ownership of this interaction (but that claim may
@@ -607,7 +607,7 @@ priority over lower-priority &quot;yes&quot; claims.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseDeviceInfo.id">
-            <td>1</td>
+            <td><h3 id="MouseDeviceInfo.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -617,7 +617,7 @@ Required.</p>
 
 </td>
         </tr><tr id="MouseDeviceInfo.relative_motion_range">
-            <td>5</td>
+            <td><h3 id="MouseDeviceInfo.relative_motion_range" class="add-link hide-from-toc">5</h3></td>
             <td><code>relative_motion_range</code></td>
             <td>
                 <code><a class='link' href='#RelativeMotionRange'>RelativeMotionRange</a></code>
@@ -626,7 +626,7 @@ Required.</p>
 
 </td>
         </tr><tr id="MouseDeviceInfo.scroll_v_range">
-            <td>2</td>
+            <td><h3 id="MouseDeviceInfo.scroll_v_range" class="add-link hide-from-toc">2</h3></td>
             <td><code>scroll_v_range</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#Axis'>Axis</a></code>
@@ -635,7 +635,7 @@ Required.</p>
 
 </td>
         </tr><tr id="MouseDeviceInfo.scroll_h_range">
-            <td>3</td>
+            <td><h3 id="MouseDeviceInfo.scroll_h_range" class="add-link hide-from-toc">3</h3></td>
             <td><code>scroll_h_range</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.input.report/'>fuchsia.input.report</a>/<a class='link' href='../fuchsia.input.report/#Axis'>Axis</a></code>
@@ -644,7 +644,7 @@ Required.</p>
 
 </td>
         </tr><tr id="MouseDeviceInfo.buttons">
-            <td>4</td>
+            <td><h3 id="MouseDeviceInfo.buttons" class="add-link hide-from-toc">4</h3></td>
             <td><code>buttons</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -667,7 +667,7 @@ sent from server to client.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MouseEvent.timestamp">
-            <td>1</td>
+            <td><h3 id="MouseEvent.timestamp" class="add-link hide-from-toc">1</h3></td>
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -677,7 +677,7 @@ Required.</p>
 
 </td>
         </tr><tr id="MouseEvent.view_parameters">
-            <td>2</td>
+            <td><h3 id="MouseEvent.view_parameters" class="add-link hide-from-toc">2</h3></td>
             <td><code>view_parameters</code></td>
             <td>
                 <code><a class='link' href='#ViewParameters'>ViewParameters</a></code>
@@ -691,7 +691,7 @@ inter-event distance of pointer events dispatched to a view.</p>
 
 </td>
         </tr><tr id="MouseEvent.device_info">
-            <td>3</td>
+            <td><h3 id="MouseEvent.device_info" class="add-link hide-from-toc">3</h3></td>
             <td><code>device_info</code></td>
             <td>
                 <code><a class='link' href='#MouseDeviceInfo'>MouseDeviceInfo</a></code>
@@ -704,7 +704,7 @@ the capabilities and usage intent of the device.</p>
 
 </td>
         </tr><tr id="MouseEvent.pointer_sample">
-            <td>4</td>
+            <td><h3 id="MouseEvent.pointer_sample" class="add-link hide-from-toc">4</h3></td>
             <td><code>pointer_sample</code></td>
             <td>
                 <code><a class='link' href='#MousePointerSample'>MousePointerSample</a></code>
@@ -719,7 +719,7 @@ primary mouse button, but is ultimately a product-specific policy.</p>
 
 </td>
         </tr><tr id="MouseEvent.stream_info">
-            <td>5</td>
+            <td><h3 id="MouseEvent.stream_info" class="add-link hide-from-toc">5</h3></td>
             <td><code>stream_info</code></td>
             <td>
                 <code><a class='link' href='#MouseEventStreamInfo'>MouseEventStreamInfo</a></code>
@@ -731,7 +731,7 @@ primary mouse button, but is ultimately a product-specific policy.</p>
 
 </td>
         </tr><tr id="MouseEvent.trace_flow_id">
-            <td>6</td>
+            <td><h3 id="MouseEvent.trace_flow_id" class="add-link hide-from-toc">6</h3></td>
             <td><code>trace_flow_id</code></td>
             <td>
                 <code>uint64</code>
@@ -754,7 +754,7 @@ component boundaries or abstraction layers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="MousePointerSample.device_id">
-            <td>1</td>
+            <td><h3 id="MousePointerSample.device_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>device_id</code></td>
             <td>
                 <code>uint32</code>
@@ -764,7 +764,7 @@ Required.</p>
 
 </td>
         </tr><tr id="MousePointerSample.position_in_viewport">
-            <td>2</td>
+            <td><h3 id="MousePointerSample.position_in_viewport" class="add-link hide-from-toc">2</h3></td>
             <td><code>position_in_viewport</code></td>
             <td>
                 <code><a class='link' href='#Point2'>Point2</a></code>
@@ -774,7 +774,7 @@ Required.</p>
 
 </td>
         </tr><tr id="MousePointerSample.relative_motion">
-            <td>6</td>
+            <td><h3 id="MousePointerSample.relative_motion" class="add-link hide-from-toc">6</h3></td>
             <td><code>relative_motion</code></td>
             <td>
                 <code><a class='link' href='#RelativeMotion'>RelativeMotion</a></code>
@@ -784,7 +784,7 @@ coordinate system.</p>
 
 </td>
         </tr><tr id="MousePointerSample.scroll_v">
-            <td>3</td>
+            <td><h3 id="MousePointerSample.scroll_v" class="add-link hide-from-toc">3</h3></td>
             <td><code>scroll_v</code></td>
             <td>
                 <code>int64</code>
@@ -793,7 +793,7 @@ coordinate system.</p>
 
 </td>
         </tr><tr id="MousePointerSample.scroll_h">
-            <td>4</td>
+            <td><h3 id="MousePointerSample.scroll_h" class="add-link hide-from-toc">4</h3></td>
             <td><code>scroll_h</code></td>
             <td>
                 <code>int64</code>
@@ -802,7 +802,7 @@ coordinate system.</p>
 
 </td>
         </tr><tr id="MousePointerSample.pressed_buttons">
-            <td>5</td>
+            <td><h3 id="MousePointerSample.pressed_buttons" class="add-link hide-from-toc">5</h3></td>
             <td><code>pressed_buttons</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -824,7 +824,7 @@ coordinate system.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchDeviceInfo.id">
-            <td>1</td>
+            <td><h3 id="TouchDeviceInfo.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -850,7 +850,7 @@ sent from server to client.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchEvent.timestamp">
-            <td>1</td>
+            <td><h3 id="TouchEvent.timestamp" class="add-link hide-from-toc">1</h3></td>
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -860,7 +860,7 @@ Required.</p>
 
 </td>
         </tr><tr id="TouchEvent.view_parameters">
-            <td>2</td>
+            <td><h3 id="TouchEvent.view_parameters" class="add-link hide-from-toc">2</h3></td>
             <td><code>view_parameters</code></td>
             <td>
                 <code><a class='link' href='#ViewParameters'>ViewParameters</a></code>
@@ -874,7 +874,7 @@ inter-event distance of touch events dispatched to a view.</p>
 
 </td>
         </tr><tr id="TouchEvent.device_info">
-            <td>3</td>
+            <td><h3 id="TouchEvent.device_info" class="add-link hide-from-toc">3</h3></td>
             <td><code>device_info</code></td>
             <td>
                 <code><a class='link' href='#TouchDeviceInfo'>TouchDeviceInfo</a></code>
@@ -887,7 +887,7 @@ the capabilities and usage intent of the device.</p>
 
 </td>
         </tr><tr id="TouchEvent.pointer_sample">
-            <td>4</td>
+            <td><h3 id="TouchEvent.pointer_sample" class="add-link hide-from-toc">4</h3></td>
             <td><code>pointer_sample</code></td>
             <td>
                 <code><a class='link' href='#TouchPointerSample'>TouchPointerSample</a></code>
@@ -900,7 +900,7 @@ events.</p>
 
 </td>
         </tr><tr id="TouchEvent.interaction_result">
-            <td>5</td>
+            <td><h3 id="TouchEvent.interaction_result" class="add-link hide-from-toc">5</h3></td>
             <td><code>interaction_result</code></td>
             <td>
                 <code><a class='link' href='#TouchInteractionResult'>TouchInteractionResult</a></code>
@@ -912,7 +912,7 @@ events.</p>
 
 </td>
         </tr><tr id="TouchEvent.trace_flow_id">
-            <td>6</td>
+            <td><h3 id="TouchEvent.trace_flow_id" class="add-link hide-from-toc">6</h3></td>
             <td><code>trace_flow_id</code></td>
             <td>
                 <code>uint64</code>
@@ -936,7 +936,7 @@ All fields are required.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchPointerSample.interaction">
-            <td>1</td>
+            <td><h3 id="TouchPointerSample.interaction" class="add-link hide-from-toc">1</h3></td>
             <td><code>interaction</code></td>
             <td>
                 <code><a class='link' href='#TouchInteractionId'>TouchInteractionId</a></code>
@@ -945,7 +945,7 @@ All fields are required.</p>
 
 </td>
         </tr><tr id="TouchPointerSample.phase">
-            <td>2</td>
+            <td><h3 id="TouchPointerSample.phase" class="add-link hide-from-toc">2</h3></td>
             <td><code>phase</code></td>
             <td>
                 <code><a class='link' href='#EventPhase'>EventPhase</a></code>
@@ -954,7 +954,7 @@ All fields are required.</p>
 
 </td>
         </tr><tr id="TouchPointerSample.position_in_viewport">
-            <td>3</td>
+            <td><h3 id="TouchPointerSample.position_in_viewport" class="add-link hide-from-toc">3</h3></td>
             <td><code>position_in_viewport</code></td>
             <td>
                 <code><a class='link' href='#Point2'>Point2</a></code>
@@ -978,7 +978,7 @@ the server expects an empty |TouchResponse| table.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TouchResponse.response_type">
-            <td>1</td>
+            <td><h3 id="TouchResponse.response_type" class="add-link hide-from-toc">1</h3></td>
             <td><code>response_type</code></td>
             <td>
                 <code><a class='link' href='#TouchResponseType'>TouchResponseType</a></code>
@@ -988,7 +988,7 @@ the server expects an empty |TouchResponse| table.</p>
 
 </td>
         </tr><tr id="TouchResponse.trace_flow_id">
-            <td>2</td>
+            <td><h3 id="TouchResponse.trace_flow_id" class="add-link hide-from-toc">2</h3></td>
             <td><code>trace_flow_id</code></td>
             <td>
                 <code>uint64</code>

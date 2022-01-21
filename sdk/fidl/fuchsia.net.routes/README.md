@@ -97,7 +97,7 @@ meaningful in the context of a requested destination.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Destination.address">
-            <td>1</td>
+            <td><h3 id="Destination.address" class="add-link hide-from-toc">1</h3></td>
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -106,7 +106,7 @@ meaningful in the context of a requested destination.</p>
 
 </td>
         </tr><tr id="Destination.mac">
-            <td>2</td>
+            <td><h3 id="Destination.mac" class="add-link hide-from-toc">2</h3></td>
             <td><code>mac</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
@@ -116,7 +116,7 @@ link that requires a MAC address.</p>
 
 </td>
         </tr><tr id="Destination.interface_id">
-            <td>3</td>
+            <td><h3 id="Destination.interface_id" class="add-link hide-from-toc">3</h3></td>
             <td><code>interface_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
@@ -125,7 +125,7 @@ link that requires a MAC address.</p>
 
 </td>
         </tr><tr id="Destination.source_address">
-            <td>4</td>
+            <td><h3 id="Destination.source_address" class="add-link hide-from-toc">4</h3></td>
             <td><code>source_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -145,8 +145,8 @@ link that requires a MAC address.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Resolved.direct">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Resolved.direct">
+            <td><h3 id="Resolved.direct" class="add-link hide-from-toc">1</h3></td>
             <td><code>direct</code></td>
             <td>
                 <code><a class='link' href='#Destination'>Destination</a></code>
@@ -155,7 +155,7 @@ link that requires a MAC address.</p>
 
 </td>
         </tr><tr id="Resolved.gateway">
-            <td>2</td>
+            <td><h3 id="Resolved.gateway" class="add-link hide-from-toc">2</h3></td>
             <td><code>gateway</code></td>
             <td>
                 <code><a class='link' href='#Destination'>Destination</a></code>
@@ -172,8 +172,8 @@ the next hop is the gateway.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="State_Resolve_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="State_Resolve_Result.response">
+            <td><h3 id="State_Resolve_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#State_Resolve_Response'>State_Resolve_Response</a></code>
@@ -181,7 +181,7 @@ the next hop is the gateway.</p>
             <td>
 </td>
         </tr><tr id="State_Resolve_Result.err">
-            <td>2</td>
+            <td><h3 id="State_Resolve_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

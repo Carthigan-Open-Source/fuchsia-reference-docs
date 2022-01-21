@@ -881,13 +881,13 @@ As described in Core Spec v5.2 | Vol 3, Part C, Sec 4.3</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BondableMode.BONDABLE">
-            <td><code>BONDABLE</code></td>
+            <td><h3 id="BondableMode.BONDABLE" class="add-link hide-from-toc">BONDABLE</h3></td>
             <td><code>1</code></td>
             <td><p>The device will form a bond during pairing with peers</p>
 
 </td>
         </tr><tr id="BondableMode.NON_BONDABLE">
-            <td><code>NON_BONDABLE</code></td>
+            <td><h3 id="BondableMode.NON_BONDABLE" class="add-link hide-from-toc">NON_BONDABLE</h3></td>
             <td><code>2</code></td>
             <td><p>The device will not form a bond during pairing with peers</p>
 
@@ -904,12 +904,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BootstrapError.INVALID_HOST_IDENTITY">
-            <td><code>INVALID_HOST_IDENTITY</code></td>
+            <td><h3 id="BootstrapError.INVALID_HOST_IDENTITY" class="add-link hide-from-toc">INVALID_HOST_IDENTITY</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="BootstrapError.WRITE_FAILURE">
-            <td><code>WRITE_FAILURE</code></td>
+            <td><h3 id="BootstrapError.WRITE_FAILURE" class="add-link hide-from-toc">WRITE_FAILURE</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -925,43 +925,43 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.FAILED">
-            <td><code>FAILED</code></td>
+            <td><h3 id="Error.FAILED" class="add-link hide-from-toc">FAILED</h3></td>
             <td><code>1</code></td>
             <td><p>Operation could not be performed.</p>
 
 </td>
         </tr><tr id="Error.PEER_NOT_FOUND">
-            <td><code>PEER_NOT_FOUND</code></td>
+            <td><h3 id="Error.PEER_NOT_FOUND" class="add-link hide-from-toc">PEER_NOT_FOUND</h3></td>
             <td><code>2</code></td>
             <td><p>The peer designated for the operation was not found.</p>
 
 </td>
         </tr><tr id="Error.TIMED_OUT">
-            <td><code>TIMED_OUT</code></td>
+            <td><h3 id="Error.TIMED_OUT" class="add-link hide-from-toc">TIMED_OUT</h3></td>
             <td><code>3</code></td>
             <td><p>The time limit for the operation has expired.</p>
 
 </td>
         </tr><tr id="Error.CANCELED">
-            <td><code>CANCELED</code></td>
+            <td><h3 id="Error.CANCELED" class="add-link hide-from-toc">CANCELED</h3></td>
             <td><code>4</code></td>
             <td><p>The operation was canceled.</p>
 
 </td>
         </tr><tr id="Error.IN_PROGRESS">
-            <td><code>IN_PROGRESS</code></td>
+            <td><h3 id="Error.IN_PROGRESS" class="add-link hide-from-toc">IN_PROGRESS</h3></td>
             <td><code>5</code></td>
             <td><p>Operation already in progress.</p>
 
 </td>
         </tr><tr id="Error.NOT_SUPPORTED">
-            <td><code>NOT_SUPPORTED</code></td>
+            <td><h3 id="Error.NOT_SUPPORTED" class="add-link hide-from-toc">NOT_SUPPORTED</h3></td>
             <td><code>6</code></td>
             <td><p>Operation not supported.</p>
 
 </td>
         </tr><tr id="Error.INVALID_ARGUMENTS">
-            <td><code>INVALID_ARGUMENTS</code></td>
+            <td><h3 id="Error.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
             <td><code>7</code></td>
             <td><p>The operation was given an invalid set of arguments.</p>
 
@@ -980,17 +980,17 @@ See Volume 3, Part C, Table 5.3 and 5.4</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InputCapability.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="InputCapability.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="InputCapability.CONFIRMATION">
-            <td><code>CONFIRMATION</code></td>
+            <td><h3 id="InputCapability.CONFIRMATION" class="add-link hide-from-toc">CONFIRMATION</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="InputCapability.KEYBOARD">
-            <td><code>KEYBOARD</code></td>
+            <td><h3 id="InputCapability.KEYBOARD" class="add-link hide-from-toc">KEYBOARD</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
@@ -1010,7 +1010,7 @@ v5.2 Vol. 3, Part C 10.2 for more details.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LeSecurityMode.MODE_1">
-            <td><code>MODE_1</code></td>
+            <td><h3 id="LeSecurityMode.MODE_1" class="add-link hide-from-toc">MODE_1</h3></td>
             <td><code>1</code></td>
             <td><p>In LE Security Mode 1, communication is secured by encryption, and BLE-based services may
 specify varying requirements for authentication, key size, or Secure Connections protection
@@ -1018,7 +1018,7 @@ on the encryption keys.</p>
 
 </td>
         </tr><tr id="LeSecurityMode.SECURE_CONNECTIONS_ONLY">
-            <td><code>SECURE_CONNECTIONS_ONLY</code></td>
+            <td><h3 id="LeSecurityMode.SECURE_CONNECTIONS_ONLY" class="add-link hide-from-toc">SECURE_CONNECTIONS_ONLY</h3></td>
             <td><code>2</code></td>
             <td><p>In Secure Connections Only mode, all secure communication must use 128 bit, authenticated,
 and LE Secure Connections-generated encryption keys. If these encryption key properties
@@ -1039,12 +1039,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OutputCapability.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="OutputCapability.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="OutputCapability.DISPLAY">
-            <td><code>DISPLAY</code></td>
+            <td><h3 id="OutputCapability.DISPLAY" class="add-link hide-from-toc">DISPLAY</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
@@ -1060,25 +1060,25 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PairingKeypress.DIGIT_ENTERED">
-            <td><code>DIGIT_ENTERED</code></td>
+            <td><h3 id="PairingKeypress.DIGIT_ENTERED" class="add-link hide-from-toc">DIGIT_ENTERED</h3></td>
             <td><code>1</code></td>
             <td><p>The user has entered a single digit.</p>
 
 </td>
         </tr><tr id="PairingKeypress.DIGIT_ERASED">
-            <td><code>DIGIT_ERASED</code></td>
+            <td><h3 id="PairingKeypress.DIGIT_ERASED" class="add-link hide-from-toc">DIGIT_ERASED</h3></td>
             <td><code>2</code></td>
             <td><p>The user has erased a single digit.</p>
 
 </td>
         </tr><tr id="PairingKeypress.PASSKEY_CLEARED">
-            <td><code>PASSKEY_CLEARED</code></td>
+            <td><h3 id="PairingKeypress.PASSKEY_CLEARED" class="add-link hide-from-toc">PASSKEY_CLEARED</h3></td>
             <td><code>3</code></td>
             <td><p>The user has cleared the entire passkey.</p>
 
 </td>
         </tr><tr id="PairingKeypress.PASSKEY_ENTERED">
-            <td><code>PASSKEY_ENTERED</code></td>
+            <td><h3 id="PairingKeypress.PASSKEY_ENTERED" class="add-link hide-from-toc">PASSKEY_ENTERED</h3></td>
             <td><code>4</code></td>
             <td><p>The user has finished entering the passkey.</p>
 
@@ -1097,20 +1097,20 @@ Bluetooth SIG has different requirements for different device capabilities.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PairingMethod.CONSENT">
-            <td><code>CONSENT</code></td>
+            <td><h3 id="PairingMethod.CONSENT" class="add-link hide-from-toc">CONSENT</h3></td>
             <td><code>1</code></td>
             <td><p>The user is asked to accept or reject pairing.</p>
 
 </td>
         </tr><tr id="PairingMethod.PASSKEY_DISPLAY">
-            <td><code>PASSKEY_DISPLAY</code></td>
+            <td><h3 id="PairingMethod.PASSKEY_DISPLAY" class="add-link hide-from-toc">PASSKEY_DISPLAY</h3></td>
             <td><code>2</code></td>
             <td><p>The user is shown a 6-digit numerical passkey which they must enter on the
 peer device.</p>
 
 </td>
         </tr><tr id="PairingMethod.PASSKEY_COMPARISON">
-            <td><code>PASSKEY_COMPARISON</code></td>
+            <td><h3 id="PairingMethod.PASSKEY_COMPARISON" class="add-link hide-from-toc">PASSKEY_COMPARISON</h3></td>
             <td><code>3</code></td>
             <td><p>The user is shown a 6-digit numerical passkey which will also shown on the
 peer device. The user must compare the passkeys and accept the pairing if
@@ -1118,7 +1118,7 @@ the passkeys match.</p>
 
 </td>
         </tr><tr id="PairingMethod.PASSKEY_ENTRY">
-            <td><code>PASSKEY_ENTRY</code></td>
+            <td><h3 id="PairingMethod.PASSKEY_ENTRY" class="add-link hide-from-toc">PASSKEY_ENTRY</h3></td>
             <td><code>4</code></td>
             <td><p>The user is asked to enter a 6-digit passkey.</p>
 
@@ -1137,13 +1137,13 @@ levels defined in the Security Manager Protocol in Vol 3, Part H, Section 2.3.1<
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PairingSecurityLevel.ENCRYPTED">
-            <td><code>ENCRYPTED</code></td>
+            <td><h3 id="PairingSecurityLevel.ENCRYPTED" class="add-link hide-from-toc">ENCRYPTED</h3></td>
             <td><code>1</code></td>
             <td><p>Encrypted without MITM protection (unauthenticated)</p>
 
 </td>
         </tr><tr id="PairingSecurityLevel.AUTHENTICATED">
-            <td><code>AUTHENTICATED</code></td>
+            <td><h3 id="PairingSecurityLevel.AUTHENTICATED" class="add-link hide-from-toc">AUTHENTICATED</h3></td>
             <td><code>2</code></td>
             <td><p>Encrypted with MITM protection (authenticated), although this level of security does not
 fully protect against passive eavesdroppers</p>
@@ -1161,17 +1161,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TechnologyType.LOW_ENERGY">
-            <td><code>LOW_ENERGY</code></td>
+            <td><h3 id="TechnologyType.LOW_ENERGY" class="add-link hide-from-toc">LOW_ENERGY</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="TechnologyType.CLASSIC">
-            <td><code>CLASSIC</code></td>
+            <td><h3 id="TechnologyType.CLASSIC" class="add-link hide-from-toc">CLASSIC</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="TechnologyType.DUAL_MODE">
-            <td><code>DUAL_MODE</code></td>
+            <td><h3 id="TechnologyType.DUAL_MODE" class="add-link hide-from-toc">DUAL_MODE</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
@@ -1193,7 +1193,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BondingData.identifier">
-            <td>1</td>
+            <td><h3 id="BondingData.identifier" class="add-link hide-from-toc">1</h3></td>
             <td><code>identifier</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
@@ -1202,7 +1202,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="BondingData.local_address">
-            <td>2</td>
+            <td><h3 id="BondingData.local_address" class="add-link hide-from-toc">2</h3></td>
             <td><code>local_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
@@ -1211,7 +1211,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="BondingData.name">
-            <td>3</td>
+            <td><h3 id="BondingData.name" class="add-link hide-from-toc">3</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
@@ -1220,7 +1220,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="BondingData.">
-            <td>4</td>
+            <td><h3 id="BondingData." class="add-link hide-from-toc">4</h3></td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
@@ -1228,7 +1228,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="BondingData.">
-            <td>5</td>
+            <td><h3 id="BondingData." class="add-link hide-from-toc">5</h3></td>
             <td><code>RESERVED</code></td>
             <td>
                 <code></code>
@@ -1236,7 +1236,7 @@ Type: <code>uint32</code>
             <td>
 </td>
         </tr><tr id="BondingData.address">
-            <td>6</td>
+            <td><h3 id="BondingData.address" class="add-link hide-from-toc">6</h3></td>
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
@@ -1245,7 +1245,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="BondingData.le_bond">
-            <td>7</td>
+            <td><h3 id="BondingData.le_bond" class="add-link hide-from-toc">7</h3></td>
             <td><code>le_bond</code></td>
             <td>
                 <code><a class='link' href='#LeBondData'>LeBondData</a></code>
@@ -1254,7 +1254,7 @@ Type: <code>uint32</code>
 
 </td>
         </tr><tr id="BondingData.bredr_bond">
-            <td>8</td>
+            <td><h3 id="BondingData.bredr_bond" class="add-link hide-from-toc">8</h3></td>
             <td><code>bredr_bond</code></td>
             <td>
                 <code><a class='link' href='#BredrBondData'>BredrBondData</a></code>
@@ -1275,7 +1275,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="BredrBondData.role_preference">
-            <td>1</td>
+            <td><h3 id="BredrBondData.role_preference" class="add-link hide-from-toc">1</h3></td>
             <td><code>role_preference</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ConnectionRole'>ConnectionRole</a></code>
@@ -1286,7 +1286,7 @@ expressed a preference.</p>
 
 </td>
         </tr><tr id="BredrBondData.services">
-            <td>2</td>
+            <td><h3 id="BredrBondData.services" class="add-link hide-from-toc">2</h3></td>
             <td><code>services</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
@@ -1295,7 +1295,7 @@ expressed a preference.</p>
 
 </td>
         </tr><tr id="BredrBondData.link_key">
-            <td>3</td>
+            <td><h3 id="BredrBondData.link_key" class="add-link hide-from-toc">3</h3></td>
             <td><code>link_key</code></td>
             <td>
                 <code><a class='link' href='#PeerKey'>PeerKey</a></code>
@@ -1318,7 +1318,7 @@ stronger.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="HostData.irk">
-            <td>1</td>
+            <td><h3 id="HostData.irk" class="add-link hide-from-toc">1</h3></td>
             <td><code>irk</code></td>
             <td>
                 <code><a class='link' href='#LocalKey'>LocalKey</a></code>
@@ -1345,7 +1345,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="HostInfo.id">
-            <td>1</td>
+            <td><h3 id="HostInfo.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#HostId'>HostId</a></code>
@@ -1355,7 +1355,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 
 </td>
         </tr><tr id="HostInfo.technology">
-            <td>2</td>
+            <td><h3 id="HostInfo.technology" class="add-link hide-from-toc">2</h3></td>
             <td><code>technology</code></td>
             <td>
                 <code><a class='link' href='#TechnologyType'>TechnologyType</a></code>
@@ -1365,7 +1365,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 
 </td>
         </tr><tr id="HostInfo.address">
-            <td>3</td>
+            <td><h3 id="HostInfo.address" class="add-link hide-from-toc">3</h3></td>
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
@@ -1375,7 +1375,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 
 </td>
         </tr><tr id="HostInfo.active">
-            <td>4</td>
+            <td><h3 id="HostInfo.active" class="add-link hide-from-toc">4</h3></td>
             <td><code>active</code></td>
             <td>
                 <code>bool</code>
@@ -1385,7 +1385,7 @@ handles all Bluetooth procedures.</p>
 
 </td>
         </tr><tr id="HostInfo.local_name">
-            <td>5</td>
+            <td><h3 id="HostInfo.local_name" class="add-link hide-from-toc">5</h3></td>
             <td><code>local_name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
@@ -1395,7 +1395,7 @@ host is in the discoverable mode.</p>
 
 </td>
         </tr><tr id="HostInfo.discoverable">
-            <td>6</td>
+            <td><h3 id="HostInfo.discoverable" class="add-link hide-from-toc">6</h3></td>
             <td><code>discoverable</code></td>
             <td>
                 <code>bool</code>
@@ -1405,7 +1405,7 @@ LE physical channels.</p>
 
 </td>
         </tr><tr id="HostInfo.discovering">
-            <td>7</td>
+            <td><h3 id="HostInfo.discovering" class="add-link hide-from-toc">7</h3></td>
             <td><code>discovering</code></td>
             <td>
                 <code>bool</code>
@@ -1433,7 +1433,7 @@ is consistent with that distributed to its bonded peers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Identity.host">
-            <td>1</td>
+            <td><h3 id="Identity.host" class="add-link hide-from-toc">1</h3></td>
             <td><code>host</code></td>
             <td>
                 <code><a class='link' href='#HostData'>HostData</a></code>
@@ -1441,7 +1441,7 @@ is consistent with that distributed to its bonded peers.</p>
             <td>
 </td>
         </tr><tr id="Identity.bonds">
-            <td>2</td>
+            <td><h3 id="Identity.bonds" class="add-link hide-from-toc">2</h3></td>
             <td><code>bonds</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#BondingData'>BondingData</a>&gt;</code>
@@ -1462,7 +1462,7 @@ is consistent with that distributed to its bonded peers.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="LeBondData.connection_parameters">
-            <td>1</td>
+            <td><h3 id="LeBondData.connection_parameters" class="add-link hide-from-toc">1</h3></td>
             <td><code>connection_parameters</code></td>
             <td>
                 <code><a class='link' href='#LeConnectionParameters'>LeConnectionParameters</a></code>
@@ -1471,7 +1471,7 @@ is consistent with that distributed to its bonded peers.</p>
 
 </td>
         </tr><tr id="LeBondData.services">
-            <td>2</td>
+            <td><h3 id="LeBondData.services" class="add-link hide-from-toc">2</h3></td>
             <td><code>services</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
@@ -1480,7 +1480,7 @@ is consistent with that distributed to its bonded peers.</p>
 
 </td>
         </tr><tr id="LeBondData.irk">
-            <td>3</td>
+            <td><h3 id="LeBondData.irk" class="add-link hide-from-toc">3</h3></td>
             <td><code>irk</code></td>
             <td>
                 <code><a class='link' href='#PeerKey'>PeerKey</a></code>
@@ -1489,7 +1489,7 @@ is consistent with that distributed to its bonded peers.</p>
 
 </td>
         </tr><tr id="LeBondData.csrk">
-            <td>4</td>
+            <td><h3 id="LeBondData.csrk" class="add-link hide-from-toc">4</h3></td>
             <td><code>csrk</code></td>
             <td>
                 <code><a class='link' href='#PeerKey'>PeerKey</a></code>
@@ -1498,7 +1498,7 @@ is consistent with that distributed to its bonded peers.</p>
 
 </td>
         </tr><tr id="LeBondData.peer_ltk">
-            <td>5</td>
+            <td><h3 id="LeBondData.peer_ltk" class="add-link hide-from-toc">5</h3></td>
             <td><code>peer_ltk</code></td>
             <td>
                 <code><a class='link' href='#Ltk'>Ltk</a></code>
@@ -1510,7 +1510,7 @@ to the key distributed by the peer. In Secure Connections pairing there is only 
 
 </td>
         </tr><tr id="LeBondData.local_ltk">
-            <td>6</td>
+            <td><h3 id="LeBondData.local_ltk" class="add-link hide-from-toc">6</h3></td>
             <td><code>local_ltk</code></td>
             <td>
                 <code><a class='link' href='#Ltk'>Ltk</a></code>
@@ -1536,7 +1536,7 @@ fields of this table are optional and pairing can still succeed if none of them 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="PairingOptions.le_security_level">
-            <td>1</td>
+            <td><h3 id="PairingOptions.le_security_level" class="add-link hide-from-toc">1</h3></td>
             <td><code>le_security_level</code></td>
             <td>
                 <code><a class='link' href='#PairingSecurityLevel'>PairingSecurityLevel</a></code>
@@ -1546,7 +1546,7 @@ with. If not present, interpreted as PairingSecurityLevel.AUTHENTICATED.</p>
 
 </td>
         </tr><tr id="PairingOptions.bondable_mode">
-            <td>2</td>
+            <td><h3 id="PairingOptions.bondable_mode" class="add-link hide-from-toc">2</h3></td>
             <td><code>bondable_mode</code></td>
             <td>
                 <code><a class='link' href='#BondableMode'>BondableMode</a></code>
@@ -1558,7 +1558,7 @@ NON_BONDABLE mode is not currently supported for the CLASSIC transport</p>
 
 </td>
         </tr><tr id="PairingOptions.transport">
-            <td>3</td>
+            <td><h3 id="PairingOptions.transport" class="add-link hide-from-toc">3</h3></td>
             <td><code>transport</code></td>
             <td>
                 <code><a class='link' href='#TechnologyType'>TechnologyType</a></code>
@@ -1583,7 +1583,7 @@ If not present, interpreted as TechnologyType.DUAL_MODE</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Peer.id">
-            <td>1</td>
+            <td><h3 id="Peer.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
@@ -1593,7 +1593,7 @@ If not present, interpreted as TechnologyType.DUAL_MODE</p>
 
 </td>
         </tr><tr id="Peer.address">
-            <td>2</td>
+            <td><h3 id="Peer.address" class="add-link hide-from-toc">2</h3></td>
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
@@ -1606,7 +1606,7 @@ address.</p>
 
 </td>
         </tr><tr id="Peer.technology">
-            <td>3</td>
+            <td><h3 id="Peer.technology" class="add-link hide-from-toc">3</h3></td>
             <td><code>technology</code></td>
             <td>
                 <code><a class='link' href='#TechnologyType'>TechnologyType</a></code>
@@ -1616,7 +1616,7 @@ address.</p>
 
 </td>
         </tr><tr id="Peer.connected">
-            <td>4</td>
+            <td><h3 id="Peer.connected" class="add-link hide-from-toc">4</h3></td>
             <td><code>connected</code></td>
             <td>
                 <code>bool</code>
@@ -1626,7 +1626,7 @@ address.</p>
 
 </td>
         </tr><tr id="Peer.bonded">
-            <td>5</td>
+            <td><h3 id="Peer.bonded" class="add-link hide-from-toc">5</h3></td>
             <td><code>bonded</code></td>
             <td>
                 <code>bool</code>
@@ -1636,7 +1636,7 @@ address.</p>
 
 </td>
         </tr><tr id="Peer.name">
-            <td>6</td>
+            <td><h3 id="Peer.name" class="add-link hide-from-toc">6</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
@@ -1645,7 +1645,7 @@ address.</p>
 
 </td>
         </tr><tr id="Peer.appearance">
-            <td>7</td>
+            <td><h3 id="Peer.appearance" class="add-link hide-from-toc">7</h3></td>
             <td><code>appearance</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Appearance'>Appearance</a></code>
@@ -1655,7 +1655,7 @@ appearance information was obtained over advertising and/or GATT.</p>
 
 </td>
         </tr><tr id="Peer.device_class">
-            <td>8</td>
+            <td><h3 id="Peer.device_class" class="add-link hide-from-toc">8</h3></td>
             <td><code>device_class</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceClass'>DeviceClass</a></code>
@@ -1664,7 +1664,7 @@ appearance information was obtained over advertising and/or GATT.</p>
 
 </td>
         </tr><tr id="Peer.rssi">
-            <td>9</td>
+            <td><h3 id="Peer.rssi" class="add-link hide-from-toc">9</h3></td>
             <td><code>rssi</code></td>
             <td>
                 <code>int8</code>
@@ -1673,7 +1673,7 @@ appearance information was obtained over advertising and/or GATT.</p>
 
 </td>
         </tr><tr id="Peer.tx_power">
-            <td>10</td>
+            <td><h3 id="Peer.tx_power" class="add-link hide-from-toc">10</h3></td>
             <td><code>tx_power</code></td>
             <td>
                 <code>int8</code>
@@ -1682,7 +1682,7 @@ appearance information was obtained over advertising and/or GATT.</p>
 
 </td>
         </tr><tr id="Peer.services">
-            <td>11</td>
+            <td><h3 id="Peer.services" class="add-link hide-from-toc">11</h3></td>
             <td><code>services</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
@@ -1692,7 +1692,7 @@ appearance information was obtained over advertising and/or GATT.</p>
 <p><b>DEPRECATED </b></p>
 </td>
         </tr><tr id="Peer.le_services">
-            <td>12</td>
+            <td><h3 id="Peer.le_services" class="add-link hide-from-toc">12</h3></td>
             <td><code>le_services</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
@@ -1702,7 +1702,7 @@ appearance information was obtained over advertising and/or GATT.</p>
 
 </td>
         </tr><tr id="Peer.bredr_services">
-            <td>13</td>
+            <td><h3 id="Peer.bredr_services" class="add-link hide-from-toc">13</h3></td>
             <td><code>bredr_services</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
@@ -1729,7 +1729,7 @@ can be found in //src/connectivity/bluetooth/core/bt-gap/config/default.js.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Settings.le_privacy">
-            <td>1</td>
+            <td><h3 id="Settings.le_privacy" class="add-link hide-from-toc">1</h3></td>
             <td><code>le_privacy</code></td>
             <td>
                 <code>bool</code>
@@ -1743,7 +1743,7 @@ assigned to the controller.</p>
 
 </td>
         </tr><tr id="Settings.le_background_scan">
-            <td>2</td>
+            <td><h3 id="Settings.le_background_scan" class="add-link hide-from-toc">2</h3></td>
             <td><code>le_background_scan</code></td>
             <td>
                 <code>bool</code>
@@ -1755,7 +1755,7 @@ Connectable&quot; mode.</p>
 
 </td>
         </tr><tr id="Settings.bredr_connectable_mode">
-            <td>3</td>
+            <td><h3 id="Settings.bredr_connectable_mode" class="add-link hide-from-toc">3</h3></td>
             <td><code>bredr_connectable_mode</code></td>
             <td>
                 <code>bool</code>
@@ -1766,7 +1766,7 @@ mode and accept connections.</p>
 
 </td>
         </tr><tr id="Settings.le_security_mode">
-            <td>4</td>
+            <td><h3 id="Settings.le_security_mode" class="add-link hide-from-toc">4</h3></td>
             <td><code>le_security_mode</code></td>
             <td>
                 <code><a class='link' href='#LeSecurityMode'>LeSecurityMode</a></code>
@@ -1789,8 +1789,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Connect_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Connect_Result.response">
+            <td><h3 id="Access_Connect_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_Connect_Response'>Access_Connect_Response</a></code>
@@ -1798,7 +1798,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_Connect_Result.err">
-            <td>2</td>
+            <td><h3 id="Access_Connect_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1813,8 +1813,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Disconnect_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Disconnect_Result.response">
+            <td><h3 id="Access_Disconnect_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_Disconnect_Response'>Access_Disconnect_Response</a></code>
@@ -1822,7 +1822,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_Disconnect_Result.err">
-            <td>2</td>
+            <td><h3 id="Access_Disconnect_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1837,8 +1837,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Forget_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Forget_Result.response">
+            <td><h3 id="Access_Forget_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_Forget_Response'>Access_Forget_Response</a></code>
@@ -1846,7 +1846,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_Forget_Result.err">
-            <td>2</td>
+            <td><h3 id="Access_Forget_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1861,8 +1861,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_MakeDiscoverable_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_MakeDiscoverable_Result.response">
+            <td><h3 id="Access_MakeDiscoverable_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_MakeDiscoverable_Response'>Access_MakeDiscoverable_Response</a></code>
@@ -1870,7 +1870,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_MakeDiscoverable_Result.err">
-            <td>2</td>
+            <td><h3 id="Access_MakeDiscoverable_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1885,8 +1885,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Pair_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_Pair_Result.response">
+            <td><h3 id="Access_Pair_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_Pair_Response'>Access_Pair_Response</a></code>
@@ -1894,7 +1894,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_Pair_Result.err">
-            <td>2</td>
+            <td><h3 id="Access_Pair_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1909,8 +1909,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_StartDiscovery_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Access_StartDiscovery_Result.response">
+            <td><h3 id="Access_StartDiscovery_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Access_StartDiscovery_Response'>Access_StartDiscovery_Response</a></code>
@@ -1918,7 +1918,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Access_StartDiscovery_Result.err">
-            <td>2</td>
+            <td><h3 id="Access_StartDiscovery_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1933,8 +1933,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Bootstrap_Commit_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Bootstrap_Commit_Result.response">
+            <td><h3 id="Bootstrap_Commit_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Bootstrap_Commit_Response'>Bootstrap_Commit_Response</a></code>
@@ -1942,7 +1942,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="Bootstrap_Commit_Result.err">
-            <td>2</td>
+            <td><h3 id="Bootstrap_Commit_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#BootstrapError'>BootstrapError</a></code>
@@ -1957,8 +1957,8 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="HostWatcher_SetActive_Result.response">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="HostWatcher_SetActive_Result.response">
+            <td><h3 id="HostWatcher_SetActive_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#HostWatcher_SetActive_Response'>HostWatcher_SetActive_Response</a></code>
@@ -1966,7 +1966,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
             <td>
 </td>
         </tr><tr id="HostWatcher_SetActive_Result.err">
-            <td>2</td>
+            <td><h3 id="HostWatcher_SetActive_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

@@ -238,38 +238,38 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Action.DEFAULT">
-            <td><code>DEFAULT</code></td>
+            <td><h3 id="Action.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
             <td><code>1</code></td>
             <td><p>The default action associated with the element.</p>
 
 </td>
         </tr><tr id="Action.SECONDARY">
-            <td><code>SECONDARY</code></td>
+            <td><h3 id="Action.SECONDARY" class="add-link hide-from-toc">SECONDARY</h3></td>
             <td><code>2</code></td>
             <td><p>The secondary action associated with the element. This may correspond to a long press
 (touchscreens) or right click (mouse).</p>
 
 </td>
         </tr><tr id="Action.SET_FOCUS">
-            <td><code>SET_FOCUS</code></td>
+            <td><h3 id="Action.SET_FOCUS" class="add-link hide-from-toc">SET_FOCUS</h3></td>
             <td><code>3</code></td>
             <td><p>Set (input/non-accessibility) focus on this element.</p>
 
 </td>
         </tr><tr id="Action.SET_VALUE">
-            <td><code>SET_VALUE</code></td>
+            <td><h3 id="Action.SET_VALUE" class="add-link hide-from-toc">SET_VALUE</h3></td>
             <td><code>4</code></td>
             <td><p>Set the element's value.</p>
 
 </td>
         </tr><tr id="Action.SHOW_ON_SCREEN">
-            <td><code>SHOW_ON_SCREEN</code></td>
+            <td><h3 id="Action.SHOW_ON_SCREEN" class="add-link hide-from-toc">SHOW_ON_SCREEN</h3></td>
             <td><code>5</code></td>
             <td><p>Scroll node to make it visible.</p>
 
 </td>
         </tr><tr id="Action.DECREMENT">
-            <td><code>DECREMENT</code></td>
+            <td><h3 id="Action.DECREMENT" class="add-link hide-from-toc">DECREMENT</h3></td>
             <td><code>6</code></td>
             <td><p>Decrement a slider by one step value. The step size is defined by the
 owner of the semantic node that executes this action. For example, a
@@ -278,7 +278,7 @@ want to skip 30 seconds each step change.</p>
 
 </td>
         </tr><tr id="Action.INCREMENT">
-            <td><code>INCREMENT</code></td>
+            <td><h3 id="Action.INCREMENT" class="add-link hide-from-toc">INCREMENT</h3></td>
             <td><code>7</code></td>
             <td><p>Increment a slider by one step value. The step size is defined by the
 owner of the semantic node that executes this action. For example, a
@@ -299,25 +299,25 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CheckedState.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="CheckedState.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
             <td><p>Used when no data is entered or the element is not a check box.</p>
 
 </td>
         </tr><tr id="CheckedState.CHECKED">
-            <td><code>CHECKED</code></td>
+            <td><h3 id="CheckedState.CHECKED" class="add-link hide-from-toc">CHECKED</h3></td>
             <td><code>2</code></td>
             <td><p>Checked</p>
 
 </td>
         </tr><tr id="CheckedState.UNCHECKED">
-            <td><code>UNCHECKED</code></td>
+            <td><h3 id="CheckedState.UNCHECKED" class="add-link hide-from-toc">UNCHECKED</h3></td>
             <td><code>3</code></td>
             <td><p>Unchecked</p>
 
 </td>
         </tr><tr id="CheckedState.MIXED">
-            <td><code>MIXED</code></td>
+            <td><h3 id="CheckedState.MIXED" class="add-link hide-from-toc">MIXED</h3></td>
             <td><code>4</code></td>
             <td><p>Indeterminate state</p>
 
@@ -335,27 +335,27 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LabelOrigin.UNITIALIZED">
-            <td><code>UNITIALIZED</code></td>
+            <td><h3 id="LabelOrigin.UNITIALIZED" class="add-link hide-from-toc">UNITIALIZED</h3></td>
             <td><code>1</code></td>
             <td><p>The node does not have a label yet.</p>
 
 </td>
         </tr><tr id="LabelOrigin.ATTRIBUTE">
-            <td><code>ATTRIBUTE</code></td>
+            <td><h3 id="LabelOrigin.ATTRIBUTE" class="add-link hide-from-toc">ATTRIBUTE</h3></td>
             <td><code>2</code></td>
             <td><p>An attribute of this element in the runtime UI explicitly sets its
 label. For example, an element with aria-label.</p>
 
 </td>
         </tr><tr id="LabelOrigin.ATTRIBUTE_EMPTY">
-            <td><code>ATTRIBUTE_EMPTY</code></td>
+            <td><h3 id="LabelOrigin.ATTRIBUTE_EMPTY" class="add-link hide-from-toc">ATTRIBUTE_EMPTY</h3></td>
             <td><code>3</code></td>
             <td><p>An attribute of this element in the runtime UI explicitly sets its
 label to be empty.</p>
 
 </td>
         </tr><tr id="LabelOrigin.CAPTION">
-            <td><code>CAPTION</code></td>
+            <td><h3 id="LabelOrigin.CAPTION" class="add-link hide-from-toc">CAPTION</h3></td>
             <td><code>4</code></td>
             <td><p>This label serves as the caption for a table-like element. Because some
 assistive technology have special modes to deal with tables, a runtime
@@ -365,7 +365,7 @@ a <caption> html tag sets the label.</p>
 
 </td>
         </tr><tr id="LabelOrigin.CONTENTS">
-            <td><code>CONTENTS</code></td>
+            <td><h3 id="LabelOrigin.CONTENTS" class="add-link hide-from-toc">CONTENTS</h3></td>
             <td><code>5</code></td>
             <td><p>This node receives its label from the contents present in the
 application. For example, text from a web page becomes the label of
@@ -373,28 +373,28 @@ this node.</p>
 
 </td>
         </tr><tr id="LabelOrigin.PLACEHOLDER">
-            <td><code>PLACEHOLDER</code></td>
+            <td><h3 id="LabelOrigin.PLACEHOLDER" class="add-link hide-from-toc">PLACEHOLDER</h3></td>
             <td><code>6</code></td>
             <td><p>An element that can receive user entered value and has a suggested
 input. For example, the placeholder attribute on an html input field.</p>
 
 </td>
         </tr><tr id="LabelOrigin.RELATED_ELEMENT">
-            <td><code>RELATED_ELEMENT</code></td>
+            <td><h3 id="LabelOrigin.RELATED_ELEMENT" class="add-link hide-from-toc">RELATED_ELEMENT</h3></td>
             <td><code>7</code></td>
             <td><p>Another element provides the label for this element. For example, via
 aria-labeledby.</p>
 
 </td>
         </tr><tr id="LabelOrigin.TITLE">
-            <td><code>TITLE</code></td>
+            <td><h3 id="LabelOrigin.TITLE" class="add-link hide-from-toc">TITLE</h3></td>
             <td><code>8</code></td>
             <td><p>This element's label is represented by a visual tooltip. For example,
 as if from a <title> html tag.</p>
 
 </td>
         </tr><tr id="LabelOrigin.VALUE">
-            <td><code>VALUE</code></td>
+            <td><h3 id="LabelOrigin.VALUE" class="add-link hide-from-toc">VALUE</h3></td>
             <td><code>9</code></td>
             <td><p>The label comes from an user-entered value.</p>
 
@@ -412,140 +412,140 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Role.UNKNOWN">
-            <td><code>UNKNOWN</code></td>
+            <td><h3 id="Role.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
             <td><code>1</code></td>
             <td><p>Role used to represent elements which role is not currently supported.</p>
 
 </td>
         </tr><tr id="Role.BUTTON">
-            <td><code>BUTTON</code></td>
+            <td><h3 id="Role.BUTTON" class="add-link hide-from-toc">BUTTON</h3></td>
             <td><code>2</code></td>
             <td><p>Something on screen that can be clicked/activated, that has a single function.</p>
 
 </td>
         </tr><tr id="Role.HEADER">
-            <td><code>HEADER</code></td>
+            <td><h3 id="Role.HEADER" class="add-link hide-from-toc">HEADER</h3></td>
             <td><code>3</code></td>
             <td><p>Header text, e.g. something tagged <h1> in HTML.</p>
 
 </td>
         </tr><tr id="Role.IMAGE">
-            <td><code>IMAGE</code></td>
+            <td><h3 id="Role.IMAGE" class="add-link hide-from-toc">IMAGE</h3></td>
             <td><code>4</code></td>
             <td><p>An image or graphic.</p>
 
 </td>
         </tr><tr id="Role.TEXT_FIELD">
-            <td><code>TEXT_FIELD</code></td>
+            <td><h3 id="Role.TEXT_FIELD" class="add-link hide-from-toc">TEXT_FIELD</h3></td>
             <td><code>5</code></td>
             <td><p>A field that can receive text input.</p>
 
 </td>
         </tr><tr id="Role.SLIDER">
-            <td><code>SLIDER</code></td>
+            <td><h3 id="Role.SLIDER" class="add-link hide-from-toc">SLIDER</h3></td>
             <td><code>6</code></td>
             <td><p>A slider, e.g. a volume slider or a time slider of a video.</p>
 
 </td>
         </tr><tr id="Role.LINK">
-            <td><code>LINK</code></td>
+            <td><h3 id="Role.LINK" class="add-link hide-from-toc">LINK</h3></td>
             <td><code>7</code></td>
             <td><p>A link, e.g. a link on a webpage.</p>
 
 </td>
         </tr><tr id="Role.CHECK_BOX">
-            <td><code>CHECK_BOX</code></td>
+            <td><h3 id="Role.CHECK_BOX" class="add-link hide-from-toc">CHECK_BOX</h3></td>
             <td><code>8</code></td>
             <td><p>A check box that can be toggled.</p>
 
 </td>
         </tr><tr id="Role.RADIO_BUTTON">
-            <td><code>RADIO_BUTTON</code></td>
+            <td><h3 id="Role.RADIO_BUTTON" class="add-link hide-from-toc">RADIO_BUTTON</h3></td>
             <td><code>9</code></td>
             <td><p>A radio button that selects an option among a group of options.</p>
 
 </td>
         </tr><tr id="Role.LIST">
-            <td><code>LIST</code></td>
+            <td><h3 id="Role.LIST" class="add-link hide-from-toc">LIST</h3></td>
             <td><code>10</code></td>
             <td><p>Role used to represent lists.</p>
 
 </td>
         </tr><tr id="Role.LIST_ELEMENT_MARKER">
-            <td><code>LIST_ELEMENT_MARKER</code></td>
+            <td><h3 id="Role.LIST_ELEMENT_MARKER" class="add-link hide-from-toc">LIST_ELEMENT_MARKER</h3></td>
             <td><code>12</code></td>
             <td><p>Role used to represent a list marker (e.g. a bullet point, number, roman
 numeral, etc.).</p>
 
 </td>
         </tr><tr id="Role.STATIC_TEXT">
-            <td><code>STATIC_TEXT</code></td>
+            <td><h3 id="Role.STATIC_TEXT" class="add-link hide-from-toc">STATIC_TEXT</h3></td>
             <td><code>13</code></td>
             <td><p>Role used to represent immutable text.</p>
 
 </td>
         </tr><tr id="Role.TOGGLE_SWITCH">
-            <td><code>TOGGLE_SWITCH</code></td>
+            <td><h3 id="Role.TOGGLE_SWITCH" class="add-link hide-from-toc">TOGGLE_SWITCH</h3></td>
             <td><code>14</code></td>
             <td><p>Role used to represent toggle switch.</p>
 
 </td>
         </tr><tr id="Role.TABLE">
-            <td><code>TABLE</code></td>
+            <td><h3 id="Role.TABLE" class="add-link hide-from-toc">TABLE</h3></td>
             <td><code>15</code></td>
             <td><p>Role used to represent a table of elements.</p>
 
 </td>
         </tr><tr id="Role.GRID">
-            <td><code>GRID</code></td>
+            <td><h3 id="Role.GRID" class="add-link hide-from-toc">GRID</h3></td>
             <td><code>16</code></td>
             <td><p>Role used to represent a grid. For example, an element with the
 aria-grid role.</p>
 
 </td>
         </tr><tr id="Role.TABLE_ROW">
-            <td><code>TABLE_ROW</code></td>
+            <td><h3 id="Role.TABLE_ROW" class="add-link hide-from-toc">TABLE_ROW</h3></td>
             <td><code>17</code></td>
             <td><p>Role used to represent the row of a table.</p>
 
 </td>
         </tr><tr id="Role.CELL">
-            <td><code>CELL</code></td>
+            <td><h3 id="Role.CELL" class="add-link hide-from-toc">CELL</h3></td>
             <td><code>18</code></td>
             <td><p>Role used to represent the cell of a table or grid.</p>
 
 </td>
         </tr><tr id="Role.COLUMN_HEADER">
-            <td><code>COLUMN_HEADER</code></td>
+            <td><h3 id="Role.COLUMN_HEADER" class="add-link hide-from-toc">COLUMN_HEADER</h3></td>
             <td><code>19</code></td>
             <td><p>Role used to represent a column header. For example, an element with
 the html tag <th>.</p>
 
 </td>
         </tr><tr id="Role.ROW_GROUP">
-            <td><code>ROW_GROUP</code></td>
+            <td><h3 id="Role.ROW_GROUP" class="add-link hide-from-toc">ROW_GROUP</h3></td>
             <td><code>20</code></td>
             <td><p>Role used to represent an aria-rowgroup-like element.</p>
 
 </td>
         </tr><tr id="Role.PARAGRAPH">
-            <td><code>PARAGRAPH</code></td>
+            <td><h3 id="Role.PARAGRAPH" class="add-link hide-from-toc">PARAGRAPH</h3></td>
             <td><code>21</code></td>
             <td><p>Role used to represent a paragraph of text.</p>
 
 </td>
         </tr><tr id="Role.SEARCH_BOX">
-            <td><code>SEARCH_BOX</code></td>
+            <td><h3 id="Role.SEARCH_BOX" class="add-link hide-from-toc">SEARCH_BOX</h3></td>
             <td><code>22</code></td>
             <td>
 </td>
         </tr><tr id="Role.TEXT_FIELD_WITH_COMBO_BOX">
-            <td><code>TEXT_FIELD_WITH_COMBO_BOX</code></td>
+            <td><h3 id="Role.TEXT_FIELD_WITH_COMBO_BOX" class="add-link hide-from-toc">TEXT_FIELD_WITH_COMBO_BOX</h3></td>
             <td><code>23</code></td>
             <td>
 </td>
         </tr><tr id="Role.ROW_HEADER">
-            <td><code>ROW_HEADER</code></td>
+            <td><h3 id="Role.ROW_HEADER" class="add-link hide-from-toc">ROW_HEADER</h3></td>
             <td><code>24</code></td>
             <td>
 </td>
@@ -562,19 +562,19 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ToggledState.ON">
-            <td><code>ON</code></td>
+            <td><h3 id="ToggledState.ON" class="add-link hide-from-toc">ON</h3></td>
             <td><code>1</code></td>
             <td><p>Toggle switch is on.</p>
 
 </td>
         </tr><tr id="ToggledState.OFF">
-            <td><code>OFF</code></td>
+            <td><h3 id="ToggledState.OFF" class="add-link hide-from-toc">OFF</h3></td>
             <td><code>2</code></td>
             <td><p>Toggle switch is off.</p>
 
 </td>
         </tr><tr id="ToggledState.INDETERMINATE">
-            <td><code>INDETERMINATE</code></td>
+            <td><h3 id="ToggledState.INDETERMINATE" class="add-link hide-from-toc">INDETERMINATE</h3></td>
             <td><code>3</code></td>
             <td><p>Toggle switch is in Indeterminate state.</p>
 
@@ -600,7 +600,7 @@ sparingly.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="AnnounceEvent.message">
-            <td>1</td>
+            <td><h3 id="AnnounceEvent.message" class="add-link hide-from-toc">1</h3></td>
             <td><code>message</code></td>
             <td>
                 <code>string[16384]</code>
@@ -625,7 +625,7 @@ the same element.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Attributes.label">
-            <td>1</td>
+            <td><h3 id="Attributes.label" class="add-link hide-from-toc">1</h3></td>
             <td><code>label</code></td>
             <td>
                 <code>string[16384]</code>
@@ -635,7 +635,7 @@ for truncating the label.</p>
 
 </td>
         </tr><tr id="Attributes.secondary_label">
-            <td>2</td>
+            <td><h3 id="Attributes.secondary_label" class="add-link hide-from-toc">2</h3></td>
             <td><code>secondary_label</code></td>
             <td>
                 <code>string[16384]</code>
@@ -645,7 +645,7 @@ for truncating the label.</p>
 
 </td>
         </tr><tr id="Attributes.secondary_action_description">
-            <td>3</td>
+            <td><h3 id="Attributes.secondary_action_description" class="add-link hide-from-toc">3</h3></td>
             <td><code>secondary_action_description</code></td>
             <td>
                 <code>string[16384]</code>
@@ -654,7 +654,7 @@ for truncating the label.</p>
 
 </td>
         </tr><tr id="Attributes.range">
-            <td>4</td>
+            <td><h3 id="Attributes.range" class="add-link hide-from-toc">4</h3></td>
             <td><code>range</code></td>
             <td>
                 <code><a class='link' href='#RangeAttributes'>RangeAttributes</a></code>
@@ -664,7 +664,7 @@ control.</p>
 
 </td>
         </tr><tr id="Attributes.set">
-            <td>5</td>
+            <td><h3 id="Attributes.set" class="add-link hide-from-toc">5</h3></td>
             <td><code>set</code></td>
             <td>
                 <code><a class='link' href='#SetAttributes'>SetAttributes</a></code>
@@ -674,7 +674,7 @@ For example, radio buttons that are related are part of the same set.</p>
 
 </td>
         </tr><tr id="Attributes.list_attributes">
-            <td>6</td>
+            <td><h3 id="Attributes.list_attributes" class="add-link hide-from-toc">6</h3></td>
             <td><code>list_attributes</code></td>
             <td>
                 <code><a class='link' href='#SetAttributes'>SetAttributes</a></code>
@@ -684,7 +684,7 @@ Note that only the size and set_element_ids may be filled for a list node.</p>
 
 </td>
         </tr><tr id="Attributes.list_element_attributes">
-            <td>7</td>
+            <td><h3 id="Attributes.list_element_attributes" class="add-link hide-from-toc">7</h3></td>
             <td><code>list_element_attributes</code></td>
             <td>
                 <code><a class='link' href='#SetAttributes'>SetAttributes</a></code>
@@ -693,7 +693,7 @@ Note that only the size and set_element_ids may be filled for a list node.</p>
 
 </td>
         </tr><tr id="Attributes.hierarchical_level">
-            <td>8</td>
+            <td><h3 id="Attributes.hierarchical_level" class="add-link hide-from-toc">8</h3></td>
             <td><code>hierarchical_level</code></td>
             <td>
                 <code>uint32</code>
@@ -703,7 +703,7 @@ level 1 to 6 in html or markdown.</p>
 
 </td>
         </tr><tr id="Attributes.table_attributes">
-            <td>9</td>
+            <td><h3 id="Attributes.table_attributes" class="add-link hide-from-toc">9</h3></td>
             <td><code>table_attributes</code></td>
             <td>
                 <code><a class='link' href='#TableAttributes'>TableAttributes</a></code>
@@ -712,7 +712,7 @@ level 1 to 6 in html or markdown.</p>
 
 </td>
         </tr><tr id="Attributes.label_origin">
-            <td>10</td>
+            <td><h3 id="Attributes.label_origin" class="add-link hide-from-toc">10</h3></td>
             <td><code>label_origin</code></td>
             <td>
                 <code><a class='link' href='#LabelOrigin'>LabelOrigin</a></code>
@@ -721,7 +721,7 @@ level 1 to 6 in html or markdown.</p>
 
 </td>
         </tr><tr id="Attributes.is_keyboard_key">
-            <td>11</td>
+            <td><h3 id="Attributes.is_keyboard_key" class="add-link hide-from-toc">11</h3></td>
             <td><code>is_keyboard_key</code></td>
             <td>
                 <code>bool</code>
@@ -731,7 +731,7 @@ on an onscreen keyboard.</p>
 
 </td>
         </tr><tr id="Attributes.table_row_attributes">
-            <td>12</td>
+            <td><h3 id="Attributes.table_row_attributes" class="add-link hide-from-toc">12</h3></td>
             <td><code>table_row_attributes</code></td>
             <td>
                 <code><a class='link' href='#TableRowAttributes'>TableRowAttributes</a></code>
@@ -740,7 +740,7 @@ on an onscreen keyboard.</p>
 
 </td>
         </tr><tr id="Attributes.table_cell_attributes">
-            <td>13</td>
+            <td><h3 id="Attributes.table_cell_attributes" class="add-link hide-from-toc">13</h3></td>
             <td><code>table_cell_attributes</code></td>
             <td>
                 <code><a class='link' href='#TableCellAttributes'>TableCellAttributes</a></code>
@@ -763,7 +763,7 @@ Runtimes(like Flutter/Chrome) and sent to Accessibility.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Hit.node_id">
-            <td>1</td>
+            <td><h3 id="Hit.node_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
@@ -774,7 +774,7 @@ node_id will not be filled when there is no hit.</p>
 
 </td>
         </tr><tr id="Hit.path_from_root">
-            <td>2</td>
+            <td><h3 id="Hit.path_from_root" class="add-link hide-from-toc">2</h3></td>
             <td><code>path_from_root</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[256]</code>
@@ -798,7 +798,7 @@ semantic meaning so that assistive technology can understand the current UI.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Node.node_id">
-            <td>1</td>
+            <td><h3 id="Node.node_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>node_id</code></td>
             <td>
                 <code>uint32</code>
@@ -809,7 +809,7 @@ No forest is allowed.</p>
 
 </td>
         </tr><tr id="Node.role">
-            <td>2</td>
+            <td><h3 id="Node.role" class="add-link hide-from-toc">2</h3></td>
             <td><code>role</code></td>
             <td>
                 <code><a class='link' href='#Role'>Role</a></code>
@@ -818,7 +818,7 @@ No forest is allowed.</p>
 
 </td>
         </tr><tr id="Node.states">
-            <td>3</td>
+            <td><h3 id="Node.states" class="add-link hide-from-toc">3</h3></td>
             <td><code>states</code></td>
             <td>
                 <code><a class='link' href='#States'>States</a></code>
@@ -827,7 +827,7 @@ No forest is allowed.</p>
 
 </td>
         </tr><tr id="Node.attributes">
-            <td>4</td>
+            <td><h3 id="Node.attributes" class="add-link hide-from-toc">4</h3></td>
             <td><code>attributes</code></td>
             <td>
                 <code><a class='link' href='#Attributes'>Attributes</a></code>
@@ -836,7 +836,7 @@ No forest is allowed.</p>
 
 </td>
         </tr><tr id="Node.actions">
-            <td>5</td>
+            <td><h3 id="Node.actions" class="add-link hide-from-toc">5</h3></td>
             <td><code>actions</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[100]</code>
@@ -845,7 +845,7 @@ No forest is allowed.</p>
 
 </td>
         </tr><tr id="Node.child_ids">
-            <td>6</td>
+            <td><h3 id="Node.child_ids" class="add-link hide-from-toc">6</h3></td>
             <td><code>child_ids</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[20000]</code>
@@ -856,7 +856,7 @@ have only one parent.</p>
 
 </td>
         </tr><tr id="Node.location">
-            <td>7</td>
+            <td><h3 id="Node.location" class="add-link hide-from-toc">7</h3></td>
             <td><code>location</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#BoundingBox'>BoundingBox</a></code>
@@ -865,7 +865,7 @@ have only one parent.</p>
 
 </td>
         </tr><tr id="Node.transform">
-            <td>8</td>
+            <td><h3 id="Node.transform" class="add-link hide-from-toc">8</h3></td>
             <td><code>transform</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#mat4'>mat4</a></code>
@@ -882,7 +882,7 @@ the x, y, and z components.</p>
 
 </td>
         </tr><tr id="Node.node_to_container_transform">
-            <td>10</td>
+            <td><h3 id="Node.node_to_container_transform" class="add-link hide-from-toc">10</h3></td>
             <td><code>node_to_container_transform</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#mat4'>mat4</a></code>
@@ -906,7 +906,7 @@ the x, y, and z components.</p>
 
 </td>
         </tr><tr id="Node.container_id">
-            <td>9</td>
+            <td><h3 id="Node.container_id" class="add-link hide-from-toc">9</h3></td>
             <td><code>container_id</code></td>
             <td>
                 <code>uint32</code>
@@ -929,7 +929,7 @@ If not present, this is interpreted as this node's parent.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="RangeAttributes.min_value">
-            <td>1</td>
+            <td><h3 id="RangeAttributes.min_value" class="add-link hide-from-toc">1</h3></td>
             <td><code>min_value</code></td>
             <td>
                 <code>float32</code>
@@ -938,7 +938,7 @@ If not present, this is interpreted as this node's parent.</p>
 
 </td>
         </tr><tr id="RangeAttributes.max_value">
-            <td>2</td>
+            <td><h3 id="RangeAttributes.max_value" class="add-link hide-from-toc">2</h3></td>
             <td><code>max_value</code></td>
             <td>
                 <code>float32</code>
@@ -947,7 +947,7 @@ If not present, this is interpreted as this node's parent.</p>
 
 </td>
         </tr><tr id="RangeAttributes.step_delta">
-            <td>3</td>
+            <td><h3 id="RangeAttributes.step_delta" class="add-link hide-from-toc">3</h3></td>
             <td><code>step_delta</code></td>
             <td>
                 <code>float32</code>
@@ -972,7 +972,7 @@ name attribute are part of the same set.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="SetAttributes.size">
-            <td>1</td>
+            <td><h3 id="SetAttributes.size" class="add-link hide-from-toc">1</h3></td>
             <td><code>size</code></td>
             <td>
                 <code>uint32</code>
@@ -981,7 +981,7 @@ name attribute are part of the same set.</p>
 
 </td>
         </tr><tr id="SetAttributes.index">
-            <td>2</td>
+            <td><h3 id="SetAttributes.index" class="add-link hide-from-toc">2</h3></td>
             <td><code>index</code></td>
             <td>
                 <code>uint32</code>
@@ -990,7 +990,7 @@ name attribute are part of the same set.</p>
 
 </td>
         </tr><tr id="SetAttributes.set_element_ids">
-            <td>3</td>
+            <td><h3 id="SetAttributes.set_element_ids" class="add-link hide-from-toc">3</h3></td>
             <td><code>set_element_ids</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[100]</code>
@@ -1014,7 +1014,7 @@ in an important point, which is frequency of change.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="States.checked">
-            <td>1</td>
+            <td><h3 id="States.checked" class="add-link hide-from-toc">1</h3></td>
             <td><code>checked</code></td>
             <td>
                 <code>bool</code>
@@ -1023,7 +1023,7 @@ in an important point, which is frequency of change.</p>
 
 </td>
         </tr><tr id="States.checked_state">
-            <td>2</td>
+            <td><h3 id="States.checked_state" class="add-link hide-from-toc">2</h3></td>
             <td><code>checked_state</code></td>
             <td>
                 <code><a class='link' href='#CheckedState'>CheckedState</a></code>
@@ -1033,7 +1033,7 @@ This field is mutually exclusive with ToggledState.</p>
 
 </td>
         </tr><tr id="States.selected">
-            <td>3</td>
+            <td><h3 id="States.selected" class="add-link hide-from-toc">3</h3></td>
             <td><code>selected</code></td>
             <td>
                 <code>bool</code>
@@ -1042,7 +1042,7 @@ This field is mutually exclusive with ToggledState.</p>
 
 </td>
         </tr><tr id="States.hidden">
-            <td>4</td>
+            <td><h3 id="States.hidden" class="add-link hide-from-toc">4</h3></td>
             <td><code>hidden</code></td>
             <td>
                 <code>bool</code>
@@ -1051,7 +1051,7 @@ This field is mutually exclusive with ToggledState.</p>
 
 </td>
         </tr><tr id="States.value">
-            <td>5</td>
+            <td><h3 id="States.value" class="add-link hide-from-toc">5</h3></td>
             <td><code>value</code></td>
             <td>
                 <code>string[16384]</code>
@@ -1061,7 +1061,7 @@ client is responsible for truncating.</p>
 
 </td>
         </tr><tr id="States.range_value">
-            <td>6</td>
+            <td><h3 id="States.range_value" class="add-link hide-from-toc">6</h3></td>
             <td><code>range_value</code></td>
             <td>
                 <code>float32</code>
@@ -1072,7 +1072,7 @@ as this is generated by the client and just adjusted by the user.</p>
 
 </td>
         </tr><tr id="States.viewport_offset">
-            <td>7</td>
+            <td><h3 id="States.viewport_offset" class="add-link hide-from-toc">7</h3></td>
             <td><code>viewport_offset</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#vec2'>vec2</a></code>
@@ -1080,7 +1080,7 @@ as this is generated by the client and just adjusted by the user.</p>
             <td>
 </td>
         </tr><tr id="States.toggled_state">
-            <td>8</td>
+            <td><h3 id="States.toggled_state" class="add-link hide-from-toc">8</h3></td>
             <td><code>toggled_state</code></td>
             <td>
                 <code><a class='link' href='#ToggledState'>ToggledState</a></code>
@@ -1091,7 +1091,7 @@ and is mutually exclusive with CheckedState.</p>
 
 </td>
         </tr><tr id="States.focusable">
-            <td>9</td>
+            <td><h3 id="States.focusable" class="add-link hide-from-toc">9</h3></td>
             <td><code>focusable</code></td>
             <td>
                 <code>bool</code>
@@ -1101,7 +1101,7 @@ a11y focus, but the input focus.</p>
 
 </td>
         </tr><tr id="States.has_input_focus">
-            <td>10</td>
+            <td><h3 id="States.has_input_focus" class="add-link hide-from-toc">10</h3></td>
             <td><code>has_input_focus</code></td>
             <td>
                 <code>bool</code>
@@ -1125,7 +1125,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableAttributes.column_span">
-            <td>1</td>
+            <td><h3 id="TableAttributes.column_span" class="add-link hide-from-toc">1</h3></td>
             <td><code>column_span</code></td>
             <td>
                 <code>uint32</code>
@@ -1134,7 +1134,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 <p><b>DEPRECATED </b>- Use TableCellAttributes for cell nodes instead</p>
 </td>
         </tr><tr id="TableAttributes.row_span">
-            <td>2</td>
+            <td><h3 id="TableAttributes.row_span" class="add-link hide-from-toc">2</h3></td>
             <td><code>row_span</code></td>
             <td>
                 <code>uint32</code>
@@ -1143,7 +1143,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 <p><b>DEPRECATED </b>- Use TableCellAttributes for cell nodes instead</p>
 </td>
         </tr><tr id="TableAttributes.number_of_rows">
-            <td>3</td>
+            <td><h3 id="TableAttributes.number_of_rows" class="add-link hide-from-toc">3</h3></td>
             <td><code>number_of_rows</code></td>
             <td>
                 <code>uint32</code>
@@ -1152,7 +1152,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 </td>
         </tr><tr id="TableAttributes.number_of_columns">
-            <td>4</td>
+            <td><h3 id="TableAttributes.number_of_columns" class="add-link hide-from-toc">4</h3></td>
             <td><code>number_of_columns</code></td>
             <td>
                 <code>uint32</code>
@@ -1161,7 +1161,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 </td>
         </tr><tr id="TableAttributes.column_header_ids">
-            <td>5</td>
+            <td><h3 id="TableAttributes.column_header_ids" class="add-link hide-from-toc">5</h3></td>
             <td><code>column_header_ids</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[100]</code>
@@ -1170,7 +1170,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 </td>
         </tr><tr id="TableAttributes.row_header_ids">
-            <td>6</td>
+            <td><h3 id="TableAttributes.row_header_ids" class="add-link hide-from-toc">6</h3></td>
             <td><code>row_header_ids</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[100]</code>
@@ -1192,7 +1192,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableCellAttributes.row_index">
-            <td>1</td>
+            <td><h3 id="TableCellAttributes.row_index" class="add-link hide-from-toc">1</h3></td>
             <td><code>row_index</code></td>
             <td>
                 <code>uint32</code>
@@ -1201,7 +1201,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 </td>
         </tr><tr id="TableCellAttributes.column_index">
-            <td>2</td>
+            <td><h3 id="TableCellAttributes.column_index" class="add-link hide-from-toc">2</h3></td>
             <td><code>column_index</code></td>
             <td>
                 <code>uint32</code>
@@ -1210,7 +1210,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 </td>
         </tr><tr id="TableCellAttributes.row_span">
-            <td>3</td>
+            <td><h3 id="TableCellAttributes.row_span" class="add-link hide-from-toc">3</h3></td>
             <td><code>row_span</code></td>
             <td>
                 <code>uint32</code>
@@ -1219,7 +1219,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 </td>
         </tr><tr id="TableCellAttributes.column_span">
-            <td>4</td>
+            <td><h3 id="TableCellAttributes.column_span" class="add-link hide-from-toc">4</h3></td>
             <td><code>column_span</code></td>
             <td>
                 <code>uint32</code>
@@ -1241,7 +1241,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TableRowAttributes.row_index">
-            <td>1</td>
+            <td><h3 id="TableRowAttributes.row_index" class="add-link hide-from-toc">1</h3></td>
             <td><code>row_index</code></td>
             <td>
                 <code>uint32</code>
@@ -1262,8 +1262,8 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><tr><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SemanticEvent.announce">
-            <td>1</td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SemanticEvent.announce">
+            <td><h3 id="SemanticEvent.announce" class="add-link hide-from-toc">1</h3></td>
             <td><code>announce</code></td>
             <td>
                 <code><a class='link' href='#AnnounceEvent'>AnnounceEvent</a></code>

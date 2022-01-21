@@ -420,7 +420,7 @@ cached.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CacheMissPolicy.BLOCK_UNTIL_DOWNLOADED">
-            <td><code>BLOCK_UNTIL_DOWNLOADED</code></td>
+            <td><h3 id="CacheMissPolicy.BLOCK_UNTIL_DOWNLOADED" class="add-link hide-from-toc">BLOCK_UNTIL_DOWNLOADED</h3></td>
             <td><code>1</code></td>
             <td><p>The server will attempt to load the uncached typeface before providing a response. This is
 the <em>default</em> behavior.</p>
@@ -429,7 +429,7 @@ for a font.</p>
 
 </td>
         </tr><tr id="CacheMissPolicy.RETURN_EMPTY_RESPONSE">
-            <td><code>RETURN_EMPTY_RESPONSE</code></td>
+            <td><h3 id="CacheMissPolicy.RETURN_EMPTY_RESPONSE" class="add-link hide-from-toc">RETURN_EMPTY_RESPONSE</h3></td>
             <td><code>2</code></td>
             <td><p>The server will tell the client that the uncached typeface is unavailable, by returning an
 empty <a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#TypefaceResponse'>TypefaceResponse</a>. The uncached typeface may be downloaded
@@ -438,7 +438,7 @@ asynchronously to be available for future requests.</p>
 
 </td>
         </tr><tr id="CacheMissPolicy.RETURN_FALLBACK">
-            <td><code>RETURN_FALLBACK</code></td>
+            <td><h3 id="CacheMissPolicy.RETURN_FALLBACK" class="add-link hide-from-toc">RETURN_FALLBACK</h3></td>
             <td><code>3</code></td>
             <td><p>The server will attempt to provide a cached fallback typeface (if allowed by the fallback
 restrictions in <a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#TypefaceRequestFlags'>TypefaceRequestFlags</a>). The uncached typeface may be
@@ -459,32 +459,32 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FallbackGroup.NONE">
-            <td><code>NONE</code></td>
+            <td><h3 id="FallbackGroup.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>0</code></td>
             <td>
 </td>
         </tr><tr id="FallbackGroup.SERIF">
-            <td><code>SERIF</code></td>
+            <td><h3 id="FallbackGroup.SERIF" class="add-link hide-from-toc">SERIF</h3></td>
             <td><code>1</code></td>
             <td>
 </td>
         </tr><tr id="FallbackGroup.SANS_SERIF">
-            <td><code>SANS_SERIF</code></td>
+            <td><h3 id="FallbackGroup.SANS_SERIF" class="add-link hide-from-toc">SANS_SERIF</h3></td>
             <td><code>2</code></td>
             <td>
 </td>
         </tr><tr id="FallbackGroup.MONOSPACE">
-            <td><code>MONOSPACE</code></td>
+            <td><h3 id="FallbackGroup.MONOSPACE" class="add-link hide-from-toc">MONOSPACE</h3></td>
             <td><code>3</code></td>
             <td>
 </td>
         </tr><tr id="FallbackGroup.CURSIVE">
-            <td><code>CURSIVE</code></td>
+            <td><h3 id="FallbackGroup.CURSIVE" class="add-link hide-from-toc">CURSIVE</h3></td>
             <td><code>4</code></td>
             <td>
 </td>
         </tr><tr id="FallbackGroup.FANTASY">
-            <td><code>FANTASY</code></td>
+            <td><h3 id="FallbackGroup.FANTASY" class="add-link hide-from-toc">FANTASY</h3></td>
             <td><code>5</code></td>
             <td>
 </td>
@@ -508,42 +508,42 @@ https://www.w3.org/TR/css-fonts-4/#generic-font-families</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GenericFontFamily.SERIF">
-            <td><code>SERIF</code></td>
+            <td><h3 id="GenericFontFamily.SERIF" class="add-link hide-from-toc">SERIF</h3></td>
             <td><code>1</code></td>
             <td><p>Glyphs have little &quot;serifs&quot;, hooks, or notches at the ends of most strokes.
 Examples: Georgia, Noto Serif, Times New Roman.</p>
 
 </td>
         </tr><tr id="GenericFontFamily.SANS_SERIF">
-            <td><code>SANS_SERIF</code></td>
+            <td><h3 id="GenericFontFamily.SANS_SERIF" class="add-link hide-from-toc">SANS_SERIF</h3></td>
             <td><code>2</code></td>
             <td><p>Glyphs that have no serifs at the ends of most strokes.
 Examples: Arial, Noto Sans, Roboto, Tahoma.</p>
 
 </td>
         </tr><tr id="GenericFontFamily.MONOSPACE">
-            <td><code>MONOSPACE</code></td>
+            <td><h3 id="GenericFontFamily.MONOSPACE" class="add-link hide-from-toc">MONOSPACE</h3></td>
             <td><code>3</code></td>
             <td><p>Fixed-width fonts.
 Examples: Consolas, Courier New, Inconsolata.</p>
 
 </td>
         </tr><tr id="GenericFontFamily.CURSIVE">
-            <td><code>CURSIVE</code></td>
+            <td><h3 id="GenericFontFamily.CURSIVE" class="add-link hide-from-toc">CURSIVE</h3></td>
             <td><code>4</code></td>
             <td><p>Handwritten or cursive fonts.
 Examples: Brush Script, Comic Sans, Lucida Calligraphy.</p>
 
 </td>
         </tr><tr id="GenericFontFamily.FANTASY">
-            <td><code>FANTASY</code></td>
+            <td><h3 id="GenericFontFamily.FANTASY" class="add-link hide-from-toc">FANTASY</h3></td>
             <td><code>5</code></td>
             <td><p>Decorative fonts.
 Examples: Impact, Papyrus.</p>
 
 </td>
         </tr><tr id="GenericFontFamily.SYSTEM_UI">
-            <td><code>SYSTEM_UI</code></td>
+            <td><h3 id="GenericFontFamily.SYSTEM_UI" class="add-link hide-from-toc">SYSTEM_UI</h3></td>
             <td><code>6</code></td>
             <td><p>The default user interface font on the target platform.
 This is included for completeness with the CSS specification; font manifests should not
@@ -553,21 +553,21 @@ more specific option (e.g. <code>SERIF</code> for Roboto).</p>
 
 </td>
         </tr><tr id="GenericFontFamily.EMOJI">
-            <td><code>EMOJI</code></td>
+            <td><h3 id="GenericFontFamily.EMOJI" class="add-link hide-from-toc">EMOJI</h3></td>
             <td><code>7</code></td>
             <td><p>Fonts that are used specifically for rendering emoji code points.
 Examples: Noto Color Emoji.</p>
 
 </td>
         </tr><tr id="GenericFontFamily.MATH">
-            <td><code>MATH</code></td>
+            <td><h3 id="GenericFontFamily.MATH" class="add-link hide-from-toc">MATH</h3></td>
             <td><code>8</code></td>
             <td><p>Fonts that are used primarily for rendering mathematical expressions.</p>
 <p>Not commonly used.</p>
 
 </td>
         </tr><tr id="GenericFontFamily.FANGSONG">
-            <td><code>FANGSONG</code></td>
+            <td><h3 id="GenericFontFamily.FANGSONG" class="add-link hide-from-toc">FANGSONG</h3></td>
             <td><code>9</code></td>
             <td><p>A group of Chinese fonts between serif and cursive, often used for official Chinese
 Government documents.</p>
@@ -587,19 +587,19 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Slant.UPRIGHT">
-            <td><code>UPRIGHT</code></td>
+            <td><h3 id="Slant.UPRIGHT" class="add-link hide-from-toc">UPRIGHT</h3></td>
             <td><code>1</code></td>
             <td><p>The default; upright glyphs.</p>
 
 </td>
         </tr><tr id="Slant.ITALIC">
-            <td><code>ITALIC</code></td>
+            <td><h3 id="Slant.ITALIC" class="add-link hide-from-toc">ITALIC</h3></td>
             <td><code>2</code></td>
             <td><p>Specially designed, slanted and slightly calligraphic glyphs.</p>
 
 </td>
         </tr><tr id="Slant.OBLIQUE">
-            <td><code>OBLIQUE</code></td>
+            <td><h3 id="Slant.OBLIQUE" class="add-link hide-from-toc">OBLIQUE</h3></td>
             <td><code>3</code></td>
             <td><p>Skewed glyphs. Oblique usually means an geometric transformation of the upright variant,
 rather than a custom-designed variant.</p>
@@ -619,55 +619,55 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Width.ULTRA_CONDENSED">
-            <td><code>ULTRA_CONDENSED</code></td>
+            <td><h3 id="Width.ULTRA_CONDENSED" class="add-link hide-from-toc">ULTRA_CONDENSED</h3></td>
             <td><code>1</code></td>
             <td><p>50% of normal width</p>
 
 </td>
         </tr><tr id="Width.EXTRA_CONDENSED">
-            <td><code>EXTRA_CONDENSED</code></td>
+            <td><h3 id="Width.EXTRA_CONDENSED" class="add-link hide-from-toc">EXTRA_CONDENSED</h3></td>
             <td><code>2</code></td>
             <td><p>62.5% of normal width</p>
 
 </td>
         </tr><tr id="Width.CONDENSED">
-            <td><code>CONDENSED</code></td>
+            <td><h3 id="Width.CONDENSED" class="add-link hide-from-toc">CONDENSED</h3></td>
             <td><code>3</code></td>
             <td><p>75% of normal width</p>
 
 </td>
         </tr><tr id="Width.SEMI_CONDENSED">
-            <td><code>SEMI_CONDENSED</code></td>
+            <td><h3 id="Width.SEMI_CONDENSED" class="add-link hide-from-toc">SEMI_CONDENSED</h3></td>
             <td><code>4</code></td>
             <td><p>87.5% of normal width</p>
 
 </td>
         </tr><tr id="Width.NORMAL">
-            <td><code>NORMAL</code></td>
+            <td><h3 id="Width.NORMAL" class="add-link hide-from-toc">NORMAL</h3></td>
             <td><code>5</code></td>
             <td><p>Normal width</p>
 
 </td>
         </tr><tr id="Width.SEMI_EXPANDED">
-            <td><code>SEMI_EXPANDED</code></td>
+            <td><h3 id="Width.SEMI_EXPANDED" class="add-link hide-from-toc">SEMI_EXPANDED</h3></td>
             <td><code>6</code></td>
             <td><p>112.5% of normal width</p>
 
 </td>
         </tr><tr id="Width.EXPANDED">
-            <td><code>EXPANDED</code></td>
+            <td><h3 id="Width.EXPANDED" class="add-link hide-from-toc">EXPANDED</h3></td>
             <td><code>7</code></td>
             <td><p>125% of normal width</p>
 
 </td>
         </tr><tr id="Width.EXTRA_EXPANDED">
-            <td><code>EXTRA_EXPANDED</code></td>
+            <td><h3 id="Width.EXTRA_EXPANDED" class="add-link hide-from-toc">EXTRA_EXPANDED</h3></td>
             <td><code>8</code></td>
             <td><p>150% of normal width</p>
 
 </td>
         </tr><tr id="Width.ULTRA_EXPANDED">
-            <td><code>ULTRA_EXPANDED</code></td>
+            <td><h3 id="Width.ULTRA_EXPANDED" class="add-link hide-from-toc">ULTRA_EXPANDED</h3></td>
             <td><code>9</code></td>
             <td><p>200% of normal width</p>
 
@@ -691,7 +691,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="FontFamilyInfo.name">
-            <td>1</td>
+            <td><h3 id="FontFamilyInfo.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#FamilyName'>FamilyName</a></code>
@@ -702,7 +702,7 @@ whitespace and capitalization.</p>
 
 </td>
         </tr><tr id="FontFamilyInfo.styles">
-            <td>2</td>
+            <td><h3 id="FontFamilyInfo.styles" class="add-link hide-from-toc">2</h3></td>
             <td><code>styles</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Style2'>Style2</a>&gt;[300]</code>
@@ -739,7 +739,7 @@ re-requesting fonts and re-rendering any displayed text.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="Style2.slant">
-            <td>1</td>
+            <td><h3 id="Style2.slant" class="add-link hide-from-toc">1</h3></td>
             <td><code>slant</code></td>
             <td>
                 <code><a class='link' href='#Slant'>Slant</a></code>
@@ -748,7 +748,7 @@ re-requesting fonts and re-rendering any displayed text.</p>
 
 </td>
         </tr><tr id="Style2.weight">
-            <td>2</td>
+            <td><h3 id="Style2.weight" class="add-link hide-from-toc">2</h3></td>
             <td><code>weight</code></td>
             <td>
                 <code><a class='link' href='#Weight'>Weight</a></code>
@@ -762,7 +762,7 @@ https://docs.microsoft.com/en-us/typography/opentype/spec/os2#usweightclass</p>
 
 </td>
         </tr><tr id="Style2.width">
-            <td>3</td>
+            <td><h3 id="Style2.width" class="add-link hide-from-toc">3</h3></td>
             <td><code>width</code></td>
             <td>
                 <code><a class='link' href='#Width'>Width</a></code>
@@ -784,7 +784,7 @@ https://docs.microsoft.com/en-us/typography/opentype/spec/os2#usweightclass</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TypefaceQuery.family">
-            <td>1</td>
+            <td><h3 id="TypefaceQuery.family" class="add-link hide-from-toc">1</h3></td>
             <td><code>family</code></td>
             <td>
                 <code><a class='link' href='#FamilyName'>FamilyName</a></code>
@@ -796,7 +796,7 @@ This behavior can be disabled using <code>TypefaceRequestFlags.EXACT_FAMILY</cod
 
 </td>
         </tr><tr id="TypefaceQuery.style">
-            <td>2</td>
+            <td><h3 id="TypefaceQuery.style" class="add-link hide-from-toc">2</h3></td>
             <td><code>style</code></td>
             <td>
                 <code><a class='link' href='#Style2'>Style2</a></code>
@@ -805,7 +805,7 @@ This behavior can be disabled using <code>TypefaceRequestFlags.EXACT_FAMILY</cod
 
 </td>
         </tr><tr id="TypefaceQuery.languages">
-            <td>3</td>
+            <td><h3 id="TypefaceQuery.languages" class="add-link hide-from-toc">3</h3></td>
             <td><code>languages</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#LocaleId'>LocaleId</a>&gt;[8]</code>
@@ -816,7 +816,7 @@ to different glyphs in different languages (e.g. CJK code points).</p>
 
 </td>
         </tr><tr id="TypefaceQuery.code_points">
-            <td>4</td>
+            <td><h3 id="TypefaceQuery.code_points" class="add-link hide-from-toc">4</h3></td>
             <td><code>code_points</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[128]</code>
@@ -827,7 +827,7 @@ and cache it in order to avoid calling the API more than necessary.</p>
 
 </td>
         </tr><tr id="TypefaceQuery.fallback_family">
-            <td>5</td>
+            <td><h3 id="TypefaceQuery.fallback_family" class="add-link hide-from-toc">5</h3></td>
             <td><code>fallback_family</code></td>
             <td>
                 <code><a class='link' href='#GenericFontFamily'>GenericFontFamily</a></code>
@@ -855,7 +855,7 @@ that would be used as a fallback.</p>
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TypefaceRequest.query">
-            <td>1</td>
+            <td><h3 id="TypefaceRequest.query" class="add-link hide-from-toc">1</h3></td>
             <td><code>query</code></td>
             <td>
                 <code><a class='link' href='#TypefaceQuery'>TypefaceQuery</a></code>
@@ -864,7 +864,7 @@ that would be used as a fallback.</p>
 
 </td>
         </tr><tr id="TypefaceRequest.flags">
-            <td>2</td>
+            <td><h3 id="TypefaceRequest.flags" class="add-link hide-from-toc">2</h3></td>
             <td><code>flags</code></td>
             <td>
                 <code><a class='link' href='#TypefaceRequestFlags'>TypefaceRequestFlags</a></code>
@@ -873,7 +873,7 @@ that would be used as a fallback.</p>
 
 </td>
         </tr><tr id="TypefaceRequest.cache_miss_policy">
-            <td>3</td>
+            <td><h3 id="TypefaceRequest.cache_miss_policy" class="add-link hide-from-toc">3</h3></td>
             <td><code>cache_miss_policy</code></td>
             <td>
                 <code><a class='link' href='#CacheMissPolicy'>CacheMissPolicy</a></code>
@@ -903,7 +903,7 @@ returned typeface. Clients are expected to cache the results if they plan to reu
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     <tr id="TypefaceResponse.buffer">
-            <td>1</td>
+            <td><h3 id="TypefaceResponse.buffer" class="add-link hide-from-toc">1</h3></td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -914,7 +914,7 @@ delegating to FreeType or a similar library).</p>
 
 </td>
         </tr><tr id="TypefaceResponse.buffer_id">
-            <td>2</td>
+            <td><h3 id="TypefaceResponse.buffer_id" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer_id</code></td>
             <td>
                 <code>uint32</code>
@@ -925,7 +925,7 @@ cached in parsed form.</p>
 
 </td>
         </tr><tr id="TypefaceResponse.font_index">
-            <td>3</td>
+            <td><h3 id="TypefaceResponse.font_index" class="add-link hide-from-toc">3</h3></td>
             <td><code>font_index</code></td>
             <td>
                 <code>uint32</code>
@@ -953,14 +953,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TypefaceRequestFlags.EXACT_FAMILY">
-            <td>EXACT_FAMILY</td>
+            <td><h3 id="TypefaceRequestFlags.EXACT_FAMILY" class="add-link hide-from-toc">EXACT_FAMILY</h3></td>
             <td>1</td>
             <td><p>Disables font family fallback. The service won't try to search the fallback font set if the
 requested font family doesn't exist or if it doesn't contain the requested code point.</p>
 
 </td>
         </tr><tr id="TypefaceRequestFlags.EXACT_STYLE">
-            <td>EXACT_STYLE</td>
+            <td><h3 id="TypefaceRequestFlags.EXACT_STYLE" class="add-link hide-from-toc">EXACT_STYLE</h3></td>
             <td>2</td>
             <td><p>Disables approximate style matching. The service will only return a face that matches the
 requested style exactly. For example, there will be no substitutions of &quot;medium&quot; for a
