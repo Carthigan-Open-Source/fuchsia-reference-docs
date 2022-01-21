@@ -23,6 +23,8 @@ Usage: fserve [options]
   -device-name string
     	Serves packages to a device with the given device hostname. Cannot be used with --device-ip."
     		  If neither --device-name nor --device-ip are specified, the device-name configured using ffx is used.
+  -get-package-repo-path
+    	Prints the package-repo path for the specific device. Doesn't start the package server.
   -help
     	Show the usage message
   -image string
