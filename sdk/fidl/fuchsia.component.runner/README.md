@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=168)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=170)*
 
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
@@ -30,7 +30,9 @@ epitaph.</li>
 <li>If after some time the ComponentController is not closed, component
 manager calls <code>Kill()</code> to indicate that the ComponentRunner must halt a
 component's execution immediately, and then close this connection with
-an epitaph.</li>
+an epitaph. The component manager may wait some period of time after
+calling <code>Kill()</code> before closing the ComponentController channel, but
+makes no guarantees it will wait or for how long.</li>
 </ol>
 <p>Component manager first waits for the ComponentController to close, and
 then tears down the namespace it hosts for the stopped component. Component
