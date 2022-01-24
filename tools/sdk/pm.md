@@ -48,7 +48,5 @@ For help with individual commands run "pm <command> --help"
     	temporary directory (default "/b/s/w/ir/x/t")
   -trace file
     	write runtime trace to file
-  -version string
-    	version of the packages (default "0")
 ```
 
