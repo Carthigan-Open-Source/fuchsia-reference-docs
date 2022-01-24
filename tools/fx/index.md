@@ -33,7 +33,6 @@ Command | Category | Description
 [emu-remote](cmd/emu-remote.md) | [Other](other.md) | Remotely run emulator
 [exec](cmd/exec.md) | [Other](other.md) | read the current build config, then exec
 [fargo](cmd/fargo.md) | [Build](build.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
-[fdt](cmd/fdt.md) | [Run, inspect and debug](run_inspect_and_debug.md) | run fuchsia devtools
 [fetch-build-artifacts](cmd/fetch-build-artifacts.md) | [Build](build.md) | TODO(fxbug.dev/60881): under construction.
 [flash](cmd/flash.md) | [Device management](device_management.md) | flash and, optionally, pave a connected device
 [flash-remote](cmd/flash-remote.md) | [Other](other.md) | Remotely build, fetch and flash
