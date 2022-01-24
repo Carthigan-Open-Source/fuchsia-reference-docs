@@ -202,7 +202,7 @@ Command | Category | Description
 [smoke-test](cmd/smoke-test.md) | [Other](other.md) | Runs a Python helper script inside the fx environment
 [smoke-test](cmd/smoke-test.md) | [Test](test.md) | Finds and runs tests affected by the current change.
 [snapshot](cmd/snapshot.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Obtain and parse a snapshot from a connected target.
-[sniff](cmd/sniff.md) | [Run, inspect and debug](run_inspect_and_debug.md) | packet capture and display tool
+[sniff](cmd/sniff.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Fuchsia packet capture and display tool
 [sniff.py](cmd/sniff.py.md) | [Other](other.md) | 
 [symbol-index](cmd/symbol-index.md) | [Build](build.md) | manipulate the symbol-index file
 [sync-from-stem](cmd/sync-from-stem.md) | [Source tree](source_tree.md) | sync integration and deps to a state matching fuchsia.git state

@@ -34,7 +34,7 @@ Command | Description
 [run-zbi-test-remote](cmd/run-zbi-test-remote.md) | Remotely build a ZBI test, fetch and run it
 [scrutiny](cmd/scrutiny.md) | An extensible security auditing framework and toolkit for Fuchsia.
 [snapshot](cmd/snapshot.md) | Obtain and parse a snapshot from a connected target.
-[sniff](cmd/sniff.md) | packet capture and display tool
+[sniff](cmd/sniff.md) | Fuchsia packet capture and display tool
 [traceutil](cmd/traceutil.md) | Fuchsia tracing utility
 [triage](cmd/triage.md) | generate a report of error conditions
 [zxdb](cmd/zxdb.md) | Deprecated, please use "fx debug"
