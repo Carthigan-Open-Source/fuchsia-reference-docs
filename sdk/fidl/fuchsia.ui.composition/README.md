@@ -614,6 +614,37 @@ after the presented operations have been executed.</p>
 
 
 
+### SetClipBoundary {#Flatland.SetClipBoundary}
+
+<p>Sets the bounds, expressed in the local coordinate space of the transform, that
+constrains the region that content attached to this transform can be rendered to.
+If the content's area exceeds the clip bounds, the area outside the bounds will
+not be rendered. These bounds are valid for all children of this transform node as
+well, which includes nested Flatland instances and their node hierarchies.
+If a child transform attempts to set clip bounds larger than that of its parent,
+it will be clipped to the parent's clip bounds. The default state is for a transform
+to be unclipped, meaning it will not have any bounds placed on its render region.
+The clip width/height must be positive. Negative values will result in an error.
+Passing in an empty box to the |rect| parameter will remove the clip bounds.</p>
+
+
+#### Request {#Flatland.SetClipBoundary_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>transform_id</code></td>
+            <td>
+                <code><a class='link' href='#TransformId'>TransformId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>rect</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Rect'>Rect</a>?</code>
+            </td>
+        </tr></table>
+
+
+
 ### SetClipBounds {#Flatland.SetClipBounds}
 
 <p>This sets the bounds in pixel space that the renderables can be rendered in. If the area
@@ -622,7 +653,7 @@ rendered. These bounds are valid for all children of this transform node as well
 default state is for a transform to be unclipped, meaning it will not have any bounds
 placed on its render region. The clip width/height must be positive. The only exception
 is that setting the clip rect to {-1, -1, -1, -1} will remove the clip bounds altogether.</p>
-
+<p><b>DEPRECATED </b></p>
 
 #### Request {#Flatland.SetClipBounds_Request}
 <table>
@@ -970,7 +1001,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=849)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=866)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
