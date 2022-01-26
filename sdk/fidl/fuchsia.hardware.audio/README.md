@@ -116,7 +116,8 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 
 ### GetProcessingElements {#Codec.GetProcessingElements}
 
-<p>Returns a vector of supported Processing Elements.</p>
+<p>Returns a vector of supported processing elements.
+Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
 
 
 #### Request {#Codec.GetProcessingElements_Request}
@@ -130,6 +131,32 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#SignalProcessing_GetProcessingElements_Result'>SignalProcessing_GetProcessingElements_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetTopologies {#Codec.GetTopologies}
+
+<p>Returns a vector of supported topologies.
+Must return one or more topologies, or ZX_ERR_NOT_SUPORTED.
+If more than one topology is returned, then the client may choose any of the topologies from
+the list with <code>SetTopology</code>.
+If only one topology is returned, then the topology definition is informational only since
+the one and only topology used can't be changed with <code>SetTopology</code>.
+If <code>GetProcessingElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
+more topologies.</p>
+
+
+#### Request {#Codec.GetTopologies_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Codec.GetTopologies_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_GetTopologies_Result'>SignalProcessing_GetTopologies_Result</a></code>
             </td>
         </tr></table>
 
@@ -237,6 +264,20 @@ Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</cod
 by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
 match the <code>ProcessingElementType</code> of the processing element returned by
 <code>GetProcessingElements</code> for this id.</p>
+<p><code>SetProcessingElement</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
+If called after non-<code>SignalProcessing</code> protocol calls then <code>SetProcessingElement</code> may or
+may not require renegotiation of the driver state as reached with calls of the protocol
+composing <code>SignalProcessing</code>, e.g. <code>Dai</code>.
+For instance, <code>SetProcessingElement</code> changing an <code>AGL</code> processing element's parameters
+may not require renegotiation of the <code>Dai</code> state because changing a gain parameter usually
+does not change the set of supported audio formats.
+By contrast, if <code>SetProcessingElement</code> changes the parameters of a <code>CONNECTION_POINT</code>
+element, the change may require renegotiation becuase it may invalidate the set of
+supported formats returned in a previous <code>GetDaiFormats</code> <code>Dai</code> protocol call.</p>
+<p>It is the driver's job to determine when renegotiation is required. If renegotiation is
+required, then <code>SetProcessingElement</code> must return ZX_ERR_BAD_STATE and the client must
+close the protocol channel such that the protocol negotiations are started over.
+The client then must make the <code>SetProcessingElement</code> call that returned ZX_ERR_BAD_STATE</p>
 
 
 #### Request {#Codec.SetProcessingElement_Request}
@@ -262,6 +303,39 @@ match the <code>ProcessingElementType</code> of the processing element returned 
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetTopology {#Codec.SetTopology}
+
+<p>Sets the topology to be used using an id to the vector returned by <code>GetTopologies</code>.
+If <code>GetTopologies</code> returns more than one <code>Topology</code>, <code>SetTopology</code> must be called to put the
+driver in an initialized state. If <code>GetTopologies</code> returns only one <code>Topology</code>,
+<code>SetTopology</code> is optional and has no effect.</p>
+<p><code>SetTopology</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
+If called after non-<code>SignalProcessing</code> protocol calls, then <code>SetTopology</code> may return
+ZX_ERR_BAD_STATE to indicate that the operation can not proceed without renegotiation of the
+driver state. See <code>SetProcessingElement</code> for further discussion.</p>
+
+
+#### Request {#Codec.SetTopology_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>topology_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Codec.SetTopology_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_SetTopology_Result'>SignalProcessing_SetTopology_Result</a></code>
             </td>
         </tr></table>
 
@@ -469,7 +543,8 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 
 ### GetProcessingElements {#Dai.GetProcessingElements}
 
-<p>Returns a vector of supported Processing Elements.</p>
+<p>Returns a vector of supported processing elements.
+Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
 
 
 #### Request {#Dai.GetProcessingElements_Request}
@@ -527,6 +602,32 @@ the parameters in <code>SupportedFormats</code> may be supported.</p>
             </td>
         </tr></table>
 
+### GetTopologies {#Dai.GetTopologies}
+
+<p>Returns a vector of supported topologies.
+Must return one or more topologies, or ZX_ERR_NOT_SUPORTED.
+If more than one topology is returned, then the client may choose any of the topologies from
+the list with <code>SetTopology</code>.
+If only one topology is returned, then the topology definition is informational only since
+the one and only topology used can't be changed with <code>SetTopology</code>.
+If <code>GetProcessingElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
+more topologies.</p>
+
+
+#### Request {#Dai.GetTopologies_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Dai.GetTopologies_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_GetTopologies_Result'>SignalProcessing_GetTopologies_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Reset {#Dai.Reset}
 
 <p>Resets the DAI HW. The <code>ring_buffer</code> channel obtained via <code>CreateRingBuffer</code> may be closed
@@ -550,6 +651,20 @@ Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</cod
 by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
 match the <code>ProcessingElementType</code> of the processing element returned by
 <code>GetProcessingElements</code> for this id.</p>
+<p><code>SetProcessingElement</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
+If called after non-<code>SignalProcessing</code> protocol calls then <code>SetProcessingElement</code> may or
+may not require renegotiation of the driver state as reached with calls of the protocol
+composing <code>SignalProcessing</code>, e.g. <code>Dai</code>.
+For instance, <code>SetProcessingElement</code> changing an <code>AGL</code> processing element's parameters
+may not require renegotiation of the <code>Dai</code> state because changing a gain parameter usually
+does not change the set of supported audio formats.
+By contrast, if <code>SetProcessingElement</code> changes the parameters of a <code>CONNECTION_POINT</code>
+element, the change may require renegotiation becuase it may invalidate the set of
+supported formats returned in a previous <code>GetDaiFormats</code> <code>Dai</code> protocol call.</p>
+<p>It is the driver's job to determine when renegotiation is required. If renegotiation is
+required, then <code>SetProcessingElement</code> must return ZX_ERR_BAD_STATE and the client must
+close the protocol channel such that the protocol negotiations are started over.
+The client then must make the <code>SetProcessingElement</code> call that returned ZX_ERR_BAD_STATE</p>
 
 
 #### Request {#Dai.SetProcessingElement_Request}
@@ -575,6 +690,39 @@ match the <code>ProcessingElementType</code> of the processing element returned 
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetTopology {#Dai.SetTopology}
+
+<p>Sets the topology to be used using an id to the vector returned by <code>GetTopologies</code>.
+If <code>GetTopologies</code> returns more than one <code>Topology</code>, <code>SetTopology</code> must be called to put the
+driver in an initialized state. If <code>GetTopologies</code> returns only one <code>Topology</code>,
+<code>SetTopology</code> is optional and has no effect.</p>
+<p><code>SetTopology</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
+If called after non-<code>SignalProcessing</code> protocol calls, then <code>SetTopology</code> may return
+ZX_ERR_BAD_STATE to indicate that the operation can not proceed without renegotiation of the
+driver state. See <code>SetProcessingElement</code> for further discussion.</p>
+
+
+#### Request {#Dai.SetTopology_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>topology_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Dai.SetTopology_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_SetTopology_Result'>SignalProcessing_SetTopology_Result</a></code>
             </td>
         </tr></table>
 
@@ -834,7 +982,7 @@ Must be delivered with timestamps that are monotonically increasing.</p>
         </tr></table>
 
 ## SignalProcessing {#SignalProcessing}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=118)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=141)*
 
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
@@ -842,7 +990,8 @@ Must be delivered with timestamps that are monotonically increasing.</p>
 
 ### GetProcessingElements {#SignalProcessing.GetProcessingElements}
 
-<p>Returns a vector of supported Processing Elements.</p>
+<p>Returns a vector of supported processing elements.
+Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
 
 
 #### Request {#SignalProcessing.GetProcessingElements_Request}
@@ -859,6 +1008,32 @@ Must be delivered with timestamps that are monotonically increasing.</p>
             </td>
         </tr></table>
 
+### GetTopologies {#SignalProcessing.GetTopologies}
+
+<p>Returns a vector of supported topologies.
+Must return one or more topologies, or ZX_ERR_NOT_SUPORTED.
+If more than one topology is returned, then the client may choose any of the topologies from
+the list with <code>SetTopology</code>.
+If only one topology is returned, then the topology definition is informational only since
+the one and only topology used can't be changed with <code>SetTopology</code>.
+If <code>GetProcessingElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
+more topologies.</p>
+
+
+#### Request {#SignalProcessing.GetTopologies_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#SignalProcessing.GetTopologies_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_GetTopologies_Result'>SignalProcessing_GetTopologies_Result</a></code>
+            </td>
+        </tr></table>
+
 ### SetProcessingElement {#SignalProcessing.SetProcessingElement}
 
 <p>Controls a processing element using a unique id returned by <code>GetProcessingElements</code>.
@@ -866,6 +1041,20 @@ Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</cod
 by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
 match the <code>ProcessingElementType</code> of the processing element returned by
 <code>GetProcessingElements</code> for this id.</p>
+<p><code>SetProcessingElement</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
+If called after non-<code>SignalProcessing</code> protocol calls then <code>SetProcessingElement</code> may or
+may not require renegotiation of the driver state as reached with calls of the protocol
+composing <code>SignalProcessing</code>, e.g. <code>Dai</code>.
+For instance, <code>SetProcessingElement</code> changing an <code>AGL</code> processing element's parameters
+may not require renegotiation of the <code>Dai</code> state because changing a gain parameter usually
+does not change the set of supported audio formats.
+By contrast, if <code>SetProcessingElement</code> changes the parameters of a <code>CONNECTION_POINT</code>
+element, the change may require renegotiation becuase it may invalidate the set of
+supported formats returned in a previous <code>GetDaiFormats</code> <code>Dai</code> protocol call.</p>
+<p>It is the driver's job to determine when renegotiation is required. If renegotiation is
+required, then <code>SetProcessingElement</code> must return ZX_ERR_BAD_STATE and the client must
+close the protocol channel such that the protocol negotiations are started over.
+The client then must make the <code>SetProcessingElement</code> call that returned ZX_ERR_BAD_STATE</p>
 
 
 #### Request {#SignalProcessing.SetProcessingElement_Request}
@@ -891,6 +1080,39 @@ match the <code>ProcessingElementType</code> of the processing element returned 
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetTopology {#SignalProcessing.SetTopology}
+
+<p>Sets the topology to be used using an id to the vector returned by <code>GetTopologies</code>.
+If <code>GetTopologies</code> returns more than one <code>Topology</code>, <code>SetTopology</code> must be called to put the
+driver in an initialized state. If <code>GetTopologies</code> returns only one <code>Topology</code>,
+<code>SetTopology</code> is optional and has no effect.</p>
+<p><code>SetTopology</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
+If called after non-<code>SignalProcessing</code> protocol calls, then <code>SetTopology</code> may return
+ZX_ERR_BAD_STATE to indicate that the operation can not proceed without renegotiation of the
+driver state. See <code>SetProcessingElement</code> for further discussion.</p>
+
+
+#### Request {#SignalProcessing.SetTopology_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>topology_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#SignalProcessing.SetTopology_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_SetTopology_Result'>SignalProcessing_SetTopology_Result</a></code>
             </td>
         </tr></table>
 
@@ -950,7 +1172,8 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 
 ### GetProcessingElements {#StreamConfig.GetProcessingElements}
 
-<p>Returns a vector of supported Processing Elements.</p>
+<p>Returns a vector of supported processing elements.
+Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
 
 
 #### Request {#StreamConfig.GetProcessingElements_Request}
@@ -1013,6 +1236,32 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
             </td>
         </tr></table>
 
+### GetTopologies {#StreamConfig.GetTopologies}
+
+<p>Returns a vector of supported topologies.
+Must return one or more topologies, or ZX_ERR_NOT_SUPORTED.
+If more than one topology is returned, then the client may choose any of the topologies from
+the list with <code>SetTopology</code>.
+If only one topology is returned, then the topology definition is informational only since
+the one and only topology used can't be changed with <code>SetTopology</code>.
+If <code>GetProcessingElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
+more topologies.</p>
+
+
+#### Request {#StreamConfig.GetTopologies_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#StreamConfig.GetTopologies_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_GetTopologies_Result'>SignalProcessing_GetTopologies_Result</a></code>
+            </td>
+        </tr></table>
+
 ### SetGain {#StreamConfig.SetGain}
 
 <p>Client update of the gain state.</p>
@@ -1037,6 +1286,20 @@ Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</cod
 by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
 match the <code>ProcessingElementType</code> of the processing element returned by
 <code>GetProcessingElements</code> for this id.</p>
+<p><code>SetProcessingElement</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
+If called after non-<code>SignalProcessing</code> protocol calls then <code>SetProcessingElement</code> may or
+may not require renegotiation of the driver state as reached with calls of the protocol
+composing <code>SignalProcessing</code>, e.g. <code>Dai</code>.
+For instance, <code>SetProcessingElement</code> changing an <code>AGL</code> processing element's parameters
+may not require renegotiation of the <code>Dai</code> state because changing a gain parameter usually
+does not change the set of supported audio formats.
+By contrast, if <code>SetProcessingElement</code> changes the parameters of a <code>CONNECTION_POINT</code>
+element, the change may require renegotiation becuase it may invalidate the set of
+supported formats returned in a previous <code>GetDaiFormats</code> <code>Dai</code> protocol call.</p>
+<p>It is the driver's job to determine when renegotiation is required. If renegotiation is
+required, then <code>SetProcessingElement</code> must return ZX_ERR_BAD_STATE and the client must
+close the protocol channel such that the protocol negotiations are started over.
+The client then must make the <code>SetProcessingElement</code> call that returned ZX_ERR_BAD_STATE</p>
 
 
 #### Request {#StreamConfig.SetProcessingElement_Request}
@@ -1062,6 +1325,39 @@ match the <code>ProcessingElementType</code> of the processing element returned 
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetTopology {#StreamConfig.SetTopology}
+
+<p>Sets the topology to be used using an id to the vector returned by <code>GetTopologies</code>.
+If <code>GetTopologies</code> returns more than one <code>Topology</code>, <code>SetTopology</code> must be called to put the
+driver in an initialized state. If <code>GetTopologies</code> returns only one <code>Topology</code>,
+<code>SetTopology</code> is optional and has no effect.</p>
+<p><code>SetTopology</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
+If called after non-<code>SignalProcessing</code> protocol calls, then <code>SetTopology</code> may return
+ZX_ERR_BAD_STATE to indicate that the operation can not proceed without renegotiation of the
+driver state. See <code>SetProcessingElement</code> for further discussion.</p>
+
+
+#### Request {#StreamConfig.SetTopology_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>topology_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#StreamConfig.SetTopology_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_SetTopology_Result'>SignalProcessing_SetTopology_Result</a></code>
             </td>
         </tr></table>
 
@@ -1420,6 +1716,34 @@ For more detailed information see
         </tr>
 </table>
 
+### EdgePair  {#EdgePair data-text="EdgePair"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=120)*
+
+<p>Edge pairs between processing elements used to define ordering in processing elements
+arrangements.</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EdgePair.processing_element_id_from">
+            <td><code>processing_element_id_from</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="EdgePair.processing_element_id_to">
+            <td><code>processing_element_id_to</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### PcmFormat  {#PcmFormat data-text="PcmFormat"}
 *Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=102)*
 
@@ -1569,7 +1893,7 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
 </table>
 
 ### SignalProcessing_GetProcessingElements_Response  {#SignalProcessing_GetProcessingElements_Response data-text="SignalProcessing_GetProcessingElements_Response"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=120)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=144)*
 
 
 
@@ -1586,8 +1910,34 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
         </tr>
 </table>
 
+### SignalProcessing_GetTopologies_Response  {#SignalProcessing_GetTopologies_Response data-text="SignalProcessing_GetTopologies_Response"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=183)*
+
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SignalProcessing_GetTopologies_Response.topologies">
+            <td><code>topologies</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Topology'>Topology</a>&gt;[64]</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### SignalProcessing_SetProcessingElement_Response  {#SignalProcessing_SetProcessingElement_Response data-text="SignalProcessing_SetProcessingElement_Response"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=132)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=173)*
+
+
+
+
+&lt;EMPTY&gt;
+
+### SignalProcessing_SetTopology_Response  {#SignalProcessing_SetTopology_Response data-text="SignalProcessing_SetTopology_Response"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=198)*
 
 
 
@@ -1755,7 +2105,7 @@ Type: <code>uint32</code>
 ### ProcessingElementType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProcessingElementType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=13)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=15)*
 
 
 
@@ -1789,7 +2139,7 @@ Type: <code>uint32</code>
             <td><h3 id="ProcessingElementType.AUTOMATIC_GAIN_CONTROL" class="add-link hide-from-toc">AUTOMATIC_GAIN_CONTROL</h3></td>
             <td><code>5</code></td>
             <td><p>Automatic Gain Control.
-Automatically maintains a suitable signal level regardless of varitation of its input.</p>
+Automatically maintains a suitable signal level regardless of variation of its input.</p>
 
 </td>
         </tr><tr id="ProcessingElementType.AUTOMATIC_GAIN_LIMITER">
@@ -2281,7 +2631,7 @@ additional bits will be ignored. Required.</p>
 ### ProcessingElement  {#ProcessingElement data-text="ProcessingElement"}
 
 
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=68)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=70)*
 
 
 
@@ -2305,7 +2655,7 @@ Required.</p>
             <td>
                 <code><a class='link' href='#ProcessingElementType'>ProcessingElementType</a></code>
             </td>
-            <td><p>Processing Element Type. Required.</p>
+            <td><p>Processing element type. Required.</p>
 
 </td>
         </tr><tr id="ProcessingElement.parameters">
@@ -2360,7 +2710,7 @@ If not included or false, the processing element is always enabled.</p>
 ### ProcessingElementControl  {#ProcessingElementControl data-text="ProcessingElementControl"}
 
 
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=106)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=108)*
 
 
 
@@ -2626,10 +2976,46 @@ system wide entity. Required.</p>
 </td>
         </tr></table>
 
+### Topology  {#Topology data-text="Topology"}
+
+
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=126)*
+
+<p>A <code>Topology</code> specifies one way processing elements are arranged within the hardware.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="Topology.id">
+            <td><h3 id="Topology.id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Unique ID for this topology. The scope of this id is only within the <code>SignalProcessing</code>
+protocol lifespan, i.e. until the channel associated with the protocol is closed.
+Required.</p>
+
+</td>
+        </tr><tr id="Topology.processing_elements_edge_pairs">
+            <td><h3 id="Topology.processing_elements_edge_pairs" class="add-link hide-from-toc">2</h3></td>
+            <td><code>processing_elements_edge_pairs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#EdgePair'>EdgePair</a>&gt;[64]</code>
+            </td>
+            <td><p>Vector of processing elements edge pairs in this order.
+The ordering of processing elements with edge pairs form pipelines.
+To define multiple possible pipelines, return more <code>Topology</code> entries in <code>GetTopologies</code>.
+Required.</p>
+
+</td>
+        </tr></table>
+
 ### VendorSpecificControl  {#VendorSpecificControl data-text="VendorSpecificControl"}
 
 
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=96)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=98)*
 
 <p>Control for a <code>ProcessingElement</code> with <code>type</code> equal to <code>VENDOR_SPECIFIC</code>.</p>
 
@@ -2642,7 +3028,7 @@ system wide entity. Required.</p>
 ### VendorSpecificParameters  {#VendorSpecificParameters data-text="VendorSpecificParameters"}
 
 
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=54)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=56)*
 
 <p>Parameters for a <code>ProcessingElement</code> with <code>type</code> equal to <code>VENDOR_SPECIFIC</code>.</p>
 
@@ -2780,7 +3166,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### Latency [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Latency data-text="Latency"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=60)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=62)*
 
 
 
@@ -2806,7 +3192,7 @@ system wide entity. Required.</p>
         </tr></table>
 
 ### ProcessingElementControlParameters [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProcessingElementControlParameters data-text="ProcessingElementControlParameters"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=102)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=104)*
 
 <p>Processing element control parameters.
 The type of processing element control is defined by the type of parameters provided in this
@@ -2826,7 +3212,7 @@ corresponding <code>ProcessingElement</code>.</p>
         </tr></table>
 
 ### ProcessingElementParameters [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProcessingElementParameters data-text="ProcessingElementParameters"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=56)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=58)*
 
 
 
@@ -2890,7 +3276,7 @@ corresponding <code>ProcessingElement</code>.</p>
         </tr></table>
 
 ### SignalProcessing_GetProcessingElements_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_GetProcessingElements_Result data-text="SignalProcessing_GetProcessingElements_Result"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=120)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=144)*
 
 
 
@@ -2913,8 +3299,32 @@ corresponding <code>ProcessingElement</code>.</p>
 </td>
         </tr></table>
 
+### SignalProcessing_GetTopologies_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_GetTopologies_Result data-text="SignalProcessing_GetTopologies_Result"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=183)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SignalProcessing_GetTopologies_Result.response">
+            <td><h3 id="SignalProcessing_GetTopologies_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_GetTopologies_Response'>SignalProcessing_GetTopologies_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="SignalProcessing_GetTopologies_Result.err">
+            <td><h3 id="SignalProcessing_GetTopologies_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
 ### SignalProcessing_SetProcessingElement_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetProcessingElement_Result data-text="SignalProcessing_SetProcessingElement_Result"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=132)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=173)*
 
 
 
@@ -2929,6 +3339,30 @@ corresponding <code>ProcessingElement</code>.</p>
 </td>
         </tr><tr id="SignalProcessing_SetProcessingElement_Result.err">
             <td><h3 id="SignalProcessing_SetProcessingElement_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### SignalProcessing_SetTopology_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetTopology_Result data-text="SignalProcessing_SetTopology_Result"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=198)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SignalProcessing_SetTopology_Result.response">
+            <td><h3 id="SignalProcessing_SetTopology_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SignalProcessing_SetTopology_Response'>SignalProcessing_SetTopology_Response</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="SignalProcessing_SetTopology_Result.err">
+            <td><h3 id="SignalProcessing_SetTopology_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3070,6 +3504,15 @@ corresponding <code>ProcessingElement</code>.</p>
             <td>
 </td>
         </tr>
+    <tr id="MAX_COUNT_PROCESSING_ELEMENTS_EDGE_PAIRS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=12">MAX_COUNT_PROCESSING_ELEMENTS_EDGE_PAIRS</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td>
+</td>
+        </tr>
     <tr id="MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=16">MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE</a></td>
             <td>
@@ -3115,6 +3558,15 @@ corresponding <code>ProcessingElement</code>.</p>
             <td>
 </td>
         </tr>
+    <tr id="MAX_COUNT_TOPOLOGIES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=11">MAX_COUNT_TOPOLOGIES</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td>
+</td>
+        </tr>
     <tr id="MAX_DAI_UI_STRING_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=8">MAX_DAI_UI_STRING_SIZE</a></td>
             <td>
@@ -3125,7 +3577,7 @@ corresponding <code>ProcessingElement</code>.</p>
 </td>
         </tr>
     <tr id="MAX_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=11">MAX_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=13">MAX_STRING_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
