@@ -10116,7 +10116,7 @@ __Options:__
   --no-bootloader-reboot
                     the device should not reboot after bootloader images are
                     flashed
-  --skip-verify     skip hardware verification.  This is dangerous, please be
+  --skip-verify     skip hardware verification. This is dangerous, please be
                     sure the images you are flashing match the device
   --help            display usage information
 
