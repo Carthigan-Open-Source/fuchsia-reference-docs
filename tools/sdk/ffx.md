@@ -598,7 +598,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component graph [-o <only>]
+Usage: ffx component graph [-o <only>] [-r <orientation>]
 
 Outputs a Graphviz dot graph for the component topology
 
@@ -608,8 +608,10 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -o, --only        output only cmx/cml/running/stopped components depending on
+  -o, --only        outputs only cmx/cml/running/stopped components depending on
                     the flag.
+  -r, --orientation changes the visual orientation of the graph's nodes. Allowed
+                    values are "left_to_right"/"lr" and "top_to_bottom"/"tb".
   --help            display usage information
 
 Examples:
@@ -644,6 +646,10 @@ Examples:
       To graph both the ancestors and descendants of a component named `foo`:
   
       $ ffx component graph --only relatives:foo
+      
+      To order the graph's nodes from left-to-right (instead of top-to-bottom):
+      
+      $ ffx component graph --orientation left_to_right
 
 ```
 
@@ -10558,9 +10564,10 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -d, --dir         valid directory where the snapshot will be stored.
+  -d, --dir         valid directory where the snapshot will be stored
   --dump-annotations
-                    print annotations
+                    print annotations without capturing the snapshot, ignores
+                    `dir` flag
   --help            display usage information
 
 Examples:
