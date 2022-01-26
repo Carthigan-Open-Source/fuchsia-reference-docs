@@ -366,7 +366,7 @@ __Commands:__
   run-legacy        Runs a legacy (CMX) component instance on the target
   select            Lists component instances matching a selector
   show              Shows detailed information about a component instance
-  start             Binds to a component instance, causing it to start
+  start             Starts a component
   stop              Stops a component instance
 
 ```
@@ -952,7 +952,7 @@ Notes:
 
 Usage: ffx component start <moniker>
 
-Binds to a component instance, causing it to start
+Starts a component
 
 Positional Arguments:
   moniker           A moniker to a component instance
@@ -966,7 +966,7 @@ __Options:__
   --help            display usage information
 
 Examples:
-  To bind to the component instance designated by the moniker `/core/brightness_manager`:
+  To start the component instance designated by the moniker `/core/brightness_manager`:
   
       $ ffx component start /core/brightness_manager
 
