@@ -353,7 +353,6 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  bind              [Deprecated. Use `ffx component start` instead]
   create            Creates a dynamic component instance, adding it to the
                     collection designated by <moniker>
   data              Manages persistent data storage of components
@@ -369,35 +368,6 @@ __Commands:__
   show              Shows detailed information about a component instance
   start             Binds to a component instance, causing it to start
   stop              Stops a component instance
-
-```
-
-### bind
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component bind <moniker>
-
-[Deprecated. Use `ffx component start` instead]
-
-Positional Arguments:
-  moniker           A moniker to a component instance
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  To bind to the component instance designated by the moniker `/core/brightness_manager`:
-  
-      $ ffx component start /core/brightness_manager
-
-Notes:
-  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
 
 ```
 
