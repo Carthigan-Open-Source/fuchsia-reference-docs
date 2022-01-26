@@ -1479,7 +1479,7 @@ The main use of position is from virtual mice like over VNC.</p>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
-            <td><p>This is a vector of id's for the mouse buttons.</p>
+            <td><p>This is a vector of ids for the mouse buttons.</p>
 
 </td>
         </tr></table>
