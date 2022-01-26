@@ -683,49 +683,9 @@ runtime.</p>
             <td><h3 id="Component.config" class="add-link hide-from-toc">10</h3></td>
             <td><code>config</code></td>
             <td>
-                <code><a class='link' href='#Config'>Config</a></code>
+                <code><a class='link' href='#ConfigSchema'>ConfigSchema</a></code>
             </td>
-            <td><p>The declaration of the component's configuration interface.</p>
-
-</td>
-        </tr></table>
-
-### Config  {#Config data-text="Config"}
-
-
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=18)*
-
-<p>The declaration of a component's configuration interface.</p>
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="Config.fields">
-            <td><h3 id="Config.fields" class="add-link hide-from-toc">1</h3></td>
-            <td><code>fields</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ConfigField'>ConfigField</a>&gt;</code>
-            </td>
-            <td><p>Ordered fields of the component's configuration interface.</p>
-
-</td>
-        </tr><tr id="Config.declaration_checksum">
-            <td><h3 id="Config.declaration_checksum" class="add-link hide-from-toc">2</h3></td>
-            <td><code>declaration_checksum</code></td>
-            <td>
-                <code><a class='link' href='#ConfigChecksum'>ConfigChecksum</a></code>
-            </td>
-            <td><p>Checksum over the config declaration.</p>
-
-</td>
-        </tr><tr id="Config.value_source">
-            <td><h3 id="Config.value_source" class="add-link hide-from-toc">3</h3></td>
-            <td><code>value_source</code></td>
-            <td>
-                <code><a class='link' href='#ConfigValueSource'>ConfigValueSource</a></code>
-            </td>
-            <td><p>Strategy used to resolve config values.</p>
+            <td><p>The schema of the component's configuration interface.</p>
 
 </td>
         </tr></table>
@@ -759,6 +719,46 @@ This key will be used to match overrides.</p>
             </td>
             <td><p>The value type for this config field. Config values are verified
 against this type during build time and run time.</p>
+
+</td>
+        </tr></table>
+
+### ConfigSchema  {#ConfigSchema data-text="ConfigSchema"}
+
+
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=18)*
+
+<p>The schema of a component's configuration interface.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="ConfigSchema.fields">
+            <td><h3 id="ConfigSchema.fields" class="add-link hide-from-toc">1</h3></td>
+            <td><code>fields</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ConfigField'>ConfigField</a>&gt;</code>
+            </td>
+            <td><p>Ordered fields of the component's configuration interface.</p>
+
+</td>
+        </tr><tr id="ConfigSchema.declaration_checksum">
+            <td><h3 id="ConfigSchema.declaration_checksum" class="add-link hide-from-toc">2</h3></td>
+            <td><code>declaration_checksum</code></td>
+            <td>
+                <code><a class='link' href='#ConfigChecksum'>ConfigChecksum</a></code>
+            </td>
+            <td><p>Checksum produced over a component's configuration interface.</p>
+
+</td>
+        </tr><tr id="ConfigSchema.value_source">
+            <td><h3 id="ConfigSchema.value_source" class="add-link hide-from-toc">3</h3></td>
+            <td><code>value_source</code></td>
+            <td>
+                <code><a class='link' href='#ConfigValueSource'>ConfigValueSource</a></code>
+            </td>
+            <td><p>Strategy used to resolve config values.</p>
 
 </td>
         </tr></table>
