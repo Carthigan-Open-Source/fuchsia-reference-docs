@@ -10504,7 +10504,7 @@ __Options:__
   --help            display usage information
 
 Notes:
-  Displays a detailed iformation about the target.
+  Displays a detailed information about the target.
   
   The default output is intended for a human reader. This output can be
   decorated with machine readable labels (--label) and descriptions of
