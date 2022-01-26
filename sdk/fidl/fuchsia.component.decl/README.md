@@ -81,14 +81,14 @@ a component declaration. Optional.</p>
         </tr>
 </table>
 
-### ConfigValueType  {#ConfigValueType data-text="ConfigValueType"}
+### ConfigType  {#ConfigType data-text="ConfigType"}
 *Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=47)*
 
 
 
 
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConfigValueType.layout">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConfigType.layout">
             <td><code>layout</code></td>
             <td>
                 <code><a class='link' href='#ConfigTypeLayout'>ConfigTypeLayout</a></code>
@@ -96,7 +96,7 @@ a component declaration. Optional.</p>
             <td>
 </td>
             <td>No default</td>
-        </tr><tr id="ConfigValueType.parameters">
+        </tr><tr id="ConfigType.parameters">
             <td><code>parameters</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#LayoutParameter'>LayoutParameter</a>&gt;?</code>
@@ -104,7 +104,7 @@ a component declaration. Optional.</p>
             <td>
 </td>
             <td>No default</td>
-        </tr><tr id="ConfigValueType.constraints">
+        </tr><tr id="ConfigType.constraints">
             <td><code>constraints</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#LayoutConstraint'>LayoutConstraint</a>&gt;</code>
@@ -695,7 +695,7 @@ runtime.</p>
 
 *Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=36)*
 
-<p>Declares a single config field (key + value type)</p>
+<p>Declares a single config field (key + type)</p>
 
 
 
@@ -711,14 +711,14 @@ runtime.</p>
 This key will be used to match overrides.</p>
 
 </td>
-        </tr><tr id="ConfigField.value_type">
-            <td><h3 id="ConfigField.value_type" class="add-link hide-from-toc">2</h3></td>
-            <td><code>value_type</code></td>
+        </tr><tr id="ConfigField.type">
+            <td><h3 id="ConfigField.type" class="add-link hide-from-toc">2</h3></td>
+            <td><code>type</code></td>
             <td>
-                <code><a class='link' href='#ConfigValueType'>ConfigValueType</a></code>
+                <code><a class='link' href='#ConfigType'>ConfigType</a></code>
             </td>
-            <td><p>The value type for this config field. Config values are verified
-against this type during build time and run time.</p>
+            <td><p>The type of config values. Config values are verified
+against this layout at build time and run time.</p>
 
 </td>
         </tr></table>
@@ -2536,7 +2536,7 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td><h3 id="LayoutParameter.nested_type" class="add-link hide-from-toc">1</h3></td>
             <td><code>nested_type</code></td>
             <td>
-                <code><a class='link' href='#ConfigValueType'>ConfigValueType</a></code>
+                <code><a class='link' href='#ConfigType'>ConfigType</a></code>
             </td>
             <td>
 </td>
