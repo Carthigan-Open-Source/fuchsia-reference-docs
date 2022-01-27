@@ -734,7 +734,7 @@ that transitively connect to the root Transform have their hit regions interact 
 test.</p>
 <p>Precedence rules
 Within a Transform, if multiple hit regions overlap, the hit test examines each
-intersecting hit region for a possible interaction. Thus, for a regular hit test H and an
+intersecting hit region for a possible interaction. Thus, for a regular hit test R and an
 accessibility hit test A, where R and A both intersect two hit regions D (<a class='link' href='#DEFAULT'>DEFAULT</a>) and
 S (<a class='link' href='#SEMANTICALLY_INVISIBLE'>SEMANTICALLY_INVISIBLE</a>) on the same Transform, (1) R interacts with both D and S,
 and (2) A only interacts with D. Generally, hit regions that overlap in a single Transform
@@ -1001,7 +1001,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=866)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=865)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
