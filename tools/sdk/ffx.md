@@ -10984,7 +10984,28 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  night_mode        get or set night mode settings
   privacy           get or set privacy settings
+
+```
+
+### night_mode
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui night_mode [-n <night-mode-enabled>]
+
+get or set night mode settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -n, --night-mode-enabled
+                    when 'true', enables night mode
+  --help            display usage information
 
 ```
 
