@@ -193,6 +193,10 @@ __Commands:__
                     an existing one.
   product           Arguments for performing a high-level product assembly
                     operation.
+  size-check        measure package sizes and verify they fit in the specified
+                    budgets. Exit status is 2 when one or more budgets are
+                    exceeded, and 1 when a failure prevented the budget
+                    verification to happen.
 
 ```
 
@@ -328,6 +332,31 @@ __Options:__
   --input-bundles-dir
                     the directory in which to find the platform assembly input
                     bundles
+  --help            display usage information
+
+```
+
+### size-check
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx assembly size-check --budgets <budgets> [--blob-sizes <blob-sizes...>] [--gerrit-output <gerrit-output>]
+
+measure package sizes and verify they fit in the specified budgets. Exit status is 2 when one or more budgets are exceeded, and 1 when a failure prevented the budget verification to happen.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --budgets         path to a JSON file containing the list of size budgets.
+                    Each size budget has a `name`, a `size` which is the maximum
+                    number of bytes, and `packages` a list of path to manifest
+                    files.
+  --blob-sizes      path to a `blobs.json` file. It provides the size of each
+                    blob composing the package on device.
+  --gerrit-output   path where to write the verification report, in JSON format.
   --help            display usage information
 
 ```
