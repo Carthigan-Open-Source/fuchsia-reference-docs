@@ -56,7 +56,7 @@ __Commands:__
   package           Create and publish Fuchsia packages
   pdk               PDK related tool.
   platform          Manage platform build prerequisites
-  product-bundles   Discover and get access to product bundle metadata and image
+  product-bundle    Discover and get access to product bundle metadata and image
                     data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
@@ -9656,11 +9656,11 @@ __Options:__
 
 ```
 
-## product-bundles
+## product-bundle
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundles <command> [<args>]
+Usage: ffx product-bundle <command> [<args>]
 
 Discover and get access to product bundle metadata and image data.
 
@@ -9678,19 +9678,22 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  fetch             Retrieve updated metadata.
   list              Display a list of product bundle names.
-  pull              Retrieve image data.
+  get               Retrieve image data.
 
 ```
 
-### fetch
+### get
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundles fetch
+Usage: ffx product-bundle get <product_bundle_name> --branch <branch>
 
-Retrieve updated metadata.
+Retrieve image data.
+
+Positional Arguments:
+  product_bundle_name
+                    get (and cache) data for specific product bundle.
 
 ```
 
@@ -9698,6 +9701,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --branch          use this product release branch.
   --help            display usage information
 
 ```
@@ -9706,7 +9710,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundles list
+Usage: ffx product-bundle list --branch <branch> [--cached]
 
 Display a list of product bundle names.
 
@@ -9716,24 +9720,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --help            display usage information
-
-```
-
-### pull
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx product-bundles pull
-
-Retrieve image data.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
+  --branch          list items from this product release branch only.
+  --cached          do no network IO, use the locally cached version or fail.
   --help            display usage information
 
 ```
