@@ -10972,8 +10972,30 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  factory_reset     get or set factory reset settings
   night_mode        get or set night mode settings
   privacy           get or set privacy settings
+
+```
+
+### factory_reset
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui factory_reset [-l <is-local-reset-allowed>]
+
+get or set factory reset settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -l, --is-local-reset-allowed
+                    when set to 'true', factory reset can be performed on the
+                    device
+  --help            display usage information
 
 ```
 
