@@ -202,32 +202,6 @@ See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
 </td>
         </tr></table>
 
-### MacRole [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MacRole}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=32)*
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MacRole.CLIENT">
-            <td><h3 id="MacRole.CLIENT" class="add-link hide-from-toc">CLIENT</h3></td>
-            <td><code>1</code></td>
-            <td>
-</td>
-        </tr><tr id="MacRole.AP">
-            <td><h3 id="MacRole.AP" class="add-link hide-from-toc">AP</h3></td>
-            <td><code>2</code></td>
-            <td>
-</td>
-        </tr><tr id="MacRole.MESH">
-            <td><h3 id="MacRole.MESH" class="add-link hide-from-toc">MESH</h3></td>
-            <td><code>3</code></td>
-            <td>
-</td>
-        </tr></table>
-
 ### PHY [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PHY}
 Type: <code>uint32</code>
 
@@ -348,6 +322,32 @@ Type: <code>uint32</code>
         </tr><tr id="ScanType.PASSIVE">
             <td><h3 id="ScanType.PASSIVE" class="add-link hide-from-toc">PASSIVE</h3></td>
             <td><code>2</code></td>
+            <td>
+</td>
+        </tr></table>
+
+### WlanMacRole [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanMacRole}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=32)*
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanMacRole.CLIENT">
+            <td><h3 id="WlanMacRole.CLIENT" class="add-link hide-from-toc">CLIENT</h3></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr><tr id="WlanMacRole.AP">
+            <td><h3 id="WlanMacRole.AP" class="add-link hide-from-toc">AP</h3></td>
+            <td><code>2</code></td>
+            <td>
+</td>
+        </tr><tr id="WlanMacRole.MESH">
+            <td><h3 id="WlanMacRole.MESH" class="add-link hide-from-toc">MESH</h3></td>
+            <td><code>3</code></td>
             <td>
 </td>
         </tr></table>
