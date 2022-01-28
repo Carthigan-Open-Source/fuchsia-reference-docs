@@ -10923,9 +10923,33 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  do_not_disturb    get or set DnD settings
   factory_reset     get or set factory reset settings
   night_mode        get or set night mode settings
   privacy           get or set privacy settings
+
+```
+
+### do_not_disturb
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui do_not_disturb [-u <user-dnd>] [-n <night-mode-dnd>]
+
+get or set DnD settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -u, --user-dnd    when set to 'true', allows the device to enter do not
+                    disturb mode
+  -n, --night-mode-dnd
+                    when set to 'true', forces the device into do not disturb
+                    mode
+  --help            display usage information
 
 ```
 
