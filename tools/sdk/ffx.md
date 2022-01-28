@@ -3043,7 +3043,6 @@ __Commands:__
   log               commands for logging
   neigh             commands for neighbor tables
   route             commands for routing tables
-  metric            commands for interface route metrics
   dhcp              commands for an interfaces dhcp client
   dhcpd             commands to control a dhcp server
 
@@ -7569,54 +7568,6 @@ log packets to stdout
 
 Positional Arguments:
   enabled
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-### metric
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net metric <command> [<args>]
-
-commands for interface route metrics
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  set               assigns a route metric to the network interface
-
-```
-
-#### set
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net metric set <id> <metric>
-
-assigns a route metric to the network interface
-
-Positional Arguments:
-  id
-  metric
 
 ```
 
