@@ -13407,7 +13407,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx wlan dev client connect <ssid> [-i <iface>] [-p <password>] [--hash <hash>] [-y <phy>] [-w <cbw>] [-s <scan-type>]
+Usage: ffx wlan dev client connect <ssid> [-i <iface>] [-p <password>] [--hash <hash>] [-s <scan-type>]
 
 Connects to the target network.
 
@@ -13425,8 +13425,6 @@ __Options:__
   -i, --iface       iface ID to connect on.
   -p, --password    WPA2 PSK
   --hash            WPA2 PSK as hex string
-  -y, --phy         PHY rate upper bound
-  -w, --cbw         CBW upper bound
   -s, --scan-type   determines the type of scan performed on non-DFS channels
                     when connecting.
   --help            display usage information
