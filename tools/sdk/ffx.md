@@ -1551,11 +1551,33 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  connect           start the debugger and connect to the target
   core              start the debugger and open a minidump
   fidl              monitor FIDL traffic on the target
-  run               start the debugger and connect to the target
   symbol-index      manage symbol sources used by other debug commands
   symbolize         symbolize backtraces in markup format
+
+```
+
+### connect
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx debug connect [<zxdb_args...>]
+
+start the debugger and connect to the target
+
+Positional Arguments:
+  zxdb_args         extra arguments passed to zxdb. Any arguments starting with
+                    "-" must be after a "--" separator.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
@@ -1694,28 +1716,6 @@ __Options:__
                     the processes. All the jobs which contain <name> in their
                     name are used. Only jobs created before fidlcat is launched
                     are monitored. This option can be specified multiple times.
-  --help            display usage information
-
-```
-
-### run
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx debug run [<zxdb_args...>]
-
-start the debugger and connect to the target
-
-Positional Arguments:
-  zxdb_args         extra arguments passed to zxdb. Any arguments starting with
-                    "-" must be after a "--" separator.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
   --help            display usage information
 
 ```
