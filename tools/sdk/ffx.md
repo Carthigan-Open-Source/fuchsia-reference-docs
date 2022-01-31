@@ -3079,12 +3079,12 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net dhcp start <id>
+Usage: ffx net dhcp start <nicid or name:ifname>
 
 starts a dhcp client on the interface
 
 Positional Arguments:
-  id
+  nicid or name:ifname
 
 ```
 
@@ -3100,12 +3100,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net dhcp stop <id>
+Usage: ffx net dhcp stop <nicid or name:ifname>
 
 stops the dhcp client on the interface
 
 Positional Arguments:
-  id
+  nicid or name:ifname
 
 ```
 
@@ -7059,12 +7059,12 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net fwd add-device <id> <addr> <prefix>
+Usage: ffx net fwd add-device <nicid or name:ifname> <addr> <prefix>
 
 adds a forwarding table entry to route to a device
 
 Positional Arguments:
-  id
+  nicid or name:ifname
   addr
   prefix
 
@@ -7228,12 +7228,12 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if addr add <id> <addr> <prefix>
+Usage: ffx net if addr add <nicid or name:ifname> <addr> <prefix>
 
 adds an address to the network interface
 
 Positional Arguments:
-  id
+  nicid or name:ifname
   addr
   prefix
 
@@ -7251,12 +7251,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if addr del <id> <addr> [<prefix>]
+Usage: ffx net if addr del <nicid or name:ifname> <addr> [<prefix>]
 
 deletes an address from the network interface
 
 Positional Arguments:
-  id
+  nicid or name:ifname
   addr
   prefix
 
@@ -7274,12 +7274,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if bridge [<ids...>]
+Usage: ffx net if bridge [<nicid or name:ifname...>]
 
 creates a bridge between network interfaces
 
 Positional Arguments:
-  ids
+  nicid or name:ifname
 
 ```
 
@@ -7295,12 +7295,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if del <id>
+Usage: ffx net if del <nicid or name:ifname>
 
 removes a network interface
 
 Positional Arguments:
-  id
+  nicid or name:ifname
 
 ```
 
@@ -7316,12 +7316,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if disable <id>
+Usage: ffx net if disable <nicid or name:ifname>
 
 disables a network interface
 
 Positional Arguments:
-  id
+  nicid or name:ifname
 
 ```
 
@@ -7337,12 +7337,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if enable <id>
+Usage: ffx net if enable <nicid or name:ifname>
 
 enables a network interface
 
 Positional Arguments:
-  id
+  nicid or name:ifname
 
 ```
 
@@ -7358,12 +7358,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if get <id>
+Usage: ffx net if get <nicid or name:ifname>
 
 queries a network interface
 
 Positional Arguments:
-  id
+  nicid or name:ifname
 
 ```
 
@@ -7406,12 +7406,12 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if ip-forward set <id> <ip_version> <enable>
+Usage: ffx net if ip-forward set <nicid or name:ifname> <ip_version> <enable>
 
 set IP forwarding for an interface
 
 Positional Arguments:
-  id
+  nicid or name:ifname
   ip_version
   enable
 
@@ -7429,12 +7429,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if ip-forward show <id> <ip_version>
+Usage: ffx net if ip-forward show <nicid or name:ifname> <ip_version>
 
 get IP forwarding for an interface
 
 Positional Arguments:
-  id
+  nicid or name:ifname
   ip_version
 
 ```
@@ -7616,12 +7616,12 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net neigh add <interface> <ip> <mac>
+Usage: ffx net neigh add <nicid or name:ifname> <ip> <mac>
 
 adds an entry to the neighbor table
 
 Positional Arguments:
-  interface
+  nicid or name:ifname
   ip
   mac
 
@@ -7639,12 +7639,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net neigh clear <interface> <ip_version>
+Usage: ffx net neigh clear <nicid or name:ifname> <ip_version>
 
 removes all entries associated with a network interface from the neighbor table
 
 Positional Arguments:
-  interface
+  nicid or name:ifname
   ip_version
 
 ```
@@ -7690,12 +7690,12 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net neigh config get <interface> <ip_version>
+Usage: ffx net neigh config get <nicid or name:ifname> <ip_version>
 
 returns the current NUD configuration options for the provided interface
 
 Positional Arguments:
-  interface
+  nicid or name:ifname
   ip_version
 
 ```
@@ -7712,12 +7712,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net neigh config update <interface> <ip_version> [--base-reachable-time <base-reachable-time>] [--learn-base-reachable-time <learn-base-reachable-time>] [--min-random-factor <min-random-factor>] [--max-random-factor <max-random-factor>] [--retransmit-timer <retransmit-timer>] [--learn-retransmit-timer <learn-retransmit-timer>] [--delay-first-probe-time <delay-first-probe-time>] [--max-multicast-probes <max-multicast-probes>] [--max-unicast-probes <max-unicast-probes>] [--max-anycast-delay-time <max-anycast-delay-time>] [--max-reachability-confirmations <max-reachability-confirmations>]
+Usage: ffx net neigh config update <nicid or name:ifname> <ip_version> [--base-reachable-time <base-reachable-time>] [--learn-base-reachable-time <learn-base-reachable-time>] [--min-random-factor <min-random-factor>] [--max-random-factor <max-random-factor>] [--retransmit-timer <retransmit-timer>] [--learn-retransmit-timer <learn-retransmit-timer>] [--delay-first-probe-time <delay-first-probe-time>] [--max-multicast-probes <max-multicast-probes>] [--max-unicast-probes <max-unicast-probes>] [--max-anycast-delay-time <max-anycast-delay-time>] [--max-reachability-confirmations <max-reachability-confirmations>]
 
 updates the current NUD configuration options for the provided interface
 
 Positional Arguments:
-  interface
+  nicid or name:ifname
   ip_version
 
 ```
@@ -7773,12 +7773,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net neigh del <interface> <ip>
+Usage: ffx net neigh del <nicid or name:ifname> <ip>
 
 removes an entry from the neighbor table
 
 Positional Arguments:
-  interface
+  nicid or name:ifname
   ip
 
 ```
@@ -7861,7 +7861,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net route add --destination <destination> --netmask <netmask or prefix length> [--gateway <gateway>] --nicid <nicid> --metric <metric>
+Usage: ffx net route add --destination <destination> --netmask <netmask or prefix length> [--gateway <gateway>] --nicid <nicid or name:ifname> --metric <metric>
 
 adds a route to the route table
 
@@ -7874,7 +7874,7 @@ __Options:__
   --destination     the network id of the destination network
   --netmask         the netmask or prefix length corresponding to destination
   --gateway         the ip address of the first hop router
-  --nicid           the outgoing network interface id of the route
+  --nicid           the outgoing network interface of the route
   --metric          the metric for the route
   --help            display usage information
 
@@ -7884,7 +7884,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net route del --destination <destination> --netmask <netmask or prefix length> [--gateway <gateway>] --nicid <nicid> --metric <metric>
+Usage: ffx net route del --destination <destination> --netmask <netmask or prefix length> [--gateway <gateway>] --nicid <nicid or name:ifname> --metric <metric>
 
 deletes a route from the route table
 
@@ -7897,7 +7897,7 @@ __Options:__
   --destination     the network id of the destination network
   --netmask         the netmask or prefix length corresponding to destination
   --gateway         the ip address of the first hop router
-  --nicid           the outgoing network interface id of the route
+  --nicid           the outgoing network interface of the route
   --metric          the metric for the route
   --help            display usage information
 
