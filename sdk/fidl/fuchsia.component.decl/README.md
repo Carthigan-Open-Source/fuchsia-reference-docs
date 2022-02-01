@@ -82,7 +82,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### ConfigType  {#ConfigType data-text="ConfigType"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=47)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=50)*
 
 
 
@@ -188,7 +188,7 @@ that are passed to <code>CreateChild</code> at runtime.</p>
 ### ConfigTypeLayout [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConfigTypeLayout}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=57)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=60)*
 
 
 
@@ -693,7 +693,7 @@ runtime.</p>
 ### ConfigField  {#ConfigField data-text="ConfigField"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=36)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=39)*
 
 <p>Declares a single config field (key + type)</p>
 
@@ -726,7 +726,7 @@ against this layout at build time and run time.</p>
 ### ConfigSchema  {#ConfigSchema data-text="ConfigSchema"}
 
 
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=18)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=21)*
 
 <p>The schema of a component's configuration interface.</p>
 
@@ -743,13 +743,13 @@ against this layout at build time and run time.</p>
             <td><p>Ordered fields of the component's configuration interface.</p>
 
 </td>
-        </tr><tr id="ConfigSchema.declaration_checksum">
-            <td><h3 id="ConfigSchema.declaration_checksum" class="add-link hide-from-toc">2</h3></td>
-            <td><code>declaration_checksum</code></td>
+        </tr><tr id="ConfigSchema.checksum">
+            <td><h3 id="ConfigSchema.checksum" class="add-link hide-from-toc">2</h3></td>
+            <td><code>checksum</code></td>
             <td>
                 <code><a class='link' href='#ConfigChecksum'>ConfigChecksum</a></code>
             </td>
-            <td><p>Checksum produced over a component's configuration interface.</p>
+            <td><p>Checksum over the config declaration.</p>
 
 </td>
         </tr><tr id="ConfigSchema.value_source">
@@ -2425,8 +2425,27 @@ namespace.</p>
 </td>
         </tr></table>
 
+### ConfigChecksum [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigChecksum data-text="ConfigChecksum"}
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=15)*
+
+<p>The checksum produced for a configuration interface.
+Two configuration interfaces are the same if their checksums are the same.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ConfigChecksum.sha256">
+            <td><h3 id="ConfigChecksum.sha256" class="add-link hide-from-toc">1</h3></td>
+            <td><code>sha256</code></td>
+            <td>
+                <code>uint8[32]</code>
+            </td>
+            <td><p>A SHA-256 hash produced over a component's config interface.</p>
+
+</td>
+        </tr></table>
+
 ### ConfigValueSource [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ConfigValueSource data-text="ConfigValueSource"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=30)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=33)*
 
 <p>Strategies available for resolving configuration values.</p>
 
@@ -2511,7 +2530,7 @@ For example, a legacy service exposed by the component at runtime.</p>
         </tr></table>
 
 ### LayoutConstraint [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LayoutConstraint data-text="LayoutConstraint"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=78)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=81)*
 
 
 
@@ -2527,7 +2546,7 @@ For example, a legacy service exposed by the component at runtime.</p>
         </tr></table>
 
 ### LayoutParameter [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LayoutParameter data-text="LayoutParameter"}
-*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=72)*
+*Defined in [fuchsia.component.decl/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=75)*
 
 
 
@@ -2740,12 +2759,12 @@ component.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CONFIG_KEY_MAX_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=15">CONFIG_KEY_MAX_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=8">CONFIG_KEY_MAX_SIZE</a></td>
             <td>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Config keys can only consist of these many characters</p>
+            <td><p>Config keys can only consist of these many bytes</p>
 
 </td>
         </tr>
@@ -2803,16 +2822,8 @@ component.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConfigChecksum">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=12">ConfigChecksum</a></td>
-            <td>
-                <code>vector</code>[<code>32</code>]</td>
-            <td><p>A SHA-256 hash produced over a component's config interface.
-NOTE: 32 bytes is enough to encode a SHA-256 hash, max can be grown ABI-compatibly</p>
-
-</td>
-        </tr><tr id="ConfigKey">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=8">ConfigKey</a></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConfigKey">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/config.fidl;l=11">ConfigKey</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#CONFIG_KEY_MAX_SIZE'>CONFIG_KEY_MAX_SIZE</a></code>]</td>
             <td><p>The string identifier for a config field.</p>
