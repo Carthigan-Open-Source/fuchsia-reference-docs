@@ -1276,6 +1276,26 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: test-fallback-component
+  path: //src/devices/bin/driver-index
+  short_description: Driver Framework driver-index test fallback driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-fallback-component
+  path: //src/devices/bin/driver-index
+  short_description: Driver Framework driver-index test fallback driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: driver-host-restart-driver
   path: //src/devices/bin/driver_host
   short_description: Driver Framework driver-host test driver
