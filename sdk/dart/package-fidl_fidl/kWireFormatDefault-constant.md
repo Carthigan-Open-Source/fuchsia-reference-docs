@@ -22,7 +22,7 @@
 ## Implementation
 
 ```dart
-const WireFormat kWireFormatDefault = WireFormat.v1;
+const WireFormat kWireFormatDefault = WireFormat.v2;
 ```
 
 

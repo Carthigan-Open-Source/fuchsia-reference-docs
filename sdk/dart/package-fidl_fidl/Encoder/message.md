@@ -23,6 +23,7 @@
 
 ```dart
 OutgoingMessage get message {
+  encodeUint8(kWireFormatV2FlagMask, kMessageFlagOffset);
   final ByteData trimmed = ByteData.view(data.buffer, 0, _extent);
   return OutgoingMessage(trimmed, _handleDispositions);
 }
