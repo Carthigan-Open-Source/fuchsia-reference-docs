@@ -9521,7 +9521,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundle get <product_bundle_name> --branch <branch>
+Usage: ffx product-bundle get [<product_bundle_name>]
 
 Retrieve image data.
 
@@ -9535,7 +9535,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --branch          use this product release branch.
   --help            display usage information
 
 ```
@@ -9544,7 +9543,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundle list --branch <branch> [--cached]
+Usage: ffx product-bundle list [--cached]
 
 Display a list of product bundle names.
 
@@ -9554,7 +9553,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --branch          list items from this product release branch only.
   --cached          do no network IO, use the locally cached version or fail.
   --help            display usage information
 
