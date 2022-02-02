@@ -18,7 +18,6 @@ Command | Description
 [codesize](cmd/codesize.md) | Code size attribution on binaries from the system image
 [component-graph](cmd/component-graph.md) | start component graph server to map component topology
 [cpu-stats](cmd/cpu-stats.md) | generate a report of CPU stats from a snapshot
-[dart-tunnel](cmd/dart-tunnel.md) | forward local ports to Dart VMs on the device.
 [debug](cmd/debug.md) | run the debug agent on target and connect to it with zxdb
 [disk-extract-serial-log](cmd/disk-extract-serial-log.md) | Extract disk image from serial logs.
 [extract-pprof](cmd/extract-pprof.md) | Extract pprof data from inspect.json

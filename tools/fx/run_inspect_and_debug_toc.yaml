@@ -31,8 +31,6 @@ toc:
   path: /reference/tools/fx/cmd/component-graph.md
 - title: "cpu-stats"
   path: /reference/tools/fx/cmd/cpu-stats.md
-- title: "dart-tunnel"
-  path: /reference/tools/fx/cmd/dart-tunnel.md
 - title: "debug"
   path: /reference/tools/fx/cmd/debug.md
 - title: "disk-extract-serial-log"

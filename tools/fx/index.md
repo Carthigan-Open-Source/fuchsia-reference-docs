@@ -143,7 +143,6 @@ Command | Category | Description
 [core-tests](cmd/core-tests.md) | [Test](test.md) | run zircon core-tests
 [cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug.md) | generate a report of CPU stats from a snapshot
 [dart-remote-test](cmd/dart-remote-test.md) | [Test](test.md) | runs a single remote test target through //scripts/run-dart-action.py
-[dart-tunnel](cmd/dart-tunnel.md) | [Run, inspect and debug](run_inspect_and_debug.md) | forward local ports to Dart VMs on the device.
 [debug](cmd/debug.md) | [Run, inspect and debug](run_inspect_and_debug.md) | run the debug agent on target and connect to it with zxdb
 [delta](cmd/delta.md) | [Software delivery](software_delivery.md) | compare all built Fuchsia packages with a prior package snapshot
 [dis](cmd/dis.md) | [Diagnostic](diagnostic.md) | Dumps disassembly for binaries from the build.
