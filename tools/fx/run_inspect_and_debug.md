@@ -36,4 +36,4 @@ Command | Description
 [sniff](cmd/sniff.md) | Fuchsia packet capture and display tool
 [traceutil](cmd/traceutil.md) | Fuchsia tracing utility
 [triage](cmd/triage.md) | generate a report of error conditions
-[zxdb](cmd/zxdb.md) | Deprecated, please use "fx debug"
+[zxdb](cmd/zxdb.md) | Deprecated, please use "ffx debug connect"

@@ -1,6 +1,6 @@
 # fx zxdb
 
-Deprecated, please use "fx debug"
+Deprecated, please use "ffx debug connect"
 
 ```none
 No help found. Try `fx zxdb -h`

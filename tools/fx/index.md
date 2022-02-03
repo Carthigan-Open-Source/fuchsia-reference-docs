@@ -216,4 +216,4 @@ Command | Category | Description
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | [Other](other.md) | run bootserver for wiping partition tables
 [zbi_json_to_d3js.py](cmd/zbi_json_to_d3js.py.md) | [Other](other.md) | 
 [zedmon](cmd/zedmon.md) | [Other](other.md) | run zedmon client
-[zxdb](cmd/zxdb.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Deprecated, please use "fx debug"
+[zxdb](cmd/zxdb.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Deprecated, please use "ffx debug connect"
