@@ -3116,6 +3116,26 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: compat_v1_device_add_null_test
+  path: //src/devices/misc/drivers/compat
+  short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: compat_v1_device_add_null_test
+  path: //src/devices/misc/drivers/compat
+  short_description: Driver Framework DFv1 CompatLoader test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: compat_v1_missing_test
   path: //src/devices/misc/drivers/compat
   short_description: Driver Framework DFv1 CompatLoader test driver
