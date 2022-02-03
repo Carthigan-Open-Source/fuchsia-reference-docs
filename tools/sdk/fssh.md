@@ -74,7 +74,7 @@ Creates tunnel between the specified remote host and local Fuchsia device. Eithe
     	Optional. Path to a SSH configuration file to use in leiu of the default SSH config. Run 'fssh tunnel -print-ssh-config' to view the default SSH configuration.
   -tunnel-ports value
     	Optional. Comma separated list of additional ports to forward when setting up the tunnel. It is an error to specify a protected port (any port less than 1024).
-    	If using the default SSH config, the following ports which are already in use will be ignored: 8083, 8443, 8888, 9080, 2345, 8007, 8008, 8022.
+    	If using the default SSH config, the following ports which are already in use will be ignored: 2345, 8007, 8008, 8022, 8083, 8443, 8888, 9080.
   -verbose
     	Add debugging to the SSH config.
 ```
