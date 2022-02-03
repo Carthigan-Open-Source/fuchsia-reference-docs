@@ -789,7 +789,7 @@ coordinate system.</p>
             <td>
                 <code>int64</code>
             </td>
-            <td><p>Relative vertical scrolling displacement.</p>
+            <td><p>Relative vertical scrolling displacement by detent.</p>
 
 </td>
         </tr><tr id="MousePointerSample.scroll_h">
@@ -798,7 +798,7 @@ coordinate system.</p>
             <td>
                 <code>int64</code>
             </td>
-            <td><p>Relative horizontal scrolling displacement.</p>
+            <td><p>Relative horizontal scrolling displacement by detent.</p>
 
 </td>
         </tr><tr id="MousePointerSample.pressed_buttons">
