@@ -10,6 +10,200 @@
 
 ## **STRUCTS**
 
+### DataPlaneExtension  {#DataPlaneExtension data-text="DataPlaneExtension"}
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=24)*
+
+<p>Indicates where the data plane is implemented.
+This is a MAC sublayer extension, usable for fullmac or softmac. This
+extension is not part of the 802.11-2016 spec.</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DataPlaneExtension.data_plane_type">
+            <td><code>data_plane_type</code></td>
+            <td>
+                <code><a class='link' href='#DataPlaneType'>DataPlaneType</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DfsFeature  {#DfsFeature data-text="DfsFeature"}
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=66)*
+
+<p>Dynamic Frequency Selection.
+See IEEE 802.11-2016 11.9.
+This is a spectrum management feature, usable for fullmac or softmac.</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DfsFeature.supported">
+            <td><code>supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, driver implements DFS procedures (e.g. vacate channel upon
+detecting RADAR). Based on whether the driver implements DFS procedures,
+higher layers may adjust their logic (e.g. to include/exclude channels
+that require DFS).</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### MacSublayerSupport  {#MacSublayerSupport data-text="MacSublayerSupport"}
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=30)*
+
+<p>Features related to the MAC sublayer (below MLME).
+See IEEE 802.11-2016 10.</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MacSublayerSupport.rate_selection_offload">
+            <td><code>rate_selection_offload</code></td>
+            <td>
+                <code><a class='link' href='#RateSelectionOffloadExtension'>RateSelectionOffloadExtension</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="MacSublayerSupport.data_plane">
+            <td><code>data_plane</code></td>
+            <td>
+                <code><a class='link' href='#DataPlaneExtension'>DataPlaneExtension</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### MfpFeature  {#MfpFeature data-text="MfpFeature"}
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=52)*
+
+<p>Management Frame Protection.
+See IEEE 802.11-2016 4.5.4.9.
+This is a security feature, usable for fullmac or softmac.</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MfpFeature.supported">
+            <td><code>supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RateSelectionOffloadExtension  {#RateSelectionOffloadExtension data-text="RateSelectionOffloadExtension"}
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=10)*
+
+<p>Indicates where and how rate selection logic is orchestrated.
+See IEEE 802.11-2016 10.7.
+This is a MAC sublayer extension, expected to be used for softmac only.</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RateSelectionOffloadExtension.supported">
+            <td><code>supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, driver orchestrates rate selection; otherwise MLME must do so.</p>
+
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SaeFeature  {#SaeFeature data-text="SaeFeature"}
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=44)*
+
+<p>Simultaneous Authentication of Equals.
+See IEEE 802.11-2016 12.4.
+This is a security feature, usable for fullmac or softmac.</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SaeFeature.supported">
+            <td><code>supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="SaeFeature.handler">
+            <td><code>handler</code></td>
+            <td>
+                <code><a class='link' href='#SaeHandler'>SaeHandler</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SecuritySupport  {#SecuritySupport data-text="SecuritySupport"}
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=58)*
+
+<p>Features related to security / access control and data confidentiality.
+See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SecuritySupport.sae">
+            <td><code>sae</code></td>
+            <td>
+                <code><a class='link' href='#SaeFeature'>SaeFeature</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr><tr id="SecuritySupport.mfp">
+            <td><code>mfp</code></td>
+            <td>
+                <code><a class='link' href='#MfpFeature'>MfpFeature</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SpectrumManagementSupport  {#SpectrumManagementSupport data-text="SpectrumManagementSupport"}
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=76)*
+
+<p>Features related to spectrum management.
+See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
+
+
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SpectrumManagementSupport.dfs">
+            <td><code>dfs</code></td>
+            <td>
+                <code><a class='link' href='#DfsFeature'>DfsFeature</a></code>
+            </td>
+            <td>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### WlanChannel  {#WlanChannel data-text="WlanChannel"}
 *Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=52)*
 
@@ -111,6 +305,28 @@ Type: <code>uint32</code>
         </tr><tr id="ChannelBandwidth.CBW80P80">
             <td><h3 id="ChannelBandwidth.CBW80P80" class="add-link hide-from-toc">CBW80P80</h3></td>
             <td><code>5</code></td>
+            <td>
+</td>
+        </tr></table>
+
+### DataPlaneType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DataPlaneType}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=16)*
+
+<p>Indicates where data plane is implemented.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DataPlaneType.ETHERNET_DEVICE">
+            <td><h3 id="DataPlaneType.ETHERNET_DEVICE" class="add-link hide-from-toc">ETHERNET_DEVICE</h3></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr><tr id="DataPlaneType.GENERIC_NETWORK_DEVICE">
+            <td><h3 id="DataPlaneType.GENERIC_NETWORK_DEVICE" class="add-link hide-from-toc">GENERIC_NETWORK_DEVICE</h3></td>
+            <td><code>2</code></td>
             <td>
 </td>
         </tr></table>
@@ -301,6 +517,28 @@ Type: <code>uint32</code>
         </tr><tr id="RequestStatus.REJECTED_DUPLICATE_REQUEST">
             <td><h3 id="RequestStatus.REJECTED_DUPLICATE_REQUEST" class="add-link hide-from-toc">REJECTED_DUPLICATE_REQUEST</h3></td>
             <td><code>4</code></td>
+            <td>
+</td>
+        </tr></table>
+
+### SaeHandler [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SaeHandler}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=36)*
+
+<p>Indicates where simultaneous authentication of equals (SAE) is handled.</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SaeHandler.DRIVER">
+            <td><h3 id="SaeHandler.DRIVER" class="add-link hide-from-toc">DRIVER</h3></td>
+            <td><code>1</code></td>
+            <td>
+</td>
+        </tr><tr id="SaeHandler.SME">
+            <td><h3 id="SaeHandler.SME" class="add-link hide-from-toc">SME</h3></td>
+            <td><code>2</code></td>
             <td>
 </td>
         </tr></table>
