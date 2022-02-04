@@ -4262,6 +4262,46 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: leaf
+  path: //src/devices/tests/composite
+  short_description: Driver Framework composite integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/composite
+  short_description: Driver Framework composite integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/composite
+  short_description: Driver Framework composite integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/composite
+  short_description: Driver Framework composite integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: composite-driver-v1
   path: //src/devices/tests/composite-driver-v1
   short_description: Driver Framework composite driver V1 test driver
