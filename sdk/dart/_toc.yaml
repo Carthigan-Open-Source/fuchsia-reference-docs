@@ -1555,8 +1555,6 @@ toc:
     path: /reference/dart/package-fidl_fidl/encodeMessageWithCallback.md
   - title: envelopeSize
     path: /reference/dart/package-fidl_fidl/envelopeSize.md
-  - title: handleCtrlError
-    path: /reference/dart/package-fidl_fidl/handleCtrlError.md
   - title: handleException
     path: /reference/dart/package-fidl_fidl/handleException.md
   - title: performCtrlWithExceptionHandling

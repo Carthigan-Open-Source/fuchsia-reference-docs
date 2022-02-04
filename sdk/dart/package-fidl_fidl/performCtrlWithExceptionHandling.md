@@ -30,7 +30,7 @@ void performCtrlWithExceptionHandling(
     Timeline.startSync(name);
     work();
   } catch (_e) {
-    handleCtrlError(ctrl, 'Exception handling $type $name: $_e');
+    ctrl.proxyError(FidlError('Exception handling $type $name: $_e'));
     rethrow;
   } finally {
     Timeline.finishSync();

@@ -688,15 +688,6 @@ popped from a List<fidltype>.</fidltype>
 
 
 
-##### [handleCtrlError](../package-fidl_fidl/handleCtrlError.md)(dynamic ctrl, String message) void
-
-
-
-Calls close and signals the error on the ctrl.   
-
-
-
-
 ##### [handleException](../package-fidl_fidl/handleException.md)(String name, dynamic exception, void close()) void
 
 
