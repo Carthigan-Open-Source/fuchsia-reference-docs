@@ -68,7 +68,7 @@ __Commands:__
   setui             Modify and query settings.
   starnix           Control starnix processes
   target            Interact with a target device or emulator
-  trace             Interact with the tracing subsystem
+  trace             Interact with the tracing subsystem.
   version           Print out ffx tool and daemon versions
   wlan              Developer tool for manipulating WLAN state.
   test              Run test suite
@@ -12446,7 +12446,7 @@ Notes:
 
 Usage: ffx trace <command> [<args>]
 
-Interact with the tracing subsystem
+Interact with the tracing subsystem.
 
 ```
 
@@ -12462,10 +12462,10 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  list-categories   List the target's known trace categories
-  list-providers    List the target's trace providers
-  start             Record a trace
-  stop              Record a trace
+  list-categories   List the target's known trace categories.
+  list-providers    List the target's trace providers.
+  start             Record a trace.
+  stop              Stops an active running trace.
   status            Gets status of all running traces.
 
 ```
@@ -12476,7 +12476,7 @@ __Commands:__
 
 Usage: ffx trace list-categories
 
-List the target's known trace categories
+List the target's known trace categories.
 
 ```
 
@@ -12494,7 +12494,7 @@ __Options:__
 
 Usage: ffx trace list-providers
 
-List the target's trace providers
+List the target's trace providers.
 
 ```
 
@@ -12512,7 +12512,7 @@ __Options:__
 
 Usage: ffx trace start [--buffering-mode <buffering-mode>] [--buffer-size <buffer-size>] [--categories <categories>] [--duration <duration>] [--output <output>] [--background] [--trigger <trigger...>]
 
-Record a trace
+Record a trace.
 
 ```
 
@@ -12570,7 +12570,7 @@ __Options:__
 
 Usage: ffx trace stop [--output <output>]
 
-Record a trace
+Stops an active running trace.
 
 ```
 
