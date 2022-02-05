@@ -1608,7 +1608,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug fidl [<extra_args...>] [--from <from>] [--to <to>] [--format <format>] [--with <with...>] [--with-process-info] [--stack <stack>] [--syscalls <syscalls...>] [--exclude-syscalls <exclude-syscalls...>] [--messages <messages...>] [--exclude-messages <exclude-messages...>] [--trigger <trigger...>] [--thread <thread...>] [--dump-messages] [--remote-pid <remote-pid...>] [-f <remote-name...>] [--extra-name <extra-name...>] [--remote-job-id <remote-job-id...>] [--remote-job-name <remote-job-name...>]
+Usage: ffx debug fidl [<extra_args...>] [--from <from>] [--to <to>] [--format <format>] [--with <with...>] [--with-process-info] [--stack <stack>] [--syscalls <syscalls...>] [--exclude-syscalls <exclude-syscalls...>] [--messages <messages...>] [--exclude-messages <exclude-messages...>] [--trigger <trigger...>] [--thread <thread...>] [--dump-messages] [--remote-pid <remote-pid...>] [-f <remote-name...>] [--extra-name <extra-name...>] [--remote-job-id <remote-job-id...>] [--remote-job-name <remote-job-name...>] [--fidl-ir-path <fidl-ir-path...>]
 
 monitor FIDL traffic on the target
 
@@ -1716,6 +1716,15 @@ __Options:__
                     the processes. All the jobs which contain <name> in their
                     name are used. Only jobs created before fidlcat is launched
                     are monitored. This option can be specified multiple times.
+  --fidl-ir-path    add the given path as a repository for FIDL IR, in the form
+                    of .fidl.json files.  Passing a file adds the given file. 
+                    Passing a directory adds all of the .fidl.json files in that
+                    directory and any directory transitively reachable from
+                    there. An argfile contains a newline-separated list of
+                    .fidl.json files relative to the directory containing the
+                    argfile; passing an argfile (starting with the '@'
+                    character) adds all files listed in that argfile. This
+                    option can be specified multiple times.
   --help            display usage information
 
 ```
@@ -1857,7 +1866,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug symbolize [<symbolizer_args...>]
+Usage: ffx debug symbolize [<symbolizer_args...>] [--auth]
 
 symbolize backtraces in markup format
 
@@ -1871,6 +1880,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --auth            start the authentication process.
   --help            display usage information
 
 ```
