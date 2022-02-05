@@ -7124,7 +7124,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   add               adds a network interface by path
-  addr              commands for updates network interface addresses
+  addr              commands for updating network interface addresses
   bridge            creates a bridge between network interfaces
   del               removes a network interface
   disable           disables a network interface
@@ -7162,7 +7162,7 @@ __Options:__
 
 Usage: ffx net if addr <command> [<args>]
 
-commands for updates network interface addresses
+commands for updating network interface addresses
 
 ```
 
@@ -7187,7 +7187,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if addr add <nicid or name:ifname> <addr> <prefix>
+Usage: ffx net if addr add <nicid or name:ifname> <addr> <prefix> [--no-subnet-route]
 
 adds an address to the network interface
 
@@ -7202,6 +7202,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --no-subnet-route skip adding a local subnet route for this interface and
+                    address
   --help            display usage information
 
 ```
