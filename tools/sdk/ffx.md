@@ -10886,6 +10886,7 @@ __Commands:__
   factory_reset     get or set factory reset settings
   night_mode        get or set night mode settings
   privacy           get or set privacy settings
+  setup             get or set setup settings
 
 ```
 
@@ -10971,6 +10972,27 @@ __Options:__
                     when 'true', is considered to be user giving consent to have
                     their data shared with product owner, e.g. for metrics
                     collection and crash reporting
+  --help            display usage information
+
+```
+
+### setup
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui setup [-i <interfaces>]
+
+get or set setup settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -i, --interfaces  a supported group of interfaces, specified as a
+                    comma-delimited string of the valid values eth and wifi,
+                    e.g. "-i eth,wifi" or "-i wifi"
   --help            display usage information
 
 ```
