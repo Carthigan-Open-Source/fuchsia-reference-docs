@@ -81,7 +81,7 @@ starting it.</p>
 
 <p>Adds the given names to the namespace for the process.</p>
 <p>The paths in the namespace must be non-overlapping. See
-<a href="https://fuchsia.dev/fuchsia-src/concepts/framework/namespaces">https://fuchsia.dev/fuchsia-src/concepts/framework/namespaces</a> for details.</p>
+<a href="https://fuchsia.dev/fuchsia-src/concepts/process/namespaces">https://fuchsia.dev/fuchsia-src/concepts/process/namespaces</a> for details.</p>
 <p>Calling this method multiple times concatenates the names.</p>
 
 
