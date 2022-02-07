@@ -114,52 +114,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
             </td>
         </tr></table>
 
-### GetProcessingElements {#Codec.GetProcessingElements}
-
-<p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
-
-
-#### Request {#Codec.GetProcessingElements_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#Codec.GetProcessingElements_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_GetProcessingElements_Result'>SignalProcessing_GetProcessingElements_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetTopologies {#Codec.GetTopologies}
-
-<p>Returns a vector of supported topologies.
-Must return one or more topologies, or ZX_ERR_NOT_SUPORTED.
-If more than one topology is returned, then the client may choose any of the topologies from
-the list with <code>SetTopology</code>.
-If only one topology is returned, then the topology definition is informational only since
-the one and only topology used can't be changed with <code>SetTopology</code>.
-If <code>GetProcessingElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
-more topologies.</p>
-
-
-#### Request {#Codec.GetTopologies_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#Codec.GetTopologies_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_GetTopologies_Result'>SignalProcessing_GetTopologies_Result</a></code>
-            </td>
-        </tr></table>
-
 ### IsBridgeable {#Codec.IsBridgeable}
 
 <p>Retrieves bridgeable mode from a codec.</p>
@@ -257,87 +211,27 @@ then the function may return an error status.</p>
 
 
 
-### SetProcessingElement {#Codec.SetProcessingElement}
+### SignalProcessingConnect {#Codec.SignalProcessingConnect}
 
-<p>Controls a processing element using a unique id returned by <code>GetProcessingElements</code>.
-Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
-by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
-match the <code>ProcessingElementType</code> of the processing element returned by
-<code>GetProcessingElements</code> for this id.</p>
-<p><code>SetProcessingElement</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
-If called after non-<code>SignalProcessing</code> protocol calls then <code>SetProcessingElement</code> may or
-may not require renegotiation of the driver state as reached with calls of the protocol
-composing <code>SignalProcessing</code>, e.g. <code>Dai</code>.
-For instance, <code>SetProcessingElement</code> changing an <code>AGL</code> processing element's parameters
-may not require renegotiation of the <code>Dai</code> state because changing a gain parameter usually
-does not change the set of supported audio formats.
-By contrast, if <code>SetProcessingElement</code> changes the parameters of a <code>CONNECTION_POINT</code>
-element, the change may require renegotiation becuase it may invalidate the set of
-supported formats returned in a previous <code>GetDaiFormats</code> <code>Dai</code> protocol call.</p>
-<p>It is the driver's job to determine when renegotiation is required. If renegotiation is
-required, then <code>SetProcessingElement</code> must return ZX_ERR_BAD_STATE and the client must
-close the protocol channel such that the protocol negotiations are started over.
-The client then must make the <code>SetProcessingElement</code> call that returned ZX_ERR_BAD_STATE</p>
+<p>Connect to a <code>SingalProcessing</code> protocol.
+Multiple connections may be supported, if a new connection request is not supported, i.e.
+the maximum number of connections have already been created, for instance one, then the
+channel will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+If signal processing is not supported at all, then the channel will be closed with a
+ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
 
-#### Request {#Codec.SetProcessingElement_Request}
+#### Request {#Codec.SignalProcessingConnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>processing_element_id</code></td>
+            <td><code>protocol</code></td>
             <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>control</code></td>
-            <td>
-                <code><a class='link' href='#ProcessingElementControl'>ProcessingElementControl</a></code>
+                <code>request&lt;<a class='link' href='#SignalProcessing'>SignalProcessing</a>&gt;</code>
             </td>
         </tr></table>
 
 
-#### Response {#Codec.SetProcessingElement_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
-            </td>
-        </tr></table>
-
-### SetTopology {#Codec.SetTopology}
-
-<p>Sets the topology to be used using an id to the vector returned by <code>GetTopologies</code>.
-If <code>GetTopologies</code> returns more than one <code>Topology</code>, <code>SetTopology</code> must be called to put the
-driver in an initialized state. If <code>GetTopologies</code> returns only one <code>Topology</code>,
-<code>SetTopology</code> is optional and has no effect.</p>
-<p><code>SetTopology</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
-If called after non-<code>SignalProcessing</code> protocol calls, then <code>SetTopology</code> may return
-ZX_ERR_BAD_STATE to indicate that the operation can not proceed without renegotiation of the
-driver state. See <code>SetProcessingElement</code> for further discussion.</p>
-
-
-#### Request {#Codec.SetTopology_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>topology_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Codec.SetTopology_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_SetTopology_Result'>SignalProcessing_SetTopology_Result</a></code>
-            </td>
-        </tr></table>
 
 ### Start {#Codec.Start}
 
@@ -541,26 +435,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
             </td>
         </tr></table>
 
-### GetProcessingElements {#Dai.GetProcessingElements}
-
-<p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
-
-
-#### Request {#Dai.GetProcessingElements_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#Dai.GetProcessingElements_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_GetProcessingElements_Result'>SignalProcessing_GetProcessingElements_Result</a></code>
-            </td>
-        </tr></table>
-
 ### GetProperties {#Dai.GetProperties}
 
 <p>Retrieves top level static properties.</p>
@@ -602,32 +476,6 @@ the parameters in <code>SupportedFormats</code> may be supported.</p>
             </td>
         </tr></table>
 
-### GetTopologies {#Dai.GetTopologies}
-
-<p>Returns a vector of supported topologies.
-Must return one or more topologies, or ZX_ERR_NOT_SUPORTED.
-If more than one topology is returned, then the client may choose any of the topologies from
-the list with <code>SetTopology</code>.
-If only one topology is returned, then the topology definition is informational only since
-the one and only topology used can't be changed with <code>SetTopology</code>.
-If <code>GetProcessingElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
-more topologies.</p>
-
-
-#### Request {#Dai.GetTopologies_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#Dai.GetTopologies_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_GetTopologies_Result'>SignalProcessing_GetTopologies_Result</a></code>
-            </td>
-        </tr></table>
-
 ### Reset {#Dai.Reset}
 
 <p>Resets the DAI HW. The <code>ring_buffer</code> channel obtained via <code>CreateRingBuffer</code> may be closed
@@ -644,87 +492,27 @@ protocol channel and retry.</p>
 #### Response {#Dai.Reset_Response}
 &lt;EMPTY&gt;
 
-### SetProcessingElement {#Dai.SetProcessingElement}
+### SignalProcessingConnect {#Dai.SignalProcessingConnect}
 
-<p>Controls a processing element using a unique id returned by <code>GetProcessingElements</code>.
-Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
-by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
-match the <code>ProcessingElementType</code> of the processing element returned by
-<code>GetProcessingElements</code> for this id.</p>
-<p><code>SetProcessingElement</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
-If called after non-<code>SignalProcessing</code> protocol calls then <code>SetProcessingElement</code> may or
-may not require renegotiation of the driver state as reached with calls of the protocol
-composing <code>SignalProcessing</code>, e.g. <code>Dai</code>.
-For instance, <code>SetProcessingElement</code> changing an <code>AGL</code> processing element's parameters
-may not require renegotiation of the <code>Dai</code> state because changing a gain parameter usually
-does not change the set of supported audio formats.
-By contrast, if <code>SetProcessingElement</code> changes the parameters of a <code>CONNECTION_POINT</code>
-element, the change may require renegotiation becuase it may invalidate the set of
-supported formats returned in a previous <code>GetDaiFormats</code> <code>Dai</code> protocol call.</p>
-<p>It is the driver's job to determine when renegotiation is required. If renegotiation is
-required, then <code>SetProcessingElement</code> must return ZX_ERR_BAD_STATE and the client must
-close the protocol channel such that the protocol negotiations are started over.
-The client then must make the <code>SetProcessingElement</code> call that returned ZX_ERR_BAD_STATE</p>
+<p>Connect to a <code>SingalProcessing</code> protocol.
+Multiple connections may be supported, if a new connection request is not supported, i.e.
+the maximum number of connections have already been created, for instance one, then the
+channel will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+If signal processing is not supported at all, then the channel will be closed with a
+ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
 
-#### Request {#Dai.SetProcessingElement_Request}
+#### Request {#Dai.SignalProcessingConnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>processing_element_id</code></td>
+            <td><code>protocol</code></td>
             <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>control</code></td>
-            <td>
-                <code><a class='link' href='#ProcessingElementControl'>ProcessingElementControl</a></code>
+                <code>request&lt;<a class='link' href='#SignalProcessing'>SignalProcessing</a>&gt;</code>
             </td>
         </tr></table>
 
 
-#### Response {#Dai.SetProcessingElement_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
-            </td>
-        </tr></table>
-
-### SetTopology {#Dai.SetTopology}
-
-<p>Sets the topology to be used using an id to the vector returned by <code>GetTopologies</code>.
-If <code>GetTopologies</code> returns more than one <code>Topology</code>, <code>SetTopology</code> must be called to put the
-driver in an initialized state. If <code>GetTopologies</code> returns only one <code>Topology</code>,
-<code>SetTopology</code> is optional and has no effect.</p>
-<p><code>SetTopology</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
-If called after non-<code>SignalProcessing</code> protocol calls, then <code>SetTopology</code> may return
-ZX_ERR_BAD_STATE to indicate that the operation can not proceed without renegotiation of the
-driver state. See <code>SetProcessingElement</code> for further discussion.</p>
-
-
-#### Request {#Dai.SetTopology_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>topology_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Dai.SetTopology_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_SetTopology_Result'>SignalProcessing_SetTopology_Result</a></code>
-            </td>
-        </tr></table>
 
 ## DaiConnect {#DaiConnect}
 *Defined in [fuchsia.hardware.audio/dai_connect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_connect.fidl;l=8)*
@@ -1113,6 +901,35 @@ driver state. See <code>SetProcessingElement</code> for further discussion.</p>
             </td>
         </tr></table>
 
+## SignalProcessingConnector {#SignalProcessingConnector}
+*Defined in [fuchsia.hardware.audio/signal_processing_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing_connector.fidl;l=8)*
+
+<p>For an overview of the signal processing protocols see
+<a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing.md">Audio Signal Processing</a></p>
+
+
+### SignalProcessingConnect {#SignalProcessingConnector.SignalProcessingConnect}
+
+<p>Connect to a <code>SingalProcessing</code> protocol.
+Multiple connections may be supported, if a new connection request is not supported, i.e.
+the maximum number of connections have already been created, for instance one, then the
+channel will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+If signal processing is not supported at all, then the channel will be closed with a
+ZX_ERR_NOT_SUPPORTED epitaph.</p>
+
+
+#### Request {#SignalProcessingConnector.SignalProcessingConnect_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>protocol</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#SignalProcessing'>SignalProcessing</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## StreamConfig {#StreamConfig}
 *Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=200)*
 
@@ -1167,26 +984,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
             </td>
         </tr></table>
 
-### GetProcessingElements {#StreamConfig.GetProcessingElements}
-
-<p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
-
-
-#### Request {#StreamConfig.GetProcessingElements_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#StreamConfig.GetProcessingElements_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_GetProcessingElements_Result'>SignalProcessing_GetProcessingElements_Result</a></code>
-            </td>
-        </tr></table>
-
 ### GetProperties {#StreamConfig.GetProperties}
 
 <p>Retrieves top level static properties.</p>
@@ -1233,32 +1030,6 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
             </td>
         </tr></table>
 
-### GetTopologies {#StreamConfig.GetTopologies}
-
-<p>Returns a vector of supported topologies.
-Must return one or more topologies, or ZX_ERR_NOT_SUPORTED.
-If more than one topology is returned, then the client may choose any of the topologies from
-the list with <code>SetTopology</code>.
-If only one topology is returned, then the topology definition is informational only since
-the one and only topology used can't be changed with <code>SetTopology</code>.
-If <code>GetProcessingElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
-more topologies.</p>
-
-
-#### Request {#StreamConfig.GetTopologies_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#StreamConfig.GetTopologies_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_GetTopologies_Result'>SignalProcessing_GetTopologies_Result</a></code>
-            </td>
-        </tr></table>
-
 ### SetGain {#StreamConfig.SetGain}
 
 <p>Client update of the gain state.</p>
@@ -1276,87 +1047,27 @@ more topologies.</p>
 
 
 
-### SetProcessingElement {#StreamConfig.SetProcessingElement}
+### SignalProcessingConnect {#StreamConfig.SignalProcessingConnect}
 
-<p>Controls a processing element using a unique id returned by <code>GetProcessingElements</code>.
-Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
-by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
-match the <code>ProcessingElementType</code> of the processing element returned by
-<code>GetProcessingElements</code> for this id.</p>
-<p><code>SetProcessingElement</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
-If called after non-<code>SignalProcessing</code> protocol calls then <code>SetProcessingElement</code> may or
-may not require renegotiation of the driver state as reached with calls of the protocol
-composing <code>SignalProcessing</code>, e.g. <code>Dai</code>.
-For instance, <code>SetProcessingElement</code> changing an <code>AGL</code> processing element's parameters
-may not require renegotiation of the <code>Dai</code> state because changing a gain parameter usually
-does not change the set of supported audio formats.
-By contrast, if <code>SetProcessingElement</code> changes the parameters of a <code>CONNECTION_POINT</code>
-element, the change may require renegotiation becuase it may invalidate the set of
-supported formats returned in a previous <code>GetDaiFormats</code> <code>Dai</code> protocol call.</p>
-<p>It is the driver's job to determine when renegotiation is required. If renegotiation is
-required, then <code>SetProcessingElement</code> must return ZX_ERR_BAD_STATE and the client must
-close the protocol channel such that the protocol negotiations are started over.
-The client then must make the <code>SetProcessingElement</code> call that returned ZX_ERR_BAD_STATE</p>
+<p>Connect to a <code>SingalProcessing</code> protocol.
+Multiple connections may be supported, if a new connection request is not supported, i.e.
+the maximum number of connections have already been created, for instance one, then the
+channel will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+If signal processing is not supported at all, then the channel will be closed with a
+ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
 
-#### Request {#StreamConfig.SetProcessingElement_Request}
+#### Request {#StreamConfig.SignalProcessingConnect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>processing_element_id</code></td>
+            <td><code>protocol</code></td>
             <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>control</code></td>
-            <td>
-                <code><a class='link' href='#ProcessingElementControl'>ProcessingElementControl</a></code>
+                <code>request&lt;<a class='link' href='#SignalProcessing'>SignalProcessing</a>&gt;</code>
             </td>
         </tr></table>
 
 
-#### Response {#StreamConfig.SetProcessingElement_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
-            </td>
-        </tr></table>
-
-### SetTopology {#StreamConfig.SetTopology}
-
-<p>Sets the topology to be used using an id to the vector returned by <code>GetTopologies</code>.
-If <code>GetTopologies</code> returns more than one <code>Topology</code>, <code>SetTopology</code> must be called to put the
-driver in an initialized state. If <code>GetTopologies</code> returns only one <code>Topology</code>,
-<code>SetTopology</code> is optional and has no effect.</p>
-<p><code>SetTopology</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
-If called after non-<code>SignalProcessing</code> protocol calls, then <code>SetTopology</code> may return
-ZX_ERR_BAD_STATE to indicate that the operation can not proceed without renegotiation of the
-driver state. See <code>SetProcessingElement</code> for further discussion.</p>
-
-
-#### Request {#StreamConfig.SetTopology_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>topology_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#StreamConfig.SetTopology_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_SetTopology_Result'>SignalProcessing_SetTopology_Result</a></code>
-            </td>
-        </tr></table>
 
 ### WatchGainState {#StreamConfig.WatchGainState}
 
