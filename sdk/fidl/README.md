@@ -228,10 +228,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.io/index">fuchsia.io</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.io2/index">fuchsia.io2</a></td>
     <td> # Library Overview
 </td>
 </tr>

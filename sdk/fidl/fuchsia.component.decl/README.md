@@ -843,7 +843,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             <td><h3 id="Directory.rights" class="add-link hide-from-toc">3</h3></td>
             <td><code>rights</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Rights'>Rights</a></code>
             </td>
             <td><p>The maximum rights that can be set by a component using this directory.</p>
 
@@ -1037,7 +1037,7 @@ framework.</p>
             <td><h3 id="ExposeDirectory.rights" class="add-link hide-from-toc">5</h3></td>
             <td><code>rights</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Rights'>Rights</a></code>
             </td>
             <td><p>The maximum rights that can be set by a component using this directory,
 required iff <code>source == self</code>.</p>
@@ -1323,7 +1323,7 @@ itself, or one of its other children.</p>
             <td><h3 id="OfferDirectory.rights" class="add-link hide-from-toc">5</h3></td>
             <td><code>rights</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Rights'>Rights</a></code>
             </td>
             <td><p>The maximum rights that can be set by a component using this directory,
 required iff <code>source == self</code>.</p>
@@ -2063,7 +2063,7 @@ namespace.</p>
             <td><h3 id="UseDirectory.rights" class="add-link hide-from-toc">4</h3></td>
             <td><code>rights</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Rights'>Rights</a></code>
             </td>
             <td><p>The rights required by the component to use this directory.</p>
 
