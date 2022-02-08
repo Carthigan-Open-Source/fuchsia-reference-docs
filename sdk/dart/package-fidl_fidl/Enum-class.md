@@ -76,7 +76,7 @@ _inherited_
 
 
 A string representation of this object. [...](../package-fidl_fidl/Enum/toString.md)  
-_inherited_
+_override_
 
 
 

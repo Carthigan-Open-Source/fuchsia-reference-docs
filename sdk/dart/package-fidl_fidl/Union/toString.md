@@ -9,11 +9,12 @@
 
 
 
+- @override
 
 String toString
 ()
 
-_inherited_
+_override_
 
 
 
@@ -33,7 +34,10 @@ mainly for debugging or logging.</p>
 ## Implementation
 
 ```dart
-external String toString();
+@override
+String toString() {
+  return '$runtimeType(${$ordinal}: ${$data})';
+}
 ```
 
 

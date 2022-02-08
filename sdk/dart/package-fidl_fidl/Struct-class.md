@@ -76,7 +76,7 @@ _inherited_
 
 
 A string representation of this object. [...](../package-fidl_fidl/Struct/toString.md)  
-_inherited_
+_override_
 
 
 
