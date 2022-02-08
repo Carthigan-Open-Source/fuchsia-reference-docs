@@ -819,30 +819,31 @@ more topologies.</p>
             </td>
         </tr></table>
 
-### SetProcessingElement {#SignalProcessing.SetProcessingElement}
+### SetProcessingElementState {#SignalProcessing.SetProcessingElementState}
 
 <p>Controls a processing element using a unique id returned by <code>GetProcessingElements</code>.
 Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
-by <code>GetProcessingElements</code> or the type of <code>ProcessingElementControlParameters</code> does not
+by <code>GetProcessingElements</code> or the type of <code>ProcessingElementTypeSpecificState</code> does not
 match the <code>ProcessingElementType</code> of the processing element returned by
 <code>GetProcessingElements</code> for this id.</p>
-<p><code>SetProcessingElement</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
-If called after non-<code>SignalProcessing</code> protocol calls then <code>SetProcessingElement</code> may or
-may not require renegotiation of the driver state as reached with calls of the protocol
-composing <code>SignalProcessing</code>, e.g. <code>Dai</code>.
-For instance, <code>SetProcessingElement</code> changing an <code>AGL</code> processing element's parameters
+<p><code>SetProcessingElementState</code> may be called before or after non-<code>SignalProcessing</code> protocol
+calls. If called after non-<code>SignalProcessing</code> protocol calls then
+<code>SetProcessingElementState</code> may or may not require renegotiation of the driver state as
+reached with calls of the protocol composing <code>SignalProcessing</code>, e.g. <code>Dai</code>.
+For instance, <code>SetProcessingElementState</code> changing an <code>AGL</code> processing element's parameters
 may not require renegotiation of the <code>Dai</code> state because changing a gain parameter usually
 does not change the set of supported audio formats.
-By contrast, if <code>SetProcessingElement</code> changes the parameters of a <code>CONNECTION_POINT</code>
+By contrast, if <code>SetProcessingElementState</code> changes the parameters of a <code>CONNECTION_POINT</code>
 element, the change may require renegotiation becuase it may invalidate the set of
 supported formats returned in a previous <code>GetDaiFormats</code> <code>Dai</code> protocol call.</p>
 <p>It is the driver's job to determine when renegotiation is required. If renegotiation is
-required, then <code>SetProcessingElement</code> must return ZX_ERR_BAD_STATE and the client must
+required, then <code>SetProcessingElementState</code> must return ZX_ERR_BAD_STATE and the client must
 close the protocol channel such that the protocol negotiations are started over.
-The client then must make the <code>SetProcessingElement</code> call that returned ZX_ERR_BAD_STATE</p>
+The client then must make the <code>SetProcessingElementState</code> call that returned
+ZX_ERR_BAD_STATE before any non-<code>SignalProcessing</code> protocol calls.</p>
 
 
-#### Request {#SignalProcessing.SetProcessingElement_Request}
+#### Request {#SignalProcessing.SetProcessingElementState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -851,20 +852,20 @@ The client then must make the <code>SetProcessingElement</code> call that return
                 <code>uint64</code>
             </td>
         </tr><tr>
-            <td><code>control</code></td>
+            <td><code>state</code></td>
             <td>
-                <code><a class='link' href='#ProcessingElementControl'>ProcessingElementControl</a></code>
+                <code><a class='link' href='#ProcessingElementState'>ProcessingElementState</a></code>
             </td>
         </tr></table>
 
 
-#### Response {#SignalProcessing.SetProcessingElement_Response}
+#### Response {#SignalProcessing.SetProcessingElementState_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#SignalProcessing_SetProcessingElement_Result'>SignalProcessing_SetProcessingElement_Result</a></code>
+                <code><a class='link' href='#SignalProcessing_SetProcessingElementState_Result'>SignalProcessing_SetProcessingElementState_Result</a></code>
             </td>
         </tr></table>
 
@@ -877,7 +878,7 @@ driver in an initialized state. If <code>GetTopologies</code> returns only one <
 <p><code>SetTopology</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
 If called after non-<code>SignalProcessing</code> protocol calls, then <code>SetTopology</code> may return
 ZX_ERR_BAD_STATE to indicate that the operation can not proceed without renegotiation of the
-driver state. See <code>SetProcessingElement</code> for further discussion.</p>
+driver state. See <code>SetProcessingElementState</code> for further discussion.</p>
 
 
 #### Request {#SignalProcessing.SetTopology_Request}
@@ -1626,7 +1627,7 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
         </tr>
 </table>
 
-### SignalProcessing_SetProcessingElement_Response  {#SignalProcessing_SetProcessingElement_Response data-text="SignalProcessing_SetProcessingElement_Response"}
+### SignalProcessing_SetProcessingElementState_Response  {#SignalProcessing_SetProcessingElementState_Response data-text="SignalProcessing_SetProcessingElementState_Response"}
 *Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=173)*
 
 
@@ -2356,46 +2357,28 @@ Required.</p>
             <td><p>Processing element type. Required.</p>
 
 </td>
-        </tr><tr id="ProcessingElement.parameters">
-            <td><h3 id="ProcessingElement.parameters" class="add-link hide-from-toc">3</h3></td>
-            <td><code>parameters</code></td>
+        </tr><tr id="ProcessingElement.type_specific">
+            <td><h3 id="ProcessingElement.type_specific" class="add-link hide-from-toc">3</h3></td>
+            <td><code>type_specific</code></td>
             <td>
-                <code><a class='link' href='#ProcessingElementParameters'>ProcessingElementParameters</a></code>
+                <code><a class='link' href='#ProcessingElementTypeSpecific'>ProcessingElementTypeSpecific</a></code>
             </td>
-            <td><p>If included, parameters for the processing element.</p>
-
-</td>
-        </tr><tr id="ProcessingElement.is_enabled">
-            <td><h3 id="ProcessingElement.is_enabled" class="add-link hide-from-toc">4</h3></td>
-            <td><code>is_enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If included and true, the processing element is enabled.
-If not included or false, the processing element is disabled.</p>
+            <td><p>If included, type specific parameters for the processing element.</p>
 
 </td>
         </tr><tr id="ProcessingElement.can_disable">
-            <td><h3 id="ProcessingElement.can_disable" class="add-link hide-from-toc">5</h3></td>
+            <td><h3 id="ProcessingElement.can_disable" class="add-link hide-from-toc">4</h3></td>
             <td><code>can_disable</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If included and true, the processing element can be disabled via <code>ProcessingElementControl</code>.
+            <td><p>If included and true, the processing element can be disabled via
+<code>ProcessingElementSetState</code>.
 If not included or false, the processing element is always enabled.</p>
 
 </td>
-        </tr><tr id="ProcessingElement.latency">
-            <td><h3 id="ProcessingElement.latency" class="add-link hide-from-toc">6</h3></td>
-            <td><code>latency</code></td>
-            <td>
-                <code><a class='link' href='#Latency'>Latency</a></code>
-            </td>
-            <td><p>If included, how much latency is added to the pipeline.</p>
-
-</td>
         </tr><tr id="ProcessingElement.description">
-            <td><h3 id="ProcessingElement.description" class="add-link hide-from-toc">7</h3></td>
+            <td><h3 id="ProcessingElement.description" class="add-link hide-from-toc">5</h3></td>
             <td><code>description</code></td>
             <td>
                 <code>string[256]</code>
@@ -2405,34 +2388,46 @@ If not included or false, the processing element is always enabled.</p>
 </td>
         </tr></table>
 
-### ProcessingElementControl  {#ProcessingElementControl data-text="ProcessingElementControl"}
+### ProcessingElementState  {#ProcessingElementState data-text="ProcessingElementState"}
 
 
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=108)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=102)*
 
 
 
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="ProcessingElementControl.control">
-            <td><h3 id="ProcessingElementControl.control" class="add-link hide-from-toc">1</h3></td>
-            <td><code>control</code></td>
+    <tr id="ProcessingElementState.state">
+            <td><h3 id="ProcessingElementState.state" class="add-link hide-from-toc">1</h3></td>
+            <td><code>state</code></td>
             <td>
-                <code><a class='link' href='#ProcessingElementControlParameters'>ProcessingElementControlParameters</a></code>
+                <code><a class='link' href='#ProcessingElementTypeSpecificState'>ProcessingElementTypeSpecificState</a></code>
             </td>
-            <td><p>Control for the processing element. Required.</p>
+            <td><p>Type specific state parameters for the processing element. Required.</p>
 
 </td>
-        </tr><tr id="ProcessingElementControl.enabled">
-            <td><h3 id="ProcessingElementControl.enabled" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="ProcessingElementState.enabled">
+            <td><h3 id="ProcessingElementState.enabled" class="add-link hide-from-toc">2</h3></td>
             <td><code>enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Enable/disable the process element. If the corresponding <code>ProcessingElement</code> returned
+            <td><p>Process element enable/disable state. If the corresponding <code>ProcessingElement</code> returned
 <code>can_disable</code> equals to <code>false</code>, then this field has to be <code>true</code>.
 Required.</p>
+
+</td>
+        </tr><tr id="ProcessingElementState.latency">
+            <td><h3 id="ProcessingElementState.latency" class="add-link hide-from-toc">3</h3></td>
+            <td><code>latency</code></td>
+            <td>
+                <code><a class='link' href='#Latency'>Latency</a></code>
+            </td>
+            <td><p>If included, how much latency is added to the pipeline if this processing element is
+enabled. This field must not be present in a <code>SetProcessingElementState</code> <code>state</code> since
+the latency can't be set by a client, it can only provided by the server in a
+<code>WatchProcessingElementState</code> reply.</p>
 
 </td>
         </tr></table>
@@ -2710,12 +2705,12 @@ Required.</p>
 </td>
         </tr></table>
 
-### VendorSpecificControl  {#VendorSpecificControl data-text="VendorSpecificControl"}
+### VendorSpecificState  {#VendorSpecificState data-text="VendorSpecificState"}
 
 
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=98)*
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=92)*
 
-<p>Control for a <code>ProcessingElement</code> with <code>type</code> equal to <code>VENDOR_SPECIFIC</code>.</p>
+<p>State for a <code>ProcessingElement</code> with <code>type</code> equal to <code>VENDOR_SPECIFIC</code>.</p>
 
 
 
@@ -2723,12 +2718,12 @@ Required.</p>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### VendorSpecificParameters  {#VendorSpecificParameters data-text="VendorSpecificParameters"}
+### VendorSpecificTypeSpecific  {#VendorSpecificTypeSpecific data-text="VendorSpecificTypeSpecific"}
 
 
 *Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=56)*
 
-<p>Parameters for a <code>ProcessingElement</code> with <code>type</code> equal to <code>VENDOR_SPECIFIC</code>.</p>
+<p>Type specific parameters for a <code>ProcessingElement</code> with <code>type</code> equal to <code>VENDOR_SPECIFIC</code>.</p>
 
 
 
@@ -2889,37 +2884,37 @@ Required.</p>
 </td>
         </tr></table>
 
-### ProcessingElementControlParameters [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProcessingElementControlParameters data-text="ProcessingElementControlParameters"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=104)*
+### ProcessingElementTypeSpecific [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProcessingElementTypeSpecific data-text="ProcessingElementTypeSpecific"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=58)*
 
-<p>Processing element control parameters.
+
+
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessingElementTypeSpecific.vendor_specific">
+            <td><h3 id="ProcessingElementTypeSpecific.vendor_specific" class="add-link hide-from-toc">1</h3></td>
+            <td><code>vendor_specific</code></td>
+            <td>
+                <code><a class='link' href='#VendorSpecificTypeSpecific'>VendorSpecificTypeSpecific</a></code>
+            </td>
+            <td>
+</td>
+        </tr></table>
+
+### ProcessingElementTypeSpecificState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProcessingElementTypeSpecificState data-text="ProcessingElementTypeSpecificState"}
+*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=98)*
+
+<p>Type specific processing element state.
 The type of processing element control is defined by the type of parameters provided in this
 union. Must match the type returned in the corresponding <code>ProcessingElementType</code> entry in the
 corresponding <code>ProcessingElement</code>.</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessingElementControlParameters.vendor_specific_control">
-            <td><h3 id="ProcessingElementControlParameters.vendor_specific_control" class="add-link hide-from-toc">1</h3></td>
-            <td><code>vendor_specific_control</code></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessingElementTypeSpecificState.vendor_specific">
+            <td><h3 id="ProcessingElementTypeSpecificState.vendor_specific" class="add-link hide-from-toc">1</h3></td>
+            <td><code>vendor_specific</code></td>
             <td>
-                <code><a class='link' href='#VendorSpecificControl'>VendorSpecificControl</a></code>
-            </td>
-            <td>
-</td>
-        </tr></table>
-
-### ProcessingElementParameters [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProcessingElementParameters data-text="ProcessingElementParameters"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=58)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ProcessingElementParameters.vendor_specific_parameters">
-            <td><h3 id="ProcessingElementParameters.vendor_specific_parameters" class="add-link hide-from-toc">1</h3></td>
-            <td><code>vendor_specific_parameters</code></td>
-            <td>
-                <code><a class='link' href='#VendorSpecificParameters'>VendorSpecificParameters</a></code>
+                <code><a class='link' href='#VendorSpecificState'>VendorSpecificState</a></code>
             </td>
             <td>
 </td>
@@ -3021,22 +3016,22 @@ corresponding <code>ProcessingElement</code>.</p>
 </td>
         </tr></table>
 
-### SignalProcessing_SetProcessingElement_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetProcessingElement_Result data-text="SignalProcessing_SetProcessingElement_Result"}
+### SignalProcessing_SetProcessingElementState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetProcessingElementState_Result data-text="SignalProcessing_SetProcessingElementState_Result"}
 *Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=173)*
 
 
 
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SignalProcessing_SetProcessingElement_Result.response">
-            <td><h3 id="SignalProcessing_SetProcessingElement_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SignalProcessing_SetProcessingElementState_Result.response">
+            <td><h3 id="SignalProcessing_SetProcessingElementState_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#SignalProcessing_SetProcessingElement_Response'>SignalProcessing_SetProcessingElement_Response</a></code>
+                <code><a class='link' href='#SignalProcessing_SetProcessingElementState_Response'>SignalProcessing_SetProcessingElementState_Response</a></code>
             </td>
             <td>
 </td>
-        </tr><tr id="SignalProcessing_SetProcessingElement_Result.err">
-            <td><h3 id="SignalProcessing_SetProcessingElement_Result.err" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="SignalProcessing_SetProcessingElementState_Result.err">
+            <td><h3 id="SignalProcessing_SetProcessingElementState_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
