@@ -205,7 +205,7 @@ See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
 </table>
 
 ### WlanChannel  {#WlanChannel data-text="WlanChannel"}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=54)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=107)*
 
 
 
@@ -239,7 +239,7 @@ See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
 </table>
 
 ### WlanTxStatus  {#WlanTxStatus data-text="WlanTxStatus"}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=132)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=185)*
 
 <p>TX status reports are used by the Minstrel rate selection algorithm
 Tests should use the default value in //src/connectivity/wlan/testing/hw-sim/src/lib.rs</p>
@@ -278,7 +278,7 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
 </table>
 
 ### WlanTxStatusEntry  {#WlanTxStatusEntry data-text="WlanTxStatusEntry"}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=115)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=168)*
 
 <p>One entry in a WlanTxStatus report. Indicates a number of attempted transmissions on
 a particular tx vector, but does not imply successful transmission.</p>
@@ -314,7 +314,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (typically &l
 ### Band [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Band}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=60)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=113)*
 
 
 
@@ -340,7 +340,7 @@ Type: <code>uint8</code>
 ### ChannelBandwidth [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ChannelBandwidth}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=45)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=98)*
 
 
 
@@ -403,7 +403,7 @@ Type: <code>uint8</code>
 ### DriverFeature [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DriverFeature}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=73)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=126)*
 
 
 
@@ -467,7 +467,7 @@ TODO(fxbug.dev/41640): Remove this flag once FullMAC drivers no longer use SME.<
 ### GuardInterval [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GuardInterval}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=91)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=144)*
 
 <p>HT and VHT guard interval.
 See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
@@ -487,51 +487,10 @@ See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
 </td>
         </tr></table>
 
-### PHY [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PHY}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=19)*
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PHY.HR">
-            <td><h3 id="PHY.HR" class="add-link hide-from-toc">HR</h3></td>
-            <td><code>1</code></td>
-            <td><p>IEEE 802.11b, used for DSSS, HR/DSSS, ERP-DSSS/CCK</p>
-
-</td>
-        </tr><tr id="PHY.ERP">
-            <td><h3 id="PHY.ERP" class="add-link hide-from-toc">ERP</h3></td>
-            <td><code>2</code></td>
-            <td><p>IEEE 802.11a/g, used for ERP-OFDM</p>
-
-</td>
-        </tr><tr id="PHY.HT">
-            <td><h3 id="PHY.HT" class="add-link hide-from-toc">HT</h3></td>
-            <td><code>3</code></td>
-            <td><p>IEEE 802.11n</p>
-
-</td>
-        </tr><tr id="PHY.VHT">
-            <td><h3 id="PHY.VHT" class="add-link hide-from-toc">VHT</h3></td>
-            <td><code>4</code></td>
-            <td><p>IEEE 802.11ac</p>
-
-</td>
-        </tr><tr id="PHY.HEW">
-            <td><h3 id="PHY.HEW" class="add-link hide-from-toc">HEW</h3></td>
-            <td><code>5</code></td>
-            <td><p>IEEE 802.11ax</p>
-
-</td>
-        </tr></table>
-
 ### PowerSaveType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PowerSaveType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=99)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=152)*
 
 
 
@@ -615,7 +574,7 @@ Type: <code>uint8</code>
 ### ScanType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ScanType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=68)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=121)*
 
 
 
@@ -636,7 +595,7 @@ Type: <code>uint32</code>
 ### WlanMacRole [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanMacRole}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=34)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=87)*
 
 
 
@@ -659,10 +618,116 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### WlanPhyType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanPhyType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=21)*
+
+<p>PHY types supporting different MCS and payload data rates.
+Based off of dot11PHYType from IEEE 802.11-2016/2020 Annex C + Amendments</p>
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanPhyType.DSSS">
+            <td><h3 id="WlanPhyType.DSSS" class="add-link hide-from-toc">DSSS</h3></td>
+            <td><code>1</code></td>
+            <td><p>IEEE 802.11-2016 Clause 15:
+Direct Sequence Spread Spectrum
+Supports 1, 2 Mbps.</p>
+
+</td>
+        </tr><tr id="WlanPhyType.HR">
+            <td><h3 id="WlanPhyType.HR" class="add-link hide-from-toc">HR</h3></td>
+            <td><code>2</code></td>
+            <td><p>IEEE 802.11-2016 Clause 16:
+High Rate DSSS
+Supports 5.5, 11 Mbps.
+Also referred to as ERP-CCK</p>
+
+</td>
+        </tr><tr id="WlanPhyType.OFDM">
+            <td><h3 id="WlanPhyType.OFDM" class="add-link hide-from-toc">OFDM</h3></td>
+            <td><code>3</code></td>
+            <td><p>IEEE 802.11a/g or IEEE 802.11-2016 Clause 17:
+Orthogonal Frequency Division Multiplexing
+Supports 6, 9, 12, 18, 24, 36, 48, and 54 Mbps.</p>
+
+</td>
+        </tr><tr id="WlanPhyType.ERP">
+            <td><h3 id="WlanPhyType.ERP" class="add-link hide-from-toc">ERP</h3></td>
+            <td><code>4</code></td>
+            <td><p>IEEE 802.11g or IEEE 802.11-2016 Clause 18:
+Extended Rate PHY
+Supports 1, 2, 5.5, 11, 12, 24 Mbps + optionally 6, 54 Mbps.
+Encompasses DSSS/HR/OFDM rates and modulation.</p>
+
+</td>
+        </tr><tr id="WlanPhyType.HT">
+            <td><h3 id="WlanPhyType.HT" class="add-link hide-from-toc">HT</h3></td>
+            <td><code>5</code></td>
+            <td><p>IEEE 802.11n or IEEE 802.11-2016 Clause 19:
+High Throughput PHY
+Supports rates up to 495 Mbps.</p>
+
+</td>
+        </tr><tr id="WlanPhyType.DMG">
+            <td><h3 id="WlanPhyType.DMG" class="add-link hide-from-toc">DMG</h3></td>
+            <td><code>6</code></td>
+            <td><p>802.11ad or IEEE 802.11-2016 Clause 20:
+Directional Multi-Gigabit PHY</p>
+
+</td>
+        </tr><tr id="WlanPhyType.VHT">
+            <td><h3 id="WlanPhyType.VHT" class="add-link hide-from-toc">VHT</h3></td>
+            <td><code>7</code></td>
+            <td><p>IEEE 802.11ac or IEEE 802.11-2016 Clause 21:
+Very High Throughput PHY
+Supports rates up to 6.9 Gbps.</p>
+
+</td>
+        </tr><tr id="WlanPhyType.TVHT">
+            <td><h3 id="WlanPhyType.TVHT" class="add-link hide-from-toc">TVHT</h3></td>
+            <td><code>8</code></td>
+            <td><p>IEEE 802.11af or IEEE 802.11-2016 Clause 22:
+Television Very High Throughput PHY
+Supports rates of up to 568.9 Mbps in TV spectrum</p>
+
+</td>
+        </tr><tr id="WlanPhyType.S1G">
+            <td><h3 id="WlanPhyType.S1G" class="add-link hide-from-toc">S1G</h3></td>
+            <td><code>9</code></td>
+            <td><p>IEEE 802.11ah or IEEE 802.11-2020 Clause 23:
+Sub 1-GHz PHY</p>
+
+</td>
+        </tr><tr id="WlanPhyType.CDMG">
+            <td><h3 id="WlanPhyType.CDMG" class="add-link hide-from-toc">CDMG</h3></td>
+            <td><code>10</code></td>
+            <td><p>IEEE 802.11aj or IEEE 802.11-2020 Clause 24:
+China Directional Multi-Gigabit PHY</p>
+
+</td>
+        </tr><tr id="WlanPhyType.CMMG">
+            <td><h3 id="WlanPhyType.CMMG" class="add-link hide-from-toc">CMMG</h3></td>
+            <td><code>11</code></td>
+            <td><p>IEEE 802.11aj or IEEE 802.11-2020 Clause 25:
+China Millimeter-wave Multi-Gigabit PHY</p>
+
+</td>
+        </tr><tr id="WlanPhyType.HE">
+            <td><h3 id="WlanPhyType.HE" class="add-link hide-from-toc">HE</h3></td>
+            <td><code>12</code></td>
+            <td><p>IEEE 802.11ax: High Efficiency PHY
+Supports rates of up to 9.6 Gbps (whew!)</p>
+
+</td>
+        </tr></table>
+
 ### WlanTxResult [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanTxResult}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=123)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=176)*
 
 <p>Outcome of a packet transmission.</p>
 
@@ -695,7 +760,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_SUPPORTED_MAC_ROLES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=43">MAX_SUPPORTED_MAC_ROLES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=96">MAX_SUPPORTED_MAC_ROLES</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -705,8 +770,19 @@ PHY entities.</p>
 
 </td>
         </tr>
+    <tr id="MAX_SUPPORTED_PHY_TYPES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=83">MAX_SUPPORTED_PHY_TYPES</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>This constant defines fixed length for arrays containing PHY types supported by
+PHY entities.</p>
+
+</td>
+        </tr>
     <tr id="WLAN_TX_STATUS_MAX_ENTRY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=111">WLAN_TX_STATUS_MAX_ENTRY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=164">WLAN_TX_STATUS_MAX_ENTRY</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -715,7 +791,7 @@ PHY entities.</p>
 </td>
         </tr>
     <tr id="WLAN_TX_VECTOR_IDX_INVALID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=109">WLAN_TX_VECTOR_IDX_INVALID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=162">WLAN_TX_VECTOR_IDX_INVALID</a></td>
             <td>
                     <code>0</code>
                 </td>
