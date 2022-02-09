@@ -10521,7 +10521,39 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  bootfs            Verifies list of files in bootfs embedded in ZBI image
+                    against a golden file
   routes            Verifies protocol and directory routes in Fuchsia
+
+```
+
+#### bootfs
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx scrutiny verify bootfs --zbi <zbi> [--golden <golden...>] [--stamp <stamp>]
+
+Verifies list of files in bootfs embedded in ZBI image against a golden file
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --zbi             path to ZBI image file that contains bootfs.
+  --golden          path(s) to golden file(s) for verifying bootfs paths.
+  --stamp           path to stamp file to write to if and only if verification
+                    succeeds.
+  --help            display usage information
+
+Examples:
+  To verify bootfs on your current build:
+  
+          $ffx scrutiny verify bootfs --zbi path/to/image.zbi --golden path/to/bootfs_golden
+
+Notes:
+  Verifies all file paths in bootfs.
 
 ```
 
