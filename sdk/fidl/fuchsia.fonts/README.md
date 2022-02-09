@@ -216,7 +216,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
 </table>
 
 ### FamilyName  {#FamilyName data-text="FamilyName"}
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=24)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=31)*
 
 <p>The name of a family of fonts.</p>
 <p>Examples: &quot;Roboto&quot;, &quot;Noto Serif&quot;.</p>
@@ -411,7 +411,7 @@ See <code>Style2</code>.</p>
 ### CacheMissPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CacheMissPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=43)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=50)*
 
 <p>Options for what the font server should do if the client requests a typeface that is not yet
 cached.</p>
@@ -681,7 +681,7 @@ Type: <code>uint32</code>
 ### FontFamilyInfo  {#FontFamilyInfo data-text="FontFamilyInfo"}
 
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=145)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=167)*
 
 <p>Information about a font family that can be requested using <code>Provider.GetFontFamilyInfo()</code>.</p>
 <p>If a matching font family is not found, the table will be empty.</p>
@@ -775,7 +775,7 @@ https://docs.microsoft.com/en-us/typography/opentype/spec/os2#usweightclass</p>
 ### TypefaceQuery  {#TypefaceQuery data-text="TypefaceQuery"}
 
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=87)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=94)*
 
 <p>Parameters for looking up a typeface.</p>
 
@@ -841,12 +841,36 @@ the code point in other font families <em>in the same generic family</em> as a f
 that would be used as a fallback.</p>
 
 </td>
+        </tr><tr id="TypefaceQuery.postscript_name">
+            <td><h3 id="TypefaceQuery.postscript_name" class="add-link hide-from-toc">6</h3></td>
+            <td><code>postscript_name</code></td>
+            <td>
+                <code>string[63]</code>
+            </td>
+            <td><p>The exact Postscript name of the typeface to look up. This corresponds to name ID <code>6</code> in
+the TrueType/OpenType <code>name</code> table.</p>
+<p>All characters must be in the printable ASCII range (U+0021 to U+007E), and must not be
+'[', ']', '(', ')', '{', '}', '&lt;', '&gt;', '/', or '%'.</p>
+<p>If this field is specified, all the other query fields are ignored.</p>
+
+</td>
+        </tr><tr id="TypefaceQuery.full_name">
+            <td><h3 id="TypefaceQuery.full_name" class="add-link hide-from-toc">7</h3></td>
+            <td><code>full_name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>The exact full name of the typeface to look up. This corresponds to name ID <code>4</code> in the
+TrueType/OpenType <code>name</code> table.</p>
+<p>If this field is specified, all the other query fields are ignored.</p>
+
+</td>
         </tr></table>
 
 ### TypefaceRequest  {#TypefaceRequest data-text="TypefaceRequest"}
 
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=67)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=74)*
 
 <p>Parameters for requesting a typeface.</p>
 
@@ -892,7 +916,7 @@ cache by calling <a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a c
 ### TypefaceResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TypefaceResponse data-text="TypefaceResponse"}
 
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=126)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=148)*
 
 <p>Response to a TypefaceRequest. Contains the digital font file and metadata corresponding to a
 returned typeface. Clients are expected to cache the results if they plan to reuse them.</p>
@@ -945,7 +969,7 @@ contain more than one typeface per file, e.g. TTC (TrueType Collection).</p>
 ### TypefaceRequestFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TypefaceRequestFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=30)*
+*Defined in [fuchsia.fonts/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=37)*
 
 <p>Boolean flags for <code>TypefaceRequest</code>.</p>
 
@@ -1035,6 +1059,27 @@ requested &quot;semi-bold&quot; weight, or &quot;oblique&quot; for a requested &
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of styles that will be returned for a font family.</p>
+
+</td>
+        </tr>
+    <tr id="MAX_POSTSCRIPT_TYPEFACE_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=26">MAX_POSTSCRIPT_TYPEFACE_NAME_LENGTH</a></td>
+            <td>
+                    <code>63</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of a typeface's Postscript name. The limit comes from the OpenType <code>name</code>
+table specification.</p>
+
+</td>
+        </tr>
+    <tr id="MAX_TYPEFACE_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/provider.fidl;l=22">MAX_TYPEFACE_NAME_LENGTH</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of a typeface's full name.</p>
 
 </td>
         </tr>
