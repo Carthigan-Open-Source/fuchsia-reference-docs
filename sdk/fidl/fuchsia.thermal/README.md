@@ -1,12 +1,19 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
+
 # fuchsia.thermal
 
+
+
 ## **PROTOCOLS**
+
 ## Actor {#Actor}
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=80)*
+
 <p>The protocol to receive thermal state updates from the fuchsia.thermal/Controller.</p>
+
+
 ### SetThermalState {#Actor.SetThermalState}
 
 <p>Sets the Actor's thermal state.</p>
@@ -34,23 +41,29 @@ respectively.</p>
 <li>request <code>state</code> the new thermal state as an index into the Actor's reported thermal
 ranges, which are defined based on the Actor's specified <code>trip_points</code>.</li>
 </ul>
+
+
 #### Request {#Actor.SetThermalState_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>state</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#Actor.SetThermalState_Response}
 &lt;EMPTY&gt;
+
 ## ClientStateConnector {#ClientStateConnector}
 *Defined in [fuchsia.thermal/client_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/client_state.fidl;l=22)*
+
 <p>Allows a client to connect a <a class='link' href='#ClientStateWatcher'>ClientStateWatcher</a> to the thermal state of
 a given <a class='link' href='#ClientType'>ClientType</a>.</p>
+
+
 ### Connect {#ClientStateConnector.Connect}
 
 <p>Connects a <a class='link' href='#ClientStateWatcher'>ClientStateWatcher</a> to the thermal state of the specified
@@ -72,31 +85,36 @@ client entry found in the central thermal configuration.</p>
 that will be connected to the thermal state of <code>client_type</code>.</p>
 </li>
 </ul>
+
+
 #### Request {#ClientStateConnector.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>client_type</code></td>
             <td>
                 <code><a class='link' href='#ClientType'>ClientType</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>watcher</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#ClientStateWatcher'>ClientStateWatcher</a>&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ## ClientStateWatcher {#ClientStateWatcher}
 *Defined in [fuchsia.thermal/client_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/client_state.fidl;l=54)*
+
 <p>Allows a client to watch for changes to its thermal state.</p>
 <p>This protocol cannot be connected to the service directly. Instead, the
 server endpoint of a <code>ClientStateWatcher</code> channel must be connected to the
 thermal state of the desired client type using the
 [<code>ClientStateConnector.Connect'] method. The client endpoint of a </code>ClientStateWatcher` channel is only useful after it has been connected in
 this way.</p>
+
+
 ### Watch {#ClientStateWatcher.Watch}
 
 <p>Watches for changes to a client's thermal state.</p>
@@ -114,22 +132,28 @@ pattern.</p>
 <li><code>state</code> is an unsigned integer representing the client's thermal
 state.</li>
 </ul>
+
+
 #### Request {#ClientStateWatcher.Watch_Request}
 &lt;EMPTY&gt;
+
 
 #### Response {#ClientStateWatcher.Watch_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>state</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ## Controller {#Controller}
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=47)*
+
 <p>A protocol providing the API for a client service to subscribe to receive thermal state updates.</p>
+
+
 ### Subscribe {#Controller.Subscribe}
 
 <p>Subscribes with the Controller to receive thermal state changes on the specified
@@ -160,175 +184,204 @@ be returned.</li>
 <ul>
 <li>error a [fuchsia.thermal/Error] value indicating the reason (if any) that Subscribe failed</li>
 </ul>
+
+
 #### Request {#Controller.Subscribe_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>actor</code></td>
             <td>
                 <code><a class='link' href='#Actor'>Actor</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>actor_type</code></td>
             <td>
                 <code><a class='link' href='#ActorType'>ActorType</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>trip_points</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#TripPoint'>TripPoint</a>&gt;[100]</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#Controller.Subscribe_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Controller_Subscribe_Result'>Controller_Subscribe_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ## **STRUCTS**
+
 ### Controller_Subscribe_Response  {#Controller_Subscribe_Response data-text="Controller_Subscribe_Response"}
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=76)*
 
+
+
+
 &lt;EMPTY&gt;
+
 ### TripPoint  {#TripPoint data-text="TripPoint"}
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=37)*
+
 <p>Configuration for a single trip point. The trip point will be activated when the thermal load
 is greater than or equal to <code>activate_at</code>, and deactivated when it is less than
 <code>deactivate_below</code>.</p>
 <p>See [fuchsia.thermal/Controller.Subscribe] for the relationship between trip points and thermal
 states.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="TripPoint.deactivate_below">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TripPoint.deactivate_below">
             <td><code>deactivate_below</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>The trip point will be deactivated when thermal load drops below this value.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="TripPoint.activate_at">
+        </tr><tr id="TripPoint.activate_at">
             <td><code>activate_at</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>The trip point will be activated when thermal load is greater than or equal to this value.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
 
+
+
 ## **ENUMS**
+
 ### ActorType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ActorType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=8)*
+
 <p>A value to indicate which type of subsystem an Actor connection represents. The Controller may
 leverage this extra information to thermally limit only specific subsystems as needed.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ActorType.UNSPECIFIED">
-<td><h3 id="ActorType.UNSPECIFIED" class="add-link hide-from-toc">UNSPECIFIED</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ActorType.UNSPECIFIED">
+            <td><h3 id="ActorType.UNSPECIFIED" class="add-link hide-from-toc">UNSPECIFIED</h3></td>
             <td><code>1</code></td>
-            <td></td>
-        </tr>
-        <tr id="ActorType.AUDIO">
-<td><h3 id="ActorType.AUDIO" class="add-link hide-from-toc">AUDIO</h3></td>
+            <td>
+</td>
+        </tr><tr id="ActorType.AUDIO">
+            <td><h3 id="ActorType.AUDIO" class="add-link hide-from-toc">AUDIO</h3></td>
             <td><code>2</code></td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=14)*
+
 <p>Error codes for the thermal protocol.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="Error.INTERNAL">
-<td><h3 id="Error.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INTERNAL">
+            <td><h3 id="Error.INTERNAL" class="add-link hide-from-toc">INTERNAL</h3></td>
             <td><code>1</code></td>
             <td><p>The component encountered an unspecified error while performing the operation.</p>
+
 </td>
-        </tr>
-        <tr id="Error.INVALID_ARGUMENTS">
-<td><h3 id="Error.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
+        </tr><tr id="Error.INVALID_ARGUMENTS">
+            <td><h3 id="Error.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
             <td><code>2</code></td>
             <td><p>At least one argument was invalid.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
+
+
 
 
 ## **UNIONS**
+
 ### Controller_Subscribe_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_Subscribe_Result data-text="Controller_Subscribe_Result"}
 *Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=76)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Controller_Subscribe_Result.response">
-<td><h3 id="Controller_Subscribe_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Controller_Subscribe_Result.response">
+            <td><h3 id="Controller_Subscribe_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Subscribe_Response'>Controller_Subscribe_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="Controller_Subscribe_Result.err">
-<td><h3 id="Controller_Subscribe_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="Controller_Subscribe_Result.err">
+            <td><h3 id="Controller_Subscribe_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
+
+
 
 
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="MAX_THERMAL_LOAD">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_THERMAL_LOAD">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=29">MAX_THERMAL_LOAD</a></td>
-                <td>
+            <td>
                     <code>100</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum value of the normalized thermal load. This value bounds the width (and therefore
 also the precision) of the normalized thermal limiting range starting from 0. Trip points must
 be specified within this range.</p>
+
 </td>
         </tr>
-        <tr id="MAX_TRIP_POINT_COUNT">
+    <tr id="MAX_TRIP_POINT_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/thermal.fidl;l=24">MAX_TRIP_POINT_COUNT</a></td>
-                <td>
+            <td>
                     <code>100</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of trip points that may be specified in the <code>trip_points</code> vector argument to
 <code>Subscribe</code>.</p>
+
 </td>
         </tr>
+    
 </table>
+
+
 
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ClientType">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ClientType">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/client_state.fidl;l=17">ClientType</a></td>
             <td>
                 <code>string</code>[<code>8</code>]</td>
@@ -340,6 +393,7 @@ type.</p>
 represents and must exactly (case-sensitive) match with a client entry found
 in the central thermal configuration. Typical examples include &quot;audio&quot;,
 &quot;wifi&quot;, etc.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+

@@ -1,12 +1,19 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
+
 # fuchsia.sysmem
 
+
+
 ## **PROTOCOLS**
+
 ## Allocator {#Allocator}
 *Defined in [fuchsia.sysmem/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/allocator.fidl;l=13)*
+
 <p>Allocates system memory buffers.</p>
+
+
 ### AllocateNonSharedCollection {#Allocator.AllocateNonSharedCollection}
 
 <p>Allocates a BufferCollection on behalf of a single client (aka initiator)
@@ -25,16 +32,19 @@ BufferCollectionInfo_2 for the BufferCollection.  The client should also
 keep the client end of this channel open while using the
 BufferCollection, and should notice when this channel closes and stop
 using the BufferCollection ASAP.</p>
+
+
 #### Request {#Allocator.AllocateNonSharedCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>collection_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### AllocateSharedCollection {#Allocator.AllocateSharedCollection}
 
@@ -43,16 +53,19 @@ participants (using BufferCollectionToken.Duplicate()), and then
 converted into a BufferCollection using BindSharedCollection().</p>
 <p>Success/failure to populate the BufferCollection with buffers is
 determined via the BufferCollection interface.</p>
+
+
 #### Request {#Allocator.AllocateSharedCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>token_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### BindSharedCollection {#Allocator.BindSharedCollection}
 
@@ -73,22 +86,24 @@ channel.  The sender retains the client end as usual.  The
 BufferCollection channel is a single participant's connection to the
 logical BufferCollection.  There typically will be other participants
 with their own BufferCollection channel to the logical BufferCollection.</p>
+
+
 #### Request {#Allocator.BindSharedCollection_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>token</code></td>
             <td>
                 <code><a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>buffer_collection_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### SetDebugClientInfo {#Allocator.SetDebugClientInfo}
 
@@ -102,22 +117,24 @@ This information is propagated to all BufferCollections created using
 BindSharedCollection() or AllocateNonSharedCollection() from this
 allocator. It does not affect BufferCollectionTokens, since they are
 often passed cross-process and should have their names managed manually.</p>
+
+
 #### Request {#Allocator.SetDebugClientInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>name</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### ValidateBufferCollectionToken {#Allocator.ValidateBufferCollectionToken}
 
@@ -156,29 +173,32 @@ be a zx_status_t from the FIDL layer.</p>
 <p><code>token_server_koid</code> the koid of the server end of a channel that might
 be a BufferCollectionToken channel.  This can be obtained from
 zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
+
+
 #### Request {#Allocator.ValidateBufferCollectionToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>token_server_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#Allocator.ValidateBufferCollectionToken_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>is_known</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ## BufferCollection {#BufferCollection}
 *Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=225)*
+
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
 with other participants.  In other words, an instance of the BufferCollection
@@ -201,6 +221,8 @@ out) before allocating a new BufferCollection, to help control physical
 memory fragmentation and avoid overlap of buffer allocation lifetimes for
 the old and new collections. Collections can be large enough that it's worth
 avoiding allocation overlap (in time).</p>
+
+
 ### AllocateSingleBuffer {#BufferCollection.AllocateSingleBuffer}
 
 <p>This allocates a new buffer that is consistent with the most recent call
@@ -210,16 +232,19 @@ failure via OnNewBufferAllocated().</p>
 participants with write is outside the scope of this interface.</p>
 <p>The participant is (intentionally) never informed of other participant's
 constraints.</p>
+
+
 #### Request {#BufferCollection.AllocateSingleBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>buffer_index</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### AttachLifetimeTracking {#BufferCollection.AttachLifetimeTracking}
 
@@ -277,22 +302,24 @@ signal bits on either end of the eventpair or its peer.</p>
 <p>The server_end may lack ZX_RIGHT_SIGNAL or ZX_RIGHT_SIGNAL_PEER, but
 must have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to
 transfer without causing CodecFactory channel failure).</p>
+
+
 #### Request {#BufferCollection.AttachLifetimeTracking_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>server_end</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>buffers_remaining</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### AttachToken {#BufferCollection.AttachToken}
 
@@ -353,41 +380,46 @@ to help diagnose the bug in client code):</p>
 <li>ZX_RIGHT_SAME_RIGHTS (preferred)</li>
 <li>0xFFFFFFFF (this is reasonable when an attenuation mask is computed)</li>
 </ul>
+
+
 #### Request {#BufferCollection.AttachToken_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>rights_attenuation_mask</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>token_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### CheckBuffersAllocated {#BufferCollection.CheckBuffersAllocated}
 
 <p>This returns the same result code as WaitForBuffersAllocated if the
 buffer collection has been allocated or failed, or <code>ZX_ERR_UNAVAILABLE</code>
 if WaitForBuffersAllocated would block.</p>
+
+
 #### Request {#BufferCollection.CheckBuffersAllocated_Request}
 &lt;EMPTY&gt;
+
 
 #### Response {#BufferCollection.CheckBuffersAllocated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### CheckSingleBufferAllocated {#BufferCollection.CheckSingleBufferAllocated}
 
 <p>A participant can use this message to have sysmem verify that this
@@ -401,16 +433,19 @@ particpant will typically use this when the participant receives a new
 buffer_index that the participant doesn't yet know about, to ensure that
 the participant won't be waiting forever for the
 OnAllocateSingleBufferDone() message regarding this buffer_index.</p>
+
+
 #### Request {#BufferCollection.CheckSingleBufferAllocated_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>buffer_index</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### Close {#BufferCollection.Close}
 
@@ -421,8 +456,12 @@ BufferCollection view without causing logical buffer collection failure,
 the participant can send Close() before closing the client end of the
 BufferCollection channel.  If this is the last BufferCollection view, the
 logical buffer collection will still go away.</p>
+
+
 #### Request {#BufferCollection.Close_Request}
 &lt;EMPTY&gt;
+
+
 
 ### CloseSingleBuffer {#BufferCollection.CloseSingleBuffer}
 
@@ -434,16 +473,19 @@ each participant that's listening may close their handle to the buffer.</p>
 participants with write is outside of the scope of this interface.</p>
 <p><code>buffer_index</code> indicates which buffer to close.  If the buffer is already
 closed this has no effect (idempotent).</p>
+
+
 #### Request {#BufferCollection.CloseSingleBuffer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>buffer_index</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### GetAuxBuffers {#BufferCollection.GetAuxBuffers}
 
@@ -464,25 +506,27 @@ filled out to match the main buffer_count.</p>
 <p>It's legal for a participant that set
 &quot;allow_clear_aux_buffers_for_secure&quot; false to call GetAuxBuffers(), in
 which case buffer[0].vmo will not be set.</p>
+
+
 #### Request {#BufferCollection.GetAuxBuffers_Request}
 &lt;EMPTY&gt;
+
 
 #### Response {#BufferCollection.GetAuxBuffers_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>buffer_collection_info_aux_buffers</code></td>
             <td>
                 <code><a class='link' href='#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### SetConstraints {#BufferCollection.SetConstraints}
 
 <p>Provide BufferCollectionConstraints to the logical BufferCollection.</p>
@@ -508,22 +552,24 @@ VMO handles in BufferCollectionInfo, but can still find out how many
 buffers were allocated and can still refer to buffers by their
 buffer_index.</p>
 <p><code>constraints</code> are constraints on the buffer collection.</p>
+
+
 #### Request {#BufferCollection.SetConstraints_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>has_constraints</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>constraints</code></td>
             <td>
                 <code><a class='link' href='#BufferCollectionConstraints'>BufferCollectionConstraints</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### SetConstraintsAuxBuffers {#BufferCollection.SetConstraintsAuxBuffers}
 
@@ -532,67 +578,78 @@ clear (not encrypted, not in protected/secure memory) aux buffers.  This
 is only valid when sent before SetConstraints().  Invalid settings may
 not result in channel closure until SetConstraints() is received by
 sysmem.</p>
+
+
 #### Request {#BufferCollection.SetConstraintsAuxBuffers_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>constraints</code></td>
             <td>
                 <code><a class='link' href='#BufferCollectionConstraintsAuxBuffers'>BufferCollectionConstraintsAuxBuffers</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### SetDebugClientInfo {#BufferCollection.SetDebugClientInfo}
 
 <p>See BufferCollectionToken.SetClientDebugInfo.</p>
+
+
 #### Request {#BufferCollection.SetDebugClientInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>name</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### SetName {#BufferCollection.SetName}
 
 <p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
 only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
 multiple clients set different names then the larger priority value will win.</p>
+
+
 #### Request {#BufferCollection.SetName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>priority</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>name</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### Sync {#BufferCollection.Sync}
 
 <p>See comments on BufferCollectionToken::Sync().</p>
+
+
 #### Request {#BufferCollection.Sync_Request}
 &lt;EMPTY&gt;
 
+
 #### Response {#BufferCollection.Sync_Response}
 &lt;EMPTY&gt;
+
 ### WaitForBuffersAllocated {#BufferCollection.WaitForBuffersAllocated}
 
 <p>This request completes when buffers have been allocated, responds with
@@ -613,65 +670,71 @@ Returns <code>ZX_ERR_INVALID_ARGS</code> if the request is malformed.
 Returns <code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be
 satisfied, perhaps due to hardware limitations.</p>
 <p><code>buffer_collection_info</code> has the VMO handles and other related info.</p>
+
+
 #### Request {#BufferCollection.WaitForBuffersAllocated_Request}
 &lt;EMPTY&gt;
+
 
 #### Response {#BufferCollection.WaitForBuffersAllocated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>buffer_collection_info</code></td>
             <td>
                 <code><a class='link' href='#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### WaitForSingleBufferAllocated {#BufferCollection.WaitForSingleBufferAllocated}
 
 <p>Completes when AllocateBuffer is done.  Callers who wish to avoid
 blocking a thread while waiting can use OnAllocateSingleBufferDone()
 instead.</p>
+
+
 #### Request {#BufferCollection.WaitForSingleBufferAllocated_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>buffer_index</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#BufferCollection.WaitForSingleBufferAllocated_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>buffer_info</code></td>
             <td>
                 <code><a class='link' href='#SingleBufferInfo'>SingleBufferInfo</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ## BufferCollectionToken {#BufferCollectionToken}
 *Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=17)*
+
 <p>A BufferCollectionToken is not a BufferCollection, but rather a way to
 identify a potential shared BufferCollection prior to the BufferCollection
 being allocated.</p>
 <p>We use a channel for the BufferCollectionToken instead of a single eventpair
 (pair) because this way we can detect error conditions like a participant
 dying mid-create.</p>
+
+
 ### Close {#BufferCollectionToken.Close}
 
 <p>Normally a participant will convert the token into a BufferCollection
@@ -680,8 +743,12 @@ the channel immediately or shortly later in response to server closing
 its end), which avoids causing logical buffer collection failure.
 Normally an unexpected token channel close will cause
 logical buffer collection failure.</p>
+
+
 #### Request {#BufferCollectionToken.Close_Request}
 &lt;EMPTY&gt;
+
+
 
 ### Duplicate {#BufferCollectionToken.Duplicate}
 
@@ -722,22 +789,24 @@ attenuation should be applied.</p>
 <p><code>token_request</code> is the server end of a BufferCollectionToken channel.
 The client end of this channel acts as another participant in creating the
 shared BufferCollection.</p>
+
+
 #### Request {#BufferCollectionToken.Duplicate_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>rights_attenuation_mask</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>token_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### DuplicateSync {#BufferCollectionToken.DuplicateSync}
 
@@ -756,27 +825,29 @@ attenuate the rights available to a participant. This does not allow a
 participant to gain rights that the participant doesn't already have.
 The value ZX_RIGHT_SAME_RIGHTS can be used to specify that no
 attenuation should be applied.</p>
+
+
 #### Request {#BufferCollectionToken.DuplicateSync_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>rights_attenuation_masks</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#rights'>rights</a>&gt;[64]</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#BufferCollectionToken.DuplicateSync_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>tokens</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;[64]</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### SetDebugClientInfo {#BufferCollectionToken.SetDebugClientInfo}
 
 <p>Set information about the current client that can be used by sysmem to
@@ -785,22 +856,24 @@ be an arbitrary string, but the current process name (see
 fsl::GetCurrentProcessName()) is a good default. |id| can be an arbitrary
 id, but the current process ID (see fsl::GetCurrentProcessKoid()) is a
 good default.</p>
+
+
 #### Request {#BufferCollectionToken.SetDebugClientInfo_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>name</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### SetDebugTimeoutLogDeadline {#BufferCollectionToken.SetDebugTimeoutLogDeadline}
 
@@ -808,16 +881,19 @@ good default.</p>
 after creating a collection. Clients can call this method to change
 when the log is printed. If multiple client set the deadline, it's
 unspecified which deadline will take effect.</p>
+
+
 #### Request {#BufferCollectionToken.SetDebugTimeoutLogDeadline_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>deadline</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### SetDispensable {#BufferCollectionToken.SetDispensable}
 
@@ -854,30 +930,36 @@ or BufferCollection that the client has SetDispensable() and given out
 to another process.  For this reason, the client should take extra care
 to notice failure of that other process via other means.</p>
 <p>SetDispensable() on an already-dispensable token is idempotent.</p>
+
+
 #### Request {#BufferCollectionToken.SetDispensable_Request}
 &lt;EMPTY&gt;
+
+
 
 ### SetName {#BufferCollectionToken.SetName}
 
 <p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
 only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
 multiple clients set different names then the larger priority value will win.</p>
+
+
 #### Request {#BufferCollectionToken.SetName_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>priority</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>name</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### Sync {#BufferCollectionToken.Sync}
 
@@ -905,13 +987,18 @@ When BufferCollection.Sync() isn't feasible, the caller must already
 know that this token is/was valid, or BufferCollectionToken.Sync() may
 hang forever.  See ValidateBufferCollectionToken() to check token
 validity first if the token isn't already known to be (is/was) valid.</p>
+
+
 #### Request {#BufferCollectionToken.Sync_Request}
 &lt;EMPTY&gt;
 
+
 #### Response {#BufferCollectionToken.Sync_Response}
 &lt;EMPTY&gt;
+
 ## DriverConnector {#DriverConnector}
 *Defined in [fuchsia.sysmem/driver_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/driver_connector.fidl;l=28)*
+
 <p>Once a channel with this interface is established to a driver (typically in
 advance), this interface allows asynchronously sending the server end of an
 Allocator channel which will be served by the driver.</p>
@@ -926,37 +1013,46 @@ dispatching code doesn't permit async processing of requests, which we want
 for proper functioning of at least the BufferCollection interface since
 that interface has requests that don't complete until the devhost has
 constraints from other participants.</p>
+
+
 ### Connect {#DriverConnector.Connect}
 
 <p>This one-way message sends in the server end of an Allocator channel.</p>
 <p><code>allocator_request</code> will be served by the sysmem driver (or the channel
 will close).</p>
+
+
 #### Request {#DriverConnector.Connect_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>allocator_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Allocator'>Allocator</a>&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### SetAuxServiceDirectory {#DriverConnector.SetAuxServiceDirectory}
+
+
 
 #### Request {#DriverConnector.SetAuxServiceDirectory_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>service_directory</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ## SecureMem {#SecureMem}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=26)*
+
 <p>SecureMem</p>
 <p>The client is sysmem.  The server is securemem driver.</p>
 <p>TEE - Trusted Execution Environment.</p>
@@ -970,6 +1066,8 @@ physical memory.  Presently, fixed-location secure heaps are configured via
 TEE, as the plumbing goes from the bootloader to the TEE.  However, this
 protocol intentionally doesn't care which heaps are dynamically-allocated
 and which are fixed-location.</p>
+
+
 ### GetPhysicalSecureHeaps {#SecureMem.GetPhysicalSecureHeaps}
 
 <p>Gets the physical address and length of any secure heap whose physical
@@ -990,19 +1088,22 @@ with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are possible, such as from communication failures or
 server propagation of zx_status_t failures</li>
 </ul>
+
+
 #### Request {#SecureMem.GetPhysicalSecureHeaps_Request}
 &lt;EMPTY&gt;
+
 
 #### Response {#SecureMem.GetPhysicalSecureHeaps_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#SecureMem_GetPhysicalSecureHeaps_Result'>SecureMem_GetPhysicalSecureHeaps_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### SetPhysicalSecureHeaps {#SecureMem.SetPhysicalSecureHeaps}
 
 <p>This request from sysmem to the securemem driver lets the TEE know the
@@ -1034,38 +1135,44 @@ with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are possible, such as from communication failures or
 server propagation of zx_status_t failures</li>
 </ul>
+
+
 #### Request {#SecureMem.SetPhysicalSecureHeaps_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>heaps</code></td>
             <td>
                 <code><a class='link' href='#PhysicalSecureHeaps'>PhysicalSecureHeaps</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#SecureMem.SetPhysicalSecureHeaps_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#SecureMem_SetPhysicalSecureHeaps_Result'>SecureMem_SetPhysicalSecureHeaps_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ## **STRUCTS**
+
 ### BufferCollectionConstraints  {#BufferCollectionConstraints data-text="BufferCollectionConstraints"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=23)*
+
 <p>Constraints on BufferCollection parameters.  These constraints can be
 specified per-participant.  The sysmem service implements aggregation of
 constraints from multiple participants.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BufferCollectionConstraints.usage">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraints.usage">
             <td><code>usage</code></td>
             <td>
                 <code><a class='link' href='#BufferUsage'>BufferUsage</a></code>
@@ -1075,10 +1182,10 @@ PixelFormat or similar when multiple compatible options exist.</p>
 <p>When aggregating BufferCollectionConstraints, these values bitwise-OR.</p>
 <p>At least one usage bit must be specified unless the whole
 BufferCollectionConstraints is logically null due to !has_constraints.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionConstraints.min_buffer_count_for_camping">
+        </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_camping">
             <td><code>min_buffer_count_for_camping</code></td>
             <td>
                 <code>uint32</code>
@@ -1096,10 +1203,10 @@ very transiently) else processing may get stuck.</p>
 significant duration may (ideally will) be flagged as a failure.  In
 testing scenarios, the participant may not be provided with more buffers
 than this concurrently.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionConstraints.min_buffer_count_for_dedicated_slack">
+        </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_dedicated_slack">
             <td><code>min_buffer_count_for_dedicated_slack</code></td>
             <td>
                 <code>uint32</code>
@@ -1117,10 +1224,10 @@ for min-camping reasons gives enough slack to stay busy 100% of the time
 participants are expected to continue to work without getting stuck.  If
 a buffer is needed for forward progress reasons, that buffer should be
 accounted for in min_buffer_count_for_camping.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionConstraints.min_buffer_count_for_shared_slack">
+        </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_shared_slack">
             <td><code>min_buffer_count_for_shared_slack</code></td>
             <td>
                 <code>uint32</code>
@@ -1137,10 +1244,10 @@ degree to which the extra slack improves performance.</p>
 participants are expected to continue to work without getting stuck.  If
 a buffer is needed for forward progress reasons, that buffer should be
 accounted for in min_buffer_count_for_camping.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionConstraints.min_buffer_count">
+        </tr><tr id="BufferCollectionConstraints.min_buffer_count">
             <td><code>min_buffer_count</code></td>
             <td>
                 <code>uint32</code>
@@ -1151,19 +1258,19 @@ field should remain 0 unless a participant really must set this field to
 constrain the overall BufferCollectionInfo_2.buffer_count.  Any such
 participant should still fill out the min_buffer_count_for_* fields
 above.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionConstraints.max_buffer_count">
+        </tr><tr id="BufferCollectionConstraints.max_buffer_count">
             <td><code>max_buffer_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionConstraints.has_buffer_memory_constraints">
+        </tr><tr id="BufferCollectionConstraints.has_buffer_memory_constraints">
             <td><code>has_buffer_memory_constraints</code></td>
             <td>
                 <code>bool</code>
@@ -1173,18 +1280,18 @@ above.</p>
 will typically specify the minimum buffer size implicitly via
 image_format_constraints, and possibly specify only the max buffer size
 via buffer_memory_constraints.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionConstraints.buffer_memory_constraints">
+        </tr><tr id="BufferCollectionConstraints.buffer_memory_constraints">
             <td><code>buffer_memory_constraints</code></td>
             <td>
                 <code><a class='link' href='#BufferMemoryConstraints'>BufferMemoryConstraints</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionConstraints.image_format_constraints_count">
+        </tr><tr id="BufferCollectionConstraints.image_format_constraints_count">
             <td><code>image_format_constraints_count</code></td>
             <td>
                 <code>uint32</code>
@@ -1196,24 +1303,28 @@ is permitted. Entries in the list must have unique pixel_formats.</p>
 <p>When aggregating, only pixel formats that are specified by all
 particpants with non-zero image_format_constraints_count (and non-Null)
 BufferCollectionConstraints) are retained.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionConstraints.image_format_constraints">
+        </tr><tr id="BufferCollectionConstraints.image_format_constraints">
             <td><code>image_format_constraints</code></td>
             <td>
                 <code>[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### BufferCollectionConstraintsAuxBuffers  {#BufferCollectionConstraintsAuxBuffers data-text="BufferCollectionConstraintsAuxBuffers"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=120)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BufferCollectionConstraintsAuxBuffers.need_clear_aux_buffers_for_secure">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionConstraintsAuxBuffers.need_clear_aux_buffers_for_secure">
             <td><code>need_clear_aux_buffers_for_secure</code></td>
             <td>
                 <code>bool</code>
@@ -1223,10 +1334,10 @@ BufferMemoryConstraints specify allow_clear_aux_buffers_for_secure.  If
 &quot;need&quot; is true, &quot;allow&quot; must also be true.</p>
 <p>If false, the participant can still work, potentially even with secure
 memory (depending on supported heaps), without clear aux buffers.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionConstraintsAuxBuffers.allow_clear_aux_buffers_for_secure">
+        </tr><tr id="BufferCollectionConstraintsAuxBuffers.allow_clear_aux_buffers_for_secure">
             <td><code>allow_clear_aux_buffers_for_secure</code></td>
             <td>
                 <code>bool</code>
@@ -1243,36 +1354,40 @@ which is read only.</p>
 <p>If unspecified by a participant with write usage, or false, the
 buffer collection won't be able to allocate if any participant specifies
 need_clear_aux_buffers_for_secure true.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
+
 ### BufferCollectionInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionInfo data-text="BufferCollectionInfo"}
 *Defined in [fuchsia.sysmem/collections_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collections_deprecated.fidl;l=11)*
+
 <p>Information about a buffer collection and its buffers.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BufferCollectionInfo.buffer_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionInfo.buffer_count">
             <td><code>buffer_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>The number of buffers in the collection.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionInfo.format">
+        </tr><tr id="BufferCollectionInfo.format">
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='#BufferFormat'>BufferFormat</a></code>
             </td>
             <td><p>Describes how the contents of buffers are represented.
 All buffers within the collection have the same format.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionInfo.vmos">
+        </tr><tr id="BufferCollectionInfo.vmos">
             <td><code>vmos</code></td>
             <td>
                 <code>vmo[64]</code>
@@ -1285,45 +1400,49 @@ The VMO access rights are determined based on the usages which the
 client specified when allocating the buffer collection.  For example,
 a client which expressed a read-only usage will receive VMOs without
 write rights.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionInfo.vmo_size">
+        </tr><tr id="BufferCollectionInfo.vmo_size">
             <td><code>vmo_size</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td><p>The size of each VMO provided.
 This property is only present when the buffers are backed by VMOs.</p>
+
 </td>
             <td>0</td>
         </tr>
 </table>
+
 ### BufferCollectionInfo_2 [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionInfo_2 data-text="BufferCollectionInfo_2"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=164)*
+
 <p>Information about a buffer collection and its buffers.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BufferCollectionInfo_2.buffer_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionInfo_2.buffer_count">
             <td><code>buffer_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>The total number of buffers.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionInfo_2.settings">
+        </tr><tr id="BufferCollectionInfo_2.settings">
             <td><code>settings</code></td>
             <td>
                 <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
             </td>
             <td><p>These settings apply to all the buffers in the inital buffer allocation.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferCollectionInfo_2.buffers">
+        </tr><tr id="BufferCollectionInfo_2.buffers">
             <td><code>buffers</code></td>
             <td>
                 <code>[64]</code>
@@ -1339,18 +1458,22 @@ client specified when allocating the buffer collection.  For example,
 a client which expressed a read-only usage will receive VMOs without
 write rights.  In addition, the rights can be attenuated by the
 parameter to BufferCollectionToken.Duplicate() calls.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
+
 ### BufferFormat  {#BufferFormat data-text="BufferFormat"}
 *Defined in [fuchsia.sysmem/formats_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/formats_deprecated.fidl;l=9)*
+
 <p>Describes how the contents of buffers are represented.
 Buffers of each type are described by their own tables.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BufferFormat.tag">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferFormat.tag">
             <td><code>tag</code></td>
             <td>
                 <code>uint32</code>
@@ -1358,59 +1481,63 @@ Buffers of each type are described by their own tables.</p>
             <td><p>Since this struct used to be a single member union, we kept the tag
 to avoid any wire format changes. The tag must be set to <code>0</code>,
 no other value is correct.</p>
+
 </td>
             <td>0</td>
-        </tr>
-        <tr id="BufferFormat.image">
+        </tr><tr id="BufferFormat.image">
             <td><code>image</code></td>
             <td>
                 <code><a class='link' href='#ImageFormat'>ImageFormat</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### BufferMemoryConstraints  {#BufferMemoryConstraints data-text="BufferMemoryConstraints"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=239)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BufferMemoryConstraints.min_size_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemoryConstraints.min_size_bytes">
             <td><code>min_size_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>0</td>
-        </tr>
-        <tr id="BufferMemoryConstraints.max_size_bytes">
+        </tr><tr id="BufferMemoryConstraints.max_size_bytes">
             <td><code>max_size_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>4294967295</td>
-        </tr>
-        <tr id="BufferMemoryConstraints.physically_contiguous_required">
+        </tr><tr id="BufferMemoryConstraints.physically_contiguous_required">
             <td><code>physically_contiguous_required</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>false</td>
-        </tr>
-        <tr id="BufferMemoryConstraints.secure_required">
+        </tr><tr id="BufferMemoryConstraints.secure_required">
             <td><code>secure_required</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td><p>If true, at least one participant requires secure memory.</p>
 <p>When aggregating BufferCollectionConstraints, these values boolean-OR.</p>
+
 </td>
             <td>false</td>
-        </tr>
-        <tr id="BufferMemoryConstraints.ram_domain_supported">
+        </tr><tr id="BufferMemoryConstraints.ram_domain_supported">
             <td><code>ram_domain_supported</code></td>
             <td>
                 <code>bool</code>
@@ -1422,161 +1549,177 @@ the RAM data won't get corrupted by a dirty CPU cache line writing
 incorrect data to RAM), and a consumer reading using the CPU must
 invalidate CPU cache before reading (the producer doesn't guarantee
 zero stale &quot;clean&quot; cache lines)</p>
+
 </td>
             <td>false</td>
-        </tr>
-        <tr id="BufferMemoryConstraints.cpu_domain_supported">
+        </tr><tr id="BufferMemoryConstraints.cpu_domain_supported">
             <td><code>cpu_domain_supported</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>true</td>
-        </tr>
-        <tr id="BufferMemoryConstraints.inaccessible_domain_supported">
+        </tr><tr id="BufferMemoryConstraints.inaccessible_domain_supported">
             <td><code>inaccessible_domain_supported</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>false</td>
-        </tr>
-        <tr id="BufferMemoryConstraints.heap_permitted_count">
+        </tr><tr id="BufferMemoryConstraints.heap_permitted_count">
             <td><code>heap_permitted_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Optional heap constraints. Participants that don't care which heap
 memory is allocated on should leave this field 0.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferMemoryConstraints.heap_permitted">
+        </tr><tr id="BufferMemoryConstraints.heap_permitted">
             <td><code>heap_permitted</code></td>
             <td>
                 <code>[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### BufferMemorySettings  {#BufferMemorySettings data-text="BufferMemorySettings"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=282)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BufferMemorySettings.size_bytes">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemorySettings.size_bytes">
             <td><code>size_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferMemorySettings.is_physically_contiguous">
+        </tr><tr id="BufferMemorySettings.is_physically_contiguous">
             <td><code>is_physically_contiguous</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferMemorySettings.is_secure">
+        </tr><tr id="BufferMemorySettings.is_secure">
             <td><code>is_secure</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferMemorySettings.coherency_domain">
+        </tr><tr id="BufferMemorySettings.coherency_domain">
             <td><code>coherency_domain</code></td>
             <td>
                 <code><a class='link' href='#CoherencyDomain'>CoherencyDomain</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferMemorySettings.heap">
+        </tr><tr id="BufferMemorySettings.heap">
             <td><code>heap</code></td>
             <td>
                 <code><a class='link' href='#HeapType'>HeapType</a></code>
             </td>
             <td><p>The specific heap from which buffers are allocated.
 See above in this file for heap identifier values.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
+
 ### BufferUsage  {#BufferUsage data-text="BufferUsage"}
 *Defined in [fuchsia.sysmem/usages.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=9)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="BufferUsage.none">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferUsage.none">
             <td><code>none</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferUsage.cpu">
+        </tr><tr id="BufferUsage.cpu">
             <td><code>cpu</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferUsage.vulkan">
+        </tr><tr id="BufferUsage.vulkan">
             <td><code>vulkan</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferUsage.display">
+        </tr><tr id="BufferUsage.display">
             <td><code>display</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="BufferUsage.video">
+        </tr><tr id="BufferUsage.video">
             <td><code>video</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### ColorSpace  {#ColorSpace data-text="ColorSpace"}
 *Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=118)*
+
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
 Parametric color spaces may require additional properties.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ColorSpace.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorSpace.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ColorSpaceType'>ColorSpaceType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### FormatModifier  {#FormatModifier data-text="FormatModifier"}
 *Defined in [fuchsia.sysmem/format_modifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=7)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="FormatModifier.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FormatModifier.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -1585,78 +1728,86 @@ Parametric color spaces may require additional properties.</p>
 enum.  The lower 56 bits are vendor-defined.</p>
 <p>This field and the values that go in this field are defined this way for
 compatibility reasons.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
+
 ### ImageFormat  {#ImageFormat data-text="ImageFormat"}
 *Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl;l=9)*
+
 <p>Describes how an image is represented.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ImageFormat.width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Row width in pixels.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormat.height">
+        </tr><tr id="ImageFormat.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Number of rows.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormat.layers">
+        </tr><tr id="ImageFormat.layers">
             <td><code>layers</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Number of layers within a multi-layered image.
 Defaults to 1 if not specified.</p>
+
 </td>
             <td>1</td>
-        </tr>
-        <tr id="ImageFormat.pixel_format">
+        </tr><tr id="ImageFormat.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
             <td><p>Pixel format.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormat.color_space">
+        </tr><tr id="ImageFormat.color_space">
             <td><code>color_space</code></td>
             <td>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td><p>Color space.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormat.planes">
+        </tr><tr id="ImageFormat.planes">
             <td><code>planes</code></td>
             <td>
                 <code>[4]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### ImageFormatConstraints  {#ImageFormatConstraints data-text="ImageFormatConstraints"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=295)*
+
 <p>Describes constraints on layout of image data in buffers.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ImageFormatConstraints.pixel_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormatConstraints.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
@@ -1667,28 +1818,28 @@ which case that participant can use a list of ImageFormatConstraints
 with an entry per PixelFormat.  It's not uncommon for the other fields
 of ImageFormatConstraints to vary by PixelFormat - for example for a
 linear format to support smaller max size than a tiled format.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.color_spaces_count">
+        </tr><tr id="ImageFormatConstraints.color_spaces_count">
             <td><code>color_spaces_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Empty is an error.  Redundant entries are an error.  Arbitrary ordering
 is not an error.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.color_space">
+        </tr><tr id="ImageFormatConstraints.color_space">
             <td><code>color_space</code></td>
             <td>
                 <code>[32]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.min_coded_width">
+        </tr><tr id="ImageFormatConstraints.min_coded_width">
             <td><code>min_coded_width</code></td>
             <td>
                 <code>uint32</code>
@@ -1701,10 +1852,10 @@ coded_width specified by the stream.  While min_coded_width aggregates
 by taking the max, required_min_coded_width aggregates by taking the
 min.</p>
 <p>See also required_min_coded_width.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.max_coded_width">
+        </tr><tr id="ImageFormatConstraints.max_coded_width">
             <td><code>max_coded_width</code></td>
             <td>
                 <code>uint32</code>
@@ -1713,20 +1864,20 @@ min.</p>
 (directly or via sub-participants) to the maximum width that can be
 composited.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.min_coded_height">
+        </tr><tr id="ImageFormatConstraints.min_coded_height">
             <td><code>min_coded_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Minimum height in pixels.  For example a video decoder participant may
 set this field to the coded_height specified by a stream.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.max_coded_height">
+        </tr><tr id="ImageFormatConstraints.max_coded_height">
             <td><code>max_coded_height</code></td>
             <td>
                 <code>uint32</code>
@@ -1735,29 +1886,29 @@ set this field to the coded_height specified by a stream.</p>
 (directly or via sub-participants) to the maximum height that can be
 composited.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.min_bytes_per_row">
+        </tr><tr id="ImageFormatConstraints.min_bytes_per_row">
             <td><code>min_bytes_per_row</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Must be &gt;= the value implied by min_coded_width for plane 0.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.max_bytes_per_row">
+        </tr><tr id="ImageFormatConstraints.max_bytes_per_row">
             <td><code>max_bytes_per_row</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Must be &gt;= the value implied by max_coded_width for plane 0.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.max_coded_width_times_coded_height">
+        </tr><tr id="ImageFormatConstraints.max_coded_width_times_coded_height">
             <td><code>max_coded_width_times_coded_height</code></td>
             <td>
                 <code>uint32</code>
@@ -1766,80 +1917,80 @@ composited.
 BufferSettings.size_bytes, and can also be enforced directly via this
 field.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>4294967295</td>
-        </tr>
-        <tr id="ImageFormatConstraints.layers">
+        </tr><tr id="ImageFormatConstraints.layers">
             <td><code>layers</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Number of layers within a multi-layered image.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
-        </tr>
-        <tr id="ImageFormatConstraints.coded_width_divisor">
+        </tr><tr id="ImageFormatConstraints.coded_width_divisor">
             <td><code>coded_width_divisor</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>coded_width % width_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
-        </tr>
-        <tr id="ImageFormatConstraints.coded_height_divisor">
+        </tr><tr id="ImageFormatConstraints.coded_height_divisor">
             <td><code>coded_height_divisor</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>coded_height % height_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
-        </tr>
-        <tr id="ImageFormatConstraints.bytes_per_row_divisor">
+        </tr><tr id="ImageFormatConstraints.bytes_per_row_divisor">
             <td><code>bytes_per_row_divisor</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>bytes_per_row % bytes_per_row_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
-        </tr>
-        <tr id="ImageFormatConstraints.start_offset_divisor">
+        </tr><tr id="ImageFormatConstraints.start_offset_divisor">
             <td><code>start_offset_divisor</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>vmo_usable_start % start_offset_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
-        </tr>
-        <tr id="ImageFormatConstraints.display_width_divisor">
+        </tr><tr id="ImageFormatConstraints.display_width_divisor">
             <td><code>display_width_divisor</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>display_width % display_width_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
-        </tr>
-        <tr id="ImageFormatConstraints.display_height_divisor">
+        </tr><tr id="ImageFormatConstraints.display_height_divisor">
             <td><code>display_height_divisor</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>display_height % display_height_divisor must be 0.
 0 is treated as 1.</p>
+
 </td>
             <td>1</td>
-        </tr>
-        <tr id="ImageFormatConstraints.required_min_coded_width">
+        </tr><tr id="ImageFormatConstraints.required_min_coded_width">
             <td><code>required_min_coded_width</code></td>
             <td>
                 <code>uint32</code>
@@ -1872,133 +2023,137 @@ required_max_coded_width * required_max_coded_height.</p>
 that can (optionally) also handle 90 degree rotated version of the max
 dimensions / alternate required bounds for another main aspect ratio.
 0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.required_max_coded_width">
+        </tr><tr id="ImageFormatConstraints.required_max_coded_width">
             <td><code>required_max_coded_width</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.required_min_coded_height">
+        </tr><tr id="ImageFormatConstraints.required_min_coded_height">
             <td><code>required_min_coded_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.required_max_coded_height">
+        </tr><tr id="ImageFormatConstraints.required_max_coded_height">
             <td><code>required_max_coded_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.required_min_bytes_per_row">
+        </tr><tr id="ImageFormatConstraints.required_min_bytes_per_row">
             <td><code>required_min_bytes_per_row</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>0 is treated as 0xFFFFFFFF.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormatConstraints.required_max_bytes_per_row">
+        </tr><tr id="ImageFormatConstraints.required_max_bytes_per_row">
             <td><code>required_max_bytes_per_row</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### ImageFormat_2  {#ImageFormat_2 data-text="ImageFormat_2"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=423)*
+
 <p>Describes how an image is represented.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ImageFormat_2.pixel_format">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormat_2.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
             <td><p>Pixel format.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormat_2.coded_width">
+        </tr><tr id="ImageFormat_2.coded_width">
             <td><code>coded_width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Row width in pixels that exist in the buffer.  Must be &gt;= display_width.
 Can be &lt; the width implied by stride_bytes.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormat_2.coded_height">
+        </tr><tr id="ImageFormat_2.coded_height">
             <td><code>coded_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Number of rows.  Must be &gt;= display_height.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormat_2.bytes_per_row">
+        </tr><tr id="ImageFormat_2.bytes_per_row">
             <td><code>bytes_per_row</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormat_2.display_width">
+        </tr><tr id="ImageFormat_2.display_width">
             <td><code>display_width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Row width in pixels that are to be displayed.  This can be &lt;=
 coded_width.  Any cropping occurs on the right of the image (not left).</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormat_2.display_height">
+        </tr><tr id="ImageFormat_2.display_height">
             <td><code>display_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Number of rows to be displayed.  This can be &lt;= coded_height, with any
 cropping on the bottom (not top).</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormat_2.layers">
+        </tr><tr id="ImageFormat_2.layers">
             <td><code>layers</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Number of layers within a multi-layered image.</p>
+
 </td>
             <td>1</td>
-        </tr>
-        <tr id="ImageFormat_2.color_space">
+        </tr><tr id="ImageFormat_2.color_space">
             <td><code>color_space</code></td>
             <td>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td><p>Color space.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageFormat_2.has_pixel_aspect_ratio">
+        </tr><tr id="ImageFormat_2.has_pixel_aspect_ratio">
             <td><code>has_pixel_aspect_ratio</code></td>
             <td>
                 <code>bool</code>
@@ -2013,255 +2168,291 @@ both by GCF) if necessary.</p>
 <p>When has_pixel_aspect_ratio == false, the pixel_aspect_ratio is unknown.
 A default of 1:1 can be appropriate in some cases, but as always, a
 consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
+
 </td>
             <td>false</td>
-        </tr>
-        <tr id="ImageFormat_2.pixel_aspect_ratio_width">
+        </tr><tr id="ImageFormat_2.pixel_aspect_ratio_width">
             <td><code>pixel_aspect_ratio_width</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>1</td>
-        </tr>
-        <tr id="ImageFormat_2.pixel_aspect_ratio_height">
+        </tr><tr id="ImageFormat_2.pixel_aspect_ratio_height">
             <td><code>pixel_aspect_ratio_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>1</td>
         </tr>
 </table>
+
 ### ImagePlane  {#ImagePlane data-text="ImagePlane"}
 *Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl;l=30)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ImagePlane.byte_offset">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImagePlane.byte_offset">
             <td><code>byte_offset</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Byte offset of the start of the plane from the beginning of the image.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImagePlane.bytes_per_row">
+        </tr><tr id="ImagePlane.bytes_per_row">
             <td><code>bytes_per_row</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Stride in bytes per row.
 Only meaningful for linear buffer formats.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
+
 ### ImageSpec  {#ImageSpec data-text="ImageSpec"}
 *Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl;l=41)*
+
 <p>Describes constraints for allocating images of some desired form.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ImageSpec.min_width">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageSpec.min_width">
             <td><code>min_width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Minimum width in pixels.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageSpec.min_height">
+        </tr><tr id="ImageSpec.min_height">
             <td><code>min_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Minimum height in pixels.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageSpec.layers">
+        </tr><tr id="ImageSpec.layers">
             <td><code>layers</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Number of layers within a multi-layered image.
 Defaults to 1 if not specified.</p>
+
 </td>
             <td>1</td>
-        </tr>
-        <tr id="ImageSpec.pixel_format">
+        </tr><tr id="ImageSpec.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
             </td>
             <td><p>Pixel format.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="ImageSpec.color_space">
+        </tr><tr id="ImageSpec.color_space">
             <td><code>color_space</code></td>
             <td>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td><p>Color space.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
+
 ### PhysicalSecureHeap  {#PhysicalSecureHeap data-text="PhysicalSecureHeap"}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=91)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="PhysicalSecureHeap.heap">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhysicalSecureHeap.heap">
             <td><code>heap</code></td>
             <td>
                 <code><a class='link' href='#HeapType'>HeapType</a></code>
             </td>
             <td><p>This must be a HeapType that is secure/protected.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="PhysicalSecureHeap.physical_address">
+        </tr><tr id="PhysicalSecureHeap.physical_address">
             <td><code>physical_address</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td><p>Must be at least PAGE_SIZE aligned.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="PhysicalSecureHeap.size_bytes">
+        </tr><tr id="PhysicalSecureHeap.size_bytes">
             <td><code>size_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td><p>Must be at least PAGE_SIZE aligned.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
+
 ### PhysicalSecureHeaps  {#PhysicalSecureHeaps data-text="PhysicalSecureHeaps"}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=107)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="PhysicalSecureHeaps.heaps_count">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhysicalSecureHeaps.heaps_count">
             <td><code>heaps_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Must be &lt;= MAX_HEAPS_COUNT.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="PhysicalSecureHeaps.heaps">
+        </tr><tr id="PhysicalSecureHeaps.heaps">
             <td><code>heaps</code></td>
             <td>
                 <code>[32]</code>
             </td>
             <td><p>Only the first heaps_count are meaningful.  The rest are ignored.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
+
 ### PixelFormat  {#PixelFormat data-text="PixelFormat"}
 *Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=11)*
+
 <p>Describes how the pixels within an image are represented.
 Simple formats need only a type.
 Parametric pixel formats may require additional properties.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="PixelFormat.type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PixelFormat.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PixelFormatType'>PixelFormatType</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="PixelFormat.has_format_modifier">
+        </tr><tr id="PixelFormat.has_format_modifier">
             <td><code>has_format_modifier</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td><p>This bool effectively makes format_modifier optional, to satisfy
 'ForDeprecatedCBindings', to satisfy &quot;FIDL Simple C Bindings&quot;.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="PixelFormat.format_modifier">
+        </tr><tr id="PixelFormat.format_modifier">
             <td><code>format_modifier</code></td>
             <td>
                 <code><a class='link' href='#FormatModifier'>FormatModifier</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### SecureMem_GetPhysicalSecureHeaps_Response  {#SecureMem_GetPhysicalSecureHeaps_Response data-text="SecureMem_GetPhysicalSecureHeaps_Response"}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=48)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="SecureMem_GetPhysicalSecureHeaps_Response.heaps">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SecureMem_GetPhysicalSecureHeaps_Response.heaps">
             <td><code>heaps</code></td>
             <td>
                 <code><a class='link' href='#PhysicalSecureHeaps'>PhysicalSecureHeaps</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### SecureMem_SetPhysicalSecureHeaps_Response  {#SecureMem_SetPhysicalSecureHeaps_Response data-text="SecureMem_SetPhysicalSecureHeaps_Response"}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=88)*
 
+
+
+
 &lt;EMPTY&gt;
+
 ### SingleBufferInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SingleBufferInfo data-text="SingleBufferInfo"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=189)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="SingleBufferInfo.settings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferInfo.settings">
             <td><code>settings</code></td>
             <td>
                 <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="SingleBufferInfo.buffer">
+        </tr><tr id="SingleBufferInfo.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='#VmoBuffer'>VmoBuffer</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### SingleBufferSettings  {#SingleBufferSettings data-text="SingleBufferSettings"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=200)*
+
 <p>After the initial buffer allocation, it's allowed to close old buffers and
 allocate new buffers.  When a new buffer is allocated its settings can
 differ from the rest of the buffers in the collection, and the single
 buffer's settings are delivered via OnSingleBufferAllocated() using this
 struct:</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="SingleBufferSettings.buffer_settings">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SingleBufferSettings.buffer_settings">
             <td><code>buffer_settings</code></td>
             <td>
                 <code><a class='link' href='#BufferMemorySettings'>BufferMemorySettings</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
-        </tr>
-        <tr id="SingleBufferSettings.has_image_format_constraints">
+        </tr><tr id="SingleBufferSettings.has_image_format_constraints">
             <td><code>has_image_format_constraints</code></td>
             <td>
                 <code>bool</code>
@@ -2271,24 +2462,28 @@ this field set.  Buffers holding data that is uncompressed image data
 <em>may</em> have this field set.</p>
 <p>At least for now, changing the PixelFormat requires re-allocating
 buffers.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="SingleBufferSettings.image_format_constraints">
+        </tr><tr id="SingleBufferSettings.image_format_constraints">
             <td><code>image_format_constraints</code></td>
             <td>
                 <code><a class='link' href='#ImageFormatConstraints'>ImageFormatConstraints</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### VmoBuffer [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmoBuffer data-text="VmoBuffer"}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=147)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="VmoBuffer.vmo">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VmoBuffer.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;?</code>
@@ -2297,10 +2492,10 @@ buffers.</p>
 buffer_lifetime_ordinal), but each vmo handle must be a separate handle.</p>
 <p>The vmo field can be 0 if this is a VmoBuffer in BufferCollectionInfo_2
 that's at or beyond BufferCollectionInfo_2.buffer_count.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="VmoBuffer.vmo_usable_start">
+        </tr><tr id="VmoBuffer.vmo_usable_start">
             <td><code>vmo_usable_start</code></td>
             <td>
                 <code>uint64</code>
@@ -2308,16 +2503,21 @@ that's at or beyond BufferCollectionInfo_2.buffer_count.</p>
             <td><p>Offset within the VMO of the first usable byte.  Must be &lt; the VMO's
 size in bytes, and leave sufficient room for
 BufferMemorySettings.size_bytes before the end of the VMO.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
 
+
+
 ## **ENUMS**
+
 ### CoherencyDomain [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CoherencyDomain}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=275)*
+
 <p>Inaccessible is only for cases where there is no CPU-based access to the
 buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
 Ram even if the secure_required buffer can only be accessed by the CPU when
@@ -2326,28 +2526,31 @@ memory that isn't reachable from the CPU is CoherencyDomain Inaccessible,
 even if it's possible to cause a device (physical or virtual) to copy the
 data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="CoherencyDomain.CPU">
-<td><h3 id="CoherencyDomain.CPU" class="add-link hide-from-toc">CPU</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CoherencyDomain.CPU">
+            <td><h3 id="CoherencyDomain.CPU" class="add-link hide-from-toc">CPU</h3></td>
             <td><code>0</code></td>
-            <td></td>
-        </tr>
-        <tr id="CoherencyDomain.RAM">
-<td><h3 id="CoherencyDomain.RAM" class="add-link hide-from-toc">RAM</h3></td>
+            <td>
+</td>
+        </tr><tr id="CoherencyDomain.RAM">
+            <td><h3 id="CoherencyDomain.RAM" class="add-link hide-from-toc">RAM</h3></td>
             <td><code>1</code></td>
-            <td></td>
-        </tr>
-        <tr id="CoherencyDomain.INACCESSIBLE">
-<td><h3 id="CoherencyDomain.INACCESSIBLE" class="add-link hide-from-toc">INACCESSIBLE</h3></td>
+            <td>
+</td>
+        </tr><tr id="CoherencyDomain.INACCESSIBLE">
+            <td><h3 id="CoherencyDomain.INACCESSIBLE" class="add-link hide-from-toc">INACCESSIBLE</h3></td>
             <td><code>2</code></td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### ColorSpaceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpaceType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=148)*
+
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
 example, we'd add a separate entry to this list for that variant.  Similarly
@@ -2371,963 +2574,1065 @@ that's non-standard will cause sysmem to reject the combo and fail to
 allocate (intentionally, to strongly discourage specifying
 insufficiently-defined combos).</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ColorSpaceType.INVALID">
-<td><h3 id="ColorSpaceType.INVALID" class="add-link hide-from-toc">INVALID</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorSpaceType.INVALID">
+            <td><h3 id="ColorSpaceType.INVALID" class="add-link hide-from-toc">INVALID</h3></td>
             <td><code>0</code></td>
             <td><p>Not a valid color space type.</p>
+
 </td>
-        </tr>
-        <tr id="ColorSpaceType.SRGB">
-<td><h3 id="ColorSpaceType.SRGB" class="add-link hide-from-toc">SRGB</h3></td>
+        </tr><tr id="ColorSpaceType.SRGB">
+            <td><h3 id="ColorSpaceType.SRGB" class="add-link hide-from-toc">SRGB</h3></td>
             <td><code>1</code></td>
             <td><p>sRGB</p>
+
 </td>
-        </tr>
-        <tr id="ColorSpaceType.REC601_NTSC">
-<td><h3 id="ColorSpaceType.REC601_NTSC" class="add-link hide-from-toc">REC601_NTSC</h3></td>
+        </tr><tr id="ColorSpaceType.REC601_NTSC">
+            <td><h3 id="ColorSpaceType.REC601_NTSC" class="add-link hide-from-toc">REC601_NTSC</h3></td>
             <td><code>2</code></td>
             <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, narrow</p>
+
 </td>
-        </tr>
-        <tr id="ColorSpaceType.REC601_NTSC_FULL_RANGE">
-<td><h3 id="ColorSpaceType.REC601_NTSC_FULL_RANGE" class="add-link hide-from-toc">REC601_NTSC_FULL_RANGE</h3></td>
+        </tr><tr id="ColorSpaceType.REC601_NTSC_FULL_RANGE">
+            <td><h3 id="ColorSpaceType.REC601_NTSC_FULL_RANGE" class="add-link hide-from-toc">REC601_NTSC_FULL_RANGE</h3></td>
             <td><code>3</code></td>
             <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, wide</p>
+
 </td>
-        </tr>
-        <tr id="ColorSpaceType.REC601_PAL">
-<td><h3 id="ColorSpaceType.REC601_PAL" class="add-link hide-from-toc">REC601_PAL</h3></td>
+        </tr><tr id="ColorSpaceType.REC601_PAL">
+            <td><h3 id="ColorSpaceType.REC601_PAL" class="add-link hide-from-toc">REC601_PAL</h3></td>
             <td><code>4</code></td>
             <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, narrow</p>
+
 </td>
-        </tr>
-        <tr id="ColorSpaceType.REC601_PAL_FULL_RANGE">
-<td><h3 id="ColorSpaceType.REC601_PAL_FULL_RANGE" class="add-link hide-from-toc">REC601_PAL_FULL_RANGE</h3></td>
+        </tr><tr id="ColorSpaceType.REC601_PAL_FULL_RANGE">
+            <td><h3 id="ColorSpaceType.REC601_PAL_FULL_RANGE" class="add-link hide-from-toc">REC601_PAL_FULL_RANGE</h3></td>
             <td><code>5</code></td>
             <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, wide</p>
+
 </td>
-        </tr>
-        <tr id="ColorSpaceType.REC709">
-<td><h3 id="ColorSpaceType.REC709" class="add-link hide-from-toc">REC709</h3></td>
+        </tr><tr id="ColorSpaceType.REC709">
+            <td><h3 id="ColorSpaceType.REC709" class="add-link hide-from-toc">REC709</h3></td>
             <td><code>6</code></td>
             <td><p>709 YCbCr (not RGB)</p>
+
 </td>
-        </tr>
-        <tr id="ColorSpaceType.REC2020">
-<td><h3 id="ColorSpaceType.REC2020" class="add-link hide-from-toc">REC2020</h3></td>
+        </tr><tr id="ColorSpaceType.REC2020">
+            <td><h3 id="ColorSpaceType.REC2020" class="add-link hide-from-toc">REC2020</h3></td>
             <td><code>7</code></td>
             <td><p>2020 YCbCr (not RGB, not YcCbcCrc)</p>
+
 </td>
-        </tr>
-        <tr id="ColorSpaceType.REC2100">
-<td><h3 id="ColorSpaceType.REC2100" class="add-link hide-from-toc">REC2100</h3></td>
+        </tr><tr id="ColorSpaceType.REC2100">
+            <td><h3 id="ColorSpaceType.REC2100" class="add-link hide-from-toc">REC2100</h3></td>
             <td><code>8</code></td>
             <td><p>2100 YCbCr (not RGB, not ICtCp)</p>
+
 </td>
-        </tr>
-        <tr id="ColorSpaceType.PASS_THROUGH">
-<td><h3 id="ColorSpaceType.PASS_THROUGH" class="add-link hide-from-toc">PASS_THROUGH</h3></td>
+        </tr><tr id="ColorSpaceType.PASS_THROUGH">
+            <td><h3 id="ColorSpaceType.PASS_THROUGH" class="add-link hide-from-toc">PASS_THROUGH</h3></td>
             <td><code>9</code></td>
             <td><p>Either the pixel format doesn't represent a color, or it's in an
 application-specific colorspace that isn't describable by another entry
 in this enum.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### HeapType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HeapType}
 Type: <code>uint64</code>
 
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=216)*
+
 <p>Known heap types.
 Device specific types should have bit 60 set. Top order bit is reserved
 and should not be set.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="HeapType.SYSTEM_RAM">
-<td><h3 id="HeapType.SYSTEM_RAM" class="add-link hide-from-toc">SYSTEM_RAM</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HeapType.SYSTEM_RAM">
+            <td><h3 id="HeapType.SYSTEM_RAM" class="add-link hide-from-toc">SYSTEM_RAM</h3></td>
             <td><code>0</code></td>
-            <td></td>
-        </tr>
-        <tr id="HeapType.AMLOGIC_SECURE">
-<td><h3 id="HeapType.AMLOGIC_SECURE" class="add-link hide-from-toc">AMLOGIC_SECURE</h3></td>
+            <td>
+</td>
+        </tr><tr id="HeapType.AMLOGIC_SECURE">
+            <td><h3 id="HeapType.AMLOGIC_SECURE" class="add-link hide-from-toc">AMLOGIC_SECURE</h3></td>
             <td><code>1152921504606912512</code></td>
             <td><p>Heap used for amlogic protected memory.</p>
+
 </td>
-        </tr>
-        <tr id="HeapType.AMLOGIC_SECURE_VDEC">
-<td><h3 id="HeapType.AMLOGIC_SECURE_VDEC" class="add-link hide-from-toc">AMLOGIC_SECURE_VDEC</h3></td>
+        </tr><tr id="HeapType.AMLOGIC_SECURE_VDEC">
+            <td><h3 id="HeapType.AMLOGIC_SECURE_VDEC" class="add-link hide-from-toc">AMLOGIC_SECURE_VDEC</h3></td>
             <td><code>1152921504606912513</code></td>
             <td><p>Heap used for amlogic protected memory between decrypt and video decode.</p>
+
 </td>
-        </tr>
-        <tr id="HeapType.GOLDFISH_DEVICE_LOCAL">
-<td><h3 id="HeapType.GOLDFISH_DEVICE_LOCAL" class="add-link hide-from-toc">GOLDFISH_DEVICE_LOCAL</h3></td>
+        </tr><tr id="HeapType.GOLDFISH_DEVICE_LOCAL">
+            <td><h3 id="HeapType.GOLDFISH_DEVICE_LOCAL" class="add-link hide-from-toc">GOLDFISH_DEVICE_LOCAL</h3></td>
             <td><code>1152921504606978048</code></td>
             <td><p>Heap used by goldfish vulkan for device-local memory.</p>
+
 </td>
-        </tr>
-        <tr id="HeapType.GOLDFISH_HOST_VISIBLE">
-<td><h3 id="HeapType.GOLDFISH_HOST_VISIBLE" class="add-link hide-from-toc">GOLDFISH_HOST_VISIBLE</h3></td>
+        </tr><tr id="HeapType.GOLDFISH_HOST_VISIBLE">
+            <td><h3 id="HeapType.GOLDFISH_HOST_VISIBLE" class="add-link hide-from-toc">GOLDFISH_HOST_VISIBLE</h3></td>
             <td><code>1152921504606978049</code></td>
             <td><p>Heap used by goldfish vulkan for host-visible memory.</p>
+
 </td>
-        </tr>
-        <tr id="HeapType.FRAMEBUFFER">
-<td><h3 id="HeapType.FRAMEBUFFER" class="add-link hide-from-toc">FRAMEBUFFER</h3></td>
+        </tr><tr id="HeapType.FRAMEBUFFER">
+            <td><h3 id="HeapType.FRAMEBUFFER" class="add-link hide-from-toc">FRAMEBUFFER</h3></td>
             <td><code>1152921504607043585</code></td>
             <td><p>Heap used for display framebuffer. This is used by display drivers
 limited to a single framebuffer located at a specific physical address.
 The framebuffer heap makes it possible to create buffer collections
 for the framebuffer and enables sysmem support in these drivers.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### PixelFormatType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PixelFormatType}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=30)*
+
 <p>The ordering of the channels in the format name reflects how
 the actual layout of the channel.</p>
 <p>Each of these values is opinionated re. the color spaces that can be
 contained within (in contrast with Vulkan).</p>
 <p>This should be kept in sync with fuchsia.sysmem2.PixelFormatType.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="PixelFormatType.INVALID">
-<td><h3 id="PixelFormatType.INVALID" class="add-link hide-from-toc">INVALID</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelFormatType.INVALID">
+            <td><h3 id="PixelFormatType.INVALID" class="add-link hide-from-toc">INVALID</h3></td>
             <td><code>0</code></td>
-            <td></td>
-        </tr>
-        <tr id="PixelFormatType.R8G8B8A8">
-<td><h3 id="PixelFormatType.R8G8B8A8" class="add-link hide-from-toc">R8G8B8A8</h3></td>
+            <td>
+</td>
+        </tr><tr id="PixelFormatType.R8G8B8A8">
+            <td><h3 id="PixelFormatType.R8G8B8A8" class="add-link hide-from-toc">R8G8B8A8</h3></td>
             <td><code>1</code></td>
             <td><p>RGB only, 8 bits per each of R/G/B/A sample
 Compatible with VK_FORMAT_R8G8B8A8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_ABGR_8888 and ZX_PIXEL_FORMAT_BGR_x8888.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.BGRA32">
-<td><h3 id="PixelFormatType.BGRA32" class="add-link hide-from-toc">BGRA32</h3></td>
+        </tr><tr id="PixelFormatType.BGRA32">
+            <td><h3 id="PixelFormatType.BGRA32" class="add-link hide-from-toc">BGRA32</h3></td>
             <td><code>101</code></td>
             <td><p>32bpp BGRA, 1 plane.  RGB only, 8 bits per each of B/G/R/A sample.
 Compatible with VK_FORMAT_B8G8R8A8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_RGB_x888 and ZX_PIXEL_FORMAT_ARGB_8888.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.I420">
-<td><h3 id="PixelFormatType.I420" class="add-link hide-from-toc">I420</h3></td>
+        </tr><tr id="PixelFormatType.I420">
+            <td><h3 id="PixelFormatType.I420" class="add-link hide-from-toc">I420</h3></td>
             <td><code>102</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.M420">
-<td><h3 id="PixelFormatType.M420" class="add-link hide-from-toc">M420</h3></td>
+        </tr><tr id="PixelFormatType.M420">
+            <td><h3 id="PixelFormatType.M420" class="add-link hide-from-toc">M420</h3></td>
             <td><code>103</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Not compatible with any vulkan format.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.NV12">
-<td><h3 id="PixelFormatType.NV12" class="add-link hide-from-toc">NV12</h3></td>
+        </tr><tr id="PixelFormatType.NV12">
+            <td><h3 id="PixelFormatType.NV12" class="add-link hide-from-toc">NV12</h3></td>
             <td><code>104</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8R8_2PLANE_420_UNORM.
 Compatible with ZX_PIXEL_FORMAT_NV12.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.YUY2">
-<td><h3 id="PixelFormatType.YUY2" class="add-link hide-from-toc">YUY2</h3></td>
+        </tr><tr id="PixelFormatType.YUY2">
+            <td><h3 id="PixelFormatType.YUY2" class="add-link hide-from-toc">YUY2</h3></td>
             <td><code>105</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8B8G8R8_422_UNORM.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.MJPEG">
-<td><h3 id="PixelFormatType.MJPEG" class="add-link hide-from-toc">MJPEG</h3></td>
+        </tr><tr id="PixelFormatType.MJPEG">
+            <td><h3 id="PixelFormatType.MJPEG" class="add-link hide-from-toc">MJPEG</h3></td>
             <td><code>106</code></td>
-            <td></td>
-        </tr>
-        <tr id="PixelFormatType.YV12">
-<td><h3 id="PixelFormatType.YV12" class="add-link hide-from-toc">YV12</h3></td>
+            <td>
+</td>
+        </tr><tr id="PixelFormatType.YV12">
+            <td><h3 id="PixelFormatType.YV12" class="add-link hide-from-toc">YV12</h3></td>
             <td><code>107</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM with B and R swizzled.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.BGR24">
-<td><h3 id="PixelFormatType.BGR24" class="add-link hide-from-toc">BGR24</h3></td>
+        </tr><tr id="PixelFormatType.BGR24">
+            <td><h3 id="PixelFormatType.BGR24" class="add-link hide-from-toc">BGR24</h3></td>
             <td><code>108</code></td>
             <td><p>24bpp BGR, 1 plane. RGB only, 8 bits per each of B/G/R sample
 Compatible with VK_FORMAT_B8G8R8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_RGB_888.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.RGB565">
-<td><h3 id="PixelFormatType.RGB565" class="add-link hide-from-toc">RGB565</h3></td>
+        </tr><tr id="PixelFormatType.RGB565">
+            <td><h3 id="PixelFormatType.RGB565" class="add-link hide-from-toc">RGB565</h3></td>
             <td><code>109</code></td>
             <td><p>16bpp RGB, 1 plane. 5 bits R, 6 bits G, 5 bits B
 Compatible with VK_FORMAT_R5G6B5_UNORM_PACK16.
 Compatible with ZX_PIXEL_FORMAT_RGB_565.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.RGB332">
-<td><h3 id="PixelFormatType.RGB332" class="add-link hide-from-toc">RGB332</h3></td>
+        </tr><tr id="PixelFormatType.RGB332">
+            <td><h3 id="PixelFormatType.RGB332" class="add-link hide-from-toc">RGB332</h3></td>
             <td><code>110</code></td>
             <td><p>8bpp RGB, 1 plane. 3 bits R, 3 bits G, 2 bits B
 Not compatible with any vulkan format.
 Compatible with ZX_PIXEL_FORMAT_RGB_332.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.RGB2220">
-<td><h3 id="PixelFormatType.RGB2220" class="add-link hide-from-toc">RGB2220</h3></td>
+        </tr><tr id="PixelFormatType.RGB2220">
+            <td><h3 id="PixelFormatType.RGB2220" class="add-link hide-from-toc">RGB2220</h3></td>
             <td><code>111</code></td>
             <td><p>8bpp RGB, 1 plane. 2 bits R, 2 bits G, 2 bits B
 Not compatible with any vulkan format.
 Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.L8">
-<td><h3 id="PixelFormatType.L8" class="add-link hide-from-toc">L8</h3></td>
+        </tr><tr id="PixelFormatType.L8">
+            <td><h3 id="PixelFormatType.L8" class="add-link hide-from-toc">L8</h3></td>
             <td><code>112</code></td>
             <td><p>8bpp, Luminance-only (red, green and blue have identical values.)
 Compatible with VK_FORMAT_R8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.R8">
-<td><h3 id="PixelFormatType.R8" class="add-link hide-from-toc">R8</h3></td>
+        </tr><tr id="PixelFormatType.R8">
+            <td><h3 id="PixelFormatType.R8" class="add-link hide-from-toc">R8</h3></td>
             <td><code>113</code></td>
             <td><p>8bpp, Red-only (Green and Blue are to be interpreted as 0).
 Compatible with VK_FORMAT_R8_UNORM.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.R8G8">
-<td><h3 id="PixelFormatType.R8G8" class="add-link hide-from-toc">R8G8</h3></td>
+        </tr><tr id="PixelFormatType.R8G8">
+            <td><h3 id="PixelFormatType.R8G8" class="add-link hide-from-toc">R8G8</h3></td>
             <td><code>114</code></td>
             <td><p>16bpp RG, 1 plane. 8 bits R, 8 bits G.
 Compatible with VK_FORMAT_R8G8_UNORM.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.A2R10G10B10">
-<td><h3 id="PixelFormatType.A2R10G10B10" class="add-link hide-from-toc">A2R10G10B10</h3></td>
+        </tr><tr id="PixelFormatType.A2R10G10B10">
+            <td><h3 id="PixelFormatType.A2R10G10B10" class="add-link hide-from-toc">A2R10G10B10</h3></td>
             <td><code>115</code></td>
             <td><p>32bpp RGBA, 1 plane. 2 bits A, 10 bits R/G/B.
 Compatible with VK_FORMAT_A2R10G10B10_UNORM_PACK32.
 Compatible with ZX_PIXEL_FORMAT_ARGB_2_10_10_10.</p>
+
 </td>
-        </tr>
-        <tr id="PixelFormatType.A2B10G10R10">
-<td><h3 id="PixelFormatType.A2B10G10R10" class="add-link hide-from-toc">A2B10G10R10</h3></td>
+        </tr><tr id="PixelFormatType.A2B10G10R10">
+            <td><h3 id="PixelFormatType.A2B10G10R10" class="add-link hide-from-toc">A2B10G10R10</h3></td>
             <td><code>116</code></td>
             <td><p>32bpp BGRA, 1 plane. 2 bits A, 10 bits R/G/B.
 Compatible with VK_FORMAT_A2B10G10R10_UNORM_PACK32.
 Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
+
+
 
 
 ## **UNIONS**
+
 ### SecureMem_GetPhysicalSecureHeaps_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_GetPhysicalSecureHeaps_Result data-text="SecureMem_GetPhysicalSecureHeaps_Result"}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=48)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="SecureMem_GetPhysicalSecureHeaps_Result.response">
-<td><h3 id="SecureMem_GetPhysicalSecureHeaps_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SecureMem_GetPhysicalSecureHeaps_Result.response">
+            <td><h3 id="SecureMem_GetPhysicalSecureHeaps_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SecureMem_GetPhysicalSecureHeaps_Response'>SecureMem_GetPhysicalSecureHeaps_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="SecureMem_GetPhysicalSecureHeaps_Result.err">
-<td><h3 id="SecureMem_GetPhysicalSecureHeaps_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="SecureMem_GetPhysicalSecureHeaps_Result.err">
+            <td><h3 id="SecureMem_GetPhysicalSecureHeaps_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### SecureMem_SetPhysicalSecureHeaps_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_SetPhysicalSecureHeaps_Result data-text="SecureMem_SetPhysicalSecureHeaps_Result"}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=88)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="SecureMem_SetPhysicalSecureHeaps_Result.response">
-<td><h3 id="SecureMem_SetPhysicalSecureHeaps_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="SecureMem_SetPhysicalSecureHeaps_Result.response">
+            <td><h3 id="SecureMem_SetPhysicalSecureHeaps_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#SecureMem_SetPhysicalSecureHeaps_Response'>SecureMem_SetPhysicalSecureHeaps_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="SecureMem_SetPhysicalSecureHeaps_Result.err">
-<td><h3 id="SecureMem_SetPhysicalSecureHeaps_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="SecureMem_SetPhysicalSecureHeaps_Result.err">
+            <td><h3 id="SecureMem_SetPhysicalSecureHeaps_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
+
+
 
 
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=79">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
-                <td>
+            <td>
                     <code>576460752303423489</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=88">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
-                <td>
+            <td>
                     <code>576460752303423601</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=89">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
-                <td>
+            <td>
                     <code>576460752303427697</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER">
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=93">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
-                <td>
+            <td>
                     <code>576460752303435889</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER">
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=91">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
-                <td>
+            <td>
                     <code>576460752303431793</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=83">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
-                <td>
+            <td>
                     <code>576460752303427585</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER">
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=86">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
-                <td>
+            <td>
                     <code>576460752303431697</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=80">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
-                <td>
+            <td>
                     <code>576460752303423490</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=84">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
-                <td>
+            <td>
                     <code>576460752303427586</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
+    <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=71">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
-                <td>
+            <td>
                     <code>2048</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
+    <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=82">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
-                <td>
+            <td>
                     <code>576460752303427584</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
+    <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=69">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
-                <td>
+            <td>
                     <code>64</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
+    <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=67">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
-                <td>
+            <td>
                     <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
+    <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=73">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
-                <td>
+            <td>
                     <code>4096</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_TILED_HEADER_BIT">
+    <tr id="FORMAT_MODIFIER_ARM_TILED_HEADER_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=75">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
-                <td>
+            <td>
                     <code>8192</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
+    <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=65">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
-                <td>
+            <td>
                     <code>16</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL">
+    <tr id="FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=97">FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL</a></td>
-                <td>
+            <td>
                     <code>648518346341351425</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_INTEL_CCS_BIT">
+    <tr id="FORMAT_MODIFIER_INTEL_CCS_BIT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=42">FORMAT_MODIFIER_INTEL_CCS_BIT</a></td>
-                <td>
+            <td>
                     <code>16777216</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
+    <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=43">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
-                <td>
+            <td>
                     <code>72057594037927937</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
+    <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=45">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
-                <td>
+            <td>
                     <code>72057594037927939</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED_CCS">
+    <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED_CCS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=48">FORMAT_MODIFIER_INTEL_I915_YF_TILED_CCS</a></td>
-                <td>
+            <td>
                     <code>72057594054705155</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
+    <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=44">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
-                <td>
+            <td>
                     <code>72057594037927938</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED_CCS">
+    <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED_CCS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=47">FORMAT_MODIFIER_INTEL_I915_Y_TILED_CCS</a></td>
-                <td>
+            <td>
                     <code>72057594054705154</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_INVALID">
+    <tr id="FORMAT_MODIFIER_INVALID">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=31">FORMAT_MODIFIER_INVALID</a></td>
-                <td>
+            <td>
                     <code><a class='link' href='#FORMAT_MODIFIER_VALUE_RESERVED'>FORMAT_MODIFIER_VALUE_RESERVED</a></code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_LINEAR">
+    <tr id="FORMAT_MODIFIER_LINEAR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=33">FORMAT_MODIFIER_LINEAR</a></td>
-                <td>
+            <td>
                     <code>0</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_NONE">
+    <tr id="FORMAT_MODIFIER_NONE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=16">FORMAT_MODIFIER_NONE</a></td>
-                <td>
+            <td>
                     <code>0</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_VALUE_RESERVED">
+    <tr id="FORMAT_MODIFIER_VALUE_RESERVED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=29">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
-                <td>
+            <td>
                     <code>72057594037927935</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_VENDOR_AMD">
+    <tr id="FORMAT_MODIFIER_VENDOR_AMD">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=20">FORMAT_MODIFIER_VENDOR_AMD</a></td>
-                <td>
+            <td>
                     <code>144115188075855872</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_VENDOR_ARM">
+    <tr id="FORMAT_MODIFIER_VENDOR_ARM">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=26">FORMAT_MODIFIER_VENDOR_ARM</a></td>
-                <td>
+            <td>
                     <code>576460752303423488</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
+    <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=25">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
-                <td>
+            <td>
                     <code>504403158265495552</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_VENDOR_GOOGLE">
+    <tr id="FORMAT_MODIFIER_VENDOR_GOOGLE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=27">FORMAT_MODIFIER_VENDOR_GOOGLE</a></td>
-                <td>
+            <td>
                     <code>648518346341351424</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
+    <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=19">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
-                <td>
+            <td>
                     <code>72057594037927936</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_VENDOR_NONE">
+    <tr id="FORMAT_MODIFIER_VENDOR_NONE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=18">FORMAT_MODIFIER_VENDOR_NONE</a></td>
-                <td>
+            <td>
                     <code>0</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
+    <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=21">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
-                <td>
+            <td>
                     <code>216172782113783808</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
+    <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=23">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
-                <td>
+            <td>
                     <code>360287970189639680</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
+    <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=22">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
-                <td>
+            <td>
                     <code>288230376151711744</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
+    <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=24">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
-                <td>
+            <td>
                     <code>432345564227567616</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
+    <tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=8">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
-                <td>
+            <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
+    <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=11">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
-                <td>
+            <td>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED">
+    <tr id="MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=9">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
-                <td>
+            <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="MAX_COUNT_DUPLICATES">
+    <tr id="MAX_COUNT_DUPLICATES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=8">MAX_COUNT_DUPLICATES</a></td>
-                <td>
+            <td>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
+    <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=10">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
-                <td>
+            <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="MAX_HEAPS_COUNT">
+    <tr id="MAX_HEAPS_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=104">MAX_HEAPS_COUNT</a></td>
-                <td>
+            <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_BUFFER_USAGE_INDEX_BUFFER">
+    <tr id="VULKAN_BUFFER_USAGE_INDEX_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=64">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
-                <td>
+            <td>
                     <code>4194304</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_BUFFER_USAGE_INDIRECT_BUFFER">
+    <tr id="VULKAN_BUFFER_USAGE_INDIRECT_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=66">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
-                <td>
+            <td>
                     <code>16777216</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_BUFFER_USAGE_STORAGE_BUFFER">
+    <tr id="VULKAN_BUFFER_USAGE_STORAGE_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=63">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
-                <td>
+            <td>
                     <code>2097152</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER">
+    <tr id="VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=61">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
-                <td>
+            <td>
                     <code>524288</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_BUFFER_USAGE_TRANSFER_DST">
+    <tr id="VULKAN_BUFFER_USAGE_TRANSFER_DST">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=59">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
-                <td>
+            <td>
                     <code>131072</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_BUFFER_USAGE_TRANSFER_SRC">
+    <tr id="VULKAN_BUFFER_USAGE_TRANSFER_SRC">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=58">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
-                <td>
+            <td>
                     <code>65536</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_BUFFER_USAGE_UNIFORM_BUFFER">
+    <tr id="VULKAN_BUFFER_USAGE_UNIFORM_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=62">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
-                <td>
+            <td>
                     <code>1048576</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER">
+    <tr id="VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=60">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
-                <td>
+            <td>
                     <code>262144</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_BUFFER_USAGE_VERTEX_BUFFER">
+    <tr id="VULKAN_BUFFER_USAGE_VERTEX_BUFFER">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=65">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
-                <td>
+            <td>
                     <code>8388608</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT">
+    <tr id="VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=41">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
-                <td>
+            <td>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT">
+    <tr id="VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=44">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
-                <td>
+            <td>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_IMAGE_USAGE_SAMPLED">
+    <tr id="VULKAN_IMAGE_USAGE_SAMPLED">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=39">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
-                <td>
+            <td>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT">
+    <tr id="VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=42">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
-                <td>
+            <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_IMAGE_USAGE_STORAGE">
+    <tr id="VULKAN_IMAGE_USAGE_STORAGE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=40">VULKAN_IMAGE_USAGE_STORAGE</a></td>
-                <td>
+            <td>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_IMAGE_USAGE_TRANSFER_DST">
+    <tr id="VULKAN_IMAGE_USAGE_TRANSFER_DST">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=38">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
-                <td>
+            <td>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_IMAGE_USAGE_TRANSFER_SRC">
+    <tr id="VULKAN_IMAGE_USAGE_TRANSFER_SRC">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=37">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
-                <td>
+            <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT">
+    <tr id="VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=43">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
-                <td>
+            <td>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="cpuUsageRead">
+    <tr id="cpuUsageRead">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=28">cpuUsageRead</a></td>
-                <td>
+            <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="cpuUsageReadOften">
+    <tr id="cpuUsageReadOften">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=29">cpuUsageReadOften</a></td>
-                <td>
+            <td>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="cpuUsageWrite">
+    <tr id="cpuUsageWrite">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=30">cpuUsageWrite</a></td>
-                <td>
+            <td>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="cpuUsageWriteOften">
+    <tr id="cpuUsageWriteOften">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=31">cpuUsageWriteOften</a></td>
-                <td>
+            <td>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="displayUsageCursor">
+    <tr id="displayUsageCursor">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=70">displayUsageCursor</a></td>
-                <td>
+            <td>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="displayUsageLayer">
+    <tr id="displayUsageLayer">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=69">displayUsageLayer</a></td>
-                <td>
+            <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="noneUsage">
+    <tr id="noneUsage">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=24">noneUsage</a></td>
-                <td>
+            <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="videoUsageCapture">
+    <tr id="videoUsageCapture">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=79">videoUsageCapture</a></td>
-                <td>
+            <td>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="videoUsageDecryptorOutput">
+    <tr id="videoUsageDecryptorOutput">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=92">videoUsageDecryptorOutput</a></td>
-                <td>
+            <td>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="videoUsageHwDecoder">
+    <tr id="videoUsageHwDecoder">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=74">videoUsageHwDecoder</a></td>
-                <td>
+            <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="videoUsageHwDecoderInternal">
+    <tr id="videoUsageHwDecoderInternal">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=96">videoUsageHwDecoderInternal</a></td>
-                <td>
+            <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="videoUsageHwEncoder">
+    <tr id="videoUsageHwEncoder">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=75">videoUsageHwEncoder</a></td>
-                <td>
+            <td>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="videoUsageHwProtected">
+    <tr id="videoUsageHwProtected">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=78">videoUsageHwProtected</a></td>
-                <td>
+            <td>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="vulkanUsageColorAttachment">
+    <tr id="vulkanUsageColorAttachment">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=51">vulkanUsageColorAttachment</a></td>
-                <td>
+            <td>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="vulkanUsageInputAttachment">
+    <tr id="vulkanUsageInputAttachment">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=54">vulkanUsageInputAttachment</a></td>
-                <td>
+            <td>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="vulkanUsageSampled">
+    <tr id="vulkanUsageSampled">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=49">vulkanUsageSampled</a></td>
-                <td>
+            <td>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="vulkanUsageStencilAttachment">
+    <tr id="vulkanUsageStencilAttachment">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=52">vulkanUsageStencilAttachment</a></td>
-                <td>
+            <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="vulkanUsageStorage">
+    <tr id="vulkanUsageStorage">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=50">vulkanUsageStorage</a></td>
-                <td>
+            <td>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="vulkanUsageTransferDst">
+    <tr id="vulkanUsageTransferDst">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=48">vulkanUsageTransferDst</a></td>
-                <td>
+            <td>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="vulkanUsageTransferSrc">
+    <tr id="vulkanUsageTransferSrc">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=47">vulkanUsageTransferSrc</a></td>
-                <td>
+            <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="vulkanUsageTransientAttachment">
+    <tr id="vulkanUsageTransientAttachment">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/usages.fidl;l=53">vulkanUsageTransientAttachment</a></td>
-                <td>
+            <td>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
+    
 </table>
+
+
 

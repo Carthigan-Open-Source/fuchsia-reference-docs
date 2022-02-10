@@ -1,32 +1,42 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
+
 # fuchsia.element
 
+
+
 ## **PROTOCOLS**
+
 ## AnnotationController {#AnnotationController}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=67)*
+
 <p>An interface to create, read, update, and delete annotations,
 typically on an element or its view.</p>
+
+
 ### GetAnnotations {#AnnotationController.GetAnnotations}
 
 <p>Returns the current <code>Annotations</code> for the element.</p>
 <ul>
 <li>error <code>GetAnnotationsError</code> if the annotations could not be returned.</li>
 </ul>
+
+
 #### Request {#AnnotationController.GetAnnotations_Request}
 &lt;EMPTY&gt;
+
 
 #### Response {#AnnotationController.GetAnnotations_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_GetAnnotations_Result'>AnnotationController_GetAnnotations_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### UpdateAnnotations {#AnnotationController.UpdateAnnotations}
 
 <p>Adds, updates, and removes annotations.</p>
@@ -51,35 +61,37 @@ both <code>annotations_to_set</code> and <code>annotations_to_delete</code>.</li
 <li>error <code>UpdateAnnotationsError.TOO_MANY_ANNOTATIONS</code> if the operation results
 in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
 </ul>
+
+
 #### Request {#AnnotationController.UpdateAnnotations_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>annotations_to_set</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>annotations_to_delete</code></td>
             <td>
                 <code><a class='link' href='#AnnotationKeys'>AnnotationKeys</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#AnnotationController.UpdateAnnotations_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_UpdateAnnotations_Result'>AnnotationController_UpdateAnnotations_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ## Controller {#Controller}
 *Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=105)*
+
 <p>An interface that gives clients of <code>Manager</code> (element proposers) control
 over the proposed element's lifecycle and annotations.</p>
 <h2>Lifecycle</h2>
@@ -87,25 +99,30 @@ over the proposed element's lifecycle and annotations.</p>
 remains in the session and is not destroyed. Once <code>Controller</code> is closed,
 the element and its component will be terminated. The element may also terminate
 itself, which will cause <code>Controller</code> to close.</p>
+
+
 ### GetAnnotations {#Controller.GetAnnotations}
 
 <p>Returns the current <code>Annotations</code> for the element.</p>
 <ul>
 <li>error <code>GetAnnotationsError</code> if the annotations could not be returned.</li>
 </ul>
+
+
 #### Request {#Controller.GetAnnotations_Request}
 &lt;EMPTY&gt;
+
 
 #### Response {#Controller.GetAnnotations_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_GetAnnotations_Result'>AnnotationController_GetAnnotations_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### UpdateAnnotations {#Controller.UpdateAnnotations}
 
 <p>Adds, updates, and removes annotations.</p>
@@ -130,40 +147,44 @@ both <code>annotations_to_set</code> and <code>annotations_to_delete</code>.</li
 <li>error <code>UpdateAnnotationsError.TOO_MANY_ANNOTATIONS</code> if the operation results
 in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
 </ul>
+
+
 #### Request {#Controller.UpdateAnnotations_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>annotations_to_set</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>annotations_to_delete</code></td>
             <td>
                 <code><a class='link' href='#AnnotationKeys'>AnnotationKeys</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#Controller.UpdateAnnotations_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_UpdateAnnotations_Result'>AnnotationController_UpdateAnnotations_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ## GraphicalPresenter {#GraphicalPresenter}
 *Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=16)*
+
 <p>An interface used to present graphical views.</p>
 <p>The <code>GraphicalPresenter</code> protocol is typically implemented by a session component or
 its child that presents element views.</p>
 <p>The presented views can be annotated with <code>fuchsia.element.Annotations</code> to communicate
 presentation properties to the <code>GraphicalPresenter</code>.</p>
+
+
 ### PresentView {#GraphicalPresenter.PresentView}
 
 <p>Presents the view described by <code>view_spec</code>.</p>
@@ -192,41 +213,42 @@ set, error <code>PresentViewError.INVALID_ARGS</code> is thrown.</li>
 <code>spec.view_ref</code> are missing or invalid</li>
 <li>error <code>PresentViewError</code> if the view could not be presented</li>
 </ul>
+
+
 #### Request {#GraphicalPresenter.PresentView_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>view_spec</code></td>
             <td>
                 <code><a class='link' href='#ViewSpec'>ViewSpec</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>annotation_controller</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController'>AnnotationController</a>?</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>view_controller_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#ViewController'>ViewController</a>&gt;?</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#GraphicalPresenter.PresentView_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#GraphicalPresenter_PresentView_Result'>GraphicalPresenter_PresentView_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ## Manager {#Manager}
 *Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=25)*
+
 <p>An interface used to add elements to a session.</p>
 <p>An <em>element</em> is a component that is expected to be instantiated as a child
 of the session and to interact with the user in some way. An <em>element proposer</em>
@@ -239,6 +261,8 @@ When it receives the command, the element proposer proposes to add an
 element to the session via the <code>Manager</code> protocol. Similarly,
 the element proposer may be part of an interactive user interface that
 proposes elements based on user input.</p>
+
+
 ### ProposeElement {#Manager.ProposeElement}
 
 <p>Proposes to add an element to the session.</p>
@@ -289,35 +313,37 @@ if <code>spec.arguments</code>:</li>
 </ul>
 </li>
 </ul>
+
+
 #### Request {#Manager.ProposeElement_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>spec</code></td>
             <td>
                 <code><a class='link' href='#Spec'>Spec</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>controller</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Controller'>Controller</a>&gt;?</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#Manager.ProposeElement_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Manager_ProposeElement_Result'>Manager_ProposeElement_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ## ViewController {#ViewController}
 *Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=106)*
+
 <p>An interface that gives clients of <code>GraphicalPresenter</code> control over a view
 that was presented.</p>
 <h2>Lifecycle</h2>
@@ -332,6 +358,8 @@ component once the <code>ViewController</code> is closed.</p>
 <ul>
 <li><code>ZX_OK</code> when the view is dismissed</li>
 </ul>
+
+
 ### Dismiss {#ViewController.Dismiss}
 
 <p>Instructs the presenter to dismiss the associated view.</p>
@@ -339,70 +367,94 @@ component once the <code>ViewController</code> is closed.</p>
 <code>ZX_OK</code> epitaph once any exit animation has been performed, the
 view/view holder connection has been severed, and the component
 instance serving the view can be terminated.</p>
+
+
 #### Request {#ViewController.Dismiss_Request}
 &lt;EMPTY&gt;
+
+
 
 ### OnPresented {#ViewController.OnPresented}
 
 <p>Informs the view controller that the view was presented successfully.</p>
 
+
+
+
 #### Response {#ViewController.OnPresented_Response}
 &lt;EMPTY&gt;
 
+
+
 ## **STRUCTS**
+
 ### Annotation [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Annotation data-text="Annotation"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=51)*
+
 <p>An annotation defined dynamically by key/value pair.</p>
 <p>The Session Framework does not constrain the contents of <code>key</code> and <code>value</code>
 in any way. Cooperating components that exchange annotations must define
 and validate annotation entries based on their own conventions.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Annotation.key">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
             <td><code>key</code></td>
             <td>
                 <code><a class='link' href='#AnnotationKey'>AnnotationKey</a></code>
             </td>
             <td><p>An identfier for this annotation.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="Annotation.value">
+        </tr><tr id="Annotation.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#AnnotationValue'>AnnotationValue</a></code>
             </td>
             <td><p>The content of this annotation.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
+
 ### AnnotationController_GetAnnotations_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AnnotationController_GetAnnotations_Response data-text="AnnotationController_GetAnnotations_Response"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=99)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="AnnotationController_GetAnnotations_Response.annotations">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AnnotationController_GetAnnotations_Response.annotations">
             <td><code>annotations</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### AnnotationController_UpdateAnnotations_Response  {#AnnotationController_UpdateAnnotations_Response data-text="AnnotationController_UpdateAnnotations_Response"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=94)*
 
+
+
+
 &lt;EMPTY&gt;
+
 ### AnnotationKey  {#AnnotationKey data-text="AnnotationKey"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=16)*
+
 <p>The key of an <a class='link' href='../fuchsia.element/'>fuchsia.element</a>/<a class='link' href='../fuchsia.element/#Annotation'>Annotation</a>.</p>
 
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="AnnotationKey.namespace">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AnnotationKey.namespace">
             <td><code>namespace</code></td>
             <td>
                 <code>string[128]</code>
@@ -417,190 +469,223 @@ to its implementation.</p>
 annotations common across many products and session components.</p>
 <p>To ensure compatibility, clients should use a unique namespace,
 like a UUID or the client's component URL, when introducing new keys.</p>
+
 </td>
             <td>No default</td>
-        </tr>
-        <tr id="AnnotationKey.value">
+        </tr><tr id="AnnotationKey.value">
             <td><code>value</code></td>
             <td>
                 <code>string[128]</code>
             </td>
             <td><p>An identifier for this annotation, uniquely identifying the annotation
 within <code>namespace</code>.</p>
+
 </td>
             <td>No default</td>
         </tr>
 </table>
+
 ### GraphicalPresenter_PresentView_Response  {#GraphicalPresenter_PresentView_Response data-text="GraphicalPresenter_PresentView_Response"}
 *Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=50)*
 
+
+
+
 &lt;EMPTY&gt;
+
 ### Manager_ProposeElement_Response  {#Manager_ProposeElement_Response data-text="Manager_ProposeElement_Response"}
 *Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=69)*
 
+
+
+
 &lt;EMPTY&gt;
 
+
+
 ## **ENUMS**
+
 ### GetAnnotationsError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GetAnnotationsError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=115)*
+
 <p>An error returned from <code>ElementController/GetAnnotations</code>.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="GetAnnotationsError.BUFFER_READ_FAILED">
-<td><h3 id="GetAnnotationsError.BUFFER_READ_FAILED" class="add-link hide-from-toc">BUFFER_READ_FAILED</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GetAnnotationsError.BUFFER_READ_FAILED">
+            <td><h3 id="GetAnnotationsError.BUFFER_READ_FAILED" class="add-link hide-from-toc">BUFFER_READ_FAILED</h3></td>
             <td><code>1</code></td>
             <td><p>The <code>AnnotationValue.buffer</code> of an annotation could not be read.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### PresentViewError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PresentViewError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=54)*
+
 <p>An error returned when <code>GraphicalPresenter</code> fails to present a view.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="PresentViewError.INVALID_ARGS">
-<td><h3 id="PresentViewError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PresentViewError.INVALID_ARGS">
+            <td><h3 id="PresentViewError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>1</code></td>
             <td><p>The provided <code>ViewSpec</code> is malformed.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### ProposeElementError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProposeElementError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=88)*
+
 <p>Errors that can be returned when attempting to add elements to a session.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ProposeElementError.INVALID_ARGS">
-<td><h3 id="ProposeElementError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProposeElementError.INVALID_ARGS">
+            <td><h3 id="ProposeElementError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>1</code></td>
             <td><p>The element spec was malformed.</p>
+
 </td>
-        </tr>
-        <tr id="ProposeElementError.NOT_FOUND">
-<td><h3 id="ProposeElementError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
+        </tr><tr id="ProposeElementError.NOT_FOUND">
+            <td><h3 id="ProposeElementError.NOT_FOUND" class="add-link hide-from-toc">NOT_FOUND</h3></td>
             <td><code>2</code></td>
             <td><p>The element's component URL could not be resolved.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### UpdateAnnotationsError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UpdateAnnotationsError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=105)*
+
 <p>An error returned from <code>AnnotationController/UpdateAnnotations</code></p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="UpdateAnnotationsError.INVALID_ARGS">
-<td><h3 id="UpdateAnnotationsError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UpdateAnnotationsError.INVALID_ARGS">
+            <td><h3 id="UpdateAnnotationsError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>1</code></td>
             <td><p>The arguments passed to <code>UpdateAnnotations</code> are malformed.</p>
+
 </td>
-        </tr>
-        <tr id="UpdateAnnotationsError.TOO_MANY_ANNOTATIONS">
-<td><h3 id="UpdateAnnotationsError.TOO_MANY_ANNOTATIONS" class="add-link hide-from-toc">TOO_MANY_ANNOTATIONS</h3></td>
+        </tr><tr id="UpdateAnnotationsError.TOO_MANY_ANNOTATIONS">
+            <td><h3 id="UpdateAnnotationsError.TOO_MANY_ANNOTATIONS" class="add-link hide-from-toc">TOO_MANY_ANNOTATIONS</h3></td>
             <td><code>2</code></td>
             <td><p>The total number of annotations will exceed <a class='link' href='#MAX_ANNOTATIONS_PER_ELEMENT'>MAX_ANNOTATIONS_PER_ELEMENT</a>
 as a result of updating the annotations.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ## **TABLES**
+
 ### Spec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Spec data-text="Spec"}
 
 
 *Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=73)*
+
 <p>Description of an element to be added to a session.</p>
+
+
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Spec.component_url">
-<td><h3 id="Spec.component_url" class="add-link hide-from-toc">1</h3></td>
+    <tr id="Spec.component_url">
+            <td><h3 id="Spec.component_url" class="add-link hide-from-toc">1</h3></td>
             <td><code>component_url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td><p>The component URL of the element. Required.</p>
+
 </td>
-        </tr>
-        <tr id="Spec.annotations">
-<td><h3 id="Spec.annotations" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="Spec.annotations">
+            <td><h3 id="Spec.annotations" class="add-link hide-from-toc">2</h3></td>
             <td><code>annotations</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
             <td><p>Initial annotations on the element. Required, but can be an empty vector.</p>
+
 </td>
-        </tr>
-        <tr id="Spec.additional_services">
-<td><h3 id="Spec.additional_services" class="add-link hide-from-toc">3</h3></td>
+        </tr><tr id="Spec.additional_services">
+            <td><h3 id="Spec.additional_services" class="add-link hide-from-toc">3</h3></td>
             <td><code>additional_services</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList'>ServiceList</a></code>
             </td>
             <td><p>A list of services passed to the Element. Optional.</p>
+
 </td>
-        </tr>
-        <tr id="Spec.arguments">
-<td><h3 id="Spec.arguments" class="add-link hide-from-toc">4</h3></td>
+        </tr><tr id="Spec.arguments">
+            <td><h3 id="Spec.arguments" class="add-link hide-from-toc">4</h3></td>
             <td><code>arguments</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
             <td><p>Arguments provided to the component. Optional.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### ViewSpec [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ViewSpec data-text="ViewSpec"}
 
 
 *Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=60)*
+
 <p>A description of a view that can be presented by a <code>GraphicalPresenter</code>.</p>
+
+
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ViewSpec.view_holder_token">
-<td><h3 id="ViewSpec.view_holder_token" class="add-link hide-from-toc">1</h3></td>
+    <tr id="ViewSpec.view_holder_token">
+            <td><h3 id="ViewSpec.view_holder_token" class="add-link hide-from-toc">1</h3></td>
             <td><code>view_holder_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
             </td>
             <td><p>The view holder token for the presented Gfx view. Must be unset for
 Flatland views.</p>
+
 </td>
-        </tr>
-        <tr id="ViewSpec.view_ref">
-<td><h3 id="ViewSpec.view_ref" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="ViewSpec.view_ref">
+            <td><h3 id="ViewSpec.view_ref" class="add-link hide-from-toc">2</h3></td>
             <td><code>view_ref</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
             <td><p>The <code>ViewRef</code> of the presented Gfx view. Must be unset for Flatland
 views.</p>
+
 </td>
-        </tr>
-        <tr id="ViewSpec.viewport_creation_token">
-<td><h3 id="ViewSpec.viewport_creation_token" class="add-link hide-from-toc">4</h3></td>
+        </tr><tr id="ViewSpec.viewport_creation_token">
+            <td><h3 id="ViewSpec.viewport_creation_token" class="add-link hide-from-toc">4</h3></td>
             <td><code>viewport_creation_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
             </td>
             <td><p>The viewport creation token for the presented Flatland view. Must be
 unset for Gfx views.</p>
+
 </td>
-        </tr>
-        <tr id="ViewSpec.annotations">
-<td><h3 id="ViewSpec.annotations" class="add-link hide-from-toc">3</h3></td>
+        </tr><tr id="ViewSpec.annotations">
+            <td><h3 id="ViewSpec.annotations" class="add-link hide-from-toc">3</h3></td>
             <td><code>annotations</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
@@ -614,169 +699,194 @@ component uses <code>ElementManager</code> to add an element to the session, and
 an annotation, the presenter can expect that annotation to be passed back in
 <code>ViewSpec.annotations</code> for the associated view.</p>
 <p>Optional.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ## **UNIONS**
+
 ### AnnotationController_GetAnnotations_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AnnotationController_GetAnnotations_Result data-text="AnnotationController_GetAnnotations_Result"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=99)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="AnnotationController_GetAnnotations_Result.response">
-<td><h3 id="AnnotationController_GetAnnotations_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationController_GetAnnotations_Result.response">
+            <td><h3 id="AnnotationController_GetAnnotations_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_GetAnnotations_Response'>AnnotationController_GetAnnotations_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="AnnotationController_GetAnnotations_Result.err">
-<td><h3 id="AnnotationController_GetAnnotations_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="AnnotationController_GetAnnotations_Result.err">
+            <td><h3 id="AnnotationController_GetAnnotations_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetAnnotationsError'>GetAnnotationsError</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### AnnotationController_UpdateAnnotations_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AnnotationController_UpdateAnnotations_Result data-text="AnnotationController_UpdateAnnotations_Result"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=94)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="AnnotationController_UpdateAnnotations_Result.response">
-<td><h3 id="AnnotationController_UpdateAnnotations_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationController_UpdateAnnotations_Result.response">
+            <td><h3 id="AnnotationController_UpdateAnnotations_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_UpdateAnnotations_Response'>AnnotationController_UpdateAnnotations_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="AnnotationController_UpdateAnnotations_Result.err">
-<td><h3 id="AnnotationController_UpdateAnnotations_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="AnnotationController_UpdateAnnotations_Result.err">
+            <td><h3 id="AnnotationController_UpdateAnnotations_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateAnnotationsError'>UpdateAnnotationsError</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### AnnotationValue [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AnnotationValue data-text="AnnotationValue"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=41)*
+
 <p>The value of an <a class='link' href='../fuchsia.element/'>fuchsia.element</a>/<a class='link' href='../fuchsia.element/#Annotation'>Annotation</a>.</p>
 <p>The actual field used depends on the type of annotation.</p>
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="AnnotationValue.text">
-<td><h3 id="AnnotationValue.text" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="AnnotationValue.text">
+            <td><h3 id="AnnotationValue.text" class="add-link hide-from-toc">1</h3></td>
             <td><code>text</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="AnnotationValue.buffer">
-<td><h3 id="AnnotationValue.buffer" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="AnnotationValue.buffer">
+            <td><h3 id="AnnotationValue.buffer" class="add-link hide-from-toc">2</h3></td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### GraphicalPresenter_PresentView_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#GraphicalPresenter_PresentView_Result data-text="GraphicalPresenter_PresentView_Result"}
 *Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=50)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="GraphicalPresenter_PresentView_Result.response">
-<td><h3 id="GraphicalPresenter_PresentView_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="GraphicalPresenter_PresentView_Result.response">
+            <td><h3 id="GraphicalPresenter_PresentView_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#GraphicalPresenter_PresentView_Response'>GraphicalPresenter_PresentView_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="GraphicalPresenter_PresentView_Result.err">
-<td><h3 id="GraphicalPresenter_PresentView_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="GraphicalPresenter_PresentView_Result.err">
+            <td><h3 id="GraphicalPresenter_PresentView_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PresentViewError'>PresentViewError</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### Manager_ProposeElement_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_ProposeElement_Result data-text="Manager_ProposeElement_Result"}
 *Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=69)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Manager_ProposeElement_Result.response">
-<td><h3 id="Manager_ProposeElement_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Manager_ProposeElement_Result.response">
+            <td><h3 id="Manager_ProposeElement_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Manager_ProposeElement_Response'>Manager_ProposeElement_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="Manager_ProposeElement_Result.err">
-<td><h3 id="Manager_ProposeElement_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="Manager_ProposeElement_Result.err">
+            <td><h3 id="Manager_ProposeElement_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ProposeElementError'>ProposeElementError</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
+
+
 
 
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="MAX_ANNOTATIONS_PER_ELEMENT">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ANNOTATIONS_PER_ELEMENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=13">MAX_ANNOTATIONS_PER_ELEMENT</a></td>
-                <td>
+            <td>
                     <code>1024</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of annotations for a single element or view.</p>
+
 </td>
         </tr>
-        <tr id="MAX_ANNOTATION_KEY_NAMESPACE_SIZE">
+    <tr id="MAX_ANNOTATION_KEY_NAMESPACE_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=9">MAX_ANNOTATION_KEY_NAMESPACE_SIZE</a></td>
-                <td>
+            <td>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of <code>AnnotationKey.namespace</code>.</p>
+
 </td>
         </tr>
-        <tr id="MAX_ANNOTATION_KEY_VALUE_SIZE">
+    <tr id="MAX_ANNOTATION_KEY_VALUE_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=11">MAX_ANNOTATION_KEY_VALUE_SIZE</a></td>
-                <td>
+            <td>
                     <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum length of <code>AnnotationKey.value</code>.</p>
+
 </td>
         </tr>
+    
 </table>
+
+
 
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="AnnotationKeys">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AnnotationKeys">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=63">AnnotationKeys</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_ANNOTATIONS_PER_ELEMENT'>MAX_ANNOTATIONS_PER_ELEMENT</a></code>]</td>
             <td><p>A list of annotation keys.</p>
+
 </td>
-        </tr>
-        <tr id="Annotations">
+        </tr><tr id="Annotations">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=60">Annotations</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_ANNOTATIONS_PER_ELEMENT'>MAX_ANNOTATIONS_PER_ELEMENT</a></code>]</td>
             <td><p>A list of annotations on an element.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+

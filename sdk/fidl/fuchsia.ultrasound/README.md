@@ -1,11 +1,18 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
+
 # fuchsia.ultrasound
 
+
+
 ## **PROTOCOLS**
+
 ## Factory {#Factory}
 *Defined in [fuchsia.ultrasound/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ultrasound/factory.fidl;l=10)*
+
+
+
 ### CreateCapturer {#Factory.CreateCapturer}
 
 <p>Creates a new <code>fuchsia.media.AudioCapturer</code> that is capable of capturing audio in
@@ -32,33 +39,34 @@ configurable, but instead returned from <code>CreateCapturer</code>.</p>
 configurable, but instead returned from <code>CreateCapturer</code>.</p>
 </li>
 </ul>
+
+
 #### Request {#Factory.CreateCapturer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioCapturer'>AudioCapturer</a>&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#Factory.CreateCapturer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>reference_clock</code></td>
             <td>
                 <code>handle&lt;clock&gt;</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>stream_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioStreamType'>AudioStreamType</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### CreateRenderer {#Factory.CreateRenderer}
 
 <p>Creates a new <code>fuchsia.media.AudioRenderer</code> that is capable of producing audio in
@@ -85,33 +93,41 @@ configurable, but instead returned from <code>CreateRenderer</code>.</p>
 configurable, but instead returned from <code>CreateRenderer</code>.</p>
 </li>
 </ul>
+
+
 #### Request {#Factory.CreateRenderer_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>renderer</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderer'>AudioRenderer</a>&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#Factory.CreateRenderer_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>reference_clock</code></td>
             <td>
                 <code>handle&lt;clock&gt;</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>stream_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioStreamType'>AudioStreamType</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
+
+
+
+
+
+
 
 
 

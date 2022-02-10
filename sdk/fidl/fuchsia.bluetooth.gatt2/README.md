@@ -1,12 +1,19 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
+
 # fuchsia.bluetooth.gatt2
 
+
+
 ## **PROTOCOLS**
+
 ## CharacteristicNotifier {#CharacteristicNotifier}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=32)*
+
 <p>Listens to characteristic notifications &amp; indications.</p>
+
+
 ### OnNotification {#CharacteristicNotifier.OnNotification}
 
 <p>Called when a characteristic value notification or indication is
@@ -18,21 +25,27 @@ received from the server.</p>
 <li>response An empty response should be sent immediately as an
 acknowledgement that the notification was received (for flow control).</li>
 </ul>
+
+
 #### Request {#CharacteristicNotifier.OnNotification_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#ReadValue'>ReadValue</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#CharacteristicNotifier.OnNotification_Response}
 &lt;EMPTY&gt;
+
 ## Client {#Client}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=188)*
+
+
+
 ### ConnectToService {#Client.ConnectToService}
 
 <p>Connects the RemoteService with the given identifier. Only 1 connection
@@ -46,22 +59,24 @@ reason.</p>
 <li>error Returns a <code>ZX_ERR_NOT_CONNECTED</code> if the peer disconnects.</li>
 <li>error Returns a <code>ZX_ERR_ALREADY_EXISTS</code> if the service is already connected.</li>
 </ul>
+
+
 #### Request {#Client.ConnectToService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>service</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#RemoteService'>RemoteService</a>&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### WatchServices {#Client.WatchServices}
 
@@ -92,36 +107,40 @@ be present in <code>removed</code>, not <code>updated</code>.</li>
 <li>response <code>removed</code> the handles of the services that have been removed
 since the last call to WatchServices().</li>
 </ul>
+
+
 #### Request {#Client.WatchServices_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>uuids</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#Client.WatchServices_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>updated</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ServiceInfo'>ServiceInfo</a>&gt;[65535]</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>removed</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Handle'>Handle</a>&gt;[65535]</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ## LocalService {#LocalService}
 *Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=42)*
+
 <p>Interface for serving a local GATT service.</p>
+
+
 ### CharacteristicConfiguration {#LocalService.CharacteristicConfiguration}
 
 <p>This notifies the current configuration of a particular characteristic/descriptor for a
@@ -140,37 +159,37 @@ should not rely on this state being persisted indefinitely by the Bluetooth stac
 <ul>
 <li>response empty Returns nothing to acknowledge the characteristic configuration.</li>
 </ul>
+
+
 #### Request {#LocalService.CharacteristicConfiguration_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>peer_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>notify</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>indicate</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#LocalService.CharacteristicConfiguration_Response}
 &lt;EMPTY&gt;
+
 ### OnIndicateValue {#LocalService.OnIndicateValue}
 
 <p>This event is used to send an indication to a peer. Indications should be used instead of
@@ -192,22 +211,24 @@ wishes to receive indication confirmations on a per-peer basis, they should send
 event with a single PeerId in <code>update.peer_ids</code>.</li>
 </ul>
 
+
+
+
 #### Response {#LocalService.OnIndicateValue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>update</code></td>
             <td>
                 <code><a class='link' href='#ValueChangedParameters'>ValueChangedParameters</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>confirmation</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### OnNotifyValue {#LocalService.OnNotifyValue}
 
 <p>This event is used to send a notification to a peer. Notifications should be used instead of
@@ -219,24 +240,31 @@ stack will track this configuration for the lifetime of the service.</p>
 method and send at most that many <code>OnNotifyValue</code> and <code>OnIndicateValue</code> events. If more
 events are sent than available credits, the protocol will be closed.</p>
 
+
+
+
 #### Response {#LocalService.OnNotifyValue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>update</code></td>
             <td>
                 <code><a class='link' href='#ValueChangedParameters'>ValueChangedParameters</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### OnSupressDiscovery {#LocalService.OnSupressDiscovery}
 
 <p>After this event, new peers will no longer be able to discover the service, although open
 connections to existing peer GATT clients will not be closed. This should be sent once per
 service lifetime; sending more than once will close the protocol.</p>
 
+
+
+
 #### Response {#LocalService.OnSupressDiscovery_Response}
 &lt;EMPTY&gt;
+
 ### ReadValue {#LocalService.ReadValue}
 
 <p>Called when a peer requests to read the value of a characteristic or descriptor. It is
@@ -252,54 +280,57 @@ guaranteed that the peer satisfies the permssions associated with this attribute
 <ul>
 <li>error See <code>gatt2.Error</code> documentation for possible errors.</li>
 </ul>
+
+
 #### Request {#LocalService.ReadValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>peer_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>offset</code></td>
             <td>
                 <code>int32</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#LocalService.ReadValue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#LocalService_ReadValue_Result'>LocalService_ReadValue_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### ValueChangedCredit {#LocalService.ValueChangedCredit}
 
 <p>Add credit for sending indications and notifications.  Implementors must keep track of the
 available credit they have.  For each credit the implementor can send exactly one
 OnNotifyValue or OnIndicateValue event.</p>
+
+
 #### Request {#LocalService.ValueChangedCredit_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>additional_credit</code></td>
             <td>
                 <code>uint8</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ### WriteValue {#LocalService.WriteValue}
 
@@ -315,46 +346,54 @@ as confirmation.</li>
 <ul>
 <li>error See <code>gatt2.Error</code> documentation for possible errors.</li>
 </ul>
+
+
 #### Request {#LocalService.WriteValue_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>params</code></td>
             <td>
                 <code><a class='link' href='#WriteValueParameters'>WriteValueParameters</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#LocalService.WriteValue_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#LocalService_WriteValue_Result'>LocalService_WriteValue_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ## RemoteService {#RemoteService}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=44)*
+
+
+
 ### DiscoverCharacteristics {#RemoteService.DiscoverCharacteristics}
 
 <p>Returns the characteristics and characteristic descriptors that belong to
 this service.</p>
+
+
 #### Request {#RemoteService.DiscoverCharacteristics_Request}
 &lt;EMPTY&gt;
+
 
 #### Response {#RemoteService.DiscoverCharacteristics_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>characteristics</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;[32767]</code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### ReadByType {#RemoteService.ReadByType}
 
 <p>Reads characteristics and descriptors with the given <code>uuid</code>.</p>
@@ -378,27 +417,29 @@ individually after performing discovery.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error not specific to
 a single result.</li>
 </ul>
+
+
 #### Request {#RemoteService.ReadByType_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>uuid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#RemoteService.ReadByType_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadByType_Result'>RemoteService_ReadByType_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### ReadCharacteristic {#RemoteService.ReadCharacteristic}
 
 <p>Reads the value of a characteristic with the given <code>handle</code>.</p>
@@ -416,33 +457,34 @@ a single result.</li>
 rejects the read request.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
+
+
 #### Request {#RemoteService.ReadCharacteristic_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#ReadOptions'>ReadOptions</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#RemoteService.ReadCharacteristic_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadCharacteristic_Result'>RemoteService_ReadCharacteristic_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### ReadDescriptor {#RemoteService.ReadDescriptor}
 
 <p>Reads the value of the characteristic descriptor with <code>handle</code> and
@@ -461,33 +503,34 @@ returns it in the reply.</p>
 rejects the read request.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
+
+
 #### Request {#RemoteService.ReadDescriptor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#ReadOptions'>ReadOptions</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#RemoteService.ReadDescriptor_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadDescriptor_Result'>RemoteService_ReadDescriptor_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### RegisterCharacteristicNotifier {#RemoteService.RegisterCharacteristicNotifier}
 
 <p>Subscribe to notifications &amp; indications from the characteristic with
@@ -519,33 +562,34 @@ notifications or indications.</li>
 <li>error Returns a <code>WRITE_NOT_PERMITTED</code>  or <code>INSUFFICIENT_*</code>for a
 descriptor write error.</li>
 </ul>
+
+
 #### Request {#RemoteService.RegisterCharacteristicNotifier_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>notifier</code></td>
             <td>
                 <code><a class='link' href='#CharacteristicNotifier'>CharacteristicNotifier</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#RemoteService.RegisterCharacteristicNotifier_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_RegisterCharacteristicNotifier_Result'>RemoteService_RegisterCharacteristicNotifier_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### WriteCharacteristic {#RemoteService.WriteCharacteristic}
 
 <p>Writes <code>value</code> to the characteristic with <code>handle</code> using the provided
@@ -569,39 +613,39 @@ received from the server (or immediately if
 rejects the write request with a reason.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
+
+
 #### Request {#RemoteService.WriteCharacteristic_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[512]</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#WriteOptions'>WriteOptions</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#RemoteService.WriteCharacteristic_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_WriteCharacteristic_Result'>RemoteService_WriteCharacteristic_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### WriteDescriptor {#RemoteService.WriteDescriptor}
 
 <p>Writes <code>value</code> to the characteristic descriptor with <code>handle</code>.
@@ -626,41 +670,44 @@ Characteristic Configuration descriptor).</li>
 rejects the write with a reason.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
+
+
 #### Request {#RemoteService.WriteDescriptor_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[512]</code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#WriteOptions'>WriteOptions</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#RemoteService.WriteDescriptor_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_WriteDescriptor_Result'>RemoteService_WriteDescriptor_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 ## Server {#Server}
 *Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=151)*
+
+
+
 ### PublishService {#Server.PublishService}
 
 <p>Publishes the given <code>service</code> so that it is available to all remote peers.</p>
@@ -678,139 +725,189 @@ of a <code>LocalService</code>.</li>
 <ul>
 <li>error See <code>gatt2.PublishServiceError</code> for possible failure modes.</li>
 </ul>
+
+
 #### Request {#Server.PublishService_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#ServiceInfo'>ServiceInfo</a></code>
             </td>
-        </tr>
-        <tr>
+        </tr><tr>
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#LocalService'>LocalService</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
 
 #### Response {#Server.PublishService_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-        <tr>
+    <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Server_PublishService_Result'>Server_PublishService_Result</a></code>
             </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ## **STRUCTS**
+
 ### Handle  {#Handle data-text="Handle"}
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=149)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Handle.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Handle.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### LocalService_ReadValue_Response  {#LocalService_ReadValue_Response data-text="LocalService_ReadValue_Response"}
 *Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=76)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="LocalService_ReadValue_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LocalService_ReadValue_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[512]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### LocalService_WriteValue_Response  {#LocalService_WriteValue_Response data-text="LocalService_WriteValue_Response"}
 *Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=91)*
 
+
+
+
 &lt;EMPTY&gt;
+
 ### RemoteService_ReadByType_Response  {#RemoteService_ReadByType_Response data-text="RemoteService_ReadByType_Response"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=70)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="RemoteService_ReadByType_Response.results">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadByType_Response.results">
             <td><code>results</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ReadByTypeResult'>ReadByTypeResult</a>&gt;[65535]</code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### RemoteService_ReadCharacteristic_Response  {#RemoteService_ReadCharacteristic_Response data-text="RemoteService_ReadCharacteristic_Response"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=87)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="RemoteService_ReadCharacteristic_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadCharacteristic_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#ReadValue'>ReadValue</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### RemoteService_ReadDescriptor_Response  {#RemoteService_ReadDescriptor_Response data-text="RemoteService_ReadDescriptor_Response"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=128)*
 
+
+
+
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="RemoteService_ReadDescriptor_Response.value">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadDescriptor_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#ReadValue'>ReadValue</a></code>
             </td>
-            <td></td>
+            <td>
+</td>
             <td>No default</td>
         </tr>
 </table>
+
 ### RemoteService_RegisterCharacteristicNotifier_Response  {#RemoteService_RegisterCharacteristicNotifier_Response data-text="RemoteService_RegisterCharacteristicNotifier_Response"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=185)*
 
+
+
+
 &lt;EMPTY&gt;
+
 ### RemoteService_WriteCharacteristic_Response  {#RemoteService_WriteCharacteristic_Response data-text="RemoteService_WriteCharacteristic_Response"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=112)*
 
+
+
+
 &lt;EMPTY&gt;
+
 ### RemoteService_WriteDescriptor_Response  {#RemoteService_WriteDescriptor_Response data-text="RemoteService_WriteDescriptor_Response"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=153)*
 
+
+
+
 &lt;EMPTY&gt;
+
 ### Server_PublishService_Response  {#Server_PublishService_Response data-text="Server_PublishService_Response"}
 *Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=166)*
 
+
+
+
 &lt;EMPTY&gt;
+
 ### ShortReadOptions  {#ShortReadOptions data-text="ShortReadOptions"}
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=299)*
+
 <p>Represents the options for reading a short characteristic or descriptor
 value from a server. Short values are those that fit in a single message,
 which is at least 22 bytes. This is an empty placeholder for now, as there
 are no options.</p>
 
+
+
 &lt;EMPTY&gt;
 
+
+
 ## **ENUMS**
+
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=18)*
+
 <p>Errors that are returned by bluetooth.gatt2.* methods.</p>
 <p>The values correspond with those in Bluetooth 5.2 Vol. 3 Part G Table 3.4,
 and Supplement to the Bluetooth Core Specification v9 Part B Table 1.1,
@@ -820,347 +917,354 @@ internally and will not be returned to clients.</p>
 <p>Only certain errors can be returned by LocalService methods.  Those are noted
 in comments.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="Error.INVALID_HANDLE">
-<td><h3 id="Error.INVALID_HANDLE" class="add-link hide-from-toc">INVALID_HANDLE</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INVALID_HANDLE">
+            <td><h3 id="Error.INVALID_HANDLE" class="add-link hide-from-toc">INVALID_HANDLE</h3></td>
             <td><code>1</code></td>
             <td><p>The attribute indicated by the handle is invalid. It may have been removed.</p>
 <p>This may be returned by a LocalService method.</p>
+
 </td>
-        </tr>
-        <tr id="Error.READ_NOT_PERMITTED">
-<td><h3 id="Error.READ_NOT_PERMITTED" class="add-link hide-from-toc">READ_NOT_PERMITTED</h3></td>
+        </tr><tr id="Error.READ_NOT_PERMITTED">
+            <td><h3 id="Error.READ_NOT_PERMITTED" class="add-link hide-from-toc">READ_NOT_PERMITTED</h3></td>
             <td><code>2</code></td>
             <td><p>This attribute is not readable.</p>
+
 </td>
-        </tr>
-        <tr id="Error.WRITE_NOT_PERMITTED">
-<td><h3 id="Error.WRITE_NOT_PERMITTED" class="add-link hide-from-toc">WRITE_NOT_PERMITTED</h3></td>
+        </tr><tr id="Error.WRITE_NOT_PERMITTED">
+            <td><h3 id="Error.WRITE_NOT_PERMITTED" class="add-link hide-from-toc">WRITE_NOT_PERMITTED</h3></td>
             <td><code>3</code></td>
             <td><p>This attribute is not writable.</p>
+
 </td>
-        </tr>
-        <tr id="Error.INVALID_PDU">
-<td><h3 id="Error.INVALID_PDU" class="add-link hide-from-toc">INVALID_PDU</h3></td>
+        </tr><tr id="Error.INVALID_PDU">
+            <td><h3 id="Error.INVALID_PDU" class="add-link hide-from-toc">INVALID_PDU</h3></td>
             <td><code>4</code></td>
             <td><p>Indicates that the response received from the server was invalid.</p>
+
 </td>
-        </tr>
-        <tr id="Error.INSUFFICIENT_AUTHENTICATION">
-<td><h3 id="Error.INSUFFICIENT_AUTHENTICATION" class="add-link hide-from-toc">INSUFFICIENT_AUTHENTICATION</h3></td>
+        </tr><tr id="Error.INSUFFICIENT_AUTHENTICATION">
+            <td><h3 id="Error.INSUFFICIENT_AUTHENTICATION" class="add-link hide-from-toc">INSUFFICIENT_AUTHENTICATION</h3></td>
             <td><code>5</code></td>
             <td><p>This attribute requires authentication, but the client is not authenticated.</p>
+
 </td>
-        </tr>
-        <tr id="Error.INVALID_OFFSET">
-<td><h3 id="Error.INVALID_OFFSET" class="add-link hide-from-toc">INVALID_OFFSET</h3></td>
+        </tr><tr id="Error.INVALID_OFFSET">
+            <td><h3 id="Error.INVALID_OFFSET" class="add-link hide-from-toc">INVALID_OFFSET</h3></td>
             <td><code>7</code></td>
             <td><p>Indicates that the offset used in a read or write request exceeds the
 bounds of the value.</p>
 <p>This may be returned by a LocalService method.</p>
+
 </td>
-        </tr>
-        <tr id="Error.INSUFFICIENT_AUTHORIZATION">
-<td><h3 id="Error.INSUFFICIENT_AUTHORIZATION" class="add-link hide-from-toc">INSUFFICIENT_AUTHORIZATION</h3></td>
+        </tr><tr id="Error.INSUFFICIENT_AUTHORIZATION">
+            <td><h3 id="Error.INSUFFICIENT_AUTHORIZATION" class="add-link hide-from-toc">INSUFFICIENT_AUTHORIZATION</h3></td>
             <td><code>8</code></td>
             <td><p>This attribute requires authorization, but the client is not authorized.</p>
+
 </td>
-        </tr>
-        <tr id="Error.INSUFFICIENT_ENCRYPTION_KEY_SIZE">
-<td><h3 id="Error.INSUFFICIENT_ENCRYPTION_KEY_SIZE" class="add-link hide-from-toc">INSUFFICIENT_ENCRYPTION_KEY_SIZE</h3></td>
+        </tr><tr id="Error.INSUFFICIENT_ENCRYPTION_KEY_SIZE">
+            <td><h3 id="Error.INSUFFICIENT_ENCRYPTION_KEY_SIZE" class="add-link hide-from-toc">INSUFFICIENT_ENCRYPTION_KEY_SIZE</h3></td>
             <td><code>12</code></td>
             <td><p>This attribute requires a connection encrypted by a larger encryption key.</p>
+
 </td>
-        </tr>
-        <tr id="Error.INVALID_ATTRIBUTE_VALUE_LENGTH">
-<td><h3 id="Error.INVALID_ATTRIBUTE_VALUE_LENGTH" class="add-link hide-from-toc">INVALID_ATTRIBUTE_VALUE_LENGTH</h3></td>
+        </tr><tr id="Error.INVALID_ATTRIBUTE_VALUE_LENGTH">
+            <td><h3 id="Error.INVALID_ATTRIBUTE_VALUE_LENGTH" class="add-link hide-from-toc">INVALID_ATTRIBUTE_VALUE_LENGTH</h3></td>
             <td><code>13</code></td>
             <td><p>Indicates that the value given in a write request would exceed the maximum
 length allowed for the destionation characteristic or descriptor.</p>
 <p>This may be returned by a LocalService method.</p>
+
 </td>
-        </tr>
-        <tr id="Error.UNLIKELY_ERROR">
-<td><h3 id="Error.UNLIKELY_ERROR" class="add-link hide-from-toc">UNLIKELY_ERROR</h3></td>
+        </tr><tr id="Error.UNLIKELY_ERROR">
+            <td><h3 id="Error.UNLIKELY_ERROR" class="add-link hide-from-toc">UNLIKELY_ERROR</h3></td>
             <td><code>14</code></td>
             <td><p>A general error occurred that can not be classified as one of the more
 specific errors.</p>
 <p>This may be returned by a LocalService method.</p>
+
 </td>
-        </tr>
-        <tr id="Error.INSUFFICIENT_ENCRYPTION">
-<td><h3 id="Error.INSUFFICIENT_ENCRYPTION" class="add-link hide-from-toc">INSUFFICIENT_ENCRYPTION</h3></td>
+        </tr><tr id="Error.INSUFFICIENT_ENCRYPTION">
+            <td><h3 id="Error.INSUFFICIENT_ENCRYPTION" class="add-link hide-from-toc">INSUFFICIENT_ENCRYPTION</h3></td>
             <td><code>15</code></td>
             <td><p>This attribute requires encryption, but the connection is not encrypted.</p>
+
 </td>
-        </tr>
-        <tr id="Error.INSUFFICIENT_RESOURCES">
-<td><h3 id="Error.INSUFFICIENT_RESOURCES" class="add-link hide-from-toc">INSUFFICIENT_RESOURCES</h3></td>
+        </tr><tr id="Error.INSUFFICIENT_RESOURCES">
+            <td><h3 id="Error.INSUFFICIENT_RESOURCES" class="add-link hide-from-toc">INSUFFICIENT_RESOURCES</h3></td>
             <td><code>17</code></td>
             <td><p>The server had insufficient resources to complete the task.</p>
 <p>This may be returned by a LocalService method.</p>
+
 </td>
-        </tr>
-        <tr id="Error.VALUE_NOT_ALLOWED">
-<td><h3 id="Error.VALUE_NOT_ALLOWED" class="add-link hide-from-toc">VALUE_NOT_ALLOWED</h3></td>
+        </tr><tr id="Error.VALUE_NOT_ALLOWED">
+            <td><h3 id="Error.VALUE_NOT_ALLOWED" class="add-link hide-from-toc">VALUE_NOT_ALLOWED</h3></td>
             <td><code>19</code></td>
             <td><p>The value was not allowed.</p>
 <p>This may be returned by a LocalService method.</p>
+
 </td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_80">
-<td><h3 id="Error.APPLICATION_ERROR_80" class="add-link hide-from-toc">APPLICATION_ERROR_80</h3></td>
+        </tr><tr id="Error.APPLICATION_ERROR_80">
+            <td><h3 id="Error.APPLICATION_ERROR_80" class="add-link hide-from-toc">APPLICATION_ERROR_80</h3></td>
             <td><code>128</code></td>
             <td><p>Application Errors.  The uses of these are specified at the application
 level.</p>
 <p>These may all be returned by a LocalService method.</p>
+
 </td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_81">
-<td><h3 id="Error.APPLICATION_ERROR_81" class="add-link hide-from-toc">APPLICATION_ERROR_81</h3></td>
+        </tr><tr id="Error.APPLICATION_ERROR_81">
+            <td><h3 id="Error.APPLICATION_ERROR_81" class="add-link hide-from-toc">APPLICATION_ERROR_81</h3></td>
             <td><code>129</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_82">
-<td><h3 id="Error.APPLICATION_ERROR_82" class="add-link hide-from-toc">APPLICATION_ERROR_82</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_82">
+            <td><h3 id="Error.APPLICATION_ERROR_82" class="add-link hide-from-toc">APPLICATION_ERROR_82</h3></td>
             <td><code>130</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_83">
-<td><h3 id="Error.APPLICATION_ERROR_83" class="add-link hide-from-toc">APPLICATION_ERROR_83</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_83">
+            <td><h3 id="Error.APPLICATION_ERROR_83" class="add-link hide-from-toc">APPLICATION_ERROR_83</h3></td>
             <td><code>131</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_84">
-<td><h3 id="Error.APPLICATION_ERROR_84" class="add-link hide-from-toc">APPLICATION_ERROR_84</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_84">
+            <td><h3 id="Error.APPLICATION_ERROR_84" class="add-link hide-from-toc">APPLICATION_ERROR_84</h3></td>
             <td><code>132</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_85">
-<td><h3 id="Error.APPLICATION_ERROR_85" class="add-link hide-from-toc">APPLICATION_ERROR_85</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_85">
+            <td><h3 id="Error.APPLICATION_ERROR_85" class="add-link hide-from-toc">APPLICATION_ERROR_85</h3></td>
             <td><code>133</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_86">
-<td><h3 id="Error.APPLICATION_ERROR_86" class="add-link hide-from-toc">APPLICATION_ERROR_86</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_86">
+            <td><h3 id="Error.APPLICATION_ERROR_86" class="add-link hide-from-toc">APPLICATION_ERROR_86</h3></td>
             <td><code>134</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_87">
-<td><h3 id="Error.APPLICATION_ERROR_87" class="add-link hide-from-toc">APPLICATION_ERROR_87</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_87">
+            <td><h3 id="Error.APPLICATION_ERROR_87" class="add-link hide-from-toc">APPLICATION_ERROR_87</h3></td>
             <td><code>135</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_88">
-<td><h3 id="Error.APPLICATION_ERROR_88" class="add-link hide-from-toc">APPLICATION_ERROR_88</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_88">
+            <td><h3 id="Error.APPLICATION_ERROR_88" class="add-link hide-from-toc">APPLICATION_ERROR_88</h3></td>
             <td><code>136</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_89">
-<td><h3 id="Error.APPLICATION_ERROR_89" class="add-link hide-from-toc">APPLICATION_ERROR_89</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_89">
+            <td><h3 id="Error.APPLICATION_ERROR_89" class="add-link hide-from-toc">APPLICATION_ERROR_89</h3></td>
             <td><code>137</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_8A">
-<td><h3 id="Error.APPLICATION_ERROR_8A" class="add-link hide-from-toc">APPLICATION_ERROR_8A</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8A">
+            <td><h3 id="Error.APPLICATION_ERROR_8A" class="add-link hide-from-toc">APPLICATION_ERROR_8A</h3></td>
             <td><code>138</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_8B">
-<td><h3 id="Error.APPLICATION_ERROR_8B" class="add-link hide-from-toc">APPLICATION_ERROR_8B</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8B">
+            <td><h3 id="Error.APPLICATION_ERROR_8B" class="add-link hide-from-toc">APPLICATION_ERROR_8B</h3></td>
             <td><code>139</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_8C">
-<td><h3 id="Error.APPLICATION_ERROR_8C" class="add-link hide-from-toc">APPLICATION_ERROR_8C</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8C">
+            <td><h3 id="Error.APPLICATION_ERROR_8C" class="add-link hide-from-toc">APPLICATION_ERROR_8C</h3></td>
             <td><code>140</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_8D">
-<td><h3 id="Error.APPLICATION_ERROR_8D" class="add-link hide-from-toc">APPLICATION_ERROR_8D</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8D">
+            <td><h3 id="Error.APPLICATION_ERROR_8D" class="add-link hide-from-toc">APPLICATION_ERROR_8D</h3></td>
             <td><code>141</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_8E">
-<td><h3 id="Error.APPLICATION_ERROR_8E" class="add-link hide-from-toc">APPLICATION_ERROR_8E</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8E">
+            <td><h3 id="Error.APPLICATION_ERROR_8E" class="add-link hide-from-toc">APPLICATION_ERROR_8E</h3></td>
             <td><code>142</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_8F">
-<td><h3 id="Error.APPLICATION_ERROR_8F" class="add-link hide-from-toc">APPLICATION_ERROR_8F</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_8F">
+            <td><h3 id="Error.APPLICATION_ERROR_8F" class="add-link hide-from-toc">APPLICATION_ERROR_8F</h3></td>
             <td><code>143</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_90">
-<td><h3 id="Error.APPLICATION_ERROR_90" class="add-link hide-from-toc">APPLICATION_ERROR_90</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_90">
+            <td><h3 id="Error.APPLICATION_ERROR_90" class="add-link hide-from-toc">APPLICATION_ERROR_90</h3></td>
             <td><code>144</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_91">
-<td><h3 id="Error.APPLICATION_ERROR_91" class="add-link hide-from-toc">APPLICATION_ERROR_91</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_91">
+            <td><h3 id="Error.APPLICATION_ERROR_91" class="add-link hide-from-toc">APPLICATION_ERROR_91</h3></td>
             <td><code>145</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_92">
-<td><h3 id="Error.APPLICATION_ERROR_92" class="add-link hide-from-toc">APPLICATION_ERROR_92</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_92">
+            <td><h3 id="Error.APPLICATION_ERROR_92" class="add-link hide-from-toc">APPLICATION_ERROR_92</h3></td>
             <td><code>146</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_93">
-<td><h3 id="Error.APPLICATION_ERROR_93" class="add-link hide-from-toc">APPLICATION_ERROR_93</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_93">
+            <td><h3 id="Error.APPLICATION_ERROR_93" class="add-link hide-from-toc">APPLICATION_ERROR_93</h3></td>
             <td><code>147</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_94">
-<td><h3 id="Error.APPLICATION_ERROR_94" class="add-link hide-from-toc">APPLICATION_ERROR_94</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_94">
+            <td><h3 id="Error.APPLICATION_ERROR_94" class="add-link hide-from-toc">APPLICATION_ERROR_94</h3></td>
             <td><code>148</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_95">
-<td><h3 id="Error.APPLICATION_ERROR_95" class="add-link hide-from-toc">APPLICATION_ERROR_95</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_95">
+            <td><h3 id="Error.APPLICATION_ERROR_95" class="add-link hide-from-toc">APPLICATION_ERROR_95</h3></td>
             <td><code>149</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_96">
-<td><h3 id="Error.APPLICATION_ERROR_96" class="add-link hide-from-toc">APPLICATION_ERROR_96</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_96">
+            <td><h3 id="Error.APPLICATION_ERROR_96" class="add-link hide-from-toc">APPLICATION_ERROR_96</h3></td>
             <td><code>150</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_97">
-<td><h3 id="Error.APPLICATION_ERROR_97" class="add-link hide-from-toc">APPLICATION_ERROR_97</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_97">
+            <td><h3 id="Error.APPLICATION_ERROR_97" class="add-link hide-from-toc">APPLICATION_ERROR_97</h3></td>
             <td><code>151</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_98">
-<td><h3 id="Error.APPLICATION_ERROR_98" class="add-link hide-from-toc">APPLICATION_ERROR_98</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_98">
+            <td><h3 id="Error.APPLICATION_ERROR_98" class="add-link hide-from-toc">APPLICATION_ERROR_98</h3></td>
             <td><code>152</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_99">
-<td><h3 id="Error.APPLICATION_ERROR_99" class="add-link hide-from-toc">APPLICATION_ERROR_99</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_99">
+            <td><h3 id="Error.APPLICATION_ERROR_99" class="add-link hide-from-toc">APPLICATION_ERROR_99</h3></td>
             <td><code>153</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_9A">
-<td><h3 id="Error.APPLICATION_ERROR_9A" class="add-link hide-from-toc">APPLICATION_ERROR_9A</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9A">
+            <td><h3 id="Error.APPLICATION_ERROR_9A" class="add-link hide-from-toc">APPLICATION_ERROR_9A</h3></td>
             <td><code>154</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_9B">
-<td><h3 id="Error.APPLICATION_ERROR_9B" class="add-link hide-from-toc">APPLICATION_ERROR_9B</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9B">
+            <td><h3 id="Error.APPLICATION_ERROR_9B" class="add-link hide-from-toc">APPLICATION_ERROR_9B</h3></td>
             <td><code>155</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_9C">
-<td><h3 id="Error.APPLICATION_ERROR_9C" class="add-link hide-from-toc">APPLICATION_ERROR_9C</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9C">
+            <td><h3 id="Error.APPLICATION_ERROR_9C" class="add-link hide-from-toc">APPLICATION_ERROR_9C</h3></td>
             <td><code>156</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_9D">
-<td><h3 id="Error.APPLICATION_ERROR_9D" class="add-link hide-from-toc">APPLICATION_ERROR_9D</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9D">
+            <td><h3 id="Error.APPLICATION_ERROR_9D" class="add-link hide-from-toc">APPLICATION_ERROR_9D</h3></td>
             <td><code>157</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_9E">
-<td><h3 id="Error.APPLICATION_ERROR_9E" class="add-link hide-from-toc">APPLICATION_ERROR_9E</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9E">
+            <td><h3 id="Error.APPLICATION_ERROR_9E" class="add-link hide-from-toc">APPLICATION_ERROR_9E</h3></td>
             <td><code>158</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.APPLICATION_ERROR_9F">
-<td><h3 id="Error.APPLICATION_ERROR_9F" class="add-link hide-from-toc">APPLICATION_ERROR_9F</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.APPLICATION_ERROR_9F">
+            <td><h3 id="Error.APPLICATION_ERROR_9F" class="add-link hide-from-toc">APPLICATION_ERROR_9F</h3></td>
             <td><code>159</code></td>
-            <td></td>
-        </tr>
-        <tr id="Error.WRITE_REQUEST_REJECTED">
-<td><h3 id="Error.WRITE_REQUEST_REJECTED" class="add-link hide-from-toc">WRITE_REQUEST_REJECTED</h3></td>
+            <td>
+</td>
+        </tr><tr id="Error.WRITE_REQUEST_REJECTED">
+            <td><h3 id="Error.WRITE_REQUEST_REJECTED" class="add-link hide-from-toc">WRITE_REQUEST_REJECTED</h3></td>
             <td><code>252</code></td>
             <td><p>Write request was rejected at the profile or service level.</p>
+
 </td>
-        </tr>
-        <tr id="Error.CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED">
-<td><h3 id="Error.CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED" class="add-link hide-from-toc">CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED</h3></td>
+        </tr><tr id="Error.CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED">
+            <td><h3 id="Error.CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED" class="add-link hide-from-toc">CCC_DESCRIPTOR_IMPROPERLY_CONFIGURED</h3></td>
             <td><code>253</code></td>
             <td><p>The Client Characteristic Configuration Descriptor was improperly
 configured.</p>
+
 </td>
-        </tr>
-        <tr id="Error.PROCEDURE_ALREADY_IN_PROGRESS">
-<td><h3 id="Error.PROCEDURE_ALREADY_IN_PROGRESS" class="add-link hide-from-toc">PROCEDURE_ALREADY_IN_PROGRESS</h3></td>
+        </tr><tr id="Error.PROCEDURE_ALREADY_IN_PROGRESS">
+            <td><h3 id="Error.PROCEDURE_ALREADY_IN_PROGRESS" class="add-link hide-from-toc">PROCEDURE_ALREADY_IN_PROGRESS</h3></td>
             <td><code>254</code></td>
             <td><p>Profile or service procedure already in progress.</p>
+
 </td>
-        </tr>
-        <tr id="Error.OUT_OF_RANGE">
-<td><h3 id="Error.OUT_OF_RANGE" class="add-link hide-from-toc">OUT_OF_RANGE</h3></td>
+        </tr><tr id="Error.OUT_OF_RANGE">
+            <td><h3 id="Error.OUT_OF_RANGE" class="add-link hide-from-toc">OUT_OF_RANGE</h3></td>
             <td><code>255</code></td>
             <td><p>A value was out of range at the profile or service level.</p>
+
 </td>
-        </tr>
-        <tr id="Error.INVALID_PARAMETERS">
-<td><h3 id="Error.INVALID_PARAMETERS" class="add-link hide-from-toc">INVALID_PARAMETERS</h3></td>
+        </tr><tr id="Error.INVALID_PARAMETERS">
+            <td><h3 id="Error.INVALID_PARAMETERS" class="add-link hide-from-toc">INVALID_PARAMETERS</h3></td>
             <td><code>257</code></td>
             <td><p>One or more of the FIDL call parameters are invalid. See the parameter
 documentation.</p>
+
 </td>
-        </tr>
-        <tr id="Error.TOO_MANY_RESULTS">
-<td><h3 id="Error.TOO_MANY_RESULTS" class="add-link hide-from-toc">TOO_MANY_RESULTS</h3></td>
+        </tr><tr id="Error.TOO_MANY_RESULTS">
+            <td><h3 id="Error.TOO_MANY_RESULTS" class="add-link hide-from-toc">TOO_MANY_RESULTS</h3></td>
             <td><code>258</code></td>
             <td><p>Indicates that more results were read than can fit in a FIDL response.
 Consider reading attributes individually.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### PublishServiceError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PublishServiceError}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=141)*
+
 <p>Errors that can occur during service publication.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="PublishServiceError.INVALID_LOCAL_SERVICE">
-<td><h3 id="PublishServiceError.INVALID_LOCAL_SERVICE" class="add-link hide-from-toc">INVALID_LOCAL_SERVICE</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PublishServiceError.INVALID_LOCAL_SERVICE">
+            <td><h3 id="PublishServiceError.INVALID_LOCAL_SERVICE" class="add-link hide-from-toc">INVALID_LOCAL_SERVICE</h3></td>
             <td><code>1</code></td>
             <td><p>The provided LocalService client_end was not a valid instance of the protocol.</p>
+
 </td>
-        </tr>
-        <tr id="PublishServiceError.INVALID_UUID">
-<td><h3 id="PublishServiceError.INVALID_UUID" class="add-link hide-from-toc">INVALID_UUID</h3></td>
+        </tr><tr id="PublishServiceError.INVALID_UUID">
+            <td><h3 id="PublishServiceError.INVALID_UUID" class="add-link hide-from-toc">INVALID_UUID</h3></td>
             <td><code>2</code></td>
             <td><p>Invalid service UUID provided.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### WriteMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WriteMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=316)*
+
 <p>Represents the supported write modes for writing characteristics &amp;
 descriptors to the server.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="WriteMode.DEFAULT">
-<td><h3 id="WriteMode.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WriteMode.DEFAULT">
+            <td><h3 id="WriteMode.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
             <td><code>1</code></td>
             <td><p>In <code>DEFAULT</code> mode, wait for a response from the server before returning
 and do not verify the echo response.
 Supported for both characteristics and descriptors.</p>
+
 </td>
-        </tr>
-        <tr id="WriteMode.RELIABLE">
-<td><h3 id="WriteMode.RELIABLE" class="add-link hide-from-toc">RELIABLE</h3></td>
+        </tr><tr id="WriteMode.RELIABLE">
+            <td><h3 id="WriteMode.RELIABLE" class="add-link hide-from-toc">RELIABLE</h3></td>
             <td><code>2</code></td>
             <td><p>In <code>RELIABLE</code> mode, every value blob is verified against an echo
 response from the server. The procedure is aborted if a value blob has
 not been reliably delivered to the peer.
 Only supported for characteristics.</p>
+
 </td>
-        </tr>
-        <tr id="WriteMode.WITHOUT_RESPONSE">
-<td><h3 id="WriteMode.WITHOUT_RESPONSE" class="add-link hide-from-toc">WITHOUT_RESPONSE</h3></td>
+        </tr><tr id="WriteMode.WITHOUT_RESPONSE">
+            <td><h3 id="WriteMode.WITHOUT_RESPONSE" class="add-link hide-from-toc">WITHOUT_RESPONSE</h3></td>
             <td><code>3</code></td>
             <td><p>In <code>WITHOUT_RESPONSE</code> mode, delivery will not be confirmed before
 returning. Writing without a response is only supported for short
@@ -1169,21 +1273,27 @@ must fit into a single message. It is guaranteed that at least 20 bytes
 will fit into a single message. If the value does not fit, a <code>FAILURE</code>
 error will be produced. The value will be written at offset 0.
 Only supported for characteristics.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ## **TABLES**
+
 ### AttributePermissions  {#AttributePermissions data-text="AttributePermissions"}
 
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=169)*
+
 <p>Specifies the access permissions for a specific attribute value.</p>
+
+
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="AttributePermissions.read">
-<td><h3 id="AttributePermissions.read" class="add-link hide-from-toc">1</h3></td>
+    <tr id="AttributePermissions.read">
+            <td><h3 id="AttributePermissions.read" class="add-link hide-from-toc">1</h3></td>
             <td><code>read</code></td>
             <td>
                 <code><a class='link' href='#SecurityRequirements'>SecurityRequirements</a></code>
@@ -1191,10 +1301,10 @@ Only supported for characteristics.</p>
             <td><p>Specifies whether or not an attribute has the read permission. If null,
 then the attribute value cannot be read. Otherwise, it can be read only if
 the permissions specified in the SecurityRequirements table are satisfied.</p>
+
 </td>
-        </tr>
-        <tr id="AttributePermissions.write">
-<td><h3 id="AttributePermissions.write" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="AttributePermissions.write">
+            <td><h3 id="AttributePermissions.write" class="add-link hide-from-toc">2</h3></td>
             <td><code>write</code></td>
             <td>
                 <code><a class='link' href='#SecurityRequirements'>SecurityRequirements</a></code>
@@ -1202,10 +1312,10 @@ the permissions specified in the SecurityRequirements table are satisfied.</p>
             <td><p>Specifies whether or not an attribute has the write permission. If null,
 then the attribute value cannot be written. Otherwise, it be written only
 if the permissions specified in the SecurityRequirements table are satisfied.</p>
+
 </td>
-        </tr>
-        <tr id="AttributePermissions.update">
-<td><h3 id="AttributePermissions.update" class="add-link hide-from-toc">3</h3></td>
+        </tr><tr id="AttributePermissions.update">
+            <td><h3 id="AttributePermissions.update" class="add-link hide-from-toc">3</h3></td>
             <td><code>update</code></td>
             <td>
                 <code><a class='link' href='#SecurityRequirements'>SecurityRequirements</a></code>
@@ -1217,19 +1327,23 @@ INDICATE characteristic properties. If a local characteristic has one of
 these properties then this field can not be null. Otherwise, this field
 must be left as null.</p>
 <p>This field is ignored for Descriptors.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### Characteristic  {#Characteristic data-text="Characteristic"}
 
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=231)*
+
 <p>Represents a local or remote GATT characteristic.</p>
+
+
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Characteristic.handle">
-<td><h3 id="Characteristic.handle" class="add-link hide-from-toc">1</h3></td>
+    <tr id="Characteristic.handle">
+            <td><h3 id="Characteristic.handle" class="add-link hide-from-toc">1</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
@@ -1238,20 +1352,20 @@ must be left as null.</p>
 For local characteristics, the specified handle must be unique across
 all characteristic and descriptor handles in this service.</p>
 <p>Always present. For local characteristics, this value is mandatory.</p>
+
 </td>
-        </tr>
-        <tr id="Characteristic.type">
-<td><h3 id="Characteristic.type" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="Characteristic.type">
+            <td><h3 id="Characteristic.type" class="add-link hide-from-toc">2</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
             </td>
             <td><p>The UUID that identifies the type of this characteristic.
 Always present. Mandatory for local characteristics.</p>
+
 </td>
-        </tr>
-        <tr id="Characteristic.properties">
-<td><h3 id="Characteristic.properties" class="add-link hide-from-toc">3</h3></td>
+        </tr><tr id="Characteristic.properties">
+            <td><h3 id="Characteristic.properties" class="add-link hide-from-toc">3</h3></td>
             <td><code>properties</code></td>
             <td>
                 <code>uint32</code>
@@ -1259,10 +1373,10 @@ Always present. Mandatory for local characteristics.</p>
             <td><p>The characteristic properties bitfield. See <code>CharacteristicPropertyBits</code>
 above for possible values.
 Always present. Mandatory for local characteristics.</p>
+
 </td>
-        </tr>
-        <tr id="Characteristic.permissions">
-<td><h3 id="Characteristic.permissions" class="add-link hide-from-toc">4</h3></td>
+        </tr><tr id="Characteristic.permissions">
+            <td><h3 id="Characteristic.permissions" class="add-link hide-from-toc">4</h3></td>
             <td><code>permissions</code></td>
             <td>
                 <code><a class='link' href='#AttributePermissions'>AttributePermissions</a></code>
@@ -1271,29 +1385,33 @@ Always present. Mandatory for local characteristics.</p>
 characteristics, this value will be null until the permissions are
 discovered via read and write requests.</p>
 <p>For local characteristics, this value is mandatory.</p>
+
 </td>
-        </tr>
-        <tr id="Characteristic.descriptors">
-<td><h3 id="Characteristic.descriptors" class="add-link hide-from-toc">5</h3></td>
+        </tr><tr id="Characteristic.descriptors">
+            <td><h3 id="Characteristic.descriptors" class="add-link hide-from-toc">5</h3></td>
             <td><code>descriptors</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Descriptor'>Descriptor</a>&gt;[65532]</code>
             </td>
             <td><p>The descriptors of this characteristic.
 Present only if non-empty. Optional for local characteristics.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### Descriptor  {#Descriptor data-text="Descriptor"}
 
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=261)*
+
 <p>Represents a local or remote GATT characteristic descriptor.</p>
+
+
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Descriptor.handle">
-<td><h3 id="Descriptor.handle" class="add-link hide-from-toc">1</h3></td>
+    <tr id="Descriptor.handle">
+            <td><h3 id="Descriptor.handle" class="add-link hide-from-toc">1</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
@@ -1302,20 +1420,20 @@ Present only if non-empty. Optional for local characteristics.</p>
 For local descriptors, the specified handle must be unique
 across all characteristic and descriptor handles in this service.</p>
 <p>Always present. For local descriptors, this value is mandatory.</p>
+
 </td>
-        </tr>
-        <tr id="Descriptor.type">
-<td><h3 id="Descriptor.type" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="Descriptor.type">
+            <td><h3 id="Descriptor.type" class="add-link hide-from-toc">2</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
             </td>
             <td><p>The UUID that identifies the type of this descriptor.
 Always present. For local descriptors, this value is mandatory.</p>
+
 </td>
-        </tr>
-        <tr id="Descriptor.permissions">
-<td><h3 id="Descriptor.permissions" class="add-link hide-from-toc">3</h3></td>
+        </tr><tr id="Descriptor.permissions">
+            <td><h3 id="Descriptor.permissions" class="add-link hide-from-toc">3</h3></td>
             <td><code>permissions</code></td>
             <td>
                 <code><a class='link' href='#AttributePermissions'>AttributePermissions</a></code>
@@ -1324,21 +1442,25 @@ Always present. For local descriptors, this value is mandatory.</p>
 descriptors, this value will be null until the permissions are
 discovered via read and write requests.</p>
 <p>For local descriptors, this value is mandatory.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### LongReadOptions  {#LongReadOptions data-text="LongReadOptions"}
 
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=284)*
+
 <p>Represents the supported options to read a long characteristic or descriptor
 value from a server. Long values are those that may not fit in a single
 message (longer than 22 bytes).</p>
 
+
+
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="LongReadOptions.offset">
-<td><h3 id="LongReadOptions.offset" class="add-link hide-from-toc">1</h3></td>
+    <tr id="LongReadOptions.offset">
+            <td><h3 id="LongReadOptions.offset" class="add-link hide-from-toc">1</h3></td>
             <td><code>offset</code></td>
             <td>
                 <code>uint16</code>
@@ -1346,10 +1468,10 @@ message (longer than 22 bytes).</p>
             <td><p>The byte to start the read at. Must be less than the length of the value.
 Optional.
 Default: 0</p>
+
 </td>
-        </tr>
-        <tr id="LongReadOptions.max_bytes">
-<td><h3 id="LongReadOptions.max_bytes" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="LongReadOptions.max_bytes">
+            <td><h3 id="LongReadOptions.max_bytes" class="add-link hide-from-toc">2</h3></td>
             <td><code>max_bytes</code></td>
             <td>
                 <code>uint16</code>
@@ -1357,73 +1479,81 @@ Default: 0</p>
             <td><p>The maximum number of bytes to read.
 Optional.
 Default: <code>MAX_VALUE_LENGTH</code></p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### ReadByTypeResult  {#ReadByTypeResult data-text="ReadByTypeResult"}
 
 
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=22)*
+
 <p>A result returned by <code>RemoteService.ReadByType</code>.</p>
+
+
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ReadByTypeResult.handle">
-<td><h3 id="ReadByTypeResult.handle" class="add-link hide-from-toc">1</h3></td>
+    <tr id="ReadByTypeResult.handle">
+            <td><h3 id="ReadByTypeResult.handle" class="add-link hide-from-toc">1</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
             <td><p>Characteristic or descriptor handle.</p>
+
 </td>
-        </tr>
-        <tr id="ReadByTypeResult.value">
-<td><h3 id="ReadByTypeResult.value" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="ReadByTypeResult.value">
+            <td><h3 id="ReadByTypeResult.value" class="add-link hide-from-toc">2</h3></td>
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#ReadValue'>ReadValue</a></code>
             </td>
             <td><p>The value of the characteristic or descriptor, if it was read successfully.</p>
+
 </td>
-        </tr>
-        <tr id="ReadByTypeResult.error">
-<td><h3 id="ReadByTypeResult.error" class="add-link hide-from-toc">3</h3></td>
+        </tr><tr id="ReadByTypeResult.error">
+            <td><h3 id="ReadByTypeResult.error" class="add-link hide-from-toc">3</h3></td>
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td><p>Reason the value could not be read, if reading it resulted in an error.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### ReadValue  {#ReadValue data-text="ReadValue"}
 
 
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=9)*
+
 <p>Wrapper around a possible truncated value recieved from the server.</p>
+
+
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ReadValue.handle">
-<td><h3 id="ReadValue.handle" class="add-link hide-from-toc">1</h3></td>
+    <tr id="ReadValue.handle">
+            <td><h3 id="ReadValue.handle" class="add-link hide-from-toc">1</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
             <td><p>Characteristic or descriptor handle. Always present.</p>
+
 </td>
-        </tr>
-        <tr id="ReadValue.value">
-<td><h3 id="ReadValue.value" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="ReadValue.value">
+            <td><h3 id="ReadValue.value" class="add-link hide-from-toc">2</h3></td>
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[512]</code>
             </td>
             <td><p>The value of the characteristic or descriptor. Always present.</p>
+
 </td>
-        </tr>
-        <tr id="ReadValue.maybe_truncated">
-<td><h3 id="ReadValue.maybe_truncated" class="add-link hide-from-toc">3</h3></td>
+        </tr><tr id="ReadValue.maybe_truncated">
+            <td><h3 id="ReadValue.maybe_truncated" class="add-link hide-from-toc">3</h3></td>
             <td><code>maybe_truncated</code></td>
             <td>
                 <code>bool</code>
@@ -1432,68 +1562,76 @@ Default: <code>MAX_VALUE_LENGTH</code></p>
 by the server). <code>ReadCharacteristic</code> or <code>ReadDescriptor</code> should be used
 to read the complete value.
 Always present.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### SecurityRequirements  {#SecurityRequirements data-text="SecurityRequirements"}
 
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=155)*
+
 <p>Represents encryption, authentication, and authorization permissions that can
 be assigned to a specific access permission.</p>
 
+
+
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="SecurityRequirements.encryption_required">
-<td><h3 id="SecurityRequirements.encryption_required" class="add-link hide-from-toc">1</h3></td>
+    <tr id="SecurityRequirements.encryption_required">
+            <td><h3 id="SecurityRequirements.encryption_required" class="add-link hide-from-toc">1</h3></td>
             <td><code>encryption_required</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td><p>If true, the physical link must be encrypted to access this attribute.</p>
+
 </td>
-        </tr>
-        <tr id="SecurityRequirements.authentication_required">
-<td><h3 id="SecurityRequirements.authentication_required" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="SecurityRequirements.authentication_required">
+            <td><h3 id="SecurityRequirements.authentication_required" class="add-link hide-from-toc">2</h3></td>
             <td><code>authentication_required</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td><p>If true, the physical link must be authenticated to access this
 attribute.</p>
+
 </td>
-        </tr>
-        <tr id="SecurityRequirements.authorization_required">
-<td><h3 id="SecurityRequirements.authorization_required" class="add-link hide-from-toc">3</h3></td>
+        </tr><tr id="SecurityRequirements.authorization_required">
+            <td><h3 id="SecurityRequirements.authorization_required" class="add-link hide-from-toc">3</h3></td>
             <td><code>authorization_required</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td><p>If true, the client needs to be authorized before accessing this
 attribute.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### ServiceInfo  {#ServiceInfo data-text="ServiceInfo"}
 
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=206)*
+
 <p>Represents a local or remote GATT service.</p>
+
+
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ServiceInfo.handle">
-<td><h3 id="ServiceInfo.handle" class="add-link hide-from-toc">1</h3></td>
+    <tr id="ServiceInfo.handle">
+            <td><h3 id="ServiceInfo.handle" class="add-link hide-from-toc">1</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
             <td><p>Uniquely identifies this GATT service. Always present if this represents
 a remote service. Ignored if present for local services.</p>
+
 </td>
-        </tr>
-        <tr id="ServiceInfo.primary">
-<td><h3 id="ServiceInfo.primary" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="ServiceInfo.primary">
+            <td><h3 id="ServiceInfo.primary" class="add-link hide-from-toc">2</h3></td>
             <td><code>primary</code></td>
             <td>
                 <code>bool</code>
@@ -1501,10 +1639,10 @@ a remote service. Ignored if present for local services.</p>
             <td><p>Indicates whether this is a primary or secondary service.
 Always present for remote services. Optional for local services
 Default: true</p>
+
 </td>
-        </tr>
-        <tr id="ServiceInfo.type">
-<td><h3 id="ServiceInfo.type" class="add-link hide-from-toc">3</h3></td>
+        </tr><tr id="ServiceInfo.type">
+            <td><h3 id="ServiceInfo.type" class="add-link hide-from-toc">3</h3></td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
@@ -1512,39 +1650,43 @@ Default: true</p>
             <td><p>The UUID that identifies the type of this service.
 There may be multiple services with the same UUID.
 Always present for remote services. Required for local services.</p>
+
 </td>
-        </tr>
-        <tr id="ServiceInfo.characteristics">
-<td><h3 id="ServiceInfo.characteristics" class="add-link hide-from-toc">4</h3></td>
+        </tr><tr id="ServiceInfo.characteristics">
+            <td><h3 id="ServiceInfo.characteristics" class="add-link hide-from-toc">4</h3></td>
             <td><code>characteristics</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;[32767]</code>
             </td>
             <td><p>The characteristics of this service.
 Required for local services. Never present for remote services.</p>
+
 </td>
-        </tr>
-        <tr id="ServiceInfo.includes">
-<td><h3 id="ServiceInfo.includes" class="add-link hide-from-toc">5</h3></td>
+        </tr><tr id="ServiceInfo.includes">
+            <td><h3 id="ServiceInfo.includes" class="add-link hide-from-toc">5</h3></td>
             <td><code>includes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Handle'>Handle</a>&gt;[65535]</code>
             </td>
             <td><p>Handles of other services that are included by this service.
 Optional for local services. Never present for remote services.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### ValueChangedParameters  {#ValueChangedParameters data-text="ValueChangedParameters"}
 
 
 *Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=28)*
+
 <p>The parameters used to signal a characteristic value change from a LocalService to a peer.</p>
+
+
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ValueChangedParameters.peer_ids">
-<td><h3 id="ValueChangedParameters.peer_ids" class="add-link hide-from-toc">1</h3></td>
+    <tr id="ValueChangedParameters.peer_ids">
+            <td><h3 id="ValueChangedParameters.peer_ids" class="add-link hide-from-toc">1</h3></td>
             <td><code>peer_ids</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a>&gt;</code>
@@ -1552,40 +1694,44 @@ Optional for local services. Never present for remote services.</p>
             <td><p>The PeerIds of the peers to signal. The LocalService should respect the Characteristic
 Configuration associated with a peer+handle when deciding whether to signal it.
 If empty/not present, all peers are signalled.</p>
+
 </td>
-        </tr>
-        <tr id="ValueChangedParameters.handle">
-<td><h3 id="ValueChangedParameters.handle" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="ValueChangedParameters.handle">
+            <td><h3 id="ValueChangedParameters.handle" class="add-link hide-from-toc">2</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
             <td><p>The handle of the characteristic value being signalled.
 Mandatory.</p>
+
 </td>
-        </tr>
-        <tr id="ValueChangedParameters.value">
-<td><h3 id="ValueChangedParameters.value" class="add-link hide-from-toc">3</h3></td>
+        </tr><tr id="ValueChangedParameters.value">
+            <td><h3 id="ValueChangedParameters.value" class="add-link hide-from-toc">3</h3></td>
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[512]</code>
             </td>
             <td><p>The updated value of the characteristic.
 Mandatory.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### WriteOptions  {#WriteOptions data-text="WriteOptions"}
 
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=338)*
+
 <p>Represents the supported options to write a characteristic/descriptor value
 to a server.</p>
 
+
+
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="WriteOptions.write_mode">
-<td><h3 id="WriteOptions.write_mode" class="add-link hide-from-toc">1</h3></td>
+    <tr id="WriteOptions.write_mode">
+            <td><h3 id="WriteOptions.write_mode" class="add-link hide-from-toc">1</h3></td>
             <td><code>write_mode</code></td>
             <td>
                 <code><a class='link' href='#WriteMode'>WriteMode</a></code>
@@ -1594,10 +1740,10 @@ to a server.</p>
 <a class='link' href='#WriteMode.DEFAULT'>WriteMode.DEFAULT</a> is supported
 Optional.
 Default: <a class='link' href='#WriteMode.DEFAULT'>WriteMode.DEFAULT</a></p>
+
 </td>
-        </tr>
-        <tr id="WriteOptions.offset">
-<td><h3 id="WriteOptions.offset" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="WriteOptions.offset">
+            <td><h3 id="WriteOptions.offset" class="add-link hide-from-toc">2</h3></td>
             <td><code>offset</code></td>
             <td>
                 <code>uint16</code>
@@ -1606,39 +1752,43 @@ Default: <a class='link' href='#WriteMode.DEFAULT'>WriteMode.DEFAULT</a></p>
 Must be missing or 0 if <code>write_mode</code> is <a class='link' href='#WriteMode.WITHOUT_RESPONSE'>WriteMode.WITHOUT_RESPONSE</a>.
 Optional.
 Default: 0</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### WriteValueParameters  {#WriteValueParameters data-text="WriteValueParameters"}
 
 
 *Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=10)*
+
 <p>Parameters for the LocalService.WriteValue method</p>
+
+
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="WriteValueParameters.peer_id">
-<td><h3 id="WriteValueParameters.peer_id" class="add-link hide-from-toc">1</h3></td>
+    <tr id="WriteValueParameters.peer_id">
+            <td><h3 id="WriteValueParameters.peer_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>peer_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
             </td>
             <td><p>The PeerId of the GATT client making the write request.
 Always present.</p>
+
 </td>
-        </tr>
-        <tr id="WriteValueParameters.handle">
-<td><h3 id="WriteValueParameters.handle" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="WriteValueParameters.handle">
+            <td><h3 id="WriteValueParameters.handle" class="add-link hide-from-toc">2</h3></td>
             <td><code>handle</code></td>
             <td>
                 <code><a class='link' href='#Handle'>Handle</a></code>
             </td>
             <td><p>The handle of the requested descriptor/characteristic.
 Always present.</p>
+
 </td>
-        </tr>
-        <tr id="WriteValueParameters.offset">
-<td><h3 id="WriteValueParameters.offset" class="add-link hide-from-toc">3</h3></td>
+        </tr><tr id="WriteValueParameters.offset">
+            <td><h3 id="WriteValueParameters.offset" class="add-link hide-from-toc">3</h3></td>
             <td><code>offset</code></td>
             <td>
                 <code>uint32</code>
@@ -1647,71 +1797,82 @@ Always present.</p>
 value should be overwritten by the new value. Otherwise, the existing value between
 offset:(offset + len(value)) should be changed to <code>value</code>.
 Always present.</p>
+
 </td>
-        </tr>
-        <tr id="WriteValueParameters.value">
-<td><h3 id="WriteValueParameters.value" class="add-link hide-from-toc">4</h3></td>
+        </tr><tr id="WriteValueParameters.value">
+            <td><h3 id="WriteValueParameters.value" class="add-link hide-from-toc">4</h3></td>
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[512]</code>
             </td>
             <td><p>The new value for the descriptor/characteristic.
 Always present. May be the empty string.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
+
 
 ## **UNIONS**
+
 ### LocalService_ReadValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LocalService_ReadValue_Result data-text="LocalService_ReadValue_Result"}
 *Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=76)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="LocalService_ReadValue_Result.response">
-<td><h3 id="LocalService_ReadValue_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LocalService_ReadValue_Result.response">
+            <td><h3 id="LocalService_ReadValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LocalService_ReadValue_Response'>LocalService_ReadValue_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="LocalService_ReadValue_Result.err">
-<td><h3 id="LocalService_ReadValue_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="LocalService_ReadValue_Result.err">
+            <td><h3 id="LocalService_ReadValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### LocalService_WriteValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LocalService_WriteValue_Result data-text="LocalService_WriteValue_Result"}
 *Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=91)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="LocalService_WriteValue_Result.response">
-<td><h3 id="LocalService_WriteValue_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="LocalService_WriteValue_Result.response">
+            <td><h3 id="LocalService_WriteValue_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LocalService_WriteValue_Response'>LocalService_WriteValue_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="LocalService_WriteValue_Result.err">
-<td><h3 id="LocalService_WriteValue_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="LocalService_WriteValue_Result.err">
+            <td><h3 id="LocalService_WriteValue_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### ReadOptions [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ReadOptions data-text="ReadOptions"}
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=303)*
+
 <p>Represents the supported options to read a characteristic or descriptor
 value from a server.</p>
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="ReadOptions.short_read">
-<td><h3 id="ReadOptions.short_read" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="ReadOptions.short_read">
+            <td><h3 id="ReadOptions.short_read" class="add-link hide-from-toc">1</h3></td>
             <td><code>short_read</code></td>
             <td>
                 <code><a class='link' href='#ShortReadOptions'>ShortReadOptions</a></code>
@@ -1719,10 +1880,10 @@ value from a server.</p>
             <td><p>Perform a short read, which may be truncated (as indicated by the
 maybe_truncated in the result)
 Most reads in GATT services are short reads (&lt;= 22 bytes).</p>
+
 </td>
-        </tr>
-        <tr id="ReadOptions.long_read">
-<td><h3 id="ReadOptions.long_read" class="add-link hide-from-toc">2</h3></td>
+        </tr><tr id="ReadOptions.long_read">
+            <td><h3 id="ReadOptions.long_read" class="add-link hide-from-toc">2</h3></td>
             <td><code>long_read</code></td>
             <td>
                 <code><a class='link' href='#LongReadOptions'>LongReadOptions</a></code>
@@ -1730,257 +1891,292 @@ Most reads in GATT services are short reads (&lt;= 22 bytes).</p>
             <td><p>If present, perform a long read using the indicated options.
 Optional.
 Default: A short read will be performed.</p>
+
 </td>
-        </tr>
-</table>
+        </tr></table>
+
 ### RemoteService_ReadByType_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteService_ReadByType_Result data-text="RemoteService_ReadByType_Result"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=70)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RemoteService_ReadByType_Result.response">
-<td><h3 id="RemoteService_ReadByType_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadByType_Result.response">
+            <td><h3 id="RemoteService_ReadByType_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadByType_Response'>RemoteService_ReadByType_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="RemoteService_ReadByType_Result.err">
-<td><h3 id="RemoteService_ReadByType_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="RemoteService_ReadByType_Result.err">
+            <td><h3 id="RemoteService_ReadByType_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### RemoteService_ReadCharacteristic_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteService_ReadCharacteristic_Result data-text="RemoteService_ReadCharacteristic_Result"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=87)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RemoteService_ReadCharacteristic_Result.response">
-<td><h3 id="RemoteService_ReadCharacteristic_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadCharacteristic_Result.response">
+            <td><h3 id="RemoteService_ReadCharacteristic_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadCharacteristic_Response'>RemoteService_ReadCharacteristic_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="RemoteService_ReadCharacteristic_Result.err">
-<td><h3 id="RemoteService_ReadCharacteristic_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="RemoteService_ReadCharacteristic_Result.err">
+            <td><h3 id="RemoteService_ReadCharacteristic_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### RemoteService_ReadDescriptor_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteService_ReadDescriptor_Result data-text="RemoteService_ReadDescriptor_Result"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=128)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RemoteService_ReadDescriptor_Result.response">
-<td><h3 id="RemoteService_ReadDescriptor_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadDescriptor_Result.response">
+            <td><h3 id="RemoteService_ReadDescriptor_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadDescriptor_Response'>RemoteService_ReadDescriptor_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="RemoteService_ReadDescriptor_Result.err">
-<td><h3 id="RemoteService_ReadDescriptor_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="RemoteService_ReadDescriptor_Result.err">
+            <td><h3 id="RemoteService_ReadDescriptor_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### RemoteService_RegisterCharacteristicNotifier_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteService_RegisterCharacteristicNotifier_Result data-text="RemoteService_RegisterCharacteristicNotifier_Result"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=185)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RemoteService_RegisterCharacteristicNotifier_Result.response">
-<td><h3 id="RemoteService_RegisterCharacteristicNotifier_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_RegisterCharacteristicNotifier_Result.response">
+            <td><h3 id="RemoteService_RegisterCharacteristicNotifier_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_RegisterCharacteristicNotifier_Response'>RemoteService_RegisterCharacteristicNotifier_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="RemoteService_RegisterCharacteristicNotifier_Result.err">
-<td><h3 id="RemoteService_RegisterCharacteristicNotifier_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="RemoteService_RegisterCharacteristicNotifier_Result.err">
+            <td><h3 id="RemoteService_RegisterCharacteristicNotifier_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### RemoteService_WriteCharacteristic_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteService_WriteCharacteristic_Result data-text="RemoteService_WriteCharacteristic_Result"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=112)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RemoteService_WriteCharacteristic_Result.response">
-<td><h3 id="RemoteService_WriteCharacteristic_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_WriteCharacteristic_Result.response">
+            <td><h3 id="RemoteService_WriteCharacteristic_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_WriteCharacteristic_Response'>RemoteService_WriteCharacteristic_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="RemoteService_WriteCharacteristic_Result.err">
-<td><h3 id="RemoteService_WriteCharacteristic_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="RemoteService_WriteCharacteristic_Result.err">
+            <td><h3 id="RemoteService_WriteCharacteristic_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### RemoteService_WriteDescriptor_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteService_WriteDescriptor_Result data-text="RemoteService_WriteDescriptor_Result"}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=153)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="RemoteService_WriteDescriptor_Result.response">
-<td><h3 id="RemoteService_WriteDescriptor_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_WriteDescriptor_Result.response">
+            <td><h3 id="RemoteService_WriteDescriptor_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_WriteDescriptor_Response'>RemoteService_WriteDescriptor_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="RemoteService_WriteDescriptor_Result.err">
-<td><h3 id="RemoteService_WriteDescriptor_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="RemoteService_WriteDescriptor_Result.err">
+            <td><h3 id="RemoteService_WriteDescriptor_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
 ### Server_PublishService_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Server_PublishService_Result data-text="Server_PublishService_Result"}
 *Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=166)*
+
+
+
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Server_PublishService_Result.response">
-<td><h3 id="Server_PublishService_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Server_PublishService_Result.response">
+            <td><h3 id="Server_PublishService_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_PublishService_Response'>Server_PublishService_Response</a></code>
             </td>
-            <td></td>
-        </tr>
-        <tr id="Server_PublishService_Result.err">
-<td><h3 id="Server_PublishService_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td>
+</td>
+        </tr><tr id="Server_PublishService_Result.err">
+            <td><h3 id="Server_PublishService_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PublishServiceError'>PublishServiceError</a></code>
             </td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
+
 
 ## **BITS**
+
 ### CharacteristicPropertyBits [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CharacteristicPropertyBits}
 Type: <code>uint16</code>
 
 *Defined in [fuchsia.bluetooth.gatt2/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/types.fidl;l=193)*
+
 <p>Possible values for the characteristic properties bitfield. These specify the
 GATT procedures that are allowed for a particular characteristic.</p>
 
+
+
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="CharacteristicPropertyBits.BROADCAST">
-<td><h3 id="CharacteristicPropertyBits.BROADCAST" class="add-link hide-from-toc">BROADCAST</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CharacteristicPropertyBits.BROADCAST">
+            <td><h3 id="CharacteristicPropertyBits.BROADCAST" class="add-link hide-from-toc">BROADCAST</h3></td>
             <td>1</td>
-            <td></td>
-        </tr>
-        <tr id="CharacteristicPropertyBits.READ">
-<td><h3 id="CharacteristicPropertyBits.READ" class="add-link hide-from-toc">READ</h3></td>
+            <td>
+</td>
+        </tr><tr id="CharacteristicPropertyBits.READ">
+            <td><h3 id="CharacteristicPropertyBits.READ" class="add-link hide-from-toc">READ</h3></td>
             <td>2</td>
-            <td></td>
-        </tr>
-        <tr id="CharacteristicPropertyBits.WRITE_WITHOUT_RESPONSE">
-<td><h3 id="CharacteristicPropertyBits.WRITE_WITHOUT_RESPONSE" class="add-link hide-from-toc">WRITE_WITHOUT_RESPONSE</h3></td>
+            <td>
+</td>
+        </tr><tr id="CharacteristicPropertyBits.WRITE_WITHOUT_RESPONSE">
+            <td><h3 id="CharacteristicPropertyBits.WRITE_WITHOUT_RESPONSE" class="add-link hide-from-toc">WRITE_WITHOUT_RESPONSE</h3></td>
             <td>4</td>
-            <td></td>
-        </tr>
-        <tr id="CharacteristicPropertyBits.WRITE">
-<td><h3 id="CharacteristicPropertyBits.WRITE" class="add-link hide-from-toc">WRITE</h3></td>
+            <td>
+</td>
+        </tr><tr id="CharacteristicPropertyBits.WRITE">
+            <td><h3 id="CharacteristicPropertyBits.WRITE" class="add-link hide-from-toc">WRITE</h3></td>
             <td>8</td>
-            <td></td>
-        </tr>
-        <tr id="CharacteristicPropertyBits.NOTIFY">
-<td><h3 id="CharacteristicPropertyBits.NOTIFY" class="add-link hide-from-toc">NOTIFY</h3></td>
+            <td>
+</td>
+        </tr><tr id="CharacteristicPropertyBits.NOTIFY">
+            <td><h3 id="CharacteristicPropertyBits.NOTIFY" class="add-link hide-from-toc">NOTIFY</h3></td>
             <td>16</td>
-            <td></td>
-        </tr>
-        <tr id="CharacteristicPropertyBits.INDICATE">
-<td><h3 id="CharacteristicPropertyBits.INDICATE" class="add-link hide-from-toc">INDICATE</h3></td>
+            <td>
+</td>
+        </tr><tr id="CharacteristicPropertyBits.INDICATE">
+            <td><h3 id="CharacteristicPropertyBits.INDICATE" class="add-link hide-from-toc">INDICATE</h3></td>
             <td>32</td>
-            <td></td>
-        </tr>
-        <tr id="CharacteristicPropertyBits.AUTHENTICATED_SIGNED_WRITES">
-<td><h3 id="CharacteristicPropertyBits.AUTHENTICATED_SIGNED_WRITES" class="add-link hide-from-toc">AUTHENTICATED_SIGNED_WRITES</h3></td>
+            <td>
+</td>
+        </tr><tr id="CharacteristicPropertyBits.AUTHENTICATED_SIGNED_WRITES">
+            <td><h3 id="CharacteristicPropertyBits.AUTHENTICATED_SIGNED_WRITES" class="add-link hide-from-toc">AUTHENTICATED_SIGNED_WRITES</h3></td>
             <td>64</td>
-            <td></td>
-        </tr>
-        <tr id="CharacteristicPropertyBits.RELIABLE_WRITE">
-<td><h3 id="CharacteristicPropertyBits.RELIABLE_WRITE" class="add-link hide-from-toc">RELIABLE_WRITE</h3></td>
+            <td>
+</td>
+        </tr><tr id="CharacteristicPropertyBits.RELIABLE_WRITE">
+            <td><h3 id="CharacteristicPropertyBits.RELIABLE_WRITE" class="add-link hide-from-toc">RELIABLE_WRITE</h3></td>
             <td>256</td>
-            <td></td>
-        </tr>
-        <tr id="CharacteristicPropertyBits.WRITABLE_AUXILIARIES">
-<td><h3 id="CharacteristicPropertyBits.WRITABLE_AUXILIARIES" class="add-link hide-from-toc">WRITABLE_AUXILIARIES</h3></td>
+            <td>
+</td>
+        </tr><tr id="CharacteristicPropertyBits.WRITABLE_AUXILIARIES">
+            <td><h3 id="CharacteristicPropertyBits.WRITABLE_AUXILIARIES" class="add-link hide-from-toc">WRITABLE_AUXILIARIES</h3></td>
             <td>512</td>
-            <td></td>
-        </tr>
-</table>
+            <td>
+</td>
+        </tr></table>
+
+
 
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="MAX_ATTRIBUTE_COUNT">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ATTRIBUTE_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/constants.fidl;l=11">MAX_ATTRIBUTE_COUNT</a></td>
-                <td>
+            <td>
                     <code>65535</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="MAX_CHARACTERISTIC_COUNT">
+    <tr id="MAX_CHARACTERISTIC_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/constants.fidl;l=26">MAX_CHARACTERISTIC_COUNT</a></td>
-                <td>
+            <td>
                     <code>32767</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="MAX_DESCRIPTOR_COUNT">
+    <tr id="MAX_DESCRIPTOR_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/constants.fidl;l=34">MAX_DESCRIPTOR_COUNT</a></td>
-                <td>
+            <td>
                     <code>65532</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="MAX_SERVICE_COUNT">
+    <tr id="MAX_SERVICE_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/constants.fidl;l=18">MAX_SERVICE_COUNT</a></td>
-                <td>
+            <td>
                     <code><a class='link' href='#MAX_ATTRIBUTE_COUNT'>MAX_ATTRIBUTE_COUNT</a></code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
-        <tr id="MAX_VALUE_LENGTH">
+    <tr id="MAX_VALUE_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/constants.fidl;l=8">MAX_VALUE_LENGTH</a></td>
-                <td>
+            <td>
                     <code>512</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td>
+</td>
         </tr>
+    
 </table>
+
+
 
