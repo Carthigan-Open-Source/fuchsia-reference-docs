@@ -11,12 +11,6 @@
 
 
 
-**Inheritance**
-
-- Object
-- Enum
-- EnvelopePresence
-
 
 ## Constants
 
@@ -93,8 +87,8 @@ _inherited_
 
 
 
-   
-
+A string representation of this object. [...](../package-fidl_fidl/EnvelopePresence/toString.md)  
+_override_
 
 
 

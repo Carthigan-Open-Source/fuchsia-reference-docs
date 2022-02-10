@@ -12,12 +12,6 @@
 <p>The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md">AsyncBinding</a> or <a href="../package-fidl_fidl/AsyncProxy-class.md">AsyncProxy</a> can be in.</p>
 
 
-**Inheritance**
-
-- Object
-- Enum
-- InterfaceState
-
 
 ## Constants
 
@@ -103,8 +97,8 @@ _inherited_
 
 
 
-   
-
+A string representation of this object. [...](../package-fidl_fidl/InterfaceState/toString.md)  
+_override_
 
 
 
