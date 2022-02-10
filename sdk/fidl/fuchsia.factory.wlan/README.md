@@ -1,20 +1,13 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-
 # fuchsia.factory.wlan
 
-
-
 ## **PROTOCOLS**
-
 ## Iovar {#Iovar}
 *Defined in [fuchsia.factory.wlan/iovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=12)*
-
 <p>Allows the factory testing tool to communicate to the firmware via the driver using
 a pre-formatted command buffer to observe and/or control the WLAN hardware's behavior.</p>
-
-
 ### Get {#Iovar.Get}
 
 <ul>
@@ -28,39 +21,39 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 <ul>
 <li>error a status code indicating why the request could not be completed.</li>
 </ul>
-
-
 #### Request {#Iovar.Get_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>iface_idx</code></td>
             <td>
                 <code>int32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>cmd</code></td>
             <td>
                 <code>int32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>request</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16384]</code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 
 #### Response {#Iovar.Get_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Iovar_Get_Result'>Iovar_Get_Result</a></code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 ### Set {#Iovar.Set}
 
 <ul>
@@ -71,143 +64,118 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 <ul>
 <li>error a status code indicating why the request could not be completed.</li>
 </ul>
-
-
 #### Request {#Iovar.Set_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>iface_idx</code></td>
             <td>
                 <code>int32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>cmd</code></td>
             <td>
                 <code>int32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>request</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16384]</code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 
 #### Response {#Iovar.Set_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Iovar_Set_Result'>Iovar_Set_Result</a></code>
             </td>
-        </tr></table>
-
-
+        </tr>
+</table>
 
 ## **STRUCTS**
-
 ### Iovar_Get_Response  {#Iovar_Get_Response data-text="Iovar_Get_Response"}
 *Defined in [fuchsia.factory.wlan/iovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=23)*
 
-
-
-
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Iovar_Get_Response.result">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Iovar_Get_Response.result">
             <td><code>result</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16384]</code>
             </td>
-            <td>
-</td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
-
 ### Iovar_Set_Response  {#Iovar_Set_Response data-text="Iovar_Set_Response"}
 *Defined in [fuchsia.factory.wlan/iovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=35)*
-
-
-
 
 &lt;EMPTY&gt;
 
 
 
-
-
-
-
 ## **UNIONS**
-
 ### Iovar_Get_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Iovar_Get_Result data-text="Iovar_Get_Result"}
 *Defined in [fuchsia.factory.wlan/iovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=23)*
-
-
-
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Iovar_Get_Result.response">
-            <td><h3 id="Iovar_Get_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Iovar_Get_Result.response">
+<td><h3 id="Iovar_Get_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Iovar_Get_Response'>Iovar_Get_Response</a></code>
             </td>
-            <td>
-</td>
-        </tr><tr id="Iovar_Get_Result.err">
-            <td><h3 id="Iovar_Get_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td></td>
+        </tr>
+        <tr id="Iovar_Get_Result.err">
+<td><h3 id="Iovar_Get_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td>
-</td>
-        </tr></table>
-
+            <td></td>
+        </tr>
+</table>
 ### Iovar_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Iovar_Set_Result data-text="Iovar_Set_Result"}
 *Defined in [fuchsia.factory.wlan/iovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=35)*
-
-
-
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Iovar_Set_Result.response">
-            <td><h3 id="Iovar_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Iovar_Set_Result.response">
+<td><h3 id="Iovar_Set_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Iovar_Set_Response'>Iovar_Set_Response</a></code>
             </td>
-            <td>
-</td>
-        </tr><tr id="Iovar_Set_Result.err">
-            <td><h3 id="Iovar_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td></td>
+        </tr>
+        <tr id="Iovar_Set_Result.err">
+<td><h3 id="Iovar_Set_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td>
-</td>
-        </tr></table>
-
-
-
+            <td></td>
+        </tr>
+</table>
 
 
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BUFFER_SIZE">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_BUFFER_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=8">MAX_BUFFER_SIZE</a></td>
-            <td>
+                <td>
                     <code>16384</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td>
-</td>
+            <td></td>
         </tr>
-    
 </table>
-
-
 

@@ -1,25 +1,18 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-
 # fuchsia.location.namedplace
 
 <p>Protocols and types related to named places. Named places include cities,
 countries, regions, etc. This specifically excludes protocols and types
 related to latitude and longitude.</p>
-
-
 ## **PROTOCOLS**
-
 ## RegulatoryRegionConfigurator {#RegulatoryRegionConfigurator}
 *Defined in [fuchsia.location.namedplace/namedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=19)*
-
 <p>The RegulatoryRegionConfigurator protocol provides mechanisms to
 inform Location Services of the inputs that should be used to
 determine the regulatory region whose rules should govern the
 operation of radios on the system.</p>
-
-
 ### SetRegion {#RegulatoryRegionConfigurator.SetRegion}
 
 <p>Sets the region.</p>
@@ -45,28 +38,22 @@ service2.SetRegion(&quot;BB&quot;);
 <ul>
 <li>request <code>region</code> the current regulatory region.</li>
 </ul>
-
-
 #### Request {#RegulatoryRegionConfigurator.SetRegion_Request}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>region</code></td>
             <td>
                 <code><a class='link' href='#RegionCode'>RegionCode</a></code>
             </td>
-        </tr></table>
-
-
+        </tr>
+</table>
 
 ## RegulatoryRegionWatcher {#RegulatoryRegionWatcher}
 *Defined in [fuchsia.location.namedplace/namedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=57)*
-
 <p>The RegulatoryRegionWatcher protocol provides the mechanism for
 radio subsystems to learn the currently applicable regulatory
 region, and to be notified when that value changes.</p>
-
-
 ### GetRegionUpdate {#RegulatoryRegionWatcher.GetRegionUpdate}
 
 <p>Returns the new RegionCode, when it changes.</p>
@@ -93,22 +80,19 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 <ul>
 <li>response <code>new_region</code> the current regulatory region.</li>
 </ul>
-
-
 #### Request {#RegulatoryRegionWatcher.GetRegionUpdate_Request}
 &lt;EMPTY&gt;
-
 
 #### Response {#RegulatoryRegionWatcher.GetRegionUpdate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>new_region</code></td>
             <td>
                 <code><a class='link' href='#RegionCode'>RegionCode</a></code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 ### GetUpdate {#RegulatoryRegionWatcher.GetUpdate}
 
 <p>This call is deprecated. Use GetRegionUpdate instead.</p>
@@ -136,29 +120,19 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 <ul>
 <li>response <code>new_region</code> the current regulatory region.</li>
 </ul>
-
-
 #### Request {#RegulatoryRegionWatcher.GetUpdate_Request}
 &lt;EMPTY&gt;
-
 
 #### Response {#RegulatoryRegionWatcher.GetUpdate_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>new_region</code></td>
             <td>
                 <code><a class='link' href='#RegionCode'>RegionCode</a></code>
             </td>
-        </tr></table>
-
-
-
-
-
-
-
-
+        </tr>
+</table>
 
 
 
@@ -169,14 +143,14 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RegionCode">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="RegionCode">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=12">RegionCode</a></td>
             <td>
                 <code>string</code>[<code>2</code>]</td>
             <td><p>Represents a regulatory region. These values should generally be chosen
 from <a href="https://en.wikipedia.org/wiki/ISO_3166-2">ISO 3166-2</a> codes. However,
 some radios may support extensions beyond the set of ISO 3166-2 codes.</p>
-
 </td>
-        </tr></table>
-
+        </tr>
+</table>
