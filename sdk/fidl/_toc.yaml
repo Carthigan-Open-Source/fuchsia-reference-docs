@@ -235,6 +235,8 @@ toc:
     path: /reference/fidl/fuchsia.update.channel
   - title: fuchsia.update.channelcontrol
     path: /reference/fidl/fuchsia.update.channelcontrol
+  - title: fuchsia.update.config
+    path: /reference/fidl/fuchsia.update.config
   - title: fuchsia.url
     path: /reference/fidl/fuchsia.url
   - title: fuchsia.weave

@@ -525,6 +525,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.update.config/index">fuchsia.update.config</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.url/index">fuchsia.url</a></td>
     <td></td>
 </tr>
