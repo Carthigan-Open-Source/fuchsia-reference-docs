@@ -11,6 +11,12 @@
 
 
 
+**Inheritance**
+
+- Object
+- Enum
+- WireFormat
+
 
 ## Constants
 
@@ -87,8 +93,8 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/WireFormat/toString.md)  
-_override_
+   
+
 
 
 
