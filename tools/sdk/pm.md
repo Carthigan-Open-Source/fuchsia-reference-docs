@@ -44,6 +44,8 @@ For help with individual commands run "pm <command> --help"
     	name of the packages
   -o string
     	archive output directory (default ".")
+  -r string
+    	repository of the packages
   -t string
     	temporary directory (default "/b/s/w/ir/x/t")
   -trace file
