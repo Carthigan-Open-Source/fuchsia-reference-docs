@@ -181,6 +181,8 @@ toc:
     path: /reference/fidl/fuchsia.recovery.ui
   - title: fuchsia.scenic.scheduling
     path: /reference/fidl/fuchsia.scenic.scheduling
+  - title: fuchsia.session
+    path: /reference/fidl/fuchsia.session
   - title: fuchsia.settings
     path: /reference/fidl/fuchsia.settings
   - title: fuchsia.settings.policy

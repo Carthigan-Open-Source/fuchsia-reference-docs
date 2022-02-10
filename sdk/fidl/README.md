@@ -383,6 +383,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.session/index">fuchsia.session</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.settings/index">fuchsia.settings</a></td>
     <td></td>
 </tr>

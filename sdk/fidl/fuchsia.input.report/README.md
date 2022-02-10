@@ -598,6 +598,32 @@ value is measuring in the world.</p>
 </td>
         </tr>
 </table>
+### TouchConfigurationInputMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchConfigurationInputMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=56)*
+<p>Input mode indicating which top-level collection should be used for input reporting.
+These values must correspond to the input modes defined in 16.7 of the HID Usage Tables
+for Universal Serial Bus (USB) Spec (https://usb.org/sites/default/files/hut1_22.pdf).</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="TouchConfigurationInputMode.MOUSE_COLLECTION">
+<td><h3 id="TouchConfigurationInputMode.MOUSE_COLLECTION" class="add-link hide-from-toc">MOUSE_COLLECTION</h3></td>
+            <td><code>0</code></td>
+            <td><p>Use the Mouse Collection for reporting data.</p>
+</td>
+        </tr>
+        <tr id="TouchConfigurationInputMode.WINDOWS_PRECISION_TOUCHPAD_COLLECTION">
+<td><h3 id="TouchConfigurationInputMode.WINDOWS_PRECISION_TOUCHPAD_COLLECTION" class="add-link hide-from-toc">WINDOWS_PRECISION_TOUCHPAD_COLLECTION</h3></td>
+            <td><code>3</code></td>
+            <td><p>Use the Windows Precision Touchpad Collection for reporting data. Defined by Windows
+Precision Touchpad Required HID Top-Level Collections: https://docs.microsoft.com/
+en-us/windows-hardware/design/component-guidelines/windows-precision-touchpad-required
+-hid-top-level-collections).</p>
+</td>
+        </tr>
+</table>
 ### TouchType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TouchType}
 Type: <code>uint32</code>
 
@@ -880,7 +906,7 @@ ConsumerControl device to the host.</p>
 ### ContactInputReport  {#ContactInputReport data-text="ContactInputReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=59)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=84)*
 <p><code>ContactInputReport</code> describes one touch on a touch device.</p>
 
 <table>
@@ -1029,6 +1055,14 @@ state.</p>
             <td><code>sensor</code></td>
             <td>
                 <code><a class='link' href='#SensorFeatureReport'>SensorFeatureReport</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="FeatureReport.touch">
+<td><h3 id="FeatureReport.touch" class="add-link hide-from-toc">2</h3></td>
+            <td><code>touch</code></td>
+            <td>
+                <code><a class='link' href='#TouchFeatureReport'>TouchFeatureReport</a></code>
             </td>
             <td></td>
         </tr>
@@ -1438,6 +1472,33 @@ Output information typically represents device output to the user
             <td></td>
         </tr>
 </table>
+### SelectiveReportingFeatureReport  {#SelectiveReportingFeatureReport data-text="SelectiveReportingFeatureReport"}
+
+
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=120)*
+<p>Selective Reporting Feature Report indicating which types of input are reported.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SelectiveReportingFeatureReport.surface_switch">
+<td><h3 id="SelectiveReportingFeatureReport.surface_switch" class="add-link hide-from-toc">1</h3></td>
+            <td><code>surface_switch</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If this is true, the device will report surface contacts.</p>
+</td>
+        </tr>
+        <tr id="SelectiveReportingFeatureReport.button_switch">
+<td><h3 id="SelectiveReportingFeatureReport.button_switch" class="add-link hide-from-toc">2</h3></td>
+            <td><code>button_switch</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If this is true, the device will report button state.</p>
+</td>
+        </tr>
+</table>
 ### SensorDescriptor  {#SensorDescriptor data-text="SensorDescriptor"}
 
 
@@ -1660,7 +1721,7 @@ the values in <code>SensorDescriptor</code>.</p>
 ### TouchDescriptor  {#TouchDescriptor data-text="TouchDescriptor"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=54)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=77)*
 <p>The capabilities of a touch device.</p>
 
 <table>
@@ -1672,6 +1733,72 @@ the values in <code>SensorDescriptor</code>.</p>
                 <code><a class='link' href='#TouchInputDescriptor'>TouchInputDescriptor</a></code>
             </td>
             <td></td>
+        </tr>
+        <tr id="TouchDescriptor.feature">
+<td><h3 id="TouchDescriptor.feature" class="add-link hide-from-toc">2</h3></td>
+            <td><code>feature</code></td>
+            <td>
+                <code><a class='link' href='#TouchFeatureDescriptor'>TouchFeatureDescriptor</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+### TouchFeatureDescriptor  {#TouchFeatureDescriptor data-text="TouchFeatureDescriptor"}
+
+
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=68)*
+<p>Describes the format of the touchpad configuration's feature report. Feature reports
+can be requested from the touchpad, or sent to the touchpad.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="TouchFeatureDescriptor.supports_input_mode">
+<td><h3 id="TouchFeatureDescriptor.supports_input_mode" class="add-link hide-from-toc">1</h3></td>
+            <td><code>supports_input_mode</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether or not touch feature descriptor supports different input modes.</p>
+</td>
+        </tr>
+        <tr id="TouchFeatureDescriptor.supports_selective_reporting">
+<td><h3 id="TouchFeatureDescriptor.supports_selective_reporting" class="add-link hide-from-toc">2</h3></td>
+            <td><code>supports_selective_reporting</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether or not touch feature descriptor supports selective reporting.</p>
+</td>
+        </tr>
+</table>
+### TouchFeatureReport  {#TouchFeatureReport data-text="TouchFeatureReport"}
+
+
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=132)*
+<p>A TouchFeatureReport describes the features of a given touch device. If a
+FeatureReport is sent to the Input Device it sets the configuration of the device.
+If a FeatureReport is requested from the Input Device it shows the device's
+current configuration.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="TouchFeatureReport.input_mode">
+<td><h3 id="TouchFeatureReport.input_mode" class="add-link hide-from-toc">1</h3></td>
+            <td><code>input_mode</code></td>
+            <td>
+                <code><a class='link' href='#TouchConfigurationInputMode'>TouchConfigurationInputMode</a></code>
+            </td>
+            <td><p>The input mode currently reporting.</p>
+</td>
+        </tr>
+        <tr id="TouchFeatureReport.selective_reporting">
+<td><h3 id="TouchFeatureReport.selective_reporting" class="add-link hide-from-toc">2</h3></td>
+            <td><code>selective_reporting</code></td>
+            <td>
+                <code><a class='link' href='#SelectiveReportingFeatureReport'>SelectiveReportingFeatureReport</a></code>
+            </td>
+            <td><p>The current report types being reported.</p>
+</td>
         </tr>
 </table>
 ### TouchInputDescriptor  {#TouchInputDescriptor data-text="TouchInputDescriptor"}
@@ -1723,7 +1850,7 @@ to the device.</p>
 ### TouchInputReport  {#TouchInputReport data-text="TouchInputReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=86)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=111)*
 <p><code>TouchInputReport</code> describes the current contacts recorded by the touchscreen.</p>
 
 <table>
