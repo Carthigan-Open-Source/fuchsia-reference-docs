@@ -10979,6 +10979,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   audio             get or set audio settings
+  display           get or set display settings
   do_not_disturb    get or set DnD settings
   factory_reset     get or set factory reset settings
   night_mode        get or set night mode settings
@@ -11010,6 +11011,38 @@ __Options:__
   -v, --volume-muted
                     whether or not the volume is muted
   -m, --input-muted whether or not the input, e.g. microphone, is muted
+  --help            display usage information
+
+```
+
+### display
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui display [-b <brightness>] [-o <auto-brightness-level>] [-a <auto-brightness>] [-m <low-light-mode>] [-t <theme>] [-s <screen-enabled>]
+
+get or set display settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -b, --brightness  the brightness value specified as a float in the range [0,
+                    1]
+  -o, --auto-brightness-level
+                    the brightness values used to control auto brightness as a
+                    float in the range [0, 1]
+  -a, --auto-brightness
+                    when set to 'true', enables auto brightness
+  -m, --low-light-mode
+                    which low light mode setting to enable. Valid options are
+                    enable, disable, and disable_immediately
+  -t, --theme       which theme to set for the device. Valid options are
+                    default, dark, light, darkauto, and lightauto
+  -s, --screen-enabled
+                    when set to 'true' the screen is enabled
   --help            display usage information
 
 ```
