@@ -31,7 +31,7 @@ static void exposeDiagnosticsTree(Outgoing outgoing, String name) {
     ..serve(outgoing)
     ..onDemand(name, (Node inspectMountRoot) {
       var diagnosticsRoot =
-          WidgetsBinding.instance!.renderViewElement!.toDiagnosticsNode();
+          WidgetsBinding.instance.renderViewElement!.toDiagnosticsNode();
       inspectFromDiagnostic(diagnosticsRoot, inspectMountRoot);
     });
 }
