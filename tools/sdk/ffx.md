@@ -10523,6 +10523,9 @@ __Commands:__
 
   bootfs            Verifies list of files in bootfs embedded in ZBI image
                     against a golden file
+  component-resolvers
+                    Verifies that component configured to use custom component
+                    resolvers are permitted by an allowlist.
   routes            Verifies protocol and directory routes in Fuchsia
 
 ```
@@ -10554,6 +10557,37 @@ Examples:
 
 Notes:
   Verifies all file paths in bootfs.
+
+```
+
+#### component-resolvers
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx scrutiny verify component-resolvers --allowlist <allowlist> [--depfile <depfile>] [--stamp <stamp>]
+
+Verifies that component configured to use custom component resolvers are permitted by an allowlist.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --allowlist       path to allowlist file that specifies which components may
+                    use particular custom component resolvers.
+  --depfile         path to depfile that gathers dependencies during execution.
+  --stamp           path to stamp file to write to if and only if verification
+                    succeeds.
+  --help            display usage information
+
+Examples:
+  To verify component resolvers on your current build:
+  
+          $ffx scrutiny verify component-resolvers --allowlist path/to/allowlist.json5
+
+Notes:
+  Verifies all components that use a custom component resolver.
 
 ```
 
