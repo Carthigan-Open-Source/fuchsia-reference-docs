@@ -2020,7 +2020,7 @@ This field is required.</p>
 ### UseDirectory  {#UseDirectory data-text="UseDirectory"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=80)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=81)*
 
 <p>Declares a directory used by a component, which was offered to it.</p>
 
@@ -2097,7 +2097,7 @@ dependency, the parent shuts down before the child.</p>
 ### UseEvent  {#UseEvent data-text="UseEvent"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=126)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=127)*
 
 <p>Declares an event used by a component, which was offered to it.</p>
 
@@ -2168,10 +2168,64 @@ dependency, the parent shuts down before the child.</p>
 </td>
         </tr></table>
 
+### UseEventStream  {#UseEventStream data-text="UseEventStream"}
+
+
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=166)*
+
+<p>Declares an EventStream used by a component.</p>
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+    <tr id="UseEventStream.source_names">
+            <td><h3 id="UseEventStream.source_names" class="add-link hide-from-toc">1</h3></td>
+            <td><code>source_names</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>The names of the event streams.</p>
+
+</td>
+        </tr><tr id="UseEventStream.source">
+            <td><h3 id="UseEventStream.source" class="add-link hide-from-toc">2</h3></td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The provider of the event. Must be <code>parent</code>, <code>framework</code>, or <code>child</code>.</p>
+
+</td>
+        </tr><tr id="UseEventStream.scope">
+            <td><h3 id="UseEventStream.scope" class="add-link hide-from-toc">3</h3></td>
+            <td><code>scope</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Ref'>Ref</a>&gt;</code>
+            </td>
+            <td><p>When an event is used from framework, the scope is required to specify
+the child (or array of children) which the event will be about.
+When the event is used from parent, the scope can be used to downscope
+the event to a certain child scope, otherwise the event will carry the
+scope coming from the parent.</p>
+
+</td>
+        </tr><tr id="UseEventStream.target_path">
+            <td><h3 id="UseEventStream.target_path" class="add-link hide-from-toc">4</h3></td>
+            <td><code>target_path</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>The path where the capability should be installed in the component's namespace.
+Must be an absolute path starting with /.</p>
+
+</td>
+        </tr></table>
+
 ### UseEventStreamDeprecated  {#UseEventStreamDeprecated data-text="UseEventStreamDeprecated"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=155)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=156)*
 
 <p>Declares a static EventStream used by a component.</p>
 
@@ -2203,7 +2257,7 @@ Note: This vector must be non-empty.</p>
 ### UseProtocol  {#UseProtocol data-text="UseProtocol"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=53)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=54)*
 
 <p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
@@ -2264,7 +2318,7 @@ dependency, the parent shuts down before the child.</p>
 ### UseService  {#UseService data-text="UseService"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=23)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=24)*
 
 <p>Declares a service used by a component, which was offered to it.</p>
 <p>To learn more about services, see:
@@ -2325,7 +2379,7 @@ dependency, the parent shuts down before the child.</p>
 ### UseStorage  {#UseStorage data-text="UseStorage"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=113)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=114)*
 
 <p>Declares storage used by a component, which was offered to it.</p>
 
@@ -2746,6 +2800,14 @@ component.</p>
             <td><code>event_stream_deprecated</code></td>
             <td>
                 <code><a class='link' href='#UseEventStreamDeprecated'>UseEventStreamDeprecated</a></code>
+            </td>
+            <td>
+</td>
+        </tr><tr id="Use.event_stream">
+            <td><h3 id="Use.event_stream" class="add-link hide-from-toc">7</h3></td>
+            <td><code>event_stream</code></td>
+            <td>
+                <code><a class='link' href='#UseEventStream'>UseEventStream</a></code>
             </td>
             <td>
 </td>
