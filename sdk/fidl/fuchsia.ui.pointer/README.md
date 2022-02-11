@@ -176,7 +176,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 ## **STRUCTS**
 
 ### MouseEventStreamInfo  {#MouseEventStreamInfo data-text="MouseEventStreamInfo"}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=149)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=155)*
 
 <p>The status of a mouse event stream, sent from server to client.</p>
 <p>Invariant: a client's mouse events are bracketed by
@@ -448,7 +448,7 @@ interactions, as fingers engage and disengage with the display.</p>
 ### MouseViewStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MouseViewStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=158)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=164)*
 
 <p>A description of mouse event stream's relationship to this view.</p>
 
@@ -745,9 +745,14 @@ component boundaries or abstraction layers.</p>
 ### MousePointerSample  {#MousePointerSample data-text="MousePointerSample"}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=121)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=127)*
 
 <p>A description of each sampled data point in a mouse event stream.</p>
+<p><code>MousePointerSample</code> may bundle multiple state changes into one event.
+For example, if user scrolls mouse wheel and presses the left buttton
+down at the same time, client may receive scroll and button state changes
+together in 1 event, or receive button change and scroll change in
+separate events.</p>
 
 
 
