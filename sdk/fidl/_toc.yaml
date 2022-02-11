@@ -169,8 +169,12 @@ toc:
     path: /reference/fidl/fuchsia.net.mdns
   - title: fuchsia.net.routes
     path: /reference/fidl/fuchsia.net.routes
+  - title: fuchsia.power.clientlevel
+    path: /reference/fidl/fuchsia.power.clientlevel
   - title: fuchsia.power.profile
     path: /reference/fidl/fuchsia.power.profile
+  - title: fuchsia.power.systemmode
+    path: /reference/fidl/fuchsia.power.systemmode
   - title: fuchsia.process
     path: /reference/fidl/fuchsia.process
   - title: fuchsia.process.lifecycle

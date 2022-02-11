@@ -360,7 +360,15 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.power.clientlevel/index">fuchsia.power.clientlevel</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.power.profile/index">fuchsia.power.profile</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.power.systemmode/index">fuchsia.power.systemmode</a></td>
     <td></td>
 </tr>
 <tr>
