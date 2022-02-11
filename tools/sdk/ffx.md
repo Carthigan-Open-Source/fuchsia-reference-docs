@@ -10914,11 +10914,39 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  audio             get or set audio settings
   do_not_disturb    get or set DnD settings
   factory_reset     get or set factory reset settings
   night_mode        get or set night mode settings
   privacy           get or set privacy settings
   setup             get or set setup settings
+
+```
+
+### audio
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui audio [-t <stream>] [-s <source>] [-l <level>] [-v <volume-muted>] [-m <input-muted>]
+
+get or set audio settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -t, --stream      which stream should be modified. Valid options are
+                    background, media, interruption, system_agent, and
+                    communication
+  -s, --source      which source is changing the stream. Valid options are user,
+                    system, and system_with_feedback
+  -l, --level       the volume level specified as a float in the range [0, 1]
+  -v, --volume-muted
+                    whether or not the volume is muted
+  -m, --input-muted whether or not the input, e.g. microphone, is muted
+  --help            display usage information
 
 ```
 
