@@ -10526,6 +10526,8 @@ __Commands:__
   component-resolvers
                     Verifies that component configured to use custom component
                     resolvers are permitted by an allowlist.
+  kernel-cmdline    Verifies that kernel commandline arguments match golden
+                    files.
   routes            Verifies protocol and directory routes in Fuchsia
 
 ```
@@ -10588,6 +10590,34 @@ Examples:
 
 Notes:
   Verifies all components that use a custom component resolver.
+
+```
+
+#### kernel-cmdline
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx scrutiny verify kernel-cmdline --zbi <zbi> [--golden <golden...>] [--stamp <stamp>]
+
+Verifies that kernel commandline arguments match golden files.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --zbi             path to ZBI image to be verified.
+  --golden          path(s) to golden files to compare against during
+                    verification.
+  --stamp           path to stamp file to write to if and only if verification
+                    succeeds.
+  --help            display usage information
+
+Examples:
+  To verify kernel cmdline arguments on your current build:
+  
+          $ffx scrutiny verify kernel-cmdline --zbi path/to/image.zbi --golden path/to/golden
 
 ```
 
