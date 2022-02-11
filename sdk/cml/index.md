@@ -295,7 +295,7 @@ A definition of a [directory capability][doc-directory].
     root will be exposed.
 -   `path`: The path in the component's outgoing directory from which this
     directory is served.
--   `rights`: The maximum [directory rights](#directory-rights) that may be set
+-   `rights`: The maximum [directory rights][doc-directory-rights] that may be set
     when using this directory.
 
 #### storage {#capability-storage}
@@ -345,6 +345,7 @@ A definition of a [resolver capability][doc-resolvers].
 [doc-resolvers]: /docs/concepts/components/v2/capabilities/resolvers.md
 [doc-runners]: /docs/concepts/components/v2/capabilities/runners.md
 [doc-event]: /docs/concepts/components/v2/capabilities/event.md
+[doc-directory-rights]: /docs/concepts/components/v2/capabilities/directory#directory-capability-rights
 [glossary.outgoing directory]: /docs/glossary/README.md#outgoing-directory
 
 ### `use` {#use}
