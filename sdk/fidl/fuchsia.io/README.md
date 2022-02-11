@@ -404,6 +404,33 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
+### GetFlags {#Directory.GetFlags}
+
+<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
+<p>This method does not require any rights.
+This method has the same functionality as GetFlags for File and is
+meant as an in-progress replacement.</p>
+
+
+#### Request {#Directory.GetFlags_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Directory.GetFlags_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
 ### GetToken {#Directory.GetToken}
 
 <p>Acquires a token to a Directory which can be used to identify
@@ -563,66 +590,6 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Directory2_Link2_Result'>Directory2_Link2_Result</a></code>
-            </td>
-        </tr></table>
-
-### NodeGetFlags {#Directory.NodeGetFlags}
-
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#Directory.NodeGetFlags_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory.NodeGetFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### NodeSetFlags {#Directory.NodeSetFlags}
-
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
-</ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#Directory.NodeSetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Directory.NodeSetFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -993,6 +960,39 @@ independent seek offsets.</p>
 
 
 #### Response {#Directory.SetAttr_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetFlags {#Directory.SetFlags}
+
+<p>Changes the <code>Directory.Open</code> flags used to access the file.
+Supported flags which can be turned on / off:</p>
+<ul>
+<li><code>OPEN_FLAG_APPEND</code></li>
+</ul>
+<p>This method does not require any rights.
+This method has the same functionality as SetFlags for File and is
+meant as an in-progress replacement.</p>
+
+
+#### Request {#Directory.SetFlags_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Directory.SetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1390,6 +1390,33 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
+### GetFlags {#Directory1.GetFlags}
+
+<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
+<p>This method does not require any rights.
+This method has the same functionality as GetFlags for File and is
+meant as an in-progress replacement.</p>
+
+
+#### Request {#Directory1.GetFlags_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Directory1.GetFlags_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
 ### GetToken {#Directory1.GetToken}
 
 <p>Acquires a token to a Directory which can be used to identify
@@ -1487,66 +1514,6 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 
 
 #### Response {#Directory1.Link_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### NodeGetFlags {#Directory1.NodeGetFlags}
-
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#Directory1.NodeGetFlags_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory1.NodeGetFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### NodeSetFlags {#Directory1.NodeSetFlags}
-
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
-</ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#Directory1.NodeSetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Directory1.NodeSetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -1812,6 +1779,39 @@ independent seek offsets.</p>
 
 
 #### Response {#Directory1.SetAttr_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetFlags {#Directory1.SetFlags}
+
+<p>Changes the <code>Directory.Open</code> flags used to access the file.
+Supported flags which can be turned on / off:</p>
+<ul>
+<li><code>OPEN_FLAG_APPEND</code></li>
+</ul>
+<p>This method does not require any rights.
+This method has the same functionality as SetFlags for File and is
+meant as an in-progress replacement.</p>
+
+
+#### Request {#Directory1.SetFlags_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Directory1.SetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2930,7 +2930,9 @@ requested access rights.</p>
 ### GetFlags {#File.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.</p>
+<p>This method does not require any rights.
+This method has the same functionality as GetFlags for File and is
+meant as an in-progress replacement.</p>
 
 
 #### Request {#File.GetFlags_Request}
@@ -2938,6 +2940,31 @@ requested access rights.</p>
 
 
 #### Response {#File.GetFlags_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### GetFlagsDeprecatedUseNode {#File.GetFlagsDeprecatedUseNode}
+
+<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
+<p>This method does not require any rights.</p>
+<p><b>DEPRECATED </b>- replaced by Node.GetFlags</p>
+
+#### Request {#File.GetFlagsDeprecatedUseNode_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#File.GetFlagsDeprecatedUseNode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2987,66 +3014,6 @@ elements.</p>
 &lt;EMPTY&gt;
 
 
-
-### NodeGetFlags {#File.NodeGetFlags}
-
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#File.NodeGetFlags_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#File.NodeGetFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### NodeSetFlags {#File.NodeSetFlags}
-
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
-</ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#File.NodeSetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#File.NodeSetFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
 
 ### OnConnectionInfo {#File.OnConnectionInfo}
 
@@ -3466,7 +3433,9 @@ Supported flags which can be turned on / off:</p>
 <ul>
 <li><code>OPEN_FLAG_APPEND</code></li>
 </ul>
-<p>This method does not require any rights.</p>
+<p>This method does not require any rights.
+This method has the same functionality as SetFlags for File and is
+meant as an in-progress replacement.</p>
 
 
 #### Request {#File.SetFlags_Request}
@@ -3481,6 +3450,37 @@ Supported flags which can be turned on / off:</p>
 
 
 #### Response {#File.SetFlags_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetFlagsDeprecatedUseNode {#File.SetFlagsDeprecatedUseNode}
+
+<p>Changes the <code>Directory.Open</code> flags used to access the file.
+Supported flags which can be turned on / off:</p>
+<ul>
+<li><code>OPEN_FLAG_APPEND</code></li>
+</ul>
+<p>This method does not require any rights.</p>
+<p><b>DEPRECATED </b>- replaced by Node.SetFlags</p>
+
+#### Request {#File.SetFlagsDeprecatedUseNode_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#File.SetFlagsDeprecatedUseNode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4016,7 +4016,9 @@ requested access rights.</p>
 ### GetFlags {#File1.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.</p>
+<p>This method does not require any rights.
+This method has the same functionality as GetFlags for File and is
+meant as an in-progress replacement.</p>
 
 
 #### Request {#File1.GetFlags_Request}
@@ -4024,6 +4026,31 @@ requested access rights.</p>
 
 
 #### Response {#File1.GetFlags_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### GetFlagsDeprecatedUseNode {#File1.GetFlagsDeprecatedUseNode}
+
+<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
+<p>This method does not require any rights.</p>
+<p><b>DEPRECATED </b>- replaced by Node.GetFlags</p>
+
+#### Request {#File1.GetFlagsDeprecatedUseNode_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#File1.GetFlagsDeprecatedUseNode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -4073,66 +4100,6 @@ elements.</p>
 &lt;EMPTY&gt;
 
 
-
-### NodeGetFlags {#File1.NodeGetFlags}
-
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#File1.NodeGetFlags_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#File1.NodeGetFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### NodeSetFlags {#File1.NodeSetFlags}
-
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
-</ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#File1.NodeSetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#File1.NodeSetFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
 
 ### OnConnectionInfo {#File1.OnConnectionInfo}
 
@@ -4394,7 +4361,9 @@ Supported flags which can be turned on / off:</p>
 <ul>
 <li><code>OPEN_FLAG_APPEND</code></li>
 </ul>
-<p>This method does not require any rights.</p>
+<p>This method does not require any rights.
+This method has the same functionality as SetFlags for File and is
+meant as an in-progress replacement.</p>
 
 
 #### Request {#File1.SetFlags_Request}
@@ -4409,6 +4378,37 @@ Supported flags which can be turned on / off:</p>
 
 
 #### Response {#File1.SetFlags_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetFlagsDeprecatedUseNode {#File1.SetFlagsDeprecatedUseNode}
+
+<p>Changes the <code>Directory.Open</code> flags used to access the file.
+Supported flags which can be turned on / off:</p>
+<ul>
+<li><code>OPEN_FLAG_APPEND</code></li>
+</ul>
+<p>This method does not require any rights.</p>
+<p><b>DEPRECATED </b>- replaced by Node.SetFlags</p>
+
+#### Request {#File1.SetFlagsDeprecatedUseNode_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#File1.SetFlagsDeprecatedUseNode_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5400,6 +5400,33 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
+### GetFlags {#Node.GetFlags}
+
+<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
+<p>This method does not require any rights.
+This method has the same functionality as GetFlags for File and is
+meant as an in-progress replacement.</p>
+
+
+#### Request {#Node.GetFlags_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Node.GetFlags_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
 ### GetToken2 {#Node.GetToken2}
 
 <p>Acquires a token which can be used to identify this connection at
@@ -5435,66 +5462,6 @@ elements.</p>
 &lt;EMPTY&gt;
 
 
-
-### NodeGetFlags {#Node.NodeGetFlags}
-
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#Node.NodeGetFlags_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#Node.NodeGetFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### NodeSetFlags {#Node.NodeSetFlags}
-
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
-</ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#Node.NodeSetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Node.NodeSetFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
 
 ### OnConnectionInfo {#Node.OnConnectionInfo}
 
@@ -5627,6 +5594,39 @@ independent seek offsets.</p>
 
 
 #### Response {#Node.SetAttr_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetFlags {#Node.SetFlags}
+
+<p>Changes the <code>Directory.Open</code> flags used to access the file.
+Supported flags which can be turned on / off:</p>
+<ul>
+<li><code>OPEN_FLAG_APPEND</code></li>
+</ul>
+<p>This method does not require any rights.
+This method has the same functionality as SetFlags for File and is
+meant as an in-progress replacement.</p>
+
+
+#### Request {#Node.SetFlags_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Node.SetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -5922,6 +5922,33 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
+### GetFlags {#Node1.GetFlags}
+
+<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
+<p>This method does not require any rights.
+This method has the same functionality as GetFlags for File and is
+meant as an in-progress replacement.</p>
+
+
+#### Request {#Node1.GetFlags_Request}
+&lt;EMPTY&gt;
+
+
+#### Response {#Node1.GetFlags_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
 ### GetToken2 {#Node1.GetToken2}
 
 <p>Acquires a token which can be used to identify this connection at
@@ -5957,66 +5984,6 @@ elements.</p>
 &lt;EMPTY&gt;
 
 
-
-### NodeGetFlags {#Node1.NodeGetFlags}
-
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#Node1.NodeGetFlags_Request}
-&lt;EMPTY&gt;
-
-
-#### Response {#Node1.NodeGetFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### NodeSetFlags {#Node1.NodeSetFlags}
-
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
-</ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
-
-
-#### Request {#Node1.NodeSetFlags_Request}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response {#Node1.NodeSetFlags_Response}
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
 
 ### OnConnectionInfo {#Node1.OnConnectionInfo}
 
@@ -6149,6 +6116,39 @@ independent seek offsets.</p>
 
 
 #### Response {#Node1.SetAttr_Response}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetFlags {#Node1.SetFlags}
+
+<p>Changes the <code>Directory.Open</code> flags used to access the file.
+Supported flags which can be turned on / off:</p>
+<ul>
+<li><code>OPEN_FLAG_APPEND</code></li>
+</ul>
+<p>This method does not require any rights.
+This method has the same functionality as SetFlags for File and is
+meant as an in-progress replacement.</p>
+
+
+#### Request {#Node1.SetFlags_Request}
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response {#Node1.SetFlags_Response}
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
