@@ -1,7 +1,6 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-
 # fuchsia.cobalt
 
 <p>Cobalt is the Fuchsia service used to log, collect and analyze metrics.
@@ -31,15 +30,12 @@ Events are accumulated by the cobalt FIDL service and periodically
 Observations, derived from the logged Events, are sent to the Cobalt server,
 where they are used to generate Reports.</p>
 
-
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
 *Defined in [fuchsia.cobalt/cobalt_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt_controller.fidl;l=24)*
-
 <p>The Controller is primarily useful for testing the Cobalt service.
 Cobalt clients should use the Logger.</p>
-
 
 ### BlockUntilEmpty {#Controller.BlockUntilEmpty}
 
@@ -53,19 +49,21 @@ is possible that the worker thread is currently waiting for the next
 scheduled send time and so the empty state will not be achieved prior
 that time.</p>
 
-
 #### Request {#Controller.BlockUntilEmpty_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>max_wait_seconds</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Controller.BlockUntilEmpty_Response}
+
 &lt;EMPTY&gt;
 
 ### GenerateAggregatedObservations {#Controller.GenerateAggregatedObservations}
@@ -84,106 +82,118 @@ return the number of observations for.</p>
 generated for the k-th element of <code>report_specs</code>. If <code>report_specs</code>
 is the empty vector, then an empty vector is returned.</p>
 
-
 #### Request {#Controller.GenerateAggregatedObservations_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>day_index</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>report_specs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ReportSpec'>ReportSpec</a>&gt;</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Controller.GenerateAggregatedObservations_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>num_obs</code></td>
             <td>
                 <code>vector&lt;uint64&gt;</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### GetFailedSendAttempts {#Controller.GetFailedSendAttempts}
 
 
-
 #### Request {#Controller.GetFailedSendAttempts_Request}
+
 &lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetFailedSendAttempts_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>num</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### GetNumEventAggregatorRuns {#Controller.GetNumEventAggregatorRuns}
 
 
-
 #### Request {#Controller.GetNumEventAggregatorRuns_Request}
+
 &lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetNumEventAggregatorRuns_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>num_runs</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### GetNumObservationsAdded {#Controller.GetNumObservationsAdded}
 
 
-
 #### Request {#Controller.GetNumObservationsAdded_Request}
+
 &lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetNumObservationsAdded_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>num_obs</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### GetNumSendAttempts {#Controller.GetNumSendAttempts}
 
 <p>These diagnostic stats are mostly useful in a testing environment but
 may possibly prove useful in production also.</p>
 
-
 #### Request {#Controller.GetNumSendAttempts_Request}
+
 &lt;EMPTY&gt;
 
 
 #### Response {#Controller.GetNumSendAttempts_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>num</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### ListenForInitialized {#Controller.ListenForInitialized}
 
@@ -202,12 +212,13 @@ fetched from a trusted network resource.</li>
 </ul>
 <p>The callback to this method will be invoked after Cobalt transistions</p>
 
-
 #### Request {#Controller.ListenForInitialized_Request}
+
 &lt;EMPTY&gt;
 
 
 #### Response {#Controller.ListenForInitialized_Response}
+
 &lt;EMPTY&gt;
 
 ### RequestSendSoon {#Controller.RequestSendSoon}
@@ -219,30 +230,30 @@ failure. The response occurs only after that procedure is completed. A
 return value of true indicates that all Observations were successfully
 sent. A return value of false indicates otherwise.</p>
 
-
 #### Request {#Controller.RequestSendSoon_Request}
+
 &lt;EMPTY&gt;
 
 
 #### Response {#Controller.RequestSendSoon_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>success</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ## Logger {#Logger}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=512)*
-
 <p>Logger is an extension of the LoggerBase interface that adds some additional
 methods that do not naturally conform to the Simple layout. We opt for
 a natural easy-to-understand interface at the cost of not being &quot;Simple&quot;.
 See the interface LoggerSimple below for versions of some of these methods
 that do conform to the Simple layout.</p>
-
 
 ### EndTimer {#Logger.EndTimer}
 
@@ -292,37 +303,42 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-
 #### Request {#Logger.EndTimer_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>timer_id</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timestamp</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timeout_s</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Logger.EndTimer_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogCobaltEvent {#Logger.LogCobaltEvent}
 
@@ -332,27 +348,30 @@ methods defined above. The reason to use this method is that a
 CobaltEvent allows multiple event codes to be specified whereas the
 methods above allow only a single event code.</p>
 
-
 #### Request {#Logger.LogCobaltEvent_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#CobaltEvent'>CobaltEvent</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Logger.LogCobaltEvent_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogCobaltEvents {#Logger.LogCobaltEvents}
 
@@ -360,27 +379,30 @@ methods above allow only a single event code.</p>
 LogCobaltEvent() multiple times but is more efficient as it requires only
 a single FIDL call.</p>
 
-
 #### Request {#Logger.LogCobaltEvents_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>events</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#CobaltEvent'>CobaltEvent</a>&gt;[500]</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Logger.LogCobaltEvents_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogCustomEvent {#Logger.LogCustomEvent}
 
@@ -393,32 +415,36 @@ type CUSTOM.</p>
 each dimension of the Metric. The number and types of the values must
 be consistent with the dimensions declared in the Metric definition.</p>
 
-
 #### Request {#Logger.LogCustomEvent_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_values</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#CustomEventValue'>CustomEventValue</a>&gt;</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Logger.LogCustomEvent_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogElapsedTime {#Logger.LogElapsedTime}
 
@@ -434,42 +460,48 @@ empty string if there is no natural notion of component.</p>
 <p><code>elapsed_micros</code> The elapsed time of the event, specified as a number of
 microseconds.</p>
 
-
 #### Request {#Logger.LogElapsedTime_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>elapsed_micros</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Logger.LogElapsedTime_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogEvent {#Logger.LogEvent}
 
@@ -480,32 +512,36 @@ type EVENT_OCCURRED.</p>
 <p><code>event_code</code> The index of the event that occurred. The indexed set of all
 event codes and their labels is specified in the metric definition.</p>
 
-
 #### Request {#Logger.LogEvent_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Logger.LogEvent_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogEventCount {#Logger.LogEventCount}
 
@@ -527,47 +563,54 @@ set this value to 1 and always set</p>
 <p><code>period_duration_micros</code> to 0 in order to achieve a semantics similar to
 the LogEventOccurred() method, but with a <code>component</code>.</p>
 
-
 #### Request {#Logger.LogEventCount_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>period_duration_micros</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>count</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Logger.LogEventCount_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogFrameRate {#Logger.LogFrameRate}
 
@@ -584,42 +627,48 @@ may be used or use the empty string if there is no natural notion of
 component.</p>
 <p><code>fps</code> The average-frame rate in frames-per-second.</p>
 
-
 #### Request {#Logger.LogFrameRate_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>fps</code></td>
             <td>
                 <code>float32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Logger.LogFrameRate_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogIntHistogram {#Logger.LogIntHistogram}
 
@@ -645,42 +694,48 @@ component.</p>
 for one bucket of the histogram. The definitions of the buckets is given
 in the Metric definition.</p>
 
-
 #### Request {#Logger.LogIntHistogram_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>histogram</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HistogramBucket'>HistogramBucket</a>&gt;[500]</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Logger.LogIntHistogram_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogMemoryUsage {#Logger.LogMemoryUsage}
 
@@ -696,42 +751,48 @@ also be logged. Any notion of component that makes sense may be used or
 use the empty string if there is no natural notion of component.</p>
 <p><code>bytes</code> The memory used, in bytes.</p>
 
-
 #### Request {#Logger.LogMemoryUsage_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>bytes</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Logger.LogMemoryUsage_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### StartTimer {#Logger.StartTimer}
 
@@ -788,56 +849,63 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-
 #### Request {#Logger.StartTimer_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timer_id</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timestamp</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timeout_s</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Logger.StartTimer_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ## LoggerBase {#LoggerBase}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=159)*
-
 <p>LoggerBase and its extensions are used to log Events to the Cobalt system.
 The Cobalt FIDL service stores the Events locally for some period of time,
 processes the Events to form Observations, and periodically uploads batches
@@ -849,7 +917,6 @@ project.</p>
 <p>This interface conforms to the Simple layout so that Simple bindings
 may be generated for it. For the full interfaces, see Logger and LoggerSimple
 below.</p>
-
 
 ### EndTimer {#LoggerBase.EndTimer}
 
@@ -899,37 +966,42 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-
 #### Request {#LoggerBase.EndTimer_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>timer_id</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timestamp</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timeout_s</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerBase.EndTimer_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogElapsedTime {#LoggerBase.LogElapsedTime}
 
@@ -945,42 +1017,48 @@ empty string if there is no natural notion of component.</p>
 <p><code>elapsed_micros</code> The elapsed time of the event, specified as a number of
 microseconds.</p>
 
-
 #### Request {#LoggerBase.LogElapsedTime_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>elapsed_micros</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerBase.LogElapsedTime_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogEvent {#LoggerBase.LogEvent}
 
@@ -991,32 +1069,36 @@ type EVENT_OCCURRED.</p>
 <p><code>event_code</code> The index of the event that occurred. The indexed set of all
 event codes and their labels is specified in the metric definition.</p>
 
-
 #### Request {#LoggerBase.LogEvent_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerBase.LogEvent_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogEventCount {#LoggerBase.LogEventCount}
 
@@ -1038,47 +1120,54 @@ set this value to 1 and always set</p>
 <p><code>period_duration_micros</code> to 0 in order to achieve a semantics similar to
 the LogEventOccurred() method, but with a <code>component</code>.</p>
 
-
 #### Request {#LoggerBase.LogEventCount_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>period_duration_micros</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>count</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerBase.LogEventCount_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogFrameRate {#LoggerBase.LogFrameRate}
 
@@ -1095,42 +1184,48 @@ may be used or use the empty string if there is no natural notion of
 component.</p>
 <p><code>fps</code> The average-frame rate in frames-per-second.</p>
 
-
 #### Request {#LoggerBase.LogFrameRate_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>fps</code></td>
             <td>
                 <code>float32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerBase.LogFrameRate_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogMemoryUsage {#LoggerBase.LogMemoryUsage}
 
@@ -1146,42 +1241,48 @@ also be logged. Any notion of component that makes sense may be used or
 use the empty string if there is no natural notion of component.</p>
 <p><code>bytes</code> The memory used, in bytes.</p>
 
-
 #### Request {#LoggerBase.LogMemoryUsage_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>bytes</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerBase.LogMemoryUsage_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### StartTimer {#LoggerBase.StartTimer}
 
@@ -1238,58 +1339,64 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-
 #### Request {#LoggerBase.StartTimer_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timer_id</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timestamp</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timeout_s</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerBase.StartTimer_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ## LoggerFactory {#LoggerFactory}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=87)*
-
 <p>LoggerFactory creates Loggers.</p>
-
 
 ### CreateLoggerFromProjectId {#LoggerFactory.CreateLoggerFromProjectId}
 
@@ -1302,32 +1409,36 @@ creating new loggers, or INVALID_ARGUMENTS if there is no project with
 the given ID in the version of the metrics registry that is bundled
 with Cobalt.</p>
 
-
 #### Request {#LoggerFactory.CreateLoggerFromProjectId_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>project_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>logger</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Logger'>Logger</a>&gt;</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerFactory.CreateLoggerFromProjectId_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### CreateLoggerFromProjectSpec {#LoggerFactory.CreateLoggerFromProjectSpec}
 
@@ -1339,37 +1450,42 @@ metrics registry that is bundled with Cobalt.</p>
 project with the given IDs in the version of the metrics registry that
 is bundled with Cobalt.</p>
 
-
 #### Request {#LoggerFactory.CreateLoggerFromProjectSpec_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>customer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>project_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>logger</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Logger'>Logger</a>&gt;</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerFactory.CreateLoggerFromProjectSpec_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### CreateLoggerSimpleFromProjectId {#LoggerFactory.CreateLoggerSimpleFromProjectId}
 
@@ -1381,41 +1497,43 @@ must be in the &quot;fuchsia&quot; customer.</p>
 project with the given ID in the version of the metrics registry that
 is bundled with Cobalt.</p>
 
-
 #### Request {#LoggerFactory.CreateLoggerSimpleFromProjectId_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>project_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>logger</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#LoggerSimple'>LoggerSimple</a>&gt;</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerFactory.CreateLoggerSimpleFromProjectId_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ## LoggerSimple {#LoggerSimple}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=599)*
-
 <p>LoggerSimple is an extension of the LoggerBase interface that adds some
 additional methods intended to be used by lower-levels of the Fuchsia system.</p>
 <p>This interface conforms to the Simple layout so that Simple bindings
 may be generated for it.</p>
-
 
 ### EndTimer {#LoggerSimple.EndTimer}
 
@@ -1465,37 +1583,42 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-
 #### Request {#LoggerSimple.EndTimer_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>timer_id</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timestamp</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timeout_s</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerSimple.EndTimer_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogElapsedTime {#LoggerSimple.LogElapsedTime}
 
@@ -1511,42 +1634,48 @@ empty string if there is no natural notion of component.</p>
 <p><code>elapsed_micros</code> The elapsed time of the event, specified as a number of
 microseconds.</p>
 
-
 #### Request {#LoggerSimple.LogElapsedTime_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>elapsed_micros</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerSimple.LogElapsedTime_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogEvent {#LoggerSimple.LogEvent}
 
@@ -1557,32 +1686,36 @@ type EVENT_OCCURRED.</p>
 <p><code>event_code</code> The index of the event that occurred. The indexed set of all
 event codes and their labels is specified in the metric definition.</p>
 
-
 #### Request {#LoggerSimple.LogEvent_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerSimple.LogEvent_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogEventCount {#LoggerSimple.LogEventCount}
 
@@ -1604,47 +1737,54 @@ set this value to 1 and always set</p>
 <p><code>period_duration_micros</code> to 0 in order to achieve a semantics similar to
 the LogEventOccurred() method, but with a <code>component</code>.</p>
 
-
 #### Request {#LoggerSimple.LogEventCount_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>period_duration_micros</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>count</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerSimple.LogEventCount_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogFrameRate {#LoggerSimple.LogFrameRate}
 
@@ -1661,42 +1801,48 @@ may be used or use the empty string if there is no natural notion of
 component.</p>
 <p><code>fps</code> The average-frame rate in frames-per-second.</p>
 
-
 #### Request {#LoggerSimple.LogFrameRate_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>fps</code></td>
             <td>
                 <code>float32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerSimple.LogFrameRate_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogIntHistogram {#LoggerSimple.LogIntHistogram}
 
@@ -1708,47 +1854,54 @@ requirements of Simple layout. Instead of a vector of HistogramBucekts
 this version takes two parallel vectors of bucket indices and the
 corresponding bucket counts.</p>
 
-
 #### Request {#LoggerSimple.LogIntHistogram_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>bucket_indices</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[500]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>bucket_counts</code></td>
             <td>
                 <code>vector&lt;uint64&gt;[500]</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerSimple.LogIntHistogram_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### LogMemoryUsage {#LoggerSimple.LogMemoryUsage}
 
@@ -1764,42 +1917,48 @@ also be logged. Any notion of component that makes sense may be used or
 use the empty string if there is no natural notion of component.</p>
 <p><code>bytes</code> The memory used, in bytes.</p>
 
-
 #### Request {#LoggerSimple.LogMemoryUsage_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>bytes</code></td>
             <td>
                 <code>int64</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerSimple.LogMemoryUsage_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### StartTimer {#LoggerSimple.StartTimer}
 
@@ -1856,60 +2015,66 @@ will be forgotten.
 Any error returned by LogElapsedTime() may also be returned by this
 method.</p>
 
-
 #### Request {#LoggerSimple.StartTimer_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>event_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>component</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timer_id</code></td>
             <td>
                 <code>string[64]</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timestamp</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>timeout_s</code></td>
             <td>
                 <code>uint32</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#LoggerSimple.StartTimer_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ## SystemDataUpdater {#SystemDataUpdater}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=642)*
-
 <p>The SystemDataUpdater interface allows callers to update the state of
 the SystemProfile in Cobalt. The changes are global and affect all loggers
 running on the device.</p>
-
 
 ### SetSoftwareDistributionInfo {#SystemDataUpdater.SetSoftwareDistributionInfo}
 
@@ -1917,45 +2082,44 @@ running on the device.</p>
 existing values.</p>
 <p><code>info</code> The specifications of the current system's software distribution.</p>
 
-
 #### Request {#SystemDataUpdater.SetSoftwareDistributionInfo_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#SoftwareDistributionInfo'>SoftwareDistributionInfo</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#SystemDataUpdater.SetSoftwareDistributionInfo_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-        </tr></table>
-
-
+        </tr>
+</table>
 
 ## **STRUCTS**
 
 ### CobaltEvent  {#CobaltEvent data-text="CobaltEvent"}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=488)*
-
 <p>A specification of an event that occurred to be passed to LogCobaltEvent().
 This is part of an alternative API to cobalt that uses a single method with a
 variadic parameter instead of the multiple methods above. This technique
 allows multiple event codes to be passed whereas the methods above support
 only a single event code.</p>
 
-
-
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CobaltEvent.metric_id">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="CobaltEvent.metric_id">
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
@@ -1963,20 +2127,20 @@ only a single event code.</p>
             <td><p>ID of the metric to use. It must be one of the Metrics from the
 ProjectProfile used to obtain this Logger, and its type must match the
 <code>payload</code> type.</p>
-
 </td>
             <td>No default</td>
-        </tr><tr id="CobaltEvent.event_codes">
+        </tr>
+        <tr id="CobaltEvent.event_codes">
             <td><code>event_codes</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[5]</code>
             </td>
             <td><p>The event codes for the event that occurred. There must be one event code
 given for each dimension specified in the metric definition.</p>
-
 </td>
             <td>No default</td>
-        </tr><tr id="CobaltEvent.component">
+        </tr>
+        <tr id="CobaltEvent.component">
             <td><code>component</code></td>
             <td>
                 <code>string[64]?</code>
@@ -1984,16 +2148,15 @@ given for each dimension specified in the metric definition.</p>
             <td><p>Optionally, a component associated with the event that occurred may also
 be logged also be logged. Any notion of component that makes sense may be
 used or use the empty string if there is no natural notion of component.</p>
-
 </td>
             <td>No default</td>
-        </tr><tr id="CobaltEvent.payload">
+        </tr>
+        <tr id="CobaltEvent.payload">
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#EventPayload'>EventPayload</a></code>
             </td>
             <td><p>The event-specific information for the event to be logged.</p>
-
 </td>
             <td>No default</td>
         </tr>
@@ -2001,29 +2164,26 @@ used or use the empty string if there is no natural notion of component.</p>
 
 ### CountEvent  {#CountEvent data-text="CountEvent"}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=447)*
-
 <p>Used to log that an event has occurred a given number of times. Using this
 struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 
-
-
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CountEvent.period_duration_micros">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="CountEvent.period_duration_micros">
             <td><code>period_duration_micros</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td><p>The number of microseconds over which this count was observed.</p>
-
 </td>
             <td>No default</td>
-        </tr><tr id="CountEvent.count">
+        </tr>
+        <tr id="CountEvent.count">
             <td><code>count</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td><p>The number of times the event occurred</p>
-
 </td>
             <td>No default</td>
         </tr>
@@ -2031,28 +2191,25 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 
 ### CustomEventValue  {#CustomEventValue data-text="CustomEventValue"}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=417)*
-
 <p>A value for a custom Event. This is used by the method LogCustomEvent().</p>
 
-
-
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CustomEventValue.dimension_name">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="CustomEventValue.dimension_name">
             <td><code>dimension_name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td><p>The name of the Metric dimension this value is for.</p>
-
 </td>
             <td>No default</td>
-        </tr><tr id="CustomEventValue.value">
+        </tr>
+        <tr id="CustomEventValue.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
             </td>
             <td><p>The value for that dimension.</p>
-
 </td>
             <td>No default</td>
         </tr>
@@ -2060,24 +2217,19 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 
 ### Event  {#Event data-text="Event"}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=457)*
-
 <p>Used to log an event that has no extra fields. Using this struct with
 LogCobaltEvent() is equivalent to invoking LogEvent().</p>
-
-
 
 &lt;EMPTY&gt;
 
 ### HistogramBucket  {#HistogramBucket data-text="HistogramBucket"}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=435)*
-
 <p>One bucket of histogram. This is used by the methods LogIntHistogram() from
 Cobalt 1.0 and LogIntegerHistogram from Cobalt 1.1.</p>
 
-
-
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.index">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="HistogramBucket.index">
             <td><code>index</code></td>
             <td>
                 <code>uint32</code>
@@ -2085,22 +2237,19 @@ Cobalt 1.0 and LogIntegerHistogram from Cobalt 1.1.</p>
             <td><p>The index of the bucket. The MetricDefinition includes a specification
 of a sequence of N+1 integer-range buckets that are indexed from
 0, the underflow bucket, to N, the overflow bucket.</p>
-
 </td>
             <td>No default</td>
-        </tr><tr id="HistogramBucket.count">
+        </tr>
+        <tr id="HistogramBucket.count">
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td><p>The number of values in that bucket.</p>
-
 </td>
             <td>No default</td>
         </tr>
 </table>
-
-
 
 ## **ENUMS**
 
@@ -2108,51 +2257,47 @@ of a sequence of N+1 integer-range buckets that are indexed from
 Type: <code>int32</code>
 
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=62)*
-
 <p>Response codes for Logger operations.</p>
 
-
-
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.OK">
-            <td><h3 id="Status.OK" class="add-link hide-from-toc">OK</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Status.OK">
+<td><h3 id="Status.OK" class="add-link hide-from-toc">OK</h3></td>
             <td><code>0</code></td>
-            <td>
-</td>
-        </tr><tr id="Status.INVALID_ARGUMENTS">
-            <td><h3 id="Status.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
+            <td></td>
+        </tr>
+        <tr id="Status.INVALID_ARGUMENTS">
+<td><h3 id="Status.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
             <td><code>1</code></td>
             <td><p>For example the supplied metric id is invalid.</p>
-
 </td>
-        </tr><tr id="Status.EVENT_TOO_BIG">
-            <td><h3 id="Status.EVENT_TOO_BIG" class="add-link hide-from-toc">EVENT_TOO_BIG</h3></td>
+        </tr>
+        <tr id="Status.EVENT_TOO_BIG">
+<td><h3 id="Status.EVENT_TOO_BIG" class="add-link hide-from-toc">EVENT_TOO_BIG</h3></td>
             <td><code>2</code></td>
             <td><p>An attempt was made to log an Event whose serialized size exceeds
 MAX_BYTES_PER_EVENT.</p>
-
 </td>
-        </tr><tr id="Status.BUFFER_FULL">
-            <td><h3 id="Status.BUFFER_FULL" class="add-link hide-from-toc">BUFFER_FULL</h3></td>
+        </tr>
+        <tr id="Status.BUFFER_FULL">
+<td><h3 id="Status.BUFFER_FULL" class="add-link hide-from-toc">BUFFER_FULL</h3></td>
             <td><code>3</code></td>
             <td><p>Cobalt's local buffer is temporarily full and cannot handle any more
 Events at this time. Try again later. This condition should be rare</p>
-
 </td>
-        </tr><tr id="Status.SHUT_DOWN">
-            <td><h3 id="Status.SHUT_DOWN" class="add-link hide-from-toc">SHUT_DOWN</h3></td>
+        </tr>
+        <tr id="Status.SHUT_DOWN">
+<td><h3 id="Status.SHUT_DOWN" class="add-link hide-from-toc">SHUT_DOWN</h3></td>
             <td><code>4</code></td>
-            <td>
-</td>
-        </tr><tr id="Status.INTERNAL_ERROR">
-            <td><h3 id="Status.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
+            <td></td>
+        </tr>
+        <tr id="Status.INTERNAL_ERROR">
+<td><h3 id="Status.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
             <td><code>-1</code></td>
             <td><p>Catch-all for unexpected errors.</p>
-
 </td>
-        </tr></table>
-
-
+        </tr>
+</table>
 
 ## **TABLES**
 
@@ -2160,64 +2305,58 @@ Events at this time. Try again later. This condition should be rare</p>
 
 
 *Defined in [fuchsia.cobalt/cobalt_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt_controller.fidl;l=7)*
-
 <p>A specification to identify a single Cobalt report.</p>
-
-
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="ReportSpec.customer_id">
-            <td><h3 id="ReportSpec.customer_id" class="add-link hide-from-toc">1</h3></td>
+        <tr id="ReportSpec.customer_id">
+<td><h3 id="ReportSpec.customer_id" class="add-link hide-from-toc">1</h3></td>
             <td><code>customer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>The customer ID, as specified in Cobalt's metrics registry.</p>
-
 </td>
-        </tr><tr id="ReportSpec.project_id">
-            <td><h3 id="ReportSpec.project_id" class="add-link hide-from-toc">2</h3></td>
+        </tr>
+        <tr id="ReportSpec.project_id">
+<td><h3 id="ReportSpec.project_id" class="add-link hide-from-toc">2</h3></td>
             <td><code>project_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>The ID of the project, as specified in Cobalt's metrics registry.</p>
-
 </td>
-        </tr><tr id="ReportSpec.metric_id">
-            <td><h3 id="ReportSpec.metric_id" class="add-link hide-from-toc">3</h3></td>
+        </tr>
+        <tr id="ReportSpec.metric_id">
+<td><h3 id="ReportSpec.metric_id" class="add-link hide-from-toc">3</h3></td>
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>The ID of the metric, as specified in Cobalt's metrics registry.</p>
-
 </td>
-        </tr><tr id="ReportSpec.report_id">
-            <td><h3 id="ReportSpec.report_id" class="add-link hide-from-toc">4</h3></td>
+        </tr>
+        <tr id="ReportSpec.report_id">
+<td><h3 id="ReportSpec.report_id" class="add-link hide-from-toc">4</h3></td>
             <td><code>report_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>The ID of the report, as specified in Cobalt's metrics registry.</p>
-
 </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### SoftwareDistributionInfo  {#SoftwareDistributionInfo data-text="SoftwareDistributionInfo"}
 
 
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=627)*
-
 <p>A collection of fields describing a system's software distribution.</p>
-
-
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="SoftwareDistributionInfo.current_channel">
-            <td><h3 id="SoftwareDistributionInfo.current_channel" class="add-link hide-from-toc">1</h3></td>
+        <tr id="SoftwareDistributionInfo.current_channel">
+<td><h3 id="SoftwareDistributionInfo.current_channel" class="add-link hide-from-toc">1</h3></td>
             <td><code>current_channel</code></td>
             <td>
                 <code>string[256]</code>
@@ -2225,10 +2364,10 @@ Events at this time. Try again later. This condition should be rare</p>
             <td><p>The channel that the device last used as an update source. This value
 may be empty to indicate that the device is not currently associated
 with any channel.</p>
-
 </td>
-        </tr><tr id="SoftwareDistributionInfo.current_realm">
-            <td><h3 id="SoftwareDistributionInfo.current_realm" class="add-link hide-from-toc">2</h3></td>
+        </tr>
+        <tr id="SoftwareDistributionInfo.current_realm">
+<td><h3 id="SoftwareDistributionInfo.current_realm" class="add-link hide-from-toc">2</h3></td>
             <td><code>current_realm</code></td>
             <td>
                 <code>string[256]</code>
@@ -2236,216 +2375,196 @@ with any channel.</p>
             <td><p>The realm of the device represented by the Omaha App ID. This value
 may be empty to indicate that the device is not currently associated
 with any realm.</p>
-
 </td>
-        </tr></table>
-
-
+        </tr>
+</table>
 
 ## **UNIONS**
 
 ### EventPayload [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EventPayload data-text="EventPayload"}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=460)*
-
 <p>The variadic part of a CobaltEvent.</p>
-
-
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.event">
-            <td><h3 id="EventPayload.event" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="EventPayload.event">
+<td><h3 id="EventPayload.event" class="add-link hide-from-toc">1</h3></td>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#Event'>Event</a></code>
             </td>
             <td><p>This maps to a call to LogEvent().</p>
-
 </td>
-        </tr><tr id="EventPayload.event_count">
-            <td><h3 id="EventPayload.event_count" class="add-link hide-from-toc">2</h3></td>
+        </tr>
+        <tr id="EventPayload.event_count">
+<td><h3 id="EventPayload.event_count" class="add-link hide-from-toc">2</h3></td>
             <td><code>event_count</code></td>
             <td>
                 <code><a class='link' href='#CountEvent'>CountEvent</a></code>
             </td>
             <td><p>This maps to a call to LogEventCount().</p>
-
 </td>
-        </tr><tr id="EventPayload.elapsed_micros">
-            <td><h3 id="EventPayload.elapsed_micros" class="add-link hide-from-toc">3</h3></td>
+        </tr>
+        <tr id="EventPayload.elapsed_micros">
+<td><h3 id="EventPayload.elapsed_micros" class="add-link hide-from-toc">3</h3></td>
             <td><code>elapsed_micros</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td><p>This maps to a call to LogElapsedTime().</p>
-
 </td>
-        </tr><tr id="EventPayload.fps">
-            <td><h3 id="EventPayload.fps" class="add-link hide-from-toc">4</h3></td>
+        </tr>
+        <tr id="EventPayload.fps">
+<td><h3 id="EventPayload.fps" class="add-link hide-from-toc">4</h3></td>
             <td><code>fps</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td><p>This maps to a call to LogFrameRate().</p>
-
 </td>
-        </tr><tr id="EventPayload.memory_bytes_used">
-            <td><h3 id="EventPayload.memory_bytes_used" class="add-link hide-from-toc">5</h3></td>
+        </tr>
+        <tr id="EventPayload.memory_bytes_used">
+<td><h3 id="EventPayload.memory_bytes_used" class="add-link hide-from-toc">5</h3></td>
             <td><code>memory_bytes_used</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td><p>This maps to a call to LogMemoryUsage().</p>
-
 </td>
-        </tr><tr id="EventPayload.">
-            <td><h3 id="EventPayload." class="add-link hide-from-toc">6</h3></td>
+        </tr>
+        <tr id="EventPayload.">
+<td><h3 id="EventPayload." class="add-link hide-from-toc">6</h3></td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
-            <td>
-</td>
-        </tr><tr id="EventPayload.int_histogram">
-            <td><h3 id="EventPayload.int_histogram" class="add-link hide-from-toc">7</h3></td>
+            <td></td>
+        </tr>
+        <tr id="EventPayload.int_histogram">
+<td><h3 id="EventPayload.int_histogram" class="add-link hide-from-toc">7</h3></td>
             <td><code>int_histogram</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HistogramBucket'>HistogramBucket</a>&gt;[500]</code>
             </td>
             <td><p>This maps to a call to LogIntHistogram().</p>
-
 </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=426)*
-
 <p>A value that may be a string, int, double, or index.</p>
-
-
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Value.string_value">
-            <td><h3 id="Value.string_value" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Value.string_value">
+<td><h3 id="Value.string_value" class="add-link hide-from-toc">1</h3></td>
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td>
-</td>
-        </tr><tr id="Value.int_value">
-            <td><h3 id="Value.int_value" class="add-link hide-from-toc">2</h3></td>
+            <td></td>
+        </tr>
+        <tr id="Value.int_value">
+<td><h3 id="Value.int_value" class="add-link hide-from-toc">2</h3></td>
             <td><code>int_value</code></td>
             <td>
                 <code>int64</code>
             </td>
-            <td>
-</td>
-        </tr><tr id="Value.double_value">
-            <td><h3 id="Value.double_value" class="add-link hide-from-toc">3</h3></td>
+            <td></td>
+        </tr>
+        <tr id="Value.double_value">
+<td><h3 id="Value.double_value" class="add-link hide-from-toc">3</h3></td>
             <td><code>double_value</code></td>
             <td>
                 <code>float64</code>
             </td>
-            <td>
-</td>
-        </tr><tr id="Value.index_value">
-            <td><h3 id="Value.index_value" class="add-link hide-from-toc">4</h3></td>
+            <td></td>
+        </tr>
+        <tr id="Value.index_value">
+<td><h3 id="Value.index_value" class="add-link hide-from-toc">4</h3></td>
             <td><code>index_value</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td>
-</td>
-        </tr></table>
-
-
-
+            <td></td>
+        </tr>
+</table>
 
 
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BATCHED_EVENTS">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_BATCHED_EVENTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=44">MAX_BATCHED_EVENTS</a></td>
-            <td>
+                <td>
                     <code>500</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of Cobalt events that may be logged in a single
 FIDL call.</p>
-
 </td>
         </tr>
-    <tr id="MAX_BYTES_PER_EVENT">
+        <tr id="MAX_BYTES_PER_EVENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=37">MAX_BYTES_PER_EVENT</a></td>
-            <td>
+                <td>
                     <code>102400</code>
                 </td>
                 <td><code>int64</code></td>
             <td><p>The maximum size of a single Event is 100 KB.</p>
-
 </td>
         </tr>
-    <tr id="MAX_CHANNEL_NAME_LENGTH">
+        <tr id="MAX_CHANNEL_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=56">MAX_CHANNEL_NAME_LENGTH</a></td>
-            <td>
+                <td>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Channels should not be longer than this.</p>
-
 </td>
         </tr>
-    <tr id="MAX_COMPONENT_LENGTH">
+        <tr id="MAX_COMPONENT_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=47">MAX_COMPONENT_LENGTH</a></td>
-            <td>
+                <td>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Component strings should not be longer than this.</p>
-
 </td>
         </tr>
-    <tr id="MAX_EVENT_CODE_COUNT">
+        <tr id="MAX_EVENT_CODE_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=53">MAX_EVENT_CODE_COUNT</a></td>
-            <td>
+                <td>
                     <code>5</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>We only support up to 5 event_codes</p>
-
 </td>
         </tr>
-    <tr id="MAX_HISTOGRAM_BUCKETS">
+        <tr id="MAX_HISTOGRAM_BUCKETS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=40">MAX_HISTOGRAM_BUCKETS</a></td>
-            <td>
+                <td>
                     <code>500</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>This is intended as a reasonable maximum number of histogram buckets per event.</p>
-
 </td>
         </tr>
-    <tr id="MAX_REALM_NAME_LENGTH">
+        <tr id="MAX_REALM_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=59">MAX_REALM_NAME_LENGTH</a></td>
-            <td>
+                <td>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Realm names should not be longer than this.</p>
-
 </td>
         </tr>
-    <tr id="MAX_TIMER_ID_LENGTH">
+        <tr id="MAX_TIMER_ID_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=50">MAX_TIMER_ID_LENGTH</a></td>
-            <td>
+                <td>
                     <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Timer ids should not be longer than this.</p>
-
 </td>
         </tr>
-    
 </table>
-
-
-

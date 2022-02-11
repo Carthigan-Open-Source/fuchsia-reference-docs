@@ -1,19 +1,15 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-
 # fuchsia.power.systemmode
-
 
 
 ## **PROTOCOLS**
 
 ## ClientConfigurator {#ClientConfigurator}
 *Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=110)*
-
 <p>A protocol that can be used to update the power configuration for a given
 <a class='link' href='#ClientType'>ClientType</a>.</p>
-
 
 ### Get {#ClientConfigurator.Get}
 
@@ -28,27 +24,30 @@ value will be absent.</p>
 value if <code>client_type</code> does not have an existing configuration</li>
 </ul>
 
-
 #### Request {#ClientConfigurator.Get_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>client_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.power.clientlevel/'>fuchsia.power.clientlevel</a>/<a class='link' href='../fuchsia.power.clientlevel/#ClientType'>ClientType</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#ClientConfigurator.Get_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#ClientConfig'>ClientConfig</a>?</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### Set {#ClientConfigurator.Set}
 
@@ -65,30 +64,29 @@ new power level being sent to the connected client.</p>
 <li><code>config</code> is the <a class='link' href='#ClientConfig'>ClientConfig</a> that will be set for <a class='link' href='#client_type'>client_type</a></li>
 </ul>
 
-
 #### Request {#ClientConfigurator.Set_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>client_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.power.clientlevel/'>fuchsia.power.clientlevel</a>/<a class='link' href='../fuchsia.power.clientlevel/#ClientType'>ClientType</a></code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#ClientConfig'>ClientConfig</a></code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 
 
 ## Requester {#Requester}
 *Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=33)*
-
 <p>A protocol that can be used to request a change to the currently active
 system power modes.</p>
-
 
 ### Request {#Requester.Request}
 
@@ -120,40 +118,41 @@ Request(LOW_BATTERY, false);</p>
 rejected.</li>
 </ul>
 
-
 #### Request {#Requester.Request_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#SystemMode'>SystemMode</a></code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>set</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Requester.Request_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Requester_Request_Result'>Requester_Request_Result</a></code>
             </td>
-        </tr></table>
-
-
+        </tr>
+</table>
 
 ## **STRUCTS**
 
 ### ClientConfig  {#ClientConfig data-text="ClientConfig"}
 *Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=91)*
-
 <p>Defines the power configuration for a <a class='link' href='#ClientType'>ClientType</a>.</p>
 <p>For a client connected with a given <a class='link' href='#ClientType'>ClientType</a>, the PowerManager will
 use the configured <a class='link' href='#ClientConfig'>ClientConfig</a> for that <a class='link' href='#ClientType'>ClientType</a> to choose the
@@ -169,55 +168,50 @@ this client will stop.</li>
 selected as the client's current power level.</li>
 </ol>
 
-
-
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClientConfig.mode_matches">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ClientConfig.mode_matches">
             <td><code>mode_matches</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ModeMatch'>ModeMatch</a>&gt;</code>
             </td>
-            <td>
-</td>
+            <td></td>
             <td>No default</td>
-        </tr><tr id="ClientConfig.default_level">
+        </tr>
+        <tr id="ClientConfig.default_level">
             <td><code>default_level</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td>
-</td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
 
 ### ModeMatch  {#ModeMatch data-text="ModeMatch"}
 *Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=102)*
-
 <p>Defines the mode-based match criterion for selecting a power level.</p>
 <p>The power configuration for a given <a class='link' href='#ClientType'>ClientType</a> is made up of a
 collection of these <code>ModeMatch</code> entries. If an entry's specified <code>mode</code> is
 contained in the currently active system power modes, then its <code>power_level</code>
 will be selected as the client's power level.</p>
 
-
-
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ModeMatch.mode">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ModeMatch.mode">
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#SystemMode'>SystemMode</a></code>
             </td>
-            <td>
-</td>
+            <td></td>
             <td>No default</td>
-        </tr><tr id="ModeMatch.power_level">
+        </tr>
+        <tr id="ModeMatch.power_level">
             <td><code>power_level</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td>
-</td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -225,12 +219,7 @@ will be selected as the client's power level.</p>
 ### Requester_Request_Response  {#Requester_Request_Response data-text="Requester_Request_Response"}
 *Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=67)*
 
-
-
-
 &lt;EMPTY&gt;
-
-
 
 ## **ENUMS**
 
@@ -238,25 +227,22 @@ will be selected as the client's power level.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=25)*
-
 <p>Possible error values returned by <a class='link' href='#Requester.Request'>Requester.Request</a>.</p>
 
-
-
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ModeRequestError.GENERIC">
-            <td><h3 id="ModeRequestError.GENERIC" class="add-link hide-from-toc">GENERIC</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ModeRequestError.GENERIC">
+<td><h3 id="ModeRequestError.GENERIC" class="add-link hide-from-toc">GENERIC</h3></td>
             <td><code>1</code></td>
             <td><p>A generic error has occurred.</p>
-
 </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### SystemMode [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SystemMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=22)*
-
 <p>Enumerates the supported system power modes.</p>
 <p>Power modes in the system are non-exclusive -- more than one could be active
 at any given time. They typically define a system-wide low-power state or
@@ -267,51 +253,43 @@ more details.</p>
 equal to the number of <code>SystemMode</code> variants to support the &quot;worst case&quot;
 client configuration.</p>
 
-
-
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr></table>
-
-
-
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+</table>
 
 
 ## **UNIONS**
 
 ### Requester_Request_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Requester_Request_Result data-text="Requester_Request_Result"}
 *Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=67)*
-
-
-
 <table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr><tr id="Requester_Request_Result.response">
-            <td><h3 id="Requester_Request_Result.response" class="add-link hide-from-toc">1</h3></td>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Requester_Request_Result.response">
+<td><h3 id="Requester_Request_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Requester_Request_Response'>Requester_Request_Response</a></code>
             </td>
-            <td>
-</td>
-        </tr><tr id="Requester_Request_Result.err">
-            <td><h3 id="Requester_Request_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td></td>
+        </tr>
+        <tr id="Requester_Request_Result.err">
+<td><h3 id="Requester_Request_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ModeRequestError'>ModeRequestError</a></code>
             </td>
-            <td>
-</td>
-        </tr></table>
-
-
-
+            <td></td>
+        </tr>
+</table>
 
 
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MODE_MATCHES_PER_CLIENT">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_MODE_MATCHES_PER_CLIENT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=76">MAX_MODE_MATCHES_PER_CLIENT</a></td>
-            <td>
+                <td>
                     <code>0</code>
                 </td>
                 <td><code>uint32</code></td>
@@ -320,11 +298,6 @@ client configuration.</p>
 that is the number of entries required to support the &quot;worst case&quot; client
 configuration (&quot;worst case&quot; means a configuration where a mode match entry
 is needed for each of the supported power modes).</p>
-
 </td>
         </tr>
-    
 </table>
-
-
-

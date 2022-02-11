@@ -1,18 +1,14 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-
 # fuchsia.bluetooth.a2dp
-
 
 
 ## **PROTOCOLS**
 
 ## AudioMode {#AudioMode}
 *Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=17)*
-
 <p>A protocol for specifying which A2DP role this device should operate.</p>
-
 
 ### SetRole {#AudioMode.SetRole}
 
@@ -28,23 +24,22 @@ the previous profile have initiated or completed the process of closing.</li>
 <p>If the role cannot be set due to an internal error, the server will close
 the channel.</p>
 
-
 #### Request {#AudioMode.SetRole_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>role</code></td>
             <td>
                 <code><a class='link' href='#Role'>Role</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#AudioMode.SetRole_Response}
+
 &lt;EMPTY&gt;
-
-
-
 
 
 ## **ENUMS**
@@ -53,32 +48,24 @@ the channel.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=8)*
-
 <p>Enum corresponding to the A2DP SRC/SNK roles as defined in the
 A2DP v1.3.2 profile specification, section 2.2.</p>
 
-
-
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Role.SOURCE">
-            <td><h3 id="Role.SOURCE" class="add-link hide-from-toc">SOURCE</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Role.SOURCE">
+<td><h3 id="Role.SOURCE" class="add-link hide-from-toc">SOURCE</h3></td>
             <td><code>1</code></td>
             <td><p>Act as a source of digital audio streams, sending audio to peers.</p>
-
 </td>
-        </tr><tr id="Role.SINK">
-            <td><h3 id="Role.SINK" class="add-link hide-from-toc">SINK</h3></td>
+        </tr>
+        <tr id="Role.SINK">
+<td><h3 id="Role.SINK" class="add-link hide-from-toc">SINK</h3></td>
             <td><code>2</code></td>
             <td><p>Act as a sink of digital audio streams and play audio sent from peers.</p>
-
 </td>
-        </tr></table>
-
-
-
-
-
-
+        </tr>
+</table>
 
 
 

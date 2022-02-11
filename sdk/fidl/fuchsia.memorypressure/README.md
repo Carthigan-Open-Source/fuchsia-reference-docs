@@ -1,18 +1,14 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-
 # fuchsia.memorypressure
-
 
 
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
 *Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=46)*
-
 <p>Registration protocol</p>
-
 
 ### RegisterWatcher {#Provider.RegisterWatcher}
 
@@ -28,25 +24,23 @@ memory pressure messages in transit at the same time.
 Also, the more context a job has, the better equipped it will be to react to
 memory pressure by controlling the behavior of children jobs in its tree.</p>
 
-
 #### Request {#Provider.RegisterWatcher_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>watcher</code></td>
             <td>
                 <code><a class='link' href='#Watcher'>Watcher</a></code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 
 
 ## Watcher {#Watcher}
 *Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=67)*
-
 <p>Watcher protocol
 To be implemented by clients who wish to be notified on memory pressure level changes.</p>
-
 
 ### OnLevelChanged {#Watcher.OnLevelChanged}
 
@@ -86,23 +80,22 @@ needs to be taken.</p>
 </li>
 </ol>
 
-
 #### Request {#Watcher.OnLevelChanged_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>level</code></td>
             <td>
                 <code><a class='link' href='#Level'>Level</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Watcher.OnLevelChanged_Response}
+
 &lt;EMPTY&gt;
-
-
-
 
 
 ## **ENUMS**
@@ -111,14 +104,12 @@ needs to be taken.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=7)*
-
 <p>Indicates the memory pressure level.</p>
 
-
-
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Level.NORMAL">
-            <td><h3 id="Level.NORMAL" class="add-link hide-from-toc">NORMAL</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Level.NORMAL">
+<td><h3 id="Level.NORMAL" class="add-link hide-from-toc">NORMAL</h3></td>
             <td><code>1</code></td>
             <td><p>The memory pressure level is healthy.</p>
 <p>Registered clients are free to hold on to caches and allocate memory
@@ -126,10 +117,10 @@ unrestricted.</p>
 <p>However, clients should take care to not proactively re-create caches on a
 transition back to the NORMAL level, causing a memory spike that immediately
 pushes the level over to WARNING again.</p>
-
 </td>
-        </tr><tr id="Level.WARNING">
-            <td><h3 id="Level.WARNING" class="add-link hide-from-toc">WARNING</h3></td>
+        </tr>
+        <tr id="Level.WARNING">
+<td><h3 id="Level.WARNING" class="add-link hide-from-toc">WARNING</h3></td>
             <td><code>2</code></td>
             <td><p>The memory pressure level is somewhat constrained, and might cross over to
 the critical pressure range if left unchecked.</p>
@@ -140,10 +131,10 @@ and non-essential memory allocations.</p>
 order to reclaim memory, and ensure that it does not cause visible
 performance degradation. There exists some memory pressure, but not enough
 to justify trading off user responsiveness to reclaim memory.</p>
-
 </td>
-        </tr><tr id="Level.CRITICAL">
-            <td><h3 id="Level.CRITICAL" class="add-link hide-from-toc">CRITICAL</h3></td>
+        </tr>
+        <tr id="Level.CRITICAL">
+<td><h3 id="Level.CRITICAL" class="add-link hide-from-toc">CRITICAL</h3></td>
             <td><code>3</code></td>
             <td><p>The memory pressure level is very constrained.</p>
 <p>Registered clients are expected to drop all non-essential memory, and refrain
@@ -153,15 +144,9 @@ memory pressure.</p>
 <p>Clients may undertake expensive work to reclaim memory if required, since
 failing to do so might result in termination. The client might decide that a
 performance hit is a fair tradeoff in this case.</p>
-
 </td>
-        </tr></table>
-
-
-
-
-
-
+        </tr>
+</table>
 
 
 

@@ -1,16 +1,13 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-
 # fuchsia.accessibility.gesture
-
 
 
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
 *Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=37)*
-
 <p>An interface to listen for accessibility gestures.</p>
 <p>Accessibility services offer a set of gestures defined in Type above, which
 can be targeted by a system UI.
@@ -24,7 +21,6 @@ Because those gestures can conflict with assistive technology gestures,
 accessibility services offer some alternative ones which can be bound to the
 UI actions.</p>
 
-
 ### OnGesture {#Listener.OnGesture}
 
 <p>When accessibility services detect a gesture, the listener is informed
@@ -36,38 +32,40 @@ same locale that the UI component is displaying its content.
 If the utterance is empty, it is assumed that no spoken output is
 necessary to describe the result of the action.</p>
 
-
 #### Request {#Listener.OnGesture_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>gesture_type</code></td>
             <td>
                 <code><a class='link' href='#Type'>Type</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Listener.OnGesture_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>handled</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>utterance</code></td>
             <td>
                 <code>string[16384]?</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ## ListenerRegistry {#ListenerRegistry}
 *Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=56)*
-
 <p>An interface for registering a listener of accessibility gestures.</p>
-
 
 ### Register {#ListenerRegistry.Register}
 
@@ -79,23 +77,22 @@ is closed.
 In case of any failure, the channel of the listener is closed with an
 epitaph.</p>
 
-
 #### Request {#ListenerRegistry.Register_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>listener</code></td>
             <td>
                 <code><a class='link' href='#Listener'>Listener</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#ListenerRegistry.Register_Response}
+
 &lt;EMPTY&gt;
-
-
-
 
 
 ## **ENUMS**
@@ -104,42 +101,35 @@ epitaph.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=13)*
-
 <p>Gestures types that accessibility offers to a UI component for listening.</p>
 
-
-
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Type.THREE_FINGER_SWIPE_UP">
-            <td><h3 id="Type.THREE_FINGER_SWIPE_UP" class="add-link hide-from-toc">THREE_FINGER_SWIPE_UP</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Type.THREE_FINGER_SWIPE_UP">
+<td><h3 id="Type.THREE_FINGER_SWIPE_UP" class="add-link hide-from-toc">THREE_FINGER_SWIPE_UP</h3></td>
             <td><code>1</code></td>
             <td><p>A three-finger swipe up.</p>
-
 </td>
-        </tr><tr id="Type.THREE_FINGER_SWIPE_DOWN">
-            <td><h3 id="Type.THREE_FINGER_SWIPE_DOWN" class="add-link hide-from-toc">THREE_FINGER_SWIPE_DOWN</h3></td>
+        </tr>
+        <tr id="Type.THREE_FINGER_SWIPE_DOWN">
+<td><h3 id="Type.THREE_FINGER_SWIPE_DOWN" class="add-link hide-from-toc">THREE_FINGER_SWIPE_DOWN</h3></td>
             <td><code>2</code></td>
             <td><p>A three-finger swipe down.</p>
-
 </td>
-        </tr><tr id="Type.THREE_FINGER_SWIPE_RIGHT">
-            <td><h3 id="Type.THREE_FINGER_SWIPE_RIGHT" class="add-link hide-from-toc">THREE_FINGER_SWIPE_RIGHT</h3></td>
+        </tr>
+        <tr id="Type.THREE_FINGER_SWIPE_RIGHT">
+<td><h3 id="Type.THREE_FINGER_SWIPE_RIGHT" class="add-link hide-from-toc">THREE_FINGER_SWIPE_RIGHT</h3></td>
             <td><code>3</code></td>
             <td><p>A three-finger swipe right.</p>
-
 </td>
-        </tr><tr id="Type.THREE_FINGER_SWIPE_LEFT">
-            <td><h3 id="Type.THREE_FINGER_SWIPE_LEFT" class="add-link hide-from-toc">THREE_FINGER_SWIPE_LEFT</h3></td>
+        </tr>
+        <tr id="Type.THREE_FINGER_SWIPE_LEFT">
+<td><h3 id="Type.THREE_FINGER_SWIPE_LEFT" class="add-link hide-from-toc">THREE_FINGER_SWIPE_LEFT</h3></td>
             <td><code>4</code></td>
             <td><p>A three-finger swipe left.</p>
-
 </td>
-        </tr></table>
-
-
-
-
-
+        </tr>
+</table>
 
 
 
@@ -147,18 +137,14 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_UTTERANCE_SIZE">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_UTTERANCE_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=10">MAX_UTTERANCE_SIZE</a></td>
-            <td>
+                <td>
                     <code>16384</code>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>Maximum size of a returned utterance.</p>
-
 </td>
         </tr>
-    
 </table>
-
-
-

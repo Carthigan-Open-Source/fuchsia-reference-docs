@@ -1,16 +1,13 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-
 # fuchsia.accessibility.virtualkeyboard
-
 
 
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
 *Defined in [fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl;l=59)*
-
 <p>Provides the ability to inform an interested party (&quot;listener&quot;) of changes
 in virtual keyboard state (e.g. visibility).</p>
 <h1>Roles</h1>
@@ -25,31 +22,31 @@ For example, a11y_manager.</li>
 it (the protocol consumer) should retry <code>Registry.Register()</code>, applying
 back-off logic to avoid tight loops.</p>
 
-
 ### OnVisibilityChanged {#Listener.OnVisibilityChanged}
 
 <p>Informs the <code>Listener</code> of a change in keyboard visibility.</p>
 <p>Consumers of this protocol should wait for each call to be acknowledged
 before calling again, to avoid queueing large numbers of updates.</p>
 
-
 #### Request {#Listener.OnVisibilityChanged_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>updated_visibility</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Listener.OnVisibilityChanged_Response}
+
 &lt;EMPTY&gt;
 
 ## Registry {#Registry}
 *Defined in [fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl;l=20)*
-
 <p>Provides the ability to register a virtual keyboard.</p>
 <p>This protocol exists to bind <code>Listener</code>s to <code>View</code>s (via <code>ViewRef</code>s).
 The binding allows, e.g., the accessibility subsystem determine if an
@@ -61,7 +58,6 @@ interaction with the <code>View</code> should result in a focus transfer.</p>
 For example, a11y_manager.</li>
 <li>Consumed by components which provide a GUI affordance for text input.</li>
 </ul>
-
 
 ### Register {#Registry.Register}
 
@@ -86,35 +82,29 @@ or when the <code>ViewRef</code> receives <code>ZX_EVENTPAIR_PEER_CLOSED</code>,
 implementer should dispose of <code>listener</code>.</li>
 </ul>
 
-
 #### Request {#Registry.Register_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>view_ref</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>is_visible</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>listener</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Listener'>Listener</a>&gt;</code>
             </td>
-        </tr></table>
-
-
-
-
-
-
-
-
-
+        </tr>
+</table>
 
 
 

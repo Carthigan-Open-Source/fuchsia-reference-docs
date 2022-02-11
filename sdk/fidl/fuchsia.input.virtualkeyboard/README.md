@@ -1,16 +1,13 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-
 # fuchsia.input.virtualkeyboard
-
 
 
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
 *Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=113)*
-
 <p>Provides the ability to control a virtual keyboard.</p>
 <h1>Abstract model</h1>
 <p>The virtual keyboard is &quot;owned&quot; by at most one Controller at a time.
@@ -48,7 +45,6 @@ of spuriously rejecting valid calls, due to the race condition above.
 Instead, implementations <em>should</em> buffer requests as described in the
 per-method comments.</p>
 
-
 ### RequestHide {#Controller.RequestHide}
 
 <p>Requests that the keyboard be hidden.</p>
@@ -66,10 +62,9 @@ that request.</li>
 <li>Calls to this method are idempotent.</li>
 </ul>
 
-
 #### Request {#Controller.RequestHide_Request}
-&lt;EMPTY&gt;
 
+&lt;EMPTY&gt;
 
 
 ### RequestShow {#Controller.RequestShow}
@@ -85,10 +80,9 @@ such a pending request.</li>
 <li>Calls to this method are idempotent.</li>
 </ul>
 
-
 #### Request {#Controller.RequestShow_Request}
-&lt;EMPTY&gt;
 
+&lt;EMPTY&gt;
 
 
 ### SetTextType {#Controller.SetTextType}
@@ -104,17 +98,17 @@ focus.</li>
 focus, the  callee will apply the value from the most recent call.</li>
 </ul>
 
-
 #### Request {#Controller.SetTextType_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>text_type</code></td>
             <td>
                 <code><a class='link' href='#TextType'>TextType</a></code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 
 
 ### WatchVisibility {#Controller.WatchVisibility}
@@ -152,24 +146,25 @@ does not guarantee that the keyboard is visible on screen)</li>
 </li>
 </ul>
 
-
 #### Request {#Controller.WatchVisibility_Request}
+
 &lt;EMPTY&gt;
 
 
 #### Response {#Controller.WatchVisibility_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>is_visible</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 ## ControllerCreator {#ControllerCreator}
 *Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=54)*
-
 <p>Provides the ability to acquire a <code>Controller</code>.</p>
 <p>This protocol exists to bind <code>Controller</code>s to <code>View</code>s (via <code>ViewRef</code>s).
 The binding allows the keyboard subsystem to use its knowledge of <code>View</code>
@@ -185,7 +180,6 @@ to text events. See the <code>Controller</code> documentation for details.</p>
 For example, Root Presenter, or the Workstation Session.</li>
 <li>Consumed by application runtimes. For example, Flutter, Chromium.</li>
 </ul>
-
 
 ### Create {#ControllerCreator.Create}
 
@@ -203,32 +197,33 @@ methods for further details.</p>
 <p>Consumers of <code>ControllerCreator</code> may freely drop their Creator
 connection, without affecting their Controller(s).</p>
 
-
 #### Request {#ControllerCreator.Create_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>view_ref</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>text_type</code></td>
             <td>
                 <code><a class='link' href='#TextType'>TextType</a></code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>controller_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Controller'>Controller</a>&gt;</code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 
 
 ## Manager {#Manager}
 *Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=184)*
-
 <p>Enables the virtual keyboard UI to synchronize state with the platform.</p>
 <h1>Roles</h1>
 <p>This protocol will typically be:</p>
@@ -238,7 +233,6 @@ For example, Root Presenter, or the Workstation Session.</li>
 <li>Consumed by components which provide a GUI affordance for text input.</li>
 </ul>
 
-
 ### Notify {#Manager.Notify}
 
 <p>Informs the callee that the visibility of the virtual keyboard has
@@ -246,24 +240,27 @@ changed, and what triggered the change.</p>
 <p>The caller <em>should</em> wait for a result before invoking invoking this
 method again, to avoid overloading the callee.</p>
 
-
 #### Request {#Manager.Notify_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>is_visible</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>reason</code></td>
             <td>
                 <code><a class='link' href='#VisibilityChangeReason'>VisibilityChangeReason</a></code>
             </td>
-        </tr></table>
+        </tr>
+</table>
 
 
 #### Response {#Manager.Notify_Response}
+
 &lt;EMPTY&gt;
 
 ### WatchTypeAndVisibility {#Manager.WatchTypeAndVisibility}
@@ -278,28 +275,28 @@ to inform the platform of the change.</p>
 implement a fallback that provides as many of the necessary keys
 as possible.</p>
 
-
 #### Request {#Manager.WatchTypeAndVisibility_Request}
+
 &lt;EMPTY&gt;
 
 
 #### Response {#Manager.WatchTypeAndVisibility_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>text_type</code></td>
             <td>
                 <code><a class='link' href='#TextType'>TextType</a></code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>is_visible</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr></table>
-
-
-
+        </tr>
+</table>
 
 
 ## **ENUMS**
@@ -308,69 +305,59 @@ as possible.</p>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=9)*
-
 <p>Describes the type of text expected to be input by a virtual keyboard.</p>
 
-
-
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TextType.ALPHANUMERIC">
-            <td><h3 id="TextType.ALPHANUMERIC" class="add-link hide-from-toc">ALPHANUMERIC</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="TextType.ALPHANUMERIC">
+<td><h3 id="TextType.ALPHANUMERIC" class="add-link hide-from-toc">ALPHANUMERIC</h3></td>
             <td><code>0</code></td>
             <td><p>The text is likely to contain both alphabetic and numeric
 characters. This is the enum's default (zero-value), so that
 uninitialized enum instances provide the keyboard user the most
 flexibility in what can be input.</p>
-
 </td>
-        </tr><tr id="TextType.NUMERIC">
-            <td><h3 id="TextType.NUMERIC" class="add-link hide-from-toc">NUMERIC</h3></td>
+        </tr>
+        <tr id="TextType.NUMERIC">
+<td><h3 id="TextType.NUMERIC" class="add-link hide-from-toc">NUMERIC</h3></td>
             <td><code>1</code></td>
             <td><p>The text is likely to contain only numeric characters.</p>
-
 </td>
-        </tr><tr id="TextType.PHONE">
-            <td><h3 id="TextType.PHONE" class="add-link hide-from-toc">PHONE</h3></td>
+        </tr>
+        <tr id="TextType.PHONE">
+<td><h3 id="TextType.PHONE" class="add-link hide-from-toc">PHONE</h3></td>
             <td><code>2</code></td>
             <td><p>The text is likely to include both numeric characters,
 and punctuation used with phone numbers (e.g. '*', '#'}).</p>
-
 </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### VisibilityChangeReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VisibilityChangeReason}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=26)*
-
 <p>Describes reasons that the virtual keyboard might be added to, or
 removed from, the interface rendered to the user.</p>
 
-
-
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VisibilityChangeReason.PROGRAMMATIC">
-            <td><h3 id="VisibilityChangeReason.PROGRAMMATIC" class="add-link hide-from-toc">PROGRAMMATIC</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="VisibilityChangeReason.PROGRAMMATIC">
+<td><h3 id="VisibilityChangeReason.PROGRAMMATIC" class="add-link hide-from-toc">PROGRAMMATIC</h3></td>
             <td><code>1</code></td>
             <td><p>Visibility changed due to a programmatic request. E.g., the GUI
 component's call to <code>WatchTypeAndVisibility()</code> returned a new
 value for <code>is_visible</code>.</p>
-
 </td>
-        </tr><tr id="VisibilityChangeReason.USER_INTERACTION">
-            <td><h3 id="VisibilityChangeReason.USER_INTERACTION" class="add-link hide-from-toc">USER_INTERACTION</h3></td>
+        </tr>
+        <tr id="VisibilityChangeReason.USER_INTERACTION">
+<td><h3 id="VisibilityChangeReason.USER_INTERACTION" class="add-link hide-from-toc">USER_INTERACTION</h3></td>
             <td><code>2</code></td>
             <td><p>Visibility changed due to the user's interaction with the GUI
 compoment. E.g., the user tapped the dismiss button.</p>
-
 </td>
-        </tr></table>
-
-
-
-
-
-
+        </tr>
+</table>
 
 
 

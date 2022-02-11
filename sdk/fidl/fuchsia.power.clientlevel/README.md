@@ -1,19 +1,15 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-
 # fuchsia.power.clientlevel
-
 
 
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
 *Defined in [fuchsia.power.clientlevel/clientlevel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.clientlevel/clientlevel.fidl;l=22)*
-
 <p>Allows a client to connect a <a class='link' href='#Watcher'>Watcher</a> to the power level of a given
 <a class='link' href='#ClientType'>ClientType</a>.</p>
-
 
 ### Connect {#Connector.Connect}
 
@@ -37,27 +33,27 @@ connected to the <a class='link' href='#ClientType'>ClientType</a> power level.<
 </li>
 </ul>
 
-
 #### Request {#Connector.Connect_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>client_type</code></td>
             <td>
                 <code><a class='link' href='#ClientType'>ClientType</a></code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>watcher</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Watcher'>Watcher</a>&gt;</code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 
 
 ## Watcher {#Watcher}
 *Defined in [fuchsia.power.clientlevel/clientlevel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.clientlevel/clientlevel.fidl;l=54)*
-
 <p>Allows a client to watch for changes to the power level of a given
 <a class='link' href='#ClientType'>ClientType</a>.</p>
 <p>This protocol cannot be connected to the service directly. Instead, the
@@ -65,7 +61,6 @@ server endpoint of a <code>Watcher</code> channel must first be connected to the
 level of the desired <a class='link' href='#ClientType'>ClientType</a> using the <a class='link' href='#Connector.Connect'>Connector.Connect</a> method.
 The client endpoint of a <code>Watcher</code> channel is only useful after it has been
 connected in this way.</p>
-
 
 ### Watch {#Watcher.Watch}
 
@@ -85,23 +80,22 @@ pattern.</p>
 connected <a class='link' href='#ClientType'>ClientType</a>.</li>
 </ul>
 
-
 #### Request {#Watcher.Watch_Request}
+
 &lt;EMPTY&gt;
 
 
 #### Response {#Watcher.Watch_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>level</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr></table>
-
-
-
+        </tr>
+</table>
 
 
 ## **ENUMS**
@@ -110,7 +104,6 @@ connected <a class='link' href='#ClientType'>ClientType</a>.</li>
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.power.clientlevel/clientlevel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.clientlevel/clientlevel.fidl;l=15)*
-
 <p>A value that represents the type of client using the protocol.</p>
 <p><code>ClientType</code> is used as a parameter for:</p>
 <ol>
@@ -121,21 +114,14 @@ the specified client type</li>
 configuration of the specified client type</li>
 </ol>
 
-
-
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ClientType.WLAN">
-            <td><h3 id="ClientType.WLAN" class="add-link hide-from-toc">WLAN</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ClientType.WLAN">
+<td><h3 id="ClientType.WLAN" class="add-link hide-from-toc">WLAN</h3></td>
             <td><code>1</code></td>
-            <td>
-</td>
-        </tr></table>
-
-
-
-
-
-
+            <td></td>
+        </tr>
+</table>
 
 
 

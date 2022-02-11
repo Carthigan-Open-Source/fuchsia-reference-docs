@@ -1,22 +1,18 @@
 <link rel="stylesheet" href="../style.css" />
 
 [TOC]
-
 # fuchsia.mediacodec
-
 
 
 ## **PROTOCOLS**
 
 ## CodecFactory {#CodecFactory}
 *Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=284)*
-
 <p>CodecFactory</p>
 <p>The purpose of the media::CodecFactory interface is to create
 media::StreamProcessor instances for decoders and encoders.</p>
 <p>The interface methods don't attempt to homogenize all codec types,
 preferring to have a separate dedicated message for decoders.</p>
-
 
 ### AttachLifetimeTracking {#CodecFactory.AttachLifetimeTracking}
 
@@ -62,17 +58,17 @@ bits on either end of the eventpair or its peer.</p>
 have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to transfer
 without causing CodecFactory channel failure).</p>
 
-
 #### Request {#CodecFactory.AttachLifetimeTracking_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>codec_end</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 
 
 ### CreateDecoder {#CodecFactory.CreateDecoder}
@@ -93,22 +89,23 @@ CreateDecoder_Params params;
 CreateDecoder(params, decoder_request);</p>
 <p>See use_media_decoder code for more detail.</p>
 
-
 #### Request {#CodecFactory.CreateDecoder_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>decoder_params</code></td>
             <td>
                 <code><a class='link' href='#CreateDecoder_Params'>CreateDecoder_Params</a></code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>decoder</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 
 
 ### CreateEncoder {#CodecFactory.CreateEncoder}
@@ -123,22 +120,23 @@ status here because finding the Codec is allowed to be fully async, so
 we don't necessarily yet know on return from this method which Codec
 will be selected, if any.</p>
 
-
 #### Request {#CodecFactory.CreateEncoder_Request}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>encoder_params</code></td>
             <td>
                 <code><a class='link' href='#CreateEncoder_Params'>CreateEncoder_Params</a></code>
             </td>
-        </tr><tr>
+        </tr>
+        <tr>
             <td><code>encoder</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
             </td>
-        </tr></table>
-
+        </tr>
+</table>
 
 
 ### OnCodecList {#CodecFactory.OnCodecList}
@@ -150,49 +148,45 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
 <p>Each codec in the list must be separately-described, for clean aggregation.</p>
 
 
-
-
 #### Response {#CodecFactory.OnCodecList_Response}
+
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
+        <tr>
             <td><code>codecs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#CodecDescription'>CodecDescription</a>&gt;[256]</code>
             </td>
-        </tr></table>
-
-
+        </tr>
+</table>
 
 ## **STRUCTS**
 
 ### CodecDescription  {#CodecDescription data-text="CodecDescription"}
 *Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=246)*
 
-
-
-
 <table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CodecDescription.codec_type">
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="CodecDescription.codec_type">
             <td><code>codec_type</code></td>
             <td>
                 <code><a class='link' href='#CodecType'>CodecType</a></code>
             </td>
             <td><p>Decoder or encoder.</p>
-
 </td>
             <td>No default</td>
-        </tr><tr id="CodecDescription.mime_type">
+        </tr>
+        <tr id="CodecDescription.mime_type">
             <td><code>mime_type</code></td>
             <td>
                 <code>string[256]</code>
             </td>
             <td><p>The mime type of the compressed format.  For decoders this is the mime
 type of the input.  For encoders, this is the mime type of the output.</p>
-
 </td>
             <td>No default</td>
-        </tr><tr id="CodecDescription.can_stream_bytes_input">
+        </tr>
+        <tr id="CodecDescription.can_stream_bytes_input">
             <td><code>can_stream_bytes_input</code></td>
             <td>
                 <code>bool</code>
@@ -200,53 +194,50 @@ type of the input.  For encoders, this is the mime type of the output.</p>
             <td><p>For each of these fields, the default is the most-capable setting, but
 if a codec doesn't support the most-capable behavior, then the codec
 must override the default.</p>
-
 </td>
             <td>true</td>
-        </tr><tr id="CodecDescription.can_find_start">
+        </tr>
+        <tr id="CodecDescription.can_find_start">
             <td><code>can_find_start</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td>
-</td>
+            <td></td>
             <td>true</td>
-        </tr><tr id="CodecDescription.can_re_sync">
+        </tr>
+        <tr id="CodecDescription.can_re_sync">
             <td><code>can_re_sync</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td>
-</td>
+            <td></td>
             <td>true</td>
-        </tr><tr id="CodecDescription.will_report_all_detected_errors">
+        </tr>
+        <tr id="CodecDescription.will_report_all_detected_errors">
             <td><code>will_report_all_detected_errors</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td>
-</td>
+            <td></td>
             <td>true</td>
-        </tr><tr id="CodecDescription.is_hw">
+        </tr>
+        <tr id="CodecDescription.is_hw">
             <td><code>is_hw</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td>
-</td>
+            <td></td>
             <td>true</td>
-        </tr><tr id="CodecDescription.split_header_handling">
+        </tr>
+        <tr id="CodecDescription.split_header_handling">
             <td><code>split_header_handling</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td>
-</td>
+            <td></td>
             <td>true</td>
         </tr>
 </table>
-
-
 
 ## **ENUMS**
 
@@ -255,49 +246,43 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=238)*
 
-
-
-
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CodecType.DECODER">
-            <td><h3 id="CodecType.DECODER" class="add-link hide-from-toc">DECODER</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CodecType.DECODER">
+<td><h3 id="CodecType.DECODER" class="add-link hide-from-toc">DECODER</h3></td>
             <td><code>0</code></td>
-            <td>
-</td>
-        </tr><tr id="CodecType.ENCODER">
-            <td><h3 id="CodecType.ENCODER" class="add-link hide-from-toc">ENCODER</h3></td>
+            <td></td>
+        </tr>
+        <tr id="CodecType.ENCODER">
+<td><h3 id="CodecType.ENCODER" class="add-link hide-from-toc">ENCODER</h3></td>
             <td><code>1</code></td>
-            <td>
-</td>
-        </tr></table>
+            <td></td>
+        </tr>
+</table>
 
 ### SecureMemoryMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SecureMemoryMode}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=22)*
-
 <p>Whether buffers need to be secure.  If not specified, the default is OFF.</p>
 <p>This enum may have additional values added later; code handling this type
 should be written with this in mind.  For example, in C++, having a
 &quot;default&quot; case in any switch statement on this type will avoid compilation
 warnings/errors when a new value is added.</p>
 
-
-
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SecureMemoryMode.OFF">
-            <td><h3 id="SecureMemoryMode.OFF" class="add-link hide-from-toc">OFF</h3></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="SecureMemoryMode.OFF">
+<td><h3 id="SecureMemoryMode.OFF" class="add-link hide-from-toc">OFF</h3></td>
             <td><code>0</code></td>
-            <td>
-</td>
-        </tr><tr id="SecureMemoryMode.ON">
-            <td><h3 id="SecureMemoryMode.ON" class="add-link hide-from-toc">ON</h3></td>
+            <td></td>
+        </tr>
+        <tr id="SecureMemoryMode.ON">
+<td><h3 id="SecureMemoryMode.ON" class="add-link hide-from-toc">ON</h3></td>
             <td><code>1</code></td>
-            <td>
-</td>
-        </tr></table>
-
-
+            <td></td>
+        </tr>
+</table>
 
 ## **TABLES**
 
@@ -306,13 +291,10 @@ warnings/errors when a new value is added.</p>
 
 *Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=29)*
 
-
-
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="CreateDecoder_Params.input_details">
-            <td><h3 id="CreateDecoder_Params.input_details" class="add-link hide-from-toc">1</h3></td>
+        <tr id="CreateDecoder_Params.input_details">
+<td><h3 id="CreateDecoder_Params.input_details" class="add-link hide-from-toc">1</h3></td>
             <td><code>input_details</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#FormatDetails'>FormatDetails</a></code>
@@ -327,10 +309,10 @@ by AAC spec.
 audio/sbc
 input_details.oob_bytes must be Codec Specific Information Elements
 for SBC as defined by the A2DP spec.</p>
-
 </td>
-        </tr><tr id="CreateDecoder_Params.promise_separate_access_units_on_input">
-            <td><h3 id="CreateDecoder_Params.promise_separate_access_units_on_input" class="add-link hide-from-toc">2</h3></td>
+        </tr>
+        <tr id="CreateDecoder_Params.promise_separate_access_units_on_input">
+<td><h3 id="CreateDecoder_Params.promise_separate_access_units_on_input" class="add-link hide-from-toc">2</h3></td>
             <td><code>promise_separate_access_units_on_input</code></td>
             <td>
                 <code>bool</code>
@@ -344,10 +326,10 @@ propagate timestamp values.</p>
 <p>This must be true when creating a video encoder, or the CodecFactory
 channel will close.</p>
 <p>If not set, interpreted as false.</p>
-
 </td>
-        </tr><tr id="CreateDecoder_Params.require_can_stream_bytes_input">
-            <td><h3 id="CreateDecoder_Params.require_can_stream_bytes_input" class="add-link hide-from-toc">3</h3></td>
+        </tr>
+        <tr id="CreateDecoder_Params.require_can_stream_bytes_input">
+<td><h3 id="CreateDecoder_Params.require_can_stream_bytes_input" class="add-link hide-from-toc">3</h3></td>
             <td><code>require_can_stream_bytes_input</code></td>
             <td>
                 <code>bool</code>
@@ -369,10 +351,10 @@ will close.</p>
 separate AUs.  This means the client cannot have parts of two separate AUs
 in the same packet, unless require_can_stream_bytes_input is true.</p>
 <p>If not set, interpreted as false.</p>
-
 </td>
-        </tr><tr id="CreateDecoder_Params.require_can_find_start">
-            <td><h3 id="CreateDecoder_Params.require_can_find_start" class="add-link hide-from-toc">4</h3></td>
+        </tr>
+        <tr id="CreateDecoder_Params.require_can_find_start">
+<td><h3 id="CreateDecoder_Params.require_can_find_start" class="add-link hide-from-toc">4</h3></td>
             <td><code>require_can_find_start</code></td>
             <td>
                 <code>bool</code>
@@ -385,10 +367,10 @@ require_can_find_start without require_can_stream_bytes_input is invalid.</p>
 the client must start the first packet with the start of an AU, but can
 send a stream of bytes after that.</p>
 <p>If not set, interpreted as false.</p>
-
 </td>
-        </tr><tr id="CreateDecoder_Params.require_can_re_sync">
-            <td><h3 id="CreateDecoder_Params.require_can_re_sync" class="add-link hide-from-toc">5</h3></td>
+        </tr>
+        <tr id="CreateDecoder_Params.require_can_re_sync">
+<td><h3 id="CreateDecoder_Params.require_can_re_sync" class="add-link hide-from-toc">5</h3></td>
             <td><code>require_can_re_sync</code></td>
             <td>
                 <code>bool</code>
@@ -401,10 +383,10 @@ able to handle damaged input without closing the Codec channel.  Such a
 Codec is encouraged, but not required, to also satisfy requirements of
 require_report_all_detected_errors.</p>
 <p>If not set, interpreted as false.</p>
-
 </td>
-        </tr><tr id="CreateDecoder_Params.require_report_all_detected_errors">
-            <td><h3 id="CreateDecoder_Params.require_report_all_detected_errors" class="add-link hide-from-toc">6</h3></td>
+        </tr>
+        <tr id="CreateDecoder_Params.require_report_all_detected_errors">
+<td><h3 id="CreateDecoder_Params.require_report_all_detected_errors" class="add-link hide-from-toc">6</h3></td>
             <td><code>require_report_all_detected_errors</code></td>
             <td>
                 <code>bool</code>
@@ -437,10 +419,10 @@ the codec will set error_detected_* bools to true when appropriate.</p>
 <p>Regardless of this setting, not all timestamp_ish values provided on input
 are guaranteed to show up on output.</p>
 <p>If not set, interpreted as false.</p>
-
 </td>
-        </tr><tr id="CreateDecoder_Params.require_hw">
-            <td><h3 id="CreateDecoder_Params.require_hw" class="add-link hide-from-toc">7</h3></td>
+        </tr>
+        <tr id="CreateDecoder_Params.require_hw">
+<td><h3 id="CreateDecoder_Params.require_hw" class="add-link hide-from-toc">7</h3></td>
             <td><code>require_hw</code></td>
             <td>
                 <code>bool</code>
@@ -448,10 +430,10 @@ are guaranteed to show up on output.</p>
             <td><p>If true, require that the returned codec is HW-accelerated.  See also
 <code>require_sw</code>.</p>
 <p>If not set, interpreted as false.</p>
-
 </td>
-        </tr><tr id="CreateDecoder_Params.permit_lack_of_split_header_handling">
-            <td><h3 id="CreateDecoder_Params.permit_lack_of_split_header_handling" class="add-link hide-from-toc">8</h3></td>
+        </tr>
+        <tr id="CreateDecoder_Params.permit_lack_of_split_header_handling">
+<td><h3 id="CreateDecoder_Params.permit_lack_of_split_header_handling" class="add-link hide-from-toc">8</h3></td>
             <td><code>permit_lack_of_split_header_handling</code></td>
             <td>
                 <code>bool</code>
@@ -481,10 +463,10 @@ default value of false here a codec that can't properly handle split
 headers.  This is not an attempt at a mechanism to fully work around a
 codec that doesn't handle split headers.</p>
 <p>If not set, interpreted as false.</p>
-
 </td>
-        </tr><tr id="CreateDecoder_Params.secure_output_mode">
-            <td><h3 id="CreateDecoder_Params.secure_output_mode" class="add-link hide-from-toc">9</h3></td>
+        </tr>
+        <tr id="CreateDecoder_Params.secure_output_mode">
+<td><h3 id="CreateDecoder_Params.secure_output_mode" class="add-link hide-from-toc">9</h3></td>
             <td><code>secure_output_mode</code></td>
             <td>
                 <code><a class='link' href='#SecureMemoryMode'>SecureMemoryMode</a></code>
@@ -494,10 +476,10 @@ must reject non-secure buffers on output.</p>
 <p>If set to OFF or not set, the created decoder will reject secure buffers
 on output by closing the StreamProcessor channel.</p>
 <p>If secure_input_mode ON, secure_output_mode must also be ON.</p>
-
 </td>
-        </tr><tr id="CreateDecoder_Params.secure_input_mode">
-            <td><h3 id="CreateDecoder_Params.secure_input_mode" class="add-link hide-from-toc">10</h3></td>
+        </tr>
+        <tr id="CreateDecoder_Params.secure_input_mode">
+<td><h3 id="CreateDecoder_Params.secure_input_mode" class="add-link hide-from-toc">10</h3></td>
             <td><code>secure_input_mode</code></td>
             <td>
                 <code><a class='link' href='#SecureMemoryMode'>SecureMemoryMode</a></code>
@@ -507,10 +489,10 @@ reject non-secure buffers on input.</p>
 <p>If set to OFF or not set, the created decoder will reject secure buffers
 on input by closing the StreamProcessor channel.</p>
 <p>If secure_input_mode ON, secure_output_mode must also be ON.</p>
-
 </td>
-        </tr><tr id="CreateDecoder_Params.require_sw">
-            <td><h3 id="CreateDecoder_Params.require_sw" class="add-link hide-from-toc">11</h3></td>
+        </tr>
+        <tr id="CreateDecoder_Params.require_sw">
+<td><h3 id="CreateDecoder_Params.require_sw" class="add-link hide-from-toc">11</h3></td>
             <td><code>require_sw</code></td>
             <td>
                 <code>bool</code>
@@ -522,23 +504,20 @@ is not recommended for performance-sensitive scenarios.  Also, some
 builds may lack a SW-based decoder for some formats.  See also
 <code>require_hw</code>.</p>
 <p>If not set, interpreted as false.</p>
-
 </td>
-        </tr></table>
+        </tr>
+</table>
 
 ### CreateEncoder_Params  {#CreateEncoder_Params data-text="CreateEncoder_Params"}
 
 
 *Defined in [fuchsia.mediacodec/codec_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=223)*
-
 <p>Parameters used to request an encoder.</p>
-
-
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-    <tr id="CreateEncoder_Params.input_details">
-            <td><h3 id="CreateEncoder_Params.input_details" class="add-link hide-from-toc">1</h3></td>
+        <tr id="CreateEncoder_Params.input_details">
+<td><h3 id="CreateEncoder_Params.input_details" class="add-link hide-from-toc">1</h3></td>
             <td><code>input_details</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#FormatDetails'>FormatDetails</a></code>
@@ -547,63 +526,53 @@ builds may lack a SW-based decoder for some formats.  See also
 <p>This field should be a raw mime_type (e.g. 'video/raw') and uncompressed
 format details for the encoder to use when reading buffers.</p>
 <p>To be elibigible an encoder must support the input format.</p>
-
 </td>
-        </tr><tr id="CreateEncoder_Params.require_hw">
-            <td><h3 id="CreateEncoder_Params.require_hw" class="add-link hide-from-toc">2</h3></td>
+        </tr>
+        <tr id="CreateEncoder_Params.require_hw">
+<td><h3 id="CreateEncoder_Params.require_hw" class="add-link hide-from-toc">2</h3></td>
             <td><code>require_hw</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td><p>If true, require that the returned codec is HW-accelerated.</p>
 <p>If not set, interpreted as false.</p>
-
 </td>
-        </tr></table>
-
-
-
-
+        </tr>
+</table>
 
 
 
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CODEC_FACTORY_CODEC_LIST_SIZE_MAX">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="CODEC_FACTORY_CODEC_LIST_SIZE_MAX">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=274">CODEC_FACTORY_CODEC_LIST_SIZE_MAX</a></td>
-            <td>
+                <td>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Constrain the length of the codec list.</p>
-
 </td>
         </tr>
-    <tr id="CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX">
+        <tr id="CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=271">CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX</a></td>
-            <td>
+                <td>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>More than this many calls to AttachLifetimeTracking()
 without a Create{X}() call will result in CodecFactory channel closing from
 the server end.</p>
-
 </td>
         </tr>
-    <tr id="CODEC_FACTORY_MAX_MIME_TYPE_LENGTH">
+        <tr id="CODEC_FACTORY_MAX_MIME_TYPE_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.mediacodec/codec_factory.fidl;l=244">CODEC_FACTORY_MAX_MIME_TYPE_LENGTH</a></td>
-            <td>
+                <td>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Constrain the mime_type to a size that won't cause problems.</p>
-
 </td>
         </tr>
-    
 </table>
-
-
-
