@@ -10530,7 +10530,7 @@ __Commands:__
                     files.
   route-sources     Verifies that routes to designated components are routed
                     from designated sources.
-  routes            Verifies protocol and directory routes in Fuchsia
+  routes            Verifies capability routes in the component tree
 
 ```
 
@@ -10658,12 +10658,9 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny verify routes [<capability>]
+Usage: ffx scrutiny verify routes [--capability-type <capability-type...>] [--response-level <response-level>] --build-path <build-path> --repository-path <repository-path> [--allowlist <allowlist...>] [--depfile <depfile>] [--stamp <stamp>]
 
-Verifies protocol and directory routes in Fuchsia
-
-Positional Arguments:
-  capability
+Verifies capability routes in the component tree
 
 ```
 
@@ -10671,17 +10668,21 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --capability-type capability types to verify.
+  --response-level  response level to report from routes scrutiny plugin.
+  --build-path      path to root output directory of build.
+  --repository-path path to TUF repository that serves fuchsia packages as
+                    targets.
+  --allowlist       path(s) to allowlist(s) used to verify routes.
+  --depfile         path to depfile that gathers dependencies during execution.
+  --stamp           path to stamp file to write to if and only if verification
+                    succeeds.
   --help            display usage information
 
 Examples:
-  To verify the routes on your current build:
+  To verify routes on your current build:
   
-          $ffx scrutiny verify routes
-          $ffx scrutiny verify routes directory
-          $ffx scrutiny verify routes protocol
-
-Notes:
-  Verifies all protocol and directory routes.
+          $ffx scrutiny verify routes --build-path $(fx get-build-dir) --repository-path $(fx get-build-dir)/amber-files/repository
 
 ```
 
