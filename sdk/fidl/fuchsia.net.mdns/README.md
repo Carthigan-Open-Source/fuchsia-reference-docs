@@ -7,7 +7,7 @@
 ## **PROTOCOLS**
 
 ## PublicationResponder {#PublicationResponder}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=285)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=303)*
 <p>Client-supplied publication responder interface.</p>
 
 ### OnPublication {#PublicationResponder.OnPublication}
@@ -88,7 +88,7 @@ subtype collection is empty.</p>
 </table>
 
 ## PublicationResponder2 {#PublicationResponder2}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=329)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=347)*
 <p>Client-supplied publication responder interface.</p>
 
 ### OnPublication {#PublicationResponder2.OnPublication}
@@ -344,8 +344,57 @@ unsuccessful resolution is indicated when both addresses are null.</p>
         </tr>
 </table>
 
+## ServiceInstanceResolver {#ServiceInstanceResolver}
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=140)*
+<p>Discoverable protocol for resolving service instances.</p>
+
+### ResolveServiceInstance2 {#ServiceInstanceResolver.ResolveServiceInstance2}
+
+<p>Resolves a specific service instance by sending an SRV query and returns
+the endpoints, target and text records.</p>
+<p>A successful resolution will return target and at least one endpoint.
+Unsuccessful resolution occurs when either the service instance doesn't respond or
+there is no endpoint (IP &amp; port).</p>
+
+#### Request {#ServiceInstanceResolver.ResolveServiceInstance2_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>service</code></td>
+            <td>
+                <code><a class='link' href='#service_name'>service_name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>instance</code></td>
+            <td>
+                <code><a class='link' href='#instance_name'>instance_name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>timeout</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ServiceInstanceResolver.ResolveServiceInstance2_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstanceResolver_ResolveServiceInstance2_Result'>ServiceInstanceResolver_ResolveServiceInstance2_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## ServiceSubscriber {#ServiceSubscriber}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=167)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=185)*
 <p>Client-implemented interface for subscribers. Method replies are used to
 throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
@@ -442,7 +491,7 @@ instance have changed.</p>
 &lt;EMPTY&gt;
 
 ## ServiceSubscriber2 {#ServiceSubscriber2}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=194)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=212)*
 <p>Client-implemented interface for subscribers. Method replies are used to
 throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
@@ -593,7 +642,7 @@ unbound.</p>
 ## **STRUCTS**
 
 ### Publication  {#Publication data-text="Publication"}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=365)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=383)*
 <p>Describes an initial instance announcement or query response. In typical
 use, the default SRV priority, SRV weight and TTL values should be used. TTL
 values are rounded down to the nearest second. TTL values less than one
@@ -679,12 +728,27 @@ channel being closed.</p>
 
 &lt;EMPTY&gt;
 
+### ServiceInstanceResolver_ResolveServiceInstance2_Response  {#ServiceInstanceResolver_ResolveServiceInstance2_Response data-text="ServiceInstanceResolver_ResolveServiceInstance2_Response"}
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=151)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ServiceInstanceResolver_ResolveServiceInstance2_Response.instance">
+            <td><code>instance</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstance2'>ServiceInstance2</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ## **ENUMS**
 
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=148)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=166)*
 <p>Error values for instance publishing.</p>
 
 <table>
@@ -719,7 +783,7 @@ a conflicting instance.</p>
 ### PublicationCause [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PublicationCause}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=315)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=333)*
 <p>Describes the cause of a publication.</p>
 
 <table>
@@ -749,7 +813,7 @@ unicast response.</p>
 ### ResourceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ResourceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=219)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=237)*
 <p>DNS resource types.</p>
 
 <table>
@@ -773,7 +837,7 @@ Type: <code>uint32</code>
 ### ServiceInstance  {#ServiceInstance data-text="ServiceInstance"}
 
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=227)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=245)*
 <p>Describes a service instance.</p>
 
 <table>
@@ -857,7 +921,7 @@ Type: <code>uint32</code>
 ### ServiceInstance2  {#ServiceInstance2 data-text="ServiceInstance2"}
 
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=256)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=274)*
 <p>Describes a service instance.</p>
 
 <table>
@@ -984,12 +1048,34 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### ServiceInstanceResolver_ResolveServiceInstance2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ServiceInstanceResolver_ResolveServiceInstance2_Result data-text="ServiceInstanceResolver_ResolveServiceInstance2_Result"}
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=151)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ServiceInstanceResolver_ResolveServiceInstance2_Result.response">
+<td><h3 id="ServiceInstanceResolver_ResolveServiceInstance2_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstanceResolver_ResolveServiceInstance2_Response'>ServiceInstanceResolver_ResolveServiceInstance2_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ServiceInstanceResolver_ResolveServiceInstance2_Result.err">
+<td><h3 id="ServiceInstanceResolver_ResolveServiceInstance2_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ## **BITS**
 
 ### Media [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Media}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=139)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=157)*
 <p>Specifies network media on which a service instance should be published.</p>
 
 <table>
@@ -1013,7 +1099,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="DEFAULT_PTR_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=392">DEFAULT_PTR_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=410">DEFAULT_PTR_TTL</a></td>
                 <td>
                     <code>120000000000</code>
                 </td>
@@ -1021,7 +1107,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="DEFAULT_SRV_PRIORITY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=390">DEFAULT_SRV_PRIORITY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=408">DEFAULT_SRV_PRIORITY</a></td>
                 <td>
                     <code>0</code>
                 </td>
@@ -1029,7 +1115,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="DEFAULT_SRV_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=393">DEFAULT_SRV_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=411">DEFAULT_SRV_TTL</a></td>
                 <td>
                     <code>120000000000</code>
                 </td>
@@ -1037,7 +1123,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="DEFAULT_SRV_WEIGHT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=391">DEFAULT_SRV_WEIGHT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=409">DEFAULT_SRV_WEIGHT</a></td>
                 <td>
                     <code>0</code>
                 </td>
@@ -1045,7 +1131,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="DEFAULT_TXT_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=394">DEFAULT_TXT_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=412">DEFAULT_TXT_TTL</a></td>
                 <td>
                     <code>4500000000000</code>
                 </td>
@@ -1053,7 +1139,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_SUBTYPES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=396">MAX_SUBTYPES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=414">MAX_SUBTYPES</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -1061,7 +1147,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_TEXT_STRINGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=395">MAX_TEXT_STRINGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=413">MAX_TEXT_STRINGS</a></td>
                 <td>
                     <code>256</code>
                 </td>
