@@ -11,7 +11,7 @@
 
 
 
-Future&lt;int> close
+Future&lt;void> close
 ()
 
 
@@ -25,10 +25,9 @@ Future&lt;int> close
 ## Implementation
 
 ```dart
-Future<int> close() async {
-  final status = await _dirProxy.close();
+Future<void> close() async {
+  await _dirProxy.close();
   _dirProxy.ctrl.close();
-  return status;
 }
 ```
 

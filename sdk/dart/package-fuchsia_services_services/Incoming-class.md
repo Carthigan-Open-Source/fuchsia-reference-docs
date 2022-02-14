@@ -76,7 +76,7 @@ _read-only, inherited_
 
 ## Methods
 
-##### [close](../package-fuchsia_services_services/Incoming/close.md)() Future&lt;int>
+##### [close](../package-fuchsia_services_services/Incoming/close.md)() Future&lt;void>
 
 
 
