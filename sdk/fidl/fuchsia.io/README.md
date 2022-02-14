@@ -221,7 +221,12 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 ### Close {#Directory.Close}
 
-<p>Terminates connection with object.</p>
+<p>Terminates the connection to the node.</p>
+<p>After calling <code>Close</code>, the client must not send any other requests.
+The result of <code>Close</code> arrives as an epitaph, where the channel is closed
+by the server upon processing this operation.</p>
+<p>Closing the client end of the channel should be semantically equivalent
+to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Directory.Close_Request}
@@ -234,36 +239,31 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Close2 {#Directory.Close2}
+### CloseDeprecated {#Directory.CloseDeprecated}
 
-<p>Terminates the connection to the node.</p>
-<p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
-<p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+<p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#Directory.Close2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
+#### Request {#Directory.CloseDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Directory.Close2_Response}
+#### Response {#Directory.CloseDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Close2_Result'>Node2_Close2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -1309,7 +1309,12 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 ### Close {#Directory1.Close}
 
-<p>Terminates connection with object.</p>
+<p>Terminates the connection to the node.</p>
+<p>After calling <code>Close</code>, the client must not send any other requests.
+The result of <code>Close</code> arrives as an epitaph, where the channel is closed
+by the server upon processing this operation.</p>
+<p>Closing the client end of the channel should be semantically equivalent
+to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Directory1.Close_Request}
@@ -1322,36 +1327,31 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Close2 {#Directory1.Close2}
+### CloseDeprecated {#Directory1.CloseDeprecated}
 
-<p>Terminates the connection to the node.</p>
-<p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
-<p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+<p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#Directory1.Close2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
+#### Request {#Directory1.CloseDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Directory1.Close2_Response}
+#### Response {#Directory1.CloseDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Close2_Result'>Node2_Close2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -2202,7 +2202,7 @@ to acquire the given type of lock.</li>
         </tr>
 </table>
 
-### Close2 {#Directory2.Close2}
+### Close {#Directory2.Close}
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
@@ -2212,19 +2212,19 @@ by the server upon processing this operation.</p>
 to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
-#### Request {#Directory2.Close2_Request}
+#### Request {#Directory2.Close_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Directory2.Close2_Response}
+#### Response {#Directory2.Close_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Node2_Close2_Result'>Node2_Close2_Result</a></code>
+                <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
             </td>
         </tr>
 </table>
@@ -2865,7 +2865,12 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 ### Close {#File.Close}
 
-<p>Terminates connection with object.</p>
+<p>Terminates the connection to the node.</p>
+<p>After calling <code>Close</code>, the client must not send any other requests.
+The result of <code>Close</code> arrives as an epitaph, where the channel is closed
+by the server upon processing this operation.</p>
+<p>Closing the client end of the channel should be semantically equivalent
+to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#File.Close_Request}
@@ -2878,36 +2883,31 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Close2 {#File.Close2}
+### CloseDeprecated {#File.CloseDeprecated}
 
-<p>Terminates the connection to the node.</p>
-<p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
-<p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+<p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#File.Close2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
+#### Request {#File.CloseDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#File.Close2_Response}
+#### Response {#File.CloseDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Close2_Result'>Node2_Close2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -4090,7 +4090,12 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 ### Close {#File1.Close}
 
-<p>Terminates connection with object.</p>
+<p>Terminates the connection to the node.</p>
+<p>After calling <code>Close</code>, the client must not send any other requests.
+The result of <code>Close</code> arrives as an epitaph, where the channel is closed
+by the server upon processing this operation.</p>
+<p>Closing the client end of the channel should be semantically equivalent
+to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#File1.Close_Request}
@@ -4103,36 +4108,31 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Close2 {#File1.Close2}
+### CloseDeprecated {#File1.CloseDeprecated}
 
-<p>Terminates the connection to the node.</p>
-<p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
-<p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+<p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#File1.Close2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
+#### Request {#File1.CloseDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#File1.Close2_Response}
+#### Response {#File1.CloseDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Close2_Result'>Node2_Close2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -5003,7 +5003,7 @@ to acquire the given type of lock.</li>
         </tr>
 </table>
 
-### Close2 {#File2.Close2}
+### Close {#File2.Close}
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
@@ -5013,19 +5013,19 @@ by the server upon processing this operation.</p>
 to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
-#### Request {#File2.Close2_Request}
+#### Request {#File2.Close_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#File2.Close2_Response}
+#### Response {#File2.Close_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Node2_Close2_Result'>Node2_Close2_Result</a></code>
+                <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
             </td>
         </tr>
 </table>
@@ -5628,7 +5628,12 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 ### Close {#Node.Close}
 
-<p>Terminates connection with object.</p>
+<p>Terminates the connection to the node.</p>
+<p>After calling <code>Close</code>, the client must not send any other requests.
+The result of <code>Close</code> arrives as an epitaph, where the channel is closed
+by the server upon processing this operation.</p>
+<p>Closing the client end of the channel should be semantically equivalent
+to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Node.Close_Request}
@@ -5641,36 +5646,31 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Close2 {#Node.Close2}
+### CloseDeprecated {#Node.CloseDeprecated}
 
-<p>Terminates the connection to the node.</p>
-<p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
-<p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+<p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#Node.Close2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
+#### Request {#Node.CloseDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Node.Close2_Response}
+#### Response {#Node.CloseDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Close2_Result'>Node2_Close2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -6187,7 +6187,12 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 ### Close {#Node1.Close}
 
-<p>Terminates connection with object.</p>
+<p>Terminates the connection to the node.</p>
+<p>After calling <code>Close</code>, the client must not send any other requests.
+The result of <code>Close</code> arrives as an epitaph, where the channel is closed
+by the server upon processing this operation.</p>
+<p>Closing the client end of the channel should be semantically equivalent
+to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Node1.Close_Request}
@@ -6200,36 +6205,31 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Close2 {#Node1.Close2}
+### CloseDeprecated {#Node1.CloseDeprecated}
 
-<p>Terminates the connection to the node.</p>
-<p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
-<p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+<p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#Node1.Close2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
+#### Request {#Node1.CloseDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Node1.Close2_Response}
+#### Response {#Node1.CloseDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Close2_Result'>Node2_Close2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -6706,7 +6706,7 @@ the intent to update the corresponding attribute.</li>
 <p>Node defines the minimal protocol for entities which can be accessed
 in a filesystem.</p>
 
-### Close2 {#Node2.Close2}
+### Close {#Node2.Close}
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
@@ -6716,19 +6716,19 @@ by the server upon processing this operation.</p>
 to calling <code>Close</code> without monitoring the status epitaph.</p>
 <p>This method does not require any rights.</p>
 
-#### Request {#Node2.Close2_Request}
+#### Request {#Node2.Close_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Node2.Close2_Response}
+#### Response {#Node2.Close_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Node2_Close2_Result'>Node2_Close2_Result</a></code>
+                <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
             </td>
         </tr>
 </table>
@@ -7360,7 +7360,7 @@ VFS_TYPE_* constants defined in zircon/device/vfs.h.</p>
         </tr>
 </table>
 
-### Node2_Close2_Response  {#Node2_Close2_Response data-text="Node2_Close2_Response"}
+### Node2_Close_Response  {#Node2_Close_Response data-text="Node2_Close_Response"}
 *Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=91)*
 
 &lt;EMPTY&gt;
@@ -8700,20 +8700,20 @@ node connection.</p>
         </tr>
 </table>
 
-### Node2_Close2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Close2_Result data-text="Node2_Close2_Result"}
+### Node2_Close_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Close_Result data-text="Node2_Close_Result"}
 *Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=91)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Node2_Close2_Result.response">
-<td><h3 id="Node2_Close2_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Node2_Close_Result.response">
+<td><h3 id="Node2_Close_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Node2_Close2_Response'>Node2_Close2_Response</a></code>
+                <code><a class='link' href='#Node2_Close_Response'>Node2_Close_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Node2_Close2_Result.err">
-<td><h3 id="Node2_Close2_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Node2_Close_Result.err">
+<td><h3 id="Node2_Close_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
