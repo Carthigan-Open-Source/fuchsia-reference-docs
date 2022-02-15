@@ -486,30 +486,6 @@ access to it at a later point in time.</p>
         </tr>
 </table>
 
-### GetToken2 {#Directory.GetToken2}
-
-<p>Acquires a token which can be used to identify this connection at
-a later point in time.</p>
-<p>This method does not require any rights. Note that the token identifies
-the connection, hence carries the rights information on this connection.</p>
-
-#### Request {#Directory.GetToken2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory.GetToken2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetToken2_Result'>Node2_GetToken2_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### IoToIo2Placeholder {#Directory.IoToIo2Placeholder}
 
 <p>This message should never be sent or received.</p>
@@ -1548,30 +1524,6 @@ access to it at a later point in time.</p>
         </tr>
 </table>
 
-### GetToken2 {#Directory1.GetToken2}
-
-<p>Acquires a token which can be used to identify this connection at
-a later point in time.</p>
-<p>This method does not require any rights. Note that the token identifies
-the connection, hence carries the rights information on this connection.</p>
-
-#### Request {#Directory1.GetToken2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory1.GetToken2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetToken2_Result'>Node2_GetToken2_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### IoToIo2Placeholder {#Directory1.IoToIo2Placeholder}
 
 <p>This message should never be sent or received.</p>
@@ -2332,30 +2284,6 @@ should not return more than necessary.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetToken2 {#Directory2.GetToken2}
-
-<p>Acquires a token which can be used to identify this connection at
-a later point in time.</p>
-<p>This method does not require any rights. Note that the token identifies
-the connection, hence carries the rights information on this connection.</p>
-
-#### Request {#Directory2.GetToken2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory2.GetToken2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetToken2_Result'>Node2_GetToken2_Result</a></code>
             </td>
         </tr>
 </table>
@@ -3186,30 +3114,6 @@ meant as an in-progress replacement.</p>
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
-            </td>
-        </tr>
-</table>
-
-### GetToken2 {#File.GetToken2}
-
-<p>Acquires a token which can be used to identify this connection at
-a later point in time.</p>
-<p>This method does not require any rights. Note that the token identifies
-the connection, hence carries the rights information on this connection.</p>
-
-#### Request {#File.GetToken2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File.GetToken2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetToken2_Result'>Node2_GetToken2_Result</a></code>
             </td>
         </tr>
 </table>
@@ -4370,30 +4274,6 @@ meant as an in-progress replacement.</p>
         </tr>
 </table>
 
-### GetToken2 {#File1.GetToken2}
-
-<p>Acquires a token which can be used to identify this connection at
-a later point in time.</p>
-<p>This method does not require any rights. Note that the token identifies
-the connection, hence carries the rights information on this connection.</p>
-
-#### Request {#File1.GetToken2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File1.GetToken2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetToken2_Result'>Node2_GetToken2_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### IoToIo2Placeholder {#File1.IoToIo2Placeholder}
 
 <p>This message should never be sent or received.</p>
@@ -5156,30 +5036,6 @@ there is one, with the requested access rights.</p>
         </tr>
 </table>
 
-### GetToken2 {#File2.GetToken2}
-
-<p>Acquires a token which can be used to identify this connection at
-a later point in time.</p>
-<p>This method does not require any rights. Note that the token identifies
-the connection, hence carries the rights information on this connection.</p>
-
-#### Request {#File2.GetToken2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File2.GetToken2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetToken2_Result'>Node2_GetToken2_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### OnConnectionInfo {#File2.OnConnectionInfo}
 
 <p>An event produced eagerly by the server if requested by
@@ -5837,30 +5693,6 @@ meant as an in-progress replacement.</p>
         </tr>
 </table>
 
-### GetToken2 {#Node.GetToken2}
-
-<p>Acquires a token which can be used to identify this connection at
-a later point in time.</p>
-<p>This method does not require any rights. Note that the token identifies
-the connection, hence carries the rights information on this connection.</p>
-
-#### Request {#Node.GetToken2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node.GetToken2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetToken2_Result'>Node2_GetToken2_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### IoToIo2Placeholder {#Node.IoToIo2Placeholder}
 
 <p>This message should never be sent or received.</p>
@@ -6396,30 +6228,6 @@ meant as an in-progress replacement.</p>
         </tr>
 </table>
 
-### GetToken2 {#Node1.GetToken2}
-
-<p>Acquires a token which can be used to identify this connection at
-a later point in time.</p>
-<p>This method does not require any rights. Note that the token identifies
-the connection, hence carries the rights information on this connection.</p>
-
-#### Request {#Node1.GetToken2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node1.GetToken2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetToken2_Result'>Node2_GetToken2_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### IoToIo2Placeholder {#Node1.IoToIo2Placeholder}
 
 <p>This message should never be sent or received.</p>
@@ -6810,30 +6618,6 @@ should not return more than necessary.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetToken2 {#Node2.GetToken2}
-
-<p>Acquires a token which can be used to identify this connection at
-a later point in time.</p>
-<p>This method does not require any rights. Note that the token identifies
-the connection, hence carries the rights information on this connection.</p>
-
-#### Request {#Node2.GetToken2_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node2.GetToken2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetToken2_Result'>Node2_GetToken2_Result</a></code>
             </td>
         </tr>
 </table>
@@ -7374,21 +7158,6 @@ VFS_TYPE_* constants defined in zircon/device/vfs.h.</p>
             <td><code>attributes</code></td>
             <td>
                 <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Node2_GetToken2_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node2_GetToken2_Response data-text="Node2_GetToken2_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=145)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Node2_GetToken2_Response.token">
-            <td><code>token</code></td>
-            <td>
-                <code><a class='link' href='#Token'>Token</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -8736,28 +8505,6 @@ node connection.</p>
         </tr>
         <tr id="Node2_GetAttributes_Result.err">
 <td><h3 id="Node2_GetAttributes_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Node2_GetToken2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Node2_GetToken2_Result data-text="Node2_GetToken2_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=145)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Node2_GetToken2_Result.response">
-<td><h3 id="Node2_GetToken2_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetToken2_Response'>Node2_GetToken2_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Node2_GetToken2_Result.err">
-<td><h3 id="Node2_GetToken2_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
