@@ -437,7 +437,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component data <command> [<args>]
+Usage: ffx component data [--provider <provider>] <command> [<args>]
 
 Manages persistent data storage of components
 
@@ -447,6 +447,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --provider        the storage provider to use. Options: [data, cache, temp].
+                    Defaults to 'data'
   --help            display usage information
 
 ```
