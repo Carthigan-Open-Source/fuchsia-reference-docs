@@ -1073,6 +1073,11 @@ meant as an in-progress replacement.</p>
 ### Sync {#Directory.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method will return when the filesystem server has flushed the
+relevant updates to the underlying media, but does not guarantee the
+underlying media has persisted the information, nor that any information
+is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
+between operations.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Directory.Sync_Request}
@@ -1085,36 +1090,31 @@ meant as an in-progress replacement.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Sync2 {#Directory.Sync2}
+### SyncDeprecated {#Directory.SyncDeprecated}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method will return when the filesystem server has flushed the
-relevant updates to the underlying media, but does not guarantee the
-underlying media has persisted the information, nor that any information
-is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
-between operations.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#Directory.Sync2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
+#### Request {#Directory.SyncDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Directory.Sync2_Response}
+#### Response {#Directory.SyncDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Sync2_Result'>Node2_Sync2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -1955,6 +1955,11 @@ meant as an in-progress replacement.</p>
 ### Sync {#Directory1.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method will return when the filesystem server has flushed the
+relevant updates to the underlying media, but does not guarantee the
+underlying media has persisted the information, nor that any information
+is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
+between operations.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Directory1.Sync_Request}
@@ -1967,36 +1972,31 @@ meant as an in-progress replacement.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Sync2 {#Directory1.Sync2}
+### SyncDeprecated {#Directory1.SyncDeprecated}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method will return when the filesystem server has flushed the
-relevant updates to the underlying media, but does not guarantee the
-underlying media has persisted the information, nor that any information
-is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
-between operations.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#Directory1.Sync2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
+#### Request {#Directory1.SyncDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Directory1.Sync2_Response}
+#### Response {#Directory1.SyncDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Sync2_Result'>Node2_Sync2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -2598,7 +2598,7 @@ independent seek offsets.</p>
 </table>
 
 
-### Sync2 {#Directory2.Sync2}
+### Sync {#Directory2.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method will return when the filesystem server has flushed the
@@ -2608,19 +2608,19 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
-#### Request {#Directory2.Sync2_Request}
+#### Request {#Directory2.Sync_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Directory2.Sync2_Response}
+#### Response {#Directory2.Sync_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Node2_Sync2_Result'>Node2_Sync2_Result</a></code>
+                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
         </tr>
 </table>
@@ -3748,6 +3748,11 @@ Supported flags which can be turned on / off:</p>
 ### Sync {#File.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method will return when the filesystem server has flushed the
+relevant updates to the underlying media, but does not guarantee the
+underlying media has persisted the information, nor that any information
+is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
+between operations.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#File.Sync_Request}
@@ -3760,36 +3765,31 @@ Supported flags which can be turned on / off:</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Sync2 {#File.Sync2}
+### SyncDeprecated {#File.SyncDeprecated}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method will return when the filesystem server has flushed the
-relevant updates to the underlying media, but does not guarantee the
-underlying media has persisted the information, nor that any information
-is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
-between operations.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#File.Sync2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
+#### Request {#File.SyncDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#File.Sync2_Response}
+#### Response {#File.SyncDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Sync2_Result'>Node2_Sync2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -4756,6 +4756,11 @@ Supported flags which can be turned on / off:</p>
 ### Sync {#File1.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method will return when the filesystem server has flushed the
+relevant updates to the underlying media, but does not guarantee the
+underlying media has persisted the information, nor that any information
+is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
+between operations.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#File1.Sync_Request}
@@ -4768,36 +4773,31 @@ Supported flags which can be turned on / off:</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Sync2 {#File1.Sync2}
+### SyncDeprecated {#File1.SyncDeprecated}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method will return when the filesystem server has flushed the
-relevant updates to the underlying media, but does not guarantee the
-underlying media has persisted the information, nor that any information
-is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
-between operations.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#File1.Sync2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
+#### Request {#File1.SyncDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#File1.Sync2_Response}
+#### Response {#File1.SyncDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Sync2_Result'>Node2_Sync2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -5410,7 +5410,7 @@ of the file.</li>
         </tr>
 </table>
 
-### Sync2 {#File2.Sync2}
+### Sync {#File2.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method will return when the filesystem server has flushed the
@@ -5420,19 +5420,19 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
-#### Request {#File2.Sync2_Request}
+#### Request {#File2.Sync_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#File2.Sync2_Response}
+#### Response {#File2.Sync_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Node2_Sync2_Result'>Node2_Sync2_Result</a></code>
+                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
         </tr>
 </table>
@@ -6062,6 +6062,11 @@ meant as an in-progress replacement.</p>
 ### Sync {#Node.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method will return when the filesystem server has flushed the
+relevant updates to the underlying media, but does not guarantee the
+underlying media has persisted the information, nor that any information
+is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
+between operations.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Node.Sync_Request}
@@ -6074,36 +6079,31 @@ meant as an in-progress replacement.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Sync2 {#Node.Sync2}
+### SyncDeprecated {#Node.SyncDeprecated}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method will return when the filesystem server has flushed the
-relevant updates to the underlying media, but does not guarantee the
-underlying media has persisted the information, nor that any information
-is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
-between operations.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#Node.Sync2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
+#### Request {#Node.SyncDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Node.Sync2_Response}
+#### Response {#Node.SyncDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Sync2_Result'>Node2_Sync2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -6621,6 +6621,11 @@ meant as an in-progress replacement.</p>
 ### Sync {#Node1.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method will return when the filesystem server has flushed the
+relevant updates to the underlying media, but does not guarantee the
+underlying media has persisted the information, nor that any information
+is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
+between operations.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Node1.Sync_Request}
@@ -6633,36 +6638,31 @@ meant as an in-progress replacement.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
         </tr>
 </table>
 
-### Sync2 {#Node1.Sync2}
+### SyncDeprecated {#Node1.SyncDeprecated}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method will return when the filesystem server has flushed the
-relevant updates to the underlying media, but does not guarantee the
-underlying media has persisted the information, nor that any information
-is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
-between operations.</p>
 <p>This method does not require any rights.</p>
-
-#### Request {#Node1.Sync2_Request}
+<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
+#### Request {#Node1.SyncDeprecated_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Node1.Sync2_Response}
+#### Response {#Node1.SyncDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Node2_Sync2_Result'>Node2_Sync2_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -6896,7 +6896,7 @@ independent seek offsets.</p>
 </table>
 
 
-### Sync2 {#Node2.Sync2}
+### Sync {#Node2.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method will return when the filesystem server has flushed the
@@ -6906,19 +6906,19 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
-#### Request {#Node2.Sync2_Request}
+#### Request {#Node2.Sync_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#Node2.Sync2_Response}
+#### Response {#Node2.Sync_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Node2_Sync2_Result'>Node2_Sync2_Result</a></code>
+                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
             </td>
         </tr>
 </table>
@@ -7395,7 +7395,7 @@ VFS_TYPE_* constants defined in zircon/device/vfs.h.</p>
         </tr>
 </table>
 
-### Node2_Sync2_Response  {#Node2_Sync2_Response data-text="Node2_Sync2_Response"}
+### Node2_Sync_Response  {#Node2_Sync_Response data-text="Node2_Sync_Response"}
 *Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=217)*
 
 &lt;EMPTY&gt;
@@ -8766,20 +8766,20 @@ node connection.</p>
         </tr>
 </table>
 
-### Node2_Sync2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Sync2_Result data-text="Node2_Sync2_Result"}
+### Node2_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Sync_Result data-text="Node2_Sync_Result"}
 *Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=217)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Node2_Sync2_Result.response">
-<td><h3 id="Node2_Sync2_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="Node2_Sync_Result.response">
+<td><h3 id="Node2_Sync_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Node2_Sync2_Response'>Node2_Sync2_Response</a></code>
+                <code><a class='link' href='#Node2_Sync_Response'>Node2_Sync_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Node2_Sync2_Result.err">
-<td><h3 id="Node2_Sync2_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="Node2_Sync_Result.err">
+<td><h3 id="Node2_Sync_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
