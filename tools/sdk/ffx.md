@@ -11049,6 +11049,7 @@ __Commands:__
   do_not_disturb    get or set DnD settings
   factory_reset     get or set factory reset settings
   intl              get or set internationalization settings
+  light             get or set light settings
   night_mode        get or set night mode settings
   privacy           get or set privacy settings
   setup             get or set setup settings
@@ -11186,6 +11187,34 @@ __Options:__
                     midnight
   --clear-locales   if set, this flag will set locales as an empty list.
                     Overrides the locales arguments
+  --help            display usage information
+
+```
+
+### light
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui light [-n <name>] [-s <simple...>] [-b <brightness...>] [-r <rgb...>]
+
+get or set light settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -n, --name        name of a light group to set values for. Required if setting
+                    the value of a light group
+  -s, --simple      repeated parameter for a list of simple on/off values to set
+                    for a light group.
+  -b, --brightness  repeated parameter for a list of floating point brightness
+                    values in the range [0, 1] for a light group
+  -r, --rgb         repeated parameter for a list of RGB values to set for a
+                    light group. Values should be in the range [0, 1] and
+                    specified as a comma-separated list of the red, green, and
+                    blue components. Ex. 0.1,0.4,0.23
   --help            display usage information
 
 ```
