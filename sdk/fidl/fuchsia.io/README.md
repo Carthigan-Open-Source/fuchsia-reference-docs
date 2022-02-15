@@ -5441,7 +5441,7 @@ return events for the directory itself, and for files inside the
 directory.</p>
 
 ## Node {#Node}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=152)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=110)*
 
 ### Clone {#Node.Clone}
 
@@ -5975,7 +5975,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ## Node1 {#Node1}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=158)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=116)*
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
 ### Clone {#Node1.Clone}
@@ -6988,7 +6988,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=110)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=244)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -7035,8 +7035,9 @@ metadata or other filesystem overhead like block rounding.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>The amount of additional space which may be allocated from the underlying volume manager.
-If unsupported or there is no space for the filesystem to grow, this will be zero.</p>
+            <td><p>The amount of additional space which may be allocated from the underlying volume
+manager. If unsupported or there is no space for the filesystem to grow, this will
+be zero.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -7045,9 +7046,10 @@ If unsupported or there is no space for the filesystem to grow, this will be zer
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>A unique identifier for this filesystem instance. Will not be preserved across reboots.</p>
-<p>Implementors should create a kernel object (normally an event) and use its koid for the
-filesystem ID. This koid guarantees uniqueness in the system.</p>
+            <td><p>A unique identifier for this filesystem instance. Will not be preserved across
+reboots.</p>
+<p>Implementors should create a kernel object (normally an event) and use its koid for
+the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -7074,8 +7076,8 @@ filesystem ID. This koid guarantees uniqueness in the system.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>A unique identifier for the type of the underlying filesystem. These constants are the
-VFS_TYPE_* constants defined in zircon/device/vfs.h.</p>
+            <td><p>A unique identifier for the type of the underlying filesystem. These constants are
+the VFS_TYPE_* constants defined in zircon/device/vfs.h.</p>
 </td>
             <td>No default</td>
         </tr>
