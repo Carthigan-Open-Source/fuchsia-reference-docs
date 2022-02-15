@@ -11048,6 +11048,7 @@ __Commands:__
   display           get or set display settings
   do_not_disturb    get or set DnD settings
   factory_reset     get or set factory reset settings
+  intl              get or set internationalization settings
   night_mode        get or set night mode settings
   privacy           get or set privacy settings
   setup             get or set setup settings
@@ -11153,6 +11154,38 @@ __Options:__
   -l, --is-local-reset-allowed
                     when set to 'true', factory reset can be performed on the
                     device
+  --help            display usage information
+
+```
+
+### intl
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui intl [-z <time-zone>] [-u <temperature-unit>] [-l <locales...>] [-h <hour-cycle>] [--clear-locales]
+
+get or set internationalization settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -z, --time-zone   a valid timezone matching the data available at
+                    https://www.iana.org/time-zones
+  -u, --temperature-unit
+                    the unit to use for temperature. Valid options are celsius
+                    and fahrenheit
+  -l, --locales     list of locales, separated by spaces, formatted by Unicode
+                    BCP-47 Locale Identifier, e.g. en-us
+  -h, --hour-cycle  the hour cycle to use. Valid options are h11 for 12-hour
+                    clock with 0:10 am after midnight, h12 for 12-hour clock
+                    with 12:10am after midnight, h23 for 24-hour clock with 0:10
+                    after midnight, and h24 for 24-hour clock with 24:10 after
+                    midnight
+  --clear-locales   if set, this flag will set locales as an empty list.
+                    Overrides the locales arguments
   --help            display usage information
 
 ```
