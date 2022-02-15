@@ -11049,6 +11049,7 @@ __Commands:__
   do_not_disturb    get or set DnD settings
   factory_reset     get or set factory reset settings
   intl              get or set internationalization settings
+  keyboard          get or set keyboard settings
   light             get or set light settings
   night_mode        get or set night mode settings
   privacy           get or set privacy settings
@@ -11187,6 +11188,38 @@ __Options:__
                     midnight
   --clear-locales   if set, this flag will set locales as an empty list.
                     Overrides the locales arguments
+  --help            display usage information
+
+```
+
+### keyboard
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui keyboard [-k <keymap>] [-d <autorepeat-delay>] [-p <autorepeat-period>]
+
+get or set keyboard settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -k, --keymap      keymap selection for the keyboard. Valid options are
+                    UsQwerty, FrAzerty, and UsDvorak.
+  -d, --autorepeat-delay
+                    delay value of autorepeat values for the keyboard. Values
+                    should be a positive integer plus an SI time unit. Valid
+                    units are s, ms. If this value and autorepeat_period are
+                    zero, the autorepeat field of KeyboardSettings will be
+                    cleaned as None.
+  -p, --autorepeat-period
+                    period value of autorepeat values for the keyboard. Values
+                    should be a positive integer plus an SI time unit. Valid
+                    units are s, ms. If this value and autorepeat_delay are
+                    zero, the autorepeat field of KeyboardSettings will be
+                    cleaned as None.
   --help            display usage information
 
 ```
