@@ -155,14 +155,9 @@ Type: <code>uint32</code>
             <td><code>31</code></td>
             <td></td>
         </tr>
-        <tr id="obj_type.MSI_ALLOCATION">
-<td><h3 id="obj_type.MSI_ALLOCATION" class="add-link hide-from-toc">MSI_ALLOCATION</h3></td>
+        <tr id="obj_type.MSI">
+<td><h3 id="obj_type.MSI" class="add-link hide-from-toc">MSI</h3></td>
             <td><code>32</code></td>
-            <td></td>
-        </tr>
-        <tr id="obj_type.MSI_INTERRUPT">
-<td><h3 id="obj_type.MSI_INTERRUPT" class="add-link hide-from-toc">MSI_INTERRUPT</h3></td>
-            <td><code>33</code></td>
             <td></td>
         </tr>
 </table>
