@@ -35,9 +35,6 @@ Global fx options: fx [OPTION]  ...
       legacy_fastboot
             (default=disabled, current=disabled)
             Device provisioning based on legacy fastboot instead of ffx.
-      legacy_serve
-            (default=enabled, current=enabled)
-            Serve packages using the legacy 'pm' package server.
 ```
 
 [fx source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:scripts/fx)
