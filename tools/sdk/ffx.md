@@ -2644,7 +2644,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-l <log>] [-m] [--name <name>] [--port-map <port-map...>] [--start-up-args-template <start-up-args-template>] [--net <net>] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--start-up-args-template <start-up-args-template>] [-s <startup-timeout>] [-V]
 
 Start the Fuchsia emulator.
 
@@ -2698,6 +2698,12 @@ __Options:__
   --name            name of this emulator instance. This is used to identify the
                     instance in other commands and tools. Default is
                     "fuchsia-emulator".
+  --net             specify the networking mode for the emulator. Allowed values
+                    are "none" which disables networking, "tap" which attaches
+                    to a Tun/Tap interface, "user" which sets up mapped ports
+                    via SLiRP, and "auto" which will check the host system's
+                    capabilities and select "tap" if it is available and "user"
+                    otherwise. Default is "auto".
   --port-map        specify a host port mapping for user-networking mode.
                     Ignored in other networking modes. Syntax is "--port-map
                     <portname>:<port>". The <portname> must be one of those
@@ -2707,12 +2713,12 @@ __Options:__
                     specify a template file to populate the command line flags
                     for the emulator. Defaults to a Handlebars template
                     specified in the Product Bundle manifest.
-  --net             specify the networking mode for the emulator. Allowed values
-                    are "none" which disables networking, "tap" which attaches
-                    to a Tun/Tap interface, "user" which sets up mapped ports
-                    via SLiRP, and "auto" which will check the host system's
-                    capabilities and select "tap" if it is available and "user"
-                    otherwise. Default is "auto".
+  -s, --startup-timeout
+                    the maximum time (in seconds) to wait on an emulator to boot
+                    before returning control to the user. A value of 0 will skip
+                    the check entirely. Default is 60 seconds. This can be
+                    overridden with `ffx config set emu.start.timeout
+                    <seconds>`.
   -V, --verbose     enables extra logging for debugging.
   --help            display usage information
 
