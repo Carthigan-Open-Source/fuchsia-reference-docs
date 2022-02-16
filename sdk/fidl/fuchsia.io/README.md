@@ -8114,6 +8114,24 @@ This <code>id</code> should be unique among all entries of a directory.</p>
         </tr>
 </table>
 
+### PacketSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PacketSocketInfo data-text="PacketSocketInfo"}
+
+
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=157)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PacketSocketInfo.event">
+<td><h3 id="PacketSocketInfo.event" class="add-link hide-from-toc">1</h3></td>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>See <a class='link' href='#fuchsia.posix.socket.packet.Socket'>fuchsia.posix.socket.packet.Socket</a> for details.</p>
+</td>
+        </tr>
+</table>
+
 ### PipeInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PipeInfo data-text="PipeInfo"}
 
 
@@ -8788,6 +8806,16 @@ connection speaks the <a class='link' href='#Pipe'>Pipe</a> protocol.</p>
 <p>See <a class='link' href='#NodeProtocols.RAW_SOCKET'>NodeProtocols.RAW_SOCKET</a>.</p>
 </td>
         </tr>
+        <tr id="Representation.packet_socket">
+<td><h3 id="Representation.packet_socket" class="add-link hide-from-toc">11</h3></td>
+            <td><code>packet_socket</code></td>
+            <td>
+                <code><a class='link' href='#PacketSocketInfo'>PacketSocketInfo</a></code>
+            </td>
+            <td><p>The connection composes <a class='link' href='../fuchsia.posix.socket.packet/'>fuchsia.posix.socket.packet</a>/<a class='link' href='../fuchsia.posix.socket.packet/#Socket'>Socket</a>.</p>
+<p>See <a class='link' href='#NodeProtocols.PACKET_SOCKET'>NodeProtocols.PACKET_SOCKET</a>.</p>
+</td>
+        </tr>
 </table>
 
 ## **BITS**
@@ -9189,6 +9217,13 @@ The connection will speak the <a class='link' href='../fuchsia.posix.socket/'>fu
             <td>128</td>
             <td><p>The raw socket representation of a node.
 The connection will speak the <a class='link' href='../fuchsia.posix.socket.raw/'>fuchsia.posix.socket.raw</a>/<a class='link' href='../fuchsia.posix.socket.raw/#Socket'>Socket</a> protocol.</p>
+</td>
+        </tr>
+        <tr id="NodeProtocols.PACKET_SOCKET">
+<td><h3 id="NodeProtocols.PACKET_SOCKET" class="add-link hide-from-toc">PACKET_SOCKET</h3></td>
+            <td>256</td>
+            <td><p>The packet socket representation of a node.
+The connection will speak the <a class='link' href='../fuchsia.posix.socket.packet/'>fuchsia.posix.socket.packet</a>/<a class='link' href='../fuchsia.posix.socket.packet/#Socket'>Socket</a> protocol.</p>
 </td>
         </tr>
         <tr id="NodeProtocols.DEVICE">
