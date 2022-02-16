@@ -2670,8 +2670,8 @@ __Commands:__
 
   list              List running Fuchsia emulators.
   show              Show Fuchsia emulator details.
-  shutdown          Shut down a running Fuchsia emulator.
   start             Start the Fuchsia emulator.
+  stop              Shut down a running Fuchsia emulator.
 
 Notes:
   The emu command is used to start up, manage, and shut down Fuchsia emulators.
@@ -2680,7 +2680,7 @@ Notes:
   the Product Bundle. Once one or more emulators are running, you can use the
   `list` subcommand to see the name and status of all running emulators, and the
   `show` subcommand to get a printout of the configuration for a specific
-  emulator. When you're done with an emulator, use the `shutdown` subcommand to
+  emulator. When you're done with an emulator, use the `stop` subcommand to
   cleanly terminate that emulator.
   
   For more information on the Fuchsia emulator, see the Getting Started page at
@@ -2726,49 +2726,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --help            display usage information
-
-```
-
-### shutdown
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx emu shutdown [<name>] [--all] [-p]
-
-Shut down a running Fuchsia emulator.
-
-Positional Arguments:
-  name              name of the emulator to shutdown, as specified to the start
-                    command. See a list of available instances by running `ffx
-                    emu list`. Default is "fuchsia-emulator", which matches the
-                    default for the start command.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --all             shut down and clean up all emulator instances running on the
-                    device.
-  -p, --persist     don't remove the state directory on shutdown, just terminate
-                    the emulator.
-  --help            display usage information
-
-Examples:
-  ffx emu shutdown
-  ffx emu shutdown --all
-  ffx emu shutdown fuchsia-emulator --persist
-
-Notes:
-  By default, the shutdown command will remove an emulator's on-disk
-  working directory, which contains emulator state, staged image files, etc.
-  
-  Use the --persist flag if you need to leave the working directory intact while
-  shutting down the emulator, for debugging or troubleshooting purposes. The
-  working directory will be left in place, and the emulator will be marked
-  [Inactive] in `ffx emu list` results until shutdown is called for that instance
-  without the --persist flag.
 
 ```
 
@@ -2869,6 +2826,49 @@ Notes:
   includes a virtual device specification and a start-up flag template. See 
   https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0100_product_metadata
   for more information.
+
+```
+
+### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx emu stop [<name>] [--all] [-p]
+
+Shut down a running Fuchsia emulator.
+
+Positional Arguments:
+  name              name of the emulator to stop, as specified to the start
+                    command. See a list of available instances by running `ffx
+                    emu list`. Default is "fuchsia-emulator", which matches the
+                    default for the start command.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --all             shut down and clean up all emulator instances running on the
+                    device.
+  -p, --persist     don't remove the state directory on stop, just terminate the
+                    emulator.
+  --help            display usage information
+
+Examples:
+  ffx emu stop
+  ffx emu stop --all
+  ffx emu stop fuchsia-emulator --persist
+
+Notes:
+  By default, the stop command will remove an emulator's on-disk
+  working directory, which contains emulator state, staged image files, etc.
+  
+  Use the --persist flag if you need to leave the working directory intact while
+  shutting down the emulator, for debugging or troubleshooting purposes. The
+  working directory will be left in place, and the emulator will be marked
+  [Inactive] in `ffx emu list` results until stop is called for that instance
+  without the --persist flag.
 
 ```
 
