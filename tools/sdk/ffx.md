@@ -12932,7 +12932,10 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --output          name of output trace file.  Defaults to trace.fxt.
+  --output          name of output trace file. Relative or absolute paths are
+                    both supported. If this is not supplied (the default), then
+                    the default target will be used as the method to stop the
+                    trace.
   --help            display usage information
 
 ```
