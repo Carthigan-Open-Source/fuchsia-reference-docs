@@ -385,7 +385,8 @@ __Commands:__
 
   create            Creates a dynamic component instance, adding it to the
                     collection designated by <moniker>
-  data              Manages persistent data storage of components
+  data              Manages persistent data storage of components. DEPRECATED:
+                    Will be replaced by `ffx component storage`
   destroy           Destroys a dynamic component instance, removing it from the
                     collection designated by <moniker>
   graph             Outputs a Graphviz dot graph for the component topology
@@ -398,6 +399,7 @@ __Commands:__
   show              Shows detailed information about a component instance
   start             Starts a component
   stop              Stops a component instance
+  storage           Manages persistent data storage of components
 
 ```
 
@@ -437,9 +439,9 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component data [--provider <provider>] <command> [<args>]
+Usage: ffx component data <command> [<args>]
 
-Manages persistent data storage of components
+Manages persistent data storage of components. DEPRECATED: Will be replaced by `ffx component storage`
 
 ```
 
@@ -447,8 +449,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --provider        the storage provider to use. Options: [data, cache, temp].
-                    Defaults to 'data'
   --help            display usage information
 
 ```
@@ -490,7 +490,7 @@ __Options:__
 Examples:
   To copy `credentials.json` from the current working directory on the host to the `settings` directory of a component's persistent data storage:
   
-      $ ffx component data copy ./credentials.json 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings/credentials.json
+      $ ffx component storage copy ./credentials.json 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings/credentials.json
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
@@ -521,11 +521,11 @@ __Options:__
 Examples:
   To list the contents of the `settings` directory in a component's persistent data storage:
   
-      $ ffx component data list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
+      $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
   
   To list the contents of the root directory of a component's persistent data storage:
   
-      $ ffx component data list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::/
+      $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::/
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
@@ -556,7 +556,7 @@ __Options:__
 Examples:
   To make a `settings` directory in a storage:
   
-      $ ffx component data make-directory 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
+      $ ffx component storage make-directory 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
@@ -1034,6 +1034,138 @@ Examples:
 
 Notes:
   To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
+
+```
+
+### storage
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component storage [--provider <provider>] <command> [<args>]
+
+Manages persistent data storage of components
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --provider        the storage provider to use. Options: [data, cache, temp].
+                    Defaults to 'data'
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  copy              Copy files to/from a component's persistent data storage. If
+                    the file already exists at the destination it is
+                    overwritten.
+  list              List the contents of a component's persistent data storage.
+  make-directory    Create a new directory in a component's persistent data
+                    storage. If the directory already exists, this operation is
+                    a no-op.
+
+```
+
+#### copy
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component storage copy <source_path> <destination_path>
+
+Copy files to/from a component's persistent data storage. If the file already exists at the destination it is overwritten.
+
+Positional Arguments:
+  source_path       the source path of the file to be copied
+  destination_path  the destination path of the file to be copied
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To copy `credentials.json` from the current working directory on the host to the `settings` directory of a component's persistent data storage:
+  
+      $ ffx component storage copy ./credentials.json 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings/credentials.json
+  
+  Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
+  the component whose persistent data storage is being accessed.
+  
+  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
+
+```
+
+#### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component storage list <path>
+
+List the contents of a component's persistent data storage.
+
+Positional Arguments:
+  path              a path to a remote directory
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To list the contents of the `settings` directory in a component's persistent data storage:
+  
+      $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
+  
+  To list the contents of the root directory of a component's persistent data storage:
+  
+      $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::/
+  
+  Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
+  the component whose persistent data storage is being accessed.
+  
+  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
+
+```
+
+#### make-directory
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component storage make-directory <path>
+
+Create a new directory in a component's persistent data storage. If the directory already exists, this operation is a no-op.
+
+Positional Arguments:
+  path              a path to a non-existent remote directory
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To make a `settings` directory in a storage:
+  
+      $ ffx component storage make-directory 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
+  
+  Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
+  the component whose persistent data storage is being accessed.
+  
+  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
 
 ```
 
