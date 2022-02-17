@@ -45,8 +45,6 @@ Usage: fserve [options]
     	Uses additional private key when using ssh to access the device.
   -repo-dir string
     	Specify the path to the package repository.
-  -server-mode string
-    	Specify the server mode 'pm' or 'ffx'.
   -server-port string
     	Port number to use when serving the packages.
   -sshconfig string
