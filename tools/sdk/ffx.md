@@ -2716,8 +2716,9 @@ Show Fuchsia emulator details.
 
 Positional Arguments:
   name              name of the emulator instance to show details for. See a
-                    list of available instances by running `ffx emu list`.
-                    Defaults to "fuchsia-emulator".
+                    list of available instances by running `ffx emu list`. If
+                    only one instance is running, this defaults to that instance
+                    name.
 
 ```
 
@@ -2838,10 +2839,10 @@ Usage: ffx emu stop [<name>] [--all] [-p]
 Shut down a running Fuchsia emulator.
 
 Positional Arguments:
-  name              name of the emulator to stop, as specified to the start
+  name              name of the emulator to shutdown, as specified to the start
                     command. See a list of available instances by running `ffx
-                    emu list`. Default is "fuchsia-emulator", which matches the
-                    default for the start command.
+                    emu list`. If no name is specified, and only one emulator is
+                    running, it will be terminated.
 
 ```
 
