@@ -4222,86 +4222,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: leaf
-  path: //src/devices/tests/compat/leaf
-  short_description: Leaf driver for Compat test
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: leaf
-  path: //src/devices/tests/compat/leaf
-  short_description: Leaf driver for Compat test
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/compat/root
-  short_description: Root driver for Compat test
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/compat/root
-  short_description: Root driver for Compat test
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: leaf
-  path: //src/devices/tests/composite
-  short_description: Driver Framework composite integration test leaf driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: leaf
-  path: //src/devices/tests/composite
-  short_description: Driver Framework composite integration test leaf driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/composite
-  short_description: Driver Framework composite integration test root driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/composite
-  short_description: Driver Framework composite integration test root driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: composite-driver-v1
   path: //src/devices/tests/composite-driver-v1
   short_description: Driver Framework composite driver V1 test driver
@@ -4622,26 +4542,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: root
-  path: //src/devices/tests/devfs_exporter
-  short_description: Driver Framework devfs exporter integration test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/devfs_exporter
-  short_description: Driver Framework devfs exporter integration test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: test-driver
   path: //src/devices/tests/device-watcher
   short_description: Driver Framework device watcher test driver
@@ -4722,46 +4622,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: leaf
-  path: //src/devices/tests/dynamic_offers
-  short_description: Driver Framework dynamic offers integration test leaf driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: leaf
-  path: //src/devices/tests/dynamic_offers
-  short_description: Driver Framework dynamic offers integration test leaf driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/dynamic_offers
-  short_description: Driver Framework dynamic offers integration test root driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/dynamic_offers
-  short_description: Driver Framework dynamic offers integration test root driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: child
   path: //src/devices/tests/fidl-protocol
   short_description: Driver Framework FIDL test driver
@@ -4802,66 +4662,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: leaf
-  path: //src/devices/tests/interop
-  short_description: Driver Framework interop integration test leaf driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: leaf
-  path: //src/devices/tests/interop
-  short_description: Driver Framework interop integration test leaf driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/interop
-  short_description: Driver Framework interop integration test root driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/interop
-  short_description: Driver Framework interop integration test root driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: v1
-  path: //src/devices/tests/interop
-  short_description: Driver Framework interop integration test v1 driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: v1
-  path: //src/devices/tests/interop
-  short_description: Driver Framework interop integration test v1 driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: isolateddevmgr-test-driver
   path: //src/devices/tests/isolateddevmgr
   short_description: Driver Framework isolated device manager test driver
@@ -4895,26 +4695,6 @@ drivers_documentation:
   name: mock-device
   path: //src/devices/tests/mock-device
   short_description: Driver Framework mock device test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/services
-  short_description: Driver Framework services integration test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/services
-  short_description: Driver Framework services integration test driver
   supported_system_configurations: []
 - areas:
   - DriverFramework
@@ -4975,6 +4755,226 @@ drivers_documentation:
   name: sysdev
   path: //src/devices/tests/sysdev
   short_description: Driver Framework sysdev test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/compat/leaf
+  short_description: Leaf driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/compat/leaf
+  short_description: Leaf driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat/root
+  short_description: Root driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat/root
+  short_description: Root driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/composite
+  short_description: Driver Framework composite integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/composite
+  short_description: Driver Framework composite integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/composite
+  short_description: Driver Framework composite integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/composite
+  short_description: Driver Framework composite integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/devfs_exporter
+  short_description: Driver Framework devfs exporter integration test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/devfs_exporter
+  short_description: Driver Framework devfs exporter integration test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/dynamic_offers
+  short_description: Driver Framework dynamic offers integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/dynamic_offers
+  short_description: Driver Framework dynamic offers integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/dynamic_offers
+  short_description: Driver Framework dynamic offers integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/dynamic_offers
+  short_description: Driver Framework dynamic offers integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/interop
+  short_description: Driver Framework interop integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/interop
+  short_description: Driver Framework interop integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/interop
+  short_description: Driver Framework interop integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/interop
+  short_description: Driver Framework interop integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: v1
+  path: //src/devices/tests/v2/interop
+  short_description: Driver Framework interop integration test v1 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: v1
+  path: //src/devices/tests/v2/interop
+  short_description: Driver Framework interop integration test v1 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/services
+  short_description: Driver Framework services integration test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/services
+  short_description: Driver Framework services integration test driver
   supported_system_configurations: []
 - areas:
   - Thermal
