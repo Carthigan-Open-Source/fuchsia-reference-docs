@@ -59,6 +59,16 @@ without fully overwriting it.</p>
 Power Manager will reevaluate current power level of that <a class='link' href='#ClientType'>ClientType</a>
 according to the new configuration. This reevaluation may result in a
 new power level being sent to the connected client.</p>
+<p>The call returns immediately after the new config has been received and
+validated. Actual system changes to be applied as a result of changing a
+client's configuration will occur after the call has returned.
+Therefore, any errors that occur while updating clients according to the
+new system power mode are not propagated back to the caller. Instead,
+client updates are applied on a &quot;best effort&quot; basis.</p>
+<p>If the provided <code>config</code> is not valid, then no changes will be applied
+and the channel will be closed. Validation will fail if a given
+<code>SystemMode</code> is repeated across multiple <code>mode_match</code> entries contained
+by the <code>ClientConfig</code>.</p>
 <ul>
 <li><code>client_type</code> specifies which <a class='link' href='#ClientType'>ClientType</a>'s <a class='link' href='#ClientConfig'>ClientConfig</a> to set</li>
 <li><code>config</code> is the <a class='link' href='#ClientConfig'>ClientConfig</a> that will be set for <a class='link' href='#client_type'>client_type</a></li>
@@ -82,6 +92,10 @@ new power level being sent to the connected client.</p>
         </tr>
 </table>
 
+
+#### Response {#ClientConfigurator.Set_Response}
+
+&lt;EMPTY&gt;
 
 ## Requester {#Requester}
 *Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=33)*
