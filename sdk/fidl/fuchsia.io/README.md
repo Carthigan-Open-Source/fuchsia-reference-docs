@@ -6744,10 +6744,7 @@ the intent to update the corresponding attribute.</li>
 ## **STRUCTS**
 
 ### AdvisoryLockRange  {#AdvisoryLockRange data-text="AdvisoryLockRange"}
-*Defined in [fuchsia.io/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/locking.fidl;l=71)*
-<p>A range within a file associated with an advisory lock.</p>
-<p>The range can extend beyond the end of the file but cannot extend beyond
-the beginning of the file.</p>
+*Defined in [fuchsia.io/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/locking.fidl;l=70)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6776,7 +6773,7 @@ Cannot be negative if <a class='link' href='#origin'>origin</a> is <a class='lin
                 <code>int64</code>
             </td>
             <td><p>The length of the byte range in bytes.</p>
-<p>If the length is zero, then the byte range exends until the end of the
+<p>If the length is zero, then the byte range extends until the end of the
 file, regardless of how large the file becomes.</p>
 <p>If the length is negative, the byte range includes the bytes <code>offset</code> +
 <code>length</code> up to, and including, <code>offset</code> - 1, provided this range does
@@ -6787,7 +6784,7 @@ not extend beyond the beginning of the file.</p>
 </table>
 
 ### AdvisoryLocking_AdvisoryLock_Response  {#AdvisoryLocking_AdvisoryLock_Response data-text="AdvisoryLocking_AdvisoryLock_Response"}
-*Defined in [fuchsia.io/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/locking.fidl;l=48)*
+*Defined in [fuchsia.io/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/locking.fidl;l=95)*
 
 &lt;EMPTY&gt;
 
@@ -7464,9 +7461,7 @@ assign rights on the new connection based on one of these modes.</p>
 ### AdvisoryLockType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AdvisoryLockType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/locking.fidl;l=54)*
-<p>A type of advisory lock.</p>
-<p>Used with <a class='link' href='#AdvisoryLocking.AdvisoryLock'>AdvisoryLocking.AdvisoryLock</a>.</p>
+*Defined in [fuchsia.io/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/locking.fidl;l=51)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7605,7 +7600,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### AdvisoryLockRequest  {#AdvisoryLockRequest data-text="AdvisoryLockRequest"}
 
 
-*Defined in [fuchsia.io/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/locking.fidl;l=90)*
+*Defined in [fuchsia.io/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/locking.fidl;l=46)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7626,8 +7621,9 @@ with ZX_ERR_INVALID_ARGS.</p>
             <td>
                 <code><a class='link' href='#AdvisoryLockRange'>AdvisoryLockRange</a></code>
             </td>
-            <td><p>The byte range within the file to be locked. See <a class='link' href='#AdvisoryLockRange'>AdvisoryLockRange</a>
-for semantics.</p>
+            <td><p>The byte range within the file to be locked.</p>
+<p>The range can extend beyond the end of the file but cannot extend beyond
+the beginning of the file.</p>
 <p>If this field is absent, the range defaults to the entire file.</p>
 </td>
         </tr>
@@ -8226,7 +8222,7 @@ node connection.</p>
 ## **UNIONS**
 
 ### AdvisoryLocking_AdvisoryLock_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AdvisoryLocking_AdvisoryLock_Result data-text="AdvisoryLocking_AdvisoryLock_Result"}
-*Defined in [fuchsia.io/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/locking.fidl;l=48)*
+*Defined in [fuchsia.io/locking.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/locking.fidl;l=95)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="AdvisoryLocking_AdvisoryLock_Result.response">
