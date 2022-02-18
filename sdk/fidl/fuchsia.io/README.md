@@ -3766,44 +3766,6 @@ the intent to update the corresponding attribute.</li>
 ### Write {#File.Write}
 
 <p>Writes data at the seek offset.
-The seek offset is moved forward by the number of bytes written.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-
-#### Request {#File.Write_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.Write_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>actual</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-### Write2 {#File.Write2}
-
-<p>Writes data at the seek offset.
 The seek offset is moved forward by the number of bytes written.
 If the file is in append mode, the seek offset is first set to the end
 of the file, followed by the write, in one atomic step.</p>
@@ -3826,7 +3788,7 @@ is still updated if in append mode.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 
-#### Request {#File.Write2_Request}
+#### Request {#File.Write_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -3839,14 +3801,14 @@ is still updated if in append mode.</li>
 </table>
 
 
-#### Response {#File.Write2_Response}
+#### Response {#File.Write_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#File2_Write2_Result'>File2_Write2_Result</a></code>
+                <code><a class='link' href='#File2_Write_Result'>File2_Write_Result</a></code>
             </td>
         </tr>
 </table>
@@ -3945,6 +3907,44 @@ ensuring write access without mutating the file.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#File2_WriteAt2_Result'>File2_WriteAt2_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### WriteDeprecated {#File.WriteDeprecated}
+
+<p>Writes data at the seek offset.
+The seek offset is moved forward by the number of bytes written.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
+<p><b>DEPRECATED </b>- replaced by File2.Write</p>
+#### Request {#File.WriteDeprecated_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8192]</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#File.WriteDeprecated_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>actual</code></td>
+            <td>
+                <code>uint64</code>
             </td>
         </tr>
 </table>
@@ -4747,44 +4747,6 @@ the intent to update the corresponding attribute.</li>
         </tr>
 </table>
 
-### Write {#File1.Write}
-
-<p>Writes data at the seek offset.
-The seek offset is moved forward by the number of bytes written.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-
-#### Request {#File1.Write_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File1.Write_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>actual</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
 ### WriteAt {#File1.WriteAt}
 
 <p>Writes data to the provided offset.
@@ -4812,6 +4774,44 @@ Does not affect the seek offset.</p>
 
 
 #### Response {#File1.WriteAt_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>actual</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+### WriteDeprecated {#File1.WriteDeprecated}
+
+<p>Writes data at the seek offset.
+The seek offset is moved forward by the number of bytes written.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
+<p><b>DEPRECATED </b>- replaced by File2.Write</p>
+#### Request {#File1.WriteDeprecated_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8192]</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#File1.WriteDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -5327,7 +5327,7 @@ the intent to update the corresponding attribute.</li>
         </tr>
 </table>
 
-### Write2 {#File2.Write2}
+### Write {#File2.Write}
 
 <p>Writes data at the seek offset.
 The seek offset is moved forward by the number of bytes written.
@@ -5352,7 +5352,7 @@ is still updated if in append mode.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 
-#### Request {#File2.Write2_Request}
+#### Request {#File2.Write_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -5365,14 +5365,14 @@ is still updated if in append mode.</li>
 </table>
 
 
-#### Response {#File2.Write2_Response}
+#### Response {#File2.Write_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#File2_Write2_Result'>File2_Write2_Result</a></code>
+                <code><a class='link' href='#File2_Write_Result'>File2_Write_Result</a></code>
             </td>
         </tr>
 </table>
@@ -6860,7 +6860,7 @@ implementations should leave the corresponding field absent.</p>
 &lt;EMPTY&gt;
 
 ### File2_GetBackingMemory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Response data-text="File2_GetBackingMemory_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=178)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=177)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6875,7 +6875,7 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### File2_ReadAt2_Response  {#File2_ReadAt2_Response data-text="File2_ReadAt2_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=116)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=115)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6905,7 +6905,7 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### File2_Resize_Response  {#File2_Resize_Response data-text="File2_Resize_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=160)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=159)*
 
 &lt;EMPTY&gt;
 
@@ -6924,12 +6924,12 @@ implementations should leave the corresponding field absent.</p>
         </tr>
 </table>
 
-### File2_Write2_Response  {#File2_Write2_Response data-text="File2_Write2_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=90)*
+### File2_WriteAt2_Response  {#File2_WriteAt2_Response data-text="File2_WriteAt2_Response"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=143)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="File2_Write2_Response.actual_count">
+        <tr id="File2_WriteAt2_Response.actual_count">
             <td><code>actual_count</code></td>
             <td>
                 <code>uint64</code>
@@ -6939,12 +6939,12 @@ implementations should leave the corresponding field absent.</p>
         </tr>
 </table>
 
-### File2_WriteAt2_Response  {#File2_WriteAt2_Response data-text="File2_WriteAt2_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=144)*
+### File2_Write_Response  {#File2_Write_Response data-text="File2_Write_Response"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=89)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="File2_WriteAt2_Response.actual_count">
+        <tr id="File2_Write_Response.actual_count">
             <td><code>actual_count</code></td>
             <td>
                 <code>uint64</code>
@@ -7565,7 +7565,7 @@ connections to never exceed that of its containing directory connection.</p>
 ### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=186)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=185)*
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
 <p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
 
@@ -8332,7 +8332,7 @@ node connection.</p>
 </table>
 
 ### File2_GetBackingMemory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Result data-text="File2_GetBackingMemory_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=178)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=177)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_GetBackingMemory_Result.response">
@@ -8354,7 +8354,7 @@ node connection.</p>
 </table>
 
 ### File2_ReadAt2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_ReadAt2_Result data-text="File2_ReadAt2_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=116)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=115)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_ReadAt2_Result.response">
@@ -8398,7 +8398,7 @@ node connection.</p>
 </table>
 
 ### File2_Resize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Resize_Result data-text="File2_Resize_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=160)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=159)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_Resize_Result.response">
@@ -8441,30 +8441,8 @@ node connection.</p>
         </tr>
 </table>
 
-### File2_Write2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Write2_Result data-text="File2_Write2_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=90)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="File2_Write2_Result.response">
-<td><h3 id="File2_Write2_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#File2_Write2_Response'>File2_Write2_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="File2_Write2_Result.err">
-<td><h3 id="File2_Write2_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### File2_WriteAt2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_WriteAt2_Result data-text="File2_WriteAt2_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=144)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=143)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_WriteAt2_Result.response">
@@ -8477,6 +8455,28 @@ node connection.</p>
         </tr>
         <tr id="File2_WriteAt2_Result.err">
 <td><h3 id="File2_WriteAt2_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### File2_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Write_Result data-text="File2_Write_Result"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=89)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="File2_Write_Result.response">
+<td><h3 id="File2_Write_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#File2_Write_Response'>File2_Write_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="File2_Write_Result.err">
+<td><h3 id="File2_Write_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -8938,7 +8938,7 @@ Type: <code>uint32</code>
 ### FileSignal [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileSignal}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=223)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=222)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -9327,7 +9327,7 @@ Type: <code>uint64</code>
 ### VmoFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VmoFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=201)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=200)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
