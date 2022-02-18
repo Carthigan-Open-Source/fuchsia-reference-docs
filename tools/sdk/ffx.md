@@ -9733,6 +9733,33 @@ __Commands:__
 
   list              Display a list of product bundle names.
   get               Retrieve image data.
+  create            Create product bundle manifest file.
+
+```
+
+### create
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product-bundle create -p <packages> -i <images> -m <multiboot-bin> -b <build-info> -f <flash-manifest> [-o <out>]
+
+Create product bundle manifest file.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -p, --packages    location of packages directory.
+  -i, --images      location of images directory.
+  -m, --multiboot-bin
+                    path to multiboot.bin file.
+  -b, --build-info  path to build_info.json file.
+  -f, --flash-manifest
+                    path to flash manifest file.
+  -o, --out         path to output product_bundle.json.
+  --help            display usage information
 
 ```
 
