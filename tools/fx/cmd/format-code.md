@@ -12,6 +12,7 @@ Usage: fx format-code
   --dry-run Stops the program short of running the formatters
   --all     Formats all code in the git repo under the current working
             directory.
+  --args    Formats the configured build's |args.gn|
   --files   Allows the user to specify files.  Files are comma separated.
             Globs are dealt with by bash; fx format-code "--files=foo/*" will
             work as expected.
