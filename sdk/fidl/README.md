@@ -178,6 +178,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.audio.signalprocessing/index">fuchsia.hardware.audio.signalprocessing</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.goldfish/index">fuchsia.hardware.goldfish</a></td>
     <td></td>
 </tr>

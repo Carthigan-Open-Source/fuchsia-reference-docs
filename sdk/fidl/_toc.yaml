@@ -85,6 +85,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.adc
   - title: fuchsia.hardware.audio
     path: /reference/fidl/fuchsia.hardware.audio
+  - title: fuchsia.hardware.audio.signalprocessing
+    path: /reference/fidl/fuchsia.hardware.audio.signalprocessing
   - title: fuchsia.hardware.goldfish
     path: /reference/fidl/fuchsia.hardware.goldfish
   - title: fuchsia.hardware.light

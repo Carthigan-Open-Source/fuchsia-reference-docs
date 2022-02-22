@@ -7,7 +7,7 @@
 ## **PROTOCOLS**
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=70)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=80)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_codec">[Audio Codec Interface]</a>.</p>
 
@@ -225,12 +225,15 @@ then the function may return an error status.</p>
 
 ### SignalProcessingConnect {#Codec.SignalProcessingConnect}
 
-<p>Connect to a <code>SingalProcessing</code> protocol.
+<p>Connect to a <code>SignalProcessing</code> protocol.
 Multiple connections may be supported, if a new connection request is not supported, i.e.
 the maximum number of connections have already been created, for instance one, then the
 channel will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
 If signal processing is not supported at all, then the channel will be closed with a
-ZX_ERR_NOT_SUPPORTED epitaph.</p>
+ZX_ERR_NOT_SUPPORTED epitaph.
+This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
+is intended to be composed, and hence the more verbose name allows differentiation and
+improved clarity.</p>
 
 #### Request {#Codec.SignalProcessingConnect_Request}
 
@@ -239,7 +242,7 @@ ZX_ERR_NOT_SUPPORTED epitaph.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#SignalProcessing'>SignalProcessing</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -373,7 +376,7 @@ connections.</p>
 
 
 ## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=26)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=27)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_dai">Digital Audio Interface</a>.</p>
 
@@ -521,12 +524,15 @@ protocol channel and retry.</p>
 
 ### SignalProcessingConnect {#Dai.SignalProcessingConnect}
 
-<p>Connect to a <code>SingalProcessing</code> protocol.
+<p>Connect to a <code>SignalProcessing</code> protocol.
 Multiple connections may be supported, if a new connection request is not supported, i.e.
 the maximum number of connections have already been created, for instance one, then the
 channel will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
 If signal processing is not supported at all, then the channel will be closed with a
-ZX_ERR_NOT_SUPPORTED epitaph.</p>
+ZX_ERR_NOT_SUPPORTED epitaph.
+This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
+is intended to be composed, and hence the more verbose name allows differentiation and
+improved clarity.</p>
 
 #### Request {#Dai.SignalProcessingConnect_Request}
 
@@ -535,7 +541,7 @@ ZX_ERR_NOT_SUPPORTED epitaph.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#SignalProcessing'>SignalProcessing</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -803,217 +809,8 @@ Must be delivered with timestamps that are monotonically increasing.</p>
         </tr>
 </table>
 
-## SignalProcessing {#SignalProcessing}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=343)*
-<p>For an overview see
-<a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
-
-### GetProcessingElements {#SignalProcessing.GetProcessingElements}
-
-<p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
-
-#### Request {#SignalProcessing.GetProcessingElements_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#SignalProcessing.GetProcessingElements_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_GetProcessingElements_Result'>SignalProcessing_GetProcessingElements_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetTopologies {#SignalProcessing.GetTopologies}
-
-<p>Returns a vector of supported topologies.
-Must return one or more topologies, or ZX_ERR_NOT_SUPORTED.
-If more than one topology is returned, then the client may choose any of the topologies from
-the list with <code>SetTopology</code>.
-If only one topology is returned, then the topology definition is informational only since
-the one and only topology used can't be changed with <code>SetTopology</code>.
-If <code>GetProcessingElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
-more topologies.</p>
-
-#### Request {#SignalProcessing.GetTopologies_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#SignalProcessing.GetTopologies_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_GetTopologies_Result'>SignalProcessing_GetTopologies_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetProcessingElementState {#SignalProcessing.SetProcessingElementState}
-
-<p>Controls a processing element using a unique id returned by <code>GetProcessingElements</code>.
-Returns <code>ZX_ERR_INVALID_ARGS</code> if the <code>processing_element_id</code> does not match an id returned
-by <code>GetProcessingElements</code> or the type of <code>ProcessingElementTypeSpecificState</code> does not
-match the <code>ProcessingElementType</code> of the processing element returned by
-<code>GetProcessingElements</code> for this id.
-The driver may return <code>ZX_ERR_INVALID_ARGS</code> if the <code>state</code> values are invalid, i.e. any
-of the values violates rules specified in this protocol, e.g. trying to change an
-<code>EQUALIZER</code> processing element's <code>EqualizerBandState</code> <code>frequency</code> when this processing
-element did not advertise <code>CAN_CONTROL_FREQUENCY</code> in its <code>supported_controls</code>.</p>
-<p><code>SetProcessingElementState</code> may be called before or after non-<code>SignalProcessing</code> protocol
-calls. If called after non-<code>SignalProcessing</code> protocol calls then
-<code>SetProcessingElementState</code> may or may not require renegotiation of the driver state as
-reached with calls of the protocol composing <code>SignalProcessing</code>, e.g. <code>Dai</code>.
-For instance, <code>SetProcessingElementState</code> changing an <code>AGL</code> processing element's parameters
-may not require renegotiation of the <code>Dai</code> state because changing a gain parameter usually
-does not change the set of supported audio formats.
-By contrast, if <code>SetProcessingElementState</code> changes the parameters of a <code>CONNECTION_POINT</code>
-element, the change may require renegotiation becuase it may invalidate the set of
-supported formats returned in a previous <code>GetDaiFormats</code> <code>Dai</code> protocol call.</p>
-<p>It is the driver's job to determine when renegotiation is required. If renegotiation is
-required, then <code>SetProcessingElementState</code> must return ZX_ERR_BAD_STATE and the client must
-close the protocol channel such that the protocol negotiations are started over.
-The client then must make the <code>SetProcessingElementState</code> call that returned
-ZX_ERR_BAD_STATE before any non-<code>SignalProcessing</code> protocol calls.</p>
-
-#### Request {#SignalProcessing.SetProcessingElementState_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>processing_element_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#ProcessingElementState'>ProcessingElementState</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#SignalProcessing.SetProcessingElementState_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_SetProcessingElementState_Result'>SignalProcessing_SetProcessingElementState_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetTopology {#SignalProcessing.SetTopology}
-
-<p>Sets the topology to be used using an id to the vector returned by <code>GetTopologies</code>.
-If <code>GetTopologies</code> returns more than one <code>Topology</code>, <code>SetTopology</code> must be called to put the
-driver in an initialized state. If <code>GetTopologies</code> returns only one <code>Topology</code>,
-<code>SetTopology</code> is optional and has no effect.</p>
-<p><code>SetTopology</code> may be called before or after non-<code>SignalProcessing</code> protocol calls.
-If called after non-<code>SignalProcessing</code> protocol calls, then <code>SetTopology</code> may return
-ZX_ERR_BAD_STATE to indicate that the operation can not proceed without renegotiation of the
-driver state. See <code>SetProcessingElementState</code> for further discussion.</p>
-
-#### Request {#SignalProcessing.SetTopology_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>topology_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#SignalProcessing.SetTopology_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_SetTopology_Result'>SignalProcessing_SetTopology_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### WatchProcessingElementState {#SignalProcessing.WatchProcessingElementState}
-
-<p>Get the processing element state via a hanging get. For a given <code>processing_element_id</code>,
-the driver will reply to the first <code>WatchProcessingElement</code> sent by the client.
-The driver will not respond to subsequent client <code>WatchProcessingElement</code> calls for a
-given <code>processing_element_id</code> until any field of the <code>ProcessingElement</code> table
-changes from what was most recently reported for that <code>processing_element_id</code>.</p>
-
-#### Request {#SignalProcessing.WatchProcessingElementState_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>processing_element_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#SignalProcessing.WatchProcessingElementState_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#ProcessingElementState'>ProcessingElementState</a></code>
-            </td>
-        </tr>
-</table>
-
-## SignalProcessingConnector {#SignalProcessingConnector}
-*Defined in [fuchsia.hardware.audio/signal_processing_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing_connector.fidl;l=8)*
-<p>For an overview of the signal processing protocols see
-<a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing.md">Audio Signal Processing</a></p>
-
-### SignalProcessingConnect {#SignalProcessingConnector.SignalProcessingConnect}
-
-<p>Connect to a <code>SingalProcessing</code> protocol.
-Multiple connections may be supported, if a new connection request is not supported, i.e.
-the maximum number of connections have already been created, for instance one, then the
-channel will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
-If signal processing is not supported at all, then the channel will be closed with a
-ZX_ERR_NOT_SUPPORTED epitaph.</p>
-
-#### Request {#SignalProcessingConnector.SignalProcessingConnect_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#SignalProcessing'>SignalProcessing</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=200)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=201)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
 
@@ -1136,12 +933,15 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 
 ### SignalProcessingConnect {#StreamConfig.SignalProcessingConnect}
 
-<p>Connect to a <code>SingalProcessing</code> protocol.
+<p>Connect to a <code>SignalProcessing</code> protocol.
 Multiple connections may be supported, if a new connection request is not supported, i.e.
 the maximum number of connections have already been created, for instance one, then the
 channel will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
 If signal processing is not supported at all, then the channel will be closed with a
-ZX_ERR_NOT_SUPPORTED epitaph.</p>
+ZX_ERR_NOT_SUPPORTED epitaph.
+This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
+is intended to be composed, and hence the more verbose name allows differentiation and
+improved clarity.</p>
 
 #### Request {#StreamConfig.SignalProcessingConnect_Request}
 
@@ -1150,7 +950,7 @@ ZX_ERR_NOT_SUPPORTED epitaph.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#SignalProcessing'>SignalProcessing</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1206,7 +1006,7 @@ from what was most recently reported.</p>
 ## **STRUCTS**
 
 ### CodecInfo  {#CodecInfo data-text="CodecInfo"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=9)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=10)*
 <p>Textual information about the codec.</p>
 
 <table>
@@ -1241,7 +1041,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=127)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=137)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1256,7 +1056,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=136)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=146)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1460,7 +1260,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetDaiFormats_Response  {#Dai_GetDaiFormats_Response data-text="Dai_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=49)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=50)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1475,7 +1275,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetRingBufferFormats_Response  {#Dai_GetRingBufferFormats_Response data-text="Dai_GetRingBufferFormats_Response"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=57)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=58)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1489,33 +1289,8 @@ For more detailed information see
         </tr>
 </table>
 
-### EdgePair  {#EdgePair data-text="EdgePair"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=322)*
-<p>Edge pairs between processing elements used to define ordering in processing elements
-arrangements.</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="EdgePair.processing_element_id_from">
-            <td><code>processing_element_id_from</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="EdgePair.processing_element_id_to">
-            <td><code>processing_element_id_to</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### PcmFormat  {#PcmFormat data-text="PcmFormat"}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=101)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=102)*
 <p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
 which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_channel</code>.
 bytes. For more detailed information see
@@ -1640,46 +1415,6 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
         </tr>
 </table>
 
-### SignalProcessing_GetProcessingElements_Response  {#SignalProcessing_GetProcessingElements_Response data-text="SignalProcessing_GetProcessingElements_Response"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=346)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="SignalProcessing_GetProcessingElements_Response.processing_elements">
-            <td><code>processing_elements</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ProcessingElement'>ProcessingElement</a>&gt;[64]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SignalProcessing_GetTopologies_Response  {#SignalProcessing_GetTopologies_Response data-text="SignalProcessing_GetTopologies_Response"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=400)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="SignalProcessing_GetTopologies_Response.topologies">
-            <td><code>topologies</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Topology'>Topology</a>&gt;[64]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SignalProcessing_SetProcessingElementState_Response  {#SignalProcessing_SetProcessingElementState_Response data-text="SignalProcessing_SetProcessingElementState_Response"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=379)*
-
-&lt;EMPTY&gt;
-
-### SignalProcessing_SetTopology_Response  {#SignalProcessing_SetTopology_Response data-text="SignalProcessing_SetTopology_Response"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=415)*
-
-&lt;EMPTY&gt;
-
 ## **ENUMS**
 
 ### DaiFrameFormatStandard [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DaiFrameFormatStandard}
@@ -1762,84 +1497,10 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
-### EqualizerBandType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EqualizerBandType}
-Type: <code>uint64</code>
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=103)*
-<p>Type of the equalizer band.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="EqualizerBandType.PEAK">
-<td><h3 id="EqualizerBandType.PEAK" class="add-link hide-from-toc">PEAK</h3></td>
-            <td><code>1</code></td>
-            <td><p>Increase/decrease in <code>gain_db</code> in the vicinity of a <code>frequency</code> with an optional <code>q</code>.</p>
-</td>
-        </tr>
-        <tr id="EqualizerBandType.NOTCH">
-<td><h3 id="EqualizerBandType.NOTCH" class="add-link hide-from-toc">NOTCH</h3></td>
-            <td><code>2</code></td>
-            <td><p>Narrow band rejection significantly attenuating a <code>frequency</code> with an optional <code>q</code>.</p>
-</td>
-        </tr>
-        <tr id="EqualizerBandType.LOW_CUT">
-<td><h3 id="EqualizerBandType.LOW_CUT" class="add-link hide-from-toc">LOW_CUT</h3></td>
-            <td><code>3</code></td>
-            <td><p>Decresase gain below a <code>frequency</code> with an optional <code>q</code>, a.k.a high pass.</p>
-</td>
-        </tr>
-        <tr id="EqualizerBandType.HIGH_CUT">
-<td><h3 id="EqualizerBandType.HIGH_CUT" class="add-link hide-from-toc">HIGH_CUT</h3></td>
-            <td><code>4</code></td>
-            <td><p>Decresase gain above a <code>frequency</code> with an optional <code>q</code>, a.k.a low pass.</p>
-</td>
-        </tr>
-        <tr id="EqualizerBandType.LOW_SHELF">
-<td><h3 id="EqualizerBandType.LOW_SHELF" class="add-link hide-from-toc">LOW_SHELF</h3></td>
-            <td><code>5</code></td>
-            <td><p>Decresase gain below a <code>frequency</code> for a <code>gain_db</code> amount with a plateau effect.</p>
-</td>
-        </tr>
-        <tr id="EqualizerBandType.HIGH_SHELF">
-<td><h3 id="EqualizerBandType.HIGH_SHELF" class="add-link hide-from-toc">HIGH_SHELF</h3></td>
-            <td><code>6</code></td>
-            <td><p>Decresase gain above a <code>frequency</code> for a <code>gain_db</code> amount with a plateau effect.</p>
-</td>
-        </tr>
-</table>
-
-### GainDomain [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GainDomain}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=60)*
-<p>Hardware domain of the gain, e.g. ANALOG.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="GainDomain.DIGITAL">
-<td><h3 id="GainDomain.DIGITAL" class="add-link hide-from-toc">DIGITAL</h3></td>
-            <td><code>1</code></td>
-            <td><p>The processing element gain is applied in the digital domain.</p>
-</td>
-        </tr>
-        <tr id="GainDomain.ANALOG">
-<td><h3 id="GainDomain.ANALOG" class="add-link hide-from-toc">ANALOG</h3></td>
-            <td><code>2</code></td>
-            <td><p>The processing element gain is applied in the analog domain.</p>
-</td>
-        </tr>
-        <tr id="GainDomain.MIXED">
-<td><h3 id="GainDomain.MIXED" class="add-link hide-from-toc">MIXED</h3></td>
-            <td><code>3</code></td>
-            <td><p>The processing element gain is mixed using digital and analog hardware.</p>
-</td>
-        </tr>
-</table>
-
 ### GainType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GainType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=72)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=22)*
 <p>Gain type of representation.</p>
 
 <table>
@@ -1882,7 +1543,7 @@ Type: <code>uint32</code>
 ### PlugDetectCapabilities [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlugDetectCapabilities}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=142)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=143)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1900,90 +1561,10 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### ProcessingElementType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ProcessingElementType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=16)*
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ProcessingElementType.VENDOR_SPECIFIC">
-<td><h3 id="ProcessingElementType.VENDOR_SPECIFIC" class="add-link hide-from-toc">VENDOR_SPECIFIC</h3></td>
-            <td><code>1</code></td>
-            <td><p>Vendor Specific. A type of processing element not covered by any subsequent type definition.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementType.END_POINT">
-<td><h3 id="ProcessingElementType.END_POINT" class="add-link hide-from-toc">END_POINT</h3></td>
-            <td><code>2</code></td>
-            <td><p>Define pipelines start/end.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementType.CONNECTION_POINT">
-<td><h3 id="ProcessingElementType.CONNECTION_POINT" class="add-link hide-from-toc">CONNECTION_POINT</h3></td>
-            <td><code>3</code></td>
-            <td><p>Controls pipelines channel mixing and routing.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementType.GAIN">
-<td><h3 id="ProcessingElementType.GAIN" class="add-link hide-from-toc">GAIN</h3></td>
-            <td><code>4</code></td>
-            <td><p>Gain control, a.k.a. Volume control.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementType.AUTOMATIC_GAIN_CONTROL">
-<td><h3 id="ProcessingElementType.AUTOMATIC_GAIN_CONTROL" class="add-link hide-from-toc">AUTOMATIC_GAIN_CONTROL</h3></td>
-            <td><code>5</code></td>
-            <td><p>Automatic Gain Control.
-Automatically maintains a suitable signal level regardless of variation of its input.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementType.AUTOMATIC_GAIN_LIMITER">
-<td><h3 id="ProcessingElementType.AUTOMATIC_GAIN_LIMITER" class="add-link hide-from-toc">AUTOMATIC_GAIN_LIMITER</h3></td>
-            <td><code>6</code></td>
-            <td><p>Automatic Gain Limiter.
-Automatically maintains a signal level below a level specified.
-Input below the level is unaffected, and peaks above the level are attenuated.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementType.DYNAMIC_RANGE_COMPRESSION">
-<td><h3 id="ProcessingElementType.DYNAMIC_RANGE_COMPRESSION" class="add-link hide-from-toc">DYNAMIC_RANGE_COMPRESSION</h3></td>
-            <td><code>7</code></td>
-            <td><p>Dynamic Range Compression.
-Reduces the dynamic range by lowering higher signal levels and increasing lower signal
-levels.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementType.MUTE">
-<td><h3 id="ProcessingElementType.MUTE" class="add-link hide-from-toc">MUTE</h3></td>
-            <td><code>8</code></td>
-            <td><p>Mute.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementType.DELAY">
-<td><h3 id="ProcessingElementType.DELAY" class="add-link hide-from-toc">DELAY</h3></td>
-            <td><code>9</code></td>
-            <td><p>Delay.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementType.EQUALIZER">
-<td><h3 id="ProcessingElementType.EQUALIZER" class="add-link hide-from-toc">EQUALIZER</h3></td>
-            <td><code>10</code></td>
-            <td><p>Equalizer.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementType.SAMPLE_RATE_CONVERSION">
-<td><h3 id="ProcessingElementType.SAMPLE_RATE_CONVERSION" class="add-link hide-from-toc">SAMPLE_RATE_CONVERSION</h3></td>
-            <td><code>11</code></td>
-            <td><p>Sample Rate Conversion.</p>
-</td>
-        </tr>
-</table>
-
 ### SampleFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SampleFormat}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=23)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=24)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2012,7 +1593,7 @@ Type: <code>uint8</code>
 ### ChannelAttributes  {#ChannelAttributes data-text="ChannelAttributes"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=34)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=35)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2047,7 +1628,7 @@ to express tolerances related to this.</p>
 ### ChannelSet  {#ChannelSet data-text="ChannelSet"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=50)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=51)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2067,7 +1648,7 @@ Each element of the vector defines attributes of a single channel.</p>
 ### CodecFormatInfo  {#CodecFormatInfo data-text="CodecFormatInfo"}
 
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=44)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=54)*
 <p>Codec format information.</p>
 
 <table>
@@ -2117,7 +1698,7 @@ If not included <code>turn_off_delay</code> is unknown.</p>
 ### DaiProperties  {#DaiProperties data-text="DaiProperties"}
 
 
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=11)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=12)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2152,218 +1733,10 @@ unspecified.</p>
         </tr>
 </table>
 
-### EqualizerBand  {#EqualizerBand data-text="EqualizerBand"}
-
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=124)*
-<p>Parameters for an equalizer Band.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="EqualizerBand.id">
-<td><h3 id="EqualizerBand.id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Unique ID for this band, only required to be unique within the corresponding
-<code>ProcessingElement</code>, and valid until the channel associated with the <code>SignalProcessing</code>
-protocol is closed. Required.</p>
-</td>
-        </tr>
-</table>
-
-### EqualizerBandState  {#EqualizerBandState data-text="EqualizerBandState"}
-
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=249)*
-<p>State for a single band within a <code>ProcessingElement</code> with <code>type</code> equal to <code>EQUALIZER</code>.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="EqualizerBandState.id">
-<td><h3 id="EqualizerBandState.id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Unique ID for the band. Must match one of the <code>id</code>s specified in
-<code>EqualizerTypeSpecific</code> <code>bands</code>. Required.</p>
-</td>
-        </tr>
-        <tr id="EqualizerBandState.type">
-<td><h3 id="EqualizerBandState.type" class="add-link hide-from-toc">2</h3></td>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#EqualizerBandType'>EqualizerBandType</a></code>
-            </td>
-            <td><p>Type of band. Optional.</p>
-</td>
-        </tr>
-        <tr id="EqualizerBandState.frequency">
-<td><h3 id="EqualizerBandState.frequency" class="add-link hide-from-toc">3</h3></td>
-            <td><code>frequency</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Center frequency for the band. Optional.</p>
-</td>
-        </tr>
-        <tr id="EqualizerBandState.q">
-<td><h3 id="EqualizerBandState.q" class="add-link hide-from-toc">4</h3></td>
-            <td><code>q</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Quality factor, usually denoted as &quot;Q&quot;. Optional.
-Indicates how narrow the frequency transition is. Higher Q values imply narrower
-notches/peaks and steeper cuts/shelves. Must be positive.</p>
-</td>
-        </tr>
-        <tr id="EqualizerBandState.gain_db">
-<td><h3 id="EqualizerBandState.gain_db" class="add-link hide-from-toc">5</h3></td>
-            <td><code>gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Gain in dB. Required for <code>EqualizerBandType</code> <code>PEAK</code>, <code>LOW_SHELF</code> and <code>HIGH_SHELF</code>.
-May not be included for <code>EqualizerBandType</code> <code>NOTCH</code>, <code>LOW_CUT</code> or <code>HIGH_CUT</code>.</p>
-</td>
-        </tr>
-        <tr id="EqualizerBandState.enabled">
-<td><h3 id="EqualizerBandState.enabled" class="add-link hide-from-toc">6</h3></td>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Enable/disable the band. Optional. By default all bands are enabled.
-Disabling the enclosing processing element by setting <code>ProcessingElementState.enabled</code> to
-false disables the whole equalizer and it does not change this field. For a band to be
-functional its enclosing equalizer processing element has to be enabled.</p>
-</td>
-        </tr>
-</table>
-
-### EqualizerProcessingElementState  {#EqualizerProcessingElementState data-text="EqualizerProcessingElementState"}
-
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=277)*
-<p>State for a <code>ProcessingElement</code> with <code>type</code> equal to <code>EQUALIZER</code>.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="EqualizerProcessingElementState.bands_state">
-<td><h3 id="EqualizerProcessingElementState.bands_state" class="add-link hide-from-toc">1</h3></td>
-            <td><code>bands_state</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#EqualizerBandState'>EqualizerBandState</a>&gt;[64]</code>
-            </td>
-            <td><p>The number of elements of the <code>bands_state</code> vector must be equal or smaller than the
-number of elements of the <code>bands</code> returned in returned in the corresponding
-<code>EqualizerTypeSpecific</code>. <code>bands_state</code> must have at least one element.
-The bands controlled by <code>bands_state</code> are determined by each <code>band.id</code>.</p>
-</td>
-        </tr>
-</table>
-
-### EqualizerTypeSpecific  {#EqualizerTypeSpecific data-text="EqualizerTypeSpecific"}
-
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=166)*
-<p>Parameters for a <code>ProcessingElement</code> with <code>type</code> equal to <code>EQUALIZER</code>.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="EqualizerTypeSpecific.bands">
-<td><h3 id="EqualizerTypeSpecific.bands" class="add-link hide-from-toc">1</h3></td>
-            <td><code>bands</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#EqualizerBand'>EqualizerBand</a>&gt;[64]</code>
-            </td>
-            <td><p>Equalizers in this protocol are built by a number of bands, each specifying a number of
-parameters here and <code>EqualizerProcessingElementState</code> that can be changed with
-<code>SetProcessingElement</code>.
-The number of elements of the <code>bands</code> vector determines the number of bands
-supported by this processing element.</p>
-</td>
-        </tr>
-        <tr id="EqualizerTypeSpecific.supported_controls">
-<td><h3 id="EqualizerTypeSpecific.supported_controls" class="add-link hide-from-toc">2</h3></td>
-            <td><code>supported_controls</code></td>
-            <td>
-                <code><a class='link' href='#EqualizerSupportedControls'>EqualizerSupportedControls</a></code>
-            </td>
-            <td><p>The controls supported by this equalizer.</p>
-</td>
-        </tr>
-        <tr id="EqualizerTypeSpecific.can_disable_bands">
-<td><h3 id="EqualizerTypeSpecific.can_disable_bands" class="add-link hide-from-toc">3</h3></td>
-            <td><code>can_disable_bands</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If included and true, individual bands can be disabled via <code>ProcessingElementState</code>.
-If not included or false, the bands are always enabled.
-For a band to be functional its enclosing equalizer processing element has to be enabled.</p>
-</td>
-        </tr>
-        <tr id="EqualizerTypeSpecific.min_frequency">
-<td><h3 id="EqualizerTypeSpecific.min_frequency" class="add-link hide-from-toc">4</h3></td>
-            <td><code>min_frequency</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Minimum frequency for the bands in Hz. Required.</p>
-</td>
-        </tr>
-        <tr id="EqualizerTypeSpecific.max_frequency">
-<td><h3 id="EqualizerTypeSpecific.max_frequency" class="add-link hide-from-toc">5</h3></td>
-            <td><code>max_frequency</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Maximum frequency for the bands in Hz. Required.</p>
-</td>
-        </tr>
-        <tr id="EqualizerTypeSpecific.max_q">
-<td><h3 id="EqualizerTypeSpecific.max_q" class="add-link hide-from-toc">6</h3></td>
-            <td><code>max_q</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Maximum quality factor, usually denoted by &quot;Q&quot;, for the bands. Optional.
-Indicates how narrow the frequency transition is. Higher Q values imply narrower
-notches/peaks and steeper cuts/shelves. Must be positive.</p>
-</td>
-        </tr>
-        <tr id="EqualizerTypeSpecific.min_gain_db">
-<td><h3 id="EqualizerTypeSpecific.min_gain_db" class="add-link hide-from-toc">7</h3></td>
-            <td><code>min_gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Minimum gain in dB.
-Required if any <code>EqualizerBand.EqualizerBandType</code> is set to <code>PEAK</code>, <code>LOW_SHELF</code>,
-<code>HIGH_SHELF</code>.</p>
-</td>
-        </tr>
-        <tr id="EqualizerTypeSpecific.max_gain_db">
-<td><h3 id="EqualizerTypeSpecific.max_gain_db" class="add-link hide-from-toc">8</h3></td>
-            <td><code>max_gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Maximum gain in dB.
-Required if any <code>EqualizerBand.EqualizerBandType</code> is set to <code>PEAK</code>, <code>LOW_SHELF</code>,
-<code>HIGH_SHELF</code>.</p>
-</td>
-        </tr>
-</table>
-
 ### Format  {#Format data-text="Format"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=92)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=93)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2381,7 +1754,7 @@ Required if any <code>EqualizerBand.EqualizerBandType</code> is set to <code>PEA
 ### GainFormat  {#GainFormat data-text="GainFormat"}
 
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=21)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=31)*
 <p>Gain format/parameters.</p>
 
 <table>
@@ -2444,29 +1817,10 @@ Required.</p>
         </tr>
 </table>
 
-### GainProcessingElementState  {#GainProcessingElementState data-text="GainProcessingElementState"}
-
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=243)*
-<p>State for a <code>ProcessingElement</code> with <code>type</code> equal to <code>GAIN</code>.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="GainProcessingElementState.gain">
-<td><h3 id="GainProcessingElementState.gain" class="add-link hide-from-toc">1</h3></td>
-            <td><code>gain</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Current gain in <code>GainType</code> format. Required.</p>
-</td>
-        </tr>
-</table>
-
 ### GainState  {#GainState data-text="GainState"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=122)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=123)*
 <p>Gain state requested by the client or returned by the driver.</p>
 
 <table>
@@ -2500,65 +1854,6 @@ Required.</p>
         </tr>
 </table>
 
-### GainTypeSpecific  {#GainTypeSpecific data-text="GainTypeSpecific"}
-
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=81)*
-<p>Parameters for a <code>ProcessingElement</code> with <code>type</code> equal to <code>GAIN</code>.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="GainTypeSpecific.type">
-<td><h3 id="GainTypeSpecific.type" class="add-link hide-from-toc">1</h3></td>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#GainType'>GainType</a></code>
-            </td>
-            <td><p>Specifies what the numbers for gain represent, e.g. a percentage. Required.</p>
-</td>
-        </tr>
-        <tr id="GainTypeSpecific.domain">
-<td><h3 id="GainTypeSpecific.domain" class="add-link hide-from-toc">2</h3></td>
-            <td><code>domain</code></td>
-            <td>
-                <code><a class='link' href='#GainDomain'>GainDomain</a></code>
-            </td>
-            <td><p>If included, the gain is applied in the specified <code>GainDomain</code>.
-If not included, the gain domain is unspecified.</p>
-</td>
-        </tr>
-        <tr id="GainTypeSpecific.min_gain">
-<td><h3 id="GainTypeSpecific.min_gain" class="add-link hide-from-toc">3</h3></td>
-            <td><code>min_gain</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Minimum gain in <code>GainType</code> format. Required.</p>
-</td>
-        </tr>
-        <tr id="GainTypeSpecific.max_gain">
-<td><h3 id="GainTypeSpecific.max_gain" class="add-link hide-from-toc">4</h3></td>
-            <td><code>max_gain</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Maximum gain in <code>GainType</code> format. Required.</p>
-</td>
-        </tr>
-        <tr id="GainTypeSpecific.min_gain_step">
-<td><h3 id="GainTypeSpecific.min_gain_step" class="add-link hide-from-toc">5</h3></td>
-            <td><code>min_gain_step</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Minimum gain step in <code>GainType</code> format, this value must not be negative, but may be zero to
-convey an effectively continuous range of values. Must not exceed <code>max_gain</code> - <code>min_gain</code>.
-The actual gain set may be queried by the client with a <code>WatchProcessingElement</code> call.
-Required.</p>
-</td>
-        </tr>
-</table>
-
 ### HealthState  {#HealthState data-text="HealthState"}
 
 
@@ -2584,7 +1879,7 @@ hardware via a GPIO or control over the power subsystem.</p>
 ### PcmSupportedFormats  {#PcmSupportedFormats data-text="PcmSupportedFormats"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=68)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=69)*
 <p>Format supporting non-compressed PCM audio. Frames are made up of number of channels samples
 which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>
 bytes. All values listed in each vector are supported. When not all combinations supported by
@@ -2651,7 +1946,7 @@ additional bits will be ignored. Required.</p>
 ### PlugState  {#PlugState data-text="PlugState"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=134)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=135)*
 <p>Plug state as returned by the driver.</p>
 
 <table>
@@ -2672,112 +1967,6 @@ additional bits will be ignored. Required.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>Timestamps the information provided in the rest of the fields of this struct. Required.</p>
-</td>
-        </tr>
-</table>
-
-### ProcessingElement  {#ProcessingElement data-text="ProcessingElement"}
-
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=218)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ProcessingElement.id">
-<td><h3 id="ProcessingElement.id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Unique ID for this element. The scope of this id is only within the <code>SignalProcessing</code>
-protocol lifespan, i.e. until the channel associated with the protocol is closed.
-Required.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElement.type">
-<td><h3 id="ProcessingElement.type" class="add-link hide-from-toc">2</h3></td>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#ProcessingElementType'>ProcessingElementType</a></code>
-            </td>
-            <td><p>Processing element type. Required.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElement.type_specific">
-<td><h3 id="ProcessingElement.type_specific" class="add-link hide-from-toc">3</h3></td>
-            <td><code>type_specific</code></td>
-            <td>
-                <code><a class='link' href='#ProcessingElementTypeSpecific'>ProcessingElementTypeSpecific</a></code>
-            </td>
-            <td><p>If included, type specific parameters for the processing element.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElement.can_disable">
-<td><h3 id="ProcessingElement.can_disable" class="add-link hide-from-toc">4</h3></td>
-            <td><code>can_disable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If included and true, the processing element can be disabled via
-<code>ProcessingElementSetState</code>.
-If not included or false, the processing element is always enabled.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElement.description">
-<td><h3 id="ProcessingElement.description" class="add-link hide-from-toc">5</h3></td>
-            <td><code>description</code></td>
-            <td>
-                <code>string[256]</code>
-            </td>
-            <td><p>If included, a textual description of the processing element.</p>
-</td>
-        </tr>
-</table>
-
-### ProcessingElementState  {#ProcessingElementState data-text="ProcessingElementState"}
-
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=296)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ProcessingElementState.state">
-<td><h3 id="ProcessingElementState.state" class="add-link hide-from-toc">1</h3></td>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#ProcessingElementTypeSpecificState'>ProcessingElementTypeSpecificState</a></code>
-            </td>
-            <td><p>Type specific state parameters for the processing element.
-Required if this processing element is enabled.</p>
-<p>If this processing element is disabled and its type specific state is provided, then the
-type specific state is only informational, for instance when a <code>SetProcessingElementState</code>
-enables a disabled processing element it must provide a <code>ProcessingElementTypeSpecificState</code>
-hence any previous informational <code>ProcessingElementTypeSpecificState</code> is superceded.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementState.enabled">
-<td><h3 id="ProcessingElementState.enabled" class="add-link hide-from-toc">2</h3></td>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Process element enable/disable state. Optional. By default processing elements are enabled.
-If the corresponding <code>ProcessingElement</code> returned <code>can_disable</code> equals to <code>false</code>, then
-this field can't be set to <code>false</code>.
-If <code>enabled</code> is not included, then <code>state</code> must be included if and only if the processing
-element is currently enabled.</p>
-</td>
-        </tr>
-        <tr id="ProcessingElementState.latency">
-<td><h3 id="ProcessingElementState.latency" class="add-link hide-from-toc">3</h3></td>
-            <td><code>latency</code></td>
-            <td>
-                <code><a class='link' href='#Latency'>Latency</a></code>
-            </td>
-            <td><p>If included, how much latency is added to the pipeline if this processing element is
-enabled. This field must not be present in a <code>SetProcessingElementState</code> <code>state</code> since
-the latency can't be set by a client, it can only provided by the server in a
-<code>WatchProcessingElementState</code> reply.</p>
 </td>
         </tr>
 </table>
@@ -2875,7 +2064,7 @@ If not included <code>turn_on_delay</code> is unknown.</li>
 ### StreamProperties  {#StreamProperties data-text="StreamProperties"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=150)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=151)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2995,7 +2184,7 @@ system wide entity. Required.</p>
 ### SupportedFormats  {#SupportedFormats data-text="SupportedFormats"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=57)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=58)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -3010,63 +2199,10 @@ system wide entity. Required.</p>
         </tr>
 </table>
 
-### Topology  {#Topology data-text="Topology"}
-
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=328)*
-<p>A <code>Topology</code> specifies one way processing elements are arranged within the hardware.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Topology.id">
-<td><h3 id="Topology.id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Unique ID for this topology. The scope of this id is only within the <code>SignalProcessing</code>
-protocol lifespan, i.e. until the channel associated with the protocol is closed.
-Required.</p>
-</td>
-        </tr>
-        <tr id="Topology.processing_elements_edge_pairs">
-<td><h3 id="Topology.processing_elements_edge_pairs" class="add-link hide-from-toc">2</h3></td>
-            <td><code>processing_elements_edge_pairs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#EdgePair'>EdgePair</a>&gt;[64]</code>
-            </td>
-            <td><p>Vector of processing elements edge pairs in this order.
-The ordering of processing elements with edge pairs form pipelines.
-To define multiple possible pipelines, return more <code>Topology</code> entries in <code>GetTopologies</code>.
-Required.</p>
-</td>
-        </tr>
-</table>
-
-### VendorSpecificState  {#VendorSpecificState data-text="VendorSpecificState"}
-
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=240)*
-<p>State for a <code>ProcessingElement</code> with <code>type</code> equal to <code>VENDOR_SPECIFIC</code>.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-</table>
-
-### VendorSpecificTypeSpecific  {#VendorSpecificTypeSpecific data-text="VendorSpecificTypeSpecific"}
-
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=57)*
-<p>Type specific parameters for a <code>ProcessingElement</code> with <code>type</code> equal to <code>VENDOR_SPECIFIC</code>.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-</table>
-
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=127)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=137)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_GetDaiFormats_Result.response">
@@ -3088,7 +2224,7 @@ Required.</p>
 </table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=136)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=146)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_SetDaiFormat_Result.response">
@@ -3135,7 +2271,7 @@ Required.</p>
 </table>
 
 ### Dai_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetDaiFormats_Result data-text="Dai_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=49)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=50)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dai_GetDaiFormats_Result.response">
@@ -3157,7 +2293,7 @@ Required.</p>
 </table>
 
 ### Dai_GetRingBufferFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Dai_GetRingBufferFormats_Result data-text="Dai_GetRingBufferFormats_Result"}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=57)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Dai_GetRingBufferFormats_Result.response">
@@ -3173,94 +2309,6 @@ Required.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Latency [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Latency data-text="Latency"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=210)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Latency.latency_time">
-<td><h3 id="Latency.latency_time" class="add-link hide-from-toc">1</h3></td>
-            <td><code>latency_time</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-            <td><p>Latency added to the pipeline as a zx.duration.</p>
-</td>
-        </tr>
-        <tr id="Latency.latency_frames">
-<td><h3 id="Latency.latency_frames" class="add-link hide-from-toc">2</h3></td>
-            <td><code>latency_frames</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Latency added to the pipeline as a number of frames.</p>
-</td>
-        </tr>
-</table>
-
-### ProcessingElementTypeSpecific [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProcessingElementTypeSpecific data-text="ProcessingElementTypeSpecific"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=204)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="ProcessingElementTypeSpecific.vendor_specific">
-<td><h3 id="ProcessingElementTypeSpecific.vendor_specific" class="add-link hide-from-toc">1</h3></td>
-            <td><code>vendor_specific</code></td>
-            <td>
-                <code><a class='link' href='#VendorSpecificTypeSpecific'>VendorSpecificTypeSpecific</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="ProcessingElementTypeSpecific.gain">
-<td><h3 id="ProcessingElementTypeSpecific.gain" class="add-link hide-from-toc">2</h3></td>
-            <td><code>gain</code></td>
-            <td>
-                <code><a class='link' href='#GainTypeSpecific'>GainTypeSpecific</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="ProcessingElementTypeSpecific.equalizer">
-<td><h3 id="ProcessingElementTypeSpecific.equalizer" class="add-link hide-from-toc">3</h3></td>
-            <td><code>equalizer</code></td>
-            <td>
-                <code><a class='link' href='#EqualizerTypeSpecific'>EqualizerTypeSpecific</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### ProcessingElementTypeSpecificState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProcessingElementTypeSpecificState data-text="ProcessingElementTypeSpecificState"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=290)*
-<p>Type specific processing element state.
-The type of processing element control is defined by the type of parameters provided in this
-union. Must match the type returned in the corresponding <code>ProcessingElementType</code> entry in the
-corresponding <code>ProcessingElement</code>.</p>
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="ProcessingElementTypeSpecificState.vendor_specific">
-<td><h3 id="ProcessingElementTypeSpecificState.vendor_specific" class="add-link hide-from-toc">1</h3></td>
-            <td><code>vendor_specific</code></td>
-            <td>
-                <code><a class='link' href='#VendorSpecificState'>VendorSpecificState</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="ProcessingElementTypeSpecificState.gain">
-<td><h3 id="ProcessingElementTypeSpecificState.gain" class="add-link hide-from-toc">2</h3></td>
-            <td><code>gain</code></td>
-            <td>
-                <code><a class='link' href='#GainProcessingElementState'>GainProcessingElementState</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="ProcessingElementTypeSpecificState.equalizer">
-<td><h3 id="ProcessingElementTypeSpecificState.equalizer" class="add-link hide-from-toc">3</h3></td>
-            <td><code>equalizer</code></td>
-            <td>
-                <code><a class='link' href='#EqualizerProcessingElementState'>EqualizerProcessingElementState</a></code>
             </td>
             <td></td>
         </tr>
@@ -3310,167 +2358,13 @@ corresponding <code>ProcessingElement</code>.</p>
         </tr>
 </table>
 
-### SignalProcessing_GetProcessingElements_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_GetProcessingElements_Result data-text="SignalProcessing_GetProcessingElements_Result"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=346)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="SignalProcessing_GetProcessingElements_Result.response">
-<td><h3 id="SignalProcessing_GetProcessingElements_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_GetProcessingElements_Response'>SignalProcessing_GetProcessingElements_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="SignalProcessing_GetProcessingElements_Result.err">
-<td><h3 id="SignalProcessing_GetProcessingElements_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### SignalProcessing_GetTopologies_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_GetTopologies_Result data-text="SignalProcessing_GetTopologies_Result"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=400)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="SignalProcessing_GetTopologies_Result.response">
-<td><h3 id="SignalProcessing_GetTopologies_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_GetTopologies_Response'>SignalProcessing_GetTopologies_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="SignalProcessing_GetTopologies_Result.err">
-<td><h3 id="SignalProcessing_GetTopologies_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### SignalProcessing_SetProcessingElementState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetProcessingElementState_Result data-text="SignalProcessing_SetProcessingElementState_Result"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=379)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="SignalProcessing_SetProcessingElementState_Result.response">
-<td><h3 id="SignalProcessing_SetProcessingElementState_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_SetProcessingElementState_Response'>SignalProcessing_SetProcessingElementState_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="SignalProcessing_SetProcessingElementState_Result.err">
-<td><h3 id="SignalProcessing_SetProcessingElementState_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### SignalProcessing_SetTopology_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetTopology_Result data-text="SignalProcessing_SetTopology_Result"}
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=415)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="SignalProcessing_SetTopology_Result.response">
-<td><h3 id="SignalProcessing_SetTopology_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#SignalProcessing_SetTopology_Response'>SignalProcessing_SetTopology_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="SignalProcessing_SetTopology_Result.err">
-<td><h3 id="SignalProcessing_SetTopology_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-## **BITS**
-
-### EqualizerSupportedControls [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EqualizerSupportedControls}
-Type: <code>uint64</code>
-
-*Defined in [fuchsia.hardware.audio/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=132)*
-<p>Equalizer supported controls specified in <code>EqualizerTypeSpecific</code>.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="EqualizerSupportedControls.CAN_CONTROL_FREQUENCY">
-<td><h3 id="EqualizerSupportedControls.CAN_CONTROL_FREQUENCY" class="add-link hide-from-toc">CAN_CONTROL_FREQUENCY</h3></td>
-            <td>1</td>
-            <td><p>If included, the <code>frequency</code> of the equalizer bands can be changed with
-<code>SetProcessingElement</code>.</p>
-</td>
-        </tr>
-        <tr id="EqualizerSupportedControls.CAN_CONTROL_Q">
-<td><h3 id="EqualizerSupportedControls.CAN_CONTROL_Q" class="add-link hide-from-toc">CAN_CONTROL_Q</h3></td>
-            <td>2</td>
-            <td><p>If included, the <code>q</code> of the equalizer bands can be changed with <code>SetProcessingElement</code>.</p>
-</td>
-        </tr>
-        <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_PEAK">
-<td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_PEAK" class="add-link hide-from-toc">SUPPORTS_TYPE_PEAK</h3></td>
-            <td>4</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetProcessingElement</code>
-to <code>EqualizerBandType</code> <code>PEAK</code>.</p>
-</td>
-        </tr>
-        <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_NOTCH">
-<td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_NOTCH" class="add-link hide-from-toc">SUPPORTS_TYPE_NOTCH</h3></td>
-            <td>8</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetProcessingElement</code>
-to <code>EqualizerBandType</code> <code>NOTCH</code>.</p>
-</td>
-        </tr>
-        <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_CUT">
-<td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_CUT" class="add-link hide-from-toc">SUPPORTS_TYPE_LOW_CUT</h3></td>
-            <td>16</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetProcessingElement</code>
-to <code>EqualizerBandType</code> <code>LOW_CUT</code>.</p>
-</td>
-        </tr>
-        <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_CUT">
-<td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_CUT" class="add-link hide-from-toc">SUPPORTS_TYPE_HIGH_CUT</h3></td>
-            <td>32</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetProcessingElement</code>
-to <code>EqualizerBandType</code> <code>HIGH_CUT</code>.</p>
-</td>
-        </tr>
-        <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_SHELF">
-<td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_LOW_SHELF" class="add-link hide-from-toc">SUPPORTS_TYPE_LOW_SHELF</h3></td>
-            <td>64</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetProcessingElement</code>
-to <code>EqualizerBandType</code> <code>LOW_SHELF</code>.</p>
-</td>
-        </tr>
-        <tr id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_SHELF">
-<td><h3 id="EqualizerSupportedControls.SUPPORTS_TYPE_HIGH_SHELF" class="add-link hide-from-toc">SUPPORTS_TYPE_HIGH_SHELF</h3></td>
-            <td>128</td>
-            <td><p>If included, the <code>type</code> of the equalizer bands can be changed with <code>SetProcessingElement</code>
-to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
-</td>
-        </tr>
-</table>
 
 ## **CONSTANTS**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="CLOCK_DOMAIN_EXTERNAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=21">CLOCK_DOMAIN_EXTERNAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=22">CLOCK_DOMAIN_EXTERNAL</a></td>
                 <td>
                     <code>4294967295</code>
                 </td>
@@ -3478,7 +2372,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
         <tr id="CLOCK_DOMAIN_MONOTONIC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=20">CLOCK_DOMAIN_MONOTONIC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=21">CLOCK_DOMAIN_MONOTONIC</a></td>
                 <td>
                     <code>0</code>
                 </td>
@@ -3486,7 +2380,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
         <tr id="MAX_COUNT_CHANNELS_IN_RING_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=10">MAX_COUNT_CHANNELS_IN_RING_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=11">MAX_COUNT_CHANNELS_IN_RING_BUFFER</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -3494,7 +2388,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
         <tr id="MAX_COUNT_CHANNEL_SETS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=12">MAX_COUNT_CHANNEL_SETS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=13">MAX_COUNT_CHANNEL_SETS</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -3502,7 +2396,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
         <tr id="MAX_COUNT_DAI_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=9">MAX_COUNT_DAI_FORMATS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=10">MAX_COUNT_DAI_FORMATS</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -3557,32 +2451,8 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-        <tr id="MAX_COUNT_EQUALIZER_BANDS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=13">MAX_COUNT_EQUALIZER_BANDS</a></td>
-                <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
         <tr id="MAX_COUNT_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=17">MAX_COUNT_FORMATS</a></td>
-                <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-        <tr id="MAX_COUNT_PROCESSING_ELEMENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=10">MAX_COUNT_PROCESSING_ELEMENTS</a></td>
-                <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-        <tr id="MAX_COUNT_PROCESSING_ELEMENTS_EDGE_PAIRS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=12">MAX_COUNT_PROCESSING_ELEMENTS_EDGE_PAIRS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=18">MAX_COUNT_FORMATS</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -3590,7 +2460,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
         <tr id="MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=15">MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=16">MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -3598,7 +2468,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
         <tr id="MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=11">MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=12">MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -3606,7 +2476,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
         <tr id="MAX_COUNT_SUPPORTED_RATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=14">MAX_COUNT_SUPPORTED_RATES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=15">MAX_COUNT_SUPPORTED_RATES</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -3614,7 +2484,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
         <tr id="MAX_COUNT_SUPPORTED_SAMPLE_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=13">MAX_COUNT_SUPPORTED_SAMPLE_FORMATS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=14">MAX_COUNT_SUPPORTED_SAMPLE_FORMATS</a></td>
                 <td>
                     <code>3</code>
                 </td>
@@ -3622,31 +2492,15 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
         <tr id="MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=16">MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=17">MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE</a></td>
                 <td>
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-        <tr id="MAX_COUNT_TOPOLOGIES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=11">MAX_COUNT_TOPOLOGIES</a></td>
-                <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
         <tr id="MAX_DAI_UI_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=8">MAX_DAI_UI_STRING_SIZE</a></td>
-                <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-        <tr id="MAX_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/signal_processing.fidl;l=14">MAX_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=9">MAX_DAI_UI_STRING_SIZE</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -3654,7 +2508,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
         <tr id="MAX_UI_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=9">MAX_UI_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=10">MAX_UI_STRING_SIZE</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -3662,7 +2516,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
             <td></td>
         </tr>
         <tr id="UNIQUE_ID_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=8">UNIQUE_ID_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=9">UNIQUE_ID_SIZE</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -3675,7 +2529,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="clock_domain">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=19">clock_domain</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=20">clock_domain</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
