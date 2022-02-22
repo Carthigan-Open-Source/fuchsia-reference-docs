@@ -3209,45 +3209,6 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### Read {#File.Read}
-
-<p>Reads up to <code>count</code> bytes at the seek offset.
-The seek offset is moved forward by the number of bytes read.</p>
-<p>This method requires the following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
-<p><b>DEPRECATED </b>- replaced by File2.Read2</p>
-#### Request {#File.Read_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.Read_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr>
-</table>
-
 ### Read2 {#File.Read2}
 
 <p>Reads up to 'count' bytes at the seek offset.
@@ -3369,6 +3330,45 @@ Does not affect the seek offset.</p>
 
 
 #### Response {#File.ReadAtDeprecated_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8192]</code>
+            </td>
+        </tr>
+</table>
+
+### ReadDeprecated {#File.ReadDeprecated}
+
+<p>Reads up to <code>count</code> bytes at the seek offset.
+The seek offset is moved forward by the number of bytes read.</p>
+<p>This method requires the following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
+<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
+<p><b>DEPRECATED </b>- replaced by File2.Read2</p>
+#### Request {#File.ReadDeprecated_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#File.ReadDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -4365,45 +4365,6 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### Read {#File1.Read}
-
-<p>Reads up to <code>count</code> bytes at the seek offset.
-The seek offset is moved forward by the number of bytes read.</p>
-<p>This method requires the following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
-<p><b>DEPRECATED </b>- replaced by File2.Read2</p>
-#### Request {#File1.Read_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File1.Read_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr>
-</table>
-
 ### ReadAtDeprecated {#File1.ReadAtDeprecated}
 
 <p>Reads up to <code>count</code> bytes at the provided offset.
@@ -4432,6 +4393,45 @@ Does not affect the seek offset.</p>
 
 
 #### Response {#File1.ReadAtDeprecated_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8192]</code>
+            </td>
+        </tr>
+</table>
+
+### ReadDeprecated {#File1.ReadDeprecated}
+
+<p>Reads up to <code>count</code> bytes at the seek offset.
+The seek offset is moved forward by the number of bytes read.</p>
+<p>This method requires the following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
+<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
+<p><b>DEPRECATED </b>- replaced by File2.Read2</p>
+#### Request {#File1.ReadDeprecated_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#File1.ReadDeprecated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
