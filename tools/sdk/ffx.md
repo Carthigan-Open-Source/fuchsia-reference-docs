@@ -10828,7 +10828,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny verify routes [--capability-type <capability-type...>] [--response-level <response-level>] --build-path <build-path> --repository-path <repository-path> [--allowlist <allowlist...>] [--depfile <depfile>] [--stamp <stamp>]
+Usage: ffx scrutiny verify routes [--capability-type <capability-type...>] [--response-level <response-level>] --build-path <build-path> --repository-path <repository-path> [--allowlist <allowlist...>] [--component-tree-config <component-tree-config>] [--depfile <depfile>] [--stamp <stamp>]
 
 Verifies capability routes in the component tree
 
@@ -10844,6 +10844,9 @@ __Options:__
   --repository-path path to TUF repository that serves fuchsia packages as
                     targets.
   --allowlist       path(s) to allowlist(s) used to verify routes.
+  --component-tree-config
+                    path to component tree configuration file that affects how
+                    component tree data is gathered.
   --depfile         path to depfile that gathers dependencies during execution.
   --stamp           path to stamp file to write to if and only if verification
                     succeeds.
