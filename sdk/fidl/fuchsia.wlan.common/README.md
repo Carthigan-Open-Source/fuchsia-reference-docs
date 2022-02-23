@@ -319,7 +319,7 @@ See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
 </table>
 
 ### WlanTxStatus  {#WlanTxStatus data-text="WlanTxStatus"}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=184)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=186)*
 <p>TX status reports are used by the Minstrel rate selection algorithm
 Tests should use the default value in //src/connectivity/wlan/testing/hw-sim/src/lib.rs</p>
 
@@ -355,7 +355,7 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
 </table>
 
 ### WlanTxStatusEntry  {#WlanTxStatusEntry data-text="WlanTxStatusEntry"}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=167)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=169)*
 <p>One entry in a WlanTxStatus report. Indicates a number of attempted transmissions on
 a particular tx vector, but does not imply successful transmission.</p>
 
@@ -547,19 +547,24 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="PowerSaveType.PS_MODE_OFF">
-<td><h3 id="PowerSaveType.PS_MODE_OFF" class="add-link hide-from-toc">PS_MODE_OFF</h3></td>
+        <tr id="PowerSaveType.PS_MODE_ULTRA_LOW_POWER">
+<td><h3 id="PowerSaveType.PS_MODE_ULTRA_LOW_POWER" class="add-link hide-from-toc">PS_MODE_ULTRA_LOW_POWER</h3></td>
             <td><code>0</code></td>
             <td></td>
         </tr>
-        <tr id="PowerSaveType.FAST_PS_MODE">
-<td><h3 id="PowerSaveType.FAST_PS_MODE" class="add-link hide-from-toc">FAST_PS_MODE</h3></td>
+        <tr id="PowerSaveType.PS_MODE_LOW_POWER">
+<td><h3 id="PowerSaveType.PS_MODE_LOW_POWER" class="add-link hide-from-toc">PS_MODE_LOW_POWER</h3></td>
             <td><code>1</code></td>
             <td></td>
         </tr>
-        <tr id="PowerSaveType.PS_POLL_MODE">
-<td><h3 id="PowerSaveType.PS_POLL_MODE" class="add-link hide-from-toc">PS_POLL_MODE</h3></td>
+        <tr id="PowerSaveType.PS_MODE_BALANCED">
+<td><h3 id="PowerSaveType.PS_MODE_BALANCED" class="add-link hide-from-toc">PS_MODE_BALANCED</h3></td>
             <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="PowerSaveType.PS_MODE_PERFORMANCE">
+<td><h3 id="PowerSaveType.PS_MODE_PERFORMANCE" class="add-link hide-from-toc">PS_MODE_PERFORMANCE</h3></td>
+            <td><code>3</code></td>
             <td></td>
         </tr>
 </table>
@@ -787,7 +792,7 @@ Supports rates of up to 9.6 Gbps (whew!)</p>
 ### WlanTxResult [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanTxResult}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=175)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=177)*
 <p>Outcome of a packet transmission.</p>
 
 <table>
@@ -834,7 +839,7 @@ PHY entities.</p>
 </td>
         </tr>
         <tr id="WLAN_TX_STATUS_MAX_ENTRY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=163">WLAN_TX_STATUS_MAX_ENTRY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=165">WLAN_TX_STATUS_MAX_ENTRY</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -842,7 +847,7 @@ PHY entities.</p>
             <td></td>
         </tr>
         <tr id="WLAN_TX_VECTOR_IDX_INVALID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=161">WLAN_TX_VECTOR_IDX_INVALID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=163">WLAN_TX_VECTOR_IDX_INVALID</a></td>
                 <td>
                     <code>0</code>
                 </td>
