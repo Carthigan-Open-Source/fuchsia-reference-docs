@@ -486,19 +486,6 @@ access to it at a later point in time.</p>
         </tr>
 </table>
 
-### IoToIo2Placeholder {#Directory.IoToIo2Placeholder}
-
-<p>This message should never be sent or received.</p>
-<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
-transitional elements from the fuchsia.io protocols. Without this declaration, the
-users of the Rust bindings fail to compile when there aren't any transitional protocol
-elements.</p>
-<p><b>DEPRECATED </b></p>
-#### Request {#Directory.IoToIo2Placeholder_Request}
-
-&lt;EMPTY&gt;
-
-
 ### Link {#Directory.Link}
 
 <p>Creates a link to an object named src by the name dst, within a directory represented by
@@ -1462,19 +1449,6 @@ access to it at a later point in time.</p>
             </td>
         </tr>
 </table>
-
-### IoToIo2Placeholder {#Directory1.IoToIo2Placeholder}
-
-<p>This message should never be sent or received.</p>
-<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
-transitional elements from the fuchsia.io protocols. Without this declaration, the
-users of the Rust bindings fail to compile when there aren't any transitional protocol
-elements.</p>
-<p><b>DEPRECATED </b></p>
-#### Request {#Directory1.IoToIo2Placeholder_Request}
-
-&lt;EMPTY&gt;
-
 
 ### Link {#Directory1.Link}
 
@@ -2996,19 +2970,6 @@ meant as an in-progress replacement.</p>
         </tr>
 </table>
 
-### IoToIo2Placeholder {#File.IoToIo2Placeholder}
-
-<p>This message should never be sent or received.</p>
-<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
-transitional elements from the fuchsia.io protocols. Without this declaration, the
-users of the Rust bindings fail to compile when there aren't any transitional protocol
-elements.</p>
-<p><b>DEPRECATED </b></p>
-#### Request {#File.IoToIo2Placeholder_Request}
-
-&lt;EMPTY&gt;
-
-
 ### OnConnectionInfo {#File.OnConnectionInfo}
 
 <p>An event produced eagerly by the server if requested by
@@ -4151,19 +4112,6 @@ meant as an in-progress replacement.</p>
             </td>
         </tr>
 </table>
-
-### IoToIo2Placeholder {#File1.IoToIo2Placeholder}
-
-<p>This message should never be sent or received.</p>
-<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
-transitional elements from the fuchsia.io protocols. Without this declaration, the
-users of the Rust bindings fail to compile when there aren't any transitional protocol
-elements.</p>
-<p><b>DEPRECATED </b></p>
-#### Request {#File1.IoToIo2Placeholder_Request}
-
-&lt;EMPTY&gt;
-
 
 ### OnConnectionInfo {#File1.OnConnectionInfo}
 
@@ -5571,19 +5519,6 @@ meant as an in-progress replacement.</p>
         </tr>
 </table>
 
-### IoToIo2Placeholder {#Node.IoToIo2Placeholder}
-
-<p>This message should never be sent or received.</p>
-<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
-transitional elements from the fuchsia.io protocols. Without this declaration, the
-users of the Rust bindings fail to compile when there aren't any transitional protocol
-elements.</p>
-<p><b>DEPRECATED </b></p>
-#### Request {#Node.IoToIo2Placeholder_Request}
-
-&lt;EMPTY&gt;
-
-
 ### OnConnectionInfo {#Node.OnConnectionInfo}
 
 <p>An event produced eagerly by the server if requested by
@@ -6105,19 +6040,6 @@ meant as an in-progress replacement.</p>
             </td>
         </tr>
 </table>
-
-### IoToIo2Placeholder {#Node1.IoToIo2Placeholder}
-
-<p>This message should never be sent or received.</p>
-<p>This declaration exists to let keep the Rust bindings compiling as we add and remove
-transitional elements from the fuchsia.io protocols. Without this declaration, the
-users of the Rust bindings fail to compile when there aren't any transitional protocol
-elements.</p>
-<p><b>DEPRECATED </b></p>
-#### Request {#Node1.IoToIo2Placeholder_Request}
-
-&lt;EMPTY&gt;
-
 
 ### OnConnectionInfo {#Node1.OnConnectionInfo}
 
@@ -6858,7 +6780,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=244)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=233)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
