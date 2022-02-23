@@ -11225,6 +11225,7 @@ __Commands:__
   night_mode        get or set night mode settings
   privacy           get or set privacy settings
   setup             get or set setup settings
+  volume_policy     read or configure volume policy
 
 ```
 
@@ -11482,6 +11483,96 @@ __Options:__
   -i, --interfaces  a supported group of interfaces, specified as a
                     comma-delimited string of the valid values eth and wifi,
                     e.g. "-i eth,wifi" or "-i wifi"
+  --help            display usage information
+
+```
+
+### volume_policy
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui volume_policy <command> [<args>]
+
+read or configure volume policy
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  add               Adds a new volume policy.
+  get               Get the current volume policy.
+  remove            Remove a policy transform by its policy ID.
+
+```
+
+#### add
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui volume_policy add <target> [--min <min>] [--max <max>]
+
+Adds a new volume policy.
+
+Positional Arguments:
+  target            target stream to apply the policy transform to. Valid
+                    options are (non-case sensitive): background, b; media, m;
+                    interruption, i; system_agent, s; communication, c.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --min             the minimum allowed value for the target
+  --max             the maximum allowed value for the target
+  --help            display usage information
+
+```
+
+#### get
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui volume_policy get
+
+Get the current volume policy.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### remove
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui volume_policy remove -p <policy-id>
+
+Remove a policy transform by its policy ID.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -p, --policy-id   removes a policy transform by its policy ID.
   --help            display usage information
 
 ```
