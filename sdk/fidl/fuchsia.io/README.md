@@ -547,67 +547,6 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
         </tr>
 </table>
 
-### Link2 {#Directory.Link2}
-
-<p>Creates a link to a node named <code>src</code> by the name <code>dst</code>,
-in a directory represented by <code>dst_parent_token</code>.</p>
-<p>Directories cannot be linked, to prevent reference cycles.</p>
-<p><code>src</code> and <code>dst</code> must be valid node names.
-See <a class='link' href='#Name'>Name</a> for what constitutes a valid name.</p>
-<p>This method requires the following rights on both the current
-connection, and the connection identified by <code>dst_parent_token</code>:</p>
-<ul>
-<li>
-<p><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></p>
-</li>
-<li>
-<p><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
-</li>
-<li>
-<p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> or <code>dst</code> is invalid.</p>
-</li>
-<li>
-<p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> is a directory.</p>
-</li>
-</ul>
-
-#### Request {#Directory.Link2_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>src</code></td>
-            <td>
-                <code><a class='link' href='#Name'>Name</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>dst_parent_token</code></td>
-            <td>
-                <code><a class='link' href='#Token'>Token</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>dst</code></td>
-            <td>
-                <code><a class='link' href='#Name'>Name</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory.Link2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Directory2_Link2_Result'>Directory2_Link2_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### OnConnectionInfo {#Directory.OnConnectionInfo}
 
 <p>An event produced eagerly by the server if requested by
@@ -2284,67 +2223,6 @@ should not return more than necessary.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### Link2 {#Directory2.Link2}
-
-<p>Creates a link to a node named <code>src</code> by the name <code>dst</code>,
-in a directory represented by <code>dst_parent_token</code>.</p>
-<p>Directories cannot be linked, to prevent reference cycles.</p>
-<p><code>src</code> and <code>dst</code> must be valid node names.
-See <a class='link' href='#Name'>Name</a> for what constitutes a valid name.</p>
-<p>This method requires the following rights on both the current
-connection, and the connection identified by <code>dst_parent_token</code>:</p>
-<ul>
-<li>
-<p><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></p>
-</li>
-<li>
-<p><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
-</li>
-<li>
-<p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> or <code>dst</code> is invalid.</p>
-</li>
-<li>
-<p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> is a directory.</p>
-</li>
-</ul>
-
-#### Request {#Directory2.Link2_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>src</code></td>
-            <td>
-                <code><a class='link' href='#Name'>Name</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>dst_parent_token</code></td>
-            <td>
-                <code><a class='link' href='#Token'>Token</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>dst</code></td>
-            <td>
-                <code><a class='link' href='#Name'>Name</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory2.Link2_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Directory2_Link2_Result'>Directory2_Link2_Result</a></code>
             </td>
         </tr>
 </table>
@@ -6821,11 +6699,6 @@ not extend beyond the beginning of the file.</p>
         </tr>
 </table>
 
-### Directory2_Link2_Response  {#Directory2_Link2_Response data-text="Directory2_Link2_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=197)*
-
-&lt;EMPTY&gt;
-
 ### Directory2_Rename_Response  {#Directory2_Rename_Response data-text="Directory2_Rename_Response"}
 *Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=173)*
 
@@ -8235,28 +8108,6 @@ node connection.</p>
         </tr>
         <tr id="AdvisoryLocking_AdvisoryLock_Result.err">
 <td><h3 id="AdvisoryLocking_AdvisoryLock_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Directory2_Link2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Link2_Result data-text="Directory2_Link2_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=197)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Directory2_Link2_Result.response">
-<td><h3 id="Directory2_Link2_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Directory2_Link2_Response'>Directory2_Link2_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Directory2_Link2_Result.err">
-<td><h3 id="Directory2_Link2_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
