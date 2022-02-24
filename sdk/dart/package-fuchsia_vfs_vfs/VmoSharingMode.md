@@ -61,12 +61,12 @@ _read-only, inherited_
 
 
 
-##### index &#8594; int
+##### [index](../package-fuchsia_vfs_vfs/VmoSharingMode/index.md) &#8594; int
 
 
 
-<p>The integer index of this enum.</p>   
-_final_
+A numeric identifier for the enumerated value. [...](../package-fuchsia_vfs_vfs/VmoSharingMode/index.md)  
+_read-only, inherited_
 
 
 
@@ -95,8 +95,8 @@ _inherited_
 
 
 
-   
-
+A string representation of this object. [...](../package-fuchsia_vfs_vfs/VmoSharingMode/toString.md)  
+_inherited_
 
 
 
