@@ -246,9 +246,9 @@ there is no endpoint (IP &amp; port).</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>instance</code></td>
             <td>
-                <code><a class='link' href='#ServiceInstanceResolver_ResolveServiceInstance_Result'>ServiceInstanceResolver_ResolveServiceInstance_Result</a></code>
+                <code><a class='link' href='#ServiceInstance'>ServiceInstance</a></code>
             </td>
         </tr>
 </table>
@@ -462,21 +462,6 @@ channel being closed.</p>
 
 &lt;EMPTY&gt;
 
-### ServiceInstanceResolver_ResolveServiceInstance_Response  {#ServiceInstanceResolver_ResolveServiceInstance_Response data-text="ServiceInstanceResolver_ResolveServiceInstance_Response"}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=105)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ServiceInstanceResolver_ResolveServiceInstance_Response.instance">
-            <td><code>instance</code></td>
-            <td>
-                <code><a class='link' href='#ServiceInstance'>ServiceInstance</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ## **ENUMS**
 
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
@@ -668,28 +653,6 @@ Type: <code>uint32</code>
         </tr>
         <tr id="Publisher_PublishServiceInstance_Result.err">
 <td><h3 id="Publisher_PublishServiceInstance_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### ServiceInstanceResolver_ResolveServiceInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ServiceInstanceResolver_ResolveServiceInstance_Result data-text="ServiceInstanceResolver_ResolveServiceInstance_Result"}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=105)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="ServiceInstanceResolver_ResolveServiceInstance_Result.response">
-<td><h3 id="ServiceInstanceResolver_ResolveServiceInstance_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#ServiceInstanceResolver_ResolveServiceInstance_Response'>ServiceInstanceResolver_ResolveServiceInstance_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="ServiceInstanceResolver_ResolveServiceInstance_Result.err">
-<td><h3 id="ServiceInstanceResolver_ResolveServiceInstance_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
