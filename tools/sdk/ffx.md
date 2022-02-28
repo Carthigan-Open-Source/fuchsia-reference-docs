@@ -11280,6 +11280,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  accessibility     watch or set accessibility settings
   audio             get or set audio settings
   display           get or set display settings
   do_not_disturb    get or set DnD settings
@@ -11291,6 +11292,127 @@ __Commands:__
   privacy           get or set privacy settings
   setup             get or set setup settings
   volume_policy     read or configure volume policy
+
+```
+
+### accessibility
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui accessibility <command> [<args>]
+
+watch or set accessibility settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  add-caption       add caption options, the configuration for which sources get
+                    closed caption and how they look
+  set               set other accessibility options
+  watch             watch current accessibility settings
+
+```
+
+#### add-caption
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui accessibility add-caption [-m <for-media>] [-t <for-tts>] [-w <window-color>] [-b <background-color>] [-f <font-family>] [-c <font-color>] [-r <relative-size>] [-e <char-edge-style>]
+
+add caption options, the configuration for which sources get closed caption and how they look
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -m, --for-media   enable closed captions for media sources of audio
+  -t, --for-tts     enable closed captions for Text-To-Speech sources of audio
+  -w, --window-color
+                    border color used around the closed captions window. Valid
+                    options are red, green, and blue
+  -b, --background-color
+                    border color used around the closed captions window. Valid
+                    options are red, green, and blue
+  -f, --font-family font family for captions as specified by 47 CFR §79.102(k).
+                    Valid options are unknown, monospaced_serif,
+                    proportional_serif, monospaced_sans_serif,
+                    proportional_sans_serif, casual, cursive, and small_capitals
+  -c, --font-color  color of the closed caption text. Valid options are red,
+                    green, and blue
+  -r, --relative-size
+                    size of closed captions text relative to the default
+                    captions size, specified in the range [0.5, 2] as per 47 CFR
+                    §79.103(c)(4)
+  -e, --char-edge-style
+                    edge style for fonts as specified in 47 CFR §79.103(c)(7).
+                    Valid options are none, drop_shadow, raised, depressed,
+                    outline
+  --help            display usage information
+
+```
+
+#### set
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui accessibility set [-a <audio-description>] [-s <screen-reader>] [-i <color-inversion>] [-m <enable-magnification>] [-c <color-correction>]
+
+set other accessibility options
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -a, --audio-description
+                    when set to 'true', will turn on an audio track for videos
+                    that includes a description of what is occurring in the
+                    video
+  -s, --screen-reader
+                    when set to 'true', will read aloud elements of the screen
+                    selected by the user
+  -i, --color-inversion
+                    when set to 'true', will invert the colors on the screen
+  -m, --enable-magnification
+                    when set to 'true', will interpret triple-taps on the
+                    touchscreen as a command to zoom in
+  -c, --color-correction
+                    configures the type of color-blindness to correct for. Valid
+                    options are none, protanomaly, deuteranomaly, and
+                    tritanomaly
+  --help            display usage information
+
+```
+
+#### watch
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui accessibility watch
+
+watch current accessibility settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
