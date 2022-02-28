@@ -10033,6 +10033,7 @@ __Commands:__
   list              List all repositories
   package           List the packages inside a repository
   remove
+  server            Inspect and manage the repository server
 
 ```
 
@@ -10306,6 +10307,69 @@ Usage: ffx repository remove <name>
 
 Positional Arguments:
   name              name of the repository to remove.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### server
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx repository server <command> [<args>]
+
+Inspect and manage the repository server
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Starts the repository server
+  stop              Stops the repository server
+
+```
+
+#### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx repository server start
+
+Starts the repository server
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx repository server stop
+
+Stops the repository server
 
 ```
 
