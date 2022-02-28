@@ -971,7 +971,7 @@ encoded ECDSA P521 signature.</p>
         <tr id="PrivateKey">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=24">PrivateKey</a></td>
             <td>
-                <code>vector</code>[<code><a class='link' href='#MAX'>MAX</a></code>]</td>
+                <code>vector</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td><p>Bytes representing a wrapped private key. Since the size of the wrapping is
 implementation-defined, the bytes are only bounded by MAX. The bytes should
 be considered opaque, both in structure and in content, as the value is only

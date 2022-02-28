@@ -3238,7 +3238,7 @@ yet, so it is not too late to cancel it.</p>
         <tr id="CookieName">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=9">CookieName</a></td>
             <td>
-                <code>string</code>[<code><a class='link' href='#MAX'>MAX</a></code>]</td>
+                <code>string</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td></td>
         </tr>
         <tr id="NavigationId">

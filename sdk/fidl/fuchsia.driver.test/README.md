@@ -227,7 +227,7 @@ Default: driver-integration-test</p>
         <tr id="DriverName">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=13">DriverName</a></td>
             <td>
-                <code>string</code>[<code><a class='link' href='#MAX'>MAX</a></code>]</td>
+                <code>string</code>[<code><a class='link' href='../fidl/'>fidl</a>/<a class='link' href='../fidl/#MAX'>MAX</a></code>]</td>
             <td><p>A driver name is the name defined in ZIRCON_DRIVER_BEGIN begin macro
 for a specific driver.</p>
 </td>
