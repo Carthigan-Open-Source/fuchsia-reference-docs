@@ -2553,7 +2553,7 @@ filter which events they want to receive notifications for.</p>
 
 
 ## File {#File}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=33)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=14)*
 
 ### AdvisoryLock {#File.AdvisoryLock}
 
@@ -2869,19 +2869,19 @@ there is one, with the requested access rights.</p>
         </tr>
 </table>
 
-### GetBuffer {#File.GetBuffer}
+### GetBufferDeprecatedUseGetBackingMemory {#File.GetBufferDeprecatedUseGetBackingMemory}
 
 <p>Acquires a buffer representing this file, if there is one, with the
 requested access rights.</p>
-<p><code>flags</code> may be any of <code>VMO_FLAG_*</code>.</p>
+<p><code>flags</code> must be a valid <a class='link' href='#VmoFlags'>VmoFlags</a>.</p>
 <p>This method requires following rights:</p>
 <ul>
-<li><code>OPEN_RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VMO_FLAG_WRITE</code>.</li>
-<li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VMO_FLAG_READ</code> or <code>VMO_FLAG_EXEC</code>.</li>
-<li><code>OPEN_RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VMO_FLAG_EXEC</code>.</li>
+<li><code>OPEN_RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags::WRITE</code>.</li>
+<li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags::READ</code> or <code>VmoFlags::EXECUTE</code>.</li>
+<li><code>OPEN_RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags::EXECUTE</code>.</li>
 </ul>
-
-#### Request {#File.GetBuffer_Request}
+<p><b>DEPRECATED </b>- replaced by File2.GetBackingMemory</p>
+#### Request {#File.GetBufferDeprecatedUseGetBackingMemory_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -2894,7 +2894,7 @@ requested access rights.</p>
 </table>
 
 
-#### Response {#File.GetBuffer_Response}
+#### Response {#File.GetBufferDeprecatedUseGetBackingMemory_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -3789,7 +3789,7 @@ The seek offset is moved forward by the number of bytes written.</p>
 </table>
 
 ## File1 {#File1}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=39)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=20)*
 <p>File defines the interface of a node which contains a flat layout of data.</p>
 
 ### Clone {#File1.Clone}
@@ -4012,19 +4012,19 @@ should not return more than necessary.</li>
         </tr>
 </table>
 
-### GetBuffer {#File1.GetBuffer}
+### GetBufferDeprecatedUseGetBackingMemory {#File1.GetBufferDeprecatedUseGetBackingMemory}
 
 <p>Acquires a buffer representing this file, if there is one, with the
 requested access rights.</p>
-<p><code>flags</code> may be any of <code>VMO_FLAG_*</code>.</p>
+<p><code>flags</code> must be a valid <a class='link' href='#VmoFlags'>VmoFlags</a>.</p>
 <p>This method requires following rights:</p>
 <ul>
-<li><code>OPEN_RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VMO_FLAG_WRITE</code>.</li>
-<li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VMO_FLAG_READ</code> or <code>VMO_FLAG_EXEC</code>.</li>
-<li><code>OPEN_RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VMO_FLAG_EXEC</code>.</li>
+<li><code>OPEN_RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags::WRITE</code>.</li>
+<li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags::READ</code> or <code>VmoFlags::EXECUTE</code>.</li>
+<li><code>OPEN_RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags::EXECUTE</code>.</li>
 </ul>
-
-#### Request {#File1.GetBuffer_Request}
+<p><b>DEPRECATED </b>- replaced by File2.GetBackingMemory</p>
+#### Request {#File1.GetBufferDeprecatedUseGetBackingMemory_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -4037,7 +4037,7 @@ requested access rights.</p>
 </table>
 
 
-#### Response {#File1.GetBuffer_Response}
+#### Response {#File1.GetBufferDeprecatedUseGetBackingMemory_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -9619,55 +9619,6 @@ on the expected behavior for clients.</p>
         <tr id="R_STAR_DIR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=50">R_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias r*</p>
-</td>
-        </tr>
-        <tr id="VMO_FLAG_EXACT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=31">VMO_FLAG_EXACT</a></td>
-                <td>
-                    <code>131072</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Require an exact (non-cloned) handle to the underlying VMO.
-The request should fail if a handle to the exact VMO is not returned.
-May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
-</td>
-        </tr>
-        <tr id="VMO_FLAG_EXEC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=21">VMO_FLAG_EXEC</a></td>
-                <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Requests that the VMO be executable.</p>
-</td>
-        </tr>
-        <tr id="VMO_FLAG_PRIVATE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=26">VMO_FLAG_PRIVATE</a></td>
-                <td>
-                    <code>65536</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Require a copy-on-write clone of the underlying VMO.
-The request should fail if the VMO is not cloned.
-May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
-</td>
-        </tr>
-        <tr id="VMO_FLAG_READ">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=15">VMO_FLAG_READ</a></td>
-                <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Requests that the VMO be readable.</p>
-</td>
-        </tr>
-        <tr id="VMO_FLAG_WRITE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=18">VMO_FLAG_WRITE</a></td>
-                <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Requests that the VMO be writable.</p>
 </td>
         </tr>
         <tr id="WATCH_EVENT_ADDED">
