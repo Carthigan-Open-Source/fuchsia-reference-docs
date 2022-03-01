@@ -57,7 +57,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 ### DictionaryValue [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DictionaryValue data-text="DictionaryValue"}
 *Defined in [fuchsia.data/data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.data/data.fidl;l=31)*
-<p>A dictionary's value is a string, or a list of strings.</p>
+<p>A dictionary's value is a string, a list of strings, or a list of objects.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DictionaryValue.str">
@@ -73,6 +73,14 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
             <td><code>str_vec</code></td>
             <td>
                 <code>vector&lt;string&gt;[1024]</code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="DictionaryValue.obj_vec">
+<td><h3 id="DictionaryValue.obj_vec" class="add-link hide-from-toc">3</h3></td>
+            <td><code>obj_vec</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Dictionary'>Dictionary</a>&gt;[1024]</code>
             </td>
             <td></td>
         </tr>
