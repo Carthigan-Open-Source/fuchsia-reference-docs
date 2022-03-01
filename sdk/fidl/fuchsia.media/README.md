@@ -4134,7 +4134,7 @@ stream.</p>
 </table>
 
 ### SubpictureStreamType  {#SubpictureStreamType data-text="SubpictureStreamType"}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=152)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=155)*
 <p>Describes the type of a subpicture elementary stream.</p>
 
 &lt;EMPTY&gt;
@@ -4167,7 +4167,7 @@ each range in the subsample.</p>
 </table>
 
 ### TextStreamType  {#TextStreamType data-text="TextStreamType"}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=144)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=147)*
 <p>Describes the type of a text elementary stream.</p>
 
 &lt;EMPTY&gt;
@@ -4242,7 +4242,7 @@ Cannot be zero.</p>
 </table>
 
 ### VideoStreamType  {#VideoStreamType data-text="VideoStreamType"}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=108)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=111)*
 <p>Describes the type of a video elementary stream.</p>
 
 <table>
@@ -4851,6 +4851,12 @@ Type: <code>uint32</code>
             <td><p>32-bit floating-point samples, sample size 4 bytes.</p>
 </td>
         </tr>
+        <tr id="AudioSampleFormat.FLOAT_64">
+<td><h3 id="AudioSampleFormat.FLOAT_64" class="add-link hide-from-toc">FLOAT_64</h3></td>
+            <td><code>6</code></td>
+            <td><p>64-bit floating-point samples, sample size 8 bytes.</p>
+</td>
+        </tr>
 </table>
 
 ### Behavior [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Behavior}
@@ -4884,7 +4890,7 @@ Type: <code>uint32</code>
 ### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=132)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=135)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
