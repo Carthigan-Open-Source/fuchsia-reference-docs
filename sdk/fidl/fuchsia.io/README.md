@@ -8669,45 +8669,6 @@ Type: <code>uint64</code>
         </tr>
 </table>
 
-### DeviceSignal2 [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceSignal2}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.io/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/deprecated.fidl;l=37)*
-<p><b>DEPRECATED </b>- devices will be services in the future</p>
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="DeviceSignal2.READABLE">
-<td><h3 id="DeviceSignal2.READABLE" class="add-link hide-from-toc">READABLE</h3></td>
-            <td>16777216</td>
-            <td><p>Indicates the device is ready for reading.</p>
-</td>
-        </tr>
-        <tr id="DeviceSignal2.OOB">
-<td><h3 id="DeviceSignal2.OOB" class="add-link hide-from-toc">OOB</h3></td>
-            <td>33554432</td>
-            <td><p>Indicates an out-of-band state transition has occurred.</p>
-</td>
-        </tr>
-        <tr id="DeviceSignal2.WRITABLE">
-<td><h3 id="DeviceSignal2.WRITABLE" class="add-link hide-from-toc">WRITABLE</h3></td>
-            <td>67108864</td>
-            <td><p>Indicates the device is ready for writing.</p>
-</td>
-        </tr>
-        <tr id="DeviceSignal2.ERROR">
-<td><h3 id="DeviceSignal2.ERROR" class="add-link hide-from-toc">ERROR</h3></td>
-            <td>134217728</td>
-            <td><p>Indicates the device has encountered an error state.</p>
-</td>
-        </tr>
-        <tr id="DeviceSignal2.HANGUP">
-<td><h3 id="DeviceSignal2.HANGUP" class="add-link hide-from-toc">HANGUP</h3></td>
-            <td>268435456</td>
-            <td><p>Indicates the device has hung up on the current connection.</p>
-</td>
-        </tr>
-</table>
-
 ### FileSignal [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileSignal}
 Type: <code>uint32</code>
 
@@ -9159,51 +9120,6 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
         <tr id="CLOSE_ALL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=46">CLOSE_ALL</a></td>
             <td></td>
-        </tr>
-        <tr id="DEVICE_SIGNAL_ERROR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/deprecated.fidl;l=13">DEVICE_SIGNAL_ERROR</a></td>
-                <td>
-                    <code>134217728</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Indicates the device has encountered an error state.</p>
-</td>
-        </tr>
-        <tr id="DEVICE_SIGNAL_HANGUP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/deprecated.fidl;l=15">DEVICE_SIGNAL_HANGUP</a></td>
-                <td>
-                    <code>268435456</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Indicates the device has hung up on the current connection.</p>
-</td>
-        </tr>
-        <tr id="DEVICE_SIGNAL_OOB">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/deprecated.fidl;l=9">DEVICE_SIGNAL_OOB</a></td>
-                <td>
-                    <code>33554432</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Indicates an out-of-band state transition has occurred.</p>
-</td>
-        </tr>
-        <tr id="DEVICE_SIGNAL_READABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/deprecated.fidl;l=7">DEVICE_SIGNAL_READABLE</a></td>
-                <td>
-                    <code>16777216</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Indicates the device is ready for reading.</p>
-</td>
-        </tr>
-        <tr id="DEVICE_SIGNAL_WRITABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/deprecated.fidl;l=11">DEVICE_SIGNAL_WRITABLE</a></td>
-                <td>
-                    <code>67108864</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Indicates the device is ready for writing.</p>
-</td>
         </tr>
         <tr id="DIRENT_TYPE_BLOCK_DEVICE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=120">DIRENT_TYPE_BLOCK_DEVICE</a></td>
