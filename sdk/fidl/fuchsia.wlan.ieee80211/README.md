@@ -1073,7 +1073,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="CCMP_128_MIC_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=71">CCMP_128_MIC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=70">CCMP_128_MIC_LEN</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -1081,7 +1081,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td></td>
         </tr>
         <tr id="CCMP_256_MIC_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=73">CCMP_256_MIC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=72">CCMP_256_MIC_LEN</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -1089,7 +1089,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td></td>
         </tr>
         <tr id="CCMP_HDR_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=67">CCMP_HDR_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=66">CCMP_HDR_LEN</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -1098,7 +1098,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 </td>
         </tr>
         <tr id="CCMP_PN_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=69">CCMP_PN_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=68">CCMP_PN_LEN</a></td>
                 <td>
                     <code>6</code>
                 </td>
@@ -1106,7 +1106,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td></td>
         </tr>
         <tr id="MAC_ADDR_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=30">MAC_ADDR_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=29">MAC_ADDR_LEN</a></td>
                 <td>
                     <code>6</code>
                 </td>
@@ -1114,7 +1114,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td></td>
         </tr>
         <tr id="MAX_MESH_ID_BYTE_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=35">MAX_MESH_ID_BYTE_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=34">MAX_MESH_ID_BYTE_LEN</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -1123,7 +1123,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 </td>
         </tr>
         <tr id="MAX_MGMT_FRAME_MAC_HEADER_BYTE_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=49">MAX_MGMT_FRAME_MAC_HEADER_BYTE_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=48">MAX_MGMT_FRAME_MAC_HEADER_BYTE_LEN</a></td>
                 <td>
                     <code>28</code>
                 </td>
@@ -1132,7 +1132,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 </td>
         </tr>
         <tr id="MAX_MMPDU_BYTE_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=39">MAX_MMPDU_BYTE_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=38">MAX_MMPDU_BYTE_LEN</a></td>
                 <td>
                     <code>2304</code>
                 </td>
@@ -1155,20 +1155,19 @@ to the length of a UTF-8 encoded string.</p>
 </td>
         </tr>
         <tr id="MAX_UNIQUE_CHANNEL_NUMBERS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=27">MAX_UNIQUE_CHANNEL_NUMBERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=26">MAX_UNIQUE_CHANNEL_NUMBERS</a></td>
                 <td>
-                    <code>255</code>
+                    <code>256</code>
                 </td>
-                <td><code>uint8</code></td>
-            <td><p>The limit on the number of channels in a list of unique channel numbers is 255
-since a channel number in IEEE 802.11-2016 cannot exceed one octet and channel
-numbers must be non-zero. See IEEE 802.11-2016 9.4.2.18 Supported Channels
-element for an example element that assumes a channel number does not exceed
-one octet.</p>
+                <td><code>uint16</code></td>
+            <td><p>The limit on the number of channels in a list of unique channel numbers is 256
+since a channel number in IEEE 802.11-2016 cannot exceed one octet. See
+IEEE 802.11-2016 9.4.2.18 Supported Channels element for an example element
+that assumes a channel number does not exceed one octet.</p>
 </td>
         </tr>
         <tr id="MAX_VHT_MPDU_BYTE_LEN_0">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=41">MAX_VHT_MPDU_BYTE_LEN_0</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=40">MAX_VHT_MPDU_BYTE_LEN_0</a></td>
                 <td>
                     <code>3895</code>
                 </td>
@@ -1176,7 +1175,7 @@ one octet.</p>
             <td></td>
         </tr>
         <tr id="MAX_VHT_MPDU_BYTE_LEN_1">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=43">MAX_VHT_MPDU_BYTE_LEN_1</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=42">MAX_VHT_MPDU_BYTE_LEN_1</a></td>
                 <td>
                     <code>7991</code>
                 </td>
@@ -1184,7 +1183,7 @@ one octet.</p>
             <td></td>
         </tr>
         <tr id="MAX_VHT_MPDU_BYTE_LEN_2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=45">MAX_VHT_MPDU_BYTE_LEN_2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=44">MAX_VHT_MPDU_BYTE_LEN_2</a></td>
                 <td>
                     <code>11454</code>
                 </td>
@@ -1203,7 +1202,7 @@ more than one SSID is valid but unnecessary since it is the wildcard SSID.)</p>
 </td>
         </tr>
         <tr id="TIDS_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=63">TIDS_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=62">TIDS_MAX</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -1212,7 +1211,7 @@ more than one SSID is valid but unnecessary since it is the wildcard SSID.)</p>
 </td>
         </tr>
         <tr id="WLAN_IE_BODY_MAX_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=59">WLAN_IE_BODY_MAX_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=58">WLAN_IE_BODY_MAX_LEN</a></td>
                 <td>
                     <code>255</code>
                 </td>
@@ -1223,7 +1222,7 @@ section, but not in a dedicated section.</p>
 </td>
         </tr>
         <tr id="WLAN_MSDU_MAX_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=53">WLAN_MSDU_MAX_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=52">WLAN_MSDU_MAX_LEN</a></td>
                 <td>
                     <code>2304</code>
                 </td>
@@ -1237,7 +1236,7 @@ section, but not in a dedicated section.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="MacAddr">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=31">MacAddr</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=30">MacAddr</a></td>
             <td>
                 <code>array</code>[<code><a class='link' href='#MAC_ADDR_LEN'>MAC_ADDR_LEN</a></code>]</td>
             <td></td>
