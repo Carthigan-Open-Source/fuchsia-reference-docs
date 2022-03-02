@@ -11914,6 +11914,8 @@ __Commands:__
 
   add               Make the daemon aware of a specific target
   bootloader        Communicates with the bootloader
+  clear-preferred-ssh-address
+                    Clears a previously configured SSH address
   default           Manage the default target
   echo              run echo test against the target
   flash             Flash an image to a target device
@@ -11924,6 +11926,8 @@ __Commands:__
   reboot            Reboots a target
   remove            Make the daemon forget a specific target
   repository        Interact with target repository registration
+  set-preferred-ssh-address
+                    Sets the preferred SSH address
   show              Display relevant information for the target
   snapshot          Takes a snapshot of the target's state
   update            Update base system software on target
@@ -12092,6 +12096,31 @@ __Options:__
   -c, --cred        optional path to credential file to use to unlock the device
   --force           skips the warning message that this command is dangerous
   --help            display usage information
+
+```
+
+### clear-preferred-ssh-address
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target clear-preferred-ssh-address
+
+Clears a previously configured SSH address
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Notes:
+  Clears a preferred SSH address that was set using the
+  set-preferred-ssh-address command on the default target. Executing this command
+  severs any existing connection to the target and establishes a new connection.
+  The newly selected address is chosen using the standard address selection
+  logic.
 
 ```
 
@@ -12660,6 +12689,46 @@ __Options:__
   --alias           set up a rewrite rule mapping each `alias` host to to the
                     repository identified by `name`.
   --help            display usage information
+
+```
+
+### set-preferred-ssh-address
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx target set-preferred-ssh-address <addr>
+
+Sets the preferred SSH address
+
+Positional Arguments:
+  addr              the SSH IP address to use. This must correspond to a known
+                    address on the target.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To set a preferred IPv4 SSH address:
+  
+      $ ffx target set-preferred-ssh-address 127.0.0.1
+  
+  Or to set a preferred IPv6 SSH address:
+  
+      $ ffx target set-preferred-ssh-addres fe80::32fd:38ff:fea8:a00a%qemu
+  
+  If provided, the scope may either correspond to the numerical ID or the
+  interface name.
+
+Notes:
+  Manually set the preferred SSH address on the default target. If
+  successful, then any existing connection to the target is severed and a new
+  connection is established. The specified address is not persisted across daemon
+  version changes or restarts.
 
 ```
 
