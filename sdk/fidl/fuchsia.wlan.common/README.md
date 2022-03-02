@@ -538,6 +538,11 @@ Type: <code>uint8</code>
             <td><code>1</code></td>
             <td></td>
         </tr>
+        <tr id="MacImplementationType.FULLMAC">
+<td><h3 id="MacImplementationType.FULLMAC" class="add-link hide-from-toc">FULLMAC</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
 </table>
 
 ### PowerSaveType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PowerSaveType}
