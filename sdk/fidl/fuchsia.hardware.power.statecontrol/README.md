@@ -344,6 +344,12 @@ Type: <code>uint32</code>
             <td><p>A boot partition change was effected.</p>
 </td>
         </tr>
+        <tr id="RebootReason.OUT_OF_MEMORY">
+<td><h3 id="RebootReason.OUT_OF_MEMORY" class="add-link hide-from-toc">OUT_OF_MEMORY</h3></td>
+            <td><code>10</code></td>
+            <td><p>The system hit a critical low threshold of available memory.</p>
+</td>
+        </tr>
 </table>
 
 ### SystemPowerState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SystemPowerState}
