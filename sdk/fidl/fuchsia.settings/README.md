@@ -1064,7 +1064,7 @@ generated per second.</p>
 
 ## **ENUMS**
 
-### AudioStreamSettingSource [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioStreamSettingSource}
+### AudioStreamSettingSource [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioStreamSettingSource data-text="AudioStreamSettingSource"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=31)*
@@ -1096,7 +1096,7 @@ volume is not stored for this source.</p>
         </tr>
 </table>
 
-### CaptionFontFamily [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CaptionFontFamily}
+### CaptionFontFamily [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CaptionFontFamily data-text="CaptionFontFamily"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=112)*
@@ -1146,7 +1146,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### ColorBlindnessType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorBlindnessType}
+### ColorBlindnessType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorBlindnessType data-text="ColorBlindnessType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=56)*
@@ -1180,7 +1180,7 @@ light.</p>
         </tr>
 </table>
 
-### DeviceStateSource [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceStateSource}
+### DeviceStateSource [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceStateSource data-text="DeviceStateSource"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=96)*
@@ -1199,7 +1199,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### DeviceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType}
+### DeviceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=91)*
@@ -1218,7 +1218,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### EdgeStyle [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EdgeStyle}
+### EdgeStyle [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EdgeStyle data-text="EdgeStyle"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/accessibility.fidl;l=124)*
@@ -1258,7 +1258,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error}
+### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/settings.fidl;l=7)*
@@ -1278,7 +1278,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### HourCycle [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HourCycle}
+### HourCycle [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HourCycle data-text="HourCycle"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/intl.fidl;l=34)*
@@ -1318,7 +1318,7 @@ maximum number that the hour indicator will ever show.</p>
         </tr>
 </table>
 
-### LightError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LightError}
+### LightError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LightError data-text="LightError"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=67)*
@@ -1352,7 +1352,7 @@ LightType or did not match the requirements for the value type.</p>
         </tr>
 </table>
 
-### LightType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LightType}
+### LightType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LightType data-text="LightType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=11)*
@@ -1380,7 +1380,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### LowLightMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LowLightMode}
+### LowLightMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LowLightMode data-text="LowLightMode"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=85)*
@@ -1408,7 +1408,7 @@ out of it immediately.</p>
         </tr>
 </table>
 
-### SettingsEpitaph [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SettingsEpitaph}
+### SettingsEpitaph [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SettingsEpitaph data-text="SettingsEpitaph"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/settings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/settings.fidl;l=13)*
@@ -1438,7 +1438,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### ThemeType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ThemeType}
+### ThemeType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ThemeType data-text="ThemeType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/display.fidl;l=98)*

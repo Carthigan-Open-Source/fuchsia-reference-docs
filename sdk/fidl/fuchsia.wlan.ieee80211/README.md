@@ -112,7 +112,7 @@
 
 ## **ENUMS**
 
-### CipherSuiteType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CipherSuiteType}
+### CipherSuiteType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CipherSuiteType data-text="CipherSuiteType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.wlan.ieee80211/rsn.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/rsn.fidl;l=8)*
@@ -197,7 +197,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### ReasonCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ReasonCode}
+### ReasonCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ReasonCode data-text="ReasonCode"}
 Type: <code>uint16</code>
 
 *Defined in [fuchsia.wlan.ieee80211/reason_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/reason_code.fidl;l=8)*
@@ -545,7 +545,7 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
         </tr>
 </table>
 
-### StatusCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StatusCode}
+### StatusCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StatusCode data-text="StatusCode"}
 Type: <code>uint16</code>
 
 *Defined in [fuchsia.wlan.ieee80211/status_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/status_code.fidl;l=8)*

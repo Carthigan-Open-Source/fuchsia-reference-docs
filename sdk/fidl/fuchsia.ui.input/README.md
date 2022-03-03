@@ -1487,7 +1487,7 @@ painting the caret.</p>
 
 ## **ENUMS**
 
-### AxisScale [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AxisScale}
+### AxisScale [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AxisScale data-text="AxisScale"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=28)*
@@ -1506,7 +1506,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### InputMethodAction [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InputMethodAction}
+### InputMethodAction [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InputMethodAction data-text="InputMethodAction"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=14)*
@@ -1555,7 +1555,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### KeyboardEventPhase [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyboardEventPhase}
+### KeyboardEventPhase [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyboardEventPhase data-text="KeyboardEventPhase"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=6)*
@@ -1588,7 +1588,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### KeyboardType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyboardType}
+### KeyboardType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyboardType data-text="KeyboardType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=7)*
@@ -1617,7 +1617,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### PointerEventPhase [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PointerEventPhase}
+### PointerEventPhase [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PointerEventPhase data-text="PointerEventPhase"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=69)*
@@ -1678,7 +1678,7 @@ detection range or might have been disconnected from the system entirely.</p>
         </tr>
 </table>
 
-### PointerEventType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PointerEventType}
+### PointerEventType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PointerEventType data-text="PointerEventType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=55)*
@@ -1711,7 +1711,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### SensorLocation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorLocation}
+### SensorLocation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorLocation data-text="SensorLocation"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=187)*
@@ -1735,7 +1735,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### SensorType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorType}
+### SensorType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorType data-text="SensorType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=180)*
@@ -1764,7 +1764,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### TextAffinity [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TextAffinity}
+### TextAffinity [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TextAffinity data-text="TextAffinity"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=13)*

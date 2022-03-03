@@ -554,7 +554,7 @@ format.format should match buffer_info.format.</p>
 
 ## **ENUMS**
 
-### FrameStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FrameStatus}
+### FrameStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FrameStatus data-text="FrameStatus"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=40)*

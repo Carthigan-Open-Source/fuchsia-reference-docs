@@ -48,7 +48,7 @@ identified by |device_id|.</p>
 
 ## **ENUMS**
 
-### LaunchError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LaunchError}
+### LaunchError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LaunchError data-text="LaunchError"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=8)*

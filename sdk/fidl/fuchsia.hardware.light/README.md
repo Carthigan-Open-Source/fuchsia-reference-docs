@@ -788,7 +788,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 ## **ENUMS**
 
-### Capability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Capability}
+### Capability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Capability data-text="Capability"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=8)*
@@ -816,7 +816,7 @@ If this capability is not supported, the light only supports off and on state.</
         </tr>
 </table>
 
-### LightError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LightError}
+### LightError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LightError data-text="LightError"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=35)*

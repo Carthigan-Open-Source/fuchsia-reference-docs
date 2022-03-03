@@ -816,7 +816,7 @@ server.</p>
 
 ## **ENUMS**
 
-### RealmBuilderError2 [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RealmBuilderError2}
+### RealmBuilderError2 [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RealmBuilderError2 data-text="RealmBuilderError2"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=51)*

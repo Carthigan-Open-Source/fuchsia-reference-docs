@@ -439,7 +439,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 
 ## **ENUMS**
 
-### ImageEncoding [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ImageEncoding}
+### ImageEncoding [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ImageEncoding data-text="ImageEncoding"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=119)*
@@ -456,7 +456,7 @@ returned in other encodings if need arises.</p>
         </tr>
 </table>
 
-### RebootReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason}
+### RebootReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason data-text="RebootReason"}
 Type: <code>uint16</code>
 
 *Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=39)*

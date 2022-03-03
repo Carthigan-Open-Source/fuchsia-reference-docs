@@ -264,7 +264,7 @@ Each call to <code>PresentView</code> creates a new <code>Presentation</code>. H
 
 ## **ENUMS**
 
-### DisplayUsage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DisplayUsage}
+### DisplayUsage [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DisplayUsage data-text="DisplayUsage"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.policy/display_usage.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_usage.fidl;l=7)*

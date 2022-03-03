@@ -2253,7 +2253,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
 
 ## **ENUMS**
 
-### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status}
+### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status data-text="Status"}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=62)*

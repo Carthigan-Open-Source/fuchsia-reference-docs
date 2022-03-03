@@ -230,7 +230,7 @@ channel, delete any associated data and rely on the client to re-register.</p>
 
 ## **ENUMS**
 
-### Action [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Action}
+### Action [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Action data-text="Action"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=12)*
@@ -289,7 +289,7 @@ want to skip 30 seconds each step change.</p>
         </tr>
 </table>
 
-### CheckedState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CheckedState}
+### CheckedState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CheckedState data-text="CheckedState"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=257)*
@@ -323,7 +323,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### LabelOrigin [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LabelOrigin}
+### LabelOrigin [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LabelOrigin data-text="LabelOrigin"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=105)*
@@ -398,7 +398,7 @@ as if from a <title> html tag.</p>
         </tr>
 </table>
 
-### Role [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Role}
+### Role [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Role data-text="Role"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=37)*
@@ -546,7 +546,7 @@ the html tag <th>.</p>
         </tr>
 </table>
 
-### ToggledState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ToggledState}
+### ToggledState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ToggledState data-text="ToggledState"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=269)*

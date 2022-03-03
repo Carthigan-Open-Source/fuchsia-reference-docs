@@ -1428,7 +1428,7 @@ the acknowledgement callback is invoked.</p>
 
 ## **ENUMS**
 
-### AllowInputState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AllowInputState}
+### AllowInputState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AllowInputState data-text="AllowInputState"}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=60)*
@@ -1449,7 +1449,7 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
         </tr>
 </table>
 
-### AutoplayPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AutoplayPolicy}
+### AutoplayPolicy [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AutoplayPolicy data-text="AutoplayPolicy"}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=291)*
@@ -1472,7 +1472,7 @@ user action or <a class='link' href='#LoadUrlParams.was_user_activated'>LoadUrlP
         </tr>
 </table>
 
-### ConsoleLogLevel [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConsoleLogLevel}
+### ConsoleLogLevel [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConsoleLogLevel data-text="ConsoleLogLevel"}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=14)*
@@ -1511,7 +1511,7 @@ Type: <code>int32</code>
         </tr>
 </table>
 
-### ContextError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ContextError}
+### ContextError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ContextError data-text="ContextError"}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=9)*
@@ -1526,7 +1526,7 @@ Type: <code>int32</code>
         </tr>
 </table>
 
-### FrameError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FrameError}
+### FrameError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FrameError data-text="FrameError"}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=66)*
@@ -1560,7 +1560,7 @@ Type: <code>int32</code>
         </tr>
 </table>
 
-### LoadUrlReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LoadUrlReason}
+### LoadUrlReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LoadUrlReason data-text="LoadUrlReason"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=139)*
@@ -1582,7 +1582,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### NavigationControllerError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NavigationControllerError}
+### NavigationControllerError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NavigationControllerError data-text="NavigationControllerError"}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=38)*
@@ -1604,7 +1604,7 @@ Type: <code>int32</code>
         </tr>
 </table>
 
-### PageType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PageType}
+### PageType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PageType data-text="PageType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=148)*
@@ -1626,7 +1626,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### PermissionState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PermissionState}
+### PermissionState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PermissionState data-text="PermissionState"}
 Type: <code>uint8</code>
 
 *Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=101)*
@@ -1648,7 +1648,7 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
-### PermissionType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PermissionType}
+### PermissionType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PermissionType data-text="PermissionType"}
 Type: <code>uint16</code>
 
 *Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=81)*
@@ -1682,7 +1682,7 @@ Type: <code>uint16</code>
         </tr>
 </table>
 
-### ReloadType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ReloadType}
+### ReloadType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ReloadType data-text="ReloadType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=130)*
@@ -1704,7 +1704,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### UrlRequestAction [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UrlRequestAction}
+### UrlRequestAction [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UrlRequestAction data-text="UrlRequestAction"}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=25)*

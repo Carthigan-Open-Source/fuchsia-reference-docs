@@ -423,7 +423,7 @@ changing display modes.</p>
 
 ## **ENUMS**
 
-### AlphaFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AlphaFormat}
+### AlphaFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AlphaFormat data-text="AlphaFormat"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=99)*
@@ -454,7 +454,7 @@ Blend function is: (src.RGB * src.A) + (dest.RGB * (1 - src.A))</p>
         </tr>
 </table>
 
-### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace}
+### ColorSpace [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpace data-text="ColorSpace"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=83)*
@@ -469,7 +469,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### MemoryType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MemoryType}
+### MemoryType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MemoryType data-text="MemoryType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.images/memory_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/memory_type.fidl;l=7)*
@@ -492,7 +492,7 @@ VkImportMemoryFuchsiaHandleInfoKHR wrapped in a VkMemoryAllocateInfo.</p>
         </tr>
 </table>
 
-### PixelFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PixelFormat}
+### PixelFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PixelFormat data-text="PixelFormat"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=7)*
@@ -574,7 +574,7 @@ Equivalent to Zircon <code>ABGR_8888</code> pixel format on little-endian arch.<
         </tr>
 </table>
 
-### Tiling [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Tiling}
+### Tiling [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Tiling data-text="Tiling"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=88)*
@@ -598,7 +598,7 @@ Equivalent to <code>VK_IMAGE_TILING_OPTIMAL</code>.</p>
         </tr>
 </table>
 
-### Transform [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Transform}
+### Transform [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Transform data-text="Transform"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=111)*

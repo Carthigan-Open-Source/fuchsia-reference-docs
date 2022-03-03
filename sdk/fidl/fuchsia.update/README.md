@@ -275,7 +275,7 @@ the <code>OnState()</code> requests in a timely manner.</p>
 
 ## **ENUMS**
 
-### CheckNotStartedReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CheckNotStartedReason}
+### CheckNotStartedReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CheckNotStartedReason data-text="CheckNotStartedReason"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=297)*
@@ -321,7 +321,7 @@ them.</p>
         </tr>
 </table>
 
-### Initiator [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Initiator}
+### Initiator [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Initiator data-text="Initiator"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=85)*
@@ -347,7 +347,7 @@ of the system.</p>
         </tr>
 </table>
 
-### InstallationDeferralReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InstallationDeferralReason}
+### InstallationDeferralReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InstallationDeferralReason data-text="InstallationDeferralReason"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=327)*

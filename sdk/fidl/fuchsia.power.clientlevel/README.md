@@ -100,7 +100,7 @@ connected <a class='link' href='#ClientType'>ClientType</a>.</li>
 
 ## **ENUMS**
 
-### ClientType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ClientType}
+### ClientType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ClientType data-text="ClientType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.power.clientlevel/clientlevel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.clientlevel/clientlevel.fidl;l=15)*

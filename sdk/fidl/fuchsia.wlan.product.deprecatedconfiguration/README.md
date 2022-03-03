@@ -49,7 +49,7 @@ new soft access point interfaces and notifies when the request is complete.</p>
 
 ## **ENUMS**
 
-### SuggestMacAddressError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SuggestMacAddressError}
+### SuggestMacAddressError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SuggestMacAddressError data-text="SuggestMacAddressError"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=10)*
