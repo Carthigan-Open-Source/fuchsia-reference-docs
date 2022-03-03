@@ -69,7 +69,7 @@ to acquire the given type of lock.</li>
 </table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=177)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=174)*
 
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
 
@@ -1116,17 +1116,7 @@ the intent to update the corresponding attribute.</li>
 
 <p>Watches a directory, receiving events of added messages on the
 watcher request channel.</p>
-<p>The <code>watcher</code> handle will send messages of the form:</p>
-<pre><code>struct {
-  uint8 event;
-  uint8 len;
-  char name[];
-};
-</code></pre>
-<p>Where names are NOT null-terminated.</p>
-<p>This API is unstable; in the future, watcher will be a <code>DirectoryWatcher</code> client.</p>
-<p>Mask specifies a bitmask of events to observe.
-Options must be zero; it is reserved.</p>
+<p>Options must be zero; it is reserved.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
 #### Request {#Directory.Watch_Request}
@@ -1136,7 +1126,7 @@ Options must be zero; it is reserved.</p>
         <tr>
             <td><code>mask</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#WatchMask'>WatchMask</a></code>
             </td>
         </tr>
         <tr>
@@ -1148,7 +1138,7 @@ Options must be zero; it is reserved.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>request&lt;<a class='link' href='#DirectoryWatcher'>DirectoryWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1167,7 +1157,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ## Directory1 {#Directory1}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=183)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=180)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 ### Clone {#Directory1.Clone}
@@ -1904,17 +1894,7 @@ the intent to update the corresponding attribute.</li>
 
 <p>Watches a directory, receiving events of added messages on the
 watcher request channel.</p>
-<p>The <code>watcher</code> handle will send messages of the form:</p>
-<pre><code>struct {
-  uint8 event;
-  uint8 len;
-  char name[];
-};
-</code></pre>
-<p>Where names are NOT null-terminated.</p>
-<p>This API is unstable; in the future, watcher will be a <code>DirectoryWatcher</code> client.</p>
-<p>Mask specifies a bitmask of events to observe.
-Options must be zero; it is reserved.</p>
+<p>Options must be zero; it is reserved.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
 #### Request {#Directory1.Watch_Request}
@@ -1924,7 +1904,7 @@ Options must be zero; it is reserved.</p>
         <tr>
             <td><code>mask</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#WatchMask'>WatchMask</a></code>
             </td>
         </tr>
         <tr>
@@ -1936,7 +1916,7 @@ Options must be zero; it is reserved.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>request&lt;<a class='link' href='#DirectoryWatcher'>DirectoryWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -2530,27 +2510,19 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 </table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=169)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=146)*
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
 filter which events they want to receive notifications for.</p>
-
-### OnEvent {#DirectoryWatcher.OnEvent}
-
-
-#### Request {#DirectoryWatcher.OnEvent_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>events</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr>
-</table>
-
+<p>The DirectoryWatcher will send messages of the form:</p>
+<pre><code>struct {
+  uint8 event;
+  uint8 len;
+  char name[];
+};
+</code></pre>
+<p>Where names are NOT null-terminated.</p>
 
 ## File {#File}
 *Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=14)*
@@ -7219,38 +7191,6 @@ assign rights on the new connection based on one of these modes.</p>
         </tr>
 </table>
 
-### WatchedEvent  {#WatchedEvent data-text="WatchedEvent"}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=158)*
-<p>WatchedEvent describes events returned from a DirectoryWatcher.</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="WatchedEvent.event">
-            <td><code>event</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="WatchedEvent.len">
-            <td><code>len</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="WatchedEvent.name">
-            <td><code>name</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[255]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ## **ENUMS**
 
 ### AdvisoryLockType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AdvisoryLockType}
@@ -7386,6 +7326,45 @@ The seek offset will be the current seek offset plus <code>offset</code> bytes.<
             <td><code>2</code></td>
             <td><p>Seek from the end of the file.
 The seek offset will be the file size plus <code>offset</code> bytes.</p>
+</td>
+        </tr>
+</table>
+
+### WatchEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchEvent}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=148)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WatchEvent.DELETED">
+<td><h3 id="WatchEvent.DELETED" class="add-link hide-from-toc">DELETED</h3></td>
+            <td><code>0</code></td>
+            <td><p>Indicates the directory being watched has been deleted.</p>
+</td>
+        </tr>
+        <tr id="WatchEvent.ADDED">
+<td><h3 id="WatchEvent.ADDED" class="add-link hide-from-toc">ADDED</h3></td>
+            <td><code>1</code></td>
+            <td><p>Indicates a node has been created (either new or moved) into a directory.</p>
+</td>
+        </tr>
+        <tr id="WatchEvent.REMOVED">
+<td><h3 id="WatchEvent.REMOVED" class="add-link hide-from-toc">REMOVED</h3></td>
+            <td><code>2</code></td>
+            <td><p>Identifies a node has been removed (either deleted or moved) from the directory.</p>
+</td>
+        </tr>
+        <tr id="WatchEvent.EXISTING">
+<td><h3 id="WatchEvent.EXISTING" class="add-link hide-from-toc">EXISTING</h3></td>
+            <td><code>3</code></td>
+            <td><p>Identifies a node already existed in the directory when watching started.</p>
+</td>
+        </tr>
+        <tr id="WatchEvent.IDLE">
+<td><h3 id="WatchEvent.IDLE" class="add-link hide-from-toc">IDLE</h3></td>
+            <td><code>4</code></td>
+            <td><p>Identifies that no more <code>EXISTING</code> events will be sent.</p>
 </td>
         </tr>
 </table>
@@ -9102,6 +9081,45 @@ May not be supplied with <code>PRIVATE_CLONE</code>.</p>
         </tr>
 </table>
 
+### WatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchMask}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=161)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WatchMask.DELETED">
+<td><h3 id="WatchMask.DELETED" class="add-link hide-from-toc">DELETED</h3></td>
+            <td>1</td>
+            <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WatchEvent.DELETED</code>.</p>
+</td>
+        </tr>
+        <tr id="WatchMask.ADDED">
+<td><h3 id="WatchMask.ADDED" class="add-link hide-from-toc">ADDED</h3></td>
+            <td>2</td>
+            <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WatchEvent.ADDED</code>.</p>
+</td>
+        </tr>
+        <tr id="WatchMask.REMOVED">
+<td><h3 id="WatchMask.REMOVED" class="add-link hide-from-toc">REMOVED</h3></td>
+            <td>4</td>
+            <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WatchEvent.REMOVED</code>.</p>
+</td>
+        </tr>
+        <tr id="WatchMask.EXISTING">
+<td><h3 id="WatchMask.EXISTING" class="add-link hide-from-toc">EXISTING</h3></td>
+            <td>8</td>
+            <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WatchEvent.EXISTING</code>.</p>
+</td>
+        </tr>
+        <tr id="WatchMask.IDLE">
+<td><h3 id="WatchMask.IDLE" class="add-link hide-from-toc">IDLE</h3></td>
+            <td>16</td>
+            <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WatchEvent.IDLE</code>.</p>
+</td>
+        </tr>
+</table>
+
 ## **CONSTANTS**
 
 <table>
@@ -9535,105 +9553,6 @@ on the expected behavior for clients.</p>
         <tr id="R_STAR_DIR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=50">R_STAR_DIR</a></td>
             <td><p>Alias for directory permission alias r*</p>
-</td>
-        </tr>
-        <tr id="WATCH_EVENT_ADDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=135">WATCH_EVENT_ADDED</a></td>
-                <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Indicates a node has been created (either new or moved) into a directory.</p>
-</td>
-        </tr>
-        <tr id="WATCH_EVENT_DELETED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=133">WATCH_EVENT_DELETED</a></td>
-                <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Indicates the directory being watched has been deleted.</p>
-</td>
-        </tr>
-        <tr id="WATCH_EVENT_EXISTING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=139">WATCH_EVENT_EXISTING</a></td>
-                <td>
-                    <code>3</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Identifies a node already existed in the directory when watching started.</p>
-</td>
-        </tr>
-        <tr id="WATCH_EVENT_IDLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=141">WATCH_EVENT_IDLE</a></td>
-                <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Identifies that no more <code>WATCH_EVENT_EXISTING</code> events will be sent.</p>
-</td>
-        </tr>
-        <tr id="WATCH_EVENT_REMOVED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=137">WATCH_EVENT_REMOVED</a></td>
-                <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Identifies a node has been removed (either deleted or moved) from the directory.</p>
-</td>
-        </tr>
-        <tr id="WATCH_MASK_ADDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=146">WATCH_MASK_ADDED</a></td>
-                <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WATCH_EVENT_ADDED</code>.</p>
-</td>
-        </tr>
-        <tr id="WATCH_MASK_ALL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=154">WATCH_MASK_ALL</a></td>
-                <td>
-                    <code>31</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Used by <code>Directory.Watch</code>. Requests transmission of all watcher events.</p>
-</td>
-        </tr>
-        <tr id="WATCH_MASK_DELETED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=144">WATCH_MASK_DELETED</a></td>
-                <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WATCH_EVENT_DELETED</code>.</p>
-</td>
-        </tr>
-        <tr id="WATCH_MASK_EXISTING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=150">WATCH_MASK_EXISTING</a></td>
-                <td>
-                    <code>8</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WATCH_EVENT_EXISTING</code>.</p>
-</td>
-        </tr>
-        <tr id="WATCH_MASK_IDLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=152">WATCH_MASK_IDLE</a></td>
-                <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WATCH_EVENT_IDLE</code>.</p>
-</td>
-        </tr>
-        <tr id="WATCH_MASK_REMOVED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=148">WATCH_MASK_REMOVED</a></td>
-                <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Used by <code>Directory.Watch</code>. Requests transmission of <code>WATCH_EVENT_REMOVED</code>.</p>
 </td>
         </tr>
         <tr id="W_STAR_DIR">
