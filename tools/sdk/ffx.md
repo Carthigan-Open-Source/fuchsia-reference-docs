@@ -3256,7 +3256,6 @@ __Commands:__
 
   filter            commands for packet filter
   if                commands for network interfaces
-  ip-fwd            commands for IP forwarding
   log               commands for logging
   neigh             commands for neighbor tables
   route             commands for routing tables
@@ -7568,69 +7567,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --json            format output as JSON
-  --help            display usage information
-
-```
-
-### ip-fwd
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net ip-fwd <command> [<args>]
-
-commands for IP forwarding
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  disable           disables IP forwarding
-  enable            enables IP forwarding
-
-```
-
-#### disable
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net ip-fwd disable
-
-disables IP forwarding
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-#### enable
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net ip-fwd enable
-
-enables IP forwarding
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
   --help            display usage information
 
 ```
