@@ -3509,13 +3509,13 @@ between operations.</p>
         </tr>
 </table>
 
-### Truncate {#File.Truncate}
+### TruncateDeprecatedUseResize {#File.TruncateDeprecatedUseResize}
 
 <p>Shrinks the file size to 'length' bytes.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
-
-#### Request {#File.Truncate_Request}
+<p><b>DEPRECATED </b>- replaced by File2.Resize</p>
+#### Request {#File.TruncateDeprecatedUseResize_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -3528,7 +3528,7 @@ between operations.</p>
 </table>
 
 
-#### Response {#File.Truncate_Response}
+#### Response {#File.TruncateDeprecatedUseResize_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -4480,13 +4480,13 @@ between operations.</p>
         </tr>
 </table>
 
-### Truncate {#File1.Truncate}
+### TruncateDeprecatedUseResize {#File1.TruncateDeprecatedUseResize}
 
 <p>Shrinks the file size to 'length' bytes.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
-
-#### Request {#File1.Truncate_Request}
+<p><b>DEPRECATED </b>- replaced by File2.Resize</p>
+#### Request {#File1.TruncateDeprecatedUseResize_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -4499,7 +4499,7 @@ between operations.</p>
 </table>
 
 
-#### Response {#File1.Truncate_Response}
+#### Response {#File1.TruncateDeprecatedUseResize_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
