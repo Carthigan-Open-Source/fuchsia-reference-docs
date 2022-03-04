@@ -9704,7 +9704,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundle get [<product_bundle_name>]
+Usage: ffx product-bundle get [<product_bundle_name>] [--verbose]
 
 Retrieve image data.
 
@@ -9718,6 +9718,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --verbose         display list of downloaded files and other details.
   --help            display usage information
 
 ```
