@@ -9678,7 +9678,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundle create -p <packages> -i <images> -m <multiboot-bin> -b <build-info> -f <flash-manifest> [-o <out>]
+Usage: ffx product-bundle create -t <types> -p <packages> -i <images> [-m <multiboot-bin>] [-d <device-name>] [-k <disk-image>] [-z <zbi>] -b <build-info> [-f <flash-manifest>] [-o <out>]
 
 Create product bundle manifest file.
 
@@ -9688,10 +9688,14 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -t, --types       is this product_bundle.json for emulator or flash.
   -p, --packages    location of packages directory.
   -i, --images      location of images directory.
   -m, --multiboot-bin
                     path to multiboot.bin file.
+  -d, --device-name device_spec name.
+  -k, --disk-image  path to fvm.blk file.
+  -z, --zbi         path to fuchsia.zbi file.
   -b, --build-info  path to build_info.json file.
   -f, --flash-manifest
                     path to flash manifest file.
