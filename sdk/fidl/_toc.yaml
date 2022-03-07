@@ -55,6 +55,8 @@ toc:
     path: /reference/fidl/fuchsia.component
   - title: fuchsia.component.decl
     path: /reference/fidl/fuchsia.component.decl
+  - title: fuchsia.component.resolution
+    path: /reference/fidl/fuchsia.component.resolution
   - title: fuchsia.component.runner
     path: /reference/fidl/fuchsia.component.runner
   - title: fuchsia.component.test
