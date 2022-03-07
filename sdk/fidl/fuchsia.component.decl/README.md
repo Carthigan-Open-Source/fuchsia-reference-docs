@@ -1601,7 +1601,6 @@ https://fuchsia.dev/fuchsia-src/glossary#runner</p>
             </td>
             <td><p>The name of the runner to use to run the component. Must match a
 <code>RunnerRegistration</code> in the component's environment.</p>
-<p>This may be absent if a <code>UseRunnerDecl</code> is set instead.</p>
 </td>
         </tr>
         <tr id="Program.info">
@@ -1615,6 +1614,11 @@ component manager provides the contents of this dictionary to the runner
 when executing this program.</p>
 <p>For instance, this might contain a path to the program's executable
 image, or program arguments.</p>
+<ul>
+<li>The keys represent namespaced properties, delimited by &quot;.&quot;.</li>
+<li>Properties may be nested in values, but only in the case of an object
+vector.</li>
+</ul>
 </td>
         </tr>
 </table>
