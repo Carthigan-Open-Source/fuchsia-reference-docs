@@ -1722,14 +1722,14 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug core <minidump> [<zxdb_args...>]
+Usage: ffx debug core [<minidump>] [--zxdb-args <zxdb-args...>]
 
 start the debugger and open a minidump
 
 Positional Arguments:
-  minidump          minidump.dmp file to open
-  zxdb_args         extra arguments passed to zxdb. Any arguments starting with
-                    "-" must be after a "--" separator.
+  minidump          minidump.dmp file to open. If left empty, the tool will list
+                    available minidumps on the device and ask for a choice to
+                    open.
 
 ```
 
@@ -1737,6 +1737,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --zxdb-args       extra arguments passed to zxdb.
   --help            display usage information
 
 ```
