@@ -660,12 +660,14 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component knock <selector>
+Usage: ffx component knock <moniker> <service> [--node <node>]
 
 Connects to a capability described by a given selector
 
 Positional Arguments:
-  selector
+  moniker           the component's moniker. Example: `/core/appmgr`.
+  service           the service to knock. Example: `fuchsia.hwinfo.Product`. Can
+                    be a wildcard `*` if it matches exactly one service.
 
 ```
 
@@ -673,20 +675,20 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --node            the namespace, also called node selector. Correspond to the
+                    routing terminology used in the component manifest. One of
+                    ['in', 'out', 'expose']. Defaults to 'out'
   --help            display usage information
 
 Examples:
   To connect to a service:
   
-      $ ffx component knock 'core/appmgr:out:fuchsia.hwinfo.Product'
+      $ ffx component knock /core/appmgr fuchsia.hwinfo.Product --node out
 
 Notes:
   Knock verifies the existence of a capability by attempting to connect to it.
-  The command expects a <selector> with the following format:
   
-  `<component moniker>:(in|out|exposed)[:<service name>].`
-  
-  Note that wildcards can be used but must match exactly one service.
+  Note that wildcards can be used for the service parameter but must match exactly one service.
   
   `ffx component select` can be used to explore the component
   topology and find the correct selector for use in this command.
