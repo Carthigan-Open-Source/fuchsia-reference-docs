@@ -387,7 +387,7 @@ destroyed.</p>
 
 ### OnError {#Flatland.OnError}
 
-<p>If an error occurrs after a <a class='link' href='#Present'>Present</a>, an <code>OnError</code> event will fire with associated
+<p>If an error occurs after a <a class='link' href='#Present'>Present</a>, an <code>OnError</code> event will fire with associated
 information.</p>
 <p>FlatlandErrors will close the connection with the client.</p>
 <ul>
