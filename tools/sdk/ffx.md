@@ -2735,7 +2735,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--start-up-args-template <start-up-args-template>] [-s <startup-timeout>] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [-s <startup-timeout>] [-V]
 
 Start the Fuchsia emulator.
 
@@ -2755,6 +2755,9 @@ __Options:__
                     disable acceleration, "hyper" to use the host's hypervisor
                     interface (KVM on Linux and HVF on MacOS), or "auto" to use
                     the hypervisor if detected. The default value is "auto".
+  --config          specify a configuration file to populate the command line
+                    flags for the emulator. Defaults to a Handlebars config
+                    specified in the Product Bundle manifest.
   --console         launch the emulator in serial console mode. This redirects
                     the virtual serial port to the host's input/output streams,
                     then maintains a connection to those streams rather than
@@ -2800,10 +2803,6 @@ __Options:__
                     <portname>:<port>". The <portname> must be one of those
                     specified in the virtual device specification. This flag may
                     be repeated for multiple port mappings.
-  --start-up-args-template
-                    specify a template file to populate the command line flags
-                    for the emulator. Defaults to a Handlebars template
-                    specified in the Product Bundle manifest.
   -s, --startup-timeout
                     the maximum time (in seconds) to wait on an emulator to boot
                     before returning control to the user. A value of 0 will skip
