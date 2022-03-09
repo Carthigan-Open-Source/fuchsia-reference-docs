@@ -228,7 +228,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly create-system --images <images> --outdir <outdir> [--gendir <gendir>]
+Usage: ffx assembly create-system --image-assembly-config <image-assembly-config> --images <images> --outdir <outdir> [--gendir <gendir>] [--base-package-name <base-package-name>]
 
 create the system images.
 
@@ -238,10 +238,17 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --image-assembly-config
+                    the configuration file that specifies the packages,
+                    binaries, and settings specific to the product being
+                    assembled.
   --images          the configuration file that specifies which images to
                     generate and how.
   --outdir          the directory to write assembled outputs to.
   --gendir          the directory to write generated intermediate files to.
+  --base-package-name
+                    name to give the Base Package. This is useful if you must
+                    publish multiple base packages to the same TUF repository.
   --help            display usage information
 
 ```
