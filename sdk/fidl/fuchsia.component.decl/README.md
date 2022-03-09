@@ -1247,7 +1247,7 @@ required iff <code>source == self</code>.</p>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
             </td>
-            <td><p>The dependency type this offer represents. A component which recieves a
+            <td><p>The dependency type this offer represents. A component which receives a
 weak offer must support the offered capability being unavailable at any
 point.</p>
 </td>
@@ -1374,7 +1374,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
             </td>
-            <td><p>The dependency type this offer represents. A component which recieves a
+            <td><p>The dependency type this offer represents. A component which receives a
 weak offer must support the offered capability being unavailable at any
 point.</p>
 </td>

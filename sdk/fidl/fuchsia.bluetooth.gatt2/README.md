@@ -1506,7 +1506,7 @@ Default: <code>MAX_VALUE_LENGTH</code></p>
 
 
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=9)*
-<p>Wrapper around a possible truncated value recieved from the server.</p>
+<p>Wrapper around a possible truncated value received from the server.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>

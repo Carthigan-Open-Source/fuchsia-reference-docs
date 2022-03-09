@@ -13,7 +13,7 @@
 ### Notify {#Provider.Notify}
 
 <p>Notifies the config provider of the config status.</p>
-<p><code>processed</code>: <code>true</code> if successfully recieved and processed
+<p><code>processed</code>: <code>true</code> if successfully received and processed
 <code>retry</code>: If <code>processed</code> is <code>false</code> config provider determines if a retry
 is appropriate.</p>
 
