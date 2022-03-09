@@ -10,7 +10,7 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [-t <target>] [-T <timeout>] [<command>] [<args>]
+Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [-t <target>] [-T <timeout>] [-l <log-level>] [<command>] [<args>]
 
 Fuchsia's developer tool
 
@@ -27,6 +27,14 @@ __Options:__
                     available formats: "json"
   -t, --target      apply operations across single or multiple targets
   -T, --timeout     override default proxy timeout
+  -l, --log-level   sets the log level for ffx output. This can be set to
+                    anything supported by `simplelog::LevelFilter`, which
+                    includes "Off", "Error", "Warn", "Info", "Debug", "Trace",
+                    in order of verbosity. If set to "Info", for example, this
+                    will print everything else behind it in verbosity, which
+                    includes "Warn", and "Error". This can be set in `ffx
+                    config` under "log.level" if you wish to preserve this
+                    between `ffx` invocations.
   --help            display usage information
 
 ```
