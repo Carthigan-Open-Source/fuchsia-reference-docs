@@ -236,7 +236,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly create-system --image-assembly-config <image-assembly-config> --images <images> --outdir <outdir> [--gendir <gendir>] [--base-package-name <base-package-name>]
+Usage: ffx assembly create-system --image-assembly-config <image-assembly-config> --images <images> --outdir <outdir> [--gendir <gendir>] [--base-package-name <base-package-name>] [--mode <mode>]
 
 create the system images.
 
@@ -257,6 +257,7 @@ __Options:__
   --base-package-name
                     name to give the Base Package. This is useful if you must
                     publish multiple base packages to the same TUF repository.
+  --mode            mode indicating where to place packages.
   --help            display usage information
 
 ```
