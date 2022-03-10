@@ -90,7 +90,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListener {#LogListener}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=192)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=186)*
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 <p><b>DEPRECATED </b></p>
 ### Done {#LogListener.Done}
@@ -134,7 +134,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=203)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=197)*
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
 ### Done {#LogListenerSafe.Done}
@@ -234,23 +234,6 @@ the socket.</p>
         </tr>
 </table>
 
-
-### OnInterestChanged {#LogSink.OnInterestChanged}
-
-<p>Use OnRegisterInterest instead.</p>
-<p><b>DEPRECATED </b></p>
-
-#### Response {#LogSink.OnInterestChanged_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>interest</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Interest'>Interest</a></code>
-            </td>
-        </tr>
-</table>
 
 ### OnRegisterInterest {#LogSink.OnRegisterInterest}
 
@@ -637,7 +620,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
         <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=188">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=182">MAX_LOG_MANY_SIZE_BYTES</a></td>
                 <td>
                     <code>16384</code>
                 </td>
