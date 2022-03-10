@@ -676,7 +676,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component knock <moniker> <service> [--node <node>]
+Usage: ffx component knock <moniker> <service> [--node <node>] [--timeout <timeout>]
 
 Connects to a capability described by a given selector
 
@@ -694,6 +694,8 @@ __Options:__
   --node            the namespace, also called node selector. Correspond to the
                     routing terminology used in the component manifest. One of
                     ['in', 'out', 'expose']. Defaults to 'out'
+  --timeout         the time in seconds to wait when status is SHOULD_WAIT
+                    before assuming success. Defaults to 5 second.
   --help            display usage information
 
 Examples:
