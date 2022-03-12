@@ -90,7 +90,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListener {#LogListener}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=186)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=185)*
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 <p><b>DEPRECATED </b></p>
 ### Done {#LogListener.Done}
@@ -134,7 +134,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=197)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=196)*
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
 ### Done {#LogListenerSafe.Done}
@@ -424,7 +424,7 @@ count.</p>
 </table>
 
 ### LogSink_WaitForInterestChange_Response  {#LogSink_WaitForInterestChange_Response data-text="LogSink_WaitForInterestChange_Response"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=157)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=156)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -539,7 +539,7 @@ printable logs.</p>
 ## **UNIONS**
 
 ### LogSink_WaitForInterestChange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LogSink_WaitForInterestChange_Result data-text="LogSink_WaitForInterestChange_Result"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=157)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=156)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LogSink_WaitForInterestChange_Result.response">
@@ -620,7 +620,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
         <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=182">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=181">MAX_LOG_MANY_SIZE_BYTES</a></td>
                 <td>
                     <code>16384</code>
                 </td>
