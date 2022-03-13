@@ -29,6 +29,8 @@ toc:
     path: /reference/fidl/fuchsia.bluetooth.sys
   - title: fuchsia.buildinfo
     path: /reference/fidl/fuchsia.buildinfo
+  - title: fuchsia.buildinfo.test
+    path: /reference/fidl/fuchsia.buildinfo.test
   - title: fuchsia.camera
     path: /reference/fidl/fuchsia.camera
   - title: fuchsia.camera2

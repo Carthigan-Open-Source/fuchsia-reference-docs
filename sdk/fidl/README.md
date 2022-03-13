@@ -61,6 +61,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.buildinfo.test/index">fuchsia.buildinfo.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.camera/index">fuchsia.camera</a></td>
     <td></td>
 </tr>
