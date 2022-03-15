@@ -4502,46 +4502,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: ddk-runcompatibilityhook-test
-  path: //src/devices/tests/ddk-runcompatibilityhook
-  short_description: Driver Framework run compatibility test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: ddk-runcompatibilityhook-test
-  path: //src/devices/tests/ddk-runcompatibilityhook
-  short_description: Driver Framework run compatibility test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: ddk-runcompatibilityhook-test-child
-  path: //src/devices/tests/ddk-runcompatibilityhook
-  short_description: Driver Framework run compatibility test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: ddk-runcompatibilityhook-test-child
-  path: //src/devices/tests/ddk-runcompatibilityhook
-  short_description: Driver Framework run compatibility test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: test-driver
   path: //src/devices/tests/device-watcher
   short_description: Driver Framework device watcher test driver
