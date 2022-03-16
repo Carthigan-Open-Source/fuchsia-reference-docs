@@ -4,6 +4,7 @@
 # fuchsia.settings.policy
 
 
+
 ## **PROTOCOLS**
 
 ## VolumePolicyController {#VolumePolicyController}
@@ -111,6 +112,7 @@ and active policies for the property.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### VolumePolicyController_AddPolicy_Response  {#VolumePolicyController_AddPolicy_Response data-text="VolumePolicyController_AddPolicy_Response"}
@@ -132,6 +134,7 @@ and active policies for the property.</p>
 *Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=51)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -214,6 +217,7 @@ documentation of the MAX volume transform for more information.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -302,6 +306,7 @@ transforms applied to it.</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -393,6 +398,7 @@ the volume level to clamp the audio stream to.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 

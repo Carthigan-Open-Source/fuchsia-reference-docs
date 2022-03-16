@@ -4,6 +4,7 @@
 # fuchsia.component
 
 
+
 ## **PROTOCOLS**
 
 ## Binder {#Binder}
@@ -248,6 +249,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Realm_CreateChild_Response  {#Realm_CreateChild_Response data-text="Realm_CreateChild_Response"}
@@ -269,6 +271,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 *Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=52)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -356,6 +359,7 @@ or one of the handles provided to the call had insufficient rights.</p>
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### CreateChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateChildArgs data-text="CreateChildArgs"}
@@ -407,6 +411,7 @@ the child component is being created must specify
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -499,6 +504,7 @@ the child component is being created must specify
 </table>
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -585,6 +591,7 @@ to a component. This is merely a limit for a single invocation of the
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

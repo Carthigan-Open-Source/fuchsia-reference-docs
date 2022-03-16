@@ -4,6 +4,7 @@
 # fuchsia.hardware.light
 
 
+
 ## **PROTOCOLS**
 
 ## Light {#Light}
@@ -549,6 +550,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### GroupInfo  {#GroupInfo data-text="GroupInfo"}
@@ -786,6 +788,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### Capability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Capability data-text="Capability"}
@@ -844,6 +847,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **UNIONS**
@@ -1155,6 +1159,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

@@ -4,6 +4,7 @@
 # fuchsia.ui.brightness
 
 
+
 ## **PROTOCOLS**
 
 ## ColorAdjustmentHandler {#ColorAdjustmentHandler}
@@ -215,6 +216,7 @@ This call implements the Hanging Get protocol.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### BrightnessPoint  {#BrightnessPoint data-text="BrightnessPoint"}
@@ -275,6 +277,7 @@ The ambient_lux values must be monotonically increasing.</p>
 </table>
 
 
+
 ## **TABLES**
 
 ### ColorAdjustmentTable  {#ColorAdjustmentTable data-text="ColorAdjustmentTable"}
@@ -297,6 +300,7 @@ This field may be omitted to disable color adjustment.</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -321,6 +325,7 @@ This field may be omitted to disable color adjustment.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 

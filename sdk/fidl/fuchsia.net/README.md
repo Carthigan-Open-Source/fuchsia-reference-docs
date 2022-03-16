@@ -5,6 +5,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### Ipv4Address  {#Ipv4Address data-text="Ipv4Address"}
@@ -206,6 +207,7 @@ For Ipv6, prefix_len must be in the range [0, 128].</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### IpVersion [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#IpVersion data-text="IpVersion"}
@@ -227,6 +229,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **UNIONS**
@@ -308,6 +311,7 @@ through NDP messages.</p>
 </table>
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -323,6 +327,7 @@ through NDP messages.</p>
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

@@ -4,6 +4,7 @@
 # fuchsia.ui.policy
 
 
+
 ## **PROTOCOLS**
 
 ## DeviceListenerRegistry {#DeviceListenerRegistry}
@@ -259,6 +260,7 @@ Each call to <code>PresentView</code> creates a new <code>Presentation</code>. H
             </td>
         </tr>
 </table>
+
 
 
 

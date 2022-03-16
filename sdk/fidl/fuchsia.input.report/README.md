@@ -4,6 +4,7 @@
 # fuchsia.input.report
 
 
+
 ## **PROTOCOLS**
 
 ## InputDevice {#InputDevice}
@@ -200,6 +201,7 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Axis  {#Axis data-text="Axis"}
@@ -391,6 +393,7 @@ E.g: Nanometers would have type METERS and exponent -9.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -847,6 +850,7 @@ will be greater than 0xFFFF, which is the max HID VendorId.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -1960,6 +1964,7 @@ to the device.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### InputDevice_GetFeatureReport_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InputDevice_GetFeatureReport_Result data-text="InputDevice_GetFeatureReport_Result"}
@@ -2071,6 +2076,7 @@ to the device.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

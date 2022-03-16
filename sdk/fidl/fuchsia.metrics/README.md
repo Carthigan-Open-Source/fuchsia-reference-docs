@@ -15,6 +15,7 @@ project. Then you log Events as they occur, using the Log*() methods on it.</p>
 <p>The default implementation of this service in Fuchsia is Cobalt. For more
 details on how to use these interfaces with Cobalt, see README.md.</p>
 
+
 ## **PROTOCOLS**
 
 ## MetricEventLogger {#MetricEventLogger}
@@ -360,6 +361,7 @@ using this interface.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### CustomEventValue  {#CustomEventValue data-text="CustomEventValue"}
@@ -452,6 +454,7 @@ dimensions.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status data-text="Status"}
@@ -500,6 +503,7 @@ Events at this time. Try again later. This condition should be rare.</p>
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### ProjectSpec  {#ProjectSpec data-text="ProjectSpec"}
@@ -530,6 +534,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -617,6 +622,7 @@ LogIntegerHistogram().</p>
 </table>
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -677,6 +683,7 @@ event.</p>
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

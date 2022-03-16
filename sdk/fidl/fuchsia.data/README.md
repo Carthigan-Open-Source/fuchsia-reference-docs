@@ -5,6 +5,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### DictionaryEntry  {#DictionaryEntry data-text="DictionaryEntry"}
@@ -32,6 +33,7 @@
 </table>
 
 
+
 ## **TABLES**
 
 ### Dictionary  {#Dictionary data-text="Dictionary"}
@@ -52,6 +54,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
             <td></td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -85,6 +88,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

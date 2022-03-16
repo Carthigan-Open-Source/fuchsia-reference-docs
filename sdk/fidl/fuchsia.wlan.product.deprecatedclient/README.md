@@ -4,6 +4,7 @@
 # fuchsia.wlan.product.deprecatedclient
 
 
+
 ## **PROTOCOLS**
 
 ## DeprecatedClient {#DeprecatedClient}
@@ -30,6 +31,7 @@
             </td>
         </tr>
 </table>
+
 
 ## **STRUCTS**
 
@@ -80,6 +82,7 @@
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 

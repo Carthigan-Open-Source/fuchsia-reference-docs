@@ -4,6 +4,7 @@
 # fuchsia.web
 
 
+
 ## **PROTOCOLS**
 
 ## Context {#Context}
@@ -1363,6 +1364,7 @@ the acknowledgement callback is invoked.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **STRUCTS**
 
 ### Context_GetRemoteDebuggingPort_Response  {#Context_GetRemoteDebuggingPort_Response data-text="Context_GetRemoteDebuggingPort_Response"}
@@ -1425,6 +1427,7 @@ the acknowledgement callback is invoked.</p>
 <p>Empty struct used in NavigationDecision for actions that don't hav any arguments.</p>
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -1724,6 +1727,7 @@ Type: <code>int32</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -2706,6 +2710,7 @@ Requests are allowed by default.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Context_GetRemoteDebuggingPort_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Context_GetRemoteDebuggingPort_Result data-text="Context_GetRemoteDebuggingPort_Result"}
@@ -2967,6 +2972,7 @@ Requests are allowed by default.</p>
         </tr>
 </table>
 
+
 ## **BITS**
 
 ### ContextFeatureFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ContextFeatureFlags}
@@ -3178,6 +3184,7 @@ yet, so it is not too late to cancel it.</p>
         </tr>
 </table>
 
+
 ## **CONSTANTS**
 
 <table>
@@ -3231,6 +3238,7 @@ yet, so it is not too late to cancel it.</p>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

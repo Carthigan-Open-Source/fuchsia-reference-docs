@@ -4,6 +4,7 @@
 # fuchsia.ui.scenic
 
 
+
 ## **PROTOCOLS**
 
 ## Scenic {#Scenic}
@@ -534,6 +535,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 *Defined in [fuchsia.ui.scenic/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/snapshot.fidl;l=8)*
 <p>Defines an interface to take view snapshots.</p>
 
+
 ## **STRUCTS**
 
 ### ScreenshotData [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotData data-text="ScreenshotData"}
@@ -561,6 +563,7 @@ struct.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 
 ## **TABLES**
@@ -703,6 +706,7 @@ Optional.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Command [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Command data-text="Command"}
@@ -772,6 +776,7 @@ Optional.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

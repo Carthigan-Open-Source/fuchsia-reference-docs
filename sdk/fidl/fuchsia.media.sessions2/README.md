@@ -4,6 +4,7 @@
 # fuchsia.media.sessions2
 
 
+
 ## **PROTOCOLS**
 
 ## ActiveSession {#ActiveSession}
@@ -825,6 +826,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **STRUCTS**
 
 ### ImageSizeVariant  {#ImageSizeVariant data-text="ImageSizeVariant"}
@@ -858,6 +860,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -1039,6 +1042,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -1409,6 +1413,7 @@ session is not active.</p>
 </table>
 
 
+
 ## **BITS**
 
 ### PlayerCapabilityFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlayerCapabilityFlags}
@@ -1489,6 +1494,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 
 ## **TYPE ALIASES**

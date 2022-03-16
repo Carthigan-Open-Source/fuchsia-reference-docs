@@ -5,6 +5,7 @@
 
 <h1>Library Overview</h1>
 
+
 ## **PROTOCOLS**
 
 ## AdvisoryLocking {#AdvisoryLocking}
@@ -6513,6 +6514,7 @@ the intent to update the corresponding attribute.</li>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### AdvisoryLockRange  {#AdvisoryLockRange data-text="AdvisoryLockRange"}
@@ -7191,6 +7193,7 @@ assign rights on the new connection based on one of these modes.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### AdvisoryLockType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AdvisoryLockType data-text="AdvisoryLockType"}
@@ -7368,6 +7371,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -7993,6 +7997,7 @@ node connection.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### AdvisoryLocking_AdvisoryLock_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AdvisoryLocking_AdvisoryLock_Result data-text="AdvisoryLocking_AdvisoryLock_Result"}
@@ -8566,6 +8571,7 @@ connection speaks the <a class='link' href='#Pipe'>Pipe</a> protocol.</p>
         </tr>
 </table>
 
+
 ## **BITS**
 
 ### ConnectionFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectionFlags}
@@ -9120,6 +9126,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+
 ## **CONSTANTS**
 
 <table>
@@ -9566,6 +9573,7 @@ on the expected behavior for clients.</p>
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

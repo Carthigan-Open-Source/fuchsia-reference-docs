@@ -4,6 +4,7 @@
 # fuchsia.inspect
 
 
+
 ## **PROTOCOLS**
 
 ## Tree {#Tree}
@@ -117,6 +118,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 
 
 
+
 ## **TABLES**
 
 ### TreeContent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TreeContent data-text="TreeContent"}
@@ -137,6 +139,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 </td>
         </tr>
 </table>
+
 
 
 
@@ -163,6 +166,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

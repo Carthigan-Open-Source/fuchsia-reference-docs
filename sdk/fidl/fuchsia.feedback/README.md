@@ -4,6 +4,7 @@
 # fuchsia.feedback
 
 
+
 ## **PROTOCOLS**
 
 ## ComponentDataRegister {#ComponentDataRegister}
@@ -356,6 +357,7 @@ components are interested in knowing why the system just rebooted.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Annotation  {#Annotation data-text="Annotation"}
@@ -436,6 +438,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -572,6 +575,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -1048,6 +1052,7 @@ separately to index or augment them so we provide them separately as well.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### CrashReporter_File_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#CrashReporter_File_Result data-text="CrashReporter_File_Result"}
@@ -1106,6 +1111,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 </td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

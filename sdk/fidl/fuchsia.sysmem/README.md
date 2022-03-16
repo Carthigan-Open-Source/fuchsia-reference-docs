@@ -4,6 +4,7 @@
 # fuchsia.sysmem
 
 
+
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
@@ -1177,6 +1178,7 @@ server propagation of zx_status_t failures</li>
             </td>
         </tr>
 </table>
+
 
 ## **STRUCTS**
 
@@ -2456,6 +2458,7 @@ BufferMemorySettings.size_bytes before the end of the VMO.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### CoherencyDomain [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CoherencyDomain data-text="CoherencyDomain"}
@@ -2779,6 +2782,7 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 </table>
 
 
+
 ## **UNIONS**
 
 ### SecureMem_GetPhysicalSecureHeaps_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_GetPhysicalSecureHeaps_Result data-text="SecureMem_GetPhysicalSecureHeaps_Result"}
@@ -2824,6 +2828,7 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

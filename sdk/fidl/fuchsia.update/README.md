@@ -4,6 +4,7 @@
 # fuchsia.update
 
 
+
 ## **PROTOCOLS**
 
 ## AttemptsMonitor {#AttemptsMonitor}
@@ -266,12 +267,14 @@ the <code>OnState()</code> requests in a timely manner.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **STRUCTS**
 
 ### Manager_CheckNow_Response  {#Manager_CheckNow_Response data-text="Manager_CheckNow_Response"}
 *Defined in [fuchsia.update/update.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update/update.fidl;l=33)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -366,6 +369,7 @@ be installed.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -600,6 +604,7 @@ not attempt to inspect this value, it is for display purposes only.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Manager_CheckNow_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Manager_CheckNow_Result data-text="Manager_CheckNow_Result"}
@@ -739,6 +744,7 @@ this time due to policy restrictions.</p>
 </td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

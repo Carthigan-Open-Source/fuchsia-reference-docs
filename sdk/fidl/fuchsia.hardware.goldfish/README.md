@@ -4,6 +4,7 @@
 # fuchsia.hardware.goldfish
 
 
+
 ## **PROTOCOLS**
 
 ## AddressSpaceChildDriver {#AddressSpaceChildDriver}
@@ -789,6 +790,7 @@ Once the command ends, <code>event</code> will signal its peer.</p>
 </table>
 
 
+
 ## **STRUCTS**
 
 ### AddressSpaceChildDriverPingMessage  {#AddressSpaceChildDriverPingMessage data-text="AddressSpaceChildDriverPingMessage"}
@@ -907,6 +909,7 @@ drivers.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### AddressSpaceChildDriverType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddressSpaceChildDriverType data-text="AddressSpaceChildDriverType"}
@@ -981,6 +984,7 @@ defined using their format definitions in GL headers.</p>
             <td></td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -1147,6 +1151,7 @@ bit, this argument is ignored.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### ControlDevice_CreateBuffer2_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ControlDevice_CreateBuffer2_Result data-text="ControlDevice_CreateBuffer2_Result"}
@@ -1214,6 +1219,7 @@ bit, this argument is ignored.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

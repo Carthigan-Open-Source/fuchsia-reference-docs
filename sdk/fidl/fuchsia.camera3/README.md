@@ -4,6 +4,7 @@
 # fuchsia.camera3
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -556,6 +557,7 @@ the new resolution.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Configuration  {#Configuration data-text="Configuration"}
@@ -685,6 +687,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### Orientation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Orientation data-text="Orientation"}
@@ -746,6 +749,7 @@ illustrating the orientation of the stream's encoded data.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -877,6 +881,7 @@ reflecting the native resolution specified by |image_format|.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### WatchDevicesEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#WatchDevicesEvent data-text="WatchDevicesEvent"}
@@ -911,6 +916,7 @@ reflecting the native resolution specified by |image_format|.</p>
 </td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**
@@ -958,6 +964,7 @@ reflecting the native resolution specified by |image_format|.</p>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

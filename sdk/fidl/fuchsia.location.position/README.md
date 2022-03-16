@@ -5,6 +5,7 @@
 
 <p>Protocols and types related to positions.</p>
 
+
 ## **PROTOCOLS**
 
 ## EmergencyProvider {#EmergencyProvider}
@@ -33,6 +34,7 @@ controls than more general location services.</p>
             </td>
         </tr>
 </table>
+
 
 ## **STRUCTS**
 
@@ -90,6 +92,7 @@ within <code>extras</code>.</p>
 </table>
 
 
+
 ## **TABLES**
 
 ### PositionExtras  {#PositionExtras data-text="PositionExtras"}
@@ -122,6 +125,7 @@ motion compensation.</p>
             <td></td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 

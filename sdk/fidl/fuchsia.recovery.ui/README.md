@@ -4,6 +4,7 @@
 # fuchsia.recovery.ui
 
 
+
 ## **PROTOCOLS**
 
 ## FactoryResetCountdown {#FactoryResetCountdown}
@@ -33,6 +34,7 @@ call per connection and then on change after that.</p>
             </td>
         </tr>
 </table>
+
 
 
 

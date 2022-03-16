@@ -4,6 +4,7 @@
 # fuchsia.ui.activity
 
 
+
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
@@ -165,6 +166,7 @@ passed to EndOngoingActivity.
 &lt;EMPTY&gt;
 
 
+
 ## **ENUMS**
 
 ### State [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#State data-text="State"}
@@ -200,6 +202,7 @@ detail of the Activity Service, but a typical value is 15 minutes.</p>
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### GenericActivity  {#GenericActivity data-text="GenericActivity"}
@@ -222,6 +225,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -256,6 +260,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 </td>
         </tr>
 </table>
+
 
 
 

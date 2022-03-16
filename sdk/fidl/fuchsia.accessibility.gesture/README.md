@@ -4,6 +4,7 @@
 # fuchsia.accessibility.gesture
 
 
+
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
@@ -95,6 +96,7 @@ epitaph.</p>
 &lt;EMPTY&gt;
 
 
+
 ## **ENUMS**
 
 ### Type [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Type data-text="Type"}
@@ -130,6 +132,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 
 

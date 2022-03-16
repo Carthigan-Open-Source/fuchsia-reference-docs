@@ -4,6 +4,7 @@
 # fuchsia.net.http
 
 
+
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
@@ -104,6 +105,7 @@ underlying channel.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **STRUCTS**
 
 ### Header  {#Header data-text="Header"}
@@ -131,6 +133,7 @@ underlying channel.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -174,6 +177,7 @@ more specific statuses. Retry is optional.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -351,6 +355,7 @@ set.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Body [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Body data-text="Body"}
@@ -377,6 +382,7 @@ set.</p>
 </td>
         </tr>
 </table>
+
 
 
 

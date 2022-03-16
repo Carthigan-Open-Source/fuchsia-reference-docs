@@ -5,6 +5,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### Buffer [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Buffer data-text="Buffer"}
@@ -82,6 +83,7 @@ physical size of the VMO.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 
 

@@ -4,6 +4,7 @@
 # fuchsia.input.virtualkeyboard
 
 
+
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
@@ -297,6 +298,7 @@ as possible.</p>
             </td>
         </tr>
 </table>
+
 
 
 ## **ENUMS**

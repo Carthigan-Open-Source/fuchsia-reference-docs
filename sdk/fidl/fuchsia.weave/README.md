@@ -4,6 +4,7 @@
 # fuchsia.weave
 
 
+
 ## **PROTOCOLS**
 
 ## Bootstrap {#Bootstrap}
@@ -417,6 +418,7 @@ and sends another request.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Bootstrap_ImportWeaveConfig_Response  {#Bootstrap_ImportWeaveConfig_Response data-text="Bootstrap_ImportWeaveConfig_Response"}
@@ -569,6 +571,7 @@ code should be sufficient for pairing.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **ENUMS**
 
 ### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ErrorCode data-text="ErrorCode"}
@@ -609,6 +612,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -670,6 +674,7 @@ has been completed as expected as specified in the configuration.</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -872,6 +877,7 @@ has been completed as expected as specified in the configuration.</p>
         </tr>
 </table>
 
+
 ## **BITS**
 
 ### ResetConfigFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ResetConfigFlags}
@@ -907,6 +913,7 @@ Type: <code>uint16</code>
 </td>
         </tr>
 </table>
+
 
 ## **CONSTANTS**
 
@@ -964,6 +971,7 @@ encoded ECDSA P521 signature.</p>
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

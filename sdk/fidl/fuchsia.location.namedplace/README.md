@@ -7,6 +7,7 @@
 countries, regions, etc. This specifically excludes protocols and types
 related to latitude and longitude.</p>
 
+
 ## **PROTOCOLS**
 
 ## RegulatoryRegionConfigurator {#RegulatoryRegionConfigurator}
@@ -149,6 +150,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
             </td>
         </tr>
 </table>
+
 
 
 

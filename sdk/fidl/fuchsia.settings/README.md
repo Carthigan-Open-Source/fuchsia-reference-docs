@@ -4,6 +4,7 @@
 # fuchsia.settings
 
 
+
 ## **PROTOCOLS**
 
 ## Accessibility {#Accessibility}
@@ -968,6 +969,7 @@ will be closed.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Accessibility_Set_Response  {#Accessibility_Set_Response data-text="Accessibility_Set_Response"}
@@ -1061,6 +1063,7 @@ generated per second.</p>
 *Defined in [fuchsia.settings/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/setup.fidl;l=29)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -1464,6 +1467,7 @@ to determine what that actually means.</p>
             <td></td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -2304,6 +2308,7 @@ regardless of <code>level</code>.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Accessibility_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Accessibility_Set_Result data-text="Accessibility_Set_Result"}
@@ -2633,6 +2638,7 @@ INVALID_VALUE.</p>
         </tr>
 </table>
 
+
 ## **BITS**
 
 ### ConfigurationInterfaces [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConfigurationInterfaces}
@@ -2708,6 +2714,7 @@ Type: <code>uint64</code>
 </td>
         </tr>
 </table>
+
 
 ## **CONSTANTS**
 

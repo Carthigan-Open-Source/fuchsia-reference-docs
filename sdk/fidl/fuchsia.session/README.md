@@ -4,6 +4,7 @@
 # fuchsia.session
 
 
+
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
@@ -86,6 +87,7 @@ could not be started. No session will be running at this point.</li>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
@@ -97,6 +99,7 @@ could not be started. No session will be running at this point.</li>
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=55)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -168,6 +171,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### LaunchConfiguration  {#LaunchConfiguration data-text="LaunchConfiguration"}
@@ -188,6 +192,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 

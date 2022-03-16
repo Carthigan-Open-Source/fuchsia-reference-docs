@@ -4,6 +4,7 @@
 # fuchsia.camera2.hal
 
 
+
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
@@ -121,6 +122,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Config  {#Config data-text="Config"}
@@ -187,6 +189,7 @@ At least one format must be provided.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 
 

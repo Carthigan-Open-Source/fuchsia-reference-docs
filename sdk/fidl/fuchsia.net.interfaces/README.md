@@ -4,6 +4,7 @@
 # fuchsia.net.interfaces
 
 
+
 ## **PROTOCOLS**
 
 ## State {#State}
@@ -87,12 +88,14 @@ if the property has changed.</li>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Empty  {#Empty data-text="Empty"}
 *Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=19)*
 
 &lt;EMPTY&gt;
+
 
 
 ## **TABLES**
@@ -223,6 +226,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
 </table>
 
+
 ## **UNIONS**
 
 ### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceClass data-text="DeviceClass"}
@@ -305,6 +309,7 @@ sent.</p>
 </table>
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -319,6 +324,7 @@ sent.</p>
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

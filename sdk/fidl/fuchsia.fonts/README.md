@@ -4,6 +4,7 @@
 # fuchsia.fonts
 
 
+
 ## **PROTOCOLS**
 
 ## FontSetEventListener {#FontSetEventListener}
@@ -187,6 +188,7 @@ A client can register as many listeners as it wishes.</p>
 #### Response {#Provider.RegisterFontSetEventListener_Response}
 
 &lt;EMPTY&gt;
+
 
 ## **STRUCTS**
 
@@ -396,6 +398,7 @@ See <code>Style2</code>.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -654,6 +657,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -922,6 +926,7 @@ contain more than one typeface per file, e.g. TTC (TrueType Collection).</p>
 </table>
 
 
+
 ## **BITS**
 
 ### TypefaceRequestFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TypefaceRequestFlags}
@@ -948,6 +953,7 @@ requested &quot;semi-bold&quot; weight, or &quot;oblique&quot; for a requested &
 </td>
         </tr>
 </table>
+
 
 ## **CONSTANTS**
 
@@ -1123,6 +1129,7 @@ character.</p>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

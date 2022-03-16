@@ -4,6 +4,7 @@
 # fuchsia.media.playback
 
 
+
 ## **PROTOCOLS**
 
 ## ElementarySource {#ElementarySource}
@@ -666,6 +667,7 @@ transition.</p>
 </table>
 
 
+
 ## **STRUCTS**
 
 ### PlayerStatus  {#PlayerStatus data-text="PlayerStatus"}
@@ -928,6 +930,7 @@ indicates that the source is functioning as intended.</p>
 </table>
 
 
+
 ## **TABLES**
 
 ### PlayerOptions  {#PlayerOptions data-text="PlayerOptions"}
@@ -948,6 +951,7 @@ indicates that the source is functioning as intended.</p>
 </td>
         </tr>
 </table>
+
 
 
 

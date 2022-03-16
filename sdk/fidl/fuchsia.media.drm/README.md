@@ -4,6 +4,7 @@
 # fuchsia.media.drm
 
 
+
 ## **PROTOCOLS**
 
 ## ClearKey {#ClearKey}
@@ -1114,6 +1115,7 @@ implementation.</li>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### ContentDecryptionModule_SetServerCertificate_Response  {#ContentDecryptionModule_SetServerCertificate_Response data-text="ContentDecryptionModule_SetServerCertificate_Response"}
@@ -1261,6 +1263,7 @@ ZX_RIGHT_TRANSFER</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -1448,6 +1451,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### DataStoreParams [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DataStoreParams data-text="DataStoreParams"}
@@ -1604,6 +1608,7 @@ the list must not be empty.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### ContentDecryptionModule_SetServerCertificate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ContentDecryptionModule_SetServerCertificate_Result data-text="ContentDecryptionModule_SetServerCertificate_Result"}
@@ -1716,6 +1721,7 @@ the list must not be empty.</p>
         </tr>
 </table>
 
+
 ## **BITS**
 
 ### Features [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Features}
@@ -1740,6 +1746,7 @@ implementation is used.</p>
 </td>
         </tr>
 </table>
+
 
 ## **CONSTANTS**
 
@@ -1804,6 +1811,7 @@ to create a <a class='link' href='#ContentDecryptionModule'>ContentDecryptionMod
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

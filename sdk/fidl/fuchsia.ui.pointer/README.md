@@ -4,6 +4,7 @@
 # fuchsia.ui.pointer
 
 
+
 ## **PROTOCOLS**
 
 ## MouseSource {#MouseSource}
@@ -172,6 +173,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
             </td>
         </tr>
 </table>
+
 
 ## **STRUCTS**
 
@@ -370,6 +372,7 @@ coordinate system to its position in the view's coordinate system.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### EventPhase [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EventPhase data-text="EventPhase"}
@@ -565,6 +568,7 @@ priority over lower-priority &quot;yes&quot; claims.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -958,6 +962,7 @@ component boundaries or abstraction layers.</p>
 
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -979,6 +984,7 @@ component boundaries or abstraction layers.</p>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

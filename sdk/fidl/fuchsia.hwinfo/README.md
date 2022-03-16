@@ -4,6 +4,7 @@
 # fuchsia.hwinfo
 
 
+
 ## **PROTOCOLS**
 
 ## Board {#Board}
@@ -79,6 +80,7 @@
 </table>
 
 
+
 ## **ENUMS**
 
 ### Architecture [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Architecture data-text="Architecture"}
@@ -99,6 +101,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -309,6 +312,7 @@ product line.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 

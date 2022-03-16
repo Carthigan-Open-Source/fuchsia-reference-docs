@@ -4,6 +4,7 @@
 # fuchsia.net.mdns
 
 
+
 ## **PROTOCOLS**
 
 ## PublicationResponder {#PublicationResponder}
@@ -378,6 +379,7 @@ unbound.</p>
 </table>
 
 
+
 ## **STRUCTS**
 
 ### Publication  {#Publication data-text="Publication"}
@@ -461,6 +463,7 @@ channel being closed.</p>
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=89)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -551,6 +554,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### ServiceInstance  {#ServiceInstance data-text="ServiceInstance"}
@@ -637,6 +641,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Publisher_PublishServiceInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Publisher_PublishServiceInstance_Result data-text="Publisher_PublishServiceInstance_Result"}
@@ -661,6 +666,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+
 ## **BITS**
 
 ### Media [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Media}
@@ -684,6 +690,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 ## **CONSTANTS**
 
@@ -746,6 +753,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

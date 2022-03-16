@@ -4,6 +4,7 @@
 # fuchsia.hardware.radar
 
 
+
 ## **PROTOCOLS**
 
 ## RadarBurstReader {#RadarBurstReader}
@@ -313,6 +314,7 @@ provided server channel.
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Burst  {#Burst data-text="Burst"}
@@ -377,6 +379,7 @@ provided server channel.
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -472,6 +475,7 @@ permissions.</p>
 </table>
 
 
+
 ## **UNIONS**
 
 ### RadarBurstReaderProvider_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RadarBurstReaderProvider_Connect_Result data-text="RadarBurstReaderProvider_Connect_Result"}
@@ -561,6 +565,7 @@ permissions.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

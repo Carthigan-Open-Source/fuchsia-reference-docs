@@ -5,6 +5,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### Address  {#Address data-text="Address"}
@@ -195,6 +196,7 @@ be represented in their canonical 128-bit form.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -597,6 +599,7 @@ Type: <code>uint32</code>
 
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -719,6 +722,7 @@ specifications (v5.2, Vol 4, Part E, 7.3.11 and Vol 3, Part C, 12.1).</p>
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

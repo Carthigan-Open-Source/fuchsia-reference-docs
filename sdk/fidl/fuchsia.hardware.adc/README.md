@@ -4,6 +4,7 @@
 # fuchsia.hardware.adc
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -72,6 +73,7 @@
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Device_GetNormalizedSample_Response  {#Device_GetNormalizedSample_Response data-text="Device_GetNormalizedSample_Response"}
@@ -118,6 +120,7 @@
             <td>No default</td>
         </tr>
 </table>
+
 
 
 

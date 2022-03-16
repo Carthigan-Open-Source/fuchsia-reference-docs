@@ -7,6 +7,7 @@
 
 
 
+
 ## **ENUMS**
 
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}

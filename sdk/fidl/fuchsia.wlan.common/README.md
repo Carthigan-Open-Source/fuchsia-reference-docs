@@ -5,6 +5,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### DataPlaneExtension  {#DataPlaneExtension data-text="DataPlaneExtension"}
@@ -380,6 +381,7 @@ DDK assumes the number of attempts per packet will not exceed 255. (typically &l
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -862,6 +864,7 @@ Type: <code>uint8</code>
 
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -913,6 +916,7 @@ PHY entities.</p>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

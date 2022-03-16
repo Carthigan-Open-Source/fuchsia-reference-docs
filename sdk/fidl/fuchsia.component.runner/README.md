@@ -4,6 +4,7 @@
 # fuchsia.component.runner
 
 
+
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
@@ -151,6 +152,7 @@ resources are cleaned up.</p>
 
 
 
+
 ## **TABLES**
 
 ### ComponentNamespaceEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentNamespaceEntry data-text="ComponentNamespaceEntry"}
@@ -286,6 +288,7 @@ in the same order.</p>
 </td>
         </tr>
 </table>
+
 
 
 

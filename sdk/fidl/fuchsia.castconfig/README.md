@@ -4,6 +4,7 @@
 # fuchsia.castconfig
 
 
+
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
@@ -66,6 +67,7 @@ https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Provider_Watch_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_Watch_Response data-text="Provider_Watch_Response"}
@@ -82,6 +84,7 @@ https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -106,6 +109,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 
 ## **UNIONS**

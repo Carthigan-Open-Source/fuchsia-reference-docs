@@ -4,6 +4,7 @@
 # fuchsia.castremotecontrol
 
 
+
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
@@ -39,12 +40,14 @@ identified by |device_id|.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Launcher_Launch_Response  {#Launcher_Launch_Response data-text="Launcher_Launch_Response"}
 *Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=22)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -66,6 +69,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **UNIONS**

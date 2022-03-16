@@ -4,6 +4,7 @@
 # fuchsia.hardware.audio
 
 
+
 ## **PROTOCOLS**
 
 ## Codec {#Codec}
@@ -1003,6 +1004,7 @@ from what was most recently reported.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### CodecInfo  {#CodecInfo data-text="CodecInfo"}
@@ -1415,6 +1417,7 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### DaiFrameFormatStandard [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DaiFrameFormatStandard data-text="DaiFrameFormatStandard"}
@@ -1587,6 +1590,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -2199,6 +2203,7 @@ system wide entity. Required.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
@@ -2357,6 +2362,7 @@ system wide entity. Required.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**
@@ -2524,6 +2530,7 @@ system wide entity. Required.</p>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

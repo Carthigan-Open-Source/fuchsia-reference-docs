@@ -4,6 +4,7 @@
 # fuchsia.power.systemmode
 
 
+
 ## **PROTOCOLS**
 
 ## ClientConfigurator {#ClientConfigurator}
@@ -163,6 +164,7 @@ rejected.</li>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### ClientConfig  {#ClientConfig data-text="ClientConfig"}
@@ -235,6 +237,7 @@ will be selected as the client's power level.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **ENUMS**
 
 ### ModeRequestError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ModeRequestError data-text="ModeRequestError"}
@@ -272,6 +275,7 @@ client configuration.</p>
 </table>
 
 
+
 ## **UNIONS**
 
 ### Requester_Request_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Requester_Request_Result data-text="Requester_Request_Result"}
@@ -295,6 +299,7 @@ client configuration.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

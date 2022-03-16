@@ -4,6 +4,7 @@
 # fuchsia.net.routes
 
 
+
 ## **PROTOCOLS**
 
 ## State {#State}
@@ -51,6 +52,7 @@ be returned. The variant of <code>destination</code> determines variant of
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### State_Resolve_Response  {#State_Resolve_Response data-text="State_Resolve_Response"}
@@ -71,6 +73,7 @@ meaningful in the context of a requested destination.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 
 ## **TABLES**
@@ -122,6 +125,7 @@ link that requires a MAC address.</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 

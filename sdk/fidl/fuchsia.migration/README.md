@@ -4,6 +4,7 @@
 # fuchsia.migration
 
 
+
 ## **PROTOCOLS**
 
 ## CastProvider {#CastProvider}
@@ -195,6 +196,7 @@ and then on change after that.</p>
 
 
 
+
 ## **ENUMS**
 
 ### MigrationStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MigrationStatus data-text="MigrationStatus"}
@@ -225,6 +227,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 ## **TABLES**
 

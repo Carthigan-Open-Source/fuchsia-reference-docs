@@ -4,6 +4,7 @@
 # fuchsia.driver.test
 
 
+
 ## **PROTOCOLS**
 
 ## Realm {#Realm}
@@ -43,6 +44,7 @@ Calling <code>Start</code> while the realm is already started will return ZX_ERR
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### DriverLog  {#DriverLog data-text="DriverLog"}
@@ -72,6 +74,7 @@ Calling <code>Start</code> while the realm is already started will return ZX_ERR
 *Defined in [fuchsia.driver.test/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/realm.fidl;l=81)*
 
 &lt;EMPTY&gt;
+
 
 
 ## **TABLES**
@@ -194,6 +197,7 @@ Default: driver-integration-test</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Realm_Start_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_Start_Result data-text="Realm_Start_Result"}
@@ -217,6 +221,7 @@ Default: driver-integration-test</p>
             <td></td>
         </tr>
 </table>
+
 
 
 

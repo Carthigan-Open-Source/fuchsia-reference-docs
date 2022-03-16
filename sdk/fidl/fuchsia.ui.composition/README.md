@@ -4,6 +4,7 @@
 # fuchsia.ui.composition
 
 
+
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
@@ -1204,6 +1205,7 @@ completed by the time this function returns.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Allocator_RegisterBufferCollection_Response  {#Allocator_RegisterBufferCollection_Response data-text="Allocator_RegisterBufferCollection_Response"}
@@ -1359,6 +1361,7 @@ To specify &quot;no interaction at all&quot;, remove this hit region from the ow
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -1611,6 +1614,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -2046,6 +2050,7 @@ LayoutInfo.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Allocator_RegisterBufferCollection_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Allocator_RegisterBufferCollection_Result data-text="Allocator_RegisterBufferCollection_Result"}
@@ -2137,6 +2142,7 @@ LayoutInfo.</p>
 </table>
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -2167,6 +2173,7 @@ LayoutInfo.</p>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

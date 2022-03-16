@@ -4,6 +4,7 @@
 # fuchsia.bluetooth.gatt
 
 
+
 ## **PROTOCOLS**
 
 ## Client {#Client}
@@ -884,6 +885,7 @@ that can be used to unregister the service.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### AttributePermissions  {#AttributePermissions data-text="AttributePermissions"}
@@ -1137,6 +1139,7 @@ in the canonical 8-4-4-4-12 format.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
@@ -1257,6 +1260,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### ReadByTypeResult  {#ReadByTypeResult data-text="ReadByTypeResult"}
@@ -1315,6 +1319,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### RemoteService_ReadByType_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RemoteService_ReadByType_Result data-text="RemoteService_ReadByType_Result"}
@@ -1338,6 +1343,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

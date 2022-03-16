@@ -10,6 +10,7 @@ session details.</p>
 <p>Through the <code>Discovery</code> protocol, clients can discover what media targets
 are available on the network, and select them to render media sessions.</p>
 
+
 ## **PROTOCOLS**
 
 ## Discovery {#Discovery}
@@ -530,6 +531,7 @@ for the lifetime of the target.</p>
 </table>
 
 
+
 ## **STRUCTS**
 
 ### GroupEditor_AddTarget_Response  {#GroupEditor_AddTarget_Response data-text="GroupEditor_AddTarget_Response"}
@@ -622,6 +624,7 @@ is rendered on the target.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
@@ -667,6 +670,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -770,6 +774,7 @@ notified.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### GroupEditor_AddTarget_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#GroupEditor_AddTarget_Result data-text="GroupEditor_AddTarget_Result"}
@@ -860,6 +865,7 @@ notified.</p>
         </tr>
 </table>
 
+
 ## **BITS**
 
 ### CapabilityFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CapabilityFlags}
@@ -898,6 +904,7 @@ media with other devices.</p>
 </td>
         </tr>
 </table>
+
 
 
 ## **TYPE ALIASES**

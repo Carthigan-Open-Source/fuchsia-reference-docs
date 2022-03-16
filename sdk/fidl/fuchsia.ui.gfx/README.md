@@ -4,6 +4,7 @@
 # fuchsia.ui.gfx
 
 
+
 ## **PROTOCOLS**
 
 ## PoseBufferProvider {#PoseBufferProvider}
@@ -64,6 +65,7 @@ parameters, which will release the provider's reference to the buffer.</p>
             </td>
         </tr>
 </table>
+
 
 
 ## **STRUCTS**
@@ -3750,6 +3752,7 @@ corresponding ViewHolder after the View's first frame render request.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### HitTestBehavior [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#HitTestBehavior data-text="HitTestBehavior"}
@@ -3950,6 +3953,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **UNIONS**
@@ -4942,6 +4946,7 @@ The type of this value matches the type produced by the named resource.</p>
 </td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

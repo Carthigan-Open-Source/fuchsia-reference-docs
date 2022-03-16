@@ -4,6 +4,7 @@
 # fuchsia.audio.effects
 
 
+
 ## **PROTOCOLS**
 
 ## Processor {#Processor}
@@ -114,6 +115,7 @@ name is up to the implementor.</li>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### ProcessorCreator_Create_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessorCreator_Create_Response data-text="ProcessorCreator_Create_Response"}
@@ -145,6 +147,7 @@ name is up to the implementor.</li>
             <td>No default</td>
         </tr>
 </table>
+
 
 
 ## **TABLES**
@@ -420,6 +423,7 @@ allowed.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### ProcessorCreator_Create_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProcessorCreator_Create_Result data-text="ProcessorCreator_Create_Result"}
@@ -465,6 +469,7 @@ allowed.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

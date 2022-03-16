@@ -4,6 +4,7 @@
 # fuchsia.component.test
 
 
+
 ## **PROTOCOLS**
 
 ## Builder {#Builder}
@@ -674,6 +675,7 @@ within <code>pkg_dir_handle</code>.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Builder_Build_Response  {#Builder_Build_Response data-text="Builder_Build_Response"}
@@ -814,6 +816,7 @@ server.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **ENUMS**
 
 ### RealmBuilderError2 [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RealmBuilderError2 data-text="RealmBuilderError2"}
@@ -947,6 +950,7 @@ usable.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -1185,6 +1189,7 @@ usable.</p>
             <td></td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -1522,6 +1527,7 @@ earlier in this file is removed.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

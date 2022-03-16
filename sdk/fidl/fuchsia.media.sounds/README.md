@@ -4,6 +4,7 @@
 # fuchsia.media.sounds
 
 
+
 ## **PROTOCOLS**
 
 ## Player {#Player}
@@ -165,6 +166,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 </table>
 
 
+
 ## **STRUCTS**
 
 ### Player_AddSoundFromFile_Response  {#Player_AddSoundFromFile_Response data-text="Player_AddSoundFromFile_Response"}
@@ -186,6 +188,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 *Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=61)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -216,6 +219,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 
 ## **UNIONS**

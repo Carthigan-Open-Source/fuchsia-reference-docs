@@ -4,6 +4,7 @@
 # fuchsia.wlan.product.deprecatedconfiguration
 
 
+
 ## **PROTOCOLS**
 
 ## DeprecatedConfigurator {#DeprecatedConfigurator}
@@ -40,12 +41,14 @@ new soft access point interfaces and notifies when the request is complete.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### DeprecatedConfigurator_SuggestAccessPointMacAddress_Response  {#DeprecatedConfigurator_SuggestAccessPointMacAddress_Response data-text="DeprecatedConfigurator_SuggestAccessPointMacAddress_Response"}
 *Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=23)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -69,6 +72,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **UNIONS**

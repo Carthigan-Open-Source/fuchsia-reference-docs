@@ -4,6 +4,7 @@
 # fuchsia.mediacodec
 
 
+
 ## **PROTOCOLS**
 
 ## CodecFactory {#CodecFactory}
@@ -160,6 +161,7 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### CodecDescription  {#CodecDescription data-text="CodecDescription"}
@@ -239,6 +241,7 @@ must override the default.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### CodecType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CodecType data-text="CodecType"}
@@ -283,6 +286,7 @@ warnings/errors when a new value is added.</p>
             <td></td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -539,6 +543,7 @@ format details for the encoder to use when reading buffers.</p>
 </td>
         </tr>
 </table>
+
 
 
 

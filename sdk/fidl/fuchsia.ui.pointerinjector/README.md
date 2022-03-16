@@ -4,6 +4,7 @@
 # fuchsia.ui.pointerinjector
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -118,6 +119,7 @@ call, and (2) the |Device| is connected.</p>
 #### Response {#Registry.Register_Response}
 
 &lt;EMPTY&gt;
+
 
 
 ## **ENUMS**
@@ -258,6 +260,7 @@ ADD - CHANGE* - REMOVE</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -558,6 +561,7 @@ non-invertible matrix is rejected.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Context [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Context data-text="Context"}
@@ -641,6 +645,7 @@ The particular dispatch policy is specified in |Config|.</p>
 </table>
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -654,6 +659,7 @@ The particular dispatch policy is specified in |Config|.</p>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

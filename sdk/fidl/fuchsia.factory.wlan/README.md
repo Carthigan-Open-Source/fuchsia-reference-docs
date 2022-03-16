@@ -4,6 +4,7 @@
 # fuchsia.factory.wlan
 
 
+
 ## **PROTOCOLS**
 
 ## Iovar {#Iovar}
@@ -110,6 +111,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Iovar_Get_Response  {#Iovar_Get_Response data-text="Iovar_Get_Response"}
@@ -131,6 +133,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 *Defined in [fuchsia.factory.wlan/iovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=35)*
 
 &lt;EMPTY&gt;
+
 
 
 
@@ -179,6 +182,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

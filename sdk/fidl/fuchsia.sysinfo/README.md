@@ -4,6 +4,7 @@
 # fuchsia.sysinfo
 
 
+
 ## **PROTOCOLS**
 
 ## SysInfo {#SysInfo}
@@ -117,6 +118,7 @@
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### InterruptControllerInfo  {#InterruptControllerInfo data-text="InterruptControllerInfo"}
@@ -133,6 +135,7 @@
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -164,6 +167,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 
 

@@ -4,6 +4,7 @@
 # fuchsia.kernel
 
 
+
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
@@ -533,6 +534,7 @@ executable.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### CpuStats  {#CpuStats data-text="CpuStats"}
@@ -560,6 +562,7 @@ for all CPUs.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 
 ## **TABLES**
@@ -894,6 +897,7 @@ for all CPUs.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 

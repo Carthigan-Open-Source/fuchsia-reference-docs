@@ -4,6 +4,7 @@
 # fuchsia.power.clientlevel
 
 
+
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
@@ -96,6 +97,7 @@ connected <a class='link' href='#ClientType'>ClientType</a>.</li>
             </td>
         </tr>
 </table>
+
 
 
 ## **ENUMS**

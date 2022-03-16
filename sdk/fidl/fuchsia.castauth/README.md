@@ -4,6 +4,7 @@
 # fuchsia.castauth
 
 
+
 ## **PROTOCOLS**
 
 ## CastKeySigner {#CastKeySigner}
@@ -68,6 +69,7 @@ succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### CastKeySigner_GetCertificateChain_Response  {#CastKeySigner_GetCertificateChain_Response data-text="CastKeySigner_GetCertificateChain_Response"}
@@ -100,6 +102,7 @@ succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ErrorCode data-text="ErrorCode"}
@@ -123,6 +126,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 
 ## **UNIONS**

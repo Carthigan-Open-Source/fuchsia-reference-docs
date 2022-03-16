@@ -4,6 +4,7 @@
 # fuchsia.diagnostics
 
 
+
 ## **PROTOCOLS**
 
 ## ArchiveAccessor {#ArchiveAccessor}
@@ -140,6 +141,7 @@ new minimum interest in the set.</p>
 </table>
 
 
+
 ## **STRUCTS**
 
 ### BatchIterator_GetNext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BatchIterator_GetNext_Response data-text="BatchIterator_GetNext_Response"}
@@ -250,6 +252,7 @@ will match all nodes below b which start with the character &quot;c&quot;.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -397,6 +400,7 @@ the stream, newly arrived data is buffered.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -623,6 +627,7 @@ NOTE: OPTIONAL</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### BatchIterator_GetNext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BatchIterator_GetNext_Result data-text="BatchIterator_GetNext_Result"}
@@ -803,6 +808,7 @@ propperties to match.</p>
 </td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

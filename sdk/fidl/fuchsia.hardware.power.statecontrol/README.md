@@ -4,6 +4,7 @@
 # fuchsia.hardware.power.statecontrol
 
 
+
 ## **PROTOCOLS**
 
 ## Admin {#Admin}
@@ -246,6 +247,7 @@ the chance to respond.</p>
 </table>
 
 
+
 ## **STRUCTS**
 
 ### Admin_Mexec_Response  {#Admin_Mexec_Response data-text="Admin_Mexec_Response"}
@@ -282,6 +284,7 @@ the chance to respond.</p>
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=71)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -400,6 +403,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **UNIONS**
@@ -557,6 +561,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

@@ -4,6 +4,7 @@
 # fuchsia.hardware.network
 
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -678,6 +679,7 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Device_OpenSession_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device_OpenSession_Response data-text="Device_OpenSession_Response"}
@@ -820,6 +822,7 @@ every instantiation of the identified port.</p>
 *Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=62)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -1012,6 +1015,7 @@ place.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -1329,6 +1333,7 @@ in the range [0, <code>descriptor_count</code>).</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### DevicePortEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DevicePortEvent data-text="DevicePortEvent"}
@@ -1439,6 +1444,7 @@ in the range [0, <code>descriptor_count</code>).</p>
             <td></td>
         </tr>
 </table>
+
 
 ## **BITS**
 
@@ -1810,6 +1816,7 @@ sent.</p>
         </tr>
 </table>
 
+
 ## **CONSTANTS**
 
 <table>
@@ -1887,6 +1894,7 @@ respective acceleration flags bitfield.</p>
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

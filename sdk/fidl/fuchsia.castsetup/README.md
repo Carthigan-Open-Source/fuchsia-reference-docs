@@ -6,6 +6,7 @@
 <p>For internal Google use only.
 This API is not to be used within the Fuchsia tree.</p>
 
+
 ## **PROTOCOLS**
 
 ## ApiRegistry {#ApiRegistry}
@@ -118,6 +119,7 @@ change.</p>
             </td>
         </tr>
 </table>
+
 
 
 ## **ENUMS**

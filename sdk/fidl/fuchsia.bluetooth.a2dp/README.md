@@ -4,6 +4,7 @@
 # fuchsia.bluetooth.a2dp
 
 
+
 ## **PROTOCOLS**
 
 ## AudioMode {#AudioMode}
@@ -40,6 +41,7 @@ the channel.</p>
 #### Response {#AudioMode.SetRole_Response}
 
 &lt;EMPTY&gt;
+
 
 
 ## **ENUMS**

@@ -5,6 +5,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### AudioFormat  {#AudioFormat data-text="AudioFormat"}
@@ -233,6 +234,7 @@ be displayed.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### AudioSampleFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioSampleFormat data-text="AudioSampleFormat"}
@@ -416,6 +418,7 @@ Type: <code>uint32</code>
 </table>
 
 
+
 ## **UNIONS**
 
 ### AudioChannelLayout [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AudioChannelLayout data-text="AudioChannelLayout"}
@@ -456,6 +459,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**
@@ -634,6 +638,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

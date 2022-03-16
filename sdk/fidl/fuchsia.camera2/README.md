@@ -4,6 +4,7 @@
 # fuchsia.camera2
 
 
+
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
@@ -420,6 +421,7 @@ Starts the streaming of frames.</p>
 &lt;EMPTY&gt;
 
 
+
 ## **STRUCTS**
 
 ### FrameAvailableInfo  {#FrameAvailableInfo data-text="FrameAvailableInfo"}
@@ -481,6 +483,7 @@ or an error occurred.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### DeviceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
@@ -530,6 +533,7 @@ notification.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -672,6 +676,7 @@ If unspecified, the first stream format will be used.</p>
 </table>
 
 
+
 ## **BITS**
 
 ### CameraStreamType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CameraStreamType}
@@ -722,6 +727,7 @@ multiple resolutions at runtime.</p>
 </td>
         </tr>
 </table>
+
 
 ## **CONSTANTS**
 

@@ -6,6 +6,7 @@
 
 
 
+
 ## **ENUMS**
 
 ### obj_type [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#obj_type data-text="obj_type"}
@@ -164,6 +165,7 @@ Type: <code>uint32</code>
 
 
 
+
 ## **BITS**
 
 ### rights [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#rights}
@@ -285,6 +287,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+
 ## **CONSTANTS**
 
 <table>
@@ -346,6 +349,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

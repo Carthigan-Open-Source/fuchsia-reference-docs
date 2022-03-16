@@ -4,6 +4,7 @@
 # fuchsia.bluetooth.le
 
 
+
 ## **PROTOCOLS**
 
 ## AdvertisedPeripheral {#AdvertisedPeripheral}
@@ -621,6 +622,7 @@ call to Watch().</li>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### AdvertisingDataDeprecated  {#AdvertisingDataDeprecated data-text="AdvertisingDataDeprecated"}
@@ -930,6 +932,7 @@ loss calculation;</li>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### AdvertisingModeHint [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AdvertisingModeHint data-text="AdvertisingModeHint"}
@@ -1047,6 +1050,7 @@ parameters.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -1515,6 +1519,7 @@ reported can specify an empty filter.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Peripheral_Advertise_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Peripheral_Advertise_Result data-text="Peripheral_Advertise_Result"}
@@ -1560,6 +1565,7 @@ reported can specify an empty filter.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

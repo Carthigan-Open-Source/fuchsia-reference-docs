@@ -4,6 +4,7 @@
 # fuchsia.bluetooth.sys
 
 
+
 ## **PROTOCOLS**
 
 ## Access {#Access}
@@ -673,6 +674,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 <li>The system closes a token handle to communicate that a procedure was internally terminated.</li>
 </ol>
 
+
 ## **STRUCTS**
 
 ### Access_Connect_Response  {#Access_Connect_Response data-text="Access_Connect_Response"}
@@ -852,6 +854,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -1142,6 +1145,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -1716,6 +1720,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Access_Connect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Access_Connect_Result data-text="Access_Connect_Result"}
@@ -1895,6 +1900,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </table>
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -1910,6 +1916,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

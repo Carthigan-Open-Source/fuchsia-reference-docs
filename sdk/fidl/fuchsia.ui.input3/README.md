@@ -4,6 +4,7 @@
 # fuchsia.ui.input3
 
 
+
 ## **PROTOCOLS**
 
 ## KeyEventInjector {#KeyEventInjector}
@@ -144,6 +145,7 @@ Returning <code>HANDLED</code> will stop event propagation to other clients and 
             </td>
         </tr>
 </table>
+
 
 
 ## **ENUMS**
@@ -292,6 +294,7 @@ character to the left for LTR languages).</p>
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### KeyEvent  {#KeyEvent data-text="KeyEvent"}
@@ -398,6 +401,7 @@ Caps Lock key is not currently actuated.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### KeyMeaning [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#KeyMeaning data-text="KeyMeaning"}
@@ -431,6 +435,7 @@ is otherwise unprintable.</p>
 </td>
         </tr>
 </table>
+
 
 ## **BITS**
 

@@ -5,6 +5,7 @@
 
 
 
+
 ## **STRUCTS**
 
 ### CapabilityRef  {#CapabilityRef data-text="CapabilityRef"}
@@ -123,6 +124,7 @@ a component declaration. Optional.</p>
 <p>A reference to the component itself.</p>
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -399,6 +401,7 @@ capability is used to key its isolated storage directory.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -2254,6 +2257,7 @@ namespace.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Capability [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Capability data-text="Capability"}
@@ -2636,6 +2640,7 @@ component.</p>
 </table>
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -2691,6 +2696,7 @@ component.</p>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

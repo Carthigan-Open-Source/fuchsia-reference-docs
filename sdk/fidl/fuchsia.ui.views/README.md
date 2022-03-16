@@ -4,6 +4,7 @@
 # fuchsia.ui.views
 
 
+
 ## **PROTOCOLS**
 
 ## Focuser {#Focuser}
@@ -198,6 +199,7 @@ the ViewRef is valid.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Focuser_RequestFocus_Response  {#Focuser_RequestFocus_Response data-text="Focuser_RequestFocus_Response"}
@@ -387,6 +389,7 @@ used as an unclonable object with peer.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
@@ -421,6 +424,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### FocusState  {#FocusState data-text="FocusState"}
@@ -442,6 +446,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 

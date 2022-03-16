@@ -4,6 +4,7 @@
 # fuchsia.logger
 
 
+
 ## **PROTOCOLS**
 
 ## Log {#Log}
@@ -283,6 +284,7 @@ result in an error being returned.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### LogFilterOptions  {#LogFilterOptions data-text="LogFilterOptions"}
@@ -438,6 +440,7 @@ count.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### InterestChangeError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InterestChangeError data-text="InterestChangeError"}
@@ -536,6 +539,7 @@ printable logs.</p>
 </table>
 
 
+
 ## **UNIONS**
 
 ### LogSink_WaitForInterestChange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LogSink_WaitForInterestChange_Result data-text="LogSink_WaitForInterestChange_Result"}
@@ -559,6 +563,7 @@ printable logs.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

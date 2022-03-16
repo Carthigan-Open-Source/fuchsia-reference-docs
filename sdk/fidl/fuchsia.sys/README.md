@@ -4,6 +4,7 @@
 # fuchsia.sys
 
 
+
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
@@ -412,6 +413,7 @@ or able to provide the requested service, it should close the <code>channel</cod
 </table>
 
 
+
 ## **STRUCTS**
 
 ### EnvironmentOptions  {#EnvironmentOptions data-text="EnvironmentOptions"}
@@ -773,6 +775,7 @@ obtained from its component manifest.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### TerminationReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TerminationReason data-text="TerminationReason"}
@@ -853,6 +856,7 @@ Type: <code>uint32</code>
 
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -875,6 +879,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

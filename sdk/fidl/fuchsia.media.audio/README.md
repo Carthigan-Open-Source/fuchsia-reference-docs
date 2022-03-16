@@ -4,6 +4,7 @@
 # fuchsia.media.audio
 
 
+
 ## **PROTOCOLS**
 
 ## EffectsController {#EffectsController}
@@ -247,12 +248,14 @@ the value is clamped before application.</p>
 </table>
 
 
+
 ## **STRUCTS**
 
 ### EffectsController_UpdateEffect_Response  {#EffectsController_UpdateEffect_Response data-text="EffectsController_UpdateEffect_Response"}
 *Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=35)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -292,6 +295,7 @@ Type: <code>uint32</code>
 </table>
 
 
+
 ## **UNIONS**
 
 ### EffectsController_UpdateEffect_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EffectsController_UpdateEffect_Result data-text="EffectsController_UpdateEffect_Result"}
@@ -315,6 +319,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

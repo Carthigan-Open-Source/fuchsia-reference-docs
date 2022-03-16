@@ -4,6 +4,7 @@
 # fuchsia.intl
 
 
+
 ## **PROTOCOLS**
 
 ## PropertyProvider {#PropertyProvider}
@@ -157,6 +158,7 @@ epoch.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### CalendarId  {#CalendarId data-text="CalendarId"}
@@ -273,6 +275,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -487,6 +490,7 @@ Type: <code>int32</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -742,6 +746,7 @@ positive value; if behind UTC, a negative value.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### TimeZones_AbsoluteToCivilTime_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TimeZones_AbsoluteToCivilTime_Result data-text="TimeZones_AbsoluteToCivilTime_Result"}
@@ -809,6 +814,7 @@ positive value; if behind UTC, a negative value.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

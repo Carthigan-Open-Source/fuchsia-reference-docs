@@ -4,6 +4,7 @@
 # fuchsia.bluetooth.hfp
 
 
+
 ## **PROTOCOLS**
 
 ## Call {#Call}
@@ -484,6 +485,7 @@ call manager or an ongoing call is transferred to the headset.
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Call_SendDtmfCode_Response  {#Call_SendDtmfCode_Response data-text="Call_SendDtmfCode_Response"}
@@ -512,6 +514,7 @@ call manager or an ongoing call is transferred to the headset.
 <p>Represents the action of transferring an active call to the Headset.</p>
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -747,6 +750,7 @@ a network.</p>
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### NetworkInformation  {#NetworkInformation data-text="NetworkInformation"}
@@ -840,6 +844,7 @@ This field is required.</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -959,6 +964,7 @@ place. See HFP v1.8 Section 4.16.</p>
 </table>
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -972,6 +978,7 @@ place. See HFP v1.8 Section 4.16.</p>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

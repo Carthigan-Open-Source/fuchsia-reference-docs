@@ -4,6 +4,7 @@
 # fuchsia.hardware.audio.signalprocessing
 
 
+
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
@@ -218,6 +219,7 @@ changes from what was most recently reported for that <code>processing_element_i
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### EdgePair  {#EdgePair data-text="EdgePair"}
@@ -284,6 +286,7 @@ arrangements.</p>
 *Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=415)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -462,6 +465,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -909,6 +913,7 @@ Required.</p>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Latency [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Latency data-text="Latency"}
@@ -1088,6 +1093,7 @@ corresponding <code>Element</code>.</p>
         </tr>
 </table>
 
+
 ## **BITS**
 
 ### EqualizerSupportedControls [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EqualizerSupportedControls}
@@ -1154,6 +1160,7 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
 </td>
         </tr>
 </table>
+
 
 ## **CONSTANTS**
 

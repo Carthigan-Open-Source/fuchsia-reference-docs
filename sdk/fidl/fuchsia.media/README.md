@@ -4,6 +4,7 @@
 # fuchsia.media
 
 
+
 ## **PROTOCOLS**
 
 ## ActivityReporter {#ActivityReporter}
@@ -3571,6 +3572,7 @@ events will eventually be disconnected.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **STRUCTS**
 
 ### AacConstantBitRate  {#AacConstantBitRate data-text="AacConstantBitRate"}
@@ -4501,6 +4503,7 @@ displayed.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **ENUMS**
 
 ### AacAudioObjectType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AacAudioObjectType data-text="AacAudioObjectType"}
@@ -5098,6 +5101,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -6307,6 +6311,7 @@ mute the volume of all streams with this usage.</p>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
 </table>
 
+
 ## **UNIONS**
 
 ### AacBitRate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#AacBitRate data-text="AacBitRate"}
@@ -6736,6 +6741,7 @@ permit fairly fast random access to image data.</p>
         </tr>
 </table>
 
+
 ## **BITS**
 
 ### AudioConsumerStartFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AudioConsumerStartFlags}
@@ -6810,6 +6816,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 ## **CONSTANTS**
 
@@ -7195,6 +7202,7 @@ identify packets that contain key frames.</p>
             <td></td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

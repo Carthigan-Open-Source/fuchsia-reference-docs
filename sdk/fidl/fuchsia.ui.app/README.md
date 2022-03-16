@@ -4,6 +4,7 @@
 # fuchsia.ui.app
 
 
+
 ## **PROTOCOLS**
 
 ## View {#View}
@@ -195,6 +196,7 @@ will fail.</p>
 </table>
 
 
+
 ## **STRUCTS**
 
 ### ViewConfig  {#ViewConfig data-text="ViewConfig"}
@@ -214,6 +216,7 @@ night mode, high contrast mode, etc.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 
 ## **TABLES**

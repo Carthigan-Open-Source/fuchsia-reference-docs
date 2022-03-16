@@ -40,6 +40,7 @@ requires additional fields that are really about view-local hit data, it
 would be reasonable to mint a new augmentation.</li>
 </ul>
 
+
 ## **PROTOCOLS**
 
 ## GlobalMouse {#GlobalMouse}
@@ -225,6 +226,7 @@ augmented data.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### ErrorForGlobalMouse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ErrorForGlobalMouse data-text="ErrorForGlobalMouse"}
@@ -320,6 +322,7 @@ the coordinate space for <code>local_viewref_koid</code>.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### ErrorReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ErrorReason data-text="ErrorReason"}
@@ -337,6 +340,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -394,6 +398,7 @@ the client's view.</p>
 </td>
         </tr>
 </table>
+
 
 
 

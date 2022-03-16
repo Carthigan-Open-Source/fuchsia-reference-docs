@@ -4,6 +4,7 @@
 # fuchsia.element
 
 
+
 ## **PROTOCOLS**
 
 ## AnnotationController {#AnnotationController}
@@ -391,6 +392,7 @@ instance serving the view can be terminated.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **STRUCTS**
 
 ### Annotation [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Annotation data-text="Annotation"}
@@ -488,6 +490,7 @@ within <code>namespace</code>.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **ENUMS**
 
 ### GetAnnotationsError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GetAnnotationsError data-text="GetAnnotationsError"}
@@ -566,6 +569,7 @@ as a result of updating the annotations.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -671,6 +675,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -787,6 +792,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 </table>
 
 
+
 ## **CONSTANTS**
 
 <table>
@@ -819,6 +825,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

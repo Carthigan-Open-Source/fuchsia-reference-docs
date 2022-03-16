@@ -4,6 +4,7 @@
 # fuchsia.legacymetrics
 
 
+
 ## **PROTOCOLS**
 
 ## MetricsRecorder {#MetricsRecorder}
@@ -51,6 +52,7 @@ requests.</p>
 
 &lt;EMPTY&gt;
 
+
 ## **STRUCTS**
 
 ### HistogramBucket  {#HistogramBucket data-text="HistogramBucket"}
@@ -83,6 +85,7 @@ requests.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 
 ## **TABLES**
@@ -183,6 +186,7 @@ https://cs.chromium.org/chromium/src/base/time/time.h</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 

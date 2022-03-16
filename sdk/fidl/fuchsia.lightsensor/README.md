@@ -4,6 +4,7 @@
 # fuchsia.lightsensor
 
 
+
 ## **PROTOCOLS**
 
 ## Calibrator {#Calibrator}
@@ -67,6 +68,7 @@ subsequent calls return when the value changes.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Calibrator_Calibrate_Response  {#Calibrator_Calibrate_Response data-text="Calibrator_Calibrate_Response"}
@@ -128,6 +130,7 @@ subsequent calls return when the value changes.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
@@ -146,6 +149,7 @@ parameters were missing from a table.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -184,6 +188,7 @@ parameters were missing from a table.</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 

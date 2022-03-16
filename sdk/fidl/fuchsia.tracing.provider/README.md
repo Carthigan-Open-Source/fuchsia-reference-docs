@@ -4,6 +4,7 @@
 # fuchsia.tracing.provider
 
 
+
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
@@ -177,6 +178,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### ProviderConfig [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ProviderConfig data-text="ProviderConfig"}
@@ -254,6 +256,7 @@ collected in the same buffer.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -340,6 +343,7 @@ until space becomes available.</p>
 </td>
         </tr>
 </table>
+
 
 
 

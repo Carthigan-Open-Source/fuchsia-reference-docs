@@ -4,6 +4,7 @@
 # fuchsia.images
 
 
+
 ## **PROTOCOLS**
 
 ## ImagePipe2 {#ImagePipe2}
@@ -278,6 +279,7 @@ the image may still be in use in the presentation queue.</p>
 </table>
 
 
+
 ## **STRUCTS**
 
 ### EncodedImage [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EncodedImage data-text="EncodedImage"}
@@ -420,6 +422,7 @@ changing display modes.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -630,6 +633,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 
 

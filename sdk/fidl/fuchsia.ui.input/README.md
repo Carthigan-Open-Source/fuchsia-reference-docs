@@ -4,6 +4,7 @@
 # fuchsia.ui.input
 
 
+
 ## **PROTOCOLS**
 
 ## ImeService {#ImeService}
@@ -339,6 +340,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
             </td>
         </tr>
 </table>
+
 
 ## **STRUCTS**
 
@@ -1485,6 +1487,7 @@ painting the caret.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### AxisScale [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AxisScale data-text="AxisScale"}
@@ -1795,6 +1798,7 @@ position represents the start of the second line.</p>
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### MediaButtonsEvent  {#MediaButtonsEvent data-text="MediaButtonsEvent"}
@@ -1837,6 +1841,7 @@ position represents the start of the second line.</p>
             <td></td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -1934,6 +1939,7 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

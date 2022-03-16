@@ -4,6 +4,7 @@
 # fuchsia.accessibility.semantics
 
 
+
 ## **PROTOCOLS**
 
 ## SemanticListener {#SemanticListener}
@@ -225,6 +226,7 @@ channel, delete any associated data and rely on the client to re-register.</p>
             </td>
         </tr>
 </table>
+
 
 
 
@@ -573,6 +575,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -1212,6 +1215,7 @@ undetermined if more than one node sets this value to 'true'.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### SemanticEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SemanticEvent data-text="SemanticEvent"}
@@ -1228,6 +1232,7 @@ undetermined if more than one node sets this value to 'true'.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

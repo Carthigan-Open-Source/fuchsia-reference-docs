@@ -4,6 +4,7 @@
 # fuchsia.castsysteminfo
 
 
+
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
@@ -32,6 +33,7 @@ available at startup.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Provider_GetSystemInfo_Response  {#Provider_GetSystemInfo_Response data-text="Provider_GetSystemInfo_Response"}
@@ -48,6 +50,7 @@ available at startup.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -72,6 +75,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -108,6 +112,7 @@ the command is accepted and consumed by the device.</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 

@@ -4,6 +4,7 @@
 # fuchsia.component.resolution
 
 
+
 ## **PROTOCOLS**
 
 ## Resolver {#Resolver}
@@ -51,6 +52,7 @@ that was resolved.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Resolver_Resolve_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Resolver_Resolve_Response data-text="Resolver_Resolve_Response"}
@@ -67,6 +69,7 @@ that was resolved.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -139,6 +142,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -233,6 +237,7 @@ rights in order to run the resolved component.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### Resolver_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Resolver_Resolve_Result data-text="Resolver_Resolve_Result"}
@@ -256,6 +261,7 @@ rights in order to run the resolved component.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

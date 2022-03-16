@@ -4,6 +4,7 @@
 # fuchsia.wlan.policy
 
 
+
 ## **PROTOCOLS**
 
 ## AccessPointController {#AccessPointController}
@@ -529,6 +530,7 @@ the channel will be closed. No scan results will be provided.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### ClientController_RemoveNetwork_Response  {#ClientController_RemoveNetwork_Response data-text="ClientController_RemoveNetwork_Response"}
@@ -589,6 +591,7 @@ to distinguish between different network protection (or lack thereof) types.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -906,6 +909,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+
 ## **TABLES**
 
 ### AccessPointState  {#AccessPointState data-text="AccessPointState"}
@@ -1174,6 +1178,7 @@ individual APs.</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 

@@ -4,6 +4,7 @@
 # fuchsia.bluetooth.gatt2
 
 
+
 ## **PROTOCOLS**
 
 ## CharacteristicNotifier {#CharacteristicNotifier}
@@ -792,6 +793,7 @@ of a <code>LocalService</code>.</li>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Handle  {#Handle data-text="Handle"}
@@ -902,6 +904,7 @@ which is at least 22 bytes. This is an empty placeholder for now, as there
 are no options.</p>
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -1272,6 +1275,7 @@ Only supported for characteristics.</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -1772,6 +1776,7 @@ Always present. May be the empty string.</p>
         </tr>
 </table>
 
+
 ## **UNIONS**
 
 ### LocalService_ReadValue_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LocalService_ReadValue_Result data-text="LocalService_ReadValue_Result"}
@@ -2002,6 +2007,7 @@ Default: A short read will be performed.</p>
         </tr>
 </table>
 
+
 ## **BITS**
 
 ### CharacteristicPropertyBits [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CharacteristicPropertyBits}
@@ -2059,6 +2065,7 @@ GATT procedures that are allowed for a particular characteristic.</p>
             <td></td>
         </tr>
 </table>
+
 
 ## **CONSTANTS**
 

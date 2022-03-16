@@ -30,6 +30,7 @@ Events are accumulated by the cobalt FIDL service and periodically
 Observations, derived from the logged Events, are sent to the Cobalt server,
 where they are used to generate Reports.</p>
 
+
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
@@ -2107,6 +2108,7 @@ existing values.</p>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### CobaltEvent  {#CobaltEvent data-text="CobaltEvent"}
@@ -2251,6 +2253,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status data-text="Status"}
@@ -2298,6 +2301,7 @@ Events at this time. Try again later. This condition should be rare</p>
 </td>
         </tr>
 </table>
+
 
 ## **TABLES**
 
@@ -2378,6 +2382,7 @@ with any realm.</p>
 </td>
         </tr>
 </table>
+
 
 ## **UNIONS**
 
@@ -2488,6 +2493,7 @@ with any realm.</p>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**

@@ -4,6 +4,7 @@
 # fuchsia.thermal
 
 
+
 ## **PROTOCOLS**
 
 ## Actor {#Actor}
@@ -217,6 +218,7 @@ be returned.</li>
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### Controller_Subscribe_Response  {#Controller_Subscribe_Response data-text="Controller_Subscribe_Response"}
@@ -253,6 +255,7 @@ states.</p>
             <td>No default</td>
         </tr>
 </table>
+
 
 ## **ENUMS**
 
@@ -300,6 +303,7 @@ Type: <code>uint32</code>
 </table>
 
 
+
 ## **UNIONS**
 
 ### Controller_Subscribe_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Controller_Subscribe_Result data-text="Controller_Subscribe_Result"}
@@ -323,6 +327,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
 </table>
+
 
 
 ## **CONSTANTS**
@@ -351,6 +356,7 @@ be specified within this range.</p>
 </td>
         </tr>
 </table>
+
 ## **TYPE ALIASES**
 
 <table>

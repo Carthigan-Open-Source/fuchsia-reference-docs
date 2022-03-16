@@ -4,6 +4,7 @@
 # fuchsia.update.config
 
 
+
 ## **PROTOCOLS**
 
 ## OptOut {#OptOut}
@@ -73,12 +74,14 @@
         </tr>
 </table>
 
+
 ## **STRUCTS**
 
 ### OptOutAdmin_Set_Response  {#OptOutAdmin_Set_Response data-text="OptOutAdmin_Set_Response"}
 *Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=49)*
 
 &lt;EMPTY&gt;
+
 
 ## **ENUMS**
 
@@ -121,6 +124,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
 </table>
+
 
 
 ## **UNIONS**

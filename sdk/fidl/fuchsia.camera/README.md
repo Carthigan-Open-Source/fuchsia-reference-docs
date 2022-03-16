@@ -4,6 +4,7 @@
 # fuchsia.camera
 
 
+
 ## **PROTOCOLS**
 
 ## Control {#Control}
@@ -321,6 +322,7 @@ or an error occurred.</p>
 &lt;EMPTY&gt;
 
 
+
 ## **STRUCTS**
 
 ### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
@@ -552,6 +554,7 @@ format.format should match buffer_info.format.</p>
         </tr>
 </table>
 
+
 ## **ENUMS**
 
 ### FrameStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FrameStatus data-text="FrameStatus"}
@@ -582,6 +585,7 @@ notification.</p>
 </td>
         </tr>
 </table>
+
 
 
 

@@ -4,6 +4,7 @@
 # fuchsia.power.profile
 
 
+
 ## **PROTOCOLS**
 
 ## Watcher {#Watcher}
@@ -35,6 +36,7 @@ errors are considered fatal and will result in the channel being closed.</p>
             </td>
         </tr>
 </table>
+
 
 
 ## **ENUMS**
