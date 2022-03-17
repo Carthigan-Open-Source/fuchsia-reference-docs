@@ -91,7 +91,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListener {#LogListener}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=185)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=175)*
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 <p><b>DEPRECATED </b></p>
 ### Done {#LogListener.Done}
@@ -135,7 +135,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=196)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=186)*
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
 ### Done {#LogListenerSafe.Done}
@@ -235,27 +235,6 @@ the socket.</p>
         </tr>
 </table>
 
-
-### OnRegisterInterest {#LogSink.OnRegisterInterest}
-
-<p>LogSink implementers emit this event whenever the scope of their
-interest changes. Clients are expected to emit messages based on
-the registered Interest. In the event that an empty interest is
-conveyed, clients should emit messages based on their default
-(compile time) configuration.</p>
-<p><b>DEPRECATED </b></p>
-
-#### Response {#LogSink.OnRegisterInterest_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>interest</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Interest'>Interest</a></code>
-            </td>
-        </tr>
-</table>
 
 ### WaitForInterestChange {#LogSink.WaitForInterestChange}
 
@@ -625,7 +604,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
         <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=181">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=171">MAX_LOG_MANY_SIZE_BYTES</a></td>
                 <td>
                     <code>16384</code>
                 </td>
