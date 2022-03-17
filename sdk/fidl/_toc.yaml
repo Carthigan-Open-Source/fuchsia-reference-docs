@@ -55,6 +55,8 @@ toc:
     path: /reference/fidl/fuchsia.cobalt
   - title: fuchsia.component
     path: /reference/fidl/fuchsia.component
+  - title: fuchsia.component.config
+    path: /reference/fidl/fuchsia.component.config
   - title: fuchsia.component.decl
     path: /reference/fidl/fuchsia.component.decl
   - title: fuchsia.component.resolution

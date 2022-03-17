@@ -118,6 +118,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.component.config/index">fuchsia.component.config</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.component.decl/index">fuchsia.component.decl</a></td>
     <td></td>
 </tr>
@@ -239,8 +243,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.io/index">fuchsia.io</a></td>
-    <td> # Library Overview
-</td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.kernel/index">fuchsia.kernel</a></td>

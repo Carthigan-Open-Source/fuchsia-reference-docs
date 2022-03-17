@@ -3,7 +3,6 @@
 [TOC]
 # fuchsia.io
 
-<h1>Library Overview</h1>
 
 
 ## **PROTOCOLS**
@@ -9238,7 +9237,7 @@ This capacity is currently set somewhat arbitrarily.</p>
             <td></td>
         </tr>
         <tr id="MAX_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=26">MAX_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=25">MAX_NAME_LENGTH</a></td>
                 <td>
                     <code>255</code>
                 </td>
@@ -9256,7 +9255,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_PATH_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=47">MAX_PATH_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=46">MAX_PATH_LENGTH</a></td>
                 <td>
                     <code>4095</code>
                 </td>
@@ -9591,7 +9590,7 @@ apply, the access denied case takes precedence.</p>
 </td>
         </tr>
         <tr id="Id">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=70">Id</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=69">Id</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>The type to identify a node, if the implementation supports some notion of
@@ -9611,7 +9610,7 @@ from different backing instances.</p>
 </td>
         </tr>
         <tr id="Name">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=23">Name</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=22">Name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NAME_LENGTH'>MAX_NAME_LENGTH</a></code>]</td>
             <td><p>The type for the name of a node, i.e. a single path component.
@@ -9629,7 +9628,7 @@ E.g. <code>foo</code></p>
 </td>
         </tr>
         <tr id="Path">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=44">Path</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=43">Path</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a></code>]</td>
             <td><p>A path is a string of one or more components, separated by &quot;/&quot;.
@@ -9659,7 +9658,7 @@ are allowed on a connection.</p>
 </td>
         </tr>
         <tr id="Token">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=51">Token</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=50">Token</a></td>
             <td>
                 <code>zx/handle</code></td>
             <td><p>The type to identify a connection to a node.
