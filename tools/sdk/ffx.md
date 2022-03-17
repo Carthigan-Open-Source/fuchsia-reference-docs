@@ -356,7 +356,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly size-check --budgets <budgets> [--blob-sizes <blob-sizes...>] [--board-config <board-config>] [--gerrit-output <gerrit-output>]
+Usage: ffx assembly size-check --budgets <budgets> [--blob-sizes <blob-sizes...>] [--blobfs-layout <blobfs-layout>] [--gerrit-output <gerrit-output>]
 
 measure package sizes and verify they fit in the specified budgets. Exit status is 2 when one or more budgets are exceeded, and 1 when a failure prevented the budget verification to happen.
 
@@ -372,7 +372,7 @@ __Options:__
                     files.
   --blob-sizes      path to a `blobs.json` file. It provides the size of each
                     blob composing the package on device.
-  --board-config    directory to write the UpdatePackage.
+  --blobfs-layout   the layout of blobs in blobfs.
   --gerrit-output   path where to write the verification report, in JSON format.
   --help            display usage information
 
