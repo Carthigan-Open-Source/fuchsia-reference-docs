@@ -352,18 +352,18 @@ from what was most recently reported.</p>
         </tr>
 </table>
 
-## CodecConnect {#CodecConnect}
-*Defined in [fuchsia.hardware.audio/codec_connect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec_connect.fidl;l=8)*
+## CodecConnector {#CodecConnector}
+*Defined in [fuchsia.hardware.audio/codec_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec_connector.fidl;l=8)*
 <p>For an overview of the Codec protocols see
 <a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_codec.md">Codec Interface</a></p>
 
-### Connect {#CodecConnect.Connect}
+### Connect {#CodecConnector.Connect}
 
 <p>Connect to a Codec protocol server.
 This indirection into the Codec protocol allows us to support independent codec client
 connections.</p>
 
-#### Request {#CodecConnect.Connect_Request}
+#### Request {#CodecConnector.Connect_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -548,16 +548,16 @@ improved clarity.</p>
 </table>
 
 
-## DaiConnect {#DaiConnect}
-*Defined in [fuchsia.hardware.audio/dai_connect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_connect.fidl;l=8)*
+## DaiConnector {#DaiConnector}
+*Defined in [fuchsia.hardware.audio/dai_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_connector.fidl;l=8)*
 <p>For an overview of the DAI protocols see
 <a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_dai.md">Digital Audio Interface</a></p>
 
-### Connect {#DaiConnect.Connect}
+### Connect {#DaiConnector.Connect}
 
 <p>This connects to a DAI protocol server.</p>
 
-#### Request {#DaiConnect.Connect_Request}
+#### Request {#DaiConnector.Connect_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -569,32 +569,6 @@ improved clarity.</p>
         </tr>
 </table>
 
-
-## Device {#Device}
-*Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/audio.fidl;l=8)*
-<p>For an overview see
-<a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a>.</p>
-
-### GetChannel {#Device.GetChannel}
-
-<p>This method obtains a channel in order to serve FIDL over it outside the devhost's control.</p>
-
-#### Request {#Device.GetChannel_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Device.GetChannel_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>channel</code></td>
-            <td>
-                <code><a class='link' href='#StreamConfig'>StreamConfig</a></code>
-            </td>
-        </tr>
-</table>
 
 ## Health {#Health}
 *Defined in [fuchsia.hardware.audio/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/health.fidl;l=15)*
@@ -1003,6 +977,29 @@ from what was most recently reported.</p>
             </td>
         </tr>
 </table>
+
+## StreamConfigConnector {#StreamConfigConnector}
+*Defined in [fuchsia.hardware.audio/stream_config_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream_config_connector.fidl;l=8)*
+<p>For an overview see
+<a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a>.</p>
+
+### Connect {#StreamConfigConnector.Connect}
+
+<p>Connect to a <code>StreamConfig</code> protocol.
+This method allows a component to serve FIDL outside the devhost's control.</p>
+
+#### Request {#StreamConfigConnector.Connect_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>protocol</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#StreamConfig'>StreamConfig</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
 
 
 ## **STRUCTS**
