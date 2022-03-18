@@ -32,7 +32,7 @@ For non empty path it will fail with <code>ERR_NOT_DIR</code>.</p>
 ```dart
 void open(int flags, int mode, String path, InterfaceRequest<Node> request,
     [int parentFlags = Flags.fsRightsDefault]) {
-  if (type() == direntTypeDirectory) {
+  if (type() == DirentType.directory) {
     // dir types should implement this function
     throw UnimplementedError();
   }

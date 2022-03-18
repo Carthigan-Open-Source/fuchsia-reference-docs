@@ -204,11 +204,11 @@ _inherited_
 
 
 
-##### [type](../package-fuchsia_vfs_vfs/PseudoDir/type.md)() int
+##### [type](../package-fuchsia_vfs_vfs/PseudoDir/type.md)() dynamic
 
 
 
-Should be one of [...](../package-fuchsia_vfs_vfs/PseudoDir/type.md)  
+   
 _inherited_
 
 

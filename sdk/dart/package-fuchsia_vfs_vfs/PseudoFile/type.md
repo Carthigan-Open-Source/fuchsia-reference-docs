@@ -12,21 +12,13 @@
 
 - @override
 
-int type
+dynamic type
 ()
 
 _override_
 
 
 
-<p>Should be one of</p>
-<p>direntTypeUnknown
-direntTypeDirectory
-direntTypeBlockDevice
-direntTypeFile
-direntTypeSocket
-direntTypeService</p>
-<p>These are defined in fuchsia.io.</p>
 
 
 
@@ -34,8 +26,8 @@ direntTypeService</p>
 
 ```dart
 @override
-int type() {
-  return direntTypeFile;
+DirentType type() {
+  return DirentType.file;
 }
 ```
 

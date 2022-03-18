@@ -135,11 +135,11 @@ _inherited_
 
 
 
-##### [type](../package-fuchsia_vfs_vfs/Vnode/type.md)() int
+##### [type](../package-fuchsia_vfs_vfs/Vnode/type.md)() dynamic
 
 
 
-Should be one of [...](../package-fuchsia_vfs_vfs/Vnode/type.md)  
+   
 
 
 

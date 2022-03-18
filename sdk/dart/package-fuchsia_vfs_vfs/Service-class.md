@@ -132,11 +132,11 @@ _inherited_
 
 
 
-##### [type](../package-fuchsia_vfs_vfs/Service/type.md)() int
+##### [type](../package-fuchsia_vfs_vfs/Service/type.md)() dynamic
 
 
 
-Should be one of [...](../package-fuchsia_vfs_vfs/Service/type.md)  
+   
 _override_
 
 

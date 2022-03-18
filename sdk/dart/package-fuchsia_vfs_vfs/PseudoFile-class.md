@@ -182,11 +182,11 @@ _inherited_
 
 
 
-##### [type](../package-fuchsia_vfs_vfs/PseudoFile/type.md)() int
+##### [type](../package-fuchsia_vfs_vfs/PseudoFile/type.md)() dynamic
 
 
 
-Should be one of [...](../package-fuchsia_vfs_vfs/PseudoFile/type.md)  
+   
 _override_
 
 
