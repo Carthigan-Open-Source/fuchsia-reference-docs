@@ -900,9 +900,8 @@ independent seek offsets.</p>
 
 ### SetAttr {#Directory.SetAttr}
 
-<p>Updates information about the node.
-<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>Updates information about the node.</p>
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request {#Directory.SetAttr_Request}
@@ -912,7 +911,7 @@ independent seek offsets.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#NodeAttributeFlags'>NodeAttributeFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -1735,9 +1734,8 @@ independent seek offsets.</p>
 
 ### SetAttr {#Directory1.SetAttr}
 
-<p>Updates information about the node.
-<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>Updates information about the node.</p>
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request {#Directory1.SetAttr_Request}
@@ -1747,7 +1745,7 @@ independent seek offsets.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#NodeAttributeFlags'>NodeAttributeFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -3354,9 +3352,8 @@ occur.</p>
 
 ### SetAttr {#File.SetAttr}
 
-<p>Updates information about the node.
-<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>Updates information about the node.</p>
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request {#File.SetAttr_Request}
@@ -3366,7 +3363,7 @@ occur.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#NodeAttributeFlags'>NodeAttributeFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -4325,9 +4322,8 @@ occur.</p>
 
 ### SetAttr {#File1.SetAttr}
 
-<p>Updates information about the node.
-<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>Updates information about the node.</p>
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request {#File1.SetAttr_Request}
@@ -4337,7 +4333,7 @@ occur.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#NodeAttributeFlags'>NodeAttributeFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -5239,7 +5235,7 @@ return events for the directory itself, and for files inside the
 directory.</p>
 
 ## Node {#Node}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=110)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=112)*
 
 ### Clone {#Node.Clone}
 
@@ -5604,9 +5600,8 @@ independent seek offsets.</p>
 
 ### SetAttr {#Node.SetAttr}
 
-<p>Updates information about the node.
-<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>Updates information about the node.</p>
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request {#Node.SetAttr_Request}
@@ -5616,7 +5611,7 @@ independent seek offsets.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#NodeAttributeFlags'>NodeAttributeFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -5760,7 +5755,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ## Node1 {#Node1}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=116)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=118)*
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
 ### Clone {#Node1.Clone}
@@ -6126,9 +6121,8 @@ independent seek offsets.</p>
 
 ### SetAttr {#Node1.SetAttr}
 
-<p>Updates information about the node.
-<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>Updates information about the node.</p>
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request {#Node1.SetAttr_Request}
@@ -6138,7 +6132,7 @@ independent seek offsets.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#NodeAttributeFlags'>NodeAttributeFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -6753,7 +6747,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=233)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=234)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6942,7 +6936,7 @@ the VFS_TYPE_* constants defined in zircon/device/vfs.h.</p>
 &lt;EMPTY&gt;
 
 ### NodeAttributes  {#NodeAttributes data-text="NodeAttributes"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=91)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=93)*
 <p>NodeAttributes defines generic information about a filesystem node.</p>
 
 <table>
@@ -8841,6 +8835,27 @@ that occured on server side, to be notified to clients. See InotifyEvent.</p>
         </tr>
 </table>
 
+### NodeAttributeFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeAttributeFlags}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=87)*
+<p>The fields of 'attributes' which are used to update the Node are indicated
+by the 'flags' argument.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="NodeAttributeFlags.CREATION_TIME">
+<td><h3 id="NodeAttributeFlags.CREATION_TIME" class="add-link hide-from-toc">CREATION_TIME</h3></td>
+            <td>1</td>
+            <td></td>
+        </tr>
+        <tr id="NodeAttributeFlags.MODIFICATION_TIME">
+<td><h3 id="NodeAttributeFlags.MODIFICATION_TIME" class="add-link hide-from-toc">MODIFICATION_TIME</h3></td>
+            <td>2</td>
+            <td></td>
+        </tr>
+</table>
+
 ### NodeAttributesQuery [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeAttributesQuery}
 Type: <code>uint64</code>
 
@@ -9220,7 +9235,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=108">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=110">MAX_FS_NAME_BUFFER</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -9329,24 +9344,6 @@ for a node type is to take 'mode', bitwise AND it with the
         </tr>
         <tr id="MOVE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=47">MOVE</a></td>
-            <td></td>
-        </tr>
-        <tr id="NODE_ATTRIBUTE_FLAG_CREATION_TIME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=87">NODE_ATTRIBUTE_FLAG_CREATION_TIME</a></td>
-                <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The fields of 'attributes' which are used to update the Node are indicated
-by the 'flags' argument.</p>
-</td>
-        </tr>
-        <tr id="NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=88">NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME</a></td>
-                <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
             <td></td>
         </tr>
         <tr id="OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE">
