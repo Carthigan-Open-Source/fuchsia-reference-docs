@@ -69,7 +69,7 @@ to acquire the given type of lock.</li>
 </table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=174)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=175)*
 
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
 
@@ -746,7 +746,7 @@ they will not get split across ReadDirent calls.</p>
   // Describes the length of the dirent name in bytes.
   uint8 size;
   // Describes the type of the entry. Aligned with the
-  // POSIX d_type values. Use `DIRENT_TYPE_*` constants.
+  // POSIX d_type values. Use `DirentType` constants.
   uint8 type;
   // Unterminated name of entry.
   char name[0];
@@ -1157,7 +1157,7 @@ watcher request channel.</p>
 </table>
 
 ## Directory1 {#Directory1}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=180)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=181)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 ### Clone {#Directory1.Clone}
@@ -1638,7 +1638,7 @@ they will not get split across ReadDirent calls.</p>
   // Describes the length of the dirent name in bytes.
   uint8 size;
   // Describes the type of the entry. Aligned with the
-  // POSIX d_type values. Use `DIRENT_TYPE_*` constants.
+  // POSIX d_type values. Use `DirentType` constants.
   uint8 type;
   // Unterminated name of entry.
   char name[0];
@@ -2510,7 +2510,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 </table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=146)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=147)*
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
@@ -7224,6 +7224,51 @@ on that file.</p>
         </tr>
 </table>
 
+### DirentType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DirentType data-text="DirentType"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=114)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DirentType.UNKNOWN">
+<td><h3 id="DirentType.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
+            <td><code>0</code></td>
+            <td><p>A dirent with an unknown type.</p>
+</td>
+        </tr>
+        <tr id="DirentType.DIRECTORY">
+<td><h3 id="DirentType.DIRECTORY" class="add-link hide-from-toc">DIRECTORY</h3></td>
+            <td><code>4</code></td>
+            <td><p>A dirent representing a directory object.</p>
+</td>
+        </tr>
+        <tr id="DirentType.BLOCK_DEVICE">
+<td><h3 id="DirentType.BLOCK_DEVICE" class="add-link hide-from-toc">BLOCK_DEVICE</h3></td>
+            <td><code>6</code></td>
+            <td><p>A dirent representing a block device object.</p>
+</td>
+        </tr>
+        <tr id="DirentType.FILE">
+<td><h3 id="DirentType.FILE" class="add-link hide-from-toc">FILE</h3></td>
+            <td><code>8</code></td>
+            <td><p>A dirent representing a file object.</p>
+</td>
+        </tr>
+        <tr id="DirentType.SOCKET">
+<td><h3 id="DirentType.SOCKET" class="add-link hide-from-toc">SOCKET</h3></td>
+            <td><code>12</code></td>
+            <td><p>A dirent representing a socket object.</p>
+</td>
+        </tr>
+        <tr id="DirentType.SERVICE">
+<td><h3 id="DirentType.SERVICE" class="add-link hide-from-toc">SERVICE</h3></td>
+            <td><code>16</code></td>
+            <td><p>A dirent representing a service object.</p>
+</td>
+        </tr>
+</table>
+
 ### OpenMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OpenMode data-text="OpenMode"}
 Type: <code>uint32</code>
 
@@ -7335,7 +7380,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### WatchEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchEvent data-text="WatchEvent"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=148)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=149)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -9089,7 +9134,7 @@ May not be supplied with <code>PRIVATE_CLONE</code>.</p>
 ### WatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchMask}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=161)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=162)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -9145,62 +9190,8 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=46">CLOSE_ALL</a></td>
             <td></td>
         </tr>
-        <tr id="DIRENT_TYPE_BLOCK_DEVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=120">DIRENT_TYPE_BLOCK_DEVICE</a></td>
-                <td>
-                    <code>6</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>A dirent representing a block device object.</p>
-</td>
-        </tr>
-        <tr id="DIRENT_TYPE_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=118">DIRENT_TYPE_DIRECTORY</a></td>
-                <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>A dirent representing a directory object.</p>
-</td>
-        </tr>
-        <tr id="DIRENT_TYPE_FILE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=122">DIRENT_TYPE_FILE</a></td>
-                <td>
-                    <code>8</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>A dirent representing a file object.</p>
-</td>
-        </tr>
-        <tr id="DIRENT_TYPE_SERVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=126">DIRENT_TYPE_SERVICE</a></td>
-                <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>A dirent representing a service object.</p>
-</td>
-        </tr>
-        <tr id="DIRENT_TYPE_SOCKET">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=124">DIRENT_TYPE_SOCKET</a></td>
-                <td>
-                    <code>12</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>A dirent representing a socket object.</p>
-</td>
-        </tr>
-        <tr id="DIRENT_TYPE_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=116">DIRENT_TYPE_UNKNOWN</a></td>
-                <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>A dirent with an unknown type.</p>
-</td>
-        </tr>
         <tr id="INO_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=130">INO_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=131">INO_UNKNOWN</a></td>
                 <td>
                     <code>18446744073709551615</code>
                 </td>
