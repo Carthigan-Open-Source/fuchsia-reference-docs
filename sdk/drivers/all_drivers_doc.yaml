@@ -4222,6 +4222,46 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: bindlib-to-fidl-codegen-child
+  path: //src/devices/tests/bindlib-to-fidl-codegen-test
+  short_description: Driver Framework bind test child driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: bindlib-to-fidl-codegen-child
+  path: //src/devices/tests/bindlib-to-fidl-codegen-test
+  short_description: Driver Framework bind test child driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: bindlib-to-fidl-codegen-parent
+  path: //src/devices/tests/bindlib-to-fidl-codegen-test
+  short_description: Driver Framework bind test parent driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: bindlib-to-fidl-codegen-parent
+  path: //src/devices/tests/bindlib-to-fidl-codegen-test
+  short_description: Driver Framework bind test parent driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: composite-driver-v1
   path: //src/devices/tests/composite-driver-v1
   short_description: Driver Framework composite driver V1 test driver
