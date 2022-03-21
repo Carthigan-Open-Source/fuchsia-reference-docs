@@ -673,7 +673,15 @@ realm, after which point it can be launched in a collection.</p>
 
 #### Response {#RealmBuilderFactory.Create_Response}
 
-&lt;EMPTY&gt;
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderFactory_Create_Result'>RealmBuilderFactory_Create_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### CreateFromRelativeUrl {#RealmBuilderFactory.CreateFromRelativeUrl}
 
@@ -787,6 +795,11 @@ server.</p>
 
 ### RealmBuilderFactory_CreateFromRelativeUrl_Response  {#RealmBuilderFactory_CreateFromRelativeUrl_Response data-text="RealmBuilderFactory_CreateFromRelativeUrl_Response"}
 *Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=45)*
+
+&lt;EMPTY&gt;
+
+### RealmBuilderFactory_Create_Response  {#RealmBuilderFactory_Create_Response data-text="RealmBuilderFactory_Create_Response"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=35)*
 
 &lt;EMPTY&gt;
 
@@ -1352,6 +1365,28 @@ earlier in this file is removed.</p>
         </tr>
         <tr id="RealmBuilderFactory_CreateFromRelativeUrl_Result.err">
 <td><h3 id="RealmBuilderFactory_CreateFromRelativeUrl_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### RealmBuilderFactory_Create_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RealmBuilderFactory_Create_Result data-text="RealmBuilderFactory_Create_Result"}
+*Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=35)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="RealmBuilderFactory_Create_Result.response">
+<td><h3 id="RealmBuilderFactory_Create_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RealmBuilderFactory_Create_Response'>RealmBuilderFactory_Create_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="RealmBuilderFactory_Create_Result.err">
+<td><h3 id="RealmBuilderFactory_Create_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RealmBuilderError2'>RealmBuilderError2</a></code>
