@@ -304,29 +304,6 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
         </tr>
 </table>
 
-### EventMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EventMode data-text="EventMode"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.component.decl/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/events.fidl;l=10)*
-<p>Describes the consumption mode of an event.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="EventMode.ASYNC">
-<td><h3 id="EventMode.ASYNC" class="add-link hide-from-toc">ASYNC</h3></td>
-            <td><code>0</code></td>
-            <td><p>The event source dispatches the event and doesn't wait for the listener
-to handle it.</p>
-</td>
-        </tr>
-        <tr id="EventMode.SYNC">
-<td><h3 id="EventMode.SYNC" class="add-link hide-from-toc">SYNC</h3></td>
-            <td><code>1</code></td>
-            <td><p>The event source awaits the listener to notify it that it's done handling the event.</p>
-</td>
-        </tr>
-</table>
-
 ### OnTerminate [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OnTerminate data-text="OnTerminate"}
 Type: <code>uint32</code>
 
@@ -882,7 +859,7 @@ Must be non-empty, unique among built-in capabilities.</p>
 ### EventSubscription  {#EventSubscription data-text="EventSubscription"}
 
 
-*Defined in [fuchsia.component.decl/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/events.fidl;l=20)*
+*Defined in [fuchsia.component.decl/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/events.fidl;l=10)*
 <p>Indicates the event name to subscribe to with a given event mode.</p>
 
 <table>
@@ -894,15 +871,6 @@ Must be non-empty, unique among built-in capabilities.</p>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
             <td></td>
-        </tr>
-        <tr id="EventSubscription.mode">
-<td><h3 id="EventSubscription.mode" class="add-link hide-from-toc">2</h3></td>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='#EventMode'>EventMode</a></code>
-            </td>
-            <td><p>The event mode with which to subscribe to the event names above.</p>
-</td>
         </tr>
 </table>
 
@@ -1301,17 +1269,8 @@ point.</p>
             <td><p>Name under which the event is being offered.</p>
 </td>
         </tr>
-        <tr id="OfferEvent.mode">
-<td><h3 id="OfferEvent.mode" class="add-link hide-from-toc">5</h3></td>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='#EventMode'>EventMode</a></code>
-            </td>
-            <td><p>The mode offered for the event.</p>
-</td>
-        </tr>
         <tr id="OfferEvent.filter">
-<td><h3 id="OfferEvent.filter" class="add-link hide-from-toc">6</h3></td>
+<td><h3 id="OfferEvent.filter" class="add-link hide-from-toc">5</h3></td>
             <td><code>filter</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
@@ -2004,17 +1963,8 @@ dependency, the parent shuts down before the child.</p>
 for some events.</p>
 </td>
         </tr>
-        <tr id="UseEvent.mode">
-<td><h3 id="UseEvent.mode" class="add-link hide-from-toc">5</h3></td>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='#EventMode'>EventMode</a></code>
-            </td>
-            <td><p>The mode that the event can use.</p>
-</td>
-        </tr>
         <tr id="UseEvent.dependency_type">
-<td><h3 id="UseEvent.dependency_type" class="add-link hide-from-toc">6</h3></td>
+<td><h3 id="UseEvent.dependency_type" class="add-link hide-from-toc">5</h3></td>
             <td><code>dependency_type</code></td>
             <td>
                 <code><a class='link' href='#DependencyType'>DependencyType</a></code>
@@ -2033,7 +1983,7 @@ dependency, the parent shuts down before the child.</p>
 ### UseEventStream  {#UseEventStream data-text="UseEventStream"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=166)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=163)*
 <p>Declares an EventStream used by a component.</p>
 
 <table>
@@ -2084,7 +2034,7 @@ Must be an absolute path starting with /.</p>
 ### UseEventStreamDeprecated  {#UseEventStreamDeprecated data-text="UseEventStreamDeprecated"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=156)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=153)*
 <p>Declares a static EventStream used by a component.</p>
 
 <table>
