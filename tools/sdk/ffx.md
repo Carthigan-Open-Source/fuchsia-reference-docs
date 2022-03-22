@@ -11892,7 +11892,8 @@ __Commands:__
   show              Display relevant information for the target
   snapshot          Takes a snapshot of the target's state
   update            Update base system software on target
-  wait              Wait until the target becomes available.
+  wait              Wait until able to establish a remote control connection to
+                    the target.
 
 Notes:
   The `target` subcommand contains various commands for target management
@@ -13041,7 +13042,7 @@ Notes:
 
 Usage: ffx target wait [-t <timeout>]
 
-Wait until the target becomes available.
+Wait until able to establish a remote control connection to the target.
 
 ```
 
