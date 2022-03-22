@@ -2843,12 +2843,11 @@ there is one, with the requested access rights.</p>
 
 <p>Acquires a buffer representing this file, if there is one, with the
 requested access rights.</p>
-<p><code>flags</code> must be a valid <a class='link' href='#VmoFlags'>VmoFlags</a>.</p>
 <p>This method requires following rights:</p>
 <ul>
-<li><code>OPEN_RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags::WRITE</code>.</li>
-<li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags::READ</code> or <code>VmoFlags::EXECUTE</code>.</li>
-<li><code>OPEN_RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags::EXECUTE</code>.</li>
+<li><code>OPEN_RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags.WRITE</code>.</li>
+<li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags.READ</code> or <code>VmoFlags.EXECUTE</code>.</li>
+<li><code>OPEN_RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags.EXECUTE</code>.</li>
 </ul>
 <p><b>DEPRECATED </b>- replaced by File2.GetBackingMemory</p>
 #### Request {#File.GetBufferDeprecatedUseGetBackingMemory_Request}
@@ -2858,7 +2857,7 @@ requested access rights.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#VmoFlags'>VmoFlags</a></code>
             </td>
         </tr>
 </table>
@@ -3985,12 +3984,11 @@ should not return more than necessary.</li>
 
 <p>Acquires a buffer representing this file, if there is one, with the
 requested access rights.</p>
-<p><code>flags</code> must be a valid <a class='link' href='#VmoFlags'>VmoFlags</a>.</p>
 <p>This method requires following rights:</p>
 <ul>
-<li><code>OPEN_RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags::WRITE</code>.</li>
-<li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags::READ</code> or <code>VmoFlags::EXECUTE</code>.</li>
-<li><code>OPEN_RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags::EXECUTE</code>.</li>
+<li><code>OPEN_RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags.WRITE</code>.</li>
+<li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags.READ</code> or <code>VmoFlags.EXECUTE</code>.</li>
+<li><code>OPEN_RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags.EXECUTE</code>.</li>
 </ul>
 <p><b>DEPRECATED </b>- replaced by File2.GetBackingMemory</p>
 #### Request {#File1.GetBufferDeprecatedUseGetBackingMemory_Request}
@@ -4000,7 +3998,7 @@ requested access rights.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#VmoFlags'>VmoFlags</a></code>
             </td>
         </tr>
 </table>
@@ -6622,7 +6620,7 @@ implementations should leave the corresponding field absent.</p>
 &lt;EMPTY&gt;
 
 ### File2_GetBackingMemory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Response data-text="File2_GetBackingMemory_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=193)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=173)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -7341,7 +7339,7 @@ connections to never exceed that of its containing directory connection.</p>
 ### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin data-text="SeekOrigin"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=201)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=205)*
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
 <p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
 
@@ -8127,7 +8125,7 @@ node connection.</p>
 </table>
 
 ### File2_GetBackingMemory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Result data-text="File2_GetBackingMemory_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=193)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=173)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_GetBackingMemory_Result.response">
@@ -8695,7 +8693,7 @@ Type: <code>uint64</code>
 ### FileSignal [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileSignal}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=216)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=220)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -9102,10 +9100,10 @@ Type: <code>uint64</code>
         </tr>
 </table>
 
-### VmoFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VmoFlags}
+### VmoFlags [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VmoFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=172)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=180)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
