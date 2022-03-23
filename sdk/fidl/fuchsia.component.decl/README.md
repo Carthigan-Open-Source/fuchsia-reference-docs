@@ -1988,11 +1988,11 @@ dependency, the parent shuts down before the child.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="UseEventStream.source_names">
-<td><h3 id="UseEventStream.source_names" class="add-link hide-from-toc">1</h3></td>
-            <td><code>source_names</code></td>
+        <tr id="UseEventStream.source_name">
+<td><h3 id="UseEventStream.source_name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>source_name</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>The names of the event streams.</p>
 </td>

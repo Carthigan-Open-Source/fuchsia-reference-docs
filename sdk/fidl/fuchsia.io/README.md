@@ -223,10 +223,11 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
+Servers, after sending the status response, should close the connection
+regardless of status and without sending an epitaph.</p>
 <p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+to calling <code>Close</code> without knowing when the close has completed or its
+status.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Directory.Close_Request}
@@ -1202,10 +1203,11 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
+Servers, after sending the status response, should close the connection
+regardless of status and without sending an epitaph.</p>
 <p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+to calling <code>Close</code> without knowing when the close has completed or its
+status.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Directory1.Close_Request}
@@ -2049,10 +2051,11 @@ to acquire the given type of lock.</li>
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
+Servers, after sending the status response, should close the connection
+regardless of status and without sending an epitaph.</p>
 <p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+to calling <code>Close</code> without knowing when the close has completed or its
+status.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Directory2.Close_Request}
@@ -2617,10 +2620,11 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
+Servers, after sending the status response, should close the connection
+regardless of status and without sending an epitaph.</p>
 <p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+to calling <code>Close</code> without knowing when the close has completed or its
+status.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#File.Close_Request}
@@ -3803,10 +3807,11 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
+Servers, after sending the status response, should close the connection
+regardless of status and without sending an epitaph.</p>
 <p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+to calling <code>Close</code> without knowing when the close has completed or its
+status.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#File1.Close_Request}
@@ -4679,10 +4684,11 @@ to acquire the given type of lock.</li>
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
+Servers, after sending the status response, should close the connection
+regardless of status and without sending an epitaph.</p>
 <p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+to calling <code>Close</code> without knowing when the close has completed or its
+status.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#File2.Close_Request}
@@ -5278,10 +5284,11 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
+Servers, after sending the status response, should close the connection
+regardless of status and without sending an epitaph.</p>
 <p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+to calling <code>Close</code> without knowing when the close has completed or its
+status.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Node.Close_Request}
@@ -5799,10 +5806,11 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
+Servers, after sending the status response, should close the connection
+regardless of status and without sending an epitaph.</p>
 <p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+to calling <code>Close</code> without knowing when the close has completed or its
+status.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Node1.Close_Request}
@@ -6282,10 +6290,11 @@ in a filesystem.</p>
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
-The result of <code>Close</code> arrives as an epitaph, where the channel is closed
-by the server upon processing this operation.</p>
+Servers, after sending the status response, should close the connection
+regardless of status and without sending an epitaph.</p>
 <p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without monitoring the status epitaph.</p>
+to calling <code>Close</code> without knowing when the close has completed or its
+status.</p>
 <p>This method does not require any rights.</p>
 
 #### Request {#Node2.Close_Request}
@@ -6904,12 +6913,12 @@ the VFS_TYPE_* constants defined in zircon/device/vfs.h.</p>
 </table>
 
 ### Node2_Close_Response  {#Node2_Close_Response data-text="Node2_Close_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=91)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=92)*
 
 &lt;EMPTY&gt;
 
 ### Node2_GetAttributes_Response  {#Node2_GetAttributes_Response data-text="Node2_GetAttributes_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=189)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=190)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6924,12 +6933,12 @@ the VFS_TYPE_* constants defined in zircon/device/vfs.h.</p>
 </table>
 
 ### Node2_Sync_Response  {#Node2_Sync_Response data-text="Node2_Sync_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=215)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=216)*
 
 &lt;EMPTY&gt;
 
 ### Node2_UpdateAttributes_Response  {#Node2_UpdateAttributes_Response data-text="Node2_UpdateAttributes_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=203)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=204)*
 
 &lt;EMPTY&gt;
 
@@ -8279,7 +8288,7 @@ node connection.</p>
 </table>
 
 ### Node2_Close_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Close_Result data-text="Node2_Close_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=91)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=92)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_Close_Result.response">
@@ -8301,7 +8310,7 @@ node connection.</p>
 </table>
 
 ### Node2_GetAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_GetAttributes_Result data-text="Node2_GetAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=189)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=190)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_GetAttributes_Result.response">
@@ -8323,7 +8332,7 @@ node connection.</p>
 </table>
 
 ### Node2_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Sync_Result data-text="Node2_Sync_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=215)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=216)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_Sync_Result.response">
@@ -8345,7 +8354,7 @@ node connection.</p>
 </table>
 
 ### Node2_UpdateAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_UpdateAttributes_Result data-text="Node2_UpdateAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=203)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=204)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_UpdateAttributes_Result.response">
@@ -8666,7 +8675,7 @@ Requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> r
 ### ConnectionInfoQuery [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectionInfoQuery}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=109)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=110)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8857,7 +8866,7 @@ by the 'flags' argument.</p>
 ### NodeAttributesQuery [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeAttributesQuery}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=164)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=165)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
