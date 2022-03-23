@@ -194,7 +194,6 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  image             perform the assembly of images
   create-system     create the system images.
   create-update     construct an UpdatePackage using images and package.
   config_data       Arguments for creating a new config data package based off
@@ -295,34 +294,6 @@ __Options:__
                     the same amber repository without naming collisions.
   --outdir          directory to write the UpdatePackage.
   --gendir          directory to write intermediate files.
-  --help            display usage information
-
-```
-
-### image
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx assembly image [--product <product...>] --board <board> [--log-commands] --outdir <outdir> [--gendir <gendir>]
-
-perform the assembly of images
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --product         the configuration file(s) that specifies the packages,
-                    binaries, and settings specific to the product being
-                    assembled.  If multiple files are provided, they will be
-                    merged.  Only one can provide a kernel configuration.
-  --board           the configuration file that specifies the packages,
-                    binaries, and settings specific to the board being
-                    assembled.
-  --log-commands    log the external commands to gendir as `commands_log.json`.
-  --outdir          the directory to write assembled outputs to.
-  --gendir          the directory to write generated intermediate files to.
   --help            display usage information
 
 ```
