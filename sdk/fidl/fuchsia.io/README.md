@@ -69,7 +69,7 @@ to acquire the given type of lock.</li>
 </table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=175)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=182)*
 
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
 
@@ -1157,7 +1157,7 @@ watcher request channel.</p>
 </table>
 
 ## Directory1 {#Directory1}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=181)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=188)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 ### Clone {#Directory1.Clone}
@@ -2511,7 +2511,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 </table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=147)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=154)*
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
@@ -6842,8 +6842,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>A unique identifier for the type of the underlying filesystem. These constants are
-the VFS_TYPE_* constants defined in zircon/device/vfs.h.</p>
+            <td><p>A unique identifier for the type of the underlying filesystem.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -7228,7 +7227,7 @@ on that file.</p>
 ### DirentType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DirentType data-text="DirentType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=114)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=121)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7381,7 +7380,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### WatchEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchEvent data-text="WatchEvent"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=149)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=156)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -9156,7 +9155,7 @@ May not be supplied with <code>PRIVATE_CLONE</code>.</p>
 ### WatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchMask}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=162)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=169)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -9198,7 +9197,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="CLONE_FLAG_SAME_RIGHTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=88">CLONE_FLAG_SAME_RIGHTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=85">CLONE_FLAG_SAME_RIGHTS</a></td>
                 <td>
                     <code>67108864</code>
                 </td>
@@ -9213,7 +9212,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
             <td></td>
         </tr>
         <tr id="INO_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=131">INO_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=138">INO_UNKNOWN</a></td>
                 <td>
                     <code>18446744073709551615</code>
                 </td>
@@ -9233,7 +9232,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_FILENAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=110">MAX_FILENAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=117">MAX_FILENAME</a></td>
                 <td>
                     <code>255</code>
                 </td>
@@ -9259,7 +9258,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_PATH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=108">MAX_PATH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=115">MAX_PATH</a></td>
                 <td>
                     <code>4096</code>
                 </td>
@@ -9287,7 +9286,7 @@ byte vectors.</p>
 </td>
         </tr>
         <tr id="MODE_PROTECTION_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=94">MODE_PROTECTION_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=101">MODE_PROTECTION_MASK</a></td>
                 <td>
                     <code>4095</code>
                 </td>
@@ -9299,7 +9298,7 @@ definitions.</p>
 </td>
         </tr>
         <tr id="MODE_TYPE_BLOCK_DEVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=100">MODE_TYPE_BLOCK_DEVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=107">MODE_TYPE_BLOCK_DEVICE</a></td>
                 <td>
                     <code>24576</code>
                 </td>
@@ -9307,7 +9306,7 @@ definitions.</p>
             <td></td>
         </tr>
         <tr id="MODE_TYPE_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=99">MODE_TYPE_DIRECTORY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=106">MODE_TYPE_DIRECTORY</a></td>
                 <td>
                     <code>16384</code>
                 </td>
@@ -9315,7 +9314,7 @@ definitions.</p>
             <td></td>
         </tr>
         <tr id="MODE_TYPE_FILE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=101">MODE_TYPE_FILE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=108">MODE_TYPE_FILE</a></td>
                 <td>
                     <code>32768</code>
                 </td>
@@ -9323,7 +9322,7 @@ definitions.</p>
             <td></td>
         </tr>
         <tr id="MODE_TYPE_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=98">MODE_TYPE_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=105">MODE_TYPE_MASK</a></td>
                 <td>
                     <code>1044480</code>
                 </td>
@@ -9334,7 +9333,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
         <tr id="MODE_TYPE_SERVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=103">MODE_TYPE_SERVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=110">MODE_TYPE_SERVICE</a></td>
                 <td>
                     <code>65536</code>
                 </td>
@@ -9342,7 +9341,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
         <tr id="MODE_TYPE_SOCKET">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=102">MODE_TYPE_SOCKET</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=109">MODE_TYPE_SOCKET</a></td>
                 <td>
                     <code>49152</code>
                 </td>
@@ -9354,13 +9353,12 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
         <tr id="OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=42">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=94">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
                 <td>
-                    <code>46661632</code>
+                    <code></code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Binary OR of <code>OPEN_FLAG_DIRECTORY</code>, OPEN_FLAG_NOT_DIRECTORY, OPEN_FLAG_DESCRIBE, and
-<code>OPEN_FLAG_NODE_REFERENCE</code>. Flags used when opening a node reference must fall within this mask.</p>
+            <td><p>Flags used when opening a node reference must fall within this mask.</p>
 </td>
         </tr>
         <tr id="OPEN_FLAG_APPEND">
@@ -9391,7 +9389,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
         <tr id="OPEN_FLAG_DESCRIBE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=45">OPEN_FLAG_DESCRIBE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=42">OPEN_FLAG_DESCRIBE</a></td>
                 <td>
                     <code>8388608</code>
                 </td>
@@ -9431,7 +9429,7 @@ and, if the node is a file, these extra operations: <code>GetFlags</code>, <code
 </td>
         </tr>
         <tr id="OPEN_FLAG_NOT_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=84">OPEN_FLAG_NOT_DIRECTORY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=81">OPEN_FLAG_NOT_DIRECTORY</a></td>
                 <td>
                     <code>33554432</code>
                 </td>
@@ -9450,7 +9448,7 @@ Return an error if the target object is a directory.</p>
 </td>
         </tr>
         <tr id="OPEN_FLAG_POSIX_DEPRECATED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=49">OPEN_FLAG_POSIX_DEPRECATED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=46">OPEN_FLAG_POSIX_DEPRECATED</a></td>
                 <td>
                     <code>16777216</code>
                 </td>
@@ -9460,7 +9458,7 @@ TODO(fxbug.dev/81185): Remove when all clients have updated to the latest SDK.</
 <p><b>DEPRECATED </b>- Temporary flag used by servers to maintain binary compatibility with clients.</p></td>
         </tr>
         <tr id="OPEN_FLAG_POSIX_EXECUTABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=81">OPEN_FLAG_POSIX_EXECUTABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=78">OPEN_FLAG_POSIX_EXECUTABLE</a></td>
                 <td>
                     <code>268435456</code>
                 </td>
@@ -9483,7 +9481,7 @@ on the expected behavior for clients.</p>
 </td>
         </tr>
         <tr id="OPEN_FLAG_POSIX_WRITABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=65">OPEN_FLAG_POSIX_WRITABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=62">OPEN_FLAG_POSIX_WRITABLE</a></td>
                 <td>
                     <code>134217728</code>
                 </td>
@@ -9512,6 +9510,24 @@ on the expected behavior for clients.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Truncate the object before usage.</p>
+</td>
+        </tr>
+        <tr id="OPEN_RIGHTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=88">OPEN_RIGHTS</a></td>
+                <td>
+                    <code></code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>All known rights.</p>
+</td>
+        </tr>
+        <tr id="OPEN_RIGHTS_MASK">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=91">OPEN_RIGHTS_MASK</a></td>
+                <td>
+                    <code>65535</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>A mask for all possible rights including future extensions.</p>
 </td>
         </tr>
         <tr id="OPEN_RIGHT_EXECUTABLE">
