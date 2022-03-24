@@ -39,6 +39,222 @@ drivers_areas:
 - Wlan
 drivers_documentation:
 - areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bt-host
+  path: //src/connectivity/bluetooth/core/bt-host
+  short_description: Bluetooth HCI driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bt-host
+  path: //src/connectivity/bluetooth/core/bt-host
+  short_description: Bluetooth HCI driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bt-hci-passthrough
+  path: //src/connectivity/bluetooth/hci/passthrough
+  short_description: Bluetooth HCI transport passthrough driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bt-hci-passthrough
+  path: //src/connectivity/bluetooth/hci/passthrough
+  short_description: Bluetooth HCI transport passthrough driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families: []
+  manufacturer: Atheros
+  models: []
+  name: bt-hci-atheros
+  path: //src/connectivity/bluetooth/hci/vendor/atheros
+  short_description: Atheros Bluetooth USB HCI driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families: []
+  manufacturer: Atheros
+  models: []
+  name: bt-hci-atheros
+  path: //src/connectivity/bluetooth/hci/vendor/atheros
+  short_description: Atheros Bluetooth USB HCI driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families: []
+  manufacturer: Intel
+  models: []
+  name: bt-hci-intel
+  path: //src/connectivity/bluetooth/hci/vendor/intel
+  short_description: Intel Bluetooth USB HCI driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families: []
+  manufacturer: Intel
+  models: []
+  name: bt-hci-intel
+  path: //src/connectivity/bluetooth/hci/vendor/intel
+  short_description: Intel Bluetooth USB HCI driver
+  supported_system_configurations: []
+- areas:
+  - Telephony
+  families: []
+  manufacturer: Qualcomm
+  models:
+  - EM7565
+  name: qmi-transport
+  path: //src/connectivity/telephony/drivers/qmi-usb-transport
+  short_description: USB QMI telephony driver
+  supported_system_configurations: []
+- areas:
+  - Telephony
+  families: []
+  manufacturer: Qualcomm
+  models:
+  - EM7565
+  name: qmi-transport
+  path: //src/connectivity/telephony/drivers/qmi-usb-transport
+  short_description: USB QMI telephony driver
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: acpi-battery
+  path: //src/devices/acpi/drivers/acpi-battery
+  short_description: ACPI battery driver
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: acpi-battery
+  path: //src/devices/acpi/drivers/acpi-battery
+  short_description: ACPI battery driver
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: acpi-pwrsrc
+  path: //src/devices/acpi/drivers/acpi-pwrsrc
+  short_description: ACPI power driver
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: acpi-pwrsrc
+  path: //src/devices/acpi/drivers/acpi-pwrsrc
+  short_description: ACPI power driver
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-thermal
+  path: //src/devices/acpi/drivers/intel-thermal
+  short_description: ACPI Intel thermal driver
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-thermal
+  path: //src/devices/acpi/drivers/intel-thermal
+  short_description: ACPI Intel thermal driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families:
+  - HD/Iris Graphics 5xx
+  - HD/Iris Graphics 6xx
+  manufacturer: Intel
+  models:
+  - generic
+  name: libmsd_intel
+  path: //src/graphics/drivers/msd-intel-gen
+  short_description: Magma Service Driver for the Intel Gen series GPUs
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families:
+  - HD/Iris Graphics 5xx
+  - HD/Iris Graphics 6xx
+  manufacturer: Intel
+  models:
+  - generic
+  name: libmsd_intel
+  path: //src/graphics/drivers/msd-intel-gen
+  short_description: Magma Service Driver for the Intel Gen series GPUs
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtual_audio_driver
+  path: //src/media/audio/drivers/virtual_audio
+  short_description: Virtual audio driver used for integration testing
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtual_audio_driver
+  path: //src/media/audio/drivers/virtual_audio
+  short_description: Virtual audio driver used for integration testing
+  supported_system_configurations: []
+- areas:
   - Connectivity
   - Ethernet
   - Networking
@@ -213,30 +429,6 @@ drivers_documentation:
 - areas:
   - Bluetooth
   - Connectivity
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: bt-host
-  path: //src/connectivity/bluetooth/core/bt-host
-  short_description: Bluetooth HCI driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: bt-host
-  path: //src/connectivity/bluetooth/core/bt-host
-  short_description: Bluetooth HCI driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
   - Test
   families:
   - generic
@@ -259,30 +451,6 @@ drivers_documentation:
   name: bt-hci-emulator
   path: //src/connectivity/bluetooth/hci/emulator
   short_description: Bluetooth HCI controller emulator driver for integration tests
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: bt-hci-passthrough
-  path: //src/connectivity/bluetooth/hci/passthrough
-  short_description: Bluetooth HCI transport passthrough driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: bt-hci-passthrough
-  path: //src/connectivity/bluetooth/hci/passthrough
-  short_description: Bluetooth HCI transport passthrough driver
   supported_system_configurations: []
 - areas:
   - Bluetooth
@@ -336,26 +504,6 @@ drivers_documentation:
   - Bluetooth
   - Connectivity
   families: []
-  manufacturer: Atheros
-  models: []
-  name: bt-hci-atheros
-  path: //src/connectivity/bluetooth/hci/vendor/atheros
-  short_description: Atheros Bluetooth USB HCI driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families: []
-  manufacturer: Atheros
-  models: []
-  name: bt-hci-atheros
-  path: //src/connectivity/bluetooth/hci/vendor/atheros
-  short_description: Atheros Bluetooth USB HCI driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families: []
   manufacturer: Broadcom
   models: []
   name: bt-hci-broadcom
@@ -371,26 +519,6 @@ drivers_documentation:
   name: bt-hci-broadcom
   path: //src/connectivity/bluetooth/hci/vendor/broadcom
   short_description: Broadcom Bluetooth HCI driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families: []
-  manufacturer: Intel
-  models: []
-  name: bt-hci-intel
-  path: //src/connectivity/bluetooth/hci/vendor/intel
-  short_description: Intel Bluetooth USB HCI driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families: []
-  manufacturer: Intel
-  models: []
-  name: bt-hci-intel
-  path: //src/connectivity/bluetooth/hci/vendor/intel
-  short_description: Intel Bluetooth USB HCI driver
   supported_system_configurations: []
 - areas:
   - Bluetooth
@@ -910,26 +1038,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Telephony
-  families: []
-  manufacturer: Qualcomm
-  models:
-  - EM7565
-  name: qmi-transport
-  path: //src/connectivity/telephony/drivers/qmi-usb-transport
-  short_description: USB QMI telephony driver
-  supported_system_configurations: []
-- areas:
-  - Telephony
-  families: []
-  manufacturer: Qualcomm
-  models:
-  - EM7565
-  name: qmi-transport
-  path: //src/connectivity/telephony/drivers/qmi-usb-transport
-  short_description: USB QMI telephony driver
-  supported_system_configurations: []
-- areas:
-  - Telephony
   - Test
   families: []
   manufacturer: Sierra Wireless
@@ -1187,68 +1295,6 @@ drivers_documentation:
   name: brcmfmac-test
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
   short_description: Broadcom BCM43xx FullMAC WLAN testing driver
-  supported_system_configurations: []
-- areas:
-  - ACPI
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: acpi-battery
-  path: //src/devices/acpi/drivers/acpi-battery
-  short_description: ACPI battery driver
-  supported_system_configurations: []
-- areas:
-  - ACPI
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: acpi-battery
-  path: //src/devices/acpi/drivers/acpi-battery
-  short_description: ACPI battery driver
-  supported_system_configurations: []
-- areas:
-  - ACPI
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: acpi-pwrsrc
-  path: //src/devices/acpi/drivers/acpi-pwrsrc
-  short_description: ACPI power driver
-  supported_system_configurations: []
-- areas:
-  - ACPI
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: acpi-pwrsrc
-  path: //src/devices/acpi/drivers/acpi-pwrsrc
-  short_description: ACPI power driver
-  supported_system_configurations: []
-- areas:
-  - ACPI
-  families: []
-  manufacturer: Intel
-  models: []
-  name: intel-thermal
-  path: //src/devices/acpi/drivers/intel-thermal
-  short_description: ACPI Intel thermal driver
-  supported_system_configurations: []
-- areas:
-  - ACPI
-  families: []
-  manufacturer: Intel
-  models: []
-  name: intel-thermal
-  path: //src/devices/acpi/drivers/intel-thermal
-  short_description: ACPI Intel thermal driver
   supported_system_configurations: []
 - areas:
   - DriverFramework
@@ -5866,30 +5912,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Graphics
-  families:
-  - HD/Iris Graphics 5xx
-  - HD/Iris Graphics 6xx
-  manufacturer: Intel
-  models:
-  - generic
-  name: libmsd_intel
-  path: //src/graphics/drivers/msd-intel-gen
-  short_description: Magma Service Driver for the Intel Gen series GPUs
-  supported_system_configurations: []
-- areas:
-  - Graphics
-  families:
-  - HD/Iris Graphics 5xx
-  - HD/Iris Graphics 6xx
-  manufacturer: Intel
-  models:
-  - generic
-  name: libmsd_intel
-  path: //src/graphics/drivers/msd-intel-gen
-  short_description: Magma Service Driver for the Intel Gen series GPUs
-  supported_system_configurations: []
-- areas:
-  - Graphics
   - Test
   families:
   - HD/Iris Graphics 5xx
@@ -6441,28 +6463,6 @@ drivers_documentation:
   name: usb-audio
   path: //src/media/audio/drivers/usb-audio
   short_description: USB audio driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: virtual_audio_driver
-  path: //src/media/audio/drivers/virtual_audio
-  short_description: Virtual audio driver used for integration testing
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: virtual_audio_driver
-  path: //src/media/audio/drivers/virtual_audio
-  short_description: Virtual audio driver used for integration testing
   supported_system_configurations: []
 - areas:
   - Storage
