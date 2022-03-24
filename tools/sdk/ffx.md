@@ -10,7 +10,7 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [-t <target>] [-T <timeout>] [-l <log-level>] [<command>] [<args>]
+Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [-t <target>] [-T <timeout>] [-l <log-level>] [-v] [<command>] [<args>]
 
 Fuchsia's developer tool
 
@@ -35,6 +35,7 @@ __Options:__
                     includes "Warn", and "Error". This can be set in `ffx
                     config` under "log.level" if you wish to preserve this
                     between `ffx` invocations.
+  -v, --verbose     logs ffx output to stdio according to log level
   --help            display usage information
 
 ```
