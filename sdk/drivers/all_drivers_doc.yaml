@@ -6717,6 +6717,28 @@ drivers_documentation:
   short_description: HID input report driver
   supported_system_configurations: []
 - areas:
+  - Input
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: hid-input-report-v2
+  path: //src/ui/input/drivers/hid-input-report
+  short_description: HID input report driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: hid-input-report-v2
+  path: //src/ui/input/drivers/hid-input-report
+  short_description: HID input report driver
+  supported_system_configurations: []
+- areas:
   - Test
   families:
   - generic
