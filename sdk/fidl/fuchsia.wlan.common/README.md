@@ -66,7 +66,7 @@ fuchsia.hardware.ethernet/EthernetFeature.</p>
 </table>
 
 ### DfsFeature  {#DfsFeature data-text="DfsFeature"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=113)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=110)*
 <p>Dynamic Frequency Selection.
 See IEEE 802.11-2016 11.9.
 This is a spectrum management feature, usable for fullmac or softmac.</p>
@@ -146,7 +146,7 @@ See IEEE 802.11-2016 10.</p>
 </table>
 
 ### MfpFeature  {#MfpFeature data-text="MfpFeature"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=99)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=96)*
 <p>Management Frame Protection.
 See IEEE 802.11-2016 4.5.4.9.
 This is a security feature, usable for fullmac or softmac.</p>
@@ -202,27 +202,29 @@ This is a MAC sublayer extension, expected to be used for softmac only.</p>
 </table>
 
 ### SaeFeature  {#SaeFeature data-text="SaeFeature"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=91)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=85)*
 <p>Simultaneous Authentication of Equals.
 See IEEE 802.11-2016 12.4.
 This is a security feature, usable for fullmac or softmac.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="SaeFeature.supported">
-            <td><code>supported</code></td>
+        <tr id="SaeFeature.driver_handler_supported">
+            <td><code>driver_handler_supported</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>SAE can be handled by the driver.</p>
+</td>
             <td>No default</td>
         </tr>
-        <tr id="SaeFeature.handler">
-            <td><code>handler</code></td>
+        <tr id="SaeFeature.sme_handler_supported">
+            <td><code>sme_handler_supported</code></td>
             <td>
-                <code><a class='link' href='#SaeHandler'>SaeHandler</a></code>
+                <code>bool</code>
             </td>
-            <td></td>
+            <td><p>SAE can be handled by SME.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -247,7 +249,7 @@ This is a discovery extension, expected to be used for softmac only.</p>
 </table>
 
 ### SecuritySupport  {#SecuritySupport data-text="SecuritySupport"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=105)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=102)*
 <p>Features related to security / access control and data confidentiality.
 See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
 
@@ -272,7 +274,7 @@ See IEEE 802.11-2016 4.5.4 and 802.11-2016 12.</p>
 </table>
 
 ### SpectrumManagementSupport  {#SpectrumManagementSupport data-text="SpectrumManagementSupport"}
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=123)*
+*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=120)*
 <p>Features related to spectrum management.
 See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
 
@@ -606,26 +608,6 @@ Type: <code>uint32</code>
         <tr id="RequestStatus.REJECTED_DUPLICATE_REQUEST">
 <td><h3 id="RequestStatus.REJECTED_DUPLICATE_REQUEST" class="add-link hide-from-toc">REJECTED_DUPLICATE_REQUEST</h3></td>
             <td><code>4</code></td>
-            <td></td>
-        </tr>
-</table>
-
-### SaeHandler [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SaeHandler data-text="SaeHandler"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.wlan.common/driver_features.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/driver_features.fidl;l=83)*
-<p>Indicates where simultaneous authentication of equals (SAE) is handled.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="SaeHandler.DRIVER">
-<td><h3 id="SaeHandler.DRIVER" class="add-link hide-from-toc">DRIVER</h3></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr>
-        <tr id="SaeHandler.SME">
-<td><h3 id="SaeHandler.SME" class="add-link hide-from-toc">SME</h3></td>
-            <td><code>2</code></td>
             <td></td>
         </tr>
 </table>
