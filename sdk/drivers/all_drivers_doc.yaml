@@ -4928,26 +4928,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: init-test
-  path: //src/devices/tests/v2/ddk-init-test
-  short_description: Driver to test init
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: init-test
-  path: //src/devices/tests/v2/ddk-init-test
-  short_description: Driver to test init
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: root
   path: //src/devices/tests/v2/devfs_exporter
   short_description: Driver Framework devfs exporter integration test driver
