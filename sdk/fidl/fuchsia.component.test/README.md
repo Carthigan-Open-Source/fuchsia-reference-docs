@@ -80,7 +80,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
         <tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#child_name'>child_name</a></code>
             </td>
         </tr>
         <tr>
@@ -131,7 +131,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
         <tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#child_name'>child_name</a></code>
             </td>
         </tr>
         <tr>
@@ -239,7 +239,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
         <tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#child_name'>child_name</a></code>
             </td>
         </tr>
         <tr>
@@ -292,7 +292,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
         <tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#child_name'>child_name</a></code>
             </td>
         </tr>
         <tr>
@@ -400,7 +400,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
         <tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#child_name'>child_name</a></code>
             </td>
         </tr>
 </table>
@@ -525,7 +525,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
         <tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#child_name'>child_name</a></code>
             </td>
         </tr>
         <tr>

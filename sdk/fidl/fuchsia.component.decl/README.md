@@ -33,7 +33,7 @@
         <tr id="ChildRef.name">
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#name'>name</a></code>
+                <code><a class='link' href='#child_name'>child_name</a></code>
             </td>
             <td><p>The name assigned to the child by its parent. If <code>collection</code> is set,
 <code>name</code> is scoped to <code>collection</code> and the child is a dynamic instance.
@@ -131,7 +131,7 @@ a component declaration. Optional.</p>
 ### AllowedOffers [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AllowedOffers data-text="AllowedOffers"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=43)*
+*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=50)*
 <p>The kinds of offers that can target the children in a collection.</p>
 
 <table>
@@ -254,7 +254,7 @@ migrated v1 components.</p>
 ### Durability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Durability data-text="Durability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=31)*
+*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=38)*
 <p>The durability of component instances created in a collection.</p>
 
 <table>
@@ -394,7 +394,7 @@ capability is used to key its isolated storage directory.</p>
 <td><h3 id="Child.name" class="add-link hide-from-toc">1</h3></td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#name'>name</a></code>
+                <code><a class='link' href='#child_name'>child_name</a></code>
             </td>
             <td><p>The name assigned to the child by its parent.</p>
 <p>Must be non-empty, unique among all siblings, and contain only the
@@ -479,6 +479,18 @@ scoped to this name.</p>
             <td><p>The kinds of offers that can target the child instances in this
 collection. The default value is <code>STATIC_ONLY</code>.</p>
 <p>Only components using the <code>dynamic_offers</code> restricted feature may set
+this field.</p>
+</td>
+        </tr>
+        <tr id="Collection.allow_long_names">
+<td><h3 id="Collection.allow_long_names" class="add-link hide-from-toc">5</h3></td>
+            <td><code>allow_long_names</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether child instances in this collection can have names longer than
+the default length limit of 100.</p>
+<p>Only components using the <code>allow_long_names</code> restricted feature may set
 this field.</p>
 </td>
         </tr>
@@ -2616,8 +2628,16 @@ component.</p>
             <td><p>Config keys can only consist of these many bytes</p>
 </td>
         </tr>
+        <tr id="MAX_CHILD_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=7">MAX_CHILD_NAME_LENGTH</a></td>
+                <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
         <tr id="MAX_MONIKER_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=8">MAX_MONIKER_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=9">MAX_MONIKER_LENGTH</a></td>
                 <td>
                     <code>4096</code>
                 </td>
@@ -2642,7 +2662,7 @@ component.</p>
 </td>
         </tr>
         <tr id="MAX_PATH_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=7">MAX_PATH_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=8">MAX_PATH_LENGTH</a></td>
                 <td>
                     <code>1024</code>
                 </td>
@@ -2650,7 +2670,7 @@ component.</p>
             <td></td>
         </tr>
         <tr id="MAX_URL_SCHEME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=9">MAX_URL_SCHEME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=10">MAX_URL_SCHEME_LENGTH</a></td>
                 <td>
                     <code>100</code>
                 </td>
@@ -2670,14 +2690,20 @@ component.</p>
             <td><p>The string identifier for a config field.</p>
 </td>
         </tr>
+        <tr id="child_name">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=13">child_name</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_CHILD_NAME_LENGTH'>MAX_CHILD_NAME_LENGTH</a></code>]</td>
+            <td></td>
+        </tr>
         <tr id="name">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=10">name</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=12">name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NAME_LENGTH'>MAX_NAME_LENGTH</a></code>]</td>
             <td></td>
         </tr>
         <tr id="url_scheme">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=11">url_scheme</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/types.fidl;l=14">url_scheme</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_URL_SCHEME_LENGTH'>MAX_URL_SCHEME_LENGTH</a></code>]</td>
             <td></td>
