@@ -1644,7 +1644,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 *Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=105)*
 <p>Declares a resolver which is responsible for resolving component URLs to actual components.
-See <code>fuchsia.component.resolution.Resolver</code> for the protocol resolvers are expected to implement.</p>
+See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are expected to implement.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
