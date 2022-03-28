@@ -6512,17 +6512,7 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: cpp_driver_receiver
-  path: //src/sys/component_manager/tests/structured_config/client_integration/cpp_driver
-  short_description: Structured config integration test receiver driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: cpp_driver_receiver
+  name: receiver_component
   path: //src/sys/component_manager/tests/structured_config/client_integration/cpp_driver
   short_description: Structured config integration test receiver driver
   supported_system_configurations: []
