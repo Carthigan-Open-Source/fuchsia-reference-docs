@@ -4588,6 +4588,66 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: device-group-driver
+  path: //src/devices/tests/device-group-test/drivers
+  short_description: Driver Framework device group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: device-group-driver
+  path: //src/devices/tests/device-group-test/drivers
+  short_description: Driver Framework device group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf-driver
+  path: //src/devices/tests/device-group-test/drivers
+  short_description: Driver Framework device group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf-driver
+  path: //src/devices/tests/device-group-test/drivers
+  short_description: Driver Framework device group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root-driver
+  path: //src/devices/tests/device-group-test/drivers
+  short_description: Driver Framework device group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root-driver
+  path: //src/devices/tests/device-group-test/drivers
+  short_description: Driver Framework device group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: test-driver
   path: //src/devices/tests/device-watcher
   short_description: Driver Framework device watcher test driver
