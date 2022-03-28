@@ -849,10 +849,11 @@ it is killed.</p>
 ### Event  {#Event data-text="Event"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=117)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=118)*
 <p>Declares an event capability which component instances may subscribe to.
-This type cannot be used in <code>fuchsia.sys2.ComponentDecl</code>. It is only used for
-the framework's built-in capabilities declared in <code>internal.Config</code>.</p>
+This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
+used for the framework's built-in capabilities declared in
+<code>internal.Config</code>.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
