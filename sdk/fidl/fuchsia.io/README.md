@@ -6562,22 +6562,6 @@ not extend beyond the beginning of the file.</p>
 
 &lt;EMPTY&gt;
 
-### DatagramSocket [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocket data-text="DatagramSocket"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=62)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="DatagramSocket.event">
-            <td><code>event</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
-            </td>
-            <td><p>See <a class='link' href='#fuchsia.posix.socket.DatagramSocket'>fuchsia.posix.socket.DatagramSocket</a> for details.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Device [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device data-text="Device"}
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=49)*
 
@@ -7143,6 +7127,22 @@ assign rights on the new connection based on one of these modes.</p>
         </tr>
 </table>
 
+### SynchronousDatagramSocket [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SynchronousDatagramSocket data-text="SynchronousDatagramSocket"}
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=62)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="SynchronousDatagramSocket.event">
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>See <a class='link' href='#fuchsia.posix.socket.SynchronousDatagramSocket'>fuchsia.posix.socket.SynchronousDatagramSocket</a> for details.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Tty [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Tty data-text="Tty"}
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=55)*
 
@@ -7656,23 +7656,6 @@ We recommend client libraries to define a helper function like follows:</p>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
 </table>
 
-### DatagramSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocketInfo data-text="DatagramSocketInfo"}
-
-
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=136)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="DatagramSocketInfo.event">
-<td><h3 id="DatagramSocketInfo.event" class="add-link hide-from-toc">1</h3></td>
-            <td><code>event</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### DeviceInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceInfo data-text="DeviceInfo"}
 
 
@@ -7935,7 +7918,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### PacketSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PacketSocketInfo data-text="PacketSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=157)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=159)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7973,7 +7956,7 @@ node connection.</p>
 ### RawSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RawSocketInfo data-text="RawSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=150)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=152)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7990,7 +7973,7 @@ node connection.</p>
 ### StreamSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamSocketInfo data-text="StreamSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=143)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=145)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7999,6 +7982,23 @@ node connection.</p>
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SynchronousDatagramSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SynchronousDatagramSocketInfo data-text="SynchronousDatagramSocketInfo"}
+
+
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=138)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SynchronousDatagramSocketInfo.event">
+<td><h3 id="SynchronousDatagramSocketInfo.event" class="add-link hide-from-toc">1</h3></td>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
             </td>
             <td></td>
         </tr>
@@ -8449,13 +8449,13 @@ node connection.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="NodeInfo.datagram_socket">
-<td><h3 id="NodeInfo.datagram_socket" class="add-link hide-from-toc">9</h3></td>
-            <td><code>datagram_socket</code></td>
+        <tr id="NodeInfo.synchronous_datagram_socket">
+<td><h3 id="NodeInfo.synchronous_datagram_socket" class="add-link hide-from-toc">9</h3></td>
+            <td><code>synchronous_datagram_socket</code></td>
             <td>
-                <code><a class='link' href='#DatagramSocket'>DatagramSocket</a></code>
+                <code><a class='link' href='#SynchronousDatagramSocket'>SynchronousDatagramSocket</a></code>
             </td>
-            <td><p>The connection composes <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#DatagramSocket'>DatagramSocket</a>.</p>
+            <td><p>The connection composes <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#SynchronousDatagramSocket'>SynchronousDatagramSocket</a>.</p>
 </td>
         </tr>
         <tr id="NodeInfo.stream_socket">
@@ -8573,14 +8573,14 @@ connection speaks the <a class='link' href='#Pipe'>Pipe</a> protocol.</p>
             <td><p>The object may be cast to a Tty interface.</p>
 <p><b>DEPRECATED </b>- tty functionalities may be covered by a tty service</p></td>
         </tr>
-        <tr id="Representation.datagram_socket">
-<td><h3 id="Representation.datagram_socket" class="add-link hide-from-toc">8</h3></td>
-            <td><code>datagram_socket</code></td>
+        <tr id="Representation.synchronous_datagram_socket">
+<td><h3 id="Representation.synchronous_datagram_socket" class="add-link hide-from-toc">8</h3></td>
+            <td><code>synchronous_datagram_socket</code></td>
             <td>
-                <code><a class='link' href='#DatagramSocketInfo'>DatagramSocketInfo</a></code>
+                <code><a class='link' href='#SynchronousDatagramSocketInfo'>SynchronousDatagramSocketInfo</a></code>
             </td>
-            <td><p>The connection composes <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#DatagramSocket'>DatagramSocket</a>.</p>
-<p>See <a class='link' href='#NodeProtocols.DATAGRAM_SOCKET'>NodeProtocols.DATAGRAM_SOCKET</a>.</p>
+            <td><p>The connection composes <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#SynchronousDatagramSocket'>SynchronousDatagramSocket</a>.</p>
+<p>See <a class='link' href='#NodeProtocols.SYNCHRONOUS_DATAGRAM_SOCKET'>NodeProtocols.SYNCHRONOUS_DATAGRAM_SOCKET</a>.</p>
 </td>
         </tr>
         <tr id="Representation.stream_socket">
@@ -8978,11 +8978,11 @@ representing the contents of the file.</p>
 The connection will speak the <a class='link' href='#Pipe'>Pipe</a> protocol.</p>
 </td>
         </tr>
-        <tr id="NodeProtocols.DATAGRAM_SOCKET">
-<td><h3 id="NodeProtocols.DATAGRAM_SOCKET" class="add-link hide-from-toc">DATAGRAM_SOCKET</h3></td>
+        <tr id="NodeProtocols.SYNCHRONOUS_DATAGRAM_SOCKET">
+<td><h3 id="NodeProtocols.SYNCHRONOUS_DATAGRAM_SOCKET" class="add-link hide-from-toc">SYNCHRONOUS_DATAGRAM_SOCKET</h3></td>
             <td>32</td>
             <td><p>The datagram socket representation of a node.
-The connection will speak the <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#DatagramSocket'>DatagramSocket</a> protocol.</p>
+The connection will speak the <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#SynchronousDatagramSocket'>SynchronousDatagramSocket</a> protocol.</p>
 </td>
         </tr>
         <tr id="NodeProtocols.STREAM_SOCKET">
