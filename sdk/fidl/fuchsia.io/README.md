@@ -69,7 +69,7 @@ to acquire the given type of lock.</li>
 </table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=182)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=204)*
 
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
 
@@ -185,20 +185,20 @@ to acquire the given type of lock.</li>
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
 <ul>
-<li><code>OPEN_RIGHT_*</code></li>
-<li><code>OPEN_FLAG_APPEND</code></li>
-<li><code>OPEN_FLAG_NO_REMOTE</code></li>
-<li><code>OPEN_FLAG_DESCRIBE</code></li>
-<li><code>CLONE_FLAG_SAME_RIGHTS</code></li>
+<li><code>OpenFlags.RIGHT_*</code></li>
+<li><code>OpenFlags.APPEND</code></li>
+<li><code>OpenFlags.NO_REMOTE</code></li>
+<li><code>OpenFlags.DESCRIBE</code></li>
+<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
 </ul>
 <p>All other flags are ignored.</p>
-<p>The <code>OPEN_RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
+<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
 cloned object.
 The cloned object must have rights less than or equal to the original object, otherwise
 returns <code>ZX_ERR_ACCESS_DENIED</code>.
-Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on the source connection.
-It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
-<code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
+Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
+It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
+<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
 
 #### Request {#Directory.Clone_Request}
 
@@ -207,7 +207,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -452,7 +452,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -461,7 +461,7 @@ meant as an in-progress replacement.</p>
 
 <p>Acquires a token to a Directory which can be used to identify
 access to it at a later point in time.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request {#Directory.GetToken_Request}
@@ -495,7 +495,7 @@ token.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request {#Directory.Link_Request}
@@ -562,7 +562,7 @@ always manifested as an epitaph.</p>
 
 ### OnOpen {#Directory.OnOpen}
 
-<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
+<p>An event produced eagerly by a FIDL server if requested by <code>OpenFlags.DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
@@ -590,15 +590,12 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Opens a new object relative to this directory object.</p>
 <p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters, and should never be
-empty; i.e. &quot;&quot; is an invalid path. A trailing slash implies OPEN_FLAG_DIRECTORY. Components
+empty; i.e. &quot;&quot; is an invalid path. A trailing slash implies OpenFlags.DIRECTORY. Components
 must not be empty (i.e. &quot;foo//bar&quot; is invalid). &quot;..&quot; is disallowed anywhere in the path. &quot;.&quot;
 is only allowed if the path is exactly &quot;.&quot;, but not otherwise. A leading '/' is allowed (and
 is treated the same way as if not present, i.e. &quot;/foo/bar' and &quot;foo/bar&quot; are the same).</p>
-<p><code>flags</code> may be any of the <code>OPEN_FLAG_*</code> and <code>OPEN_RIGHT_*</code> values, bitwise ORed together.
-The <code>OPEN_FLAG_DESCRIBE</code> flag may cause an <code>OnOpen</code> event to be transmitted
-on the <code>object</code> handle, indicating the type of object opened.</p>
 <p>If an unknown value is sent for flags the connection should be closed.</p>
-<p><code>OPEN_RIGHT_*</code> flags provided in <code>flags</code> will restrict access rights on
+<p><code>OpenFlags.RIGHT_*</code> flags provided in <code>flags</code> will restrict access rights on
 the <code>object</code> channel which will be connected to the opened entity.</p>
 <p>Rights are never increased. When you open a nested entity within a directory, you may only
 request the same rights as what the directory connection already has, or a subset of those.
@@ -606,10 +603,10 @@ Exceeding those rights causes an access denied error to be transmitted in the
 <code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
 <p><code>mode</code> is only used if an object is created and indicates the type of object to be
 created. An unsupported mode will cause the connection to be closed.
-The mode type, if set, must always be consistent with the OPEN_FLAG_DIRECTORY and
-OPEN_FLAG_NOT_DIRECTORY flags, even if an object is not being created. If an object is not
+The mode type, if set, must always be consistent with the OpenFlags.DIRECTORY and
+OpenFlags.NOT_DIRECTORY flags, even if an object is not being created. If an object is not
 being created, <code>mode</code> is otherwise ignored. If an object is being created and the mode
-type is not set, a directory will be created if OPEN_FLAG_DIRECTORY is set (explicitly or
+type is not set, a directory will be created if OpenFlags.DIRECTORY is set (explicitly or
 implicitly), or otherwise a server chosen object type.</p>
 
 #### Request {#Directory.Open_Request}
@@ -619,7 +616,7 @@ implicitly), or otherwise a server chosen object type.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -941,7 +938,7 @@ independent seek offsets.</p>
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
 <ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
+<li><code>OpenFlags.APPEND</code></li>
 </ul>
 <p>This method does not require any rights.
 This method has the same functionality as SetFlags for File and is
@@ -954,7 +951,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -1157,7 +1154,7 @@ watcher request channel.</p>
 </table>
 
 ## Directory1 {#Directory1}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=188)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=210)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 ### Clone {#Directory1.Clone}
@@ -1165,20 +1162,20 @@ watcher request channel.</p>
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
 <ul>
-<li><code>OPEN_RIGHT_*</code></li>
-<li><code>OPEN_FLAG_APPEND</code></li>
-<li><code>OPEN_FLAG_NO_REMOTE</code></li>
-<li><code>OPEN_FLAG_DESCRIBE</code></li>
-<li><code>CLONE_FLAG_SAME_RIGHTS</code></li>
+<li><code>OpenFlags.RIGHT_*</code></li>
+<li><code>OpenFlags.APPEND</code></li>
+<li><code>OpenFlags.NO_REMOTE</code></li>
+<li><code>OpenFlags.DESCRIBE</code></li>
+<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
 </ul>
 <p>All other flags are ignored.</p>
-<p>The <code>OPEN_RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
+<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
 cloned object.
 The cloned object must have rights less than or equal to the original object, otherwise
 returns <code>ZX_ERR_ACCESS_DENIED</code>.
-Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on the source connection.
-It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
-<code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
+Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
+It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
+<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
 
 #### Request {#Directory1.Clone_Request}
 
@@ -1187,7 +1184,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -1406,7 +1403,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -1415,7 +1412,7 @@ meant as an in-progress replacement.</p>
 
 <p>Acquires a token to a Directory which can be used to identify
 access to it at a later point in time.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request {#Directory1.GetToken_Request}
@@ -1449,7 +1446,7 @@ token.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request {#Directory1.Link_Request}
@@ -1516,7 +1513,7 @@ always manifested as an epitaph.</p>
 
 ### OnOpen {#Directory1.OnOpen}
 
-<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
+<p>An event produced eagerly by a FIDL server if requested by <code>OpenFlags.DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
@@ -1544,15 +1541,12 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Opens a new object relative to this directory object.</p>
 <p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters, and should never be
-empty; i.e. &quot;&quot; is an invalid path. A trailing slash implies OPEN_FLAG_DIRECTORY. Components
+empty; i.e. &quot;&quot; is an invalid path. A trailing slash implies OpenFlags.DIRECTORY. Components
 must not be empty (i.e. &quot;foo//bar&quot; is invalid). &quot;..&quot; is disallowed anywhere in the path. &quot;.&quot;
 is only allowed if the path is exactly &quot;.&quot;, but not otherwise. A leading '/' is allowed (and
 is treated the same way as if not present, i.e. &quot;/foo/bar' and &quot;foo/bar&quot; are the same).</p>
-<p><code>flags</code> may be any of the <code>OPEN_FLAG_*</code> and <code>OPEN_RIGHT_*</code> values, bitwise ORed together.
-The <code>OPEN_FLAG_DESCRIBE</code> flag may cause an <code>OnOpen</code> event to be transmitted
-on the <code>object</code> handle, indicating the type of object opened.</p>
 <p>If an unknown value is sent for flags the connection should be closed.</p>
-<p><code>OPEN_RIGHT_*</code> flags provided in <code>flags</code> will restrict access rights on
+<p><code>OpenFlags.RIGHT_*</code> flags provided in <code>flags</code> will restrict access rights on
 the <code>object</code> channel which will be connected to the opened entity.</p>
 <p>Rights are never increased. When you open a nested entity within a directory, you may only
 request the same rights as what the directory connection already has, or a subset of those.
@@ -1560,10 +1554,10 @@ Exceeding those rights causes an access denied error to be transmitted in the
 <code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
 <p><code>mode</code> is only used if an object is created and indicates the type of object to be
 created. An unsupported mode will cause the connection to be closed.
-The mode type, if set, must always be consistent with the OPEN_FLAG_DIRECTORY and
-OPEN_FLAG_NOT_DIRECTORY flags, even if an object is not being created. If an object is not
+The mode type, if set, must always be consistent with the OpenFlags.DIRECTORY and
+OpenFlags.NOT_DIRECTORY flags, even if an object is not being created. If an object is not
 being created, <code>mode</code> is otherwise ignored. If an object is being created and the mode
-type is not set, a directory will be created if OPEN_FLAG_DIRECTORY is set (explicitly or
+type is not set, a directory will be created if OpenFlags.DIRECTORY is set (explicitly or
 implicitly), or otherwise a server chosen object type.</p>
 
 #### Request {#Directory1.Open_Request}
@@ -1573,7 +1567,7 @@ implicitly), or otherwise a server chosen object type.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -1776,7 +1770,7 @@ independent seek offsets.</p>
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
 <ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
+<li><code>OpenFlags.APPEND</code></li>
 </ul>
 <p>This method does not require any rights.
 This method has the same functionality as SetFlags for File and is
@@ -1789,7 +1783,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -2511,7 +2505,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 </table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=154)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=176)*
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
@@ -2582,20 +2576,20 @@ to acquire the given type of lock.</li>
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
 <ul>
-<li><code>OPEN_RIGHT_*</code></li>
-<li><code>OPEN_FLAG_APPEND</code></li>
-<li><code>OPEN_FLAG_NO_REMOTE</code></li>
-<li><code>OPEN_FLAG_DESCRIBE</code></li>
-<li><code>CLONE_FLAG_SAME_RIGHTS</code></li>
+<li><code>OpenFlags.RIGHT_*</code></li>
+<li><code>OpenFlags.APPEND</code></li>
+<li><code>OpenFlags.NO_REMOTE</code></li>
+<li><code>OpenFlags.DESCRIBE</code></li>
+<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
 </ul>
 <p>All other flags are ignored.</p>
-<p>The <code>OPEN_RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
+<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
 cloned object.
 The cloned object must have rights less than or equal to the original object, otherwise
 returns <code>ZX_ERR_ACCESS_DENIED</code>.
-Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on the source connection.
-It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
-<code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
+Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
+It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
+<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
 
 #### Request {#File.Clone_Request}
 
@@ -2604,7 +2598,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -2849,9 +2843,9 @@ there is one, with the requested access rights.</p>
 requested access rights.</p>
 <p>This method requires following rights:</p>
 <ul>
-<li><code>OPEN_RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags.WRITE</code>.</li>
-<li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags.READ</code> or <code>VmoFlags.EXECUTE</code>.</li>
-<li><code>OPEN_RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags.EXECUTE</code>.</li>
+<li><code>OpenFlags.RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags.WRITE</code>.</li>
+<li><code>OpenFlags.RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags.READ</code> or <code>VmoFlags.EXECUTE</code>.</li>
+<li><code>OpenFlags.RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags.EXECUTE</code>.</li>
 </ul>
 <p><b>DEPRECATED </b>- replaced by File2.GetBackingMemory</p>
 #### Request {#File.GetBufferDeprecatedUseGetBackingMemory_Request}
@@ -2910,7 +2904,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -2938,7 +2932,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -2970,7 +2964,7 @@ always manifested as an epitaph.</p>
 
 ### OnOpen {#File.OnOpen}
 
-<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
+<p>An event produced eagerly by a FIDL server if requested by <code>OpenFlags.DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
@@ -3118,7 +3112,7 @@ read access without actually reading anything, and return an empty
 
 <p>Reads up to <code>count</code> bytes at the provided offset.
 Does not affect the seek offset.</p>
-<p>This method requires the following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
+<p>This method requires the following rights: <code>OpenFlags.RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
 <p><b>DEPRECATED </b>- replaced by File2.ReadAt</p>
@@ -3163,7 +3157,7 @@ Does not affect the seek offset.</p>
 
 <p>Reads up to <code>count</code> bytes at the seek offset.
 The seek offset is moved forward by the number of bytes read.</p>
-<p>This method requires the following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
+<p>This method requires the following rights: <code>OpenFlags.RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
 <p><b>DEPRECATED </b>- replaced by File2.Read</p>
@@ -3395,7 +3389,7 @@ occur.</p>
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
 <ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
+<li><code>OpenFlags.APPEND</code></li>
 </ul>
 <p>This method does not require any rights.
 This method has the same functionality as SetFlags for File and is
@@ -3408,7 +3402,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -3431,7 +3425,7 @@ meant as an in-progress replacement.</p>
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
 <ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
+<li><code>OpenFlags.APPEND</code></li>
 </ul>
 <p>This method does not require any rights.</p>
 <p><b>DEPRECATED </b>- replaced by Node.SetFlags</p>
@@ -3442,7 +3436,7 @@ Supported flags which can be turned on / off:</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -3512,7 +3506,7 @@ between operations.</p>
 ### TruncateDeprecatedUseResize {#File.TruncateDeprecatedUseResize}
 
 <p>Shrinks the file size to 'length' bytes.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p><b>DEPRECATED </b>- replaced by File2.Resize</p>
 #### Request {#File.TruncateDeprecatedUseResize_Request}
@@ -3682,7 +3676,7 @@ ensuring write access without mutating the file.</li>
 
 <p>Writes data to the provided offset.
 Does not affect the seek offset.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p><b>DEPRECATED </b>- replaced by File2.WriteAt</p>
 #### Request {#File.WriteAtDeprecated_Request}
@@ -3726,7 +3720,7 @@ Does not affect the seek offset.</p>
 
 <p>Writes data at the seek offset.
 The seek offset is moved forward by the number of bytes written.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p><b>DEPRECATED </b>- replaced by File2.Write</p>
 #### Request {#File.WriteDeprecated_Request}
@@ -3769,20 +3763,20 @@ The seek offset is moved forward by the number of bytes written.</p>
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
 <ul>
-<li><code>OPEN_RIGHT_*</code></li>
-<li><code>OPEN_FLAG_APPEND</code></li>
-<li><code>OPEN_FLAG_NO_REMOTE</code></li>
-<li><code>OPEN_FLAG_DESCRIBE</code></li>
-<li><code>CLONE_FLAG_SAME_RIGHTS</code></li>
+<li><code>OpenFlags.RIGHT_*</code></li>
+<li><code>OpenFlags.APPEND</code></li>
+<li><code>OpenFlags.NO_REMOTE</code></li>
+<li><code>OpenFlags.DESCRIBE</code></li>
+<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
 </ul>
 <p>All other flags are ignored.</p>
-<p>The <code>OPEN_RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
+<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
 cloned object.
 The cloned object must have rights less than or equal to the original object, otherwise
 returns <code>ZX_ERR_ACCESS_DENIED</code>.
-Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on the source connection.
-It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
-<code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
+Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
+It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
+<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
 
 #### Request {#File1.Clone_Request}
 
@@ -3791,7 +3785,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -3991,9 +3985,9 @@ should not return more than necessary.</li>
 requested access rights.</p>
 <p>This method requires following rights:</p>
 <ul>
-<li><code>OPEN_RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags.WRITE</code>.</li>
-<li><code>OPEN_RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags.READ</code> or <code>VmoFlags.EXECUTE</code>.</li>
-<li><code>OPEN_RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags.EXECUTE</code>.</li>
+<li><code>OpenFlags.RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags.WRITE</code>.</li>
+<li><code>OpenFlags.RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags.READ</code> or <code>VmoFlags.EXECUTE</code>.</li>
+<li><code>OpenFlags.RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags.EXECUTE</code>.</li>
 </ul>
 <p><b>DEPRECATED </b>- replaced by File2.GetBackingMemory</p>
 #### Request {#File1.GetBufferDeprecatedUseGetBackingMemory_Request}
@@ -4052,7 +4046,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -4080,7 +4074,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -4112,7 +4106,7 @@ always manifested as an epitaph.</p>
 
 ### OnOpen {#File1.OnOpen}
 
-<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
+<p>An event produced eagerly by a FIDL server if requested by <code>OpenFlags.DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
@@ -4167,7 +4161,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Reads up to <code>count</code> bytes at the provided offset.
 Does not affect the seek offset.</p>
-<p>This method requires the following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
+<p>This method requires the following rights: <code>OpenFlags.RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
 <p><b>DEPRECATED </b>- replaced by File2.ReadAt</p>
@@ -4212,7 +4206,7 @@ Does not affect the seek offset.</p>
 
 <p>Reads up to <code>count</code> bytes at the seek offset.
 The seek offset is moved forward by the number of bytes read.</p>
-<p>This method requires the following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
+<p>This method requires the following rights: <code>OpenFlags.RIGHT_READABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
 <p><b>DEPRECATED </b>- replaced by File2.Read</p>
@@ -4365,7 +4359,7 @@ occur.</p>
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
 <ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
+<li><code>OpenFlags.APPEND</code></li>
 </ul>
 <p>This method does not require any rights.
 This method has the same functionality as SetFlags for File and is
@@ -4378,7 +4372,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -4401,7 +4395,7 @@ meant as an in-progress replacement.</p>
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
 <ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
+<li><code>OpenFlags.APPEND</code></li>
 </ul>
 <p>This method does not require any rights.</p>
 <p><b>DEPRECATED </b>- replaced by Node.SetFlags</p>
@@ -4412,7 +4406,7 @@ Supported flags which can be turned on / off:</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -4482,7 +4476,7 @@ between operations.</p>
 ### TruncateDeprecatedUseResize {#File1.TruncateDeprecatedUseResize}
 
 <p>Shrinks the file size to 'length' bytes.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p><b>DEPRECATED </b>- replaced by File2.Resize</p>
 #### Request {#File1.TruncateDeprecatedUseResize_Request}
@@ -4548,7 +4542,7 @@ the intent to update the corresponding attribute.</li>
 
 <p>Writes data to the provided offset.
 Does not affect the seek offset.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p><b>DEPRECATED </b>- replaced by File2.WriteAt</p>
 #### Request {#File1.WriteAtDeprecated_Request}
@@ -4592,7 +4586,7 @@ Does not affect the seek offset.</p>
 
 <p>Writes data at the seek offset.
 The seek offset is moved forward by the number of bytes written.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
 <p><b>DEPRECATED </b>- replaced by File2.Write</p>
 #### Request {#File1.WriteDeprecated_Request}
@@ -5246,20 +5240,20 @@ directory.</p>
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
 <ul>
-<li><code>OPEN_RIGHT_*</code></li>
-<li><code>OPEN_FLAG_APPEND</code></li>
-<li><code>OPEN_FLAG_NO_REMOTE</code></li>
-<li><code>OPEN_FLAG_DESCRIBE</code></li>
-<li><code>CLONE_FLAG_SAME_RIGHTS</code></li>
+<li><code>OpenFlags.RIGHT_*</code></li>
+<li><code>OpenFlags.APPEND</code></li>
+<li><code>OpenFlags.NO_REMOTE</code></li>
+<li><code>OpenFlags.DESCRIBE</code></li>
+<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
 </ul>
 <p>All other flags are ignored.</p>
-<p>The <code>OPEN_RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
+<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
 cloned object.
 The cloned object must have rights less than or equal to the original object, otherwise
 returns <code>ZX_ERR_ACCESS_DENIED</code>.
-Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on the source connection.
-It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
-<code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
+Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
+It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
+<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
 
 #### Request {#Node.Clone_Request}
 
@@ -5268,7 +5262,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -5487,7 +5481,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -5519,7 +5513,7 @@ always manifested as an epitaph.</p>
 
 ### OnOpen {#Node.OnOpen}
 
-<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
+<p>An event produced eagerly by a FIDL server if requested by <code>OpenFlags.DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
@@ -5645,7 +5639,7 @@ independent seek offsets.</p>
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
 <ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
+<li><code>OpenFlags.APPEND</code></li>
 </ul>
 <p>This method does not require any rights.
 This method has the same functionality as SetFlags for File and is
@@ -5658,7 +5652,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -5768,20 +5762,20 @@ the intent to update the corresponding attribute.</li>
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
 <ul>
-<li><code>OPEN_RIGHT_*</code></li>
-<li><code>OPEN_FLAG_APPEND</code></li>
-<li><code>OPEN_FLAG_NO_REMOTE</code></li>
-<li><code>OPEN_FLAG_DESCRIBE</code></li>
-<li><code>CLONE_FLAG_SAME_RIGHTS</code></li>
+<li><code>OpenFlags.RIGHT_*</code></li>
+<li><code>OpenFlags.APPEND</code></li>
+<li><code>OpenFlags.NO_REMOTE</code></li>
+<li><code>OpenFlags.DESCRIBE</code></li>
+<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
 </ul>
 <p>All other flags are ignored.</p>
-<p>The <code>OPEN_RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
+<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
 cloned object.
 The cloned object must have rights less than or equal to the original object, otherwise
 returns <code>ZX_ERR_ACCESS_DENIED</code>.
-Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on the source connection.
-It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
-<code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
+Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
+It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
+<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
 
 #### Request {#Node1.Clone_Request}
 
@@ -5790,7 +5784,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
         <tr>
@@ -6009,7 +6003,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -6041,7 +6035,7 @@ always manifested as an epitaph.</p>
 
 ### OnOpen {#Node1.OnOpen}
 
-<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
+<p>An event produced eagerly by a FIDL server if requested by <code>OpenFlags.DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
@@ -6167,7 +6161,7 @@ independent seek offsets.</p>
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
 <ul>
-<li><code>OPEN_FLAG_APPEND</code></li>
+<li><code>OpenFlags.APPEND</code></li>
 </ul>
 <p>This method does not require any rights.
 This method has the same functionality as SetFlags for File and is
@@ -6180,7 +6174,7 @@ meant as an in-progress replacement.</p>
         <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
             </td>
         </tr>
 </table>
@@ -7227,7 +7221,7 @@ on that file.</p>
 ### DirentType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DirentType data-text="DirentType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=121)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=143)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7380,7 +7374,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### WatchEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchEvent data-text="WatchEvent"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=156)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=178)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -9018,6 +9012,156 @@ The connection will speak the <a class='link' href='../fuchsia.posix.socket.pack
         </tr>
 </table>
 
+### OpenFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OpenFlags}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=9)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="OpenFlags.RIGHT_READABLE">
+<td><h3 id="OpenFlags.RIGHT_READABLE" class="add-link hide-from-toc">RIGHT_READABLE</h3></td>
+            <td>1</td>
+            <td><p>Can read from target object.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.RIGHT_WRITABLE">
+<td><h3 id="OpenFlags.RIGHT_WRITABLE" class="add-link hide-from-toc">RIGHT_WRITABLE</h3></td>
+            <td>2</td>
+            <td><p>Can write to target object.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.RIGHT_EXECUTABLE">
+<td><h3 id="OpenFlags.RIGHT_EXECUTABLE" class="add-link hide-from-toc">RIGHT_EXECUTABLE</h3></td>
+            <td>8</td>
+            <td><p>Connection can map target object executable.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.CREATE">
+<td><h3 id="OpenFlags.CREATE" class="add-link hide-from-toc">CREATE</h3></td>
+            <td>65536</td>
+            <td><p>Create the object if it doesn't exist.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.CREATE_IF_ABSENT">
+<td><h3 id="OpenFlags.CREATE_IF_ABSENT" class="add-link hide-from-toc">CREATE_IF_ABSENT</h3></td>
+            <td>131072</td>
+            <td><p>(with Create) Fail if the object already exists.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.TRUNCATE">
+<td><h3 id="OpenFlags.TRUNCATE" class="add-link hide-from-toc">TRUNCATE</h3></td>
+            <td>262144</td>
+            <td><p>Truncate the object before usage.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.DIRECTORY">
+<td><h3 id="OpenFlags.DIRECTORY" class="add-link hide-from-toc">DIRECTORY</h3></td>
+            <td>524288</td>
+            <td><p>Assert that the object to be opened is a directory.
+Return an error if the target object is not a directory.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.APPEND">
+<td><h3 id="OpenFlags.APPEND" class="add-link hide-from-toc">APPEND</h3></td>
+            <td>1048576</td>
+            <td><p>Seek to the end of the object before all writes.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.NO_REMOTE">
+<td><h3 id="OpenFlags.NO_REMOTE" class="add-link hide-from-toc">NO_REMOTE</h3></td>
+            <td>2097152</td>
+            <td><p>If the object is a mount point, open the local directory.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.NODE_REFERENCE">
+<td><h3 id="OpenFlags.NODE_REFERENCE" class="add-link hide-from-toc">NODE_REFERENCE</h3></td>
+            <td>4194304</td>
+            <td><p>Open a reference to the object, not the object itself.
+It is ONLY valid to pass the following flags together with <code>NODE_REFERENCE</code>:</p>
+<ul>
+<li><code>DIRECTORY</code></li>
+<li><code>NOT_DIRECTORY</code></li>
+<li><code>DESCRIBE</code>
+otherwise an error is returned.
+If an object is opened or cloned using this method, the resulting connection does not carry
+any permission flags.
+The resulting node allows a limited set of operations: <code>GetAttr</code>, <code>Clone</code>, <code>Close</code>, <code>Describe</code>,
+and, if the node is a file, these extra operations: <code>GetFlags</code>, <code>SetFlags</code>.</li>
+</ul>
+</td>
+        </tr>
+        <tr id="OpenFlags.DESCRIBE">
+<td><h3 id="OpenFlags.DESCRIBE" class="add-link hide-from-toc">DESCRIBE</h3></td>
+            <td>8388608</td>
+            <td><p>Requests that an &quot;OnOpen&quot; event is sent to the interface request.
+The event will contain a non-null NodeInfo if the open/clone is successful.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.POSIX_DEPRECATED">
+<td><h3 id="OpenFlags.POSIX_DEPRECATED" class="add-link hide-from-toc">POSIX_DEPRECATED</h3></td>
+            <td>16777216</td>
+            <td><p>DO NOT USE. In process of being removed.
+TODO(fxbug.dev/81185): Remove when all clients have updated to the latest SDK.</p>
+<p><b>DEPRECATED </b>- Temporary flag used by servers to maintain binary compatibility with clients.</p></td>
+        </tr>
+        <tr id="OpenFlags.POSIX_WRITABLE">
+<td><h3 id="OpenFlags.POSIX_WRITABLE" class="add-link hide-from-toc">POSIX_WRITABLE</h3></td>
+            <td>134217728</td>
+            <td><p>Specify this flag to request POSIX-compatibility with respect to write permission handling.
+Currently, it affects permission handling specifically during Open:</p>
+<ul>
+<li>If the target path is a directory, the rights on the new connection expand to include
+<code>WRITABLE</code> if and only if the current connection and all intermediate mount points
+are writable.</li>
+<li>Otherwise, this flag is ignored. It is an access denied error to request more rights
+than those on the current connection, or any intermediate mount points.</li>
+</ul>
+<p>If this flag is omitted, opening always uses the requested rights, failing the operation with
+access denied error if requested rights exceeds the rights attached to the current connection.</p>
+<p>If the requesting connection is read-only and the requested rights are read-only, the flag
+may be ignored by the server, and is not forwarded downstream. This is an implementation detail,
+necessary to enforce hierarchical permissions across mount points, and should have no effect
+on the expected behavior for clients.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.POSIX_EXECUTABLE">
+<td><h3 id="OpenFlags.POSIX_EXECUTABLE" class="add-link hide-from-toc">POSIX_EXECUTABLE</h3></td>
+            <td>268435456</td>
+            <td><p>Specify this flag to request POSIX-compatibility with respect to execute permission handling.
+Currently, it affects permission handling specifically during Open:</p>
+<ul>
+<li>If the target path is a directory, the rights on the new connection expand to include
+<code>EXECUTABLE</code> if and only if the current connection and all intermediate mount
+points are executable.</li>
+<li>Otherwise, this flag is ignored. It is an access denied error to request more rights
+than those on the current connection, or any intermediate mount points.</li>
+</ul>
+<p>If this flag is omitted, opening always uses the requested rights, failing the operation with
+access denied error if requested rights exceeds the rights attached to the current connection.</p>
+<p>If the requesting connection is read-only and the requested rights are read-only, the flag
+may be ignored by the server, and is not forwarded downstream. This is an implementation detail,
+necessary to enforce hierarchical permissions across mount points, and should have no effect
+on the expected behavior for clients.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.NOT_DIRECTORY">
+<td><h3 id="OpenFlags.NOT_DIRECTORY" class="add-link hide-from-toc">NOT_DIRECTORY</h3></td>
+            <td>33554432</td>
+            <td><p>Assert that the object to be opened is not a directory.
+Return an error if the target object is a directory.</p>
+</td>
+        </tr>
+        <tr id="OpenFlags.CLONE_SAME_RIGHTS">
+<td><h3 id="OpenFlags.CLONE_SAME_RIGHTS" class="add-link hide-from-toc">CLONE_SAME_RIGHTS</h3></td>
+            <td>67108864</td>
+            <td><p>When used during clone, the new connection inherits the rights on the source connection,
+regardless if it is a file or directory. Otherwise, clone attempts to use the requested rights.
+It is invalid to pass any of the <code>RIGHT_*</code> flags together with <code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
+</td>
+        </tr>
+</table>
+
 ### Operations [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Operations}
 Type: <code>uint64</code>
 
@@ -9155,7 +9299,7 @@ May not be supplied with <code>PRIVATE_CLONE</code>.</p>
 ### WatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchMask}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=169)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=191)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -9197,22 +9341,15 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="CLONE_FLAG_SAME_RIGHTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=85">CLONE_FLAG_SAME_RIGHTS</a></td>
-                <td>
-                    <code>67108864</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>When used during clone, the new connection inherits the rights on the source connection,
-regardless if it is a file or directory. Otherwise, clone attempts to use the requested rights.
-It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=116">CLONE_FLAG_SAME_RIGHTS</a></td>
+            <td></td>
         </tr>
         <tr id="CLOSE_ALL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=46">CLOSE_ALL</a></td>
             <td></td>
         </tr>
         <tr id="INO_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=138">INO_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=160">INO_UNKNOWN</a></td>
                 <td>
                     <code>18446744073709551615</code>
                 </td>
@@ -9232,7 +9369,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_FILENAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=117">MAX_FILENAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=139">MAX_FILENAME</a></td>
                 <td>
                     <code>255</code>
                 </td>
@@ -9258,7 +9395,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_PATH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=115">MAX_PATH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=137">MAX_PATH</a></td>
                 <td>
                     <code>4096</code>
                 </td>
@@ -9286,7 +9423,7 @@ byte vectors.</p>
 </td>
         </tr>
         <tr id="MODE_PROTECTION_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=101">MODE_PROTECTION_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=122">MODE_PROTECTION_MASK</a></td>
                 <td>
                     <code>4095</code>
                 </td>
@@ -9298,7 +9435,7 @@ definitions.</p>
 </td>
         </tr>
         <tr id="MODE_TYPE_BLOCK_DEVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=107">MODE_TYPE_BLOCK_DEVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=129">MODE_TYPE_BLOCK_DEVICE</a></td>
                 <td>
                     <code>24576</code>
                 </td>
@@ -9306,7 +9443,7 @@ definitions.</p>
             <td></td>
         </tr>
         <tr id="MODE_TYPE_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=106">MODE_TYPE_DIRECTORY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=128">MODE_TYPE_DIRECTORY</a></td>
                 <td>
                     <code>16384</code>
                 </td>
@@ -9314,7 +9451,7 @@ definitions.</p>
             <td></td>
         </tr>
         <tr id="MODE_TYPE_FILE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=108">MODE_TYPE_FILE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=130">MODE_TYPE_FILE</a></td>
                 <td>
                     <code>32768</code>
                 </td>
@@ -9322,7 +9459,7 @@ definitions.</p>
             <td></td>
         </tr>
         <tr id="MODE_TYPE_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=105">MODE_TYPE_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=126">MODE_TYPE_MASK</a></td>
                 <td>
                     <code>1044480</code>
                 </td>
@@ -9333,7 +9470,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
         <tr id="MODE_TYPE_SERVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=110">MODE_TYPE_SERVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=132">MODE_TYPE_SERVICE</a></td>
                 <td>
                     <code>65536</code>
                 </td>
@@ -9341,7 +9478,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
         <tr id="MODE_TYPE_SOCKET">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=109">MODE_TYPE_SOCKET</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=131">MODE_TYPE_SOCKET</a></td>
                 <td>
                     <code>49152</code>
                 </td>
@@ -9353,176 +9490,65 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
         <tr id="OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=94">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
-                <td>
-                    <code></code>
-                </td>
-                <td><code>uint32</code></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=97">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
             <td><p>Flags used when opening a node reference must fall within this mask.</p>
 </td>
         </tr>
         <tr id="OPEN_FLAG_APPEND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=26">OPEN_FLAG_APPEND</a></td>
-                <td>
-                    <code>1048576</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Seek to the end of the object before all writes.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=108">OPEN_FLAG_APPEND</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_FLAG_CREATE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=17">OPEN_FLAG_CREATE</a></td>
-                <td>
-                    <code>65536</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Create the object if it doesn't exist.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=104">OPEN_FLAG_CREATE</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_FLAG_CREATE_IF_ABSENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=19">OPEN_FLAG_CREATE_IF_ABSENT</a></td>
-                <td>
-                    <code>131072</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>(with Create) Fail if the object already exists.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=105">OPEN_FLAG_CREATE_IF_ABSENT</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_FLAG_DESCRIBE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=42">OPEN_FLAG_DESCRIBE</a></td>
-                <td>
-                    <code>8388608</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Requests that an &quot;OnOpen&quot; event is sent to the interface request.
-The event will contain a non-null NodeInfo if the open/clone is successful.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=111">OPEN_FLAG_DESCRIBE</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_FLAG_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=24">OPEN_FLAG_DIRECTORY</a></td>
-                <td>
-                    <code>524288</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Assert that the object to be opened is a directory.
-Return an error if the target object is not a directory.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=107">OPEN_FLAG_DIRECTORY</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_FLAG_NODE_REFERENCE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=39">OPEN_FLAG_NODE_REFERENCE</a></td>
-                <td>
-                    <code>4194304</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Open a reference to the object, not the object itself.
-It is ONLY valid to pass the following flags together with <code>OPEN_FLAG_NODE_REFERENCE</code>:</p>
-<ul>
-<li><code>OPEN_FLAG_DIRECTORY</code></li>
-<li><code>OPEN_FLAG_NOT_DIRECTORY</code></li>
-<li><code>OPEN_FLAG_DESCRIBE</code>
-otherwise an error is returned.
-If an object is opened or cloned using this method, the resulting connection does not carry
-any permission flags.
-The resulting node allows a limited set of operations: <code>GetAttr</code>, <code>Clone</code>, <code>Close</code>, <code>Describe</code>,
-and, if the node is a file, these extra operations: <code>GetFlags</code>, <code>SetFlags</code>.</li>
-</ul>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=110">OPEN_FLAG_NODE_REFERENCE</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_FLAG_NOT_DIRECTORY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=81">OPEN_FLAG_NOT_DIRECTORY</a></td>
-                <td>
-                    <code>33554432</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Assert that the object to be opened is not a directory.
-Return an error if the target object is a directory.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=115">OPEN_FLAG_NOT_DIRECTORY</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_FLAG_NO_REMOTE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=28">OPEN_FLAG_NO_REMOTE</a></td>
-                <td>
-                    <code>2097152</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>If the object is a mount point, open the local directory.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=109">OPEN_FLAG_NO_REMOTE</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_FLAG_POSIX_DEPRECATED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=46">OPEN_FLAG_POSIX_DEPRECATED</a></td>
-                <td>
-                    <code>16777216</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>DO NOT USE. In process of being removed.
-TODO(fxbug.dev/81185): Remove when all clients have updated to the latest SDK.</p>
-<p><b>DEPRECATED </b>- Temporary flag used by servers to maintain binary compatibility with clients.</p></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=112">OPEN_FLAG_POSIX_DEPRECATED</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_FLAG_POSIX_EXECUTABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=78">OPEN_FLAG_POSIX_EXECUTABLE</a></td>
-                <td>
-                    <code>268435456</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Specify this flag to request POSIX-compatibility with respect to execute permission handling.
-Currently, it affects permission handling specifically during Open:</p>
-<ul>
-<li>If the target path is a directory, the rights on the new connection expand to include
-<code>OPEN_RIGHT_EXECUTABLE</code> if and only if the current connection and all intermediate mount
-points are executable.</li>
-<li>Otherwise, this flag is ignored. It is an access denied error to request more rights
-than those on the current connection, or any intermediate mount points.</li>
-</ul>
-<p>If this flag is omitted, opening always uses the requested rights, failing the operation with
-access denied error if requested rights exceeds the rights attached to the current connection.</p>
-<p>If the requesting connection is read-only and the requested rights are read-only, the flag
-may be ignored by the server, and is not forwarded downstream. This is an implementation detail,
-necessary to enforce hierarchical permissions across mount points, and should have no effect
-on the expected behavior for clients.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=114">OPEN_FLAG_POSIX_EXECUTABLE</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_FLAG_POSIX_WRITABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=62">OPEN_FLAG_POSIX_WRITABLE</a></td>
-                <td>
-                    <code>134217728</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Specify this flag to request POSIX-compatibility with respect to write permission handling.
-Currently, it affects permission handling specifically during Open:</p>
-<ul>
-<li>If the target path is a directory, the rights on the new connection expand to include
-<code>OPEN_RIGHT_WRITABLE</code> if and only if the current connection and all intermediate mount points
-are writable.</li>
-<li>Otherwise, this flag is ignored. It is an access denied error to request more rights
-than those on the current connection, or any intermediate mount points.</li>
-</ul>
-<p>If this flag is omitted, opening always uses the requested rights, failing the operation with
-access denied error if requested rights exceeds the rights attached to the current connection.</p>
-<p>If the requesting connection is read-only and the requested rights are read-only, the flag
-may be ignored by the server, and is not forwarded downstream. This is an implementation detail,
-necessary to enforce hierarchical permissions across mount points, and should have no effect
-on the expected behavior for clients.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=113">OPEN_FLAG_POSIX_WRITABLE</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_FLAG_TRUNCATE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=21">OPEN_FLAG_TRUNCATE</a></td>
-                <td>
-                    <code>262144</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Truncate the object before usage.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=106">OPEN_FLAG_TRUNCATE</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_RIGHTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=88">OPEN_RIGHTS</a></td>
-                <td>
-                    <code></code>
-                </td>
-                <td><code>uint32</code></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=91">OPEN_RIGHTS</a></td>
             <td><p>All known rights.</p>
 </td>
         </tr>
         <tr id="OPEN_RIGHTS_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=91">OPEN_RIGHTS_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=94">OPEN_RIGHTS_MASK</a></td>
                 <td>
                     <code>65535</code>
                 </td>
@@ -9531,31 +9557,17 @@ on the expected behavior for clients.</p>
 </td>
         </tr>
         <tr id="OPEN_RIGHT_EXECUTABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=14">OPEN_RIGHT_EXECUTABLE</a></td>
-                <td>
-                    <code>8</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Connection can map target object executable.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=103">OPEN_RIGHT_EXECUTABLE</a></td>
+            <td></td>
         </tr>
         <tr id="OPEN_RIGHT_READABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=10">OPEN_RIGHT_READABLE</a></td>
-                <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Can read from target object.</p>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=101">OPEN_RIGHT_READABLE</a></td>
+            <td><p>Transitional flags to avoid changing the world all at once.</p>
 </td>
         </tr>
         <tr id="OPEN_RIGHT_WRITABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=12">OPEN_RIGHT_WRITABLE</a></td>
-                <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Can write to target object.</p>
-</td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=102">OPEN_RIGHT_WRITABLE</a></td>
+            <td></td>
         </tr>
         <tr id="RW_STAR_DIR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-abilities.fidl;l=54">RW_STAR_DIR</a></td>
