@@ -12228,7 +12228,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target flash [<manifest>] [-p <product>] [-b <product-bundle>] [--oem-stage <oem-stage...>] [--ssh-key <ssh-key>] [--authorized-keys <authorized-keys>] [--no-bootloader-reboot] [--skip-verify]
+Usage: ffx target flash [<manifest>] [-p <product>] [-b <product-bundle>] [--oem-stage <oem-stage...>] [--authorized-keys <authorized-keys>] [--no-bootloader-reboot] [--skip-verify]
 
 Flash an image to a target device
 
@@ -12246,8 +12246,6 @@ __Options:__
   -b, --product-bundle
                     optional product bundle name
   --oem-stage       oem staged file - can be supplied multiple times
-  --ssh-key         [DEPRECATED] path to ssh key - will default to the `ssh.pub`
-                    key in ffx config. Use --authorized-keys instead
   --authorized-keys path to authorized keys file - will default to the `ssh.pub`
                     key in ffx config
   --no-bootloader-reboot
