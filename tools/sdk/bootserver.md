@@ -25,7 +25,7 @@ __options:__
              set between 50-500 to deal with poor bootloader network stacks (default=20)
              (ignored with --tftp)
   -n         only boot device with this nodename
-  -w <sz>    tftp window size (default=256, ignored with --netboot)
+  -w <sz>    tftp window size (default=128, ignored with --netboot)
   --board_name <name>      name of the board files are meant for
   --boot <file>            use the supplied file as a kernel
   --fvm <file>             use the supplied file as a sparse FVM image (up to 4 times)
