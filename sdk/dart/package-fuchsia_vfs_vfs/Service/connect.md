@@ -13,7 +13,7 @@
 - @override
 
 int connect
-(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+(dynamic flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [dynamic parentFlags])
 
 _override_
 
@@ -32,13 +32,13 @@ This param is used by clone to restrict cloning.</p>
 
 ```dart
 @override
-int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
-    [int parentFlags = Flags.fsRightsDefault]) {
+int connect(OpenFlags flags, int mode, fidl.InterfaceRequest<Node> request,
+    [OpenFlags? parentFlags]) {
   if (_closed) {
     sendErrorEvent(flags, ZX.ERR_NOT_SUPPORTED, request);
     return ZX.ERR_NOT_SUPPORTED;
   }
-  var status = _validateFlagsAndMode(flags, mode);
+  final status = _validateFlagsAndMode(flags, mode);
   if (status != ZX.OK) {
     sendErrorEvent(flags, status, request);
     return status;

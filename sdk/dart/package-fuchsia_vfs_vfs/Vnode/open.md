@@ -12,7 +12,7 @@
 
 
 void open
-(int flags, int mode, String path, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+(dynamic flags, int mode, String path, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [dynamic parentFlags])
 
 
 
@@ -30,8 +30,9 @@ For non empty path it will fail with <code>ERR_NOT_DIR</code>.</p>
 ## Implementation
 
 ```dart
-void open(int flags, int mode, String path, InterfaceRequest<Node> request,
-    [int parentFlags = Flags.fsRightsDefault]) {
+void open(
+    OpenFlags flags, int mode, String path, InterfaceRequest<Node> request,
+    [OpenFlags? parentFlags]) {
   if (type() == DirentType.directory) {
     // dir types should implement this function
     throw UnimplementedError();

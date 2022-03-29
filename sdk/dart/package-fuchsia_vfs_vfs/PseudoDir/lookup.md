@@ -27,7 +27,7 @@
 
 ```dart
 Vnode? lookup(String name) {
-  var v = _entries[name];
+  final v = _entries[name];
   if (v != null) {
     return v.node;
   }

@@ -13,7 +13,7 @@
 - @override
 
 int connect
-(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+(dynamic flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [dynamic parentFlags])
 
 _override_
 
@@ -32,8 +32,7 @@ This param is used by clone to restrict cloning.</p>
 
 ```dart
 @override
-int connect(int flags, int mode, request,
-    [int parentFlags = Flags.fsRightsDefault]) {
+int connect(OpenFlags flags, int mode, request, [OpenFlags? parentFlags]) {
   // Called when a PseudoDir needs to open this directory
   open(flags, mode, '.', request);
   return ZX.OK;

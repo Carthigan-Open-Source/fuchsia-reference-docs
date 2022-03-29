@@ -13,7 +13,7 @@
 - @override
 
 void open
-(int flags, int mode, String path, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+(dynamic flags, int mode, String path, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [dynamic parentFlags])
 
 _override_
 
@@ -32,13 +32,14 @@ For non empty path it will fail with <code>ERR_NOT_DIR</code>.</p>
 
 ```dart
 @override
-void open(int flags, int mode, String path,
+void open(fidl_io.OpenFlags flags, int mode, String path,
     fidl.InterfaceRequest<fidl_io.Node> request,
-    [int parentFlags = Flags.fsRightsDefault]) {
+    [fidl_io.OpenFlags? parentFlags]) {
   if (_inheritedNodes.contains(path)) {
     _directory.open(flags, mode, path, request);
   } else {
-    super.open(flags, mode, path, request, parentFlags);
+    super.open(
+        flags, mode, path, request, parentFlags ?? Flags.fsRightsDefault());
   }
 }
 ```

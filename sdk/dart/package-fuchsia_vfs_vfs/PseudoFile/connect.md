@@ -13,7 +13,7 @@
 - @override
 
 int connect
-(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+(dynamic flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [dynamic parentFlags])
 
 _override_
 
@@ -27,8 +27,8 @@ _override_
 
 ```dart
 @override
-int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
-    [int parentFlags = Flags.fsRightsDefault]) {
+int connect(OpenFlags flags, int mode, fidl.InterfaceRequest<Node> request,
+    [OpenFlags? parentFlags]) {
   if (_isClosed) {
     sendErrorEvent(flags, ZX.ERR_NOT_SUPPORTED, request);
     return ZX.ERR_NOT_SUPPORTED;
@@ -40,14 +40,15 @@ int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
     return ZX.ERR_INVALID_ARGS;
   }
 
-  var connectFlags = filterForNodeReference(flags);
-  var status = _validateFlags(parentFlags, connectFlags);
+  final connectFlags = filterForNodeReference(flags);
+  final status =
+      _validateFlags(parentFlags ?? Flags.fsRightsDefault(), connectFlags);
   if (status != ZX.OK) {
     sendErrorEvent(connectFlags, status, request);
     return status;
   }
 
-  var connection = _FileConnection(
+  final connection = _FileConnection(
       capacity: _capacity,
       flags: connectFlags,
       file: this,

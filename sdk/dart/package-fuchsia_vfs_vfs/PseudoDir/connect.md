@@ -13,7 +13,7 @@
 - @override
 
 int connect
-(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+(dynamic flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [dynamic parentFlags])
 
 _override_
 
@@ -28,8 +28,8 @@ _override_
 
 ```dart
 @override
-int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
-    [int parentFlags = Flags.fsRightsDefault]) {
+int connect(OpenFlags flags, int mode, fidl.InterfaceRequest<Node> request,
+    [OpenFlags? parentFlags]) {
   if (_isClosed) {
     sendErrorEvent(flags, ZX.ERR_NOT_SUPPORTED, request);
     return ZX.ERR_NOT_SUPPORTED;
@@ -45,11 +45,12 @@ int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
 
   // Explicitly expand openFlagPosixDeprecated into new equivalent flags.
   // TODO(fxbug.dev/81185): Remove entire branch when flag is removed from fuchsia.io.
-  if ((connectFlags & openFlagPosixDeprecated) != 0) {
+  if ((connectFlags & openFlagPosixDeprecated) != OpenFlags.$none) {
     connectFlags |= openFlagPosixWritable | openFlagPosixExecutable;
     connectFlags &= ~openFlagPosixDeprecated;
   }
 
+  parentFlags ??= Flags.fsRightsDefault();
   // Grant POSIX clients additional rights.
   if (Flags.isPosixWritable(connectFlags)) {
     connectFlags |= parentFlags & openRightWritable;
@@ -60,12 +61,12 @@ int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
   // Clear any remaining POSIX right expansion flags.
   connectFlags &= ~(openFlagPosixWritable | openFlagPosixExecutable);
 
-  var status = _validateFlags(connectFlags);
+  final status = _validateFlags(connectFlags);
   if (status != ZX.OK) {
     sendErrorEvent(connectFlags, status, request);
     return status;
   }
-  var connection = _DirConnection(
+  final connection = _DirConnection(
       mode, connectFlags, this, fidl.InterfaceRequest(request.passChannel()));
   _connections.add(connection);
   return ZX.OK;

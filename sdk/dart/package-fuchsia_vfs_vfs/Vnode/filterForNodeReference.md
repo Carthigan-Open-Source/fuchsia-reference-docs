@@ -11,8 +11,8 @@
 
 
 
-int filterForNodeReference
-(int flags)
+dynamic filterForNodeReference
+(dynamic flags)
 
 
 
@@ -26,7 +26,7 @@ This will maintain compatibility with c++ layer.</p>
 ## Implementation
 
 ```dart
-int filterForNodeReference(int flags) {
+OpenFlags filterForNodeReference(OpenFlags flags) {
   if (Flags.isNodeReference(flags)) {
     return flags &
         (openFlagNodeReference | openFlagDirectory | openFlagDescribe);

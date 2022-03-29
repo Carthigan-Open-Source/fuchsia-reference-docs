@@ -37,8 +37,8 @@ int addNode(String name, Vnode node) {
   if (_entries.containsKey(name)) {
     return ZX.ERR_ALREADY_EXISTS;
   }
-  var id = _nextId++;
-  var e = _Entry(node, name, id);
+  final id = _nextId++;
+  final e = _Entry(node, name, id);
   _entries[name] = e;
   _treeEntries.add(e);
   return ZX.OK;

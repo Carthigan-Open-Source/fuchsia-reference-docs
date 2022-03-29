@@ -29,7 +29,7 @@ _override_
 @override
 void close() {
   _isClosed = true;
-  for (var entry in _entries.entries) {
+  for (final entry in _entries.entries) {
     entry.value.node!.close();
   }
   removeAllNodes();
@@ -37,7 +37,7 @@ void close() {
   // they open a connection, dart fidl binding throws exception due to
   // event(OnOpen) on this fidl.
   scheduleMicrotask(() {
-    for (var c in _connections) {
+    for (final c in _connections) {
       c.closeBinding();
     }
     _connections.clear();

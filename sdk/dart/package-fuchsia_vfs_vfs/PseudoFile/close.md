@@ -33,7 +33,7 @@ void close() {
   // they open a connection, dart fidl binding throws exception due to
   // event on this fidl.
   scheduleMicrotask(() {
-    for (var c in _connections) {
+    for (final c in _connections) {
       c.closeBinding();
     }
     _connections.clear();

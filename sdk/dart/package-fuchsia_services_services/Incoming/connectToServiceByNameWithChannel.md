@@ -48,7 +48,7 @@ void connectToServiceByNameWithChannel(
   }
 
   // connection flags for service: can read & write from target object.
-  const int _openFlags = openRightReadable | openRightWritable;
+  final OpenFlags _openFlags = openRightReadable | openRightWritable;
   // 0755
   const int _openMode = 0x1ED;
 

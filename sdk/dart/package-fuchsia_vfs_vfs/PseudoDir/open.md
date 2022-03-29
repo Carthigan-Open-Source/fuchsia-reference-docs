@@ -13,7 +13,7 @@
 - @override
 
 void open
-(int flags, int mode, String path, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+(dynamic flags, int mode, String path, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [dynamic parentFlags])
 
 _override_
 
@@ -32,9 +32,9 @@ For non empty path it will fail with <code>ERR_NOT_DIR</code>.</p>
 
 ```dart
 @override
-void open(
-    int flags, int mode, String path, fidl.InterfaceRequest<Node> request,
-    [int parentFlags = Flags.fsRightsDefault]) {
+void open(OpenFlags flags, int mode, String path,
+    fidl.InterfaceRequest<Node> request,
+    [OpenFlags? parentFlags]) {
   if (path.startsWith('/') || path == '') {
     sendErrorEvent(flags, ZX.ERR_BAD_PATH, request);
     return;
@@ -49,21 +49,17 @@ void open(
     p = p.substring(index);
   }
 
+  parentFlags ??= Flags.fsRightsDefault();
   if (p == '.' || p == '') {
     connect(flags, mode, request, parentFlags);
     return;
   }
-  var index = p.indexOf('/');
-  var key = '';
-  if (index == -1) {
-    key = p;
-  } else {
-    key = p.substring(0, index);
-  }
+  final index = p.indexOf('/');
+  final key = index == -1 ? p : p.substring(0, index);
   if (!_isLegalObjectName(key)) {
     sendErrorEvent(flags, ZX.ERR_BAD_PATH, request);
   } else if (_entries.containsKey(key)) {
-    var e = _entries[key];
+    final e = _entries[key];
     // final element, open it
     if (index == -1) {
       e!.node!.connect(flags, mode, request, parentFlags);

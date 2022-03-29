@@ -12,7 +12,7 @@
 
 
 int serve
-([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, {int rights = openRightReadable | openRightWritable})
+([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, {dynamic rights})
 
 
 
@@ -27,9 +27,11 @@ If <code>rights</code> is omitted, it defaults to readable and writable.</p>
 ## Implementation
 
 ```dart
-int serve(fidl.InterfaceRequest<Node> request,
-    {int rights = openRightReadable | openRightWritable}) {
-  assert((rights & ~Flags.fsRights) == 0);
+int serve(fidl.InterfaceRequest<Node> request, {OpenFlags? rights}) {
+  if (rights != null) {
+    assert((rights & ~openRights) == OpenFlags.$none);
+  }
+  rights ??= openRightReadable | openRightWritable;
   return connect(openFlagDirectory | rights, 0, request);
 }
 ```

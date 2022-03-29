@@ -28,7 +28,7 @@ Returns <code>ZX.RR_NOT_FOUND</code> if there is no node with the given name.</p
 
 ```dart
 int removeNode(String name) {
-  var e = _entries.remove(name);
+  final e = _entries.remove(name);
   if (e == null) {
     return ZX.ERR_NOT_FOUND;
   }

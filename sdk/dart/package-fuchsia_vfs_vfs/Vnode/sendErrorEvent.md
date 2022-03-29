@@ -12,7 +12,7 @@
 
 
 void sendErrorEvent
-(int flags, int status, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request)
+(dynamic flags, int status, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request)
 
 
 
@@ -25,9 +25,10 @@ void sendErrorEvent
 ## Implementation
 
 ```dart
-void sendErrorEvent(int flags, int status, InterfaceRequest<Node> request) {
-  if ((flags & openFlagDescribe) != 0) {
-    var e = ErrorNodeForSendingEvent(status, _removeErrorNode, request);
+void sendErrorEvent(
+    OpenFlags flags, int status, InterfaceRequest<Node> request) {
+  if ((flags & openFlagDescribe) != OpenFlags.$none) {
+    final e = ErrorNodeForSendingEvent(status, _removeErrorNode, request);
     _errorNodes.add(e);
   } else {
     request.close();

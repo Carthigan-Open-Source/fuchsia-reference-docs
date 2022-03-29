@@ -12,7 +12,7 @@
 
 
 int connect
-(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+(dynamic flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [dynamic parentFlags])
 
 
 
@@ -30,8 +30,8 @@ This param is used by clone to restrict cloning.</p>
 ## Implementation
 
 ```dart
-int connect(int flags, int mode, InterfaceRequest<Node> request,
-    [int parentFlags = Flags.fsRightsDefault]);
+int connect(OpenFlags flags, int mode, InterfaceRequest<Node> request,
+    [OpenFlags? parentFlags]);
 ```
 
 
