@@ -13022,7 +13022,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -t, --timeout     the timeout in seconds [default = 60]
+  -t, --timeout     the timeout in seconds [default = 120]
   --help            display usage information
 
 Error codes:
