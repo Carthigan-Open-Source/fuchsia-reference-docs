@@ -2728,7 +2728,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [-s <startup-timeout>] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--reuse] [-s <startup-timeout>] [-V]
 
 Start the Fuchsia emulator.
 
@@ -2796,6 +2796,12 @@ __Options:__
                     <portname>:<port>". The <portname> must be one of those
                     specified in the virtual device specification. This flag may
                     be repeated for multiple port mappings.
+  --reuse           reuse a persistent emulator's state when starting up. If an
+                    emulator with the same name as this instance has been
+                    previously started and then stopped without cleanup, this
+                    instance will reuse the images from the previous instance.
+                    If no previous instance is found, or if the old instance is
+                    still running, the new emulator will not attempt to start.
   -s, --startup-timeout
                     the maximum time (in seconds) to wait on an emulator to boot
                     before returning control to the user. A value of 0 will skip
