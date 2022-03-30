@@ -223,7 +223,7 @@ Type: <code>uint32</code>
 ### DependencyType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DependencyType data-text="DependencyType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=23)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=24)*
 <p>Describes the type of dependency implied by the capability.</p>
 
 <table>
@@ -890,7 +890,7 @@ Must be non-empty, unique among built-in capabilities.</p>
 ### ExposeDirectory  {#ExposeDirectory data-text="ExposeDirectory"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=64)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=65)*
 <p>Declares a directory exposed to a component's containing realm, such as a
 directory exposed by the component or one of its children at runtime.</p>
 
@@ -956,10 +956,69 @@ required iff <code>source == self</code>.</p>
         </tr>
 </table>
 
+### ExposeEventStream  {#ExposeEventStream data-text="ExposeEventStream"}
+
+
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=126)*
+<p>Declares an event stream exposed to a component's containing realm, such as
+an event stream exposed by the component or one of its children at runtime.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ExposeEventStream.source">
+<td><h3 id="ExposeEventStream.source" class="add-link hide-from-toc">1</h3></td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The provider of the capability relative to the component itself. Must
+be <code>child</code>, or <code>framework</code>.</p>
+</td>
+        </tr>
+        <tr id="ExposeEventStream.source_name">
+<td><h3 id="ExposeEventStream.source_name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>The name of the event stream</p>
+</td>
+        </tr>
+        <tr id="ExposeEventStream.scope">
+<td><h3 id="ExposeEventStream.scope" class="add-link hide-from-toc">3</h3></td>
+            <td><code>scope</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Ref'>Ref</a>&gt;</code>
+            </td>
+            <td><p>When an event is exposed from framework,
+the scope is required and allows one to define the
+child (or array of children) which the event is about.</p>
+</td>
+        </tr>
+        <tr id="ExposeEventStream.target">
+<td><h3 id="ExposeEventStream.target" class="add-link hide-from-toc">4</h3></td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The destination to which the event stream is exposed.</p>
+</td>
+        </tr>
+        <tr id="ExposeEventStream.target_name">
+<td><h3 id="ExposeEventStream.target_name" class="add-link hide-from-toc">5</h3></td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>The name by which the capability is being exposed.</p>
+</td>
+        </tr>
+</table>
+
 ### ExposeProtocol  {#ExposeProtocol data-text="ExposeProtocol"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=45)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=46)*
 <p>Declares a protocol exposed to a component's containing realm, such as
 a protocol exposed by the component or one of its children at runtime.</p>
 <p>To learn more about protocols, see:
@@ -1011,7 +1070,7 @@ realm or the framework.</p>
 ### ExposeResolver  {#ExposeResolver data-text="ExposeResolver"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=108)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=109)*
 <p>Declares a resolver exposed to a component's containing realm, such as a
 resolver exposed by the component or one of its children at runtime.</p>
 
@@ -1042,8 +1101,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The destination to which the resolver is exposed: either the component's realm or the
-framework.</p>
+            <td><p>The destination to which the resolver is exposed</p>
 </td>
         </tr>
         <tr id="ExposeResolver.target_name">
@@ -1060,7 +1118,7 @@ framework.</p>
 ### ExposeRunner  {#ExposeRunner data-text="ExposeRunner"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=90)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=91)*
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
 
@@ -1109,7 +1167,7 @@ framework.</p>
 ### ExposeService  {#ExposeService data-text="ExposeService"}
 
 
-*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=23)*
+*Defined in [fuchsia.component.decl/expose.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/expose.fidl;l=24)*
 <p>Declares a service exposed to a component's containing realm, such as a
 service exposed by the component or one of its children at runtime.</p>
 <p>To learn more about services, see:
@@ -1161,7 +1219,7 @@ framework.</p>
 ### OfferDirectory  {#OfferDirectory data-text="OfferDirectory"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=91)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=92)*
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
 itself, or one of its other children.</p>
@@ -1241,7 +1299,7 @@ point.</p>
 ### OfferEvent  {#OfferEvent data-text="OfferEvent"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=176)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=177)*
 <p>Declares an event offered by a component.</p>
 
 <table>
@@ -1294,10 +1352,79 @@ for some events.</p>
         </tr>
 </table>
 
+### OfferEventStream  {#OfferEventStream data-text="OfferEventStream"}
+
+
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=196)*
+<p>Declares an event stream offered by a component.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="OfferEventStream.source">
+<td><h3 id="OfferEventStream.source" class="add-link hide-from-toc">1</h3></td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The provider of the event stream. Must be <code>parent</code>, <code>framework</code> or a child.</p>
+</td>
+        </tr>
+        <tr id="OfferEventStream.source_name">
+<td><h3 id="OfferEventStream.source_name" class="add-link hide-from-toc">2</h3></td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>Name of the event being offered.</p>
+</td>
+        </tr>
+        <tr id="OfferEventStream.scope">
+<td><h3 id="OfferEventStream.scope" class="add-link hide-from-toc">3</h3></td>
+            <td><code>scope</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Ref'>Ref</a>&gt;</code>
+            </td>
+            <td><p>When an event is offered from framework, the scope is required and allows
+one to define the child (or array of children) which the event is about.
+When the event is offered from parent, the scope can be used to downscope
+the event to a certain child scope, otherwise the event will carry the
+scope coming from the parent.</p>
+</td>
+        </tr>
+        <tr id="OfferEventStream.target">
+<td><h3 id="OfferEventStream.target" class="add-link hide-from-toc">4</h3></td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The destination to which the event stream is offered.</p>
+</td>
+        </tr>
+        <tr id="OfferEventStream.target_name">
+<td><h3 id="OfferEventStream.target_name" class="add-link hide-from-toc">5</h3></td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>Name under which the event stream is being offered.</p>
+</td>
+        </tr>
+        <tr id="OfferEventStream.filter">
+<td><h3 id="OfferEventStream.filter" class="add-link hide-from-toc">6</h3></td>
+            <td><code>filter</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
+            </td>
+            <td><p>Filter for the event stream. Only present for DirectoryReady events
+and CapabilityRequested events</p>
+</td>
+        </tr>
+</table>
+
 ### OfferProtocol  {#OfferProtocol data-text="OfferProtocol"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=68)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=69)*
 <p>Declares a protocol offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
@@ -1359,7 +1486,7 @@ point.</p>
 ### OfferResolver  {#OfferResolver data-text="OfferResolver"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=159)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=160)*
 <p>Declares a resolver capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1409,7 +1536,7 @@ or one of its other children.</p>
 ### OfferRunner  {#OfferRunner data-text="OfferRunner"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=140)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=141)*
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1459,7 +1586,7 @@ or one of its other children.</p>
 ### OfferService  {#OfferService data-text="OfferService"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=41)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=42)*
 <p>Declares a service offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1522,7 +1649,7 @@ offered.</p>
 ### OfferStorage  {#OfferStorage data-text="OfferStorage"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=122)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=123)*
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
 storage offered by the component itself.</p>
@@ -2392,6 +2519,14 @@ For example, a legacy service exposed by the component at runtime.</p>
             </td>
             <td></td>
         </tr>
+        <tr id="Expose.event_stream">
+<td><h3 id="Expose.event_stream" class="add-link hide-from-toc">6</h3></td>
+            <td><code>event_stream</code></td>
+            <td>
+                <code><a class='link' href='#ExposeEventStream'>ExposeEventStream</a></code>
+            </td>
+            <td></td>
+        </tr>
 </table>
 
 ### LayoutConstraint [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LayoutConstraint data-text="LayoutConstraint"}
@@ -2482,6 +2617,14 @@ itself, or one of its other children.</p>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#OfferEvent'>OfferEvent</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Offer.event_stream">
+<td><h3 id="Offer.event_stream" class="add-link hide-from-toc">8</h3></td>
+            <td><code>event_stream</code></td>
+            <td>
+                <code><a class='link' href='#OfferEventStream'>OfferEventStream</a></code>
             </td>
             <td></td>
         </tr>
