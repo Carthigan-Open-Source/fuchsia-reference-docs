@@ -255,6 +255,26 @@ drivers_documentation:
   short_description: Virtual audio driver used for integration testing
   supported_system_configurations: []
 - areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-parent-sys
+  path: //src/devices/misc/drivers/test-parent
+  short_description: Driver Framework test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-parent-sys
+  path: //src/devices/misc/drivers/test-parent
+  short_description: Driver Framework test driver
+  supported_system_configurations: []
+- areas:
   - Connectivity
   - Ethernet
   - Networking
@@ -307,26 +327,6 @@ drivers_documentation:
   name: ethertap
   path: //src/connectivity/ethernet/drivers/ethertap
   short_description: Ethernet TAP test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: test-parent-sys
-  path: //src/devices/misc/drivers/test-parent
-  short_description: Driver Framework test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: test-parent-sys
-  path: //src/devices/misc/drivers/test-parent
-  short_description: Driver Framework test driver
   supported_system_configurations: []
 - areas:
   - Camera
