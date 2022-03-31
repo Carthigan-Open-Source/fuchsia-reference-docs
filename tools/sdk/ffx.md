@@ -701,8 +701,8 @@ __Options:__
 
   -o, --only        output only cmx/cml/running/stopped components depending on
                     the flag.
-  -v, --verbose     whether or not to display a column showing component type
-                    and a column showing running/stopped.
+  -v, --verbose     whether or not to display a column showing component type, a
+                    column showing running/stopped and a column showing the url.
   --help            display usage information
 
 Examples:
