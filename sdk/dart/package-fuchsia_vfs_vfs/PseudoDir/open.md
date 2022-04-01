@@ -66,7 +66,8 @@ void open(OpenFlags flags, int mode, String path,
       return;
     } else if (index == p.length - 1) {
       // '/' is at end, should be a directory, add flag
-      e!.node!.connect(flags | openFlagDirectory, mode, request, parentFlags);
+      e!.node!
+          .connect(flags | OpenFlags.directory, mode, request, parentFlags);
       return;
     } else {
       // forward request to child Vnode and let it handle rest of path.

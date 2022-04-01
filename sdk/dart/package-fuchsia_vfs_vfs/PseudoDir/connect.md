@@ -43,23 +43,23 @@ int connect(OpenFlags flags, int mode, fidl.InterfaceRequest<Node> request,
 
   var connectFlags = filterForNodeReference(flags);
 
-  // Explicitly expand openFlagPosixDeprecated into new equivalent flags.
+  // Explicitly expand OpenFlags.posixDeprecated into new equivalent flags.
   // TODO(fxbug.dev/81185): Remove entire branch when flag is removed from fuchsia.io.
-  if ((connectFlags & openFlagPosixDeprecated) != OpenFlags.$none) {
-    connectFlags |= openFlagPosixWritable | openFlagPosixExecutable;
-    connectFlags &= ~openFlagPosixDeprecated;
+  if ((connectFlags & OpenFlags.posixDeprecated) != OpenFlags.$none) {
+    connectFlags |= OpenFlags.posixWritable | OpenFlags.posixExecutable;
+    connectFlags &= ~OpenFlags.posixDeprecated;
   }
 
   parentFlags ??= Flags.fsRightsDefault();
   // Grant POSIX clients additional rights.
   if (Flags.isPosixWritable(connectFlags)) {
-    connectFlags |= parentFlags & openRightWritable;
+    connectFlags |= parentFlags & OpenFlags.rightWritable;
   }
   if (Flags.isPosixExecutable(connectFlags)) {
-    connectFlags |= parentFlags & openRightExecutable;
+    connectFlags |= parentFlags & OpenFlags.rightExecutable;
   }
   // Clear any remaining POSIX right expansion flags.
-  connectFlags &= ~(openFlagPosixWritable | openFlagPosixExecutable);
+  connectFlags &= ~(OpenFlags.posixWritable | OpenFlags.posixExecutable);
 
   final status = _validateFlags(connectFlags);
   if (status != ZX.OK) {

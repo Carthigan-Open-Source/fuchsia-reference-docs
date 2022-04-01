@@ -83,7 +83,7 @@ _override_
 
 
 
-Filter flags when <code>openFlagNodeReference</code> is passed.
+Filter flags when <code>OpenFlags.nodeReference</code> is passed.
 This will maintain compatibility with c++ layer.   
 _inherited_
 

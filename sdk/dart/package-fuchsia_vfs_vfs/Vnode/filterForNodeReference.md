@@ -18,7 +18,7 @@ dynamic filterForNodeReference
 
 
 
-<p>Filter flags when <code>openFlagNodeReference</code> is passed.
+<p>Filter flags when <code>OpenFlags.nodeReference</code> is passed.
 This will maintain compatibility with c++ layer.</p>
 
 
@@ -29,7 +29,7 @@ This will maintain compatibility with c++ layer.</p>
 OpenFlags filterForNodeReference(OpenFlags flags) {
   if (Flags.isNodeReference(flags)) {
     return flags &
-        (openFlagNodeReference | openFlagDirectory | openFlagDescribe);
+        (OpenFlags.nodeReference | OpenFlags.directory | OpenFlags.describe);
   }
   return flags;
 }

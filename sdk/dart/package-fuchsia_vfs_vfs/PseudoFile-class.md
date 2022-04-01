@@ -26,7 +26,7 @@ over this particular connection.</p>
 <p>Write callback, if any, is called when the connection is closed if the file
 content was ever modified while the connection was open.
 Modifications are: <code>fidl_fuchsia_io.File#write()</code> calls or opening a file
-for writing with the <code>openFlagTruncate</code> flag set.</p>
+for writing with the <code>OpenFlags.truncate</code> flag set.</p>
 
 
 **Inheritance**
@@ -130,7 +130,7 @@ _override_
 
 
 
-Filter flags when <code>openFlagNodeReference</code> is passed.
+Filter flags when <code>OpenFlags.nodeReference</code> is passed.
 This will maintain compatibility with c++ layer.   
 _inherited_
 

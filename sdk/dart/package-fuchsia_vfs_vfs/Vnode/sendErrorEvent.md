@@ -27,7 +27,7 @@ void sendErrorEvent
 ```dart
 void sendErrorEvent(
     OpenFlags flags, int status, InterfaceRequest<Node> request) {
-  if ((flags & openFlagDescribe) != OpenFlags.$none) {
+  if ((flags & OpenFlags.describe) != OpenFlags.$none) {
     final e = ErrorNodeForSendingEvent(status, _removeErrorNode, request);
     _errorNodes.add(e);
   } else {

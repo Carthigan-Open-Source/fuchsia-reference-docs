@@ -31,8 +31,8 @@ int serve(fidl.InterfaceRequest<Node> request, {OpenFlags? rights}) {
   if (rights != null) {
     assert((rights & ~openRights) == OpenFlags.$none);
   }
-  rights ??= openRightReadable | openRightWritable;
-  return connect(openFlagDirectory | rights, 0, request);
+  rights ??= OpenFlags.rightReadable | OpenFlags.rightWritable;
+  return connect(OpenFlags.directory | rights, 0, request);
 }
 ```
 
