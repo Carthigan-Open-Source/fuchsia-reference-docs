@@ -92,6 +92,35 @@ in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
         </tr>
 </table>
 
+### WatchAnnotations {#AnnotationController.WatchAnnotations}
+
+<p>Returns annotations when they have changed, or when this method is
+called by the client for the first time.</p>
+<p>This operation does not block other requests from the client, but only one
+<code>WatchAnnotations</code> request at a time can be made on a connection. If the
+client makes a second <code>WatchAnnotations</code> request before waiting for the
+previous request to complete, the connection will be closed.</p>
+<ul>
+<li>error <code>WatchAnnotationsError</code> if the annotations could not be returned.</li>
+</ul>
+
+#### Request {#AnnotationController.WatchAnnotations_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#AnnotationController.WatchAnnotations_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AnnotationController_WatchAnnotations_Result'>AnnotationController_WatchAnnotations_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## Controller {#Controller}
 *Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=105)*
 <p>An interface that gives clients of <code>Manager</code> (element proposers) control
@@ -178,6 +207,35 @@ in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#AnnotationController_UpdateAnnotations_Result'>AnnotationController_UpdateAnnotations_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### WatchAnnotations {#Controller.WatchAnnotations}
+
+<p>Returns annotations when they have changed, or when this method is
+called by the client for the first time.</p>
+<p>This operation does not block other requests from the client, but only one
+<code>WatchAnnotations</code> request at a time can be made on a connection. If the
+client makes a second <code>WatchAnnotations</code> request before waiting for the
+previous request to complete, the connection will be closed.</p>
+<ul>
+<li>error <code>WatchAnnotationsError</code> if the annotations could not be returned.</li>
+</ul>
+
+#### Request {#Controller.WatchAnnotations_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Controller.WatchAnnotations_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AnnotationController_WatchAnnotations_Result'>AnnotationController_WatchAnnotations_Result</a></code>
             </td>
         </tr>
 </table>
@@ -444,6 +502,21 @@ and validate annotation entries based on their own conventions.</p>
 
 &lt;EMPTY&gt;
 
+### AnnotationController_WatchAnnotations_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AnnotationController_WatchAnnotations_Response data-text="AnnotationController_WatchAnnotations_Response"}
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=113)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="AnnotationController_WatchAnnotations_Response.annotations">
+            <td><code>annotations</code></td>
+            <td>
+                <code><a class='link' href='#Annotations'>Annotations</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### AnnotationKey  {#AnnotationKey data-text="AnnotationKey"}
 *Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=16)*
 <p>The key of an <a class='link' href='../fuchsia.element/'>fuchsia.element</a>/<a class='link' href='../fuchsia.element/#Annotation'>Annotation</a>.</p>
@@ -496,7 +569,7 @@ within <code>namespace</code>.</p>
 ### GetAnnotationsError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GetAnnotationsError data-text="GetAnnotationsError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=115)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=129)*
 <p>An error returned from <code>ElementController/GetAnnotations</code>.</p>
 
 <table>
@@ -550,7 +623,7 @@ Type: <code>uint32</code>
 ### UpdateAnnotationsError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UpdateAnnotationsError data-text="UpdateAnnotationsError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=105)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=119)*
 <p>An error returned from <code>AnnotationController/UpdateAnnotations</code></p>
 
 <table>
@@ -566,6 +639,23 @@ Type: <code>uint32</code>
             <td><code>2</code></td>
             <td><p>The total number of annotations will exceed <a class='link' href='#MAX_ANNOTATIONS_PER_ELEMENT'>MAX_ANNOTATIONS_PER_ELEMENT</a>
 as a result of updating the annotations.</p>
+</td>
+        </tr>
+</table>
+
+### WatchAnnotationsError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchAnnotationsError data-text="WatchAnnotationsError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=136)*
+<p>An error returned from <code>AnnotationController/WatchAnnotations</code> and
+<code>ElementController/WatchAnnotations</code>.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="WatchAnnotationsError.BUFFER_READ_FAILED">
+<td><h3 id="WatchAnnotationsError.BUFFER_READ_FAILED" class="add-link hide-from-toc">BUFFER_READ_FAILED</h3></td>
+            <td><code>1</code></td>
+            <td><p>The <code>AnnotationValue.buffer</code> of an annotation could not be read.</p>
 </td>
         </tr>
 </table>
@@ -718,6 +808,28 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateAnnotationsError'>UpdateAnnotationsError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### AnnotationController_WatchAnnotations_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#AnnotationController_WatchAnnotations_Result data-text="AnnotationController_WatchAnnotations_Result"}
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=113)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="AnnotationController_WatchAnnotations_Result.response">
+<td><h3 id="AnnotationController_WatchAnnotations_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AnnotationController_WatchAnnotations_Response'>AnnotationController_WatchAnnotations_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="AnnotationController_WatchAnnotations_Result.err">
+<td><h3 id="AnnotationController_WatchAnnotations_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#WatchAnnotationsError'>WatchAnnotationsError</a></code>
             </td>
             <td></td>
         </tr>
