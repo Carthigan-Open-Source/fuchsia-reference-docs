@@ -12,6 +12,7 @@
 
 usage: fidlc [--tables TABLES_PATH]
              [--json JSON_PATH]
+             [--available PLATFORM:VERSION]
              [--name LIBRARY_NAME]
              [--experimental FLAG_NAME]
              [--werror]
@@ -30,9 +31,10 @@ usage: fidlc [--tables TABLES_PATH]
    representation is JSON that conforms to the schema available via --json-schema.
    The intermediate representation is used as input to the various backends.
 
- * `--convert-syntax CONVERTED_SYNTAX_PATH`. If present, this flag instructs `fidlc`
-   to output the last file listed with updated syntax at the given path. The input
-   file must be written in the old syntax for this to succeed.
+ * `--available PLATFORM:VERSION`. If present, this flag instructs `fidlc` to compile
+    libraries versioned under PLATFORM at VERSION, based on `@available` attributes.
+    PLATFORM corresponds to a library's `@available(platform="PLATFORM")` attribute,
+    or to the library name's first component if the `platform` argument is omitted.
 
  * `--name LIBRARY_NAME`. If present, this flag instructs `fidlc` to validate
    that the library being compiled has the given name. This flag is useful to
