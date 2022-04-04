@@ -65,8 +65,7 @@ __Commands:__
   package           Create and publish Fuchsia packages
   pdk               PDK related tool.
   platform          Manage platform build prerequisites
-  product-bundle    Discover and get access to product bundle metadata and image
-                    data.
+  product-bundle    Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
   schema            Print out ffx schema
@@ -9650,7 +9649,7 @@ __Options:__
 
 Usage: ffx product-bundle <command> [<args>]
 
-Discover and get access to product bundle metadata and image data.
+Discover and access product bundle metadata and image data.
 
 ```
 
