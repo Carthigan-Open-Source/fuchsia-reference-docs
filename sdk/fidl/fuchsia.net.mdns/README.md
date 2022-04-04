@@ -7,15 +7,78 @@
 
 ## **PROTOCOLS**
 
-## PublicationResponder {#PublicationResponder}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=201)*
-<p>Client-supplied publication responder interface.</p>
+## ProxyHostPublisher {#ProxyHostPublisher}
+*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=11)*
+<p>Discoverable protocol for publishing on behalf of another host.</p>
 
+### PublishProxyHost {#ProxyHostPublisher.PublishProxyHost}
+
+<p>Publishes a host name on behalf of a remote host and provides a <code>ServiceInstancePublisher</code>
+for publishing service instances on behalf of that host.</p>
+<ul>
+<li>request <code>host</code> host name to publish.</li>
+<li>request <code>addresses</code> addresses to publish for the host name.</li>
+<li>request <code>options</code> options to be applied to the publication.</li>
+<li>request <code>service_instance_publisher</code> server end of the <code>ServiceInstancePublisher</code> for
+the proxied host.</li>
+</ul>
+<p>This method causes the service to publish the host name at the specified addresses. The
+actual host must not be present on any relevant links or there will be a conflict. If
+the <code>perform_probe</code> option is true or not supplied (true by default), a probe will occur
+to verify that the host name isn't otherwise published.</p>
+
+#### Request {#ProxyHostPublisher.PublishProxyHost_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>host</code></td>
+            <td>
+                <code><a class='link' href='#host_name'>host_name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>addresses</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;[64]</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ProxyHostPublicationOptions'>ProxyHostPublicationOptions</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>service_instance_publisher</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ServiceInstancePublisher'>ServiceInstancePublisher</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ProxyHostPublisher.PublishProxyHost_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ProxyHostPublisher_PublishProxyHost_Result'>ProxyHostPublisher_PublishProxyHost_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## PublicationResponder {#PublicationResponder}
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=100)*
+<p>Client-supplied publication responder interface.</p>
+<p><b>DEPRECATED </b></p>
 ### OnPublication {#PublicationResponder.OnPublication}
 
 <p>Provides instance information for initial announcements and query
 responses relating to the service instance specified in
-<code>Publisher.PublishServiceInstance</code>.  If the publication relates to a
+<code>ServiceInstancePublisher.PublishServiceInstance</code>.  If the publication relates to a
 subtype of the service, <code>subtype</code> contains the subtype, otherwise
 it is null. If <code>publication</code> is null, no announcement or response is
 transmitted. Strings in <code>text</code> are transmitted in the TXT record.</p>
@@ -89,9 +152,10 @@ subtype collection is empty.</p>
 </table>
 
 ## Publisher {#Publisher}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=70)*
-<p>Discoverable protocol for publishing service instances.</p>
-
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=76)*
+<p>Discoverable protocol for publishing service instances.
+Deprecated: use ServiceInstancePublisher.</p>
+<p><b>DEPRECATED </b></p>
 ### PublishServiceInstance {#Publisher.PublishServiceInstance}
 
 <p>Publishes a service instance. <code>publication_responder</code> is consulted via its
@@ -156,7 +220,7 @@ publication will be closed.</p>
 </table>
 
 ## Resolver {#Resolver}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=40)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=44)*
 <p>Discoverable protocol for resolving host names to IP addresses.</p>
 
 ### ResolveHostName {#Resolver.ResolveHostName}
@@ -205,14 +269,184 @@ unsuccessful resolution is indicated when both addresses are null.</p>
         </tr>
 </table>
 
+## ServiceInstancePublicationResponder {#ServiceInstancePublicationResponder}
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=71)*
+<p>Client-supplied publication responder interface.</p>
+
+### OnPublication {#ServiceInstancePublicationResponder.OnPublication}
+
+<p>Provides instance information for initial announcements and query
+responses relating to the service instance specified in
+<code>ServiceInstancePublisher.PublishServiceInstance</code>.</p>
+<ul>
+<li>request <code>publication_cause</code> the action that motivates this publication.</li>
+<li>request <code>subtype</code> the subtype if the publication relates to a subtype of the service,
+otherwise null.</li>
+<li>request <code>source_addresses</code> addresses from which queries arrived, if applicable.</li>
+</ul>
+<ul>
+<li>response <code>publication</code> the desired publication. Strings in <code>publication.text</code> are sent
+in the TXT resource.</li>
+</ul>
+<ul>
+<li>error indicates the publication should not be sent.</li>
+</ul>
+<p>If no publication should be sent, this method should return a <code>DO_NOT_RESPOND</code> error.</p>
+
+#### Request {#ServiceInstancePublicationResponder.OnPublication_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>publication_cause</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstancePublicationCause'>ServiceInstancePublicationCause</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>subtype</code></td>
+            <td>
+                <code><a class='link' href='#subtype_name'>subtype_name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>source_addresses</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;[64]</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ServiceInstancePublicationResponder.OnPublication_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstancePublicationResponder_OnPublication_Result'>ServiceInstancePublicationResponder_OnPublication_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### Reannounce {#ServiceInstancePublicationResponder.Reannounce}
+
+<p>Initiates reannouncement of the service instance due to a change in the
+instance's port number or text strings. All announcements are filtered
+through <code>OnPublication</code>, which replies with the new port and text
+values.</p>
+
+
+#### Response {#ServiceInstancePublicationResponder.Reannounce_Response}
+
+&lt;EMPTY&gt;
+
+### SetSubtypes {#ServiceInstancePublicationResponder.SetSubtypes}
+
+<p>Sets the subtypes for the service instance. The specified subtypes will
+be announced subject to filtering through the responder. The initial
+subtype collection is empty.</p>
+
+
+#### Response {#ServiceInstancePublicationResponder.SetSubtypes_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>subtypes</code></td>
+            <td>
+                <code>vector&lt;string&gt;[256]</code>
+            </td>
+        </tr>
+</table>
+
+## ServiceInstancePublisher {#ServiceInstancePublisher}
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=12)*
+<p>Discoverable protocol for publishing service instances.</p>
+
+### PublishServiceInstance {#ServiceInstancePublisher.PublishServiceInstance}
+
+<p>Publishes a service instance. <code>publication_responder</code> is consulted via its
+<code>OnPublication</code> method for initial announcements and to answer queries.
+The service is published until the <code>publication_responder</code> channel closes. In
+addition to announcements and queries for the service type, all queries
+for subtypes are answered subject to filtering through the responder.</p>
+<ul>
+<li>request <code>service</code> name of the type of service to be published. For example, cast uses
+'_googlecast._tcp.'.</li>
+<li>request <code>instance</code> name of the instance to be published. This is often a descriptive name
+such as <code>Office Printer</code> or a name containing a large random number.</li>
+<li>request <code>options</code> options to be applied to the publication.</li>
+<li>request <code>publication_responder</code> client end of the <code>ServiceInstancePublicationResponder</code>
+channel consulted when formulating service instance announcements and query responses.</li>
+</ul>
+<ul>
+<li>error reason the requested operation failed.</li>
+</ul>
+<p>If a service with the same service and instance names is already published, the
+old publication will be terminated, and the responder channel for the old
+publication will be closed.</p>
+
+#### Request {#ServiceInstancePublisher.PublishServiceInstance_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>service</code></td>
+            <td>
+                <code><a class='link' href='#service_name'>service_name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>instance</code></td>
+            <td>
+                <code><a class='link' href='#instance_name'>instance_name</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstancePublicationOptions'>ServiceInstancePublicationOptions</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>publication_responder</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstancePublicationResponder'>ServiceInstancePublicationResponder</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ServiceInstancePublisher.PublishServiceInstance_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstancePublisher_PublishServiceInstance_Result'>ServiceInstancePublisher_PublishServiceInstance_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ## ServiceInstanceResolver {#ServiceInstanceResolver}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=94)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=177)*
 <p>Discoverable protocol for resolving service instances.</p>
 
 ### ResolveServiceInstance {#ServiceInstanceResolver.ResolveServiceInstance}
 
 <p>Resolves a specific service instance by sending an SRV query and returns
 the endpoints, target and text records.</p>
+<ul>
+<li>request <code>service</code> name of the type of service to be resolved. For example, cast uses
+'_googlecast._tcp.'.</li>
+<li>request <code>instance</code> name of the instance to be resolved. This is often a descriptive name
+such as <code>Office Printer</code> or a name containing a large random number.</li>
+<li>request <code>timeout</code> specifies how long the service should wait before giving up when
+waiting for a response to a resolution query.</li>
+</ul>
 <p>A successful resolution will return target and at least one endpoint.
 Unsuccessful resolution occurs when either the service instance doesn't respond or
 there is no endpoint (IP &amp; port).</p>
@@ -255,7 +489,7 @@ there is no endpoint (IP &amp; port).</p>
 </table>
 
 ## ServiceSubscriber {#ServiceSubscriber}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=139)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=238)*
 <p>Client-implemented interface for subscribers. Method replies are used to
 throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
@@ -352,7 +586,7 @@ instance have changed.</p>
 &lt;EMPTY&gt;
 
 ## Subscriber {#Subscriber}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=59)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=63)*
 <p>Discoverable protocol for finding service instances.</p>
 
 ### SubscribeToService {#Subscriber.SubscribeToService}
@@ -382,14 +616,19 @@ unbound.</p>
 
 ## **STRUCTS**
 
+### ProxyHostPublisher_PublishProxyHost_Response  {#ProxyHostPublisher_PublishProxyHost_Response data-text="ProxyHostPublisher_PublishProxyHost_Response"}
+*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=30)*
+
+&lt;EMPTY&gt;
+
 ### Publication  {#Publication data-text="Publication"}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=249)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=150)*
 <p>Describes an initial instance announcement or query response. In typical
 use, the default SRV priority, SRV weight and TTL values should be used. TTL
 values are rounded down to the nearest second. TTL values less than one
 second are not permitted and will result in the <code>PublicationResponder</code>
 channel being closed.</p>
-
+<p><b>DEPRECATED </b></p>
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="Publication.port">
@@ -460,7 +699,27 @@ channel being closed.</p>
 </table>
 
 ### Publisher_PublishServiceInstance_Response  {#Publisher_PublishServiceInstance_Response data-text="Publisher_PublishServiceInstance_Response"}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=89)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=95)*
+
+&lt;EMPTY&gt;
+
+### ServiceInstancePublicationResponder_OnPublication_Response  {#ServiceInstancePublicationResponder_OnPublication_Response data-text="ServiceInstancePublicationResponder_OnPublication_Response"}
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=89)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="ServiceInstancePublicationResponder_OnPublication_Response.publication">
+            <td><code>publication</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstancePublication'>ServiceInstancePublication</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ServiceInstancePublisher_PublishServiceInstance_Response  {#ServiceInstancePublisher_PublishServiceInstance_Response data-text="ServiceInstancePublisher_PublishServiceInstance_Response"}
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=36)*
 
 &lt;EMPTY&gt;
 
@@ -468,9 +727,9 @@ channel being closed.</p>
 ## **ENUMS**
 
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
-Type: <code>int32</code>
+Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=120)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=219)*
 <p>Error values for instance publishing.</p>
 
 <table>
@@ -502,12 +761,28 @@ a conflicting instance.</p>
         </tr>
 </table>
 
+### OnPublicationError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OnPublicationError data-text="OnPublicationError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=108)*
+<p>Error values for <code>ServiceInstancePublicationResponder.OnPublication</code>.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="OnPublicationError.DO_NOT_RESPOND">
+<td><h3 id="OnPublicationError.DO_NOT_RESPOND" class="add-link hide-from-toc">DO_NOT_RESPOND</h3></td>
+            <td><code>1</code></td>
+            <td><p>Indicates the publisher should not respond to this publication request.</p>
+</td>
+        </tr>
+</table>
+
 ### PublicationCause [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PublicationCause data-text="PublicationCause"}
-Type: <code>int32</code>
+Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=231)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=131)*
 <p>Describes the cause of a publication.</p>
-
+<p><b>DEPRECATED </b></p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="PublicationCause.ANNOUNCEMENT">
@@ -532,10 +807,56 @@ unicast response.</p>
         </tr>
 </table>
 
+### PublishProxyHostError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PublishProxyHostError data-text="PublishProxyHostError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=51)*
+<p>Error values for <code>ProxyHostPublisher.PublishProxyHost</code>.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="PublishProxyHostError.ALREADY_PUBLISHED_LOCALLY">
+<td><h3 id="PublishProxyHostError.ALREADY_PUBLISHED_LOCALLY" class="add-link hide-from-toc">ALREADY_PUBLISHED_LOCALLY</h3></td>
+            <td><code>1</code></td>
+            <td><p>The specified host name is already being published by the mDNS local implementation.</p>
+</td>
+        </tr>
+        <tr id="PublishProxyHostError.ALREADY_PUBLISHED_ON_SUBNET">
+<td><h3 id="PublishProxyHostError.ALREADY_PUBLISHED_ON_SUBNET" class="add-link hide-from-toc">ALREADY_PUBLISHED_ON_SUBNET</h3></td>
+            <td><code>2</code></td>
+            <td><p>The specified host name is already being published by another host on the subnet.
+This result occurs when an initial probe discovers a conflicting host name.</p>
+</td>
+        </tr>
+</table>
+
+### PublishServiceInstanceError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PublishServiceInstanceError data-text="PublishServiceInstanceError"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=61)*
+<p>Error values for <code>ServiceInstancePublisher.PublishServiceInstance</code>.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="PublishServiceInstanceError.ALREADY_PUBLISHED_LOCALLY">
+<td><h3 id="PublishServiceInstanceError.ALREADY_PUBLISHED_LOCALLY" class="add-link hide-from-toc">ALREADY_PUBLISHED_LOCALLY</h3></td>
+            <td><code>1</code></td>
+            <td><p>The specified service instance is already being published by the mDNS local implementation.</p>
+</td>
+        </tr>
+        <tr id="PublishServiceInstanceError.ALREADY_PUBLISHED_ON_SUBNET">
+<td><h3 id="PublishServiceInstanceError.ALREADY_PUBLISHED_ON_SUBNET" class="add-link hide-from-toc">ALREADY_PUBLISHED_ON_SUBNET</h3></td>
+            <td><code>2</code></td>
+            <td><p>The specified service instance is already being published by another host on the subnet.
+This result occurs when an initial probe discovers a conflicting service instance.</p>
+</td>
+        </tr>
+</table>
+
 ### ResourceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ResourceType data-text="ResourceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=164)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=263)*
 <p>DNS resource types.</p>
 
 <table>
@@ -554,13 +875,85 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### ServiceInstancePublicationCause [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ServiceInstancePublicationCause data-text="ServiceInstancePublicationCause"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=114)*
+<p>Describes the cause of a publication.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ServiceInstancePublicationCause.ANNOUNCEMENT">
+<td><h3 id="ServiceInstancePublicationCause.ANNOUNCEMENT" class="add-link hide-from-toc">ANNOUNCEMENT</h3></td>
+            <td><code>1</code></td>
+            <td><p>Indicates the publication is part of an initial announcement.</p>
+</td>
+        </tr>
+        <tr id="ServiceInstancePublicationCause.QUERY_MULTICAST_RESPONSE">
+<td><h3 id="ServiceInstancePublicationCause.QUERY_MULTICAST_RESPONSE" class="add-link hide-from-toc">QUERY_MULTICAST_RESPONSE</h3></td>
+            <td><code>2</code></td>
+            <td><p>Indicates the publication is in response to a question that requests a
+multicast response.</p>
+</td>
+        </tr>
+        <tr id="ServiceInstancePublicationCause.QUERY_UNICAST_RESPONSE">
+<td><h3 id="ServiceInstancePublicationCause.QUERY_UNICAST_RESPONSE" class="add-link hide-from-toc">QUERY_UNICAST_RESPONSE</h3></td>
+            <td><code>3</code></td>
+            <td><p>Indicates the publication is in response to a question that requests a
+unicast response.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **TABLES**
+
+### ProxyHostPublicationOptions  {#ProxyHostPublicationOptions data-text="ProxyHostPublicationOptions"}
+
+
+*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=34)*
+<p>Options for <code>ProxyHostPublisher.PublishProxyHost</code>.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ProxyHostPublicationOptions.media">
+<td><h3 id="ProxyHostPublicationOptions.media" class="add-link hide-from-toc">1</h3></td>
+            <td><code>media</code></td>
+            <td>
+                <code><a class='link' href='#Media'>Media</a></code>
+            </td>
+            <td><p>The media (wired, wireless, both) of the interfaces on which the host name should be
+published. If this value is not supplied, the host name will be published on wired and
+wireless media.</p>
+</td>
+        </tr>
+        <tr id="ProxyHostPublicationOptions.ip_versions">
+<td><h3 id="ProxyHostPublicationOptions.ip_versions" class="add-link hide-from-toc">2</h3></td>
+            <td><code>ip_versions</code></td>
+            <td>
+                <code><a class='link' href='#IpVersions'>IpVersions</a></code>
+            </td>
+            <td><p>The IP versions (V4, V6, both) of the interfaces on which the host name should be published.
+If this value is not supplied, the host name will be published on interfaces of both IP
+versions.</p>
+</td>
+        </tr>
+        <tr id="ProxyHostPublicationOptions.perform_probe">
+<td><h3 id="ProxyHostPublicationOptions.perform_probe" class="add-link hide-from-toc">3</h3></td>
+            <td><code>perform_probe</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether a probe for conflicting host names should be performed prior to publishing the
+host name. If this value is not supplied, probing is performed.</p>
+</td>
+        </tr>
+</table>
 
 ### ServiceInstance  {#ServiceInstance data-text="ServiceInstance"}
 
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=172)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=272)*
 <p>Describes a service instance.</p>
 
 <table>
@@ -641,11 +1034,164 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### ServiceInstancePublication  {#ServiceInstancePublication data-text="ServiceInstancePublication"}
+
+
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=132)*
+<p>Describes an initial instance announcement or query response. In typical
+use, the default SRV priority, SRV weight and TTL values should be used. TTL
+values are rounded down to the nearest second. TTL values less than one
+second are not permitted and will result in the <code>ServiceInstancePublicationResponder</code>
+channel being closed.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ServiceInstancePublication.port">
+<td><h3 id="ServiceInstancePublication.port" class="add-link hide-from-toc">1</h3></td>
+            <td><code>port</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The port at which the service instance is addressable. This value is required.</p>
+</td>
+        </tr>
+        <tr id="ServiceInstancePublication.text">
+<td><h3 id="ServiceInstancePublication.text" class="add-link hide-from-toc">2</h3></td>
+            <td><code>text</code></td>
+            <td>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;[256]</code>
+            </td>
+            <td><p>Text strings describing the instance. If this value is not supplied, no text strings are
+associated with the instance in this publication.</p>
+</td>
+        </tr>
+        <tr id="ServiceInstancePublication.srv_priority">
+<td><h3 id="ServiceInstancePublication.srv_priority" class="add-link hide-from-toc">3</h3></td>
+            <td><code>srv_priority</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The priority of the SRV resource record for this publication. See
+<a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details. If this value is not supplied,
+the default SRV priority of 0 is used.</p>
+</td>
+        </tr>
+        <tr id="ServiceInstancePublication.srv_weight">
+<td><h3 id="ServiceInstancePublication.srv_weight" class="add-link hide-from-toc">4</h3></td>
+            <td><code>srv_weight</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The weight of the SRV resource record for this publication. See
+<a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details. If this value is not supplied,
+the default SRV weight of 0 is used.</p>
+</td>
+        </tr>
+        <tr id="ServiceInstancePublication.ptr_ttl">
+<td><h3 id="ServiceInstancePublication.ptr_ttl" class="add-link hide-from-toc">5</h3></td>
+            <td><code>ptr_ttl</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>Time-to-live for PTR resource records. If this value is not supplied, the default PTR TTL
+of 2 minutes is used. This value is rounded down to the nearest second.</p>
+</td>
+        </tr>
+        <tr id="ServiceInstancePublication.srv_ttl">
+<td><h3 id="ServiceInstancePublication.srv_ttl" class="add-link hide-from-toc">6</h3></td>
+            <td><code>srv_ttl</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>Time-to-live for SRV resource records. If this value is not supplied, the default SRV TTL
+of 2 minutes is used. This value is rounded down to the nearest second.</p>
+</td>
+        </tr>
+        <tr id="ServiceInstancePublication.txt_ttl">
+<td><h3 id="ServiceInstancePublication.txt_ttl" class="add-link hide-from-toc">7</h3></td>
+            <td><code>txt_ttl</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>Time-to-live for TXT resource records. If this value is not supplied, the default TXT TTL
+of 75 minutes is used. This value is rounded down to the nearest second.</p>
+</td>
+        </tr>
+</table>
+
+### ServiceInstancePublicationOptions  {#ServiceInstancePublicationOptions data-text="ServiceInstancePublicationOptions"}
+
+
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=40)*
+<p>Options for <code>ServiceInstancePublisher.PublishServiceInstance</code>.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ServiceInstancePublicationOptions.media">
+<td><h3 id="ServiceInstancePublicationOptions.media" class="add-link hide-from-toc">1</h3></td>
+            <td><code>media</code></td>
+            <td>
+                <code><a class='link' href='#Media'>Media</a></code>
+            </td>
+            <td><p>The media (wired, wireless, both) of the interfaces on which the service instance should
+be published. The default <code>media</code> value depends on whether the <code>ServiceInstancePublisher</code>
+is associated with a proxy host. If so, the default matches the <code>media</code> value of the
+<code>ProxyHostPublicationOptions</code> for the proxy host. If not, the default is both wired and
+wireless media.</p>
+</td>
+        </tr>
+        <tr id="ServiceInstancePublicationOptions.ip_versions">
+<td><h3 id="ServiceInstancePublicationOptions.ip_versions" class="add-link hide-from-toc">2</h3></td>
+            <td><code>ip_versions</code></td>
+            <td>
+                <code><a class='link' href='#IpVersions'>IpVersions</a></code>
+            </td>
+            <td><p>The IP versions (V4, V6, both) with which the service instance should
+be published. The default <code>ip_versions</code> value depends on whether the
+<code>ServiceInstancePublisher</code> is associated with a proxy host. If so, the default matches the
+<code>ip_versions</code> value of the <code>ProxyHostPublicationOptions</code> for the proxy host. If not, the
+default value is both IPv4 and IPv6.</p>
+</td>
+        </tr>
+        <tr id="ServiceInstancePublicationOptions.perform_probe">
+<td><h3 id="ServiceInstancePublicationOptions.perform_probe" class="add-link hide-from-toc">3</h3></td>
+            <td><code>perform_probe</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether a probe for conflicting instances should be performed prior to publishing the
+instance. If this value is not supplied, probing is performed.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
 
+### ProxyHostPublisher_PublishProxyHost_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ProxyHostPublisher_PublishProxyHost_Result data-text="ProxyHostPublisher_PublishProxyHost_Result"}
+*Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=30)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ProxyHostPublisher_PublishProxyHost_Result.response">
+<td><h3 id="ProxyHostPublisher_PublishProxyHost_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ProxyHostPublisher_PublishProxyHost_Response'>ProxyHostPublisher_PublishProxyHost_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ProxyHostPublisher_PublishProxyHost_Result.err">
+<td><h3 id="ProxyHostPublisher_PublishProxyHost_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#PublishProxyHostError'>PublishProxyHostError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Publisher_PublishServiceInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Publisher_PublishServiceInstance_Result data-text="Publisher_PublishServiceInstance_Result"}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=89)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=95)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Publisher_PublishServiceInstance_Result.response">
@@ -666,13 +1212,79 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### ServiceInstancePublicationResponder_OnPublication_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ServiceInstancePublicationResponder_OnPublication_Result data-text="ServiceInstancePublicationResponder_OnPublication_Result"}
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=89)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ServiceInstancePublicationResponder_OnPublication_Result.response">
+<td><h3 id="ServiceInstancePublicationResponder_OnPublication_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstancePublicationResponder_OnPublication_Response'>ServiceInstancePublicationResponder_OnPublication_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ServiceInstancePublicationResponder_OnPublication_Result.err">
+<td><h3 id="ServiceInstancePublicationResponder_OnPublication_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#OnPublicationError'>OnPublicationError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### ServiceInstancePublisher_PublishServiceInstance_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ServiceInstancePublisher_PublishServiceInstance_Result data-text="ServiceInstancePublisher_PublishServiceInstance_Result"}
+*Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=36)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="ServiceInstancePublisher_PublishServiceInstance_Result.response">
+<td><h3 id="ServiceInstancePublisher_PublishServiceInstance_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstancePublisher_PublishServiceInstance_Response'>ServiceInstancePublisher_PublishServiceInstance_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="ServiceInstancePublisher_PublishServiceInstance_Result.err">
+<td><h3 id="ServiceInstancePublisher_PublishServiceInstance_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#PublishServiceInstanceError'>PublishServiceInstanceError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **BITS**
+
+### IpVersions [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#IpVersions}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=210)*
+<p>Specifies IP versions on which a service instance should be published.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="IpVersions.V4">
+<td><h3 id="IpVersions.V4" class="add-link hide-from-toc">V4</h3></td>
+            <td>1</td>
+            <td><p>Specifies IPv4.</p>
+</td>
+        </tr>
+        <tr id="IpVersions.V6">
+<td><h3 id="IpVersions.V6" class="add-link hide-from-toc">V6</h3></td>
+            <td>2</td>
+            <td><p>Specifies IPv6.</p>
+</td>
+        </tr>
+</table>
 
 ### Media [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Media}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=111)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=201)*
 <p>Specifies network media on which a service instance should be published.</p>
 
 <table>
@@ -697,7 +1309,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="DEFAULT_PTR_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=276">DEFAULT_PTR_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=302">DEFAULT_PTR_TTL</a></td>
                 <td>
                     <code>120000000000</code>
                 </td>
@@ -705,7 +1317,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="DEFAULT_SRV_PRIORITY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=274">DEFAULT_SRV_PRIORITY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=300">DEFAULT_SRV_PRIORITY</a></td>
                 <td>
                     <code>0</code>
                 </td>
@@ -713,7 +1325,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="DEFAULT_SRV_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=277">DEFAULT_SRV_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=303">DEFAULT_SRV_TTL</a></td>
                 <td>
                     <code>120000000000</code>
                 </td>
@@ -721,7 +1333,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="DEFAULT_SRV_WEIGHT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=275">DEFAULT_SRV_WEIGHT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=301">DEFAULT_SRV_WEIGHT</a></td>
                 <td>
                     <code>0</code>
                 </td>
@@ -729,15 +1341,23 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="DEFAULT_TXT_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=278">DEFAULT_TXT_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=304">DEFAULT_TXT_TTL</a></td>
                 <td>
                     <code>4500000000000</code>
                 </td>
                 <td><code>int64</code></td>
             <td></td>
         </tr>
+        <tr id="MAX_ADDRESSES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=307">MAX_ADDRESSES</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
         <tr id="MAX_SUBTYPES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=280">MAX_SUBTYPES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=306">MAX_SUBTYPES</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -745,7 +1365,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="MAX_TEXT_STRINGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=279">MAX_TEXT_STRINGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=305">MAX_TEXT_STRINGS</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -796,6 +1416,14 @@ Service names are UTF-8-encoded.</p>
             <td><p>Identifies a subtype of a service. Subtype names consist of a single label,
 which is at most 63 characters long and which contains no '.'s. Subtype
 names are UTF-8-encoded.</p>
+</td>
+        </tr>
+        <tr id="txt_character_string">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=40">txt_character_string</a></td>
+            <td>
+                <code>vector</code>[<code>255</code>]</td>
+            <td><p>Provides description relating to a service instance. TXT strings must be
+at most 255 characters long.</p>
 </td>
         </tr>
         <tr id="txt_string">
