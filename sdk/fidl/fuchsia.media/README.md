@@ -963,7 +963,7 @@ can be created.</p>
 
 ### GetDbFromVolume {#AudioCore.GetDbFromVolume}
 
-<p>Queries the decibal value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
+<p>Queries the decibel value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
 This is the same mapping as used by the VolumeControl from <code>BindUsageVolumeControl</code>.</p>
 
 #### Request {#AudioCore.GetDbFromVolume_Request}
