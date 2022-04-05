@@ -377,6 +377,7 @@ __Commands:__
                     Will be replaced by `ffx component storage`
   destroy           Destroys a dynamic component instance, removing it from the
                     collection designated by <moniker>
+  doctor            Perform diagnostic checks on a component at runtime.
   graph             Outputs a Graphviz dot graph for the component topology
   knock             Connects to a capability described by a given selector
   list              Lists all components in the component topology
@@ -581,6 +582,44 @@ Examples:
 
 Notes:
   To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
+
+```
+
+### doctor
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component doctor [<moniker...>]
+
+Perform diagnostic checks on a component at runtime.
+
+Positional Arguments:
+  moniker           the component's moniker. Example: `/core/appmgr`.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To run diagnostics:
+  
+  $ ffx component doctor /core/appmgr
+  
+  This will run the following checks:
+      * Verify that the component's lists of outgoing and exposed capabilities match
+
+Notes:
+  When using the `doctor` subcommand, the following diagnostic checks are ran on a component:
+  
+      1- Check that the lists of `outgoing` and `exposed` capabilities match
+  
+  All the checks are ran consecutively. In the case of a check failing, the following checks WILL be
+  ran and the command will return an error code afterwards.
+      
 
 ```
 
