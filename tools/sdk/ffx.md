@@ -7992,6 +7992,9 @@ __Commands:__
                     Leaves a multicast group that was previously joined.
   ping              Sends an ICMP echo request to a target using a socket
                     provided by the hermetic Netstack.
+  poll-udp          Polls the specified socket address with UDP datagrams
+                    containing the specified payload. Waits for a single reply
+                    from the target address and prints it to stdout.
   start-hermetic-network-realm
                     Starts a hermetic network realm.
   start-stub        Starts a test stub within the hermetic network realm.
@@ -8001,7 +8004,7 @@ __Commands:__
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
-  For more specific information regarding each subcommand, see the underlying protocol definition: 
+  For more specific information regarding each subcommand, see the underlying protocol definition:
   https://osscs.corp.google.com/fuchsia/fuchsia/+/main:src/connectivity/network/testing/network-test-realm/fidl/controller.fidl
 
 ```
@@ -8040,6 +8043,9 @@ __Commands:__
                     Leaves a multicast group that was previously joined.
   ping              Sends an ICMP echo request to a target using a socket
                     provided by the hermetic Netstack.
+  poll-udp          Polls the specified socket address with UDP datagrams
+                    containing the specified payload. Waits for a single reply
+                    from the target address and prints it to stdout.
   start-hermetic-network-realm
                     Starts a hermetic network realm.
   start-stub        Starts a test stub within the hermetic network realm.
@@ -8049,7 +8055,7 @@ __Commands:__
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
-  For more specific information regarding each subcommand, see the underlying protocol definition: 
+  For more specific information regarding each subcommand, see the underlying protocol definition:
   https://osscs.corp.google.com/fuchsia/fuchsia/+/main:src/connectivity/network/testing/network-test-realm/fidl/controller.fidl
 
 ```
@@ -8147,6 +8153,30 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --interface-name  the name of the source interface.
+  --help            display usage information
+
+```
+
+#### poll-udp
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm poll-udp <target> <payload> <timeout> <num_retries>
+
+Polls the specified socket address with UDP datagrams containing the specified payload. Waits for a single reply from the target address and prints it to stdout.
+
+Positional Arguments:
+  target            the socket to which to send datagrams
+  payload           the datagram to send
+  timeout           the timeout in nanos to wait for a reply, per retry.
+  num_retries       the number of attempts to make
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -8263,6 +8293,9 @@ __Commands:__
                     Leaves a multicast group that was previously joined.
   ping              Sends an ICMP echo request to a target using a socket
                     provided by the hermetic Netstack.
+  poll-udp          Polls the specified socket address with UDP datagrams
+                    containing the specified payload. Waits for a single reply
+                    from the target address and prints it to stdout.
   start-hermetic-network-realm
                     Starts a hermetic network realm.
   start-stub        Starts a test stub within the hermetic network realm.
@@ -8272,7 +8305,7 @@ __Commands:__
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
-  For more specific information regarding each subcommand, see the underlying protocol definition: 
+  For more specific information regarding each subcommand, see the underlying protocol definition:
   https://osscs.corp.google.com/fuchsia/fuchsia/+/main:src/connectivity/network/testing/network-test-realm/fidl/controller.fidl
 
 ```
@@ -8370,6 +8403,30 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --interface-name  the name of the source interface.
+  --help            display usage information
+
+```
+
+#### poll-udp
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm poll-udp <target> <payload> <timeout> <num_retries>
+
+Polls the specified socket address with UDP datagrams containing the specified payload. Waits for a single reply from the target address and prints it to stdout.
+
+Positional Arguments:
+  target            the socket to which to send datagrams
+  payload           the datagram to send
+  timeout           the timeout in nanos to wait for a reply, per retry.
+  num_retries       the number of attempts to make
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -8486,6 +8543,9 @@ __Commands:__
                     Leaves a multicast group that was previously joined.
   ping              Sends an ICMP echo request to a target using a socket
                     provided by the hermetic Netstack.
+  poll-udp          Polls the specified socket address with UDP datagrams
+                    containing the specified payload. Waits for a single reply
+                    from the target address and prints it to stdout.
   start-hermetic-network-realm
                     Starts a hermetic network realm.
   start-stub        Starts a test stub within the hermetic network realm.
@@ -8495,7 +8555,7 @@ __Commands:__
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
-  For more specific information regarding each subcommand, see the underlying protocol definition: 
+  For more specific information regarding each subcommand, see the underlying protocol definition:
   https://osscs.corp.google.com/fuchsia/fuchsia/+/main:src/connectivity/network/testing/network-test-realm/fidl/controller.fidl
 
 ```
@@ -8593,6 +8653,30 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --interface-name  the name of the source interface.
+  --help            display usage information
+
+```
+
+#### poll-udp
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm poll-udp <target> <payload> <timeout> <num_retries>
+
+Polls the specified socket address with UDP datagrams containing the specified payload. Waits for a single reply from the target address and prints it to stdout.
+
+Positional Arguments:
+  target            the socket to which to send datagrams
+  payload           the datagram to send
+  timeout           the timeout in nanos to wait for a reply, per retry.
+  num_retries       the number of attempts to make
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -8709,6 +8793,9 @@ __Commands:__
                     Leaves a multicast group that was previously joined.
   ping              Sends an ICMP echo request to a target using a socket
                     provided by the hermetic Netstack.
+  poll-udp          Polls the specified socket address with UDP datagrams
+                    containing the specified payload. Waits for a single reply
+                    from the target address and prints it to stdout.
   start-hermetic-network-realm
                     Starts a hermetic network realm.
   start-stub        Starts a test stub within the hermetic network realm.
@@ -8718,7 +8805,7 @@ __Commands:__
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
-  For more specific information regarding each subcommand, see the underlying protocol definition: 
+  For more specific information regarding each subcommand, see the underlying protocol definition:
   https://osscs.corp.google.com/fuchsia/fuchsia/+/main:src/connectivity/network/testing/network-test-realm/fidl/controller.fidl
 
 ```
@@ -8816,6 +8903,30 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --interface-name  the name of the source interface.
+  --help            display usage information
+
+```
+
+#### poll-udp
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm poll-udp <target> <payload> <timeout> <num_retries>
+
+Polls the specified socket address with UDP datagrams containing the specified payload. Waits for a single reply from the target address and prints it to stdout.
+
+Positional Arguments:
+  target            the socket to which to send datagrams
+  payload           the datagram to send
+  timeout           the timeout in nanos to wait for a reply, per retry.
+  num_retries       the number of attempts to make
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -8922,80 +9033,7 @@ __Options:__
 
 ```
 
-### join-multicast-group
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm join-multicast-group <address> <interface_id>
-
-Joins a multicast group.
-
-Positional Arguments:
-  address           the group address to join.
-  interface_id      the ID of the interface that should be used to join the
-                    group.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-### leave-multicast-group
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm leave-multicast-group <address> <interface_id>
-
-Leaves a multicast group that was previously joined.
-
-Positional Arguments:
-  address           the group address to leave.
-  interface_id      the ID of the interface that should be used to leave the
-                    group.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-### ping
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm ping <target> <payload_length> <timeout> [--interface-name <interface-name>]
-
-Sends an ICMP echo request to a target using a socket provided by the hermetic Netstack.
-
-Positional Arguments:
-  target            the address to ping.
-  payload_length    the body size of the ICMP packet. Specifically, the packet
-                    body will be filled with zeros of the provided length.
-  timeout           a timeout in nanoseconds to wait for a reply. If less than
-                    or equal to 0, then returns success immediately after the
-                    ping is sent.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --interface-name  the name of the source interface.
-  --help            display usage information
-
-```
-
-### provided
+### containing
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
@@ -9029,6 +9067,9 @@ __Commands:__
                     Leaves a multicast group that was previously joined.
   ping              Sends an ICMP echo request to a target using a socket
                     provided by the hermetic Netstack.
+  poll-udp          Polls the specified socket address with UDP datagrams
+                    containing the specified payload. Waits for a single reply
+                    from the target address and prints it to stdout.
   start-hermetic-network-realm
                     Starts a hermetic network realm.
   start-stub        Starts a test stub within the hermetic network realm.
@@ -9038,7 +9079,7 @@ __Commands:__
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
-  For more specific information regarding each subcommand, see the underlying protocol definition: 
+  For more specific information regarding each subcommand, see the underlying protocol definition:
   https://osscs.corp.google.com/fuchsia/fuchsia/+/main:src/connectivity/network/testing/network-test-realm/fidl/controller.fidl
 
 ```
@@ -9136,6 +9177,627 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --interface-name  the name of the source interface.
+  --help            display usage information
+
+```
+
+#### poll-udp
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm poll-udp <target> <payload> <timeout> <num_retries>
+
+Polls the specified socket address with UDP datagrams containing the specified payload. Waits for a single reply from the target address and prints it to stdout.
+
+Positional Arguments:
+  target            the socket to which to send datagrams
+  payload           the datagram to send
+  timeout           the timeout in nanos to wait for a reply, per retry.
+  num_retries       the number of attempts to make
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### start-hermetic-network-realm
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm start-hermetic-network-realm <netstack>
+
+Starts a hermetic network realm.
+
+Positional Arguments:
+  netstack          the Netstack version to start.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### start-stub
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm start-stub <component_url>
+
+Starts a test stub within the hermetic network realm.
+
+Positional Arguments:
+  component_url     the url of the component to start.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### stop-hermetic-network-realm
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm stop-hermetic-network-realm
+
+Stops a running hermetic network realm.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### stop-stub
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm stop-stub
+
+Stops the currently running test stub.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### from
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm <component_moniker> <command> [<args>]
+
+Manage a running Network Test Realm
+
+Positional Arguments:
+  component_moniker the moniker of the component that corresponds to the Network
+                    Test Realm instance (e.g.
+                    "core/network/test-components\:net_test_realm_controller").
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  add-interface     Attaches an interface to the hermetic Netstack.
+  join-multicast-group
+                    Joins a multicast group.
+  leave-multicast-group
+                    Leaves a multicast group that was previously joined.
+  ping              Sends an ICMP echo request to a target using a socket
+                    provided by the hermetic Netstack.
+  poll-udp          Polls the specified socket address with UDP datagrams
+                    containing the specified payload. Waits for a single reply
+                    from the target address and prints it to stdout.
+  start-hermetic-network-realm
+                    Starts a hermetic network realm.
+  start-stub        Starts a test stub within the hermetic network realm.
+  stop-hermetic-network-realm
+                    Stops a running hermetic network realm.
+  stop-stub         Stops the currently running test stub.
+
+Notes:
+  This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
+  For more specific information regarding each subcommand, see the underlying protocol definition:
+  https://osscs.corp.google.com/fuchsia/fuchsia/+/main:src/connectivity/network/testing/network-test-realm/fidl/controller.fidl
+
+```
+
+#### add-interface
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm add-interface <mac_address> <name>
+
+Attaches an interface to the hermetic Netstack.
+
+Positional Arguments:
+  mac_address       address of the interface to be added to the hermetic
+                    Netstack. This should correspond to the address of an
+                    existing system interface.
+  name              the name to assign to the new interface.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### join-multicast-group
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm join-multicast-group <address> <interface_id>
+
+Joins a multicast group.
+
+Positional Arguments:
+  address           the group address to join.
+  interface_id      the ID of the interface that should be used to join the
+                    group.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### leave-multicast-group
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm leave-multicast-group <address> <interface_id>
+
+Leaves a multicast group that was previously joined.
+
+Positional Arguments:
+  address           the group address to leave.
+  interface_id      the ID of the interface that should be used to leave the
+                    group.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### ping
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm ping <target> <payload_length> <timeout> [--interface-name <interface-name>]
+
+Sends an ICMP echo request to a target using a socket provided by the hermetic Netstack.
+
+Positional Arguments:
+  target            the address to ping.
+  payload_length    the body size of the ICMP packet. Specifically, the packet
+                    body will be filled with zeros of the provided length.
+  timeout           a timeout in nanoseconds to wait for a reply. If less than
+                    or equal to 0, then returns success immediately after the
+                    ping is sent.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --interface-name  the name of the source interface.
+  --help            display usage information
+
+```
+
+#### poll-udp
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm poll-udp <target> <payload> <timeout> <num_retries>
+
+Polls the specified socket address with UDP datagrams containing the specified payload. Waits for a single reply from the target address and prints it to stdout.
+
+Positional Arguments:
+  target            the socket to which to send datagrams
+  payload           the datagram to send
+  timeout           the timeout in nanos to wait for a reply, per retry.
+  num_retries       the number of attempts to make
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### start-hermetic-network-realm
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm start-hermetic-network-realm <netstack>
+
+Starts a hermetic network realm.
+
+Positional Arguments:
+  netstack          the Netstack version to start.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### start-stub
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm start-stub <component_url>
+
+Starts a test stub within the hermetic network realm.
+
+Positional Arguments:
+  component_url     the url of the component to start.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### stop-hermetic-network-realm
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm stop-hermetic-network-realm
+
+Stops a running hermetic network realm.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### stop-stub
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm stop-stub
+
+Stops the currently running test stub.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### join-multicast-group
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm join-multicast-group <address> <interface_id>
+
+Joins a multicast group.
+
+Positional Arguments:
+  address           the group address to join.
+  interface_id      the ID of the interface that should be used to join the
+                    group.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### leave-multicast-group
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm leave-multicast-group <address> <interface_id>
+
+Leaves a multicast group that was previously joined.
+
+Positional Arguments:
+  address           the group address to leave.
+  interface_id      the ID of the interface that should be used to leave the
+                    group.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### ping
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm ping <target> <payload_length> <timeout> [--interface-name <interface-name>]
+
+Sends an ICMP echo request to a target using a socket provided by the hermetic Netstack.
+
+Positional Arguments:
+  target            the address to ping.
+  payload_length    the body size of the ICMP packet. Specifically, the packet
+                    body will be filled with zeros of the provided length.
+  timeout           a timeout in nanoseconds to wait for a reply. If less than
+                    or equal to 0, then returns success immediately after the
+                    ping is sent.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --interface-name  the name of the source interface.
+  --help            display usage information
+
+```
+
+### poll-udp
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm poll-udp <target> <payload> <timeout> <num_retries>
+
+Polls the specified socket address with UDP datagrams containing the specified payload. Waits for a single reply from the target address and prints it to stdout.
+
+Positional Arguments:
+  target            the socket to which to send datagrams
+  payload           the datagram to send
+  timeout           the timeout in nanos to wait for a reply, per retry.
+  num_retries       the number of attempts to make
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### provided
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm <component_moniker> <command> [<args>]
+
+Manage a running Network Test Realm
+
+Positional Arguments:
+  component_moniker the moniker of the component that corresponds to the Network
+                    Test Realm instance (e.g.
+                    "core/network/test-components\:net_test_realm_controller").
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  add-interface     Attaches an interface to the hermetic Netstack.
+  join-multicast-group
+                    Joins a multicast group.
+  leave-multicast-group
+                    Leaves a multicast group that was previously joined.
+  ping              Sends an ICMP echo request to a target using a socket
+                    provided by the hermetic Netstack.
+  poll-udp          Polls the specified socket address with UDP datagrams
+                    containing the specified payload. Waits for a single reply
+                    from the target address and prints it to stdout.
+  start-hermetic-network-realm
+                    Starts a hermetic network realm.
+  start-stub        Starts a test stub within the hermetic network realm.
+  stop-hermetic-network-realm
+                    Stops a running hermetic network realm.
+  stop-stub         Stops the currently running test stub.
+
+Notes:
+  This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
+  For more specific information regarding each subcommand, see the underlying protocol definition:
+  https://osscs.corp.google.com/fuchsia/fuchsia/+/main:src/connectivity/network/testing/network-test-realm/fidl/controller.fidl
+
+```
+
+#### add-interface
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm add-interface <mac_address> <name>
+
+Attaches an interface to the hermetic Netstack.
+
+Positional Arguments:
+  mac_address       address of the interface to be added to the hermetic
+                    Netstack. This should correspond to the address of an
+                    existing system interface.
+  name              the name to assign to the new interface.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### join-multicast-group
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm join-multicast-group <address> <interface_id>
+
+Joins a multicast group.
+
+Positional Arguments:
+  address           the group address to join.
+  interface_id      the ID of the interface that should be used to join the
+                    group.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### leave-multicast-group
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm leave-multicast-group <address> <interface_id>
+
+Leaves a multicast group that was previously joined.
+
+Positional Arguments:
+  address           the group address to leave.
+  interface_id      the ID of the interface that should be used to leave the
+                    group.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### ping
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm ping <target> <payload_length> <timeout> [--interface-name <interface-name>]
+
+Sends an ICMP echo request to a target using a socket provided by the hermetic Netstack.
+
+Positional Arguments:
+  target            the address to ping.
+  payload_length    the body size of the ICMP packet. Specifically, the packet
+                    body will be filled with zeros of the provided length.
+  timeout           a timeout in nanoseconds to wait for a reply. If less than
+                    or equal to 0, then returns success immediately after the
+                    ping is sent.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --interface-name  the name of the source interface.
+  --help            display usage information
+
+```
+
+#### poll-udp
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm poll-udp <target> <payload> <timeout> <num_retries>
+
+Polls the specified socket address with UDP datagrams containing the specified payload. Waits for a single reply from the target address and prints it to stdout.
+
+Positional Arguments:
+  target            the socket to which to send datagrams
+  payload           the datagram to send
+  timeout           the timeout in nanos to wait for a reply, per retry.
+  num_retries       the number of attempts to make
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
