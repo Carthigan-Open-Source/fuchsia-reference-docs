@@ -77,6 +77,7 @@ __Commands:__
   starnix           Control starnix processes
   target            Interact with a target device or emulator
   trace             Interact with the tracing subsystem.
+  triage            Analyze Logs and Inspect in snapshots to find problems.
   version           Print out ffx tool and daemon versions
   wlan              Developer tool for manipulating WLAN state.
   test              Run test suite
@@ -14142,6 +14143,24 @@ __Options:__
                     both supported. If this is not supplied (the default), then
                     the default target will be used as the method to stop the
                     trace.
+  --help            display usage information
+
+```
+
+## triage
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx triage
+
+Analyze Logs and Inspect in snapshots to find problems.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
