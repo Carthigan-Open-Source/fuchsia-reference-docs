@@ -80,6 +80,7 @@ __Commands:__
   triage            Analyze Logs and Inspect in snapshots to find problems.
   version           Print out ffx tool and daemon versions
   wlan              Developer tool for manipulating WLAN state.
+  storage           Manage Fuchsia Filesystems
   test              Run test suite
 
 ```
@@ -12527,6 +12528,114 @@ Examples:
   To start a component inside starnix:
   
       $ ffx starnix start <url>
+
+```
+
+## storage
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx storage <command> [<args>]
+
+Manage Fuchsia Filesystems
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  blackout          Power failure testing for the filesystems
+
+```
+
+### blackout
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx storage blackout <command> [<args>]
+
+Power failure testing for the filesystems
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  blobfs-checkerboard
+                    Run a power-failure test on blobfs with a checkerboard load
+                    pattern
+
+```
+
+#### blobfs-checkerboard
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx storage blackout blobfs-checkerboard <block_device> <target> [-s <seed>] [-r <relay>] [-i <iterations>] [-f] [-k <ssh-key>] [-a]
+
+Run a power-failure test on blobfs with a checkerboard load pattern
+
+Positional Arguments:
+  block_device      the block device on the target device to use for testing.
+                    WARNING: the test can (and likely will!) format this device.
+                    Don't use a main system partition!
+  target            the target device to ssh into and execute the test on. A
+                    good way to configure this locally is by using `$(fx
+                    get-device-addr)`.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -s, --seed        a seed to use for all random operations. Tests are NOT
+                    deterministic relative to the provided seed. The operations
+                    will be identical, but because of the non-deterministic
+                    timing-dependent nature of the tests, the exact time the
+                    reboot is triggered in relation to the operations is not
+                    guaranteed. One will be randomly generated if not provided.
+                    When performing the same test multiple times in one run, a
+                    new seed will be generated for each run if one was not
+                    provided.
+  -r, --relay       path to a power relay for cutting the power to a device.
+                    Probably the highest-numbered /dev/ttyUSB[N]. If in doubt,
+                    try removing it and seeing what disappears from /dev. When a
+                    relay is provided, the harness automatically switches to use
+                    hardware reboots.
+  -i, --iterations  run the test N number of times, collecting statistics on the
+                    number of failures.
+  -f, --run-until-failure
+                    run the test until a verification failure is detected, then
+                    exit.
+  -k, --ssh-key     path to the ssh private key to use when authenticating with
+                    the target device. If neither this flag or the --ssh-agent
+                    flag is set, the test will open `$FUCHSIA_DIR/.ssh/pkey` if
+                    `$FUCHSIA_DIR` exists, otherwise it will attempt to open
+                    `$CWD/.ssh/pkey`. If none of these attempts succeed the test
+                    will fail to run.
+  -a, --ssh-agent   use the ssh agent to authenticate with the target device. If
+                    both this option and --ssh-key are provided, --ssk-key will
+                    take precedence.
+  --help            display usage information
 
 ```
 
