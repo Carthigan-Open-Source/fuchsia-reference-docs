@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.castwindow
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## InteractionHandler {#InteractionHandler}
-*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=13)*
+*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=14)*
 <p>Routes interaction requests to the application instance identified
 by |session_id|.</p>
 
@@ -41,7 +41,7 @@ by |session_id|.</p>
 ### Interaction [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Interaction data-text="Interaction"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=6)*
+*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=7)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

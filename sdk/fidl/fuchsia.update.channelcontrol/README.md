@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.update.channelcontrol
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## ChannelControl {#ChannelControl}
-*Defined in [fuchsia.update.channelcontrol/channelcontrol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.channelcontrol/channelcontrol.fidl;l=10)*
+*Defined in [fuchsia.update.channelcontrol/channelcontrol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.channelcontrol/channelcontrol.fidl;l=11)*
 <p>Control the target update channel, this is the channel we will use on the next update check.</p>
 
 ### GetCurrent {#ChannelControl.GetCurrent}

@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.hardware.adc
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=7)*
+*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=8)*
 
 ### GetNormalizedSample {#Device.GetNormalizedSample}
 
@@ -77,7 +77,7 @@
 ## **STRUCTS**
 
 ### Device_GetNormalizedSample_Response  {#Device_GetNormalizedSample_Response data-text="Device_GetNormalizedSample_Response"}
-*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=19)*
+*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=20)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -92,7 +92,7 @@
 </table>
 
 ### Device_GetResolution_Response  {#Device_GetResolution_Response data-text="Device_GetResolution_Response"}
-*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=9)*
+*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=10)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -107,7 +107,7 @@
 </table>
 
 ### Device_GetSample_Response  {#Device_GetSample_Response data-text="Device_GetSample_Response"}
-*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=14)*
+*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=15)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -127,7 +127,7 @@
 ## **UNIONS**
 
 ### Device_GetNormalizedSample_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetNormalizedSample_Result data-text="Device_GetNormalizedSample_Result"}
-*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=19)*
+*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=20)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetNormalizedSample_Result.response">
@@ -149,7 +149,7 @@
 </table>
 
 ### Device_GetResolution_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetResolution_Result data-text="Device_GetResolution_Result"}
-*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=9)*
+*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=10)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetResolution_Result.response">
@@ -171,7 +171,7 @@
 </table>
 
 ### Device_GetSample_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Device_GetSample_Result data-text="Device_GetSample_Result"}
-*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=14)*
+*Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=15)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Device_GetSample_Result.response">

@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.hwinfo
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Board {#Board}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=68)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=69)*
 <p>Board provides an interface to retrieve hardware-specific information.</p>
 
 ### GetInfo {#Board.GetInfo}
@@ -32,7 +32,7 @@
 </table>
 
 ## Device {#Device}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=52)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=53)*
 <p>Device provides an interface to retrieve device-specific properties.</p>
 
 ### GetInfo {#Device.GetInfo}
@@ -56,7 +56,7 @@
 </table>
 
 ## Product {#Product}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=60)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=61)*
 <p>Product provides an interface to retrieve product-specific properties.</p>
 
 ### GetInfo {#Product.GetInfo}
@@ -86,7 +86,7 @@
 ### Architecture [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Architecture data-text="Architecture"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=9)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=10)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -108,7 +108,7 @@ Type: <code>uint32</code>
 ### BoardInfo  {#BoardInfo data-text="BoardInfo"}
 
 
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=44)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=45)*
 <p>Collection of properties that are common among a set of devices based on
 hardware type</p>
 
@@ -143,7 +143,7 @@ hardware type</p>
 ### DeviceInfo  {#DeviceInfo data-text="DeviceInfo"}
 
 
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=15)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=16)*
 <p>Collection of properties that is unique per device.</p>
 
 <table>
@@ -177,7 +177,7 @@ hardware type</p>
 ### ProductInfo  {#ProductInfo data-text="ProductInfo"}
 
 
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=23)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=24)*
 <p>Collection of properties that is shared with other devices within the same
 product line.</p>
 
@@ -321,7 +321,7 @@ product line.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_VALUE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=7">MAX_VALUE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=8">MAX_VALUE_SIZE</a></td>
                 <td>
                     <code>255</code>
                 </td>

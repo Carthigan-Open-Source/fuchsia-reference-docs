@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.castconfig
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=18)*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=19)*
 <p>Interface that provides cast config data.</p>
 
 ### Notify {#Provider.Notify}
@@ -71,7 +71,7 @@ https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get</p>
 ## **STRUCTS**
 
 ### Provider_Watch_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_Watch_Response data-text="Provider_Watch_Response"}
-*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=24)*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=25)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -91,7 +91,7 @@ https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get</p>
 ### ErrorCode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ErrorCode data-text="ErrorCode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=9)*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=10)*
 <p>Error codes for the Watch operation.</p>
 
 <table>
@@ -115,7 +115,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Provider_Watch_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Provider_Watch_Result data-text="Provider_Watch_Result"}
-*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=24)*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=25)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Provider_Watch_Result.response">

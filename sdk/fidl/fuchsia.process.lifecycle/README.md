@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.process.lifecycle
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Lifecycle {#Lifecycle}
-*Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl;l=10)*
+*Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl;l=11)*
 <p>A component can implement the Lifecycle protocol to be notified of lifecycle
 events. The ELF Runner uses this protocol to communicate lifecycle changes
 to the component, for more details on how it uses this protocol see:

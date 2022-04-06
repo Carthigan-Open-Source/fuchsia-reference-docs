@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.bluetooth.sys
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

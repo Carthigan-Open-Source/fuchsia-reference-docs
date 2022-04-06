@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.mediastreams
 
-
+<p><b>Added:7</b></p>
 
 
 ## **STRUCTS**

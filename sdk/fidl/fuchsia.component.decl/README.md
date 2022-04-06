@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.component.decl
 
-
+<p><b>Added:7</b></p>
 
 
 ## **STRUCTS**

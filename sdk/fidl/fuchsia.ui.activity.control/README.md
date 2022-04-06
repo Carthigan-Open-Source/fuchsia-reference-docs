@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.ui.activity.control
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [fuchsia.ui.activity.control/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity.control/control.fidl;l=20)*
+*Defined in [fuchsia.ui.activity.control/control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity.control/control.fidl;l=21)*
 <p>The Control protocol can be used to override the activity state of the
 Activity Service (fuchsia.ui.activity).</p>
 <p>State provided through this interface takes precedence over state which

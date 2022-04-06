@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.settings.policy
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

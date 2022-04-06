@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.ui.app
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

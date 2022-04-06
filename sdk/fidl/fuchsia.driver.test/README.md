@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.driver.test
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

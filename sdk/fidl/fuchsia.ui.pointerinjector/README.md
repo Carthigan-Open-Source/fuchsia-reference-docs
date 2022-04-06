@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.ui.pointerinjector
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

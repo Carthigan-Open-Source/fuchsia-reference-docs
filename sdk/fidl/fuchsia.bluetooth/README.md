@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.bluetooth
 
-
+<p><b>Added:7</b></p>
 
 
 ## **STRUCTS**

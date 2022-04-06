@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.sysinfo
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## SysInfo {#SysInfo}
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=24)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=25)*
 
 ### GetBoardName {#SysInfo.GetBoardName}
 
@@ -122,7 +122,7 @@
 ## **STRUCTS**
 
 ### InterruptControllerInfo  {#InterruptControllerInfo data-text="InterruptControllerInfo"}
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=18)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=19)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -142,7 +142,7 @@
 ### InterruptControllerType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InterruptControllerType data-text="InterruptControllerType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=11)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=12)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -177,7 +177,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="BOARD_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=8">BOARD_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=9">BOARD_NAME_LEN</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -185,7 +185,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="BOOTLOADER_VENDOR_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=9">BOOTLOADER_VENDOR_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=10">BOOTLOADER_VENDOR_LEN</a></td>
                 <td>
                     <code>32</code>
                 </td>

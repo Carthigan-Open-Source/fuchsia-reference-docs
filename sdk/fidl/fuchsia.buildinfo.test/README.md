@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.buildinfo.test
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## BuildInfoTestController {#BuildInfoTestController}
-*Defined in [fuchsia.buildinfo.test/buildinfotest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buildinfo.test/buildinfotest.fidl;l=12)*
+*Defined in [fuchsia.buildinfo.test/buildinfotest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buildinfo.test/buildinfotest.fidl;l=13)*
 <p>Returns fake build information about a Fuchsia system. Used for testing.
 SetBuildInfo() must be called first, else GetBuildInfo() will return
 an empty table.</p>

@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.net.routes
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=26)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=27)*
 <p>Provides access to the system's routing state.</p>
 
 ### Resolve {#State.Resolve}
@@ -56,7 +56,7 @@ be returned. The variant of <code>destination</code> determines variant of
 ## **STRUCTS**
 
 ### State_Resolve_Response  {#State_Resolve_Response data-text="State_Resolve_Response"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=41)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=42)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -81,7 +81,7 @@ meaningful in the context of a requested destination.</p>
 ### Destination  {#Destination data-text="Destination"}
 
 
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=12)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=13)*
 <p>Collection of addresses and identifiers describing a network destination.</p>
 <p>A <code>Destination</code> is the &quot;next-hop&quot; for a routed packet.</p>
 
@@ -130,7 +130,7 @@ link that requires a MAC address.</p>
 ## **UNIONS**
 
 ### Resolved [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Resolved data-text="Resolved"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=47)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=48)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Resolved.direct">
@@ -155,7 +155,7 @@ the next hop is the gateway.</p>
 </table>
 
 ### State_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#State_Resolve_Result data-text="State_Resolve_Result"}
-*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=41)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=42)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="State_Resolve_Result.response">

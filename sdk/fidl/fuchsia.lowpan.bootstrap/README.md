@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.lowpan.bootstrap
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Thread {#Thread}
-*Defined in [fuchsia.lowpan.bootstrap/thread.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.bootstrap/thread.fidl;l=12)*
+*Defined in [fuchsia.lowpan.bootstrap/thread.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.bootstrap/thread.fidl;l=13)*
 <p>Protocol to allow components to provide initial configuration data derived from
 an existing Thread implementation to ensure continuity of the Thread network and
 other thread settings.</p>

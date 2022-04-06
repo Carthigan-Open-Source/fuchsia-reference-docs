@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.hardware.goldfish
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

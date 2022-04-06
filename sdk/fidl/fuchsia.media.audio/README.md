@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.media.audio
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.recovery
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## FactoryReset {#FactoryReset}
-*Defined in [fuchsia.recovery/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery/factory_reset.fidl;l=10)*
+*Defined in [fuchsia.recovery/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery/factory_reset.fidl;l=11)*
 <p>A protocol for intitiating a factory reset.</p>
 
 ### Reset {#FactoryReset.Reset}

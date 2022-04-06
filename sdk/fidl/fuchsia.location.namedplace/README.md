@@ -6,12 +6,12 @@
 <p>Protocols and types related to named places. Named places include cities,
 countries, regions, etc. This specifically excludes protocols and types
 related to latitude and longitude.</p>
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## RegulatoryRegionConfigurator {#RegulatoryRegionConfigurator}
-*Defined in [fuchsia.location.namedplace/namedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=19)*
+*Defined in [fuchsia.location.namedplace/namedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=20)*
 <p>The RegulatoryRegionConfigurator protocol provides mechanisms to
 inform Location Services of the inputs that should be used to
 determine the regulatory region whose rules should govern the
@@ -57,7 +57,7 @@ service2.SetRegion(&quot;BB&quot;);
 
 
 ## RegulatoryRegionWatcher {#RegulatoryRegionWatcher}
-*Defined in [fuchsia.location.namedplace/namedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=57)*
+*Defined in [fuchsia.location.namedplace/namedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=58)*
 <p>The RegulatoryRegionWatcher protocol provides the mechanism for
 radio subsystems to learn the currently applicable regulatory
 region, and to be notified when that value changes.</p>
@@ -163,7 +163,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="RegionCode">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=12">RegionCode</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=13">RegionCode</a></td>
             <td>
                 <code>string</code>[<code>2</code>]</td>
             <td><p>Represents a regulatory region. These values should generally be chosen

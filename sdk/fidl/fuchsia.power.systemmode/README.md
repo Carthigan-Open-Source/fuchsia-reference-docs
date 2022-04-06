@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.power.systemmode
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

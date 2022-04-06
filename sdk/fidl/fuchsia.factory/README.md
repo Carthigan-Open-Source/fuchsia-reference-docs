@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.factory
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## AlphaFactoryStoreProvider {#AlphaFactoryStoreProvider}
-*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=66)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=67)*
 
 ### GetFactoryStore {#AlphaFactoryStoreProvider.GetFactoryStore}
 
@@ -27,7 +27,7 @@
 
 
 ## CastCredentialsFactoryStoreProvider {#CastCredentialsFactoryStoreProvider}
-*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=27)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=28)*
 <p>This protocol exposes a method to connect to a directory containing
 Cast-specific factory data: public certificates and keys for
 authentication with Cast servers.</p>
@@ -49,7 +49,7 @@ authentication with Cast servers.</p>
 
 
 ## FactoryStoreProvider {#FactoryStoreProvider}
-*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=17)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=18)*
 <p>This protocol is a base protocol for all providers of factory store
 directories. It exposes a single method to allow clients to establish a
 connection to a directory containing the relevant factory data. All files
@@ -74,7 +74,7 @@ before being exposed to clients.</p>
 
 
 ## MiscFactoryStoreProvider {#MiscFactoryStoreProvider}
-*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=61)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=62)*
 <p>This protocol exposes a method to connect to a directory containing
 miscellaneous factory data such as tuning/calibration files, region-specific
 audio files, factory process metadata files, and more. Any raw files not
@@ -98,7 +98,7 @@ appear here.</p>
 
 
 ## PlayReadyFactoryStoreProvider {#PlayReadyFactoryStoreProvider}
-*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=43)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=44)*
 <p>This protocol exposes a method to connect to a directory containing
 PlayReady-specific factory data: public certificates and keys for
 authentication with PlayReady systems.</p>
@@ -120,7 +120,7 @@ authentication with PlayReady systems.</p>
 
 
 ## WeaveFactoryStoreProvider {#WeaveFactoryStoreProvider}
-*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=51)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=52)*
 <p>This protocol  exposes a method to connect to a directory containing
 Weave-specific factory data: public certificates, signing keys, and
 identity files for interoperation with a Weave-based home-area-network.</p>
@@ -142,7 +142,7 @@ identity files for interoperation with a Weave-based home-area-network.</p>
 
 
 ## WidevineFactoryStoreProvider {#WidevineFactoryStoreProvider}
-*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=35)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=36)*
 <p>This protocol exposes a method to connect to a directory containing
 Widevine-specific factory data: public certificates and keys for
 authentication with Widevine systems.</p>

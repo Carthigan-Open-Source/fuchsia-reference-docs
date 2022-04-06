@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.component.resolution
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

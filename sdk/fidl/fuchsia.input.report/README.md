@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.input.report
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.kernel
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

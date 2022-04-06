@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.ui.input
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.url
 
-
+<p><b>Added:7</b></p>
 
 
 
@@ -16,7 +16,7 @@
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_URL_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.url/url.fidl;l=9">MAX_URL_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.url/url.fidl;l=10">MAX_URL_LENGTH</a></td>
                 <td>
                     <code>4096</code>
                 </td>
@@ -32,7 +32,7 @@ be long enough to accommodate most non-data: URLs.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="Url">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.url/url.fidl;l=12">Url</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.url/url.fidl;l=13">Url</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_URL_LENGTH'>MAX_URL_LENGTH</a></code>]</td>
             <td><p>A URL is used to reference a resource from a specified network location.</p>

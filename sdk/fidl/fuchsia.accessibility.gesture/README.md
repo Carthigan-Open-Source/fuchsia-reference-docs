@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.accessibility.gesture
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=37)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=38)*
 <p>An interface to listen for accessibility gestures.</p>
 <p>Accessibility services offer a set of gestures defined in Type above, which
 can be targeted by a system UI.
@@ -65,7 +65,7 @@ necessary to describe the result of the action.</p>
 </table>
 
 ## ListenerRegistry {#ListenerRegistry}
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=56)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=57)*
 <p>An interface for registering a listener of accessibility gestures.</p>
 
 ### Register {#ListenerRegistry.Register}
@@ -102,7 +102,7 @@ epitaph.</p>
 ### Type [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Type data-text="Type"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=13)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=14)*
 <p>Gestures types that accessibility offers to a UI component for listening.</p>
 
 <table>
@@ -142,7 +142,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_UTTERANCE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=10">MAX_UTTERANCE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=11">MAX_UTTERANCE_SIZE</a></td>
                 <td>
                     <code>16384</code>
                 </td>

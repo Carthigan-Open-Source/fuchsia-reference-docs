@@ -5,12 +5,12 @@
 
 <p>For internal Google use only.
 This API is not to be used within the Fuchsia tree.</p>
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## ApiRegistry {#ApiRegistry}
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=35)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=33)*
 <p>Registry that hosts APIs on behalf of clients.</p>
 
 ### RegisterApi {#ApiRegistry.RegisterApi}
@@ -55,7 +55,7 @@ adhere to.</p>
 
 
 ## ApiRequestHandler {#ApiRequestHandler}
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=16)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=14)*
 <p>Registered API that handles an incoming request.</p>
 
 ### HandleRequest {#ApiRequestHandler.HandleRequest}
@@ -127,7 +127,7 @@ change.</p>
 ### ApiMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ApiMode data-text="ApiMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=28)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=26)*
 <p>API operation mode to specify during registration.</p>
 
 <table>
@@ -147,7 +147,7 @@ Type: <code>uint32</code>
 ### SecurityState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SecurityState data-text="SecurityState"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=9)*
+*Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=7)*
 <p>Specifies the required security for a client of the API.</p>
 
 <table>

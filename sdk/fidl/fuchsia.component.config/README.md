@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.component.config
 
-
+<p><b>Added:7</b></p>
 
 
 

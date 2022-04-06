@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.media.sessions2
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

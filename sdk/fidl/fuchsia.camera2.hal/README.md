@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.camera2.hal
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=45)*
+*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=46)*
 <p>This is the interface to the camera driver
 which allows setting up a given configuration
 and setting up a stream.</p>
@@ -126,7 +126,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
 ## **STRUCTS**
 
 ### Config  {#Config data-text="Config"}
-*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=36)*
+*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=37)*
 <p>Represents one configuration</p>
 
 <table>
@@ -142,7 +142,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
 </table>
 
 ### StreamConfig  {#StreamConfig data-text="StreamConfig"}
-*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=17)*
+*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=18)*
 <p>Represents one stream within a particular configuration.</p>
 
 <table>
@@ -200,7 +200,7 @@ At least one format must be provided.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_CONFIGURATIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=11">MAX_CONFIGURATIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=12">MAX_CONFIGURATIONS</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -209,7 +209,7 @@ At least one format must be provided.</p>
 </td>
         </tr>
         <tr id="MAX_STREAMS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=14">MAX_STREAMS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=15">MAX_STREAMS</a></td>
                 <td>
                     <code>64</code>
                 </td>

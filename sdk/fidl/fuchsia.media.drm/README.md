@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.media.drm
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

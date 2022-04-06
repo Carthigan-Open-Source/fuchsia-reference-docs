@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.bluetooth.a2dp
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## AudioMode {#AudioMode}
-*Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=17)*
+*Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=18)*
 <p>A protocol for specifying which A2DP role this device should operate.</p>
 
 ### SetRole {#AudioMode.SetRole}
@@ -49,7 +49,7 @@ the channel.</p>
 ### Role [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Role data-text="Role"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=8)*
+*Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=9)*
 <p>Enum corresponding to the A2DP SRC/SNK roles as defined in the
 A2DP v1.3.2 profile specification, section 2.2.</p>
 

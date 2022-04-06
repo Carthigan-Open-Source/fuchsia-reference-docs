@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.bluetooth.gatt2
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

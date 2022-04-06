@@ -14,12 +14,12 @@ logging the event.</p>
 project. Then you log Events as they occur, using the Log*() methods on it.</p>
 <p>The default implementation of this service in Fuchsia is Cobalt. For more
 details on how to use these interfaces with Cobalt, see README.md.</p>
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## MetricEventLogger {#MetricEventLogger}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=109)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=110)*
 <p>A logger for events that are associated with one project's metrics.</p>
 
 ### LogCustomEvent {#MetricEventLogger.LogCustomEvent}
@@ -277,7 +277,7 @@ these parameters.</p>
 </table>
 
 ## MetricEventLoggerFactory {#MetricEventLoggerFactory}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=73)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=74)*
 <p>A factory that is used to create a MetricEventLogger for a specific project.</p>
 
 ### CreateMetricEventLogger {#MetricEventLoggerFactory.CreateMetricEventLogger}
@@ -365,7 +365,7 @@ using this interface.</p>
 ## **STRUCTS**
 
 ### CustomEventValue  {#CustomEventValue data-text="CustomEventValue"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=232)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=233)*
 <p>A value for a custom event. This is used by the method LogCustomEvent().</p>
 
 <table>
@@ -391,7 +391,7 @@ using this interface.</p>
 </table>
 
 ### HistogramBucket  {#HistogramBucket data-text="HistogramBucket"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=249)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=250)*
 <p>One bucket of a histogram, used by the method LogIntegerHistogram.</p>
 
 <table>
@@ -419,7 +419,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
 </table>
 
 ### MetricEvent  {#MetricEvent data-text="MetricEvent"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=203)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=204)*
 <p>A specification of an event that occurred to be passed to LogMetricEvents().</p>
 
 <table>
@@ -460,7 +460,7 @@ dimensions.</p>
 ### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status data-text="Status"}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=39)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=40)*
 <p>Response codes for MetricEventLogger operations.</p>
 
 <table>
@@ -509,7 +509,7 @@ Events at this time. Try again later. This condition should be rare.</p>
 ### ProjectSpec  {#ProjectSpec data-text="ProjectSpec"}
 
 
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=62)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=63)*
 <p>A specification identifying a project to log events for.</p>
 
 <table>
@@ -539,7 +539,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
 ## **UNIONS**
 
 ### MetricEventPayload [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventPayload data-text="MetricEventPayload"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=216)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=217)*
 <p>The variadic part of a MetricEvent.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -583,7 +583,7 @@ LogIntegerHistogram().</p>
 </table>
 
 ### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=241)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=242)*
 <p>A custom event value that may be a string, int, double, or index.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -628,7 +628,7 @@ LogIntegerHistogram().</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_BATCHED_EVENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=27">MAX_BATCHED_EVENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=28">MAX_BATCHED_EVENTS</a></td>
                 <td>
                     <code>500</code>
                 </td>
@@ -637,7 +637,7 @@ LogIntegerHistogram().</p>
 </td>
         </tr>
         <tr id="MAX_BYTES_PER_EVENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=20">MAX_BYTES_PER_EVENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=21">MAX_BYTES_PER_EVENT</a></td>
                 <td>
                     <code>102400</code>
                 </td>
@@ -646,7 +646,7 @@ LogIntegerHistogram().</p>
 </td>
         </tr>
         <tr id="MAX_EXPERIMENT_IDS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=36">MAX_EXPERIMENT_IDS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=37">MAX_EXPERIMENT_IDS</a></td>
                 <td>
                     <code>100</code>
                 </td>
@@ -655,7 +655,7 @@ LogIntegerHistogram().</p>
 </td>
         </tr>
         <tr id="MAX_HISTOGRAM_BUCKETS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=24">MAX_HISTOGRAM_BUCKETS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=25">MAX_HISTOGRAM_BUCKETS</a></td>
                 <td>
                     <code>500</code>
                 </td>
@@ -665,7 +665,7 @@ event.</p>
 </td>
         </tr>
         <tr id="MAX_METRIC_DIMENSIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=33">MAX_METRIC_DIMENSIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=34">MAX_METRIC_DIMENSIONS</a></td>
                 <td>
                     <code>10</code>
                 </td>
@@ -674,7 +674,7 @@ event.</p>
 </td>
         </tr>
         <tr id="MAX_STRING_EVENT_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=30">MAX_STRING_EVENT_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=31">MAX_STRING_EVENT_SIZE</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -689,7 +689,7 @@ event.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="event_vector">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=102">event_vector</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=103">event_vector</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_METRIC_DIMENSIONS'>MAX_METRIC_DIMENSIONS</a></code>]</td>
             <td><p>A vector of event codes. When used in one of the Log*() calls below,
@@ -698,7 +698,7 @@ metric_id is supplied, or else the call will return INVALID_ARGUMENTS.</p>
 </td>
         </tr>
         <tr id="integer_histogram">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=106">integer_histogram</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=107">integer_histogram</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_HISTOGRAM_BUCKETS'>MAX_HISTOGRAM_BUCKETS</a></code>]</td>
             <td><p>A histogram that assigns a count to each of several integer ranges.

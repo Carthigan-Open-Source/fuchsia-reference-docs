@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.diagnostics
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

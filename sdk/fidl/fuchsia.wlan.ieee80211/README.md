@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.wlan.ieee80211
 
-
+<p><b>Added:7</b></p>
 
 
 ## **STRUCTS**

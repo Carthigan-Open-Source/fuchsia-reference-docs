@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.component.test
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

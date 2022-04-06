@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.wlan.common
 
-
+<p><b>Added:7</b></p>
 
 
 ## **STRUCTS**

@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.update.channel
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.update.channel/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.channel/channel.fidl;l=8)*
+*Defined in [fuchsia.update.channel/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.channel/channel.fidl;l=9)*
 <p>Information about the state of the update system.</p>
 
 ### GetCurrent {#Provider.GetCurrent}

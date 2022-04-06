@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.update.config
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

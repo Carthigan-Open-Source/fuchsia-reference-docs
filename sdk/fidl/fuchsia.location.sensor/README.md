@@ -4,12 +4,12 @@
 # fuchsia.location.sensor
 
 <p>Protocols and types related to sensors.</p>
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## WlanBaseStationWatcher {#WlanBaseStationWatcher}
-*Defined in [fuchsia.location.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.sensor/sensor.fidl;l=11)*
+*Defined in [fuchsia.location.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.sensor/sensor.fidl;l=12)*
 <p>Passively accepts WLAN scan results.</p>
 
 ### ReportCurrentStations {#WlanBaseStationWatcher.ReportCurrentStations}

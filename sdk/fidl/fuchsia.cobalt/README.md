@@ -29,7 +29,7 @@ project. Then you log Events using the Log*() methods.
 Events are accumulated by the cobalt FIDL service and periodically
 Observations, derived from the logged Events, are sent to the Cobalt server,
 where they are used to generate Reports.</p>
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
@@ -249,7 +249,7 @@ sent. A return value of false indicates otherwise.</p>
 </table>
 
 ## Logger {#Logger}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=512)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=482)*
 <p>Logger is an extension of the LoggerBase interface that adds some additional
 methods that do not naturally conform to the Simple layout. We opt for
 a natural easy-to-understand interface at the cost of not being &quot;Simple&quot;.
@@ -906,7 +906,7 @@ method.</p>
 </table>
 
 ## LoggerBase {#LoggerBase}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=159)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=129)*
 <p>LoggerBase and its extensions are used to log Events to the Cobalt system.
 The Cobalt FIDL service stores the Events locally for some period of time,
 processes the Events to form Observations, and periodically uploads batches
@@ -1396,7 +1396,7 @@ method.</p>
 </table>
 
 ## LoggerFactory {#LoggerFactory}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=87)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=57)*
 <p>LoggerFactory creates Loggers.</p>
 
 ### CreateLoggerFromProjectId {#LoggerFactory.CreateLoggerFromProjectId}
@@ -1530,7 +1530,7 @@ is bundled with Cobalt.</p>
 </table>
 
 ## LoggerSimple {#LoggerSimple}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=599)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=569)*
 <p>LoggerSimple is an extension of the LoggerBase interface that adds some
 additional methods intended to be used by lower-levels of the Fuchsia system.</p>
 <p>This interface conforms to the Simple layout so that Simple bindings
@@ -2072,7 +2072,7 @@ method.</p>
 </table>
 
 ## SystemDataUpdater {#SystemDataUpdater}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=642)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=612)*
 <p>The SystemDataUpdater interface allows callers to update the state of
 the SystemProfile in Cobalt. The changes are global and affect all loggers
 running on the device.</p>
@@ -2112,7 +2112,7 @@ existing values.</p>
 ## **STRUCTS**
 
 ### CobaltEvent  {#CobaltEvent data-text="CobaltEvent"}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=488)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=458)*
 <p>A specification of an event that occurred to be passed to LogCobaltEvent().
 This is part of an alternative API to cobalt that uses a single method with a
 variadic parameter instead of the multiple methods above. This technique
@@ -2165,7 +2165,7 @@ used or use the empty string if there is no natural notion of component.</p>
 </table>
 
 ### CountEvent  {#CountEvent data-text="CountEvent"}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=447)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=417)*
 <p>Used to log that an event has occurred a given number of times. Using this
 struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 
@@ -2192,7 +2192,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 </table>
 
 ### CustomEventValue  {#CustomEventValue data-text="CustomEventValue"}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=417)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=387)*
 <p>A value for a custom Event. This is used by the method LogCustomEvent().</p>
 
 <table>
@@ -2218,14 +2218,14 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 </table>
 
 ### Event  {#Event data-text="Event"}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=457)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=427)*
 <p>Used to log an event that has no extra fields. Using this struct with
 LogCobaltEvent() is equivalent to invoking LogEvent().</p>
 
 &lt;EMPTY&gt;
 
 ### HistogramBucket  {#HistogramBucket data-text="HistogramBucket"}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=435)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=405)*
 <p>One bucket of histogram. This is used by the methods LogIntHistogram() from
 Cobalt 1.0 and LogIntegerHistogram from Cobalt 1.1.</p>
 
@@ -2259,7 +2259,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
 ### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status data-text="Status"}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=62)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=32)*
 <p>Response codes for Logger operations.</p>
 
 <table>
@@ -2354,7 +2354,7 @@ Events at this time. Try again later. This condition should be rare</p>
 ### SoftwareDistributionInfo  {#SoftwareDistributionInfo data-text="SoftwareDistributionInfo"}
 
 
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=627)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=597)*
 <p>A collection of fields describing a system's software distribution.</p>
 
 <table>
@@ -2387,7 +2387,7 @@ with any realm.</p>
 ## **UNIONS**
 
 ### EventPayload [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#EventPayload data-text="EventPayload"}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=460)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=430)*
 <p>The variadic part of a CobaltEvent.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -2456,7 +2456,7 @@ with any realm.</p>
 </table>
 
 ### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=426)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=396)*
 <p>A value that may be a string, int, double, or index.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -2501,7 +2501,7 @@ with any realm.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_BATCHED_EVENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=44">MAX_BATCHED_EVENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=14">MAX_BATCHED_EVENTS</a></td>
                 <td>
                     <code>500</code>
                 </td>
@@ -2511,7 +2511,7 @@ FIDL call.</p>
 </td>
         </tr>
         <tr id="MAX_BYTES_PER_EVENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=37">MAX_BYTES_PER_EVENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=7">MAX_BYTES_PER_EVENT</a></td>
                 <td>
                     <code>102400</code>
                 </td>
@@ -2520,7 +2520,7 @@ FIDL call.</p>
 </td>
         </tr>
         <tr id="MAX_CHANNEL_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=56">MAX_CHANNEL_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=26">MAX_CHANNEL_NAME_LENGTH</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -2529,7 +2529,7 @@ FIDL call.</p>
 </td>
         </tr>
         <tr id="MAX_COMPONENT_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=47">MAX_COMPONENT_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=17">MAX_COMPONENT_LENGTH</a></td>
                 <td>
                     <code>64</code>
                 </td>
@@ -2538,7 +2538,7 @@ FIDL call.</p>
 </td>
         </tr>
         <tr id="MAX_EVENT_CODE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=53">MAX_EVENT_CODE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=23">MAX_EVENT_CODE_COUNT</a></td>
                 <td>
                     <code>5</code>
                 </td>
@@ -2547,7 +2547,7 @@ FIDL call.</p>
 </td>
         </tr>
         <tr id="MAX_HISTOGRAM_BUCKETS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=40">MAX_HISTOGRAM_BUCKETS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=10">MAX_HISTOGRAM_BUCKETS</a></td>
                 <td>
                     <code>500</code>
                 </td>
@@ -2556,7 +2556,7 @@ FIDL call.</p>
 </td>
         </tr>
         <tr id="MAX_REALM_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=59">MAX_REALM_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=29">MAX_REALM_NAME_LENGTH</a></td>
                 <td>
                     <code>256</code>
                 </td>
@@ -2565,7 +2565,7 @@ FIDL call.</p>
 </td>
         </tr>
         <tr id="MAX_TIMER_ID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=50">MAX_TIMER_ID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.cobalt/cobalt.fidl;l=20">MAX_TIMER_ID_LENGTH</a></td>
                 <td>
                     <code>64</code>
                 </td>

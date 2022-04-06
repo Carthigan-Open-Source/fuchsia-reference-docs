@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.wlan.policy
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

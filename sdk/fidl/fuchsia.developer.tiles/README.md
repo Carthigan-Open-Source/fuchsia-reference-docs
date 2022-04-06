@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.developer.tiles
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.developer.tiles/tiles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.tiles/tiles.fidl;l=10)*
+*Defined in [fuchsia.developer.tiles/tiles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.tiles/tiles.fidl;l=11)*
 
 ### AddTileFromURL {#Controller.AddTileFromURL}
 

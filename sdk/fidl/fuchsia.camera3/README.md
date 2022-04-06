@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.camera3
 
-
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
