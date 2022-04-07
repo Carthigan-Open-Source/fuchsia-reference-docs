@@ -137,8 +137,14 @@ toc:
     path: /reference/fidl/fuchsia.location.sensor
   - title: fuchsia.logger
     path: /reference/fidl/fuchsia.logger
+  - title: fuchsia.lowpan
+    path: /reference/fidl/fuchsia.lowpan
   - title: fuchsia.lowpan.bootstrap
     path: /reference/fidl/fuchsia.lowpan.bootstrap
+  - title: fuchsia.lowpan.device
+    path: /reference/fidl/fuchsia.lowpan.device
+  - title: fuchsia.lowpan.thread
+    path: /reference/fidl/fuchsia.lowpan.thread
   - title: fuchsia.math
     path: /reference/fidl/fuchsia.math
   - title: fuchsia.media
