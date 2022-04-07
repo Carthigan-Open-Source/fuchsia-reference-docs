@@ -25,6 +25,8 @@ toc:
   path: /reference/tools/fx/cmd/rustfmt.md
 - title: "set-petal"
   path: /reference/tools/fx/cmd/set-petal.md
+- title: "shush"
+  path: /reference/tools/fx/cmd/shush.md
 - title: "sync-from-stem"
   path: /reference/tools/fx/cmd/sync-from-stem.md
 - title: "update-rust-3p-outdated"

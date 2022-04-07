@@ -15,6 +15,7 @@ Command | Description
 [regen-goldens](cmd/regen-goldens.md) | regenerates golden files in the source tree
 [rustfmt](cmd/rustfmt.md) | format Rust code
 [set-petal](cmd/set-petal.md) | configure jiri to manage a specific petal
+[shush](cmd/shush.md) | silence rust lints with allows or compiler suggested fixes
 [sync-from-stem](cmd/sync-from-stem.md) | sync integration and deps to a state matching fuchsia.git state
 [update-rust-3p-outdated](cmd/update-rust-3p-outdated.md) | updates external Rust dependencies with latest from crates.io
 [update-rust-3p-owners](cmd/update-rust-3p-owners.md) | updates OWNERS files for Rust third\_party dependencies
