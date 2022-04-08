@@ -1094,113 +1094,129 @@ closed.</p>
         </tr>
 </table>
 
-## Screenshot {#Screenshot}
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=77)*
-<p>This protocol provides a low-level Screenshot API for clients to use.
-Screenshot clients should familiarize themselves with the <a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollection'>BufferCollection</a> and
-<a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Allocator'>Allocator</a> protocols as those are necessary to create the BufferCollections
-and images Screenshot uses.</p>
+## ScreenCapture {#ScreenCapture}
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=74)*
+<p>This protocol provides a low-level ScreenCapture API for clients to use.
+ScreenCapture clients should familiarize themselves with the
+<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollection'>BufferCollection</a> and <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Allocator'>Allocator</a> protocols
+as those are necessary to create the BufferCollections and images ScreenCapture uses.</p>
 
-### CreateImage {#Screenshot.CreateImage}
+### Configure {#ScreenCapture.Configure}
 
 <p>Clients should first use the Allocator protocol to register a
-BufferCollection for screenshot use.</p>
-<p>Afterwards, clients should create the image that will eventually be
-rendered to using this method.</p>
-<p>Finally, clients can use their specified <code>ImageId</code> in TakeScreenshot().</p>
+BufferCollection. This function will fail with BAD_OPERATION unless all clients of the
+BufferCollection have set their constraints.</p>
+<p>Afterwards, clients should create and configure the images that will
+eventually be rendered to using this method. All the buffers in the
+collection from 0 to (buffer_count-1) may be used for screen capture.</p>
+<p>Clients are responsible for determining the rotation of the display,
+and applying the corrective rotation. For instance, if the display is
+mounted 90 degrees clockwise (the &quot;top&quot; is on the right, when looking
+at the display), then the client should specify a 270 degree rotation
+to account for it.</p>
+<p>Similarly, the clients are responsible for specifying a buffer big
+enough for the rotated image. If the buffer is too small, a best effort
+attempt will be made to render the image.</p>
+<p>Finally, clients request the server to render the current screen to the
+shared buffers using <a class='link' href='#GetNextFrame'>GetNextFrame</a>.</p>
+<p><a class='link' href='#Configure'>Configure</a> can be called again with a new BufferCollectionImportToken
+if the client wishes to change any of the configuration settings. In
+this case all the buffers from the previous call to <a class='link' href='#Configure'>Configure</a> will
+be released.</p>
 
-#### Request {#Screenshot.CreateImage_Request}
+#### Request {#ScreenCapture.Configure_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>args</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#CreateImageArgs'>CreateImageArgs</a></code>
+                <code><a class='link' href='#ScreenCaptureConfig'>ScreenCaptureConfig</a></code>
             </td>
         </tr>
 </table>
 
 
-#### Response {#Screenshot.CreateImage_Response}
+#### Response {#ScreenCapture.Configure_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Screenshot_CreateImage_Result'>Screenshot_CreateImage_Result</a></code>
+                <code><a class='link' href='#ScreenCapture_Configure_Result'>ScreenCapture_Configure_Result</a></code>
             </td>
         </tr>
 </table>
 
-### RemoveImage {#Screenshot.RemoveImage}
+### GetNextFrame {#ScreenCapture.GetNextFrame}
 
-<p>Following a successful call to <a class='link' href='#CreateImage'>CreateImage</a>, clients can call
-RemoveImage to delete the image and its associated metadata.</p>
+<p>Following a successful call to <a class='link' href='#Configure'>Configure</a>, clients can call
+GetNextFrame. This will populate a buffer with the most recent frame.</p>
+<p>Clients should wait on the zx::event they pass for successful
+completion of the screenshot. It is not guaranteed that the screenshot
+will be completed by the time this function returns.</p>
+<p>The requested image will be in the BufferCollection that the client set
+up in the VMO at the index specified by buffer_id.</p>
+<p>When ScreenCapture is used to provide a stream, the rate that the
+client calls GetNextFrame will drive the frame rate.</p>
+<p>Errors:
+BAD_OPERATION if Configure was not called, or not called successfully
+MISSING_ARGS if a required argument is not present
+BUFFER_FULL if all buffers in the BufferCollection are in use. In this case, ReleaseFrame
+must be called to make a buffer available before this function can be called successfully.</p>
 
-#### Request {#Screenshot.RemoveImage_Request}
+#### Request {#ScreenCapture.GetNextFrame_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>args</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#RemoveImageArgs'>RemoveImageArgs</a></code>
+                <code><a class='link' href='#GetNextFrameArgs'>GetNextFrameArgs</a></code>
             </td>
         </tr>
 </table>
 
 
-#### Response {#Screenshot.RemoveImage_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Screenshot_RemoveImage_Result'>Screenshot_RemoveImage_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### TakeScreenshot {#Screenshot.TakeScreenshot}
-
-<p>Following a successful call to <a class='link' href='#CreateImage'>CreateImage</a>, clients can call
-TakeScreenshot giving that same image ID. Clients are responsible for
-determining the rotation of the display, and applying the corrective
-rotation.</p>
-<p>For instance, if the display is mounted 90 degrees clockwise (the &quot;top&quot;
-is on the right, when looking at the display), then the client should specify a
-270 degree rotation to account for it. Similarly, the clients are
-responsible for specifying a buffer big enough for the rotated image. If
-the buffer is too small, a best effort attempt will be made to render
-the image.</p>
-<p>Clients should wait on the zx::event they pass for successful completion of
-the screenshot. It is not guaranteed that the screenshot will be
-completed by the time this function returns.</p>
-
-#### Request {#Screenshot.TakeScreenshot_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>args</code></td>
-            <td>
-                <code><a class='link' href='#TakeScreenshotArgs'>TakeScreenshotArgs</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Screenshot.TakeScreenshot_Response}
+#### Response {#ScreenCapture.GetNextFrame_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Screenshot_TakeScreenshot_Result'>Screenshot_TakeScreenshot_Result</a></code>
+                <code><a class='link' href='#ScreenCapture_GetNextFrame_Result'>ScreenCapture_GetNextFrame_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### ReleaseFrame {#ScreenCapture.ReleaseFrame}
+
+<p>Once the client no longer needs an image, they can call ReleaseFrame on
+the VMO index of the buffer so that the server can reuse it in the future.</p>
+
+#### Request {#ScreenCapture.ReleaseFrame_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>buffer_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ScreenCapture.ReleaseFrame_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ScreenCapture_ReleaseFrame_Result'>ScreenCapture_ReleaseFrame_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1330,18 +1346,13 @@ To specify &quot;no interaction at all&quot;, remove this hit region from the ow
         </tr>
 </table>
 
-### Screenshot_CreateImage_Response  {#Screenshot_CreateImage_Response data-text="Screenshot_CreateImage_Response"}
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=87)*
+### ScreenCapture_Configure_Response  {#ScreenCapture_Configure_Response data-text="ScreenCapture_Configure_Response"}
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=100)*
 
 &lt;EMPTY&gt;
 
-### Screenshot_RemoveImage_Response  {#Screenshot_RemoveImage_Response data-text="Screenshot_RemoveImage_Response"}
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=93)*
-
-&lt;EMPTY&gt;
-
-### Screenshot_TakeScreenshot_Response  {#Screenshot_TakeScreenshot_Response data-text="Screenshot_TakeScreenshot_Response"}
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=112)*
+### ScreenCapture_ReleaseFrame_Response  {#ScreenCapture_ReleaseFrame_Response data-text="ScreenCapture_ReleaseFrame_Response"}
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=128)*
 
 &lt;EMPTY&gt;
 
@@ -1558,7 +1569,7 @@ screenshotting purposes.</p>
 ### Rotation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Rotation data-text="Rotation"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=30)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=33)*
 <p>The rotation to be applied to the image.</p>
 <p>If a given display is rotated, say, 270 degrees according to its
 <code>display_info</code> config file, then applying the equal and opposite rotation,
@@ -1592,25 +1603,38 @@ to the <code>width</code> and <code>height</code> values found in the <code>disp
         </tr>
 </table>
 
-### ScreenshotError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ScreenshotError data-text="ScreenshotError"}
+### ScreenCaptureError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ScreenCaptureError data-text="ScreenCaptureError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=13)*
-<p>The enum of possible errors following a <a class='link' href='#CreateImage'>CreateImage</a> or
-<a class='link' href='#TakeScreenshot'>TakeScreenshot</a> call.</p>
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=10)*
+<p>The possible errors from the ScreenCapture protocol.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ScreenshotError.MISSING_ARGS">
-<td><h3 id="ScreenshotError.MISSING_ARGS" class="add-link hide-from-toc">MISSING_ARGS</h3></td>
+        <tr id="ScreenCaptureError.MISSING_ARGS">
+<td><h3 id="ScreenCaptureError.MISSING_ARGS" class="add-link hide-from-toc">MISSING_ARGS</h3></td>
             <td><code>1</code></td>
-            <td><p>One or more arguments are missing in the table argument.</p>
+            <td><p>One or more required arguments are missing in the table argument.</p>
 </td>
         </tr>
-        <tr id="ScreenshotError.BAD_OPERATION">
-<td><h3 id="ScreenshotError.BAD_OPERATION" class="add-link hide-from-toc">BAD_OPERATION</h3></td>
+        <tr id="ScreenCaptureError.INVALID_ARGS">
+<td><h3 id="ScreenCaptureError.INVALID_ARGS" class="add-link hide-from-toc">INVALID_ARGS</h3></td>
             <td><code>2</code></td>
+            <td><p>One or more of the arguments was not valid.</p>
+</td>
+        </tr>
+        <tr id="ScreenCaptureError.BAD_OPERATION">
+<td><h3 id="ScreenCaptureError.BAD_OPERATION" class="add-link hide-from-toc">BAD_OPERATION</h3></td>
+            <td><code>3</code></td>
             <td><p>A general error occurred during the method call.</p>
+</td>
+        </tr>
+        <tr id="ScreenCaptureError.BUFFER_FULL">
+<td><h3 id="ScreenCaptureError.BUFFER_FULL" class="add-link hide-from-toc">BUFFER_FULL</h3></td>
+            <td><code>4</code></td>
+            <td><p>Error that is returned if <a class='link' href='#GetNextFrame'>GetNextFrame</a> is called when all of the VMOs in the
+BufferCollection have been rendered to. <a class='link' href='#ReleaseFrame'>ReleaseFrame</a> must be called before a
+successful call to GetNextFrame can be made.</p>
 </td>
         </tr>
 </table>
@@ -1618,53 +1642,40 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### CreateImageArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateImageArgs data-text="CreateImageArgs"}
+### FrameInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FrameInfo data-text="FrameInfo"}
 
 
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=39)*
-<p>The table of arguments passed into the <a class='link' href='#CreateImage'>CreateImage</a> call. Note that all
-fields are necessary.</p>
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=63)*
+<p>Metadata about the frame rendered by <a class='link' href='#GetNextFrame'>GetNextFrame</a>.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="CreateImageArgs.image_id">
-<td><h3 id="CreateImageArgs.image_id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>image_id</code></td>
-            <td>
-                <code><a class='link' href='#ImageId'>ImageId</a></code>
-            </td>
-            <td><p>The image ID for the image about to be created. It must be unique, and
-may not be 0, which is invalid.</p>
-</td>
-        </tr>
-        <tr id="CreateImageArgs.import_token">
-<td><h3 id="CreateImageArgs.import_token" class="add-link hide-from-toc">2</h3></td>
-            <td><code>import_token</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a></code>
-            </td>
-            <td><p>The import token referencing a BufferCollection registered with
-Allocator. This function will fail unless all clients of the specified
-BufferCollection have set their constraints.</p>
-</td>
-        </tr>
-        <tr id="CreateImageArgs.vmo_index">
-<td><h3 id="CreateImageArgs.vmo_index" class="add-link hide-from-toc">3</h3></td>
-            <td><code>vmo_index</code></td>
+        <tr id="FrameInfo.buffer_id">
+<td><h3 id="FrameInfo.buffer_id" class="add-link hide-from-toc">1</h3></td>
+            <td><code>buffer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The VMO index must be valid and in the range of constraints of the specified
-BufferCollection.</p>
+            <td><p>The index of the VMO where the requested frame has been rendered. Required.</p>
 </td>
         </tr>
-        <tr id="CreateImageArgs.size">
-<td><h3 id="CreateImageArgs.size" class="add-link hide-from-toc">4</h3></td>
-            <td><code>size</code></td>
+</table>
+
+### GetNextFrameArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#GetNextFrameArgs data-text="GetNextFrameArgs"}
+
+
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=57)*
+<p>The arguments passed into the <a class='link' href='#GetNextFrame'>GetNextFrame</a> call. All fields are necessary.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="GetNextFrameArgs.event">
+<td><h3 id="GetNextFrameArgs.event" class="add-link hide-from-toc">1</h3></td>
+            <td><code>event</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
+                <code>handle&lt;event&gt;</code>
             </td>
-            <td><p>The size of the image in pixels.</p>
+            <td><p>The event that will signal when the requested frame has been rendered. Required.</p>
 </td>
         </tr>
 </table>
@@ -1919,57 +1930,50 @@ it has the DEFAULT option.</p>
         </tr>
 </table>
 
-### RemoveImageArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RemoveImageArgs data-text="RemoveImageArgs"}
+### ScreenCaptureConfig [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenCaptureConfig data-text="ScreenCaptureConfig"}
 
 
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=54)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="RemoveImageArgs.image_id">
-<td><h3 id="RemoveImageArgs.image_id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>image_id</code></td>
-            <td>
-                <code><a class='link' href='#ImageId'>ImageId</a></code>
-            </td>
-            <td><p>The image ID for the image to be removed.</p>
-</td>
-        </tr>
-</table>
-
-### TakeScreenshotArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TakeScreenshotArgs data-text="TakeScreenshotArgs"}
-
-
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=59)*
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=41)*
+<p>The arguments passed into the <a class='link' href='#Configure'>Configure</a> call. Note that not all fields are necessary.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="TakeScreenshotArgs.image_id">
-<td><h3 id="TakeScreenshotArgs.image_id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>image_id</code></td>
+        <tr id="ScreenCaptureConfig.import_token">
+<td><h3 id="ScreenCaptureConfig.import_token" class="add-link hide-from-toc">1</h3></td>
+            <td><code>import_token</code></td>
             <td>
-                <code><a class='link' href='#ImageId'>ImageId</a></code>
+                <code><a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a></code>
             </td>
-            <td><p>The ID of the image previously allocated with <a class='link' href='#CreateImage'>CreateImage</a>.</p>
+            <td><p>The import token referencing a BufferCollection registered with
+Allocator. Required.</p>
 </td>
         </tr>
-        <tr id="TakeScreenshotArgs.rotation">
-<td><h3 id="TakeScreenshotArgs.rotation" class="add-link hide-from-toc">2</h3></td>
+        <tr id="ScreenCaptureConfig.size">
+<td><h3 id="ScreenCaptureConfig.size" class="add-link hide-from-toc">2</h3></td>
+            <td><code>size</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
+            </td>
+            <td><p>The size of the image in pixels. Required.</p>
+</td>
+        </tr>
+        <tr id="ScreenCaptureConfig.buffer_count">
+<td><h3 id="ScreenCaptureConfig.buffer_count" class="add-link hide-from-toc">3</h3></td>
+            <td><code>buffer_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of buffers in the BufferCollection. Required.</p>
+</td>
+        </tr>
+        <tr id="ScreenCaptureConfig.rotation">
+<td><h3 id="ScreenCaptureConfig.rotation" class="add-link hide-from-toc">4</h3></td>
             <td><code>rotation</code></td>
             <td>
                 <code><a class='link' href='#Rotation'>Rotation</a></code>
             </td>
-            <td><p>The rotation to be applied to the image. Not necessary; default value is
-no rotation.</p>
-</td>
-        </tr>
-        <tr id="TakeScreenshotArgs.event">
-<td><h3 id="TakeScreenshotArgs.event" class="add-link hide-from-toc">3</h3></td>
-            <td><code>event</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-            <td><p>The event to fire upon successful completion.</p>
+            <td><p>The rotation to be applied to the stream of images. Optional; if absent no rotation is
+applied.</p>
 </td>
         </tr>
 </table>
@@ -2075,67 +2079,67 @@ LayoutInfo.</p>
         </tr>
 </table>
 
-### Screenshot_CreateImage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Screenshot_CreateImage_Result data-text="Screenshot_CreateImage_Result"}
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=87)*
+### ScreenCapture_Configure_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ScreenCapture_Configure_Result data-text="ScreenCapture_Configure_Result"}
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=100)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Screenshot_CreateImage_Result.response">
-<td><h3 id="Screenshot_CreateImage_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="ScreenCapture_Configure_Result.response">
+<td><h3 id="ScreenCapture_Configure_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Screenshot_CreateImage_Response'>Screenshot_CreateImage_Response</a></code>
+                <code><a class='link' href='#ScreenCapture_Configure_Response'>ScreenCapture_Configure_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Screenshot_CreateImage_Result.err">
-<td><h3 id="Screenshot_CreateImage_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="ScreenCapture_Configure_Result.err">
+<td><h3 id="ScreenCapture_Configure_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#ScreenshotError'>ScreenshotError</a></code>
+                <code><a class='link' href='#ScreenCaptureError'>ScreenCaptureError</a></code>
             </td>
             <td></td>
         </tr>
 </table>
 
-### Screenshot_RemoveImage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Screenshot_RemoveImage_Result data-text="Screenshot_RemoveImage_Result"}
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=93)*
+### ScreenCapture_GetNextFrame_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenCapture_GetNextFrame_Result data-text="ScreenCapture_GetNextFrame_Result"}
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=122)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Screenshot_RemoveImage_Result.response">
-<td><h3 id="Screenshot_RemoveImage_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="ScreenCapture_GetNextFrame_Result.response">
+<td><h3 id="ScreenCapture_GetNextFrame_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Screenshot_RemoveImage_Response'>Screenshot_RemoveImage_Response</a></code>
+                <code><a class='link' href='#FrameInfo'>FrameInfo</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Screenshot_RemoveImage_Result.err">
-<td><h3 id="Screenshot_RemoveImage_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="ScreenCapture_GetNextFrame_Result.err">
+<td><h3 id="ScreenCapture_GetNextFrame_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#ScreenshotError'>ScreenshotError</a></code>
+                <code><a class='link' href='#ScreenCaptureError'>ScreenCaptureError</a></code>
             </td>
             <td></td>
         </tr>
 </table>
 
-### Screenshot_TakeScreenshot_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Screenshot_TakeScreenshot_Result data-text="Screenshot_TakeScreenshot_Result"}
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=112)*
+### ScreenCapture_ReleaseFrame_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#ScreenCapture_ReleaseFrame_Result data-text="ScreenCapture_ReleaseFrame_Result"}
+*Defined in [fuchsia.ui.composition/screen_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screen_capture.fidl;l=128)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Screenshot_TakeScreenshot_Result.response">
-<td><h3 id="Screenshot_TakeScreenshot_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="ScreenCapture_ReleaseFrame_Result.response">
+<td><h3 id="ScreenCapture_ReleaseFrame_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Screenshot_TakeScreenshot_Response'>Screenshot_TakeScreenshot_Response</a></code>
+                <code><a class='link' href='#ScreenCapture_ReleaseFrame_Response'>ScreenCapture_ReleaseFrame_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="Screenshot_TakeScreenshot_Result.err">
-<td><h3 id="Screenshot_TakeScreenshot_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="ScreenCapture_ReleaseFrame_Result.err">
+<td><h3 id="ScreenCapture_ReleaseFrame_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#ScreenshotError'>ScreenshotError</a></code>
+                <code><a class='link' href='#ScreenCaptureError'>ScreenCaptureError</a></code>
             </td>
             <td></td>
         </tr>
@@ -2185,11 +2189,5 @@ LayoutInfo.</p>
             <td><p>A user-defined identifier for future presentation info. A maximum of 8
 future presentation counts is enough for the current usage of these APIs.</p>
 </td>
-        </tr>
-        <tr id="ImageId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=9">ImageId</a></td>
-            <td>
-                <code>uint64</code></td>
-            <td></td>
         </tr>
 </table>
