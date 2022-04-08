@@ -72,7 +72,9 @@ __Commands:__
   scrutiny          Audit the security of Fuchsia
   sdk               Modify or query the installed SDKs
   self-test         Execute the ffx self-test (e2e) suite
-  session           Control the session
+  session           Control the current session. See
+                    https://fuchsia.dev/fuchsia-src/concepts/session/introduction
+                    for details.
   setui             Modify and query settings.
   starnix           Control starnix processes
   target            Interact with a target device or emulator
@@ -11786,7 +11788,7 @@ __Options:__
 
 Usage: ffx session <command> [<args>]
 
-Control the session
+Control the current session. See https://fuchsia.dev/fuchsia-src/concepts/session/introduction for details.
 
 ```
 
@@ -11804,7 +11806,9 @@ __Commands:__
 
   add               Add an element to the current session
   launch            Launch a session
-  restart           Restart the current session
+  restart           Restart the current session. See
+                    https://fuchsia.dev/fuchsia-src/concepts/session/introduction
+                    for details.
   show              Show information about the current session
 
 ```
@@ -11851,7 +11855,7 @@ Usage: ffx session launch <url>
 Launch a session
 
 Positional Arguments:
-  url
+  url               the component URL of a session.
 
 ```
 
@@ -11861,6 +11865,16 @@ __Options:__
 
   --help            display usage information
 
+Examples:
+  To use the tiling session manager:
+  
+         $ fx set workstation.x64 --with //src/session/examples/tiles-session:packages
+  
+         $ ffx session launch fuchsia-pkg://fuchsia.com/tiles-session-routing#meta/tiles-session-routing.cm
+  
+  This will launch the tiling session manager if a session is not already active. For a detailed explanation of sessions, see https://fuchsia.dev/fuchsia-src/concepts/session/introduction
+  
+
 ```
 
 ### restart
@@ -11869,7 +11883,7 @@ __Options:__
 
 Usage: ffx session restart
 
-Restart the current session
+Restart the current session. See https://fuchsia.dev/fuchsia-src/concepts/session/introduction for details.
 
 ```
 
