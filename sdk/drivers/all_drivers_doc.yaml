@@ -961,6 +961,26 @@ drivers_documentation:
   families: []
   manufacturer: Nordic Semiconductor
   models:
+  - nRF52811
+  name: ot-radio-nelson
+  path: //src/connectivity/openthread/drivers/ot-radio
+  short_description: Nelson OpenThread radio driver
+  supported_system_configurations: []
+- areas:
+  - Openthread
+  families: []
+  manufacturer: Nordic Semiconductor
+  models:
+  - nRF52811
+  name: ot-radio-nelson
+  path: //src/connectivity/openthread/drivers/ot-radio
+  short_description: Nelson OpenThread radio driver
+  supported_system_configurations: []
+- areas:
+  - Openthread
+  families: []
+  manufacturer: Nordic Semiconductor
+  models:
   - nRF52840
   name: ot-radio-sherlock
   path: //src/connectivity/openthread/drivers/ot-radio
