@@ -13088,13 +13088,13 @@ __Options:__
 Examples:
   To flash a specific image:
   
-      $ ffx target flash ~/fuchsia/out/flash.json fuchsia
+      $ ffx target flash $(fx get-build-dir)/flash.json --product fuchsia
   
   To include SSH keys as well:
   
       $ ffx target flash
       --authorized-keys ~/fuchsia/.ssh/authorized_keys
-      ~/fuchsia/out/default/flash.json
+      $(fx get-build-dir)/flash.json
       --product fuchsia
 
 Notes:
