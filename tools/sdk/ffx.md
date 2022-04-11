@@ -2221,7 +2221,7 @@ __Options:__
 Examples:
   To debug why a driver did or didn't bind to a particular device:
   
-    $ ffx driver debug-bind '/boot/driver/usb_video.so' 'sys/platform/pci/00:1f.6'
+      $ driver debug-bind '/boot/driver/usb_video.so' 'sys/platform/pci/00:1f.6'
 
 Error codes:
   1 Failed to connect to the bind debugger service
@@ -2260,7 +2260,7 @@ __Commands:__
 Examples:
   To unbind a driver
   
-      $ ffx driver device unbind 'sys/platform/pci:00:01.6'
+      $ driver device unbind 'sys/platform/pci:00:01.6'
 
 Error codes:
   1 Failed to open device
@@ -2362,10 +2362,10 @@ __Options:__
 Examples:
   To dump the device tree:
   
-      $ ffx driver dump
+      $ driver dump
   To graph device tree:
-      
-      $ ffx driver dump --graph | dot -Tpng | display
+  
+      $ driver dump --graph | dot -Tpng | display
 
 Error codes:
   1 Failed to connect to the driver development service
@@ -2395,11 +2395,11 @@ __Options:__
 Examples:
   To list all drivers with properties:
   
-      $ ffx driver list -v
+      $ driver list -v
   
   To list only loaded drivers:
   
-      $ ffx driver list --loaded
+      $ driver list --loaded
 
 Error codes:
   1 Failed to connect to the driver development service
@@ -2431,7 +2431,7 @@ __Options:__
 Examples:
   To list all devices:
   
-      $ ffx driver list-devices -v
+      $ driver list-devices -v
 
 Error codes:
   1 Failed to connect to the driver development service
@@ -2459,7 +2459,7 @@ __Options:__
 Examples:
   To list all driver hosts:
   
-      $ ffx driver list-hosts
+      $ driver list-hosts
 
 Error codes:
   1 Failed to connect to the driver development service
@@ -2487,7 +2487,7 @@ __Options:__
 Examples:
   To show the all block devices:
   
-      $ ffx driver lsblk
+      $ driver lsblk
 
 Error codes:
   1 Failed to connect to the device manager service
@@ -2528,7 +2528,7 @@ __Options:__
 Examples:
   To show the device tree:
   
-      $ ffx driver lspci
+      $ driver lspci
 
 Error codes:
   1 Failed to connect to the device manager service
@@ -2562,7 +2562,7 @@ __Options:__
 Examples:
   To show the device tree:
   
-      $ ffx driver lsusb
+      $ driver lsusb
 
 Error codes:
   1 Failed to connect to the device manager service
@@ -2593,7 +2593,7 @@ __Options:__
 Examples:
   To register a driver
   
-      $ ffx driver register 'fuchsia-pkg://fuchsia.com/example_driver#meta/example_driver.cmx'
+      $ driver register 'fuchsia-pkg://fuchsia.com/example_driver#meta/example_driver.cmx'
 
 Error codes:
   1 Failed to connect to the driver registrar service
@@ -2624,7 +2624,7 @@ __Options:__
 Examples:
   To restart a driver:
   
-      $ ffx driver restart fuchsia-boot:///#driver/e1000.so
+      $ driver restart fuchsia-boot:///#driver/e1000.so
 
 Error codes:
   1 Failed to connect to the driver manager service
