@@ -3113,28 +3113,6 @@ drivers_documentation:
   short_description: Khadas VIM3 MCU driver
   supported_system_configurations: []
 - areas:
-  - Misc
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: builtin
-  path: //src/devices/misc/drivers/builtin
-  short_description: Fuchsia built-in devices driver
-  supported_system_configurations: []
-- areas:
-  - Misc
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: builtin
-  path: //src/devices/misc/drivers/builtin
-  short_description: Fuchsia built-in devices driver
-  supported_system_configurations: []
-- areas:
   - ACPI
   families:
   - generic
