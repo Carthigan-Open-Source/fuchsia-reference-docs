@@ -12,7 +12,7 @@
 
 
 void connectToService
-&lt;T>([AsyncProxy](../../package-fidl_fidl/AsyncProxy-class.md)&lt;T>? serviceProxy)
+&lt;T>([AsyncProxy](../../package-fidl_fidl/AsyncProxy-class.md)&lt;T>? serviceProxy, {String? name})
 
 
 
@@ -21,17 +21,19 @@ void connectToService
 <p>Connects to the incoming service specified by <code>serviceProxy</code>.</p>
 <p>If this object is not bound via the <a href="../../package-fuchsia_services_services/Incoming/request.md">request</a> method before
 this method is called an <a href="../../package-fuchsia_services_services/IncomingStateException-class.md">IncomingStateException</a> will be thrown.</p>
+<p>If <code>name</code> is specified, it is used as the service name to connect to,
+instead of the default name provided by the proxy.</p>
 
 
 
 ## Implementation
 
 ```dart
-void connectToService<T>(AsyncProxy<T>? serviceProxy) {
+void connectToService<T>(AsyncProxy<T>? serviceProxy, {String? name}) {
   if (serviceProxy == null) {
     throw ArgumentError.notNull('serviceProxy');
   }
-  final String? serviceName = serviceProxy.ctrl.$serviceName;
+  final String? serviceName = name ?? serviceProxy.ctrl.$serviceName;
   if (serviceName == null) {
     throw Exception(
         "${serviceProxy.ctrl.$interfaceName}'s controller.\$serviceName must "
