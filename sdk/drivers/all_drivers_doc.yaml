@@ -3420,6 +3420,26 @@ drivers_documentation:
   - NAND
   - Storage
   families: []
+  manufacturer: Synaptics
+  models: []
+  name: cadence-hpnfc
+  path: //src/devices/nand/drivers/cadence-hpnfc
+  short_description: AS370 raw NAND device driver
+  supported_system_configurations: []
+- areas:
+  - NAND
+  - Storage
+  families: []
+  manufacturer: Synaptics
+  models: []
+  name: cadence-hpnfc
+  path: //src/devices/nand/drivers/cadence-hpnfc
+  short_description: AS370 raw NAND device driver
+  supported_system_configurations: []
+- areas:
+  - NAND
+  - Storage
+  families: []
   manufacturer: Intel
   models: []
   name: intel-spi-flash
