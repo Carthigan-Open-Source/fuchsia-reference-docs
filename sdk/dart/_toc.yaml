@@ -890,6 +890,12 @@ toc:
       path: /reference/dart/package-fidl_fidl/MethodType/responseInlineSizeV2.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/MethodType/runtimeType.md
+  - title: None
+    path: /reference/dart/package-fidl_fidl/None-class.md
+    section:
+    - heading: Constructors
+    - title: None
+      path: /reference/dart/package-fidl_fidl/None/None.md
   - title: NullableHandleType
     path: /reference/dart/package-fidl_fidl/NullableHandleType-class.md
     section:
@@ -973,6 +979,30 @@ toc:
       path: /reference/dart/package-fidl_fidl/NullableVectorType/element.md
     - title: maybeElementCount
       path: /reference/dart/package-fidl_fidl/NullableVectorType/maybeElementCount.md
+  - title: OptionalNullable
+    path: /reference/dart/package-fidl_fidl/OptionalNullable-class.md
+    section:
+    - heading: Constructors
+    - title: OptionalNullable.undefined
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/OptionalNullable.undefined.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/operator_equals.md
+    - title: or
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/or.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/hashCode.md
+    - title: isDefined
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/isDefined.md
+    - title: isUndefined
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/isUndefined.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/runtimeType.md
   - title: OutgoingMessage
     path: /reference/dart/package-fidl_fidl/OutgoingMessage-class.md
     section:
@@ -1190,6 +1220,12 @@ toc:
       path: /reference/dart/package-fidl_fidl/SocketType/objectType.md
     - title: rights
       path: /reference/dart/package-fidl_fidl/SocketType/rights.md
+  - title: Some
+    path: /reference/dart/package-fidl_fidl/Some-class.md
+    section:
+    - heading: Constructors
+    - title: Some
+      path: /reference/dart/package-fidl_fidl/Some/Some.md
   - title: StatusType
     path: /reference/dart/package-fidl_fidl/StatusType-class.md
     section:

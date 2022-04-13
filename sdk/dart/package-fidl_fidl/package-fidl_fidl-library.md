@@ -237,6 +237,14 @@ A channel over which messages from interface T can be received. [...](../package
  
 
 
+##### [None](../package-fidl_fidl/None-class.md)&lt;T>
+
+
+
+<a href="../package-fidl_fidl/None-class.md">None</a> can be assigned to an <a href="../package-fidl_fidl/OptionalNullable-class.md">OptionalNullable</a> to convey that <code>null</code>
+should be used instead of a default. 
+
+
 ##### [NullableHandleType](../package-fidl_fidl/NullableHandleType-class.md)&lt;W>
 
 
@@ -277,6 +285,15 @@ A channel over which messages from interface T can be received. [...](../package
 
 
  
+
+
+##### [OptionalNullable](../package-fidl_fidl/OptionalNullable-class.md)&lt;T>
+
+
+
+A wrapper type for optional values that may also be <code>null</code>. This generic
+class can be used in argument lists for optional arguments. When called, the
+argument state will be one of: [...](../package-fidl_fidl/OptionalNullable-class.md)
 
 
 ##### [OutgoingMessage](../package-fidl_fidl/OutgoingMessage-class.md)
@@ -341,6 +358,14 @@ Exposes the ability to get a hold of the service runtime name and bindings.
 
 
  
+
+
+##### [Some](../package-fidl_fidl/Some-class.md)&lt;T>
+
+
+
+A value wrapped in <a href="../package-fidl_fidl/Some-class.md">Some</a> can be assigned to an <a href="../package-fidl_fidl/OptionalNullable-class.md">OptionalNullable</a> to
+convey the value should be used instead of a default. 
 
 
 ##### [StatusType](../package-fidl_fidl/StatusType-class.md)

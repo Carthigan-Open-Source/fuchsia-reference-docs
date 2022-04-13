@@ -1,0 +1,125 @@
+
+
+
+# None&lt;T> class
+
+
+
+
+
+
+
+
+
+<p><a href="../package-fidl_fidl/None-class.md">None</a> can be assigned to an <a href="../package-fidl_fidl/OptionalNullable-class.md">OptionalNullable</a> to convey that <code>null</code>
+should be used instead of a default.</p>
+
+
+**Inheritance**
+
+- Object
+- [OptionalNullable](../package-fidl_fidl/OptionalNullable-class.md)&lt;T>
+- None
+
+
+
+
+
+
+## Constructors
+
+[None](../package-fidl_fidl/None/None.md) ()
+
+   _const_ 
+
+
+## Properties
+
+##### [hashCode](../package-fidl_fidl/OptionalNullable/hashCode.md) &#8594; int
+
+
+
+The hash code for this object. [...](../package-fidl_fidl/OptionalNullable/hashCode.md)  
+_read-only, inherited_
+
+
+
+##### [isDefined](../package-fidl_fidl/OptionalNullable/isDefined.md) &#8594; bool
+
+
+
+True if the value is <a href="../package-fidl_fidl/Some-class.md">Some</a> or <a href="../package-fidl_fidl/None-class.md">None</a>.   
+_read-only, inherited_
+
+
+
+##### [isUndefined](../package-fidl_fidl/OptionalNullable/isUndefined.md) &#8594; bool
+
+
+
+True if the value is not <a href="../package-fidl_fidl/Some-class.md">Some</a> or <a href="../package-fidl_fidl/None-class.md">None</a>.   
+_read-only, inherited_
+
+
+
+##### [runtimeType](../package-fidl_fidl/OptionalNullable/runtimeType.md) &#8594; Type
+
+
+
+A representation of the runtime type of the object.   
+_read-only, inherited_
+
+
+
+
+## Methods
+
+##### [noSuchMethod](../package-fidl_fidl/OptionalNullable/noSuchMethod.md)(Invocation invocation) dynamic
+
+
+
+Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/OptionalNullable/noSuchMethod.md)  
+_inherited_
+
+
+
+##### [or](../package-fidl_fidl/OptionalNullable/or.md)(T fallback) T
+
+
+
+If the value is <a href="../package-fidl_fidl/Some-class.md">Some</a>, the value is returned. If <a href="../package-fidl_fidl/None-class.md">None</a>, <code>null</code> is
+returned. Otherwise, the value <code>isUndefined</code>, in which case the given
+<code>fallback</code> value is returned instead.   
+_inherited_
+
+
+
+##### [toString](../package-fidl_fidl/OptionalNullable/toString.md)() String
+
+
+
+A string representation of this object. [...](../package-fidl_fidl/OptionalNullable/toString.md)  
+_inherited_
+
+
+
+
+## Operators
+
+##### [operator ==](../package-fidl_fidl/OptionalNullable/operator_equals.md)(Object other) bool
+
+
+
+The equality operator. [...](../package-fidl_fidl/OptionalNullable/operator_equals.md)  
+_inherited_
+
+
+
+
+
+
+
+
+
+
+
