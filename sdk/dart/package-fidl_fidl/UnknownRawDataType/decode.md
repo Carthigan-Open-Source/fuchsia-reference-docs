@@ -30,8 +30,9 @@ UnknownRawData decode(Decoder decoder, int offset, int depth) {
   for (var i = 0; i < numBytes; i++) {
     data[i] = decoder.decodeUint8(offset + i);
   }
-  final handleInfos =
-      List<HandleInfo>.generate(numHandles, (int i) => decoder.claimHandle());
+  final handleInfos = List<HandleInfo>.unmodifiable(
+      Iterable<HandleInfo>.generate(
+          numHandles, (int i) => decoder.claimHandle()));
   return UnknownRawData(
       data, handleInfos.map((handleInfo) => handleInfo.handle).toList());
 }
