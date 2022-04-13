@@ -722,7 +722,7 @@ Calls close and prints the exception.
 
 
 
-##### [performCtrlWithExceptionHandling](../package-fidl_fidl/performCtrlWithExceptionHandling.md)(String name, dynamic ctrl, void work(), String type) void
+##### [performCtrlWithExceptionHandling](../package-fidl_fidl/performCtrlWithExceptionHandling.md)(String name, dynamic ctrl, String type, void additionalErrorListener(Object error, StackTrace stackTrace), void work()) void
 
 
 
