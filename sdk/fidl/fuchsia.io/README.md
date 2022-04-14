@@ -8808,7 +8808,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.io/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/inotify.fidl;l=17)*
 <p>Used by InotifyAddWatch to indicate the server the events to be watched on.
 Also used by <a class='link' href='#Node.Inotify'>Node.Inotify</a> to indicate the types of events
-that occured on server side, to be notified to clients. See InotifyEvent.</p>
+that occurred on server side, to be notified to clients. See InotifyEvent.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

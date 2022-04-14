@@ -82,7 +82,7 @@ This method will fail with <code>ZX_ERR_INVALID_ARGS</code> if the table is not 
 
 <p>Waits until debugging is available on one or more Frames, and returns the DevTools port
 number. Multiple calls may be queued to received the port number.</p>
-<p>If an error occured, the <a class='link' href='#ContextError'>ContextError</a> will be set to this value:</p>
+<p>If an error occurred, the <a class='link' href='#ContextError'>ContextError</a> will be set to this value:</p>
 <ul>
 <li><code>REMOTE_DEBUGGING_PORT_NOT_OPENED</code>: <code>remote_debugging_port</code> was not set in
 <a class='link' href='#CreateContextParams'>CreateContextParams</a> or the remote debugging service failed to start.</li>
@@ -326,7 +326,7 @@ bindings were added. If a script is added which clobbers an existing script of t
 <code>id</code>, the previous script's precedence in the injection order will be preserved.</p>
 <p>At least one <code>origins</code> entry must be specified. If a wildcard <code>&quot;*&quot;</code> is specified in
 <code>origins</code>, then the script will be evaluated unconditionally.</p>
-<p>If an error occured, the <a class='link' href='#FrameError'>FrameError</a> will be set to one of these values:</p>
+<p>If an error occurred, the <a class='link' href='#FrameError'>FrameError</a> will be set to one of these values:</p>
 <ul>
 <li><code>BUFFER_NOT_UTF8</code>: <code>script</code> is not UTF-8 encoded.</li>
 <li><code>INVALID_ORIGIN</code>: <code>origins</code> is an empty vector.</li>
@@ -501,7 +501,7 @@ which matches entries in <code>origins</code>.</p>
 <p>Note that scripts share the same execution context as the document,
 meaning that document may modify variables, classes, or objects set by
 the script in arbitrary or unpredictable ways.</p>
-<p>If an error occured, the FrameError will be set to one of these values:</p>
+<p>If an error occurred, the FrameError will be set to one of these values:</p>
 <ul>
 <li><code>BUFFER_NOT_UTF8</code>: <code>script</code> is not UTF-8 encoded.</li>
 <li><code>INVALID_ORIGIN</code>: The <a class='link' href='#Frame'>Frame</a>'s current URL does not match any of the values in
@@ -666,7 +666,7 @@ document. The returned size might not reflect the memory usage of embedded ifram
 See the
 <a href="https://html.spec.whatwg.org/multipage/web-messaging.html#posting-messages">HTML spec</a>
 section 9.4.3 for more details on how the target origin policy is applied.</p>
-<p>If an error occured, the <a class='link' href='#FrameError'>FrameError</a> will be set to one of these values:</p>
+<p>If an error occurred, the <a class='link' href='#FrameError'>FrameError</a> will be set to one of these values:</p>
 <ul>
 <li><code>INTERNAL_ERROR</code>: The WebEngine failed to create a message pipe.</li>
 <li><code>BUFFER_NOT_UTF8</code>: The script in <code>message</code>'s <code>data</code> property is not UTF-8 encoded.</li>
@@ -1096,7 +1096,7 @@ the MessagePort channel is torn down.</p>
 <p>Sends a <a class='link' href='#WebMessage'>WebMessage</a> to the peer. These are processed in order, one at a
 time. It is not necessary for the caller to wait for the completion callback before calling
 <a class='link' href='#MessagePort.PostMessage'>MessagePort.PostMessage</a> again.</p>
-<p>If an error occured, the <a class='link' href='#FrameError'>FrameError</a> will be set to one of these value:</p>
+<p>If an error occurred, the <a class='link' href='#FrameError'>FrameError</a> will be set to one of these value:</p>
 <ul>
 <li><code>BUFFER_NOT_UTF8</code>: The script in <code>message</code>'s <code>data</code> property is not UTF-8 encoded.</li>
 <li><code>NO_DATA_IN_MESSAGE</code>: The <code>data</code> property is missing in <code>message</code>.</li>
@@ -1202,7 +1202,7 @@ empty entry if no content is being displayed.</p>
 <li><code>params</code>: Additional parameters that affect how the resource will be  loaded (e.g.
 cookies, HTTP headers, etc.)</li>
 </ul>
-<p>If an error occured, the <a class='link' href='#NavigationControllerError'>NavigationControllerError</a> will be set to one of these values:</p>
+<p>If an error occurred, the <a class='link' href='#NavigationControllerError'>NavigationControllerError</a> will be set to one of these values:</p>
 <ul>
 <li><code>INVALID_URL</code>: The <code>url</code> parameter is invalid.</li>
 <li><code>INVALID_HEADER</code>: At least one of the headers in <a class='link' href='#LoadUrlParams.headers'>LoadUrlParams.headers</a> is invalid.</li>
@@ -1540,7 +1540,7 @@ Type: <code>int32</code>
         <tr id="FrameError.INTERNAL_ERROR">
 <td><h3 id="FrameError.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
             <td><code>1</code></td>
-            <td><p>An internal error occured.</p>
+            <td><p>An internal error occurred.</p>
 </td>
         </tr>
         <tr id="FrameError.BUFFER_NOT_UTF8">

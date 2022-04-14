@@ -1445,7 +1445,7 @@ This property is only present when the buffers are backed by VMOs.</p>
             <td>
                 <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
             </td>
-            <td><p>These settings apply to all the buffers in the inital buffer allocation.</p>
+            <td><p>These settings apply to all the buffers in the initial buffer allocation.</p>
 </td>
             <td>No default</td>
         </tr>

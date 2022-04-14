@@ -16,7 +16,7 @@
 <p>Registers a listener to receive media button related events, such as
 changes from volume buttons and mute switches.
 On registration, the <code>listener</code> receives the last media button event that
-occured, if one exists, and all media button events going forward.</p>
+occurred, if one exists, and all media button events going forward.</p>
 
 #### Request {#DeviceListenerRegistry.RegisterListener_Request}
 
