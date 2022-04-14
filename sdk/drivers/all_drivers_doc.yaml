@@ -4747,6 +4747,46 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: child
+  path: //src/devices/tests/driver-transport
+  short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: child
+  path: //src/devices/tests/driver-transport
+  short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: parent
+  path: //src/devices/tests/driver-transport
+  short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: parent
+  path: //src/devices/tests/driver-transport
+  short_description: Driver Framework driver runtime test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: child
   path: //src/devices/tests/fidl-protocol
   short_description: Driver Framework FIDL test driver
   supported_system_configurations: []
