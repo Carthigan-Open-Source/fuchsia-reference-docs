@@ -392,7 +392,7 @@ __Commands:__
   show              Shows detailed information about a component instance
   start             Starts a component
   stop              Stops a component instance
-  storage           Manages persistent data storage of components
+  storage           Manages storage capabilities of components
 
 ```
 
@@ -485,6 +485,10 @@ Examples:
   
       $ ffx component storage copy ./credentials.json 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings/credentials.json
   
+  To copy `credentials.json` from the current working directory on the host to the `settings` directory from a different provider and capability:
+  
+      $ ffx component storage --provider /core/test_manager --capability data copy ./credentials.json f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings/credentials.json
+  
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
   
@@ -520,6 +524,10 @@ Examples:
   
       $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::/
   
+  To list the contents of a directory using a different provider and capability:
+  
+      $ ffx component storage --provider /core/test_manager --capability data list f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::/
+  
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
   
@@ -550,6 +558,10 @@ Examples:
   To make a `settings` directory in a storage:
   
       $ ffx component storage make-directory 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
+  
+  To make a `settings` directory in a storage from a different provider and capability:
+  
+      $ ffx component storage --provider /core/test_manager --capability data make-directory f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
@@ -1076,9 +1088,9 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component storage [--provider <provider>] <command> [<args>]
+Usage: ffx component storage [--provider <provider>] [--capability <capability>] <command> [<args>]
 
-Manages persistent data storage of components
+Manages storage capabilities of components
 
 ```
 
@@ -1086,8 +1098,10 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --provider        the storage provider to use. Options: [data, cache, temp].
-                    Defaults to 'data'
+  --provider        the moniker of the storage provider component. Defaults to
+                    "/core"
+  --capability      the capability name of the storage to use. Examples: "data",
+                    "cache", "tmp" Defaults to "data"
   --help            display usage information
 
 ```
@@ -1131,6 +1145,10 @@ Examples:
   
       $ ffx component storage copy ./credentials.json 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings/credentials.json
   
+  To copy `credentials.json` from the current working directory on the host to the `settings` directory from a different provider and capability:
+  
+      $ ffx component storage --provider /core/test_manager --capability data copy ./credentials.json f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings/credentials.json
+  
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
   
@@ -1166,6 +1184,10 @@ Examples:
   
       $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::/
   
+  To list the contents of a directory using a different provider and capability:
+  
+      $ ffx component storage --provider /core/test_manager --capability data list f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::/
+  
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
   
@@ -1196,6 +1218,10 @@ Examples:
   To make a `settings` directory in a storage:
   
       $ ffx component storage make-directory 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
+  
+  To make a `settings` directory in a storage from a different provider and capability:
+  
+      $ ffx component storage --provider /core/test_manager --capability data make-directory f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
