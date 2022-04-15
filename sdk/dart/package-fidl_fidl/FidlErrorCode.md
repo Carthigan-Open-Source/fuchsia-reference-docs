@@ -245,6 +245,15 @@
 
 
 
+##### fidlUnrecognizedTransportErr const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+
+
+
+   
+
+
+
+
 ##### unknown const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 

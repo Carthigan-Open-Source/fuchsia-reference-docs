@@ -85,6 +85,15 @@ _read-only, inherited_
 
 
 
+##### [strictness](../package-fidl_fidl/IncomingMessage/strictness.md) &#8594; [CallStrictness](../package-fidl_fidl/CallStrictness.md)
+
+
+
+   
+_read-only, inherited_
+
+
+
 ##### [txid](../package-fidl_fidl/IncomingMessage/txid.md) &#8594; int
 
 

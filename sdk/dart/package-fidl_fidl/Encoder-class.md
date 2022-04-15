@@ -161,7 +161,7 @@ _read / write_
 
 
 
-##### [encodeMessageHeader](../package-fidl_fidl/Encoder/encodeMessageHeader.md)(int ordinal, int txid) void
+##### [encodeMessageHeader](../package-fidl_fidl/Encoder/encodeMessageHeader.md)(int ordinal, int txid, [CallStrictness](../package-fidl_fidl/CallStrictness.md) strictness) void
 
 
 
@@ -202,6 +202,20 @@ _read / write_
 
 
    
+
+
+
+
+##### [encodeUnknownMethodResponse](../package-fidl_fidl/Encoder/encodeUnknownMethodResponse.md)(int methodOrdinal, int txid) void
+
+
+
+Produces a response for an UnknownMethod which was called with the given
+ordinal value for the method and the given transaction ID. This produces
+both a message header and an encoded body. The header will have the
+provided ordinal and txid and CallStrictness.flexible (this should never
+be used with a strict method). The body will contain a union with ordinal
+3 and a value of type zx_status with the NOT_SUPPORTED error code.   
 
 
 

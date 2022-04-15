@@ -11,6 +11,8 @@
 
 
 
+<p>If a FIDL method defines an application-level error, this exception will be
+thrown with the error as its value.</p>
 
 
 

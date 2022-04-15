@@ -452,6 +452,13 @@ convey the value should be used instead of a default.
  
 
 
+##### [UnknownEvent](../package-fidl_fidl/UnknownEvent-class.md)
+
+
+
+Event used when an unknown, flexible event is received. 
+
+
 ##### [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)
 
 
@@ -570,6 +577,15 @@ payload bytes followed directly by handles.
 
 
 ##### [kMaxCount](../package-fidl_fidl/kMaxCount-constant.md) const int
+
+
+
+   
+
+
+
+
+##### [kMessageDyanmicFlagOffset](../package-fidl_fidl/kMessageDyanmicFlagOffset-constant.md) const int
 
 
 
@@ -740,8 +756,35 @@ Wraps work with common try/catch behaviour and timeline events.
 
 
 
+##### [strictnessFromFlags](../package-fidl_fidl/strictnessFromFlags.md)(int dynamicFlags) [CallStrictness](../package-fidl_fidl/CallStrictness.md)
+
+
+
+Extract the CallStrictness from the dynamic flags byte of the message
+header.   
+
+
+
+
+##### [strictnessToFlags](../package-fidl_fidl/strictnessToFlags.md)([CallStrictness](../package-fidl_fidl/CallStrictness.md) strictness) int
+
+
+
+Convert CallStrictness to a byte that can be inserted into the dynamic flags
+portion of a message.   
+
+
+
+
 
 ## Enums
+
+##### [CallStrictness](../package-fidl_fidl/CallStrictness.md)
+
+
+
+ 
+
 
 ##### [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation.md)
 
@@ -886,7 +929,22 @@ An exception that's thrown if an <a href="../package-fidl_fidl/AsyncBinding-clas
 state for the requested operation. 
 
 
+##### [FidlUnrecognizedTransportErrorError](../package-fidl_fidl/FidlUnrecognizedTransportErrorError-class.md)
+
+
+
+ 
+
+
 ##### [MethodException](../package-fidl_fidl/MethodException-class.md)&lt;T>
+
+
+
+If a FIDL method defines an application-level error, this exception will be
+thrown with the error as its value. 
+
+
+##### [UnknownMethodException](../package-fidl_fidl/UnknownMethodException-class.md)
 
 
 

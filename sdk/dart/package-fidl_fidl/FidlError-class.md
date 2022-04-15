@@ -20,6 +20,7 @@
 
 - [FidlRangeCheckError](../package-fidl_fidl/FidlRangeCheckError-class.md)
 - [FidlStateException](../package-fidl_fidl/FidlStateException-class.md)
+- [FidlUnrecognizedTransportErrorError](../package-fidl_fidl/FidlUnrecognizedTransportErrorError-class.md)
 
 
 

@@ -369,6 +369,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/Encoder/encodeUint64.md
     - title: encodeUint8
       path: /reference/dart/package-fidl_fidl/Encoder/encodeUint8.md
+    - title: encodeUnknownMethodResponse
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeUnknownMethodResponse.md
     - title: nextOffset
       path: /reference/dart/package-fidl_fidl/Encoder/nextOffset.md
     - title: noSuchMethod
@@ -560,6 +562,22 @@ toc:
       path: /reference/dart/package-fidl_fidl/FidlType/inlineSizeV2.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/FidlType/runtimeType.md
+  - title: FidlUnrecognizedTransportErrorError
+    path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError-class.md
+    section:
+    - heading: Constructors
+    - title: FidlUnrecognizedTransportErrorError
+      path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError/FidlUnrecognizedTransportErrorError.md
+    - heading: Methods
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError/toString.md
+    - heading: Properties
+    - title: code
+      path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError/code.md
+    - title: message
+      path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError/message.md
+    - title: transportErr
+      path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError/transportErr.md
   - title: Float32Type
     path: /reference/dart/package-fidl_fidl/Float32Type-class.md
     section:
@@ -646,6 +664,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/IncomingMessage/ordinal.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/IncomingMessage/runtimeType.md
+    - title: strictness
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/strictness.md
     - title: txid
       path: /reference/dart/package-fidl_fidl/IncomingMessage/txid.md
     - title: wireFormat
@@ -1035,6 +1055,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/OutgoingMessage/ordinal.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/OutgoingMessage/runtimeType.md
+    - title: strictness
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/strictness.md
     - title: txid
       path: /reference/dart/package-fidl_fidl/OutgoingMessage/txid.md
     - title: wireFormat
@@ -1426,6 +1448,44 @@ toc:
       path: /reference/dart/package-fidl_fidl/UnionType/members.md
     - title: resource
       path: /reference/dart/package-fidl_fidl/UnionType/resource.md
+  - title: UnknownEvent
+    path: /reference/dart/package-fidl_fidl/UnknownEvent-class.md
+    section:
+    - heading: Constructors
+    - title: UnknownEvent
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/UnknownEvent.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/hashCode.md
+    - title: ordinal
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/ordinal.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/runtimeType.md
+  - title: UnknownMethodException
+    path: /reference/dart/package-fidl_fidl/UnknownMethodException-class.md
+    section:
+    - heading: Constructors
+    - title: UnknownMethodException
+      path: /reference/dart/package-fidl_fidl/UnknownMethodException/UnknownMethodException.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/UnknownMethodException/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/UnknownMethodException/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/UnknownMethodException/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/UnknownMethodException/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/UnknownMethodException/runtimeType.md
   - title: UnknownRawData
     path: /reference/dart/package-fidl_fidl/UnknownRawData-class.md
     section:
@@ -1503,6 +1563,23 @@ toc:
     - title: rights
       path: /reference/dart/package-fidl_fidl/VmoType/rights.md
   - heading: Enums
+  - title: CallStrictness
+    path: /reference/dart/package-fidl_fidl/CallStrictness.md
+    section:
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/CallStrictness/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/CallStrictness/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/CallStrictness/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/CallStrictness/hashCode.md
+    - title: index
+      path: /reference/dart/package-fidl_fidl/CallStrictness/index.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/CallStrictness/runtimeType.md
   - title: EnvelopeContentLocation
     path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation.md
     section:
@@ -1607,6 +1684,10 @@ toc:
     path: /reference/dart/package-fidl_fidl/performCtrlWithExceptionHandling.md
   - title: performWithExceptionHandling
     path: /reference/dart/package-fidl_fidl/performWithExceptionHandling.md
+  - title: strictnessFromFlags
+    path: /reference/dart/package-fidl_fidl/strictnessFromFlags.md
+  - title: strictnessToFlags
+    path: /reference/dart/package-fidl_fidl/strictnessToFlags.md
   - heading: Top-level Constants
   - title: epitaphOrdinal
     path: /reference/dart/package-fidl_fidl/epitaphOrdinal-constant.md
@@ -1628,6 +1709,8 @@ toc:
     path: /reference/dart/package-fidl_fidl/kMagicNumberInitial-constant.md
   - title: kMaxCount
     path: /reference/dart/package-fidl_fidl/kMaxCount-constant.md
+  - title: kMessageDyanmicFlagOffset
+    path: /reference/dart/package-fidl_fidl/kMessageDyanmicFlagOffset-constant.md
   - title: kMessageFlagOffset
     path: /reference/dart/package-fidl_fidl/kMessageFlagOffset-constant.md
   - title: kMessageHeaderSize
