@@ -27,14 +27,9 @@ __Options:__
                     available formats: "json"
   -t, --target      apply operations across single or multiple targets
   -T, --timeout     override default proxy timeout
-  -l, --log-level   sets the log level for ffx output. This can be set to
-                    anything supported by `simplelog::LevelFilter`, which
-                    includes "Off", "Error", "Warn", "Info", "Debug", "Trace",
-                    in order of verbosity. If set to "Info", for example, this
-                    will print everything else behind it in verbosity, which
-                    includes "Warn", and "Error". This can be set in `ffx
-                    config` under "log.level" if you wish to preserve this
-                    between `ffx` invocations.
+  -l, --log-level   sets the log level for ffx output (default = Debug). Other
+                    possible values are Info, Error, Warn, and Trace. Can be
+                    persisted via log.level config setting.
   -v, --verbose     logs ffx output to stdio according to log level
   --help            display usage information
 
