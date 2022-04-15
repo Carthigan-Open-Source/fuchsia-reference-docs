@@ -1084,6 +1084,155 @@ TEE, as the plumbing goes from the bootloader to the TEE.  However, this
 protocol intentionally doesn't care which heaps are dynamically-allocated
 and which are fixed-location.</p>
 
+### AddSecureHeapPhysicalRange {#SecureMem.AddSecureHeapPhysicalRange}
+
+<p>This request from sysmem to the securemem driver conveys a physical
+range to add, for a heap whose physical range(s) are set up via
+sysmem.</p>
+<p>Only sysmem can call this because only sysmem is handed the client end
+of a FIDL channel serving this protocol, via RegisterSecureMem().  The
+securemem driver is the server end of this protocol.</p>
+<p>The securemem driver must configure all the covered offsets as protected
+before responding to this message with success.</p>
+<p>On failure, the securemem driver must ensure the protected range was not
+created.</p>
+<p>Sysmem must only call this up to once if dynamic_protection_ranges
+false.</p>
+<p>If dynamic_protection_ranges is true, sysmem can call this multiple
+times as long as the current number of ranges never exceeds
+max_protected_range_count.</p>
+<p>The caller must not attempt to add a range that matches an
+already-existing range.  Added ranges can overlap each other as long as
+no two ranges match exactly.</p>
+<p>Errors:</p>
+<ul>
+<li>ZX_ERR_BAD_STATE - called more than once when
+!dynamic_protection_ranges.  Adding a heap that would cause overall
+heap count to exceed max_protected_range_count.</li>
+<li>ZX_ERR_INVALID_ARGS - unexpected heap, or range that doesn't conform
+to protected_range_granularity.</li>
+<li>ZX_ERR_INTERNAL - generic internal error (such as in communication
+with TEE which doesn't generate zx_status_t errors).</li>
+<li>other errors are possible, such as from communication failures or
+server propagation of zx_status_t failures.</li>
+</ul>
+
+#### Request {#SecureMem.AddSecureHeapPhysicalRange_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>heap_range</code></td>
+            <td>
+                <code><a class='link' href='#SecureHeapAndRange'>SecureHeapAndRange</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#SecureMem.AddSecureHeapPhysicalRange_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SecureMem_AddSecureHeapPhysicalRange_Result'>SecureMem_AddSecureHeapPhysicalRange_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### DeleteSecureHeapPhysicalRange {#SecureMem.DeleteSecureHeapPhysicalRange}
+
+<p>This request from sysmem to the securemem driver conveys a physical
+range to delete, for a heap whose physical range(s) are set up via
+sysmem.</p>
+<p>Only sysmem can call this because only sysmem is handed the client end
+of a FIDL channel serving this protocol, via RegisterSecureMem().  The
+securemem driver is the server end of this protocol.</p>
+<p>The securemem driver must configure all the covered offsets as not
+protected before responding to this message with success.</p>
+<p>On failure, the securemem driver must ensure the protected range was not
+deleted.</p>
+<p>Sysmem must not call this if dynamic_protection_ranges false.</p>
+<p>If dynamic_protection_ranges is true, sysmem can call this repeatedly,
+on various ranges that exist at the time of the call.</p>
+<p>If any portion of the range being deleted is not also covered by another
+protected range, then any ongoing DMA to any part of the entire range
+may be interrupted / may fail, potentially in a way that's disruptive to
+the entire system (bus lockup or similar, depending on device details).
+Therefore, the caller must ensure that no ongoing DMA is occurring to
+any portion of the range being deleted, unless the caller has other
+active ranges covering every block of the range being deleted.  Ongoing
+DMA to/from blocks outside the range being deleted is never impacted by
+the deletion.</p>
+<p>Errors:</p>
+<ul>
+<li>ZX_ERR_BAD_STATE - called when !dynamic_protection_ranges.</li>
+<li>ZX_ERR_INVALID_ARGS - unexpected heap, or range that doesn't conform
+to protected_range_granularity.</li>
+<li>ZX_ERR_INTERNAL - generic internal error (such as in communication
+with TEE which doesn't generate zx_status_t errors).</li>
+<li>ZX_ERR_NOT_FOUND - the specified range is not found.</li>
+<li>other errors are possible, such as from communication failures or
+server propagation of zx_status_t failures.</li>
+</ul>
+
+#### Request {#SecureMem.DeleteSecureHeapPhysicalRange_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>heap_range</code></td>
+            <td>
+                <code><a class='link' href='#SecureHeapAndRange'>SecureHeapAndRange</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#SecureMem.DeleteSecureHeapPhysicalRange_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SecureMem_DeleteSecureHeapPhysicalRange_Result'>SecureMem_DeleteSecureHeapPhysicalRange_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### GetPhysicalSecureHeapProperties {#SecureMem.GetPhysicalSecureHeapProperties}
+
+<p>This request from sysmem to the securemem driver gets the properties of
+a protected/secure heap.</p>
+
+#### Request {#SecureMem.GetPhysicalSecureHeapProperties_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>heap</code></td>
+            <td>
+                <code><a class='link' href='#HeapType'>HeapType</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#SecureMem.GetPhysicalSecureHeapProperties_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SecureMem_GetPhysicalSecureHeapProperties_Result'>SecureMem_GetPhysicalSecureHeapProperties_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetPhysicalSecureHeaps {#SecureMem.GetPhysicalSecureHeaps}
 
 <p>Gets the physical address and length of any secure heap whose physical
@@ -1122,59 +1271,113 @@ server propagation of zx_status_t failures</li>
         </tr>
 </table>
 
-### SetPhysicalSecureHeaps {#SecureMem.SetPhysicalSecureHeaps}
+### ModifySecureHeapPhysicalRange {#SecureMem.ModifySecureHeapPhysicalRange}
 
-<p>This request from sysmem to the securemem driver lets the TEE know the
-physical memory address and length of any secure heap whose location is
-configured/established via sysmem.</p>
+<p>This request from sysmem to the securemem driver conveys a physical
+range to modify and its new base and length, for a heap whose physical
+range(s) are set up via sysmem.</p>
 <p>Only sysmem can call this because only sysmem is handed the client end
 of a FIDL channel serving this protocol, via RegisterSecureMem().  The
 securemem driver is the server end of this protocol.</p>
-<p>Presently, these physical ranges will be dynamically-allocated by sysmem
-early during boot.</p>
-<p>The heap ID is included in case that's relevant to the securemem driver,
-for more informative log messages, and for consistency with
-GetPhysicalSecureHeaps().</p>
-<p>The securemem driver must configure all the provided ranges as secure
-with the TEE before responding to this message with success.</p>
-<p>For heaps configured via sysmem, both the HeapType and heap location are
-configured via sysmem, and ZX_ERR_INVALID_ARGS will be the result if the
-securemem driver determines that the number of heaps or HeapType(s) are
-not what's supported by the securemem driver.  Typically these aspects
-are essentially fixed for a given device, so this error would typically
-imply a configuration or plumbing problem.</p>
-<p>Sysmem should only call this once.</p>
+<p>The securemem driver must configure the range to cover only the new
+offsets before responding to this message with success.</p>
+<p>On failure, the securemem driver must ensure the range was not changed.</p>
+<p>Sysmem must not call this if dynamic_protection_ranges false.  Sysmem
+must not call this if !is_mod_protected_range_available.</p>
+<p>If dynamic_protection_ranges is true, sysmem can call this repeatedly,
+on various ranges that exist at the time of the call.</p>
+<p>The range must only be modified at one end or the other, but not both.
+If the range is getting shorter, and the un-covered blocks are not
+covered by other active ranges, any ongoing DMA to the entire range
+that's geting shorter may fail in a way that disrupts the entire system
+(bus lockup or similar), so the caller must ensure that no DMA is
+ongoing to any portion of a range that is getting shorter, unless the
+blocks being un-covered by the modification to this range are all
+covered by other active ranges, in which case no disruption to ongoing
+DMA will occur.</p>
+<p>If a range is modified to become &lt;= zero length, the range is deleted.</p>
 <p>Errors:</p>
 <ul>
-<li>ZX_ERR_BAD_STATE - called more than once</li>
-<li>ZX_ERR_INVALID_ARGS - unexpected heap count or unexpected heap</li>
+<li>ZX_ERR_BAD_STATE - called when !dynamic_protection_ranges.</li>
+<li>ZX_ERR_INVALID_ARGS - unexpected heap, or old_range or new_range
+that doesn't conform to protected_range_granularity, or old_range
+and new_range differ in both begin and end (disallowed).</li>
 <li>ZX_ERR_INTERNAL - generic internal error (such as in communication
 with TEE which doesn't generate zx_status_t errors).</li>
+<li>ZX_ERR_NOT_FOUND - the specified range is not found.</li>
 <li>other errors are possible, such as from communication failures or
-server propagation of zx_status_t failures</li>
+server propagation of zx_status_t failures.</li>
 </ul>
 
-#### Request {#SecureMem.SetPhysicalSecureHeaps_Request}
+#### Request {#SecureMem.ModifySecureHeapPhysicalRange_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>heaps</code></td>
+            <td><code>range_modification</code></td>
             <td>
-                <code><a class='link' href='#PhysicalSecureHeaps'>PhysicalSecureHeaps</a></code>
+                <code><a class='link' href='#SecureHeapAndRangeModification'>SecureHeapAndRangeModification</a></code>
             </td>
         </tr>
 </table>
 
 
-#### Response {#SecureMem.SetPhysicalSecureHeaps_Response}
+#### Response {#SecureMem.ModifySecureHeapPhysicalRange_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#SecureMem_SetPhysicalSecureHeaps_Result'>SecureMem_SetPhysicalSecureHeaps_Result</a></code>
+                <code><a class='link' href='#SecureMem_ModifySecureHeapPhysicalRange_Result'>SecureMem_ModifySecureHeapPhysicalRange_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+### ZeroSubRange {#SecureMem.ZeroSubRange}
+
+<p>Zero a sub-range of a currently-existing physical range added via
+AddSecureHeapPhysicalRange().  The sub-range must be fully covered by
+exactly one physical range, and must not overlap with any other
+physical range.</p>
+<p>is_covering_range_explicit - When true, the covering range must be one
+of the ranges explicitly created via AddSecureHeapPhysicalRange(),
+possibly modified since.  When false, the covering range must not
+be one of the ranges explicitly created via
+AddSecureHeapPhysicalRange(), but the covering range must exist as
+a covering range not created via AddSecureHeapPhysicalRange().  The
+covering range is typically the entire physical range (or a range
+which covers even more) of a heap configured by the TEE and whose
+configuration is conveyed to sysmem via GetPhysicalSecureHeaps().</p>
+<p>Ongoing DMA is not disrupted by this request.</p>
+
+#### Request {#SecureMem.ZeroSubRange_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>is_covering_range_explicit</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>heap_range</code></td>
+            <td>
+                <code><a class='link' href='#SecureHeapAndRange'>SecureHeapAndRange</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#SecureMem.ZeroSubRange_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SecureMem_ZeroSubRange_Result'>SecureMem_ZeroSubRange_Result</a></code>
             </td>
         </tr>
 </table>
@@ -2249,65 +2452,6 @@ Defaults to 1 if not specified.</p>
         </tr>
 </table>
 
-### PhysicalSecureHeap  {#PhysicalSecureHeap data-text="PhysicalSecureHeap"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=91)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="PhysicalSecureHeap.heap">
-            <td><code>heap</code></td>
-            <td>
-                <code><a class='link' href='#HeapType'>HeapType</a></code>
-            </td>
-            <td><p>This must be a HeapType that is secure/protected.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="PhysicalSecureHeap.physical_address">
-            <td><code>physical_address</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Must be at least PAGE_SIZE aligned.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="PhysicalSecureHeap.size_bytes">
-            <td><code>size_bytes</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Must be at least PAGE_SIZE aligned.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### PhysicalSecureHeaps  {#PhysicalSecureHeaps data-text="PhysicalSecureHeaps"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=107)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="PhysicalSecureHeaps.heaps_count">
-            <td><code>heaps_count</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Must be &lt;= MAX_HEAPS_COUNT.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="PhysicalSecureHeaps.heaps">
-            <td><code>heaps</code></td>
-            <td>
-                <code>[32]</code>
-            </td>
-            <td><p>Only the first heaps_count are meaningful.  The rest are ignored.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### PixelFormat  {#PixelFormat data-text="PixelFormat"}
 *Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=11)*
 <p>Describes how the pixels within an image are represented.
@@ -2344,6 +2488,31 @@ Parametric pixel formats may require additional properties.</p>
         </tr>
 </table>
 
+### SecureMem_AddSecureHeapPhysicalRange_Response  {#SecureMem_AddSecureHeapPhysicalRange_Response data-text="SecureMem_AddSecureHeapPhysicalRange_Response"}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=97)*
+
+&lt;EMPTY&gt;
+
+### SecureMem_DeleteSecureHeapPhysicalRange_Response  {#SecureMem_DeleteSecureHeapPhysicalRange_Response data-text="SecureMem_DeleteSecureHeapPhysicalRange_Response"}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=139)*
+
+&lt;EMPTY&gt;
+
+### SecureMem_GetPhysicalSecureHeapProperties_Response  {#SecureMem_GetPhysicalSecureHeapProperties_Response data-text="SecureMem_GetPhysicalSecureHeapProperties_Response"}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=56)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="SecureMem_GetPhysicalSecureHeapProperties_Response.properties">
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#SecureHeapProperties'>SecureHeapProperties</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### SecureMem_GetPhysicalSecureHeaps_Response  {#SecureMem_GetPhysicalSecureHeaps_Response data-text="SecureMem_GetPhysicalSecureHeaps_Response"}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=48)*
 
@@ -2352,15 +2521,20 @@ Parametric pixel formats may require additional properties.</p>
         <tr id="SecureMem_GetPhysicalSecureHeaps_Response.heaps">
             <td><code>heaps</code></td>
             <td>
-                <code><a class='link' href='#PhysicalSecureHeaps'>PhysicalSecureHeaps</a></code>
+                <code><a class='link' href='#SecureHeapsAndRanges'>SecureHeapsAndRanges</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### SecureMem_SetPhysicalSecureHeaps_Response  {#SecureMem_SetPhysicalSecureHeaps_Response data-text="SecureMem_SetPhysicalSecureHeaps_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=88)*
+### SecureMem_ModifySecureHeapPhysicalRange_Response  {#SecureMem_ModifySecureHeapPhysicalRange_Response data-text="SecureMem_ModifySecureHeapPhysicalRange_Response"}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=184)*
+
+&lt;EMPTY&gt;
+
+### SecureMem_ZeroSubRange_Response  {#SecureMem_ZeroSubRange_Response data-text="SecureMem_ZeroSubRange_Response"}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=205)*
 
 &lt;EMPTY&gt;
 
@@ -2782,8 +2956,288 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 </table>
 
 
+## **TABLES**
+
+### SecureHeapAndRange  {#SecureHeapAndRange data-text="SecureHeapAndRange"}
+
+
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=280)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SecureHeapAndRange.heap">
+<td><h3 id="SecureHeapAndRange.heap" class="add-link hide-from-toc">1</h3></td>
+            <td><code>heap</code></td>
+            <td>
+                <code><a class='link' href='#HeapType'>HeapType</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SecureHeapAndRange.range">
+<td><h3 id="SecureHeapAndRange.range" class="add-link hide-from-toc">2</h3></td>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#SecureHeapRange'>SecureHeapRange</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SecureHeapAndRangeModification  {#SecureHeapAndRangeModification data-text="SecureHeapAndRangeModification"}
+
+
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=285)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SecureHeapAndRangeModification.heap">
+<td><h3 id="SecureHeapAndRangeModification.heap" class="add-link hide-from-toc">1</h3></td>
+            <td><code>heap</code></td>
+            <td>
+                <code><a class='link' href='#HeapType'>HeapType</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SecureHeapAndRangeModification.old_range">
+<td><h3 id="SecureHeapAndRangeModification.old_range" class="add-link hide-from-toc">2</h3></td>
+            <td><code>old_range</code></td>
+            <td>
+                <code><a class='link' href='#SecureHeapRange'>SecureHeapRange</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SecureHeapAndRangeModification.new_range">
+<td><h3 id="SecureHeapAndRangeModification.new_range" class="add-link hide-from-toc">3</h3></td>
+            <td><code>new_range</code></td>
+            <td>
+                <code><a class='link' href='#SecureHeapRange'>SecureHeapRange</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SecureHeapAndRanges  {#SecureHeapAndRanges data-text="SecureHeapAndRanges"}
+
+
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=265)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SecureHeapAndRanges.heap">
+<td><h3 id="SecureHeapAndRanges.heap" class="add-link hide-from-toc">1</h3></td>
+            <td><code>heap</code></td>
+            <td>
+                <code><a class='link' href='#HeapType'>HeapType</a></code>
+            </td>
+            <td><p>This is which secure/protected heap.</p>
+</td>
+        </tr>
+        <tr id="SecureHeapAndRanges.ranges">
+<td><h3 id="SecureHeapAndRanges.ranges" class="add-link hide-from-toc">2</h3></td>
+            <td><code>ranges</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SecureHeapRange'>SecureHeapRange</a>&gt;[128]</code>
+            </td>
+            <td><p>The list of physical ranges.  This list must be sorted by
+physical_address (lower first), and must not have any overlapping
+ranges.  Ranges that are directly adjacent are allowed (not
+overlapping).</p>
+</td>
+        </tr>
+</table>
+
+### SecureHeapProperties  {#SecureHeapProperties data-text="SecureHeapProperties"}
+
+
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=208)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SecureHeapProperties.heap">
+<td><h3 id="SecureHeapProperties.heap" class="add-link hide-from-toc">1</h3></td>
+            <td><code>heap</code></td>
+            <td>
+                <code><a class='link' href='#HeapType'>HeapType</a></code>
+            </td>
+            <td><p>The HeapType is repeated here for convenience.</p>
+</td>
+        </tr>
+        <tr id="SecureHeapProperties.dynamic_protection_ranges">
+<td><h3 id="SecureHeapProperties.dynamic_protection_ranges" class="add-link hide-from-toc">2</h3></td>
+            <td><code>dynamic_protection_ranges</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, more than one call to SetPhysicalSecureHeap() for the same
+heap is allowed.  If false, only one SetPhyscialSecureHeap() call is
+allowed, and no calls to DeleteSecureHeapPhysicalRange() or
+ModifySecureHeapPhysicalRange() are allowed.  Even when this is false,
+the SecureMem server (driver) is still responsible for de-protecting
+just before warm reboot if protected ranges would not otherwise be
+cleaned up during a warm reboot.</p>
+</td>
+        </tr>
+        <tr id="SecureHeapProperties.protected_range_granularity">
+<td><h3 id="SecureHeapProperties.protected_range_granularity" class="add-link hide-from-toc">3</h3></td>
+            <td><code>protected_range_granularity</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The granularity of protection ranges.  If the granularity of start is
+different than granularity of end or length, then this is the max
+granularity value among those values.</p>
+<p>This must be a power of 2.  The client must not request ranges that
+specify smaller granularity.</p>
+<p>This must be at least zx_system_page_size() even if the HW can do
+smaller granularity.</p>
+</td>
+        </tr>
+        <tr id="SecureHeapProperties.max_protected_range_count">
+<td><h3 id="SecureHeapProperties.max_protected_range_count" class="add-link hide-from-toc">4</h3></td>
+            <td><code>max_protected_range_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The SecureMem server should not count reserved ranges that the SecureMem
+server uses internally to get from range set A to range set B, if the
+SecureMem server needs to do any emulation of that sort.  Normally such
+emulation by the SecureMem server is unnecessary.  If any ranges are
+reserved by the SecureMem server, those reserved ranges are not
+available for use by the SecureMem client.</p>
+<p>If the number of ranges is limited only by available memory, it's ok for
+the SecureMem server to report 0xFFFFFFFFFFFFFFFF for this value.  The
+field must still be set.  As usual, the SecureMem server should ensure
+that SetPhysicalSecureHeapRanges() succeeds or fails atomically (either
+fully updates or rolls back before completing).</p>
+</td>
+        </tr>
+        <tr id="SecureHeapProperties.is_mod_protected_range_available">
+<td><h3 id="SecureHeapProperties.is_mod_protected_range_available" class="add-link hide-from-toc">5</h3></td>
+            <td><code>is_mod_protected_range_available</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Iff true, ModifySecureHeapPhysicalRange() is implemented.  Calling
+ModifySecureHeapPhysicalRange() when is_mod_protected_range_available
+is false is prohibited.  Don't attempt to detect availability of
+ModifySecureHeapPhysicalRange() by calling it to see if it fails; it
+may ZX_PANIC().</p>
+</td>
+        </tr>
+</table>
+
+### SecureHeapRange  {#SecureHeapRange data-text="SecureHeapRange"}
+
+
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=257)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SecureHeapRange.physical_address">
+<td><h3 id="SecureHeapRange.physical_address" class="add-link hide-from-toc">1</h3></td>
+            <td><code>physical_address</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Must be aligned to at least heap_range_granularity.</p>
+</td>
+        </tr>
+        <tr id="SecureHeapRange.size_bytes">
+<td><h3 id="SecureHeapRange.size_bytes" class="add-link hide-from-toc">2</h3></td>
+            <td><code>size_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Must be aligned to at least heap_range_granularity.</p>
+</td>
+        </tr>
+</table>
+
+### SecureHeapsAndRanges  {#SecureHeapsAndRanges data-text="SecureHeapsAndRanges"}
+
+
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=276)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="SecureHeapsAndRanges.heaps">
+<td><h3 id="SecureHeapsAndRanges.heaps" class="add-link hide-from-toc">1</h3></td>
+            <td><code>heaps</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SecureHeapAndRanges'>SecureHeapAndRanges</a>&gt;[32]</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 
 ## **UNIONS**
+
+### SecureMem_AddSecureHeapPhysicalRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_AddSecureHeapPhysicalRange_Result data-text="SecureMem_AddSecureHeapPhysicalRange_Result"}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=97)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SecureMem_AddSecureHeapPhysicalRange_Result.response">
+<td><h3 id="SecureMem_AddSecureHeapPhysicalRange_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SecureMem_AddSecureHeapPhysicalRange_Response'>SecureMem_AddSecureHeapPhysicalRange_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SecureMem_AddSecureHeapPhysicalRange_Result.err">
+<td><h3 id="SecureMem_AddSecureHeapPhysicalRange_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SecureMem_DeleteSecureHeapPhysicalRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_DeleteSecureHeapPhysicalRange_Result data-text="SecureMem_DeleteSecureHeapPhysicalRange_Result"}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=139)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SecureMem_DeleteSecureHeapPhysicalRange_Result.response">
+<td><h3 id="SecureMem_DeleteSecureHeapPhysicalRange_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SecureMem_DeleteSecureHeapPhysicalRange_Response'>SecureMem_DeleteSecureHeapPhysicalRange_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SecureMem_DeleteSecureHeapPhysicalRange_Result.err">
+<td><h3 id="SecureMem_DeleteSecureHeapPhysicalRange_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SecureMem_GetPhysicalSecureHeapProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_GetPhysicalSecureHeapProperties_Result data-text="SecureMem_GetPhysicalSecureHeapProperties_Result"}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=56)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SecureMem_GetPhysicalSecureHeapProperties_Result.response">
+<td><h3 id="SecureMem_GetPhysicalSecureHeapProperties_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SecureMem_GetPhysicalSecureHeapProperties_Response'>SecureMem_GetPhysicalSecureHeapProperties_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SecureMem_GetPhysicalSecureHeapProperties_Result.err">
+<td><h3 id="SecureMem_GetPhysicalSecureHeapProperties_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### SecureMem_GetPhysicalSecureHeaps_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_GetPhysicalSecureHeaps_Result data-text="SecureMem_GetPhysicalSecureHeaps_Result"}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=48)*
@@ -2807,20 +3261,42 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
         </tr>
 </table>
 
-### SecureMem_SetPhysicalSecureHeaps_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_SetPhysicalSecureHeaps_Result data-text="SecureMem_SetPhysicalSecureHeaps_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=88)*
+### SecureMem_ModifySecureHeapPhysicalRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_ModifySecureHeapPhysicalRange_Result data-text="SecureMem_ModifySecureHeapPhysicalRange_Result"}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=184)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="SecureMem_SetPhysicalSecureHeaps_Result.response">
-<td><h3 id="SecureMem_SetPhysicalSecureHeaps_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="SecureMem_ModifySecureHeapPhysicalRange_Result.response">
+<td><h3 id="SecureMem_ModifySecureHeapPhysicalRange_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#SecureMem_SetPhysicalSecureHeaps_Response'>SecureMem_SetPhysicalSecureHeaps_Response</a></code>
+                <code><a class='link' href='#SecureMem_ModifySecureHeapPhysicalRange_Response'>SecureMem_ModifySecureHeapPhysicalRange_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="SecureMem_SetPhysicalSecureHeaps_Result.err">
-<td><h3 id="SecureMem_SetPhysicalSecureHeaps_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="SecureMem_ModifySecureHeapPhysicalRange_Result.err">
+<td><h3 id="SecureMem_ModifySecureHeapPhysicalRange_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### SecureMem_ZeroSubRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_ZeroSubRange_Result data-text="SecureMem_ZeroSubRange_Result"}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=205)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="SecureMem_ZeroSubRange_Result.response">
+<td><h3 id="SecureMem_ZeroSubRange_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SecureMem_ZeroSubRange_Response'>SecureMem_ZeroSubRange_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="SecureMem_ZeroSubRange_Result.err">
+<td><h3 id="SecureMem_ZeroSubRange_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3172,9 +3648,17 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
             <td></td>
         </tr>
         <tr id="MAX_HEAPS_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=104">MAX_HEAPS_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=254">MAX_HEAPS_COUNT</a></td>
                 <td>
                     <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+        <tr id="MAX_RANGES_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=255">MAX_RANGES_COUNT</a></td>
+                <td>
+                    <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
