@@ -14289,7 +14289,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx triage
+Usage: ffx triage [--config <config...>] [--data <data>] [--tag <tag...>] [--exclude-tag <exclude-tag...>]
 
 Analyze Logs and Inspect in snapshots to find problems.
 
@@ -14299,6 +14299,10 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --config          path to config file or dir
+  --data            path to snapshot.zip or uncompressed dir
+  --tag             adds an action tags to include
+  --exclude-tag     adds an action tags to exclude
   --help            display usage information
 
 ```
