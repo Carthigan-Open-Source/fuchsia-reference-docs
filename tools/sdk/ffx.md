@@ -10403,7 +10403,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundle create -t <types> -p <packages> -i <images> [-m <multiboot-bin>] [-d <device-name>] [-k <disk-image>] [-z <zbi>] -b <build-info> [-f <flash-manifest>] [-o <out>]
+Usage: ffx product-bundle create -t <types> -p <packages> -i <images> [-m <multiboot-bin>] [-d <device-name>] -b <build-info> [-f <flash-manifest>] [-o <out>]
 
 Create product bundle manifest file.
 
@@ -10419,12 +10419,10 @@ __Options:__
   -m, --multiboot-bin
                     path to multiboot.bin file.
   -d, --device-name device_spec name.
-  -k, --disk-image  path to fvm.blk file.
-  -z, --zbi         path to fuchsia.zbi file.
   -b, --build-info  path to build_info.json file.
   -f, --flash-manifest
                     path to flash manifest file.
-  -o, --out         path to output product_bundle.json.
+  -o, --out         path to output directory.
   --help            display usage information
 
 ```
