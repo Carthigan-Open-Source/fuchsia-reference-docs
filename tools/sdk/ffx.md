@@ -1753,7 +1753,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug connect [<zxdb_args...>]
+Usage: ffx debug connect [<zxdb_args...>] [--debugger <debugger>]
 
 start the debugger and connect to the target
 
@@ -1767,6 +1767,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --debugger        start zxdb in another debugger. Valid options are lldb
+                    (preferred) and gdb.
   --help            display usage information
 
 ```
