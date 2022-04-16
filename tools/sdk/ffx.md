@@ -10,7 +10,7 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [-t <target>] [-T <timeout>] [-l <log-level>] [-v] [<command>] [<args>]
+Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--stamp <stamp>] [-t <target>] [-T <timeout>] [-l <log-level>] [-v] [<command>] [<args>]
 
 Fuchsia's developer tool
 
@@ -25,6 +25,8 @@ __Options:__
                     (file path)
   --machine         produce output for a machine in the specified format;
                     available formats: "json"
+  --stamp           create a stamp file at the given path containing the exit
+                    code
   -t, --target      apply operations across single or multiple targets
   -T, --timeout     override default proxy timeout
   -l, --log-level   sets the log level for ffx output (default = Debug). Other
