@@ -144,7 +144,6 @@ Command | Category | Description
 [cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug.md) | generate a report of CPU stats from a snapshot
 [dart-remote-test](cmd/dart-remote-test.md) | [Test](test.md) | runs a single remote test target through //scripts/run-dart-action.py
 [debug](cmd/debug.md) | [Run, inspect and debug](run_inspect_and_debug.md) | run the debug agent on target and connect to it with zxdb
-[delta](cmd/delta.md) | [Software delivery](software_delivery.md) | compare all built Fuchsia packages with a prior package snapshot
 [dis](cmd/dis.md) | [Diagnostic](diagnostic.md) | Dumps disassembly for binaries from the build.
 [disk-extract-serial-log](cmd/disk-extract-serial-log.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Extract disk image from serial logs.
 [exec-host-tests](cmd/exec-host-tests.md) | [Test](test.md) | 
@@ -190,7 +189,6 @@ Command | Category | Description
 [rustdoc](cmd/rustdoc.md) | [Documentation](documentation.md) | generate documentation for Rust code
 [rustfmt](cmd/rustfmt.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment
 [rustfmt](cmd/rustfmt.md) | [Source tree](source_tree.md) | format Rust code
-[save-package-stats](cmd/save-package-stats.md) | [Software delivery](software_delivery.md) | take a snapshot of all built Fuchsia packages
 [screenshot](cmd/screenshot.md) | [Device management](device_management.md) | takes a screenshot and copies it to the host
 [scrutiny](cmd/scrutiny.md) | [Run, inspect and debug](run_inspect_and_debug.md) | An extensible security auditing framework and toolkit for Fuchsia.
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree.md) | configure jiri to manage a specific petal

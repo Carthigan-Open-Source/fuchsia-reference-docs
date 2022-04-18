@@ -31,8 +31,6 @@ toc:
   path: /reference/tools/fx/cmd/update.md
 - title: "update-if-in-base"
   path: /reference/tools/fx/cmd/update-if-in-base.md
-- title: "delta"
-  path: /reference/tools/fx/cmd/delta.md
 - title: "force-ota-from-devhost"
   path: /reference/tools/fx/cmd/force-ota-from-devhost.md
 - title: "gc"
@@ -41,8 +39,6 @@ toc:
   path: /reference/tools/fx/cmd/mkinstaller.md
 - title: "remove-update-source"
   path: /reference/tools/fx/cmd/remove-update-source.md
-- title: "save-package-stats"
-  path: /reference/tools/fx/cmd/save-package-stats.md
 - title: "show-package"
   path: /reference/tools/fx/cmd/show-package.md
 - title: "unarchive-package"

@@ -18,11 +18,9 @@ Command | Description
 [serve-updates](cmd/serve-updates.md) | start the update server and attach to a running fuchsia device
 [update](cmd/update.md) | DEPRECATED! [deprecated] alias for fx ota
 [update-if-in-base](cmd/update-if-in-base.md) | check if packages are in base and update the device if needed
-[delta](cmd/delta.md) | compare all built Fuchsia packages with a prior package snapshot
 [force-ota-from-devhost](cmd/force-ota-from-devhost.md) | force an Over The Air system update from devhost (reboots!)
 [gc](cmd/gc.md) | garbage collect packages on the target (reboots!)
 [mkinstaller](cmd/mkinstaller.md) | make a Fuchsia installer image
 [remove-update-source](cmd/remove-update-source.md) | deregisters dev host as target's update source
-[save-package-stats](cmd/save-package-stats.md) | take a snapshot of all built Fuchsia packages
 [show-package](cmd/show-package.md) | lists package contents
 [unarchive-package](cmd/unarchive-package.md) | unarchive a Fuchsia package archive in FAR format
