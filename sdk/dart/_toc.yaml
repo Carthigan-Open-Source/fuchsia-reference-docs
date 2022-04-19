@@ -2975,37 +2975,6 @@ toc:
     path: /reference/dart/package-fuchsia_vfs_vfs/WriteFn.md
   - title: WriteFnStr
     path: /reference/dart/package-fuchsia_vfs_vfs/WriteFnStr.md
-- heading: fuchsia_webview_flutter
-- title: webview
-  path: /reference/dart/package-fuchsia_webview_flutter_webview/package-fuchsia_webview_flutter_webview-library.md
-  section:
-  - heading: Classes
-  - title: FuchsiaWebView
-    path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView-class.md
-    section:
-    - heading: Constructors
-    - title: FuchsiaWebView
-      path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/FuchsiaWebView.md
-    - title: FuchsiaWebView.create
-      path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/FuchsiaWebView.create.md
-    - heading: Methods
-    - title: build
-      path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/build.md
-    - title: clearCookies
-      path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/clearCookies.md
-    - title: noSuchMethod
-      path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/noSuchMethod.md
-    - title: operator ==
-      path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/operator_equals.md
-    - title: toString
-      path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/toString.md
-    - heading: Properties
-    - title: fuchsiaWebServices
-      path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/fuchsiaWebServices.md
-    - title: hashCode
-      path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/hashCode.md
-    - title: runtimeType
-      path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/runtimeType.md
 - heading: zircon
 - title: zircon
   path: /reference/dart/zircon/zircon-library.md
