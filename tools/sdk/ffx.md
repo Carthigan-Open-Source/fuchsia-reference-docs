@@ -2845,7 +2845,9 @@ __Options:__
   --hidpi-scaling   enable pixel scaling on HiDPI devices. Defaults to true for
                     MacOS, false otherwise.
   -l, --log         store the emulator log at the provided filesystem path. By
-                    default, all output goes to stdout/stderr.
+                    default, all output goes to a log file in the emulator
+                    working directory. The path to this file is printed onscreen
+                    during start-up.
   -m, --monitor     launch the emulator in Qemu monitor console mode. See
                     https://qemu-project.gitlab.io/qemu/system/monitor.html for
                     more information on the Qemu monitor console.
@@ -2887,10 +2889,10 @@ Notes:
   The name provided here will be used for all later interactions to indicate
   which emulator to target. Emulator names must be unique.
   
-  The start command will compile all of the necessary configuration for an 
-  emulator, launch the emulator, and then store the configuration on disk for 
-  future reference. The configuration comes from the Product Bundle, which 
-  includes a virtual device specification and a start-up flag template. See 
+  The start command will compile all of the necessary configuration for an
+  emulator, launch the emulator, and then store the configuration on disk for
+  future reference. The configuration comes from the Product Bundle, which
+  includes a virtual device specification and a start-up flag template. See
   https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0100_product_metadata
   for more information.
 
