@@ -14089,7 +14089,9 @@ __Options:__
                     `test_args`, `--test-file`, `--test-filter`,
                     `--run-disabled`, `--parallel`, `--max-severity-logs` This
                     option is currently unstable and the format of the file is
-                    subject to change.
+                    subject to change. For current details, see test-list.json
+                    format at
+                    https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/src/lib/testing/test_list/
   --test-filter     test filter. Glob pattern for matching tests. Can be
                     specified multiple times to pass in multiple patterns. Tests
                     may be excluded by prepending a '-' to the glob pattern.
