@@ -5347,6 +5347,24 @@ drivers_documentation:
 - areas:
   - USB
   families: []
+  manufacturer: Designware
+  models: []
+  name: dwc3
+  path: //src/devices/usb/drivers/dwc3
+  short_description: Designware USB3.1 DCI driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families: []
+  manufacturer: Designware
+  models: []
+  name: dwc3
+  path: //src/devices/usb/drivers/dwc3
+  short_description: Designware USB3.1 DCI driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families: []
   manufacturer: AMLogic
   models:
   - S905D3
