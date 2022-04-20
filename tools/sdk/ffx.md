@@ -106,9 +106,9 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  register          register command
-  unregister        unregister command
-  connections       connections command
+  register          register a process with AGIS for tracing
+  unregister        unregister a process from AGIS
+  connections       list all connected processes
 
 ```
 
@@ -118,7 +118,7 @@ __Commands:__
 
 Usage: ffx agis connections
 
-connections command
+list all connected processes
 
 ```
 
@@ -136,7 +136,7 @@ __Options:__
 
 Usage: ffx agis register <process_id> <process_name>
 
-register command
+register a process with AGIS for tracing
 
 Positional Arguments:
   process_id        process ID
@@ -158,7 +158,7 @@ __Options:__
 
 Usage: ffx agis unregister <process_id>
 
-unregister command
+unregister a process from AGIS
 
 Positional Arguments:
   process_id        process ID
