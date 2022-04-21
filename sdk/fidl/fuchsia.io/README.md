@@ -430,9 +430,7 @@ should not return more than necessary.</li>
 ### GetFlags {#Directory.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#Directory.GetFlags_Request}
 
@@ -940,9 +938,7 @@ Supported flags which can be turned on / off:</p>
 <ul>
 <li><code>OpenFlags.APPEND</code></li>
 </ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#Directory.SetFlags_Request}
 
@@ -1381,9 +1377,7 @@ should not return more than necessary.</li>
 ### GetFlags {#Directory1.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#Directory1.GetFlags_Request}
 
@@ -1772,9 +1766,7 @@ Supported flags which can be turned on / off:</p>
 <ul>
 <li><code>OpenFlags.APPEND</code></li>
 </ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#Directory1.SetFlags_Request}
 
@@ -2882,9 +2874,7 @@ requested access rights.</p>
 ### GetFlags {#File.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#File.GetFlags_Request}
 
@@ -2892,34 +2882,6 @@ meant as an in-progress replacement.</p>
 
 
 #### Response {#File.GetFlags_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetFlagsDeprecatedUseNode {#File.GetFlagsDeprecatedUseNode}
-
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node.GetFlags</p>
-#### Request {#File.GetFlagsDeprecatedUseNode_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File.GetFlagsDeprecatedUseNode_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -3391,9 +3353,7 @@ Supported flags which can be turned on / off:</p>
 <ul>
 <li><code>OpenFlags.APPEND</code></li>
 </ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#File.SetFlags_Request}
 
@@ -3409,40 +3369,6 @@ meant as an in-progress replacement.</p>
 
 
 #### Response {#File.SetFlags_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetFlagsDeprecatedUseNode {#File.SetFlagsDeprecatedUseNode}
-
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OpenFlags.APPEND</code></li>
-</ul>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node.SetFlags</p>
-#### Request {#File.SetFlagsDeprecatedUseNode_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.SetFlagsDeprecatedUseNode_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -4024,9 +3950,7 @@ requested access rights.</p>
 ### GetFlags {#File1.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#File1.GetFlags_Request}
 
@@ -4034,34 +3958,6 @@ meant as an in-progress replacement.</p>
 
 
 #### Response {#File1.GetFlags_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetFlagsDeprecatedUseNode {#File1.GetFlagsDeprecatedUseNode}
-
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node.GetFlags</p>
-#### Request {#File1.GetFlagsDeprecatedUseNode_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File1.GetFlagsDeprecatedUseNode_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -4361,9 +4257,7 @@ Supported flags which can be turned on / off:</p>
 <ul>
 <li><code>OpenFlags.APPEND</code></li>
 </ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#File1.SetFlags_Request}
 
@@ -4379,40 +4273,6 @@ meant as an in-progress replacement.</p>
 
 
 #### Response {#File1.SetFlags_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetFlagsDeprecatedUseNode {#File1.SetFlagsDeprecatedUseNode}
-
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OpenFlags.APPEND</code></li>
-</ul>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node.SetFlags</p>
-#### Request {#File1.SetFlagsDeprecatedUseNode_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File1.SetFlagsDeprecatedUseNode_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -5459,9 +5319,7 @@ should not return more than necessary.</li>
 ### GetFlags {#Node.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#Node.GetFlags_Request}
 
@@ -5641,9 +5499,7 @@ Supported flags which can be turned on / off:</p>
 <ul>
 <li><code>OpenFlags.APPEND</code></li>
 </ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#Node.SetFlags_Request}
 
@@ -5981,9 +5837,7 @@ should not return more than necessary.</li>
 ### GetFlags {#Node1.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.
-This method has the same functionality as GetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#Node1.GetFlags_Request}
 
@@ -6163,9 +6017,7 @@ Supported flags which can be turned on / off:</p>
 <ul>
 <li><code>OpenFlags.APPEND</code></li>
 </ul>
-<p>This method does not require any rights.
-This method has the same functionality as SetFlags for File and is
-meant as an in-progress replacement.</p>
+<p>This method does not require any rights.</p>
 
 #### Request {#Node1.SetFlags_Request}
 
@@ -6766,7 +6618,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=244)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=240)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
