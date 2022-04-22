@@ -3120,7 +3120,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--no-color] [--show-metadata] [--clock <clock>] [--no-symbols] [--select <select...>] [<command>] [<args>]
+Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--clock <clock>] [--no-symbols] [--select <select...>] [<command>] [<args>]
 
 Display logs from a target device
 
@@ -3146,6 +3146,8 @@ __Options:__
                     timestamp: seconds since the target's boot time).
   --hide-tags       hide the tag field from output (does not exclude any log
                     messages)
+  --hide-file       hide the file and line number field from output (does not
+                    exclude any log messages)
   --no-color        disable coloring logs according to severity. Note that you
                     can permanently disable this with `ffx config set
                     log_cmd.color false`
