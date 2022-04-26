@@ -215,6 +215,8 @@ toc:
     path: /reference/fidl/fuchsia.sysmem
   - title: fuchsia.thermal
     path: /reference/fidl/fuchsia.thermal
+  - title: fuchsia.tracing.perfetto
+    path: /reference/fidl/fuchsia.tracing.perfetto
   - title: fuchsia.tracing.provider
     path: /reference/fidl/fuchsia.tracing.provider
   - title: fuchsia.ui.activity
