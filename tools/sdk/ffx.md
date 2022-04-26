@@ -2747,7 +2747,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--reuse] [-s <startup-timeout>] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--reuse] [-s <startup-timeout>] [-V]
 
 Start the Fuchsia emulator.
 
@@ -2796,6 +2796,13 @@ __Options:__
                     be presented to the user.
   --hidpi-scaling   enable pixel scaling on HiDPI devices. Defaults to true for
                     MacOS, false otherwise.
+  -c, --kernel-args experimental(for https://fxbug.dev/95278). Passes the given
+                    string to the emulator executable, appended after all other
+                    arguments (since duplicated values favor the later value).
+                    This means command-line values will override
+                    configuration-provided values for any of these kernel
+                    arguments. Can be repeated arbitrarily many times for
+                    multiple additional kernel arguments.
   -l, --log         store the emulator log at the provided filesystem path. By
                     default, all output goes to a log file in the emulator
                     working directory. The path to this file is printed onscreen
