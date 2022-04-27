@@ -67,27 +67,6 @@
 &lt;EMPTY&gt;
 
 
-## ImeVisibilityService {#ImeVisibilityService}
-*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=23)*
-<p>Onscreen keyboard containers connect to this to know when a keyboard
-should be shown or hidden.</p>
-
-### OnKeyboardVisibilityChanged {#ImeVisibilityService.OnKeyboardVisibilityChanged}
-
-
-
-#### Response {#ImeVisibilityService.OnKeyboardVisibilityChanged_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>visible</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr>
-</table>
-
 ## InputDevice {#InputDevice}
 *Defined in [fuchsia.ui.input/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_device_registry.fidl;l=19)*
 
