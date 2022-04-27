@@ -178,7 +178,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 ## **STRUCTS**
 
 ### MouseEventStreamInfo  {#MouseEventStreamInfo data-text="MouseEventStreamInfo"}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=155)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=168)*
 <p>The status of a mouse event stream, sent from server to client.</p>
 <p>Invariant: a client's mouse events are bracketed by
 <a class='link' href='#MouseViewStatus.ENTERED'>MouseViewStatus.ENTERED</a> and <a class='link' href='#MouseViewStatus.EXITED'>MouseViewStatus.EXITED</a>.</p>
@@ -432,7 +432,7 @@ interactions, as fingers engage and disengage with the display.</p>
 ### MouseViewStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MouseViewStatus data-text="MouseViewStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=164)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=177)*
 <p>A description of mouse event stream's relationship to this view.</p>
 
 <table>
@@ -772,6 +772,37 @@ coordinate system.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative horizontal scrolling displacement by detent.</p>
+</td>
+        </tr>
+        <tr id="MousePointerSample.scroll_v_physical_pixel">
+<td><h3 id="MousePointerSample.scroll_v_physical_pixel" class="add-link hide-from-toc">7</h3></td>
+            <td><code>scroll_v_physical_pixel</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>Recommended vertical scrolling displacement by physical pixel, it is
+computed with accelerator, detent / mm to pixel ratio, etc.</p>
+</td>
+        </tr>
+        <tr id="MousePointerSample.scroll_h_physical_pixel">
+<td><h3 id="MousePointerSample.scroll_h_physical_pixel" class="add-link hide-from-toc">8</h3></td>
+            <td><code>scroll_h_physical_pixel</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>Recommended horizontal scrolling displacement by physical pixel, it
+is computed with accelerator, detent / mm to pixel ratio, etc.</p>
+</td>
+        </tr>
+        <tr id="MousePointerSample.is_precision_scroll">
+<td><h3 id="MousePointerSample.is_precision_scroll" class="add-link hide-from-toc">9</h3></td>
+            <td><code>is_precision_scroll</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicated if the scroll event is from a precision scroll device (HI_RES
+mouse or touchpad). Clients may want to play interpolation animations
+on non precision scroll device for smooth scrolling.</p>
 </td>
         </tr>
         <tr id="MousePointerSample.pressed_buttons">

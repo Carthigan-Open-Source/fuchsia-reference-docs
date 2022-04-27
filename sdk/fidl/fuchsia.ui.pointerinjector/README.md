@@ -387,7 +387,7 @@ the current system).</p>
 ### Event  {#Event data-text="Event"}
 
 
-*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=72)*
+*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=85)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -485,6 +485,37 @@ system.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative horizontal scrolling displacement by detent.</p>
+</td>
+        </tr>
+        <tr id="PointerSample.scroll_v_physical_pixel">
+<td><h3 id="PointerSample.scroll_v_physical_pixel" class="add-link hide-from-toc">8</h3></td>
+            <td><code>scroll_v_physical_pixel</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>Recommended vertical scrolling displacement by physical pixel, it is
+computed with accelerator, detent / mm to pixel ratio, etc.</p>
+</td>
+        </tr>
+        <tr id="PointerSample.scroll_h_physical_pixel">
+<td><h3 id="PointerSample.scroll_h_physical_pixel" class="add-link hide-from-toc">9</h3></td>
+            <td><code>scroll_h_physical_pixel</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>Recommended horizontal scrolling displacement by physical pixel, it
+is computed with accelerator, detent / mm to pixel ratio, etc.</p>
+</td>
+        </tr>
+        <tr id="PointerSample.is_precision_scroll">
+<td><h3 id="PointerSample.is_precision_scroll" class="add-link hide-from-toc">10</h3></td>
+            <td><code>is_precision_scroll</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicated if the scroll event is from a precision scroll device (HI_RES
+mouse or touchpad). Clients may want to play interpolation animations
+on non precision scroll device for smooth scrolling.</p>
 </td>
         </tr>
         <tr id="PointerSample.pressed_buttons">
@@ -591,7 +622,7 @@ the viewport's position and size, relative to the target.</p>
 </table>
 
 ### Data [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Data data-text="Data"}
-*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=60)*
+*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector/event.fidl;l=73)*
 <p>A selection of FIFO data sent over the channel.
 Each data may have a different issuance policy.</p>
 <table>
