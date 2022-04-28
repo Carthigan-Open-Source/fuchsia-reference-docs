@@ -487,10 +487,6 @@ printable logs.</p>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="LOG_LEVEL_DEFAULT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=38">LOG_LEVEL_DEFAULT</a></td>
-                <td>
-                    <code>48</code>
-                </td>
-                <td><code>uint8</code></td>
             <td><p>Default log level used to initialize loggers.</p>
 </td>
         </tr>
