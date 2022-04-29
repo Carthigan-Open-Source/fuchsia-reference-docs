@@ -18,7 +18,7 @@ NullableInterfaceHandleType&lt;T>()
 ## Implementation
 
 ```dart
-const NullableInterfaceHandleType() : super(inlineSizeV1: 4, inlineSizeV2: 4);
+const NullableInterfaceHandleType() : super(inlineSize: 4);
 ```
 
 

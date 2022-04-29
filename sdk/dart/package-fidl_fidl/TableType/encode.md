@@ -26,6 +26,7 @@ _override_
 ```dart
 @override
 void encode(Encoder encoder, T value, int offset, int depth) {
+  assert(encoder.wireFormat == WireFormat.v2);
   final unknownDataMap = value.$unknownData;
 
   // Determining max index

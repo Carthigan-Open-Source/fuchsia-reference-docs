@@ -9,7 +9,7 @@
 
 
 const
-StructType&lt;T extends Struct>({required int inlineSizeV1, required int inlineSizeV2, dynamic structDecode})
+StructType&lt;T extends Struct>({required int inlineSize, dynamic structDecode})
 
 
 
@@ -19,10 +19,9 @@ StructType&lt;T extends Struct>({required int inlineSizeV1, required int inlineS
 
 ```dart
 const StructType({
-  required int inlineSizeV1,
-  required int inlineSizeV2,
+  required int inlineSize,
   required this.structDecode,
-}) : super(inlineSizeV1: inlineSizeV1, inlineSizeV2: inlineSizeV2);
+}) : super(inlineSize: inlineSize);
 ```
 
 

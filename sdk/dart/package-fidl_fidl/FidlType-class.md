@@ -34,7 +34,7 @@
 
 ## Constructors
 
-[FidlType](../package-fidl_fidl/FidlType/FidlType.md) ({dynamic inlineSizeV1, dynamic inlineSizeV2})
+[FidlType](../package-fidl_fidl/FidlType/FidlType.md) ({dynamic inlineSize})
 
    _const_ 
 
@@ -50,16 +50,7 @@ _read-only, inherited_
 
 
 
-##### [inlineSizeV1](../package-fidl_fidl/FidlType/inlineSizeV1.md) &#8594; int
-
-
-
-   
-_final_
-
-
-
-##### [inlineSizeV2](../package-fidl_fidl/FidlType/inlineSizeV2.md) &#8594; int
+##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md) &#8594; int
 
 
 
@@ -117,15 +108,6 @@ _read-only, inherited_
 
 
 ##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;T> value, int offset, int depth) void
-
-
-
-   
-
-
-
-
-##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md)([WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat) int
 
 
 

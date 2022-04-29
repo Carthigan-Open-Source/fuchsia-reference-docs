@@ -16,7 +16,7 @@
 
 ## Constructors
 
-[MethodType](../package-fidl_fidl/MethodType/MethodType.md) ({dynamic request, dynamic response, dynamic name, dynamic requestInlineSizeV1, dynamic requestInlineSizeV2, dynamic responseInlineSizeV1, dynamic responseInlineSizeV2})
+[MethodType](../package-fidl_fidl/MethodType/MethodType.md) ({dynamic request, dynamic response, dynamic name, dynamic requestInlineSizeV2, dynamic responseInlineSizeV2})
 
    _const_ 
 
@@ -50,15 +50,6 @@ _final_
 
 
 
-##### [requestInlineSizeV1](../package-fidl_fidl/MethodType/requestInlineSizeV1.md) &#8594; int
-
-
-
-   
-_final_
-
-
-
 ##### [requestInlineSizeV2](../package-fidl_fidl/MethodType/requestInlineSizeV2.md) &#8594; int
 
 
@@ -69,15 +60,6 @@ _final_
 
 
 ##### [response](../package-fidl_fidl/MethodType/response.md) &#8594; List&lt;[MemberType](../package-fidl_fidl/MemberType-class.md)>
-
-
-
-   
-_final_
-
-
-
-##### [responseInlineSizeV1](../package-fidl_fidl/MethodType/responseInlineSizeV1.md) &#8594; int
 
 
 

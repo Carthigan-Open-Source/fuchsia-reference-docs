@@ -1,14 +1,14 @@
 
 
 
-# inlineSizeV2 property
+# offset property
 
 
 
 
 
 
-int inlineSizeV2
+int offset
   
 _final_
 
@@ -20,7 +20,7 @@ _final_
 ## Implementation
 
 ```dart
-final int inlineSizeV2;
+final int offset;
 
 
 ```

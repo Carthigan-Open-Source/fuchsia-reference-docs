@@ -23,7 +23,7 @@ const TableType({
   required this.members,
   required this.ctor,
   required this.resource,
-}) : super(inlineSizeV1: inlineSize, inlineSizeV2: inlineSize);
+}) : super(inlineSize: inlineSize);
 ```
 
 

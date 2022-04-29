@@ -52,16 +52,7 @@ _read-only, inherited_
 
 
 
-##### [inlineSizeV1](../package-fidl_fidl/FidlType/inlineSizeV1.md) &#8594; int
-
-
-
-   
-_final, inherited_
-
-
-
-##### [inlineSizeV2](../package-fidl_fidl/FidlType/inlineSizeV2.md) &#8594; int
+##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md) &#8594; int
 
 
 
@@ -128,15 +119,6 @@ _override_
 
 
 ##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;I> value, int offset, int depth) void
-
-
-
-   
-_inherited_
-
-
-
-##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md)([WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat) int
 
 
 

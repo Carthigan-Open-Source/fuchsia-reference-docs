@@ -25,10 +25,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/ArrayType/element.md
     - title: elementCount
       path: /reference/dart/package-fidl_fidl/ArrayType/elementCount.md
-    - title: inlineSizeV1
-      path: /reference/dart/package-fidl_fidl/ArrayType/inlineSizeV1.md
-    - title: inlineSizeV2
-      path: /reference/dart/package-fidl_fidl/ArrayType/inlineSizeV2.md
+    - title: inlineSize
+      path: /reference/dart/package-fidl_fidl/ArrayType/inlineSize.md
   - title: AsyncBinding
     path: /reference/dart/package-fidl_fidl/AsyncBinding-class.md
     section:
@@ -233,10 +231,8 @@ toc:
     - heading: Properties
     - title: ctor
       path: /reference/dart/package-fidl_fidl/BitsType/ctor.md
-    - title: inlineSizeV1
-      path: /reference/dart/package-fidl_fidl/BitsType/inlineSizeV1.md
-    - title: inlineSizeV2
-      path: /reference/dart/package-fidl_fidl/BitsType/inlineSizeV2.md
+    - title: inlineSize
+      path: /reference/dart/package-fidl_fidl/BitsType/inlineSize.md
     - title: type
       path: /reference/dart/package-fidl_fidl/BitsType/type.md
   - title: BoolType
@@ -426,10 +422,8 @@ toc:
     - heading: Properties
     - title: ctor
       path: /reference/dart/package-fidl_fidl/EnumType/ctor.md
-    - title: inlineSizeV1
-      path: /reference/dart/package-fidl_fidl/EnumType/inlineSizeV1.md
-    - title: inlineSizeV2
-      path: /reference/dart/package-fidl_fidl/EnumType/inlineSizeV2.md
+    - title: inlineSize
+      path: /reference/dart/package-fidl_fidl/EnumType/inlineSize.md
     - title: type
       path: /reference/dart/package-fidl_fidl/EnumType/type.md
     - title: values
@@ -545,8 +539,6 @@ toc:
       path: /reference/dart/package-fidl_fidl/FidlType/encode.md
     - title: encodeArray
       path: /reference/dart/package-fidl_fidl/FidlType/encodeArray.md
-    - title: inlineSize
-      path: /reference/dart/package-fidl_fidl/FidlType/inlineSize.md
     - title: noSuchMethod
       path: /reference/dart/package-fidl_fidl/FidlType/noSuchMethod.md
     - title: operator ==
@@ -556,10 +548,8 @@ toc:
     - heading: Properties
     - title: hashCode
       path: /reference/dart/package-fidl_fidl/FidlType/hashCode.md
-    - title: inlineSizeV1
-      path: /reference/dart/package-fidl_fidl/FidlType/inlineSizeV1.md
-    - title: inlineSizeV2
-      path: /reference/dart/package-fidl_fidl/FidlType/inlineSizeV2.md
+    - title: inlineSize
+      path: /reference/dart/package-fidl_fidl/FidlType/inlineSize.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/FidlType/runtimeType.md
   - title: FidlUnrecognizedTransportErrorError
@@ -846,10 +836,8 @@ toc:
     - heading: Properties
     - title: hashCode
       path: /reference/dart/package-fidl_fidl/MemberType/hashCode.md
-    - title: offsetV1
-      path: /reference/dart/package-fidl_fidl/MemberType/offsetV1.md
-    - title: offsetV2
-      path: /reference/dart/package-fidl_fidl/MemberType/offsetV2.md
+    - title: offset
+      path: /reference/dart/package-fidl_fidl/MemberType/offset.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/MemberType/runtimeType.md
     - title: type
@@ -898,14 +886,10 @@ toc:
       path: /reference/dart/package-fidl_fidl/MethodType/name.md
     - title: request
       path: /reference/dart/package-fidl_fidl/MethodType/request.md
-    - title: requestInlineSizeV1
-      path: /reference/dart/package-fidl_fidl/MethodType/requestInlineSizeV1.md
     - title: requestInlineSizeV2
       path: /reference/dart/package-fidl_fidl/MethodType/requestInlineSizeV2.md
     - title: response
       path: /reference/dart/package-fidl_fidl/MethodType/response.md
-    - title: responseInlineSizeV1
-      path: /reference/dart/package-fidl_fidl/MethodType/responseInlineSizeV1.md
     - title: responseInlineSizeV2
       path: /reference/dart/package-fidl_fidl/MethodType/responseInlineSizeV2.md
     - title: runtimeType

@@ -30,8 +30,7 @@ void encode(Encoder encoder, T? value, int offset, int depth) {
     encoder.encodeUint64(kAllocAbsent, offset);
   } else {
     encoder.encodeUint64(kAllocPresent, offset);
-    int childOffset =
-        encoder.alloc(element.inlineSize(encoder.wireFormat), depth);
+    int childOffset = encoder.alloc(element.inlineSize, depth);
     element.encode(encoder, value, childOffset, depth + 1);
   }
 }

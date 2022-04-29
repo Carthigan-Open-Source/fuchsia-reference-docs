@@ -18,7 +18,7 @@ Uint32Type()
 ## Implementation
 
 ```dart
-const Uint32Type() : super(inlineSizeV1: 4, inlineSizeV2: 4);
+const Uint32Type() : super(inlineSize: 4);
 ```
 
 

@@ -18,7 +18,7 @@ Int16Type()
 ## Implementation
 
 ```dart
-const Int16Type() : super(inlineSizeV1: 2, inlineSizeV2: 2);
+const Int16Type() : super(inlineSize: 2);
 ```
 
 

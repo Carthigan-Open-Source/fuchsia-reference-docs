@@ -31,7 +31,7 @@ T? decode(Decoder decoder, int offset, int depth) {
   if (data == kAllocAbsent) {
     return null;
   }
-  final int boxInlineSize = element.inlineSize(decoder.wireFormat);
+  final int boxInlineSize = element.inlineSize;
   final int boxOffset = decoder.claimBytes(boxInlineSize, depth);
   T? decoded =
       element.decodeObject(decoder, boxOffset, boxInlineSize, depth + 1);

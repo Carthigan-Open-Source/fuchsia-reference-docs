@@ -9,7 +9,7 @@
 
 
 const
-FidlType&lt;T, I extends Iterable&lt;T>>({dynamic inlineSizeV1, dynamic inlineSizeV2})
+FidlType&lt;T, I extends Iterable&lt;T>>({dynamic inlineSize})
 
 
 
@@ -18,7 +18,7 @@ FidlType&lt;T, I extends Iterable&lt;T>>({dynamic inlineSizeV1, dynamic inlineSi
 ## Implementation
 
 ```dart
-const FidlType({required this.inlineSizeV1, required this.inlineSizeV2});
+const FidlType({required this.inlineSize});
 ```
 
 

@@ -23,7 +23,7 @@ const NullableUnionType(
     required this.ctor,
     required this.flexible,
     required this.resource})
-    : super(inlineSizeV1: 24, inlineSizeV2: 16);
+    : super(inlineSize: 16);
 ```
 
 

@@ -9,7 +9,7 @@
 
 
 const
-MemberType&lt;T>({dynamic type, dynamic offsetV1, dynamic offsetV2})
+MemberType&lt;T>({dynamic type, dynamic offset})
 
 
 
@@ -20,8 +20,7 @@ MemberType&lt;T>({dynamic type, dynamic offsetV1, dynamic offsetV2})
 ```dart
 const MemberType({
   required this.type,
-  required this.offsetV1,
-  required this.offsetV2,
+  required this.offset,
 });
 ```
 

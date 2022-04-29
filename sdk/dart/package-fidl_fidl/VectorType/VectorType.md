@@ -21,7 +21,7 @@ VectorType&lt;T, I extends Iterable&lt;T>>({dynamic element, dynamic maybeElemen
 const VectorType({
   required this.element,
   required this.maybeElementCount,
-}) : super(inlineSizeV1: 16, inlineSizeV2: 16);
+}) : super(inlineSize: 16);
 ```
 
 

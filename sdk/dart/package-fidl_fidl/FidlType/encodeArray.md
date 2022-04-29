@@ -25,7 +25,7 @@ void encodeArray
 ```dart
 void encodeArray(Encoder encoder, Iterable<T> value, int offset, int depth) {
   int off = offset;
-  final int stride = inlineSize(encoder.wireFormat);
+  final int stride = inlineSize;
   for (final element in value) {
     encode(encoder, element, off, depth);
     off += stride;
