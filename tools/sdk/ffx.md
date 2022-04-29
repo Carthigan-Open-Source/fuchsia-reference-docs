@@ -10121,10 +10121,34 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  archive           archive a package_manifest.json into package archive
   build             Builds a package.
   download          download Package from TUF package server.
   export            export a package archive
   import            import a package archive
+
+```
+
+### archive
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx package archive <package_manifest> -o <output> [-b <build-dir>]
+
+archive a package_manifest.json into package archive
+
+Positional Arguments:
+  package_manifest  package_manifest.json to archive
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      output
+  -b, --build-dir   build directory for package_manifest.json
+  --help            display usage information
 
 ```
 
