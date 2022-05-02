@@ -3287,6 +3287,7 @@ __Commands:__
   route             commands for routing tables
   dhcp              commands for an interfaces dhcp client
   dhcpd             commands to control a dhcp server
+  dns               commands to control the dns resolver
 
 ```
 
@@ -7113,6 +7114,56 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --help            display usage information
+
+```
+
+### dns
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net dns <command> [<args>]
+
+commands to control the dns resolver
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  lookup            performs dns resolution on the specified hostname
+
+```
+
+#### lookup
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net dns lookup <hostname> [--ipv4 <ipv4>] [--ipv6 <ipv6>] [--sort <sort>]
+
+performs dns resolution on the specified hostname
+
+Positional Arguments:
+  hostname
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --ipv4            include ipv4 results (defaults to true)
+  --ipv6            include ipv6 results (defaults to true)
+  --sort            sort addresses in order of preference (defaults to true)
   --help            display usage information
 
 ```
