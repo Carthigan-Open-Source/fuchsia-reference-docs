@@ -12644,6 +12644,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  integration       Run a blackout e2e integration test
   blobfs-checkerboard
                     Run a power-failure test on blobfs with a checkerboard load
                     pattern
@@ -12654,7 +12655,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout blobfs-checkerboard <block_device> <target> [-s <seed>] [-r <relay>] [-i <iterations>] [-f] [-k <ssh-key>] [-a]
+Usage: ffx storage blackout blobfs-checkerboard <block_device> [-s <seed>] [-r <relay>] [-i <iterations>] [-f]
 
 Run a power-failure test on blobfs with a checkerboard load pattern
 
@@ -12662,9 +12663,6 @@ Positional Arguments:
   block_device      the block device on the target device to use for testing.
                     WARNING: the test can (and likely will!) format this device.
                     Don't use a main system partition!
-  target            the target device to ssh into and execute the test on. A
-                    good way to configure this locally is by using `$(fx
-                    get-device-addr)`.
 
 ```
 
@@ -12691,15 +12689,26 @@ __Options:__
   -f, --run-until-failure
                     run the test until a verification failure is detected, then
                     exit.
-  -k, --ssh-key     path to the ssh private key to use when authenticating with
-                    the target device. If neither this flag or the --ssh-agent
-                    flag is set, the test will open `$FUCHSIA_DIR/.ssh/pkey` if
-                    `$FUCHSIA_DIR` exists, otherwise it will attempt to open
-                    `$CWD/.ssh/pkey`. If none of these attempts succeed the test
-                    will fail to run.
-  -a, --ssh-agent   use the ssh agent to authenticate with the target device. If
-                    both this option and --ssh-key are provided, --ssk-key will
-                    take precedence.
+  --help            display usage information
+
+```
+
+#### integration
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx storage blackout integration [--ghost]
+
+Run a blackout e2e integration test
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --ghost           ghost arg, doesn't do anything. There doesn't seem to be a
+                    way to have a subcommand with no options.
   --help            display usage information
 
 ```
