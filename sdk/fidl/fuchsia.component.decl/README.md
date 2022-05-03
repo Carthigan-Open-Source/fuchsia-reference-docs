@@ -497,6 +497,18 @@ scoped to this name.</p>
             <td><p>The durability of instances in the collection.</p>
 </td>
         </tr>
+        <tr id="Collection.environment">
+<td><h3 id="Collection.environment" class="add-link hide-from-toc">3</h3></td>
+            <td><code>environment</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>The environment assigned to child instances in this collection.</p>
+<p>Must be non-empty, reference an environment defined in the containing
+<code>ComponentDecl</code>, and contain only the following characters:
+[a-z0-9-_.].</p>
+</td>
+        </tr>
         <tr id="Collection.allowed_offers">
 <td><h3 id="Collection.allowed_offers" class="add-link hide-from-toc">4</h3></td>
             <td><code>allowed_offers</code></td>
@@ -519,18 +531,6 @@ this field.</p>
 the default length limit of 100.</p>
 <p>Only components using the <code>allow_long_names</code> restricted feature may set
 this field.</p>
-</td>
-        </tr>
-        <tr id="Collection.environment">
-<td><h3 id="Collection.environment" class="add-link hide-from-toc">3</h3></td>
-            <td><code>environment</code></td>
-            <td>
-                <code><a class='link' href='#name'>name</a></code>
-            </td>
-            <td><p>The environment assigned to child instances in this collection.</p>
-<p>Must be non-empty, reference an environment defined in the containing
-<code>ComponentDecl</code>, and contain only the following characters:
-[a-z0-9-_.].</p>
 </td>
         </tr>
 </table>
