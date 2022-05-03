@@ -10179,7 +10179,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx package archive <package_manifest> -o <output> [-b <build-dir>]
+Usage: ffx package archive <package_manifest> -o <output> [-r <root-dir>]
 
 archive a package_manifest.json into package archive
 
@@ -10192,8 +10192,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -o, --output      output
-  -b, --build-dir   build directory for package_manifest.json
+  -o, --output      output package archive
+  -r, --root-dir    root directory for paths in package_manifest.json
   --help            display usage information
 
 ```
