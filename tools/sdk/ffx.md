@@ -10531,6 +10531,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   cpu               Query CPU-related information
+  memory            Query memory related information
   temperature       Access temperature-related information
 
 ```
@@ -10598,6 +10599,24 @@ Notes:
   The valid range for each CPU load is [0-100]%. The "Total" value represents the summation
   of the load percentages of all CPU cores and is valid in the range [0-100*[NUM_CPU]]%
   
+
+```
+
+### memory
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile memory
+
+Query memory related information
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
