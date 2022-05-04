@@ -9,7 +9,7 @@
 ## **STRUCTS**
 
 ### CapabilityRef  {#CapabilityRef data-text="CapabilityRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=48)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=49)*
 <p>A reference to a capability declared in this component.</p>
 
 <table>
@@ -25,7 +25,7 @@
 </table>
 
 ### ChildRef  {#ChildRef data-text="ChildRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=28)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=29)*
 <p>A reference to one of the component's child instances.</p>
 
 <table>
@@ -55,7 +55,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### CollectionRef  {#CollectionRef data-text="CollectionRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=40)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=41)*
 <p>A reference to one of the component's collections.</p>
 
 <table>
@@ -102,13 +102,13 @@ a component declaration. Optional.</p>
 </table>
 
 ### DebugRef  {#DebugRef data-text="DebugRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=25)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=26)*
 <p>A reference to the environment's debug capabilities.</p>
 
 &lt;EMPTY&gt;
 
 ### FrameworkRef  {#FrameworkRef data-text="FrameworkRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=45)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=46)*
 <p>A reference to the component framework itself.</p>
 
 &lt;EMPTY&gt;
@@ -141,14 +141,20 @@ in FIDL declarations.</p>
 </table>
 
 ### ParentRef  {#ParentRef data-text="ParentRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=19)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=20)*
 <p>A reference to a component's parent instance.</p>
 
 &lt;EMPTY&gt;
 
 ### SelfRef  {#SelfRef data-text="SelfRef"}
-*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=22)*
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=23)*
 <p>A reference to the component itself.</p>
+
+&lt;EMPTY&gt;
+
+### VoidRef  {#VoidRef data-text="VoidRef"}
+*Defined in [fuchsia.component.decl/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/relative_refs.fidl;l=54)*
+<p>A reference to an intentionally missing offer source.</p>
 
 &lt;EMPTY&gt;
 
@@ -180,6 +186,31 @@ collection. &quot;Static offers&quot; are the offers in the <code>ComponentDecl<
 target the collection itself. &quot;Dynamic offers&quot; are additional offers
 that are passed to <code>CreateChild</code> at runtime.</p>
 </td>
+        </tr>
+</table>
+
+### Availability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Availability data-text="Availability"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=48)*
+<p>Describes the expected availability of the capability.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Availability.REQUIRED">
+<td><h3 id="Availability.REQUIRED" class="add-link hide-from-toc">REQUIRED</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="Availability.OPTIONAL">
+<td><h3 id="Availability.OPTIONAL" class="add-link hide-from-toc">OPTIONAL</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="Availability.SAME_AS_TARGET">
+<td><h3 id="Availability.SAME_AS_TARGET" class="add-link hide-from-toc">SAME_AS_TARGET</h3></td>
+            <td><code>3</code></td>
+            <td></td>
         </tr>
 </table>
 
@@ -1246,7 +1277,7 @@ framework.</p>
 ### OfferDirectory  {#OfferDirectory data-text="OfferDirectory"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=106)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=132)*
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
 itself, or one of its other children.</p>
@@ -1260,7 +1291,9 @@ itself, or one of its other children.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+<code>parent</code>, <code>self</code>, <code>child</code>, <code>framework</code>, or <code>void</code>. If set to <code>void</code>,
+then the target must offer or use the capability with <code>optional</code>
+availability.</p>
 </td>
         </tr>
         <tr id="OfferDirectory.source_name">
@@ -1321,12 +1354,26 @@ weak offer must support the offered capability being unavailable at any
 point.</p>
 </td>
         </tr>
+        <tr id="OfferDirectory.availability">
+<td><h3 id="OfferDirectory.availability" class="add-link hide-from-toc">8</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the target
+may use or offer the capability with either <code>required</code> or <code>optional</code>
+availability. If set to <code>optional</code>, the target must use or offer the
+capability with <code>optional</code> availability. The <code>same_as_target</code> value
+causes this offer's availability to match the availability set in the
+target.</p>
+</td>
+        </tr>
 </table>
 
 ### OfferEvent  {#OfferEvent data-text="OfferEvent"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=191)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=237)*
 <p>Declares an event offered by a component.</p>
 
 <table>
@@ -1337,7 +1384,9 @@ point.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the event. Must be <code>parent</code>.</p>
+            <td><p>The provider of the capability relative to the component itself. Must be
+<code>parent</code> or <code>void</code>. If set to <code>void</code>, then the target must offer or use
+the capability with <code>optional</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferEvent.source_name">
@@ -1377,12 +1426,26 @@ point.</p>
 for some events.</p>
 </td>
         </tr>
+        <tr id="OfferEvent.availability">
+<td><h3 id="OfferEvent.availability" class="add-link hide-from-toc">6</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the target
+may use or offer the capability with either <code>required</code> or <code>optional</code>
+availability. If set to <code>optional</code>, the target must use or offer the
+capability with <code>optional</code> availability. The <code>same_as_target</code> value
+causes this offer's availability to match the availability set in the
+target.</p>
+</td>
+        </tr>
 </table>
 
 ### OfferEventStream  {#OfferEventStream data-text="OfferEventStream"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=210)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=266)*
 <p>Declares an event stream offered by a component.</p>
 
 <table>
@@ -1393,7 +1456,9 @@ for some events.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the event stream. Must be <code>parent</code>, <code>framework</code> or a child.</p>
+            <td><p>The provider of the capability relative to the component itself. Must be
+<code>parent</code>, <code>framework</code>, <code>child</code>, or <code>void</code>. If set to <code>void</code>, then the
+target must offer or use the capability with <code>optional</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferEventStream.source_name">
@@ -1446,12 +1511,26 @@ scope coming from the parent.</p>
 and CapabilityRequested events</p>
 </td>
         </tr>
+        <tr id="OfferEventStream.availability">
+<td><h3 id="OfferEventStream.availability" class="add-link hide-from-toc">7</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the target
+may use or offer the capability with either <code>required</code> or <code>optional</code>
+availability. If set to <code>optional</code>, the target must use or offer the
+capability with <code>optional</code> availability. The <code>same_as_target</code> value
+causes this offer's availability to match the availability set in the
+target.</p>
+</td>
+        </tr>
 </table>
 
 ### OfferProtocol  {#OfferProtocol data-text="OfferProtocol"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=83)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=99)*
 <p>Declares a protocol offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
@@ -1467,7 +1546,9 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+<code>parent</code>, <code>self</code>, <code>child</code>, <code>framework</code>, or <code>void</code>. If set to <code>void</code>,
+then the target must offer or use the capability with <code>optional</code>
+availability.</p>
 </td>
         </tr>
         <tr id="OfferProtocol.source_name">
@@ -1508,12 +1589,26 @@ weak offer must support the offered capability being unavailable at any
 point.</p>
 </td>
         </tr>
+        <tr id="OfferProtocol.availability">
+<td><h3 id="OfferProtocol.availability" class="add-link hide-from-toc">6</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the target
+may use or offer the capability with either <code>required</code> or <code>optional</code>
+availability. If set to <code>optional</code>, the target must use or offer the
+capability with <code>optional</code> availability. The <code>same_as_target</code> value
+causes this offer's availability to match the availability set in the
+target.</p>
+</td>
+        </tr>
 </table>
 
 ### OfferResolver  {#OfferResolver data-text="OfferResolver"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=174)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=220)*
 <p>Declares a resolver capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1563,7 +1658,7 @@ or one of its other children.</p>
 ### OfferRunner  {#OfferRunner data-text="OfferRunner"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=155)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=201)*
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1613,7 +1708,7 @@ or one of its other children.</p>
 ### OfferService  {#OfferService data-text="OfferService"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=53)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=60)*
 <p>Declares a service offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
 or one of its other children.</p>
@@ -1629,7 +1724,8 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
-<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+<code>parent</code>, <code>self</code>, <code>child</code>, or <code>void</code>. If set to <code>void</code>, then the target
+must offer or use the capability with <code>optional</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferService.source_name">
@@ -1680,12 +1776,26 @@ offered.</p>
             <td><p>List of renamed service instances.</p>
 </td>
         </tr>
+        <tr id="OfferService.availability">
+<td><h3 id="OfferService.availability" class="add-link hide-from-toc">7</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the target
+may use or offer the capability with either <code>required</code> or <code>optional</code>
+availability. If set to <code>optional</code>, the target must use or offer the
+capability with <code>optional</code> availability. The <code>same_as_target</code> value
+causes this offer's availability to match the availability set in the
+target.</p>
+</td>
+        </tr>
 </table>
 
 ### OfferStorage  {#OfferStorage data-text="OfferStorage"}
 
 
-*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=137)*
+*Defined in [fuchsia.component.decl/offer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/offer.fidl;l=173)*
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
 storage offered by the component itself.</p>
@@ -1707,7 +1817,9 @@ storage offered by the component itself.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The source of the storage capability. Must be <code>parent</code> or <code>storage</code>.</p>
+            <td><p>The provider of the capability relative to the component itself. Must be
+<code>parent</code>, <code>storage</code>, or <code>void</code>. If set to <code>void</code>, then the target must
+offer or use the capability with <code>optional</code> availability.</p>
 </td>
         </tr>
         <tr id="OfferStorage.target">
@@ -1727,6 +1839,20 @@ storage offered by the component itself.</p>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>The name the storage capability is being offered as</p>
+</td>
+        </tr>
+        <tr id="OfferStorage.availability">
+<td><h3 id="OfferStorage.availability" class="add-link hide-from-toc">5</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the target
+may use or offer the capability with either <code>required</code> or <code>optional</code>
+availability. If set to <code>optional</code>, the target must use or offer the
+capability with <code>optional</code> availability. The <code>same_as_target</code> value
+causes this offer's availability to match the availability set in the
+target.</p>
 </td>
         </tr>
 </table>
@@ -2035,7 +2161,7 @@ This field is required.</p>
 ### UseDirectory  {#UseDirectory data-text="UseDirectory"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=81)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=93)*
 <p>Declares a directory used by a component, which was offered to it.</p>
 
 <table>
@@ -2047,7 +2173,8 @@ This field is required.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the directory relative to the component itself. Must
-be <code>parent</code> or <code>framework</code>.</p>
+be <code>parent</code>, <code>framework</code>, or <code>child</code>. If the availability is set to
+<code>optional</code>, then this must be set to <code>parent</code>.</p>
 </td>
         </tr>
         <tr id="UseDirectory.source_name">
@@ -2104,12 +2231,23 @@ cause this the child to shut down before its parent. When using a weak
 dependency, the parent shuts down before the child.</p>
 </td>
         </tr>
+        <tr id="UseDirectory.availability">
+<td><h3 id="UseDirectory.availability" class="add-link hide-from-toc">7</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the component
+is likely to malfunction if this capability is not provided. If set to
+<code>optional</code>, the component can handle the capability's absence.</p>
+</td>
+        </tr>
 </table>
 
 ### UseEvent  {#UseEvent data-text="UseEvent"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=127)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=151)*
 <p>Declares an event used by a component, which was offered to it.</p>
 
 <table>
@@ -2120,7 +2258,8 @@ dependency, the parent shuts down before the child.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the event. Must be |realm| or |framework|.</p>
+            <td><p>The provider of the event. Must be <code>realm</code> or <code>framework</code>. If the
+availability is set to <code>optional</code>, then this must be set to <code>parent</code>.</p>
 </td>
         </tr>
         <tr id="UseEvent.source_name">
@@ -2166,12 +2305,23 @@ cause this the child to shut down before its parent. When using a weak
 dependency, the parent shuts down before the child.</p>
 </td>
         </tr>
+        <tr id="UseEvent.availability">
+<td><h3 id="UseEvent.availability" class="add-link hide-from-toc">6</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the component
+is likely to malfunction if this capability is not provided. If set to
+<code>optional</code>, the component can handle the capability's absence.</p>
+</td>
+        </tr>
 </table>
 
 ### UseEventStream  {#UseEventStream data-text="UseEventStream"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=163)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=198)*
 <p>Declares an EventStream used by a component.</p>
 
 <table>
@@ -2191,7 +2341,9 @@ dependency, the parent shuts down before the child.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the event. Must be <code>parent</code>, <code>framework</code>, or <code>child</code>.</p>
+            <td><p>The provider of the event. Must be <code>parent</code>, <code>framework</code>, or <code>child</code>. If
+the availability is set to <code>optional</code>, then this must be set to
+<code>parent</code>.</p>
 </td>
         </tr>
         <tr id="UseEventStream.scope">
@@ -2217,12 +2369,23 @@ scope coming from the parent.</p>
 Must be an absolute path starting with /.</p>
 </td>
         </tr>
+        <tr id="UseEventStream.availability">
+<td><h3 id="UseEventStream.availability" class="add-link hide-from-toc">5</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the component
+is likely to malfunction if this capability is not provided. If set to
+<code>optional</code>, the component can handle the capability's absence.</p>
+</td>
+        </tr>
 </table>
 
 ### UseEventStreamDeprecated  {#UseEventStreamDeprecated data-text="UseEventStreamDeprecated"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=153)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=183)*
 <p>Declares a static EventStream used by a component.</p>
 
 <table>
@@ -2246,12 +2409,23 @@ Must be an absolute path starting with /.</p>
 Note: This vector must be non-empty.</p>
 </td>
         </tr>
+        <tr id="UseEventStreamDeprecated.availability">
+<td><h3 id="UseEventStreamDeprecated.availability" class="add-link hide-from-toc">3</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the component
+is likely to malfunction if this capability is not provided. If set to
+<code>optional</code>, the component can handle the capability's absence.</p>
+</td>
+        </tr>
 </table>
 
 ### UseProtocol  {#UseProtocol data-text="UseProtocol"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=54)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=60)*
 <p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
 protocol.</p>
@@ -2265,7 +2439,8 @@ protocol.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the protocol relative to the component itself.
-Must be <code>parent</code>, <code>framework</code>, <code>debug</code> or <code>capability</code>.</p>
+Must be <code>parent</code>, <code>framework</code>, <code>debug</code>, <code>capability</code>, or <code>child</code>. If the
+availability is set to <code>optional</code>, then this must be set to <code>parent</code>.</p>
 </td>
         </tr>
         <tr id="UseProtocol.source_name">
@@ -2304,6 +2479,17 @@ cause this the child to shut down before its parent. When using a weak
 dependency, the parent shuts down before the child.</p>
 </td>
         </tr>
+        <tr id="UseProtocol.availability">
+<td><h3 id="UseProtocol.availability" class="add-link hide-from-toc">5</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the component
+is likely to malfunction if this capability is not provided. If set to
+<code>optional</code>, the component can handle the capability's absence.</p>
+</td>
+        </tr>
 </table>
 
 ### UseService  {#UseService data-text="UseService"}
@@ -2323,7 +2509,8 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the service relative to the component itself. Must
-be <code>parent</code> or <code>framework</code>.</p>
+be <code>parent</code> or <code>framework</code>. If the availability is set to <code>optional</code>,
+then this must be set to <code>parent</code>.</p>
 </td>
         </tr>
         <tr id="UseService.source_name">
@@ -2362,12 +2549,23 @@ cause this the child to shut down before its parent. When using a weak
 dependency, the parent shuts down before the child.</p>
 </td>
         </tr>
+        <tr id="UseService.availability">
+<td><h3 id="UseService.availability" class="add-link hide-from-toc">5</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the component
+is likely to malfunction if this capability is not provided. If set to
+<code>optional</code>, the component can handle the capability's absence.</p>
+</td>
+        </tr>
 </table>
 
 ### UseStorage  {#UseStorage data-text="UseStorage"}
 
 
-*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=114)*
+*Defined in [fuchsia.component.decl/use.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/use.fidl;l=132)*
 <p>Declares storage used by a component, which was offered to it.</p>
 
 <table>
@@ -2379,7 +2577,8 @@ dependency, the parent shuts down before the child.</p>
                 <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>Name identifying the storage, by which it was presented to this
-component.</p>
+component. If the availability is set to <code>optional</code>, then this must
+be set to <code>parent</code>.</p>
 </td>
         </tr>
         <tr id="UseStorage.target_path">
@@ -2391,6 +2590,17 @@ component.</p>
             <td><p>The path where the capability should be installed in the component's
 namespace.</p>
 <p>Must be an absolute path starting with /.</p>
+</td>
+        </tr>
+        <tr id="UseStorage.availability">
+<td><h3 id="UseStorage.availability" class="add-link hide-from-toc">3</h3></td>
+            <td><code>availability</code></td>
+            <td>
+                <code><a class='link' href='#Availability'>Availability</a></code>
+            </td>
+            <td><p>The availability of this capability. If set to <code>required</code>, the component
+is likely to malfunction if this capability is not provided. If set to
+<code>optional</code>, the component can handle the capability's absence.</p>
 </td>
         </tr>
 </table>
@@ -2725,6 +2935,14 @@ component.</p>
             <td><code>debug</code></td>
             <td>
                 <code><a class='link' href='#DebugRef'>DebugRef</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Ref.void_type">
+<td><h3 id="Ref.void_type" class="add-link hide-from-toc">8</h3></td>
+            <td><code>void_type</code></td>
+            <td>
+                <code><a class='link' href='#VoidRef'>VoidRef</a></code>
             </td>
             <td></td>
         </tr>
