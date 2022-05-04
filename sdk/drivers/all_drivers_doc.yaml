@@ -1849,16 +1849,6 @@ drivers_documentation:
 - areas:
   - Power
   families: []
-  manufacturer: Silergy
-  models:
-  - sy8827n
-  name: sy-buck
-  path: //src/devices/power/drivers/silergy
-  short_description: Silergy Buck converter driver
-  supported_system_configurations: []
-- areas:
-  - Power
-  families: []
   manufacturer: Texas Instruments
   models:
   - INA231
