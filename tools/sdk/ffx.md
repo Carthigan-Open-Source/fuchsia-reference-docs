@@ -7405,7 +7405,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if addr add <nicid or name:ifname> <addr> [<prefix>] [--no-subnet-route]
+Usage: ffx net if addr add <nicid or name:ifname> <addr> <prefix> [--no-subnet-route]
 
 adds an address to the network interface
 
