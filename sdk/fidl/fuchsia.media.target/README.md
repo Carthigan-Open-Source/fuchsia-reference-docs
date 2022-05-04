@@ -9,7 +9,7 @@ which can render media sessions. See <code>fuchsia.media.sessions2</code> for me
 session details.</p>
 <p>Through the <code>Discovery</code> protocol, clients can discover what media targets
 are available on the network, and select them to render media sessions.</p>
-<p><b>Added:7</b></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 ## **PROTOCOLS**
 

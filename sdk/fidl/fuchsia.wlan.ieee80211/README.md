@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.wlan.ieee80211
 
-<p><b>Added:7</b></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
 ## **STRUCTS**

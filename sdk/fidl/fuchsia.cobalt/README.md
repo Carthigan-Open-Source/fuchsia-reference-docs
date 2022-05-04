@@ -29,7 +29,7 @@ project. Then you log Events using the Log*() methods.
 Events are accumulated by the cobalt FIDL service and periodically
 Observations, derived from the logged Events, are sent to the Cobalt server,
 where they are used to generate Reports.</p>
-<p><b>Added:7</b></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 ## **PROTOCOLS**
 

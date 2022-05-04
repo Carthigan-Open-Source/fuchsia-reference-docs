@@ -6,7 +6,7 @@
 <p>Protocols and types related to named places. Named places include cities,
 countries, regions, etc. This specifically excludes protocols and types
 related to latitude and longitude.</p>
-<p><b>Added:7</b></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 ## **PROTOCOLS**
 

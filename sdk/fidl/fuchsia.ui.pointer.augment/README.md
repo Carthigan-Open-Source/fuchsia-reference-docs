@@ -39,7 +39,7 @@ should) be introduced. For example, if one client of <a class='link' href='#Glob
 requires additional fields that are really about view-local hit data, it
 would be reasonable to mint a new augmentation.</li>
 </ul>
-<p><b>Added:7</b></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 ## **PROTOCOLS**
 

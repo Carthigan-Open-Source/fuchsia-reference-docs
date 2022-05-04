@@ -14,7 +14,7 @@ logging the event.</p>
 project. Then you log Events as they occur, using the Log*() methods on it.</p>
 <p>The default implementation of this service in Fuchsia is Cobalt. For more
 details on how to use these interfaces with Cobalt, see README.md.</p>
-<p><b>Added:7</b></p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 ## **PROTOCOLS**
 
