@@ -2977,10 +2977,40 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  apply-selectors   Apply selectors from a file interactively.
   list              List components that expose inspect
   list-accessors    List ArchiveAccessor files.
   selectors         List available selectors
   show              Print inspect hierarchies
+
+```
+
+### apply-selectors
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx inspect apply-selectors <selector_file> [--snapshot-file <snapshot-file>] [--accessor-path <accessor-path>]
+
+Apply selectors from a file interactively.
+
+Positional Arguments:
+  selector_file     path to the selector file to apply to the snapshot.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --snapshot-file   path to the inspect json file to read this file contains
+                    inspect.json data from snapshot.zip. If not provided,
+                    DiagnosticsProvider will be used to get inspect data.
+  --accessor-path   the path from where to get the ArchiveAccessor connection.
+                    If the given path is a directory, the command will look for
+                    a `fuchsia.diagnostics.ArchiveAccessor` service file. If the
+                    given path is a service file, the command will attempt to
+                    connect to it as an ArchiveAccessor.
+  --help            display usage information
 
 ```
 
