@@ -911,6 +911,32 @@ objects that are not referenced by the new root.</p>
 </table>
 
 
+### SetScale {#Flatland.SetScale}
+
+<p>Sets the scale on a transform. The order of geometric attribute application is
+addressed above. The (x,y) values in the VecF |scale| refer to the scale factor in the
+x-axis (width) and y-axis (height) respectively. Scale values must be normal 32-bit
+floating point values: https://en.wikipedia.org/wiki/Normal_number_%28computing%29</p>
+
+#### Request {#Flatland.SetScale_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>transform_id</code></td>
+            <td>
+                <code><a class='link' href='#TransformId'>TransformId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>scale</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#VecF'>VecF</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### SetSolidFill {#Flatland.SetSolidFill}
 
 <p>Defines the color and size of a filled rect. |rect_id| must refer to content that
@@ -946,10 +972,19 @@ was created via a call to CreateFilledRect. The color is not premultiplied.</p>
 <p>All Transform objects support all attributes.</p>
 <p>Geometric attributes are applied in the following order:</p>
 <ol>
-<li>Translation (relative to the parent's coordinate space)</li>
-<li>Orientation (around the new origin as defined by the translation)</li>
-<li>Clipping (performed in pixel space to constrain the transform's render region)</li>
+<li>Scale (relative to the parent transform's coordinate space)</li>
+<li>Orientation (relative to the parent transform's coordinate space)</li>
+<li>Translation (relative to the parent transforms's coordinate space,
+unaffected by scale applied to the current transform).</li>
+<li>Clipping (relative to the current transform's coordinate space)</li>
 </ol>
+<p>The effects of each of these attributes are cumulative. This means the transform's position
+in the view space, and its clip boundary, will be calculated based on that chain of
+geometric attributes going up to the root transform.</p>
+<p>For instance, in a nested hierarchy such as the following:
+[Root-Transform -&gt; Transform1 -&gt; Transform2 -&gt; CurrentTransform]
+If Transform1 is translated by [2,0] and Transform2 is translated by [0,1] then the
+view-space position of CurrentTransform will be [2,1].</p>
 <p>Sets the translation on a Transform. The order of geometric attribute application is
 addressed above.</p>
 
@@ -999,7 +1034,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=854)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=874)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
