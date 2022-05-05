@@ -9487,7 +9487,7 @@ apply, the access denied case takes precedence.</p>
 </td>
         </tr>
         <tr id="Id">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=69">Id</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=68">Id</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>The type to identify a node, if the implementation supports some notion of
@@ -9501,9 +9501,8 @@ transparently-forwarding directory proxies. It could be common for a client
 to observe identical <code>Id</code>s when traversing a directory tree, when it
 encounters nodes from different backing instances. Therefore, the ID is best
 used for debugging and informational purposes.</p>
-<p>If the implementation also supports <a class='link' href='../fuchsia.fs/'>fuchsia.fs</a>/<a class='link' href='../fuchsia.fs/#Query'>Query</a>, the
-<a class='link' href='../fuchsia.fs/'>fuchsia.fs</a>/<a class='link' href='../fuchsia.fs/#FilesystemInfo.fs_id'>FilesystemInfo.fs_id</a> field may be used to disambiguate IDs
-from different backing instances.</p>
+<p>The <a class='link' href='../fuchsia.fs/'>fuchsia.fs</a>/<a class='link' href='../fuchsia.fs/#FilesystemInfo.fs_id'>FilesystemInfo.fs_id</a> field may be used to disambiguate
+IDs from different backing instances.</p>
 </td>
         </tr>
         <tr id="Name">
