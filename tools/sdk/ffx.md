@@ -10562,6 +10562,7 @@ __Commands:__
 
   cpu               Query CPU-related information
   memory            Query memory related information
+  power             Access power-related information
   temperature       Access temperature-related information
 
 ```
@@ -10639,6 +10640,122 @@ Notes:
 Usage: ffx profile memory
 
 Query memory related information
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### power
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile power <command> [<args>]
+
+Access power-related information
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  logger            Controls the metrics-logger component to log power. Logged
+                    power samples will be available in syslog, via iquery under
+                    core/metrics-logger and via tracing in the power_logger
+                    category.
+
+```
+
+#### logger
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile power logger <command> [<args>]
+
+Controls the metrics-logger component to log power. Logged power samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the power_logger category.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start logging on the target
+  stop              Stop logging on the target
+
+Examples:
+  To poll power sensor every 500 ms indefinitely:
+  
+      $ ffx profile power logger start --sampling-interval 500ms
+  
+  To poll power sensor every 500 ms and summarize statistics every 1 second for 30 seconds with output-samples-to-syslog and output-stats-to-syslog enabled:
+  
+      $ ffx profile power logger start --sampling-interval 500ms --statistics-interval 1s --output-stats-to-syslog --output-samples-to-syslog
+
+Notes:
+  If the metrics-logger component is not available to the target, then this command will not work
+  properly. Add --with //src/testing/metrics-logger to fx set.
+
+```
+
+##### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile power logger start [-l <statistics-interval>] -s <sampling-interval> [--output-samples-to-syslog] [--output-stats-to-syslog] [-d <duration>]
+
+Start logging on the target
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -l, --statistics-interval
+                    interval for summarizing statistics; if omitted, statistics
+                    is disabled
+  -s, --sampling-interval
+                    interval for polling the sensor
+  --output-samples-to-syslog
+                    toggle for logging samples to syslog
+  --output-stats-to-syslog
+                    toggle for logging statistics to syslog
+  -d, --duration    duration for which to log; if omitted, logging will continue
+                    indefinitely
+  --help            display usage information
+
+```
+
+##### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile power logger stop
+
+Stop logging on the target
 
 ```
 
