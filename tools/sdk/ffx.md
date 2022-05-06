@@ -10637,9 +10637,42 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx profile memory
+Usage: ffx profile memory [<command>] [<args>]
 
 Query memory related information
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  signal            Signals userspace clients with specified memory pressure
+                    level. Clients can use this command to test their response
+                    to memory pressure. Does not affect the real memory pressure
+                    level on the system, or trigger any kernel reclamation
+                    tasks.
+
+```
+
+#### signal
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile memory signal <level>
+
+Signals userspace clients with specified memory pressure level. Clients can use this command to test their response to memory pressure. Does not affect the real memory pressure level on the system, or trigger any kernel reclamation tasks.
+
+Positional Arguments:
+  level             memory pressure level. Can be CRITICAL, WARNING or NORMAL.
 
 ```
 
