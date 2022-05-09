@@ -2992,7 +2992,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx inspect apply-selectors <selector_file> [--snapshot-file <snapshot-file>] [--accessor-path <accessor-path>]
+Usage: ffx inspect apply-selectors <selector_file> [--snapshot-file <snapshot-file>] [--moniker <moniker>] [--accessor-path <accessor-path>]
 
 Apply selectors from a file interactively.
 
@@ -3008,6 +3008,7 @@ __Options:__
   --snapshot-file   path to the inspect json file to read this file contains
                     inspect.json data from snapshot.zip. If not provided,
                     DiagnosticsProvider will be used to get inspect data.
+  --moniker         moniker of the component to apply the command.
   --accessor-path   the path from where to get the ArchiveAccessor connection.
                     If the given path is a directory, the command will look for
                     a `fuchsia.diagnostics.ArchiveAccessor` service file. If the
