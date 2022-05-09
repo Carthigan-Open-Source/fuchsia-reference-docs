@@ -35,7 +35,76 @@ call per connection and then on change after that.</p>
         </tr>
 </table>
 
+## ProgressRenderer {#ProgressRenderer}
+*Defined in [fuchsia.recovery.ui/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.ui/progress.fidl;l=16)*
+<p>Protocol to receive progress updates to display a carnelian based progress bar UI.</p>
 
+### Render {#ProgressRenderer.Render}
+
+<p>Called to send progress updates to the renderer.</p>
+<p>The return value is used for flow control, and implementers should acknowledge receipt of
+each message in order to continue receiving future messages.</p>
+
+#### Request {#ProgressRenderer.Render_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='#Status'>Status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>percent_complete</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#ProgressRenderer.Render_Response}
+
+&lt;EMPTY&gt;
+
+
+
+## **ENUMS**
+
+### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status data-text="Status"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.recovery.ui/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.ui/progress.fidl;l=6)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Status.ACTIVE">
+<td><h3 id="Status.ACTIVE" class="add-link hide-from-toc">ACTIVE</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="Status.PAUSED">
+<td><h3 id="Status.PAUSED" class="add-link hide-from-toc">PAUSED</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="Status.ERROR">
+<td><h3 id="Status.ERROR" class="add-link hide-from-toc">ERROR</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="Status.CANCELLED">
+<td><h3 id="Status.CANCELLED" class="add-link hide-from-toc">CANCELLED</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="Status.COMPLETE">
+<td><h3 id="Status.COMPLETE" class="add-link hide-from-toc">COMPLETE</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+</table>
 
 
 ## **TABLES**
