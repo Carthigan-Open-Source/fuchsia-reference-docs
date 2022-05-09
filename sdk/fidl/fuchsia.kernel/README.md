@@ -69,7 +69,7 @@ limited to an unspecified rate, but approximately every few seconds).</p>
 
 ### Get {#CpuResource.Get}
 
-<p>Get a info resource handle as <code>info_resource</code>.</p>
+<p>Get an info resource handle.</p>
 
 #### Request {#CpuResource.Get_Request}
 
@@ -81,7 +81,7 @@ limited to an unspecified rate, but approximately every few seconds).</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>cpu_resource</code></td>
+            <td><code>resource</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>
             </td>
@@ -158,7 +158,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 ### Get {#DebugResource.Get}
 
-<p>Get a debug resource handle as <code>debug_resource</code>.</p>
+<p>Get a debug resource handle.</p>
 
 #### Request {#DebugResource.Get_Request}
 
@@ -170,7 +170,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>debug_resource</code></td>
+            <td><code>resource</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>
             </td>
@@ -183,7 +183,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 ### Get {#HypervisorResource.Get}
 
-<p>Get the hypervisor resource handle.</p>
+<p>Get a hypervisor resource handle.</p>
 
 #### Request {#HypervisorResource.Get_Request}
 
@@ -195,7 +195,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>hypervisor_resource</code></td>
+            <td><code>resource</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>
             </td>
@@ -209,7 +209,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 ### Get {#InfoResource.Get}
 
-<p>Get a info resource handle as <code>info_resource</code>.</p>
+<p>Get an info resource handle.</p>
 
 #### Request {#InfoResource.Get_Request}
 
@@ -221,7 +221,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info_resource</code></td>
+            <td><code>resource</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>
             </td>
@@ -234,7 +234,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 ### Get {#IoportResource.Get}
 
-<p>Get the IO Port resource handle.</p>
+<p>Get an IO Port resource handle.</p>
 
 #### Request {#IoportResource.Get_Request}
 
@@ -246,7 +246,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>ioport_resource</code></td>
+            <td><code>resource</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>
             </td>
@@ -259,7 +259,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 ### Get {#IrqResource.Get}
 
-<p>Get the IRQ resource handle.</p>
+<p>Get an IRQ resource handle.</p>
 
 #### Request {#IrqResource.Get_Request}
 
@@ -271,7 +271,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>irq_resource</code></td>
+            <td><code>resource</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>
             </td>
@@ -284,7 +284,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 ### Get {#MmioResource.Get}
 
-<p>Get the MMIO resource handle.</p>
+<p>Get an MMIO resource handle.</p>
 
 #### Request {#MmioResource.Get_Request}
 
@@ -296,7 +296,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>mmio_resource</code></td>
+            <td><code>resource</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>
             </td>
@@ -310,7 +310,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 ### Get {#PowerResource.Get}
 
-<p>Get a power resource handle as <code>power_resource</code>.</p>
+<p>Get a power resource handle.</p>
 
 #### Request {#PowerResource.Get_Request}
 
@@ -322,7 +322,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>power_resource</code></td>
+            <td><code>resource</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>
             </td>
@@ -387,7 +387,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 
 ### Get {#SmcResource.Get}
 
-<p>Get the SMC resource handle.</p>
+<p>Get an SMC resource handle.</p>
 
 #### Request {#SmcResource.Get_Request}
 
@@ -399,7 +399,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>smc_resource</code></td>
+            <td><code>resource</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>
             </td>
@@ -515,7 +515,7 @@ executable.</p>
 
 ### Get {#VmexResource.Get}
 
-<p>Get a VMEX resource handle as <code>resource</code>.</p>
+<p>Get a VMEX resource handle.</p>
 
 #### Request {#VmexResource.Get_Request}
 
@@ -527,7 +527,7 @@ executable.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>vmex_resource</code></td>
+            <td><code>resource</code></td>
             <td>
                 <code>handle&lt;resource&gt;</code>
             </td>
