@@ -2961,7 +2961,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx inspect [-f <format>] <command> [<args>]
+Usage: ffx inspect <command> [<args>]
 
 Query component nodes exposed via the Inspect API
 
@@ -2971,7 +2971,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -f, --format      the format to be used to display the results (json, text).
   --help            display usage information
 
 ```
