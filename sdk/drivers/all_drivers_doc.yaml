@@ -3268,7 +3268,20 @@ drivers_documentation:
   models: []
   name: test-codec
   path: //src/media/audio/drivers/codecs/test
-  short_description: Test driver is used for DriverTestRealm integration tests
+  short_description: Test driver with good behavior for DriverTestRealm integration
+    tests
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Test
+  - Audio
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-codec2
+  path: //src/media/audio/drivers/codecs/test
+  short_description: Test driver with bad bahavior for DriverTestRealm integration
+    tests
   supported_system_configurations: []
 - areas:
   - Media
