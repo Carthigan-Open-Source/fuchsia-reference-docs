@@ -785,7 +785,7 @@ Must be delivered with timestamps that are monotonically increasing.</p>
 </table>
 
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=201)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=209)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
 
@@ -2167,17 +2167,27 @@ Required.</p>
             <td>
                 <code><a class='link' href='#clock_domain'>clock_domain</a></code>
             </td>
-            <td><p>An identifier for the clock domain in which this hardware operates. If the hardware is
-operating in CLOCK_DOMAIN_MONOTONIC, its nominal rate is locked to that of the
-ZX_CLOCK_MONOTONIC time reference. Given the start time, and a nominal rate, the position
-of the playback/capture pointer may always be calculated using a clock monotonic timestamp
-as the pointer's movement is locked to that of ZX_CLOCK_MONOTONIC.</p>
-<p>Other values indicate that playback/capture is not locked to ZX_CLOCK_MONOTONIC, and moves
-at its own rate depending on a number of factors. Client will need to make use of the
-timing information present in the position notification updates in order to recover the
-clock of the audio stream. The clock_domain comes from an system wide entity (or instance a
-platform bus or clock tree/global driver). Audio drivers retrieve clock_domain from such
-system wide entity. Required.</p>
+            <td><p>An identifier for the clock domain in which this hardware operates. If
+two hardware devices have the same clock domain, their clock rates are
+identical and perfectly synchronized. Although these two clocks have the
+same rate, the clock positions may be offset from each other by an
+arbitrary (but fixed) amount. The clock_domain typically comes from a
+system wide entity, such as a platform bus or global clock tree.</p>
+<p>There are two special values:</p>
+<ul>
+<li>
+<p>CLOCK_DOMAIN_MONOTONIC means the hardware is operating at the same
+rate as the system montonic clock.</p>
+</li>
+<li>
+<p>CLOCK_DOMAIN_EXTERNAL means the hardware is operating at an unknown
+rate and is not synchronized with any known clock, not even with
+other clocks in domain CLOCK_DOMAIN_EXTERNAL.</p>
+</li>
+</ul>
+<p>If the domain is not CLOCK_DOMAIN_MONOTONIC, client must use position
+notification updates to recover the hardware's clock.</p>
+<p>Required.</p>
 </td>
         </tr>
 </table>
