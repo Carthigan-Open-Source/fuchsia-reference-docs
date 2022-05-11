@@ -48,10 +48,18 @@ Options
   --core=<filename>
       Attempts to open a core file for analysis.
 
+  --debug-adapter-port=<port>
+      Uses this port number to serve debug adapter protocol.
+      By default 15678 is used.
+
   --debug-mode
   -d
       Output debug information about zxdb.
       Should only be useful for people developing zxdb.
+
+  --enable-debug-adapter
+      Starts the debug adapter that serves debug adapter protocol.
+      This is useful for connecting the debugger with an IDE.
 
   --filter=<regexp>
   -f <regexp>
@@ -117,14 +125,6 @@ Options
   --version
   -v
       Prints the version.
-
- --debug-adapter-port=<port>
-      Uses this port number to serve debug adapter protocol.
-      By default 15678 is used.
-
- --enable-debug-adapter
-      Starts the debug adapter that serves debug adapter protocol.
-      This is useful for connecting the debugger with an IDE.
 
 ```
 
