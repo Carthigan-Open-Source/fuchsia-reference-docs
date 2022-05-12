@@ -1746,6 +1746,7 @@ __Commands:__
   connect           start the debugger and connect to the target
   core              start the debugger and open a minidump
   fidl              monitor FIDL traffic on the target
+  limbo             control the process limbo on the target
   symbol-index      manage symbol sources used by other debug commands
   symbolize         symbolize backtraces in markup format
 
@@ -1920,6 +1921,132 @@ __Options:__
                     argfile; passing an argfile (starting with the '@'
                     character) adds all files listed in that argfile. This
                     option can be specified multiple times.
+  --help            display usage information
+
+```
+
+### limbo
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx debug limbo <command> [<args>]
+
+control the process limbo on the target
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  status            query the status of the process limbo.
+  enable            enable the process limbo. It will now begin to capture
+                    crashing processes.
+  disable           disable the process limbo. Will free any pending processes
+                    waiting in it.
+  list              lists the processes currently waiting on limbo. The limbo
+                    must be active.
+  release           release a process from limbo. The limbo must be active.
+
+```
+
+#### disable
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx debug limbo disable
+
+disable the process limbo. Will free any pending processes waiting in it.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### enable
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx debug limbo enable
+
+enable the process limbo. It will now begin to capture crashing processes.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx debug limbo list
+
+lists the processes currently waiting on limbo. The limbo must be active.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### release
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx debug limbo release <pid>
+
+release a process from limbo. The limbo must be active.
+
+Positional Arguments:
+  pid               the koid of the process to release.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### status
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx debug limbo status
+
+query the status of the process limbo.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
