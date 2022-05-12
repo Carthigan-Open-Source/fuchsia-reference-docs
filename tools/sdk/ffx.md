@@ -10361,8 +10361,6 @@ __Commands:__
   archive           archive a package_manifest.json into package archive
   build             Builds a package.
   download          download Package from TUF package server.
-  export            export a package archive
-  import            import a package archive
 
 ```
 
@@ -10433,49 +10431,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -o, --output-path directory to save package
-  --help            display usage information
-
-```
-
-### export
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx package export <package> -o <output>
-
-export a package archive
-
-Positional Arguments:
-  package           package to export
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      output
-  --help            display usage information
-
-```
-
-### import
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx package import <archive>
-
-import a package archive
-
-Positional Arguments:
-  archive           archive to import
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
   --help            display usage information
 
 ```
