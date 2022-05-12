@@ -744,6 +744,16 @@ from UTC at the queried time (<code>at_time</code>). If the time zone is ahead o
 positive value; if behind UTC, a negative value.</p>
 </td>
         </tr>
+        <tr id="TimeZoneInfo.in_dst_at_time">
+<td><h3 id="TimeZoneInfo.in_dst_at_time" class="add-link hide-from-toc">3</h3></td>
+            <td><code>in_dst_at_time</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether the time zone is in Daylight Savings Time at the queried time
+(<code>at_time</code>).</p>
+</td>
+        </tr>
 </table>
 
 
