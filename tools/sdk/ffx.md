@@ -2164,6 +2164,7 @@ __Commands:__
                     driver
   restart           Restart all driver hosts containing the driver specified by
                     driver_path.
+  run-tool          Runs a driver tool executable in the driver_playground.
 
 ```
 
@@ -2606,6 +2607,36 @@ Examples:
 
 Error codes:
   1 Failed to connect to the driver manager service
+
+```
+
+### run-tool
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver run-tool <tool> [<args...>]
+
+Runs a driver tool executable in the driver_playground.
+
+Positional Arguments:
+  tool              path of the driver tool binary.
+  args              the arguments to pass to the tool.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To run a tool:
+  
+      $ driver runtool fuchsia-pkg://fuchsiasamples.com/eductl#bin/eductl -- fact 5
+
+Error codes:
+  1 Failed to connect to the driver playground service
 
 ```
 
@@ -12976,7 +13007,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target add <addr>
+Usage: ffx target add <addr> [-w]
 
 Make the daemon aware of a specific target
 
@@ -12989,6 +13020,9 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -w, --wait        determines whether to wait for the target after adding it.
+                    This will verify whether o not an RCS connection can be
+                    established.
   --help            display usage information
 
 Examples:
