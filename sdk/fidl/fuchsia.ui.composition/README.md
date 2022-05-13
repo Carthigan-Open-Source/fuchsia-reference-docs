@@ -862,6 +862,37 @@ image_height) or if any of the values are negative, this will result in an error
 </table>
 
 
+### SetOpacity {#Flatland.SetOpacity}
+
+<p>Sets an opacity in linear space to be applied to a transform and its descendents,
+which include other transforms and content. Opacity values must be in the range
+of [0.0, 1.0], where 0.0 is completely transparent and 1.0 is completely opaque.
+Attempting to call this function with values outside that range will result in
+an error. A transform's opacity value is multiplied with that of its parent. This
+effect works differently from group opacity. Using group opacity, child nodes are
+rendered together first, and then have the parent's opacity applied as a post-effect.
+Here, opacity is applied to each child individually. This may result in a very
+different effect.</p>
+
+#### Request {#Flatland.SetOpacity_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>transform_id</code></td>
+            <td>
+                <code><a class='link' href='#TransformId'>TransformId</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr>
+</table>
+
+
 ### SetOrientation {#Flatland.SetOrientation}
 
 <p>Sets the orientation on a Transform. The order of geometric attribute application is
@@ -1034,7 +1065,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=874)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=887)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
