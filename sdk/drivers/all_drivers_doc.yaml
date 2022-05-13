@@ -1531,6 +1531,15 @@ drivers_documentation:
   short_description: Intel I2C driver
   supported_system_configurations: []
 - areas:
+  - I2C
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-i2c-dfv2
+  path: //src/devices/i2c/drivers/intel-i2c
+  short_description: Intel I2C driver
+  supported_system_configurations: []
+- areas:
   - DriverFramework
   families: []
   manufacturer: ''
