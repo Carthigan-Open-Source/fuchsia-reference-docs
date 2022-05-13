@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=66)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=63)*
 <p>Network interface state inspection and observation.</p>
 
 ### GetWatcher {#State.GetWatcher}
@@ -43,7 +43,7 @@ to enqueue an event.</li>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=88)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=85)*
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
 
@@ -114,7 +114,7 @@ if the property has changed.</li>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
             </td>
             <td><p>The address and prefix length.</p>
-<p><b>DEPRECATED </b>- incorrectly implies subnet membership; use &#x60;value&#x60; instead</p></td>
+</td>
         </tr>
         <tr id="Address.valid_until">
 <td><h3 id="Address.valid_until" class="add-link hide-from-toc">2</h3></td>
@@ -130,15 +130,6 @@ derived from the monotonic clock.</p>
 <a href="https://fuchsia.dev/fuchsia-src/concepts/time/monotonic">monotonic clock semantics</a>,
 which implies that it has no meaning outside of the host on which it
 was generated and no meaning across host restarts.</p>
-</td>
-        </tr>
-        <tr id="Address.value">
-<td><h3 id="Address.value" class="add-link hide-from-toc">3</h3></td>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceAddress'>InterfaceAddress</a></code>
-            </td>
-            <td><p>The interface address.</p>
 </td>
         </tr>
 </table>
@@ -220,7 +211,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 ### WatcherOptions  {#WatcherOptions data-text="WatcherOptions"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=81)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=78)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -230,7 +221,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 ## **UNIONS**
 
 ### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceClass data-text="DeviceClass"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=49)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=46)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceClass.loopback">
@@ -254,7 +245,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 </table>
 
 ### Event [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=113)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=110)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Event.existing">
