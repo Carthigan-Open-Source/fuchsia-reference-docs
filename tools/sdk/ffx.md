@@ -12013,25 +12013,6 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  product-bundles   List product bundles located in the SDK
-
-```
-
-#### product-bundles
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx sdk list product-bundles
-
-List product bundles located in the SDK
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
 
 ```
 
