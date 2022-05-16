@@ -2624,6 +2624,26 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: leaf
+  path: //src/devices/tests/v2/runtime-dispatcher
+  short_description: Driver Framework runtime dispatcher integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/runtime-dispatcher
+  short_description: Driver Framework runtime dispatcher integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: root
   path: //src/devices/tests/v2/services
   short_description: Driver Framework services integration test driver
