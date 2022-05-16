@@ -330,7 +330,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly size-check --budgets <budgets> [--blob-sizes <blob-sizes...>] [--blobfs-layout <blobfs-layout>] [--gerrit-output <gerrit-output>] [-v]
+Usage: ffx assembly size-check --budgets <budgets> [--blob-sizes <blob-sizes...>] [--blobfs-layout <blobfs-layout>] [--gerrit-output <gerrit-output>] [-v] [--verbose-json-output <verbose-json-output>]
 
 measure package sizes and verify they fit in the specified budgets. Exit status is 2 when one or more budgets are exceeded, and 1 when a failure prevented the budget verification to happen.
 
@@ -351,6 +351,8 @@ __Options:__
   -v, --verbose     show the storage consumption of each component broken down
                     by package regardless of whether the component exceeded its
                     budget.
+  --verbose-json-output
+                    path where to write the verbose JSON output.
   --help            display usage information
 
 ```
