@@ -3318,7 +3318,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--clock <clock>] [--no-symbols] [--select <select...>] [<command>] [<args>]
+Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--no-symbols] [--select <select...>] [<command>] [<args>]
 
 Display logs from a target device
 
@@ -3350,6 +3350,9 @@ __Options:__
                     can permanently disable this with `ffx config set
                     log_cmd.color false`
   --show-metadata   shows process-id and thread-id in log output
+  --show-full-moniker
+                    shows the full moniker in log output. By default this is
+                    false and only the last segment of the moniker is printed.
   --clock           how to display log timestamps. Options are "utc", "local",
                     or "monotonic" (i.e. nanos since target boot). Default is
                     monotonic.
