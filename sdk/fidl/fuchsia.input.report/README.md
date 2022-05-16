@@ -815,6 +815,16 @@ will be greater than 0xFFFF, which is the max HID ProductId.</p>
             <td><code>65538</code></td>
             <td></td>
         </tr>
+        <tr id="VendorGoogleProductId.PC_PS2_KEYBOARD">
+<td><h3 id="VendorGoogleProductId.PC_PS2_KEYBOARD" class="add-link hide-from-toc">PC_PS2_KEYBOARD</h3></td>
+            <td><code>65539</code></td>
+            <td></td>
+        </tr>
+        <tr id="VendorGoogleProductId.PC_PS2_MOUSE">
+<td><h3 id="VendorGoogleProductId.PC_PS2_MOUSE" class="add-link hide-from-toc">PC_PS2_MOUSE</h3></td>
+            <td><code>65540</code></td>
+            <td></td>
+        </tr>
         <tr id="VendorGoogleProductId.GOLDFISH_ACCELERATION_SENSOR">
 <td><h3 id="VendorGoogleProductId.GOLDFISH_ACCELERATION_SENSOR" class="add-link hide-from-toc">GOLDFISH_ACCELERATION_SENSOR</h3></td>
             <td><code>2417819649</code></td>
