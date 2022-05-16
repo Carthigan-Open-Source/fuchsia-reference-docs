@@ -74,12 +74,12 @@ __Commands:__
   setui             Modify and query settings.
   starnix           Control starnix processes
   target            Interact with a target device or emulator
+  test              Run test suite
   trace             Interact with the tracing subsystem.
   triage            Analyze Logs and Inspect in snapshots to find problems.
   version           Print out ffx tool and daemon versions
   wlan              Developer tool for manipulating WLAN state.
   storage           Manage Fuchsia Filesystems
-  test              Run test suite
 
 ```
 
