@@ -25,8 +25,6 @@ toc:
   path: /reference/tools/fx/cmd/blobstats.md
 - title: "bt-snoop-from-snapshot"
   path: /reference/tools/fx/cmd/bt-snoop-from-snapshot.md
-- title: "codesize"
-  path: /reference/tools/fx/cmd/codesize.md
 - title: "component-graph"
   path: /reference/tools/fx/cmd/component-graph.md
 - title: "cpu-stats"

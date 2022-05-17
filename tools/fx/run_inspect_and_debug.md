@@ -15,7 +15,6 @@ Command | Description
 [binutils](cmd/binutils.md) | Provides a shortcut to the prebuilt LLVM binutils tools
 [blobstats](cmd/blobstats.md) | compute some blobfs statistics from the build
 [bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | extract a snoop log from a snapshot as pcap formatted data
-[codesize](cmd/codesize.md) | Code size attribution on binaries from the system image
 [component-graph](cmd/component-graph.md) | start component graph server to map component topology
 [cpu-stats](cmd/cpu-stats.md) | generate a report of CPU stats from a snapshot
 [debug](cmd/debug.md) | run the debug agent on target and connect to it with zxdb

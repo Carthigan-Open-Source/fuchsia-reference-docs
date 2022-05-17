@@ -136,7 +136,6 @@ Command | Category | Description
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree.md) | runs clang-tidy on specified files
 [clippy](cmd/clippy.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment
 [clippy](cmd/clippy.md) | [Diagnostic](diagnostic.md) | 
-[codesize](cmd/codesize.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Code size attribution on binaries from the system image
 [compdb](cmd/compdb.md) | [Build](build.md) | DEPRECATED
 [component-graph](cmd/component-graph.md) | [Run, inspect and debug](run_inspect_and_debug.md) | start component graph server to map component topology
 [component-surveyor](cmd/component-surveyor.md) | [Other](other.md) | produce a dump of v1 components in CSV form.
