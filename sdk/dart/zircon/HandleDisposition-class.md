@@ -14,11 +14,12 @@
 
 
 
+
 ## Constructors
 
 [HandleDisposition](../zircon/HandleDisposition/HandleDisposition.md) (int operation, [Handle](../zircon/Handle-class.md) handle, int type, int rights)
 
-    
+   
 
 
 ## Properties
@@ -27,7 +28,7 @@
 
 
 
-   
+  
 _read-only_
 
 
@@ -36,7 +37,7 @@ _read-only_
 
 
 
-The hash code for this object. [...](../zircon/HandleDisposition/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -45,7 +46,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _read-only_
 
 
@@ -54,7 +55,7 @@ _read-only_
 
 
 
-   
+  
 _read-only_
 
 
@@ -63,7 +64,7 @@ _read-only_
 
 
 
-   
+  
 _read-only_
 
 
@@ -72,7 +73,7 @@ _read-only_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -81,8 +82,9 @@ _read-only, inherited_
 
 
 
-   
+  
 _read-only_
+
 
 
 
@@ -93,7 +95,7 @@ _read-only_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../zircon/HandleDisposition/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -102,8 +104,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../zircon/HandleDisposition/toString.md)  
+A string representation of this object.  
 _override_
+
 
 
 
@@ -114,8 +117,12 @@ _override_
 
 
 
-The equality operator. [...](../zircon/HandleDisposition/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

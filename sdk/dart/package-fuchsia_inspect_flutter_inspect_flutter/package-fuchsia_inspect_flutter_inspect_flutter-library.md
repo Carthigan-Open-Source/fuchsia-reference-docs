@@ -22,7 +22,7 @@
 
 
 This class provides methods to convert from Flutter DiagnosticsNodes to
-Inspect format nodes. 
+Inspect format nodes.
 
 
 

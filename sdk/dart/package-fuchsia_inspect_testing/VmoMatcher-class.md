@@ -22,11 +22,12 @@ be used in tests.</p>
 
 
 
+
 ## Constructors
 
 [VmoMatcher](../package-fuchsia_inspect_testing/VmoMatcher/VmoMatcher.md) (VmoHolder _holder)
 
-Create a new matcher that matches against the given VmoHolder.    
+Create a new matcher that matches against the given VmoHolder.   
 
 
 ## Properties
@@ -35,7 +36,7 @@ Create a new matcher that matches against the given VmoHolder.
 
 
 
-Gets the list of errors.   
+Gets the list of errors.  
 _read-only_
 
 
@@ -44,7 +45,7 @@ _read-only_
 
 
 
-The hash code for this object. [...](../package-fuchsia_inspect_testing/VmoMatcher/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -53,8 +54,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -66,7 +68,7 @@ _read-only, inherited_
 
 
 Retrieve the root node matcher, which can be used to match against
-nested properties and children.   
+nested properties and children.  
 
 
 
@@ -75,7 +77,7 @@ nested properties and children.
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_testing/VmoMatcher/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -84,7 +86,7 @@ _inherited_
 
 
 
-Resets the recorded errors from this VmoMatcher.   
+Resets the recorded errors from this VmoMatcher.  
 
 
 
@@ -93,8 +95,9 @@ Resets the recorded errors from this VmoMatcher.
 
 
 
-A string representation of this object. [...](../package-fuchsia_inspect_testing/VmoMatcher/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -105,8 +108,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_inspect_testing/VmoMatcher/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

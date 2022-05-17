@@ -11,6 +11,7 @@
 
 
 
+
 **Inheritance**
 
 - Object
@@ -18,256 +19,258 @@
 - FidlErrorCode
 
 
-## Constants
 
-##### fidlCountExceedsLimit const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
 
-   
+## Constructors
 
+[FidlErrorCode](../package-fidl_fidl/FidlErrorCode/FidlErrorCode.md) ()
 
+  _const_ 
 
 
-##### fidlExceededMaxOutOfLineDepth const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+## Values
 
+##### [unknown](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlIncorrectHandleType const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlExceededMaxOutOfLineDepth](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlIntOutOfRange const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlInvalidBoolean](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlInvalidBit const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlInvalidPresenceIndicator](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlInvalidBoolean const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlInvalidNumBytesInEnvelope](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlInvalidEnumValue const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlInvalidNumHandlesInEnvelope](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlInvalidInlineBitInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlInvalidInlineMarkerInEnvelope](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlInvalidInlineMarkerInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlTooFewBytes](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlInvalidNumBytesInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlTooManyBytes](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlInvalidNumHandlesInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlTooFewHandles](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlInvalidPaddingByte const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlTooManyHandles](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlInvalidPresenceIndicator const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlStringTooLong](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlMissingRequiredHandleRights const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlNonNullableTypeWithNullValue](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlNonEmptyStringWithNullBody const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlStrictUnionUnknownField](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlNonEmptyVectorWithNullBody const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlUnknownMagic](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlNonNullableTypeWithNullValue const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlInvalidBit](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlNonResourceHandle const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlInvalidEnumValue](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlStrictUnionUnknownField const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlIntOutOfRange](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlStringTooLong const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlNonEmptyStringWithNullBody](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlTooFewBytes const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlNonEmptyVectorWithNullBody](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlTooFewHandles const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlNonResourceHandle](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlTooManyBytes const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlMissingRequiredHandleRights](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlTooManyHandles const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlIncorrectHandleType](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlUnknownMagic const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlInvalidInlineBitInEnvelope](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### fidlUnrecognizedTransportErr const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlCountExceedsLimit](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### unknown const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
+##### [fidlInvalidPaddingByte](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-   
 
+  
 
 
 
-##### values const List&lt;[FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)>
 
+##### [fidlUnrecognizedTransportErr](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
-<p>A constant List of the values in this enum, in order of their declaration.</p>   
+
+  
 
 
 
@@ -279,7 +282,7 @@
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/FidlErrorCode/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -288,7 +291,7 @@ _read-only, inherited_
 
 
 
-A numeric identifier for the enumerated value. [...](../package-fidl_fidl/FidlErrorCode/index.md)  
+A numeric identifier for the enumerated value.  
 _read-only, inherited_
 
 
@@ -297,8 +300,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -309,7 +313,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/FidlErrorCode/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -318,8 +322,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/FidlErrorCode/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -330,9 +335,25 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fidl_fidl/FidlErrorCode/operator_equals.md)  
+The equality operator.  
 _inherited_
 
+
+
+
+
+
+
+
+
+
+## Constants
+
+##### [values](../package-fidl_fidl/FidlErrorCode/values-constant.md) const List&lt;[FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)>
+
+
+
+A constant List of the values in this enum, in order of their declaration.  
 
 
 

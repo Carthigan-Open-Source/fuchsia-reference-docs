@@ -17,12 +17,13 @@ and control purposes</p>
 
 
 
+
 ## Constructors
 
 [Outgoing](../package-fuchsia_services_services/Outgoing/Outgoing.md) ()
 
 This will setup outgoing directory and add required
-directories to root of this class. [...](../package-fuchsia_services_services/Outgoing/Outgoing.md)   
+directories to root of this class.   
 
 
 ## Properties
@@ -31,7 +32,7 @@ directories to root of this class. [...](../package-fuchsia_services_services/Ou
 
 
 
-The hash code for this object. [...](../package-fuchsia_services_services/Outgoing/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -40,8 +41,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -53,7 +55,7 @@ _read-only, inherited_
 
 
 Add and publish a public service.
-Will return ZX_OK if successful, else will return error status.   
+Will return ZX_OK if successful, else will return error status.  
 
 
 
@@ -62,7 +64,7 @@ Will return ZX_OK if successful, else will return error status.
 
 
 
-Closes root directory   
+Closes root directory  
 
 
 
@@ -72,7 +74,7 @@ Closes root directory
 
 
 return ctrl directory which can be used to publish control information
-for /hub and system.   
+for /hub and system.  
 
 
 
@@ -81,7 +83,7 @@ for /hub and system.
 
 
 
-return debug directory which can be used to publish debug info to /hub   
+return debug directory which can be used to publish debug info to /hub  
 
 
 
@@ -90,7 +92,7 @@ return debug directory which can be used to publish debug info to /hub
 
 
 
-return diagnostics directory which can be used to publish debug info to /hub   
+return diagnostics directory which can be used to publish debug info to /hub  
 
 
 
@@ -99,7 +101,7 @@ return diagnostics directory which can be used to publish debug info to /hub
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_services_services/Outgoing/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -108,7 +110,7 @@ _inherited_
 
 
 
-return public directory which usually contains all published services.   
+return public directory which usually contains all published services.  
 
 
 
@@ -118,7 +120,7 @@ return public directory which usually contains all published services.
 
 
 return root directory which can be used to host other directories
-and extend this class.   
+and extend this class.  
 
 
 
@@ -128,7 +130,7 @@ and extend this class.
 
 
 Serves root dir to request channel and serve <code>fidl_fuchsia_io.Directory</code>
-over it.   
+over it.  
 
 
 
@@ -137,7 +139,7 @@ over it.
 
 
 
-Serves root dir to the out/ directory. [...](../package-fuchsia_services_services/Outgoing/serveFromStartupInfo.md)  
+Serves root dir to the out/ directory.  
 
 
 
@@ -146,8 +148,9 @@ Serves root dir to the out/ directory. [...](../package-fuchsia_services_service
 
 
 
-A string representation of this object. [...](../package-fuchsia_services_services/Outgoing/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -158,8 +161,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_services_services/Outgoing/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

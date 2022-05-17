@@ -43,11 +43,12 @@ InterfaceRequest&lt;T&gt; request = foo.ctrl.request();
 
 
 
+
 ## Constructors
 
 [InterfaceRequest](../package-fidl_fidl/InterfaceRequest/InterfaceRequest.md) ([Channel](../zircon/Channel-class.md) _channel)
 
-Creates an interface request that wraps the given channel.    
+Creates an interface request that wraps the given channel.   
 
 
 ## Properties
@@ -57,7 +58,7 @@ Creates an interface request that wraps the given channel.
 
 
 The underlying channel messages will be received over when the interface
-handle is bound to <a href="../package-fidl_fidl/Binding-class.md">Binding</a>. [...](../package-fidl_fidl/InterfaceRequest/channel.md)  
+handle is bound to <a href="../package-fidl_fidl/Binding-class.md">Binding</a>.  
 _read-only_
 
 
@@ -66,7 +67,7 @@ _read-only_
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/InterfaceRequest/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -75,8 +76,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -87,7 +89,7 @@ _read-only, inherited_
 
 
 
-Closes the underlying channel.   
+Closes the underlying channel.  
 
 
 
@@ -96,7 +98,7 @@ Closes the underlying channel.
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/InterfaceRequest/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -105,7 +107,7 @@ _inherited_
 
 
 
-Returns <a href="../package-fidl_fidl/InterfaceRequest/channel.md">channel</a> and sets <a href="../package-fidl_fidl/InterfaceRequest/channel.md">channel</a> to <code>null</code>. [...](../package-fidl_fidl/InterfaceRequest/passChannel.md)  
+Returns <a href="../package-fidl_fidl/InterfaceRequest/channel.md">channel</a> and sets <a href="../package-fidl_fidl/InterfaceRequest/channel.md">channel</a> to <code>null</code>.  
 
 
 
@@ -114,8 +116,9 @@ Returns <a href="../package-fidl_fidl/InterfaceRequest/channel.md">channel</a> a
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/InterfaceRequest/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -126,8 +129,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fidl_fidl/InterfaceRequest/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

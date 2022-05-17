@@ -17,11 +17,12 @@
 
 
 
+
 ## Constructors
 
 [DoubleProperty.deleted](../package-fuchsia_inspect_inspect/DoubleProperty/DoubleProperty.deleted.md) ()
 
-Creates a <a href="../package-fuchsia_inspect_inspect/DoubleProperty-class.md">DoubleProperty</a> that does nothing.    
+Creates a <a href="../package-fuchsia_inspect_inspect/DoubleProperty-class.md">DoubleProperty</a> that does nothing.   
 
 
 ## Properties
@@ -30,7 +31,7 @@ Creates a <a href="../package-fuchsia_inspect_inspect/DoubleProperty-class.md">D
 
 
 
-The hash code for this object. [...](../package-fuchsia_inspect_inspect/DoubleProperty/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -39,7 +40,7 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -48,8 +49,9 @@ _read-only, inherited_
 
 
 
-Returns true only if this <code>Property</code> is present in underlying storage.   
+Returns true only if this <code>Property</code> is present in underlying storage.  
 _read-only, inherited_
+
 
 
 
@@ -60,7 +62,7 @@ _read-only, inherited_
 
 
 
-Adds <code>delta</code> to the value of this metric.   
+Adds <code>delta</code> to the value of this metric.  
 _inherited_
 
 
@@ -71,7 +73,7 @@ _inherited_
 
 Deletes this <code>Property</code> from underlying storage.
 Calls on a deleted <code>Property</code> have no effect and do not result in an
-error.   
+error.  
 _inherited_
 
 
@@ -80,7 +82,7 @@ _inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_inspect/DoubleProperty/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -89,7 +91,7 @@ _inherited_
 
 
 
-Sets the value of this <code>Property</code>.   
+Sets the value of this <code>Property</code>.  
 _inherited_
 
 
@@ -98,7 +100,7 @@ _inherited_
 
 
 
-Subtracts <code>delta</code> from the value of this metric.   
+Subtracts <code>delta</code> from the value of this metric.  
 _inherited_
 
 
@@ -107,8 +109,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_inspect_inspect/DoubleProperty/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -119,8 +122,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_inspect_inspect/DoubleProperty/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

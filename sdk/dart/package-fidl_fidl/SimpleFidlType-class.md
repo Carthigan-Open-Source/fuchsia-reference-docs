@@ -13,6 +13,7 @@
 
 
 
+
 **Inheritance**
 
 - Object
@@ -50,11 +51,13 @@
 
 
 
+
+
 ## Constructors
 
 [SimpleFidlType](../package-fidl_fidl/SimpleFidlType/SimpleFidlType.md) ({required int inlineSize})
 
-   _const_ 
+  _const_ 
 
 
 ## Properties
@@ -63,7 +66,7 @@
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/FidlType/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -72,7 +75,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _final, inherited_
 
 
@@ -81,8 +84,9 @@ _final, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -93,7 +97,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -102,7 +106,7 @@ _inherited_
 
 
 
-   
+  
 _override_
 
 
@@ -111,7 +115,7 @@ _override_
 
 
 
-   
+  
 _inherited_
 
 
@@ -120,7 +124,7 @@ _inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -129,7 +133,7 @@ _inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -138,7 +142,7 @@ _inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/FidlType/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -147,8 +151,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/FidlType/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -159,8 +164,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fidl_fidl/FidlType/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

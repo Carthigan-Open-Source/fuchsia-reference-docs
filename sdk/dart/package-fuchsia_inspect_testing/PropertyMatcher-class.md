@@ -19,13 +19,14 @@ NodeMatcher.</p>
 
 
 
+
 ## Properties
 
 ##### [errors](../package-fuchsia_inspect_testing/PropertyMatcher/errors.md) &#8594; List&lt;String>
 
 
 
-Gets the list of errors.   
+Gets the list of errors.  
 _read-only_
 
 
@@ -34,7 +35,7 @@ _read-only_
 
 
 
-The hash code for this object. [...](../package-fuchsia_inspect_testing/PropertyMatcher/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -43,8 +44,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -55,7 +57,7 @@ _read-only, inherited_
 
 
 
-Match that this property equals a value.   
+Match that this property equals a value.  
 
 
 
@@ -64,7 +66,7 @@ Match that this property equals a value.
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_testing/PropertyMatcher/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -73,7 +75,7 @@ _inherited_
 
 
 
-Matches that this property exists but does not equal a value.   
+Matches that this property exists but does not equal a value.  
 
 
 
@@ -82,7 +84,7 @@ Matches that this property exists but does not equal a value.
 
 
 
-Resets the recorded errors from the parent matcher.   
+Resets the recorded errors from the parent matcher.  
 
 
 
@@ -91,8 +93,9 @@ Resets the recorded errors from the parent matcher.
 
 
 
-A string representation of this object. [...](../package-fuchsia_inspect_testing/PropertyMatcher/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -103,8 +106,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_inspect_testing/PropertyMatcher/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

@@ -35,22 +35,23 @@ ambiently offered by the Component Framework.</p>
 
 
 
+
 ## Constructors
 
 [Incoming](../package-fuchsia_services_services/Incoming/Incoming.md) ()
 
 Initializes <a href="../package-fuchsia_services_services/Incoming-class.md">Incoming</a> with an unbound <code>DirectoryProxy</code> which can be used
-to bind to a launched component's services.    
+to bind to a launched component's services.   
 
 [Incoming.fromSvcPath](../package-fuchsia_services_services/Incoming/Incoming.fromSvcPath.md) ()
 
 Initializes <a href="../package-fuchsia_services_services/Incoming-class.md">Incoming</a> with a <code>Directory</code> that is bound to <code>/svc</code> of this
-component. [...](../package-fuchsia_services_services/Incoming/Incoming.fromSvcPath.md)   _factory_
+component.   _factory_
 
 [Incoming.withDirectory](../package-fuchsia_services_services/Incoming/Incoming.withDirectory.md) (dynamic _dirProxy)
 
 Initializes <a href="../package-fuchsia_services_services/Incoming-class.md">Incoming</a> with a <code>Directory</code> that should be bound to <code>/svc</code>
-of this component. [...](../package-fuchsia_services_services/Incoming/Incoming.withDirectory.md)   
+of this component.   
 
 
 ## Properties
@@ -59,7 +60,7 @@ of this component. [...](../package-fuchsia_services_services/Incoming/Incoming.
 
 
 
-The hash code for this object. [...](../package-fuchsia_services_services/Incoming/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -68,8 +69,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -80,7 +82,7 @@ _read-only, inherited_
 
 
 
-Terminates connection and return Zircon status.   
+Terminates connection and return Zircon status.  
 
 
 
@@ -89,7 +91,7 @@ Terminates connection and return Zircon status.
 
 
 
-Connects to the incoming service specified by <code>serviceProxy</code>. [...](../package-fuchsia_services_services/Incoming/connectToService.md)  
+Connects to the incoming service specified by <code>serviceProxy</code>.  
 
 
 
@@ -99,7 +101,7 @@ Connects to the incoming service specified by <code>serviceProxy</code>. [...](.
 
 
 Connects to the incoming service specified by <code>serviceName</code> through the
-<code>channel</code> endpoint supplied by the caller. [...](../package-fuchsia_services_services/Incoming/connectToServiceByNameWithChannel.md)  
+<code>channel</code> endpoint supplied by the caller.  
 
 
 
@@ -109,7 +111,7 @@ Connects to the incoming service specified by <code>serviceName</code> through t
 
 
 Connects to the incoming service specified by <code>serviceProxy</code> through the
-<code>channel</code> endpoint supplied by the caller. [...](../package-fuchsia_services_services/Incoming/connectToServiceWithChannel.md)  
+<code>channel</code> endpoint supplied by the caller.  
 
 
 
@@ -118,7 +120,7 @@ Connects to the incoming service specified by <code>serviceProxy</code> through 
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_services_services/Incoming/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -128,7 +130,7 @@ _inherited_
 
 
 Takes ownership of the Directory's request object for binding
-to another processes outgoing services. [...](../package-fuchsia_services_services/Incoming/request.md)  
+to another processes outgoing services.  
 
 
 
@@ -137,8 +139,9 @@ to another processes outgoing services. [...](../package-fuchsia_services_servic
 
 
 
-A string representation of this object. [...](../package-fuchsia_services_services/Incoming/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -149,8 +152,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_services_services/Incoming/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

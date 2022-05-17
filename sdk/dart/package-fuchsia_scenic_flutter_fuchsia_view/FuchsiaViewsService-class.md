@@ -18,13 +18,14 @@ Fuchsia specific platform views.</p>
 
 
 
+
 ## Properties
 
 ##### [hashCode](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/hashCode.md) &#8594; int
 
 
 
-The hash code for this object. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -33,7 +34,7 @@ _read-only, inherited_
 
 
 
-The <code>MethodChannel</code> used to communicate with Flutter Embedder.   
+The <code>MethodChannel</code> used to communicate with Flutter Embedder.  
 _read-only_
 
 
@@ -42,8 +43,9 @@ _read-only_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -54,7 +56,7 @@ _read-only, inherited_
 
 
 
-Creates a platform view with <code>viewId</code> and given properties.   
+Creates a platform view with <code>viewId</code> and given properties.  
 
 
 
@@ -63,7 +65,7 @@ Creates a platform view with <code>viewId</code> and given properties.
 
 
 
-Deregister existing <code>MethodCall</code> handler for a given <code>viewId</code>.   
+Deregister existing <code>MethodCall</code> handler for a given <code>viewId</code>.  
 
 
 
@@ -72,7 +74,7 @@ Deregister existing <code>MethodCall</code> handler for a given <code>viewId</co
 
 
 
-Destroys the platform view associated with <code>viewId</code>.   
+Destroys the platform view associated with <code>viewId</code>.  
 
 
 
@@ -81,7 +83,7 @@ Destroys the platform view associated with <code>viewId</code>.
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -90,7 +92,7 @@ _inherited_
 
 
 
-Register a <code>MethodCall</code> handler for a given <code>viewId</code>.   
+Register a <code>MethodCall</code> handler for a given <code>viewId</code>.  
 
 
 
@@ -99,7 +101,7 @@ Register a <code>MethodCall</code> handler for a given <code>viewId</code>.
 
 
 
-A string representation of this object. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -108,7 +110,8 @@ _inherited_
 
 
 
-Updates view properties of the platform view associated with <code>viewId</code>.   
+Updates view properties of the platform view associated with <code>viewId</code>.  
+
 
 
 
@@ -120,8 +123,9 @@ Updates view properties of the platform view associated with <code>viewId</code>
 
 
 
-The equality operator. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/operator_equals.md)  
+The equality operator.  
 _inherited_
+
 
 
 
@@ -132,8 +136,11 @@ _inherited_
 
 
 
-   
+  
 _final_
+
+
+
 
 
 

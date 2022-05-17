@@ -20,6 +20,7 @@ directory. If a request is made to a node not included in this list it will
 attempt to open the node on the super class.</p>
 
 
+
 **Inheritance**
 
 - Object
@@ -32,12 +33,14 @@ attempt to open the node on the super class.</p>
 
 
 
+
+
 ## Constructors
 
 [ComposedPseudoDir](../package-fuchsia_vfs_vfs/ComposedPseudoDir/ComposedPseudoDir.md) ({required dynamic directory, List&lt;String> inheritedNodes = const []})
 
 Constructs the <a href="../package-fuchsia_vfs_vfs/ComposedPseudoDir-class.md">ComposedPseudoDir</a> and provides a list
-of <code>inheritedServices</code> to proxy to the <code>directory</code>.    
+of <code>inheritedServices</code> to proxy to the <code>directory</code>.   
 
 
 ## Properties
@@ -46,7 +49,7 @@ of <code>inheritedServices</code> to proxy to the <code>directory</code>.
 
 
 
-The hash code for this object. [...](../package-fuchsia_vfs_vfs/Vnode/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -55,8 +58,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -68,7 +72,7 @@ _read-only, inherited_
 
 
 Adds a directory entry associating the given <code>name</code> with <code>node</code>.
-It is ok to add the same Vnode multiple times with different names. [...](../package-fuchsia_vfs_vfs/ComposedPseudoDir/addNode.md)  
+It is ok to add the same Vnode multiple times with different names.  
 _override_
 
 
@@ -77,7 +81,7 @@ _override_
 
 
 
-Close this node and all of its bindings and children.   
+Close this node and all of its bindings and children.  
 _inherited_
 
 
@@ -87,7 +91,7 @@ _inherited_
 
 
 Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoDir-class.md">PseudoDir</a> and serves
-<code>fidl_fuchsia_io.Directory</code> over fidl.   
+<code>fidl_fuchsia_io.Directory</code> over fidl.  
 _inherited_
 
 
@@ -97,7 +101,7 @@ _inherited_
 
 
 Filter flags when <code>OpenFlags.nodeReference</code> is passed.
-This will maintain compatibility with c++ layer.   
+This will maintain compatibility with c++ layer.  
 _inherited_
 
 
@@ -106,7 +110,7 @@ _inherited_
 
 
 
-Inode number as defined in fuchsia.io.   
+Inode number as defined in fuchsia.io.  
 _inherited_
 
 
@@ -115,7 +119,7 @@ _inherited_
 
 
 
-Checks if directory is empty.   
+Checks if directory is empty.  
 _inherited_
 
 
@@ -124,7 +128,7 @@ _inherited_
 
 
 
-Returns names of the the nodes present in this directory.   
+Returns names of the the nodes present in this directory.  
 _inherited_
 
 
@@ -133,7 +137,7 @@ _inherited_
 
 
 
-Looks up a node for given <code>name</code>. [...](../package-fuchsia_vfs_vfs/PseudoDir/lookup.md)  
+Looks up a node for given <code>name</code>.  
 _inherited_
 
 
@@ -142,7 +146,7 @@ _inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_vfs_vfs/Vnode/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -152,7 +156,7 @@ _inherited_
 
 
 This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
-This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/ComposedPseudoDir/open.md)  
+This function parses path and opens correct node.  
 _override_
 
 
@@ -161,7 +165,7 @@ _override_
 
 
 
-Removes all directory entries.   
+Removes all directory entries.  
 _inherited_
 
 
@@ -170,7 +174,7 @@ _inherited_
 
 
 
-Removes a directory entry with the given <code>name</code>. [...](../package-fuchsia_vfs_vfs/PseudoDir/removeNode.md)  
+Removes a directory entry with the given <code>name</code>.  
 _inherited_
 
 
@@ -179,7 +183,7 @@ _inherited_
 
 
 
-Create a error node to send onOpen event with failure status.   
+Create a error node to send onOpen event with failure status.  
 _inherited_
 
 
@@ -190,7 +194,7 @@ _inherited_
 
 Serves this <code>request</code> directory over request channel.
 Caller may specify the rights granted to the <code>request</code> connection.
-If <code>rights</code> is omitted, it defaults to readable and writable.   
+If <code>rights</code> is omitted, it defaults to readable and writable.  
 _inherited_
 
 
@@ -199,7 +203,7 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_vfs_vfs/Vnode/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -208,8 +212,9 @@ _inherited_
 
 
 
-   
+  
 _inherited_
+
 
 
 
@@ -220,8 +225,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_vfs_vfs/Vnode/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

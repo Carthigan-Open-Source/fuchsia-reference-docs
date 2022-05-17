@@ -15,13 +15,14 @@
 
 
 
+
 ## Properties
 
 ##### [hashCode](../zircon/HandleWaiter/hashCode.md) &#8594; int
 
 
 
-The hash code for this object. [...](../zircon/HandleWaiter/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -30,8 +31,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -42,7 +44,7 @@ _read-only, inherited_
 
 
 
-   
+  
 
 
 
@@ -51,7 +53,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../zircon/HandleWaiter/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -60,8 +62,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../zircon/HandleWaiter/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -72,8 +75,12 @@ _inherited_
 
 
 
-The equality operator. [...](../zircon/HandleWaiter/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

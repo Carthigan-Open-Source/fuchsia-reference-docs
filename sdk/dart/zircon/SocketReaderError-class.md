@@ -13,6 +13,7 @@
 
 
 
+
 **Inheritance**
 
 - Object
@@ -24,11 +25,13 @@
 
 
 
+
+
 ## Constructors
 
 [SocketReaderError](../zircon/SocketReaderError/SocketReaderError.md) (Object error, StackTrace stacktrace)
 
-    
+   
 
 
 ## Properties
@@ -37,7 +40,7 @@
 
 
 
-   
+  
 _final_
 
 
@@ -46,7 +49,7 @@ _final_
 
 
 
-The hash code for this object. [...](../zircon/SocketReaderError/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -55,7 +58,7 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -64,7 +67,7 @@ _read-only, inherited_
 
 
 
-The stack trace at the point where this error was first thrown. [...](../zircon/SocketReaderError/stackTrace.md)  
+The stack trace at the point where this error was first thrown.  
 _read-only, inherited_
 
 
@@ -73,8 +76,9 @@ _read-only, inherited_
 
 
 
-   
+  
 _final_
+
 
 
 
@@ -85,7 +89,7 @@ _final_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../zircon/SocketReaderError/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -94,8 +98,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../zircon/SocketReaderError/toString.md)  
+A string representation of this object.  
 _override_
+
 
 
 
@@ -106,8 +111,12 @@ _override_
 
 
 
-The equality operator. [...](../zircon/SocketReaderError/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

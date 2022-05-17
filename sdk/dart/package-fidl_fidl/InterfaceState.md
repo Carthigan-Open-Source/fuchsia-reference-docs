@@ -12,6 +12,7 @@
 <p>The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md">AsyncBinding</a> or <a href="../package-fidl_fidl/AsyncProxy-class.md">AsyncProxy</a> can be in.</p>
 
 
+
 **Inheritance**
 
 - Object
@@ -19,40 +20,42 @@
 - InterfaceState
 
 
-## Constants
-
-##### bound const [InterfaceState](../package-fidl_fidl/InterfaceState.md)
-
-
-
-<p>The binding or proxy has been bound to a channel.</p>   
 
 
 
 
-##### closed const [InterfaceState](../package-fidl_fidl/InterfaceState.md)
+## Constructors
+
+[InterfaceState](../package-fidl_fidl/InterfaceState/InterfaceState.md) ()
+
+  _const_ 
+
+
+## Values
+
+##### [unbound](../package-fidl_fidl/InterfaceState.md) const [InterfaceState](../package-fidl_fidl/InterfaceState.md)
 
 
 
-<p>The binding or proxy has been closed.</p>   
+<p>The binding or proxy has not yet been bound.</p>  
 
 
 
 
-##### unbound const [InterfaceState](../package-fidl_fidl/InterfaceState.md)
+##### [bound](../package-fidl_fidl/InterfaceState.md) const [InterfaceState](../package-fidl_fidl/InterfaceState.md)
 
 
 
-<p>The binding or proxy has not yet been bound.</p>   
+<p>The binding or proxy has been bound to a channel.</p>  
 
 
 
 
-##### values const List&lt;[InterfaceState](../package-fidl_fidl/InterfaceState.md)>
+##### [closed](../package-fidl_fidl/InterfaceState.md) const [InterfaceState](../package-fidl_fidl/InterfaceState.md)
 
 
 
-<p>A constant List of the values in this enum, in order of their declaration.</p>   
+<p>The binding or proxy has been closed.</p>  
 
 
 
@@ -64,7 +67,7 @@
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/InterfaceState/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -73,7 +76,7 @@ _read-only, inherited_
 
 
 
-A numeric identifier for the enumerated value. [...](../package-fidl_fidl/InterfaceState/index.md)  
+A numeric identifier for the enumerated value.  
 _read-only, inherited_
 
 
@@ -82,8 +85,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -94,7 +98,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/InterfaceState/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -103,8 +107,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/InterfaceState/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -115,9 +120,25 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fidl_fidl/InterfaceState/operator_equals.md)  
+The equality operator.  
 _inherited_
 
+
+
+
+
+
+
+
+
+
+## Constants
+
+##### [values](../package-fidl_fidl/InterfaceState/values-constant.md) const List&lt;[InterfaceState](../package-fidl_fidl/InterfaceState.md)>
+
+
+
+A constant List of the values in this enum, in order of their declaration.  
 
 
 

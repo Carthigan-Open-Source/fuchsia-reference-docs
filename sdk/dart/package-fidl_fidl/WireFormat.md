@@ -11,6 +11,7 @@
 
 
 
+
 **Inheritance**
 
 - Object
@@ -18,31 +19,33 @@
 - WireFormat
 
 
-## Constants
-
-##### v1 const [WireFormat](../package-fidl_fidl/WireFormat.md)
-
-
-
-   
 
 
 
 
-##### v2 const [WireFormat](../package-fidl_fidl/WireFormat.md)
+## Constructors
+
+[WireFormat](../package-fidl_fidl/WireFormat/WireFormat.md) ()
+
+  _const_ 
+
+
+## Values
+
+##### [v1](../package-fidl_fidl/WireFormat.md) const [WireFormat](../package-fidl_fidl/WireFormat.md)
 
 
 
-   
+  
 
 
 
 
-##### values const List&lt;[WireFormat](../package-fidl_fidl/WireFormat.md)>
+##### [v2](../package-fidl_fidl/WireFormat.md) const [WireFormat](../package-fidl_fidl/WireFormat.md)
 
 
 
-<p>A constant List of the values in this enum, in order of their declaration.</p>   
+  
 
 
 
@@ -54,7 +57,7 @@
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/WireFormat/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -63,7 +66,7 @@ _read-only, inherited_
 
 
 
-A numeric identifier for the enumerated value. [...](../package-fidl_fidl/WireFormat/index.md)  
+A numeric identifier for the enumerated value.  
 _read-only, inherited_
 
 
@@ -72,8 +75,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -84,7 +88,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/WireFormat/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -93,8 +97,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/WireFormat/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -105,9 +110,25 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fidl_fidl/WireFormat/operator_equals.md)  
+The equality operator.  
 _inherited_
 
+
+
+
+
+
+
+
+
+
+## Constants
+
+##### [values](../package-fidl_fidl/WireFormat/values-constant.md) const List&lt;[WireFormat](../package-fidl_fidl/WireFormat.md)>
+
+
+
+A constant List of the values in this enum, in order of their declaration.  
 
 
 

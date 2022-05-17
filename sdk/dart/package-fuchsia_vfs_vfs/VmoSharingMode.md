@@ -13,6 +13,7 @@
 <p>Specifies how a VMO wrapped by <a href="../package-fuchsia_vfs_vfs/VmoFile-class.md">VmoFile</a> may be shared.</p>
 
 
+
 **Inheritance**
 
 - Object
@@ -20,31 +21,33 @@
 - VmoSharingMode
 
 
-## Constants
-
-##### noSharing const [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md)
-
-
-
-<p>The VMO may not be shared, the VMO file appears as a regular file.</p>   
 
 
 
 
-##### shareDuplicate const [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md)
+## Constructors
+
+[VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode/VmoSharingMode.md) ()
+
+  _const_ 
+
+
+## Values
+
+##### [noSharing](../package-fuchsia_vfs_vfs/VmoSharingMode.md) const [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md)
 
 
 
-<p>A duplicate of the VMO is shared.</p>   
+<p>The VMO may not be shared, the VMO file appears as a regular file.</p>  
 
 
 
 
-##### values const List&lt;[VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md)>
+##### [shareDuplicate](../package-fuchsia_vfs_vfs/VmoSharingMode.md) const [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md)
 
 
 
-<p>A constant List of the values in this enum, in order of their declaration.</p>   
+<p>A duplicate of the VMO is shared.</p>  
 
 
 
@@ -56,7 +59,7 @@
 
 
 
-The hash code for this object. [...](../package-fuchsia_vfs_vfs/VmoSharingMode/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -65,7 +68,7 @@ _read-only, inherited_
 
 
 
-A numeric identifier for the enumerated value. [...](../package-fuchsia_vfs_vfs/VmoSharingMode/index.md)  
+A numeric identifier for the enumerated value.  
 _read-only, inherited_
 
 
@@ -74,8 +77,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -86,7 +90,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_vfs_vfs/VmoSharingMode/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -95,8 +99,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_vfs_vfs/VmoSharingMode/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -107,9 +112,25 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_vfs_vfs/VmoSharingMode/operator_equals.md)  
+The equality operator.  
 _inherited_
 
+
+
+
+
+
+
+
+
+
+## Constants
+
+##### [values](../package-fuchsia_vfs_vfs/VmoSharingMode/values-constant.md) const List&lt;[VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md)>
+
+
+
+A constant List of the values in this enum, in order of their declaration.  
 
 
 

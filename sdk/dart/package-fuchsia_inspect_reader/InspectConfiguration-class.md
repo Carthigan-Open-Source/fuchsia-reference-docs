@@ -16,9 +16,12 @@
 
 
 
+
 **Implemented types**
 
 - [DiagnosticsConfiguration](../package-fuchsia_inspect_reader/DiagnosticsConfiguration-class.md)&lt;[InspectMetadata](../package-fuchsia_inspect_reader/InspectMetadata-class.md)>
+
+
 
 
 
@@ -28,7 +31,7 @@
 
 [InspectConfiguration](../package-fuchsia_inspect_reader/InspectConfiguration/InspectConfiguration.md) ()
 
-    
+   
 
 
 ## Properties
@@ -37,7 +40,7 @@
 
 
 
-   
+  
 _read-only, override_
 
 
@@ -46,7 +49,7 @@ _read-only, override_
 
 
 
-The hash code for this object. [...](../package-fuchsia_inspect_reader/DiagnosticsConfiguration/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -55,8 +58,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -67,7 +71,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _override_
 
 
@@ -76,7 +80,7 @@ _override_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_reader/DiagnosticsConfiguration/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -85,8 +89,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_inspect_reader/DiagnosticsConfiguration/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -97,8 +102,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_inspect_reader/DiagnosticsConfiguration/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

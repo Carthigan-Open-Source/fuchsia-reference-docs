@@ -15,6 +15,7 @@
 <p>A node which binds a channel to a service implementation when opened.</p>
 
 
+
 **Inheritance**
 
 - Object
@@ -26,11 +27,13 @@
 
 
 
+
+
 ## Constructors
 
 [Service.withConnector](../package-fuchsia_vfs_vfs/Service/Service.withConnector.md) ([Connector](../package-fuchsia_vfs_vfs/Connector.md)&lt;T> _connector)
 
-Constructor with <a href="../package-fuchsia_vfs_vfs/Connector.md">Connector</a>    
+Constructor with <a href="../package-fuchsia_vfs_vfs/Connector.md">Connector</a>   
 
 
 ## Properties
@@ -39,7 +42,7 @@ Constructor with <a href="../package-fuchsia_vfs_vfs/Connector.md">Connector</a>
 
 
 
-The hash code for this object. [...](../package-fuchsia_vfs_vfs/Vnode/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -48,8 +51,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -60,7 +64,7 @@ _read-only, inherited_
 
 
 
-Close this node and all of its bindings and children.   
+Close this node and all of its bindings and children.  
 _override_
 
 
@@ -71,7 +75,7 @@ _override_
 
 Connect to this vnode.
 All flags and modes are defined in
-<a href="https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/">https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/</a> [...](../package-fuchsia_vfs_vfs/Service/connect.md)  
+<a href="https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/">https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/</a>  
 _override_
 
 
@@ -81,7 +85,7 @@ _override_
 
 
 Filter flags when <code>OpenFlags.nodeReference</code> is passed.
-This will maintain compatibility with c++ layer.   
+This will maintain compatibility with c++ layer.  
 _inherited_
 
 
@@ -90,7 +94,7 @@ _inherited_
 
 
 
-Inode number as defined in fuchsia.io.   
+Inode number as defined in fuchsia.io.  
 _override_
 
 
@@ -99,7 +103,7 @@ _override_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_vfs_vfs/Vnode/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -109,7 +113,7 @@ _inherited_
 
 
 This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
-This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/Vnode/open.md)  
+This function parses path and opens correct node.  
 _inherited_
 
 
@@ -118,7 +122,7 @@ _inherited_
 
 
 
-Create a error node to send onOpen event with failure status.   
+Create a error node to send onOpen event with failure status.  
 _inherited_
 
 
@@ -127,7 +131,7 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_vfs_vfs/Vnode/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -136,8 +140,9 @@ _inherited_
 
 
 
-   
+  
 _override_
+
 
 
 
@@ -148,8 +153,12 @@ _override_
 
 
 
-The equality operator. [...](../package-fuchsia_vfs_vfs/Vnode/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

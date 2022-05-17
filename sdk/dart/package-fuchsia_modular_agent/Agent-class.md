@@ -18,11 +18,12 @@ agent developers will face. At a high level, it is a wrapper around the
 
 
 
+
 ## Constructors
 
 [Agent](../package-fuchsia_modular_agent/Agent/Agent.md) ()
 
-Initializes the shared <a href="../package-fuchsia_modular_agent/Agent-class.md">Agent</a> instance.    _factory_
+Initializes the shared <a href="../package-fuchsia_modular_agent/Agent-class.md">Agent</a> instance.   _factory_
 
 
 ## Properties
@@ -31,7 +32,7 @@ Initializes the shared <a href="../package-fuchsia_modular_agent/Agent-class.md"
 
 
 
-The hash code for this object. [...](../package-fuchsia_modular_agent/Agent/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -40,8 +41,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -56,7 +58,7 @@ Associate <code>serviceImpl</code> to this <a href="../package-fuchsia_modular_a
 system so that it can be discovered and connected to. Notice that
 <code>serviceImpl</code> is of type <code>FutureOr&lt;T&gt;</code>, where <code>T</code> represents the service
 type, to enable the ability to wait for any asynchronous operations to
-finish before initializing and exposing the service. [...](../package-fuchsia_modular_agent/Agent/exposeService.md)  
+finish before initializing and exposing the service.  
 
 
 
@@ -68,7 +70,7 @@ finish before initializing and exposing the service. [...](../package-fuchsia_mo
 Similar to <code>#exposeService</code> but instead of passing the service
 implementation directly, pass a provider function that can be invoked
 asynchronously, when a request is received, to provide the service
-implementation at run time. [...](../package-fuchsia_modular_agent/Agent/exposeServiceProvider.md)  
+implementation at run time.  
 
 
 
@@ -77,7 +79,7 @@ implementation at run time. [...](../package-fuchsia_modular_agent/Agent/exposeS
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_modular_agent/Agent/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -88,7 +90,7 @@ _inherited_
 
 Exposes the Agent's <code>fidl.Agent</code> instance to the Outgoing directory. In
 other words, advertises this as an <code>fidl.Agent</code> to the rest of the system
-via <a href="../package-fuchsia_services_services/Outgoing-class.md">Outgoing</a>. [...](../package-fuchsia_modular_agent/Agent/serve.md)  
+via <a href="../package-fuchsia_services_services/Outgoing-class.md">Outgoing</a>.  
 
 
 
@@ -97,8 +99,9 @@ via <a href="../package-fuchsia_services_services/Outgoing-class.md">Outgoing</a
 
 
 
-A string representation of this object. [...](../package-fuchsia_modular_agent/Agent/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -109,8 +112,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_modular_agent/Agent/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

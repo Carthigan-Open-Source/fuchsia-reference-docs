@@ -15,6 +15,7 @@
 convey the value should be used instead of a default.</p>
 
 
+
 **Inheritance**
 
 - Object
@@ -26,11 +27,13 @@ convey the value should be used instead of a default.</p>
 
 
 
+
+
 ## Constructors
 
 [Some](../package-fidl_fidl/Some/Some.md) (T value)
 
-   _const_ 
+  _const_ 
 
 
 ## Properties
@@ -39,7 +42,7 @@ convey the value should be used instead of a default.</p>
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/OptionalNullable/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -48,7 +51,7 @@ _read-only, inherited_
 
 
 
-True if the value is <a href="../package-fidl_fidl/Some-class.md">Some</a> or <a href="../package-fidl_fidl/None-class.md">None</a>.   
+True if the value is <a href="../package-fidl_fidl/Some-class.md">Some</a> or <a href="../package-fidl_fidl/None-class.md">None</a>.  
 _read-only, inherited_
 
 
@@ -57,7 +60,7 @@ _read-only, inherited_
 
 
 
-True if the value is not <a href="../package-fidl_fidl/Some-class.md">Some</a> or <a href="../package-fidl_fidl/None-class.md">None</a>.   
+True if the value is not <a href="../package-fidl_fidl/Some-class.md">Some</a> or <a href="../package-fidl_fidl/None-class.md">None</a>.  
 _read-only, inherited_
 
 
@@ -66,8 +69,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -78,7 +82,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/OptionalNullable/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -89,7 +93,7 @@ _inherited_
 
 If the value is <a href="../package-fidl_fidl/Some-class.md">Some</a>, the value is returned. If <a href="../package-fidl_fidl/None-class.md">None</a>, <code>null</code> is
 returned. Otherwise, the value <code>isUndefined</code>, in which case the given
-<code>fallback</code> value is returned instead.   
+<code>fallback</code> value is returned instead.  
 _inherited_
 
 
@@ -98,8 +102,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/OptionalNullable/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -110,8 +115,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fidl_fidl/OptionalNullable/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

@@ -14,11 +14,12 @@
 
 
 
+
 ## Constructors
 
 [SocketReader](../zircon/SocketReader/SocketReader.md) ()
 
-    
+   
 
 
 ## Properties
@@ -27,7 +28,7 @@
 
 
 
-The hash code for this object. [...](../zircon/SocketReader/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -36,7 +37,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _read-only_
 
 
@@ -45,7 +46,7 @@ _read-only_
 
 
 
-   
+  
 _read / write_
 
 
@@ -54,7 +55,7 @@ _read / write_
 
 
 
-   
+  
 _read / write_
 
 
@@ -63,7 +64,7 @@ _read / write_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -72,8 +73,9 @@ _read-only, inherited_
 
 
 
-   
+  
 _read-only_
+
 
 
 
@@ -84,7 +86,7 @@ _read-only_
 
 
 
-   
+  
 
 
 
@@ -93,7 +95,7 @@ _read-only_
 
 
 
-   
+  
 
 
 
@@ -102,7 +104,7 @@ _read-only_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../zircon/SocketReader/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -111,7 +113,7 @@ _inherited_
 
 
 
-A string representation of this object. [...](../zircon/SocketReader/toString.md)  
+A string representation of this object.  
 _override_
 
 
@@ -120,7 +122,8 @@ _override_
 
 
 
-   
+  
+
 
 
 
@@ -132,8 +135,12 @@ _override_
 
 
 
-The equality operator. [...](../zircon/SocketReader/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

@@ -19,6 +19,7 @@ Fuchsia data types. (Eventually, <a href="../package-fuchsia_scenic_flutter_fuch
 will be moved to Flutter framework, which cannot have Fuchsia data types.)</p>
 
 
+
 **Inheritance**
 
 - Object
@@ -30,15 +31,17 @@ will be moved to Flutter framework, which cannot have Fuchsia data types.)</p>
 
 
 
+
+
 ## Constructors
 
 [FuchsiaViewConnection](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/FuchsiaViewConnection.md) (dynamic viewHolderToken, {dynamic viewRef, [FuchsiaViewConnectionCallback](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md)? onViewConnected, [FuchsiaViewConnectionCallback](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md)? onViewDisconnected, [FuchsiaViewConnectionStateCallback](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionStateCallback.md)? onViewStateChanged, bool usePointerInjection = false, bool useFlatland = false})
 
-Constructor.    
+Constructor.   
 
 [FuchsiaViewConnection.flatland](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/FuchsiaViewConnection.flatland.md) (dynamic viewportCreationToken, {dynamic viewRef, [FuchsiaViewConnectionCallback](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md)? onViewConnected, [FuchsiaViewConnectionCallback](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md)? onViewDisconnected, [FuchsiaViewConnectionStateCallback](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionStateCallback.md)? onViewStateChanged, bool usePointerInjection = false, bool useFlatland = true})
 
-    
+   
 
 
 ## Properties
@@ -47,7 +50,7 @@ Constructor.
 
 
 
-Returns true when platform view is connected.   
+Returns true when platform view is connected.  
 _read-only, inherited_
 
 
@@ -56,7 +59,7 @@ _read-only, inherited_
 
 
 
-The hash code for this object. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -65,7 +68,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _read-only_
 
 
@@ -74,7 +77,7 @@ _read-only_
 
 
 
-Callback when pointer events are dispatched on top of child view.   
+Callback when pointer events are dispatched on top of child view.  
 _final, inherited_
 
 
@@ -83,7 +86,7 @@ _final, inherited_
 
 
 
-Callback when the connection to child's view is connected to view tree.   
+Callback when the connection to child's view is connected to view tree.  
 _final, inherited_
 
 
@@ -92,7 +95,7 @@ _final, inherited_
 
 
 
-Callback when the child's view is disconnected from view tree.   
+Callback when the child's view is disconnected from view tree.  
 _final, inherited_
 
 
@@ -101,7 +104,7 @@ _final, inherited_
 
 
 
-Callback when the child view's state changes.   
+Callback when the child view's state changes.  
 _final, inherited_
 
 
@@ -110,7 +113,7 @@ _final, inherited_
 
 
 
-Returns the <code>PointerInjector</code> instance used by this connection.   
+Returns the <code>PointerInjector</code> instance used by this connection.  
 _read-only_
 
 
@@ -119,7 +122,7 @@ _read-only_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -128,7 +131,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _final_
 
 
@@ -138,7 +141,7 @@ _final_
 
 
 Set to true if pointer injection into child views should be enabled.
-This requires the view's <code>ViewRef</code> to be set during construction.   
+This requires the view's <code>ViewRef</code> to be set during construction.  
 _final_
 
 
@@ -147,7 +150,7 @@ _final_
 
 
 
-The Gfx view tree token when the view is attached.   
+The Gfx view tree token when the view is attached.  
 _final_
 
 
@@ -157,7 +160,7 @@ _final_
 
 
 The raw value of the <code>ViewHolderToken</code> or <code>ViewportCreationToken</code> where
-this view is attached.   
+this view is attached.  
 _final, inherited_
 
 
@@ -166,7 +169,7 @@ _final, inherited_
 
 
 
-Returns the viewport rect of the child view in parent's coordinates. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewport.md)  
+Returns the viewport rect of the child view in parent's coordinates.  
 _read-only, inherited_
 
 
@@ -175,7 +178,7 @@ _read-only, inherited_
 
 
 
-The Flatland token when the view is attached.   
+The Flatland token when the view is attached.  
 _final_
 
 
@@ -184,7 +187,7 @@ _final_
 
 
 
-The handle to the view used for <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/requestFocus.md">requestFocus</a> calls.   
+The handle to the view used for <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/requestFocus.md">requestFocus</a> calls.  
 _final_
 
 
@@ -193,8 +196,9 @@ _final_
 
 
 
-The future that completes when the platform view is connected.   
+The future that completes when the platform view is connected.  
 _read-only, inherited_
+
 
 
 
@@ -205,7 +209,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -214,7 +218,7 @@ _inherited_
 
 
 
-Connects to the platform view given it's <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connect.md)  
+Connects to the platform view given it's <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>.  
 _inherited_
 
 
@@ -224,7 +228,7 @@ _inherited_
 
 
 Dispatch pointer events for the child view. This MUST NOT be called
-directly.   
+directly.  
 _inherited_
 
 
@@ -233,7 +237,7 @@ _inherited_
 
 
 
-Dispose relevant resources when the view is take <code>OffStage</code> by Flutter. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispose.md)  
+Dispose relevant resources when the view is take <code>OffStage</code> by Flutter.  
 _inherited_
 
 
@@ -242,7 +246,7 @@ _inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -251,7 +255,7 @@ _inherited_
 
 
 
-   
+  
 
 
 
@@ -264,7 +268,7 @@ Requests that focus be transferred to the remote Scene represented by
 this connection. This method is the point at which focus handling for
 flatland diverges. In Flatland, the Flutter engine holds the ViewRef
 and does not provide it to dart code, so we must refer to the child
-view by viewId instead   
+view by viewId instead  
 _override_
 
 
@@ -274,7 +278,7 @@ _override_
 
 
 Requests that focus be transferred to the child view referred to by
-viewId. Note that this method should only be used with the Flatland API   
+viewId. Note that this method should only be used with the Flatland API  
 _inherited_
 
 
@@ -283,7 +287,7 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -292,8 +296,9 @@ _inherited_
 
 
 
-Updates properties on the platform view given it's <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/update.md)  
+Updates properties on the platform view given it's <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>.  
 _inherited_
+
 
 
 
@@ -304,8 +309,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

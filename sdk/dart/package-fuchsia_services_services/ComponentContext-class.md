@@ -20,24 +20,25 @@ with the framework.</p>
 
 
 
+
 ## Constructors
 
 [ComponentContext](../package-fuchsia_services_services/ComponentContext/ComponentContext.md) ({required [Incoming](../package-fuchsia_services_services/Incoming-class.md) svc, required [Outgoing](../package-fuchsia_services_services/Outgoing-class.md) outgoing})
 
 This constructor is used by the modular test harness, but should not be
 used elsewhere. <a href="../package-fuchsia_services_services/ComponentContext/ComponentContext.create.md">ComponentContext.create()</a> and
-<a href="../package-fuchsia_services_services/ComponentContext/ComponentContext.createAndServe.md">ComponentContext.createAndServe()</a> should typically be used instead.    
+<a href="../package-fuchsia_services_services/ComponentContext/ComponentContext.createAndServe.md">ComponentContext.createAndServe()</a> should typically be used instead.   
 
 [ComponentContext.create](../package-fuchsia_services_services/ComponentContext/ComponentContext.create.md) ()
 
 Creates the component context. Users need to make sure that they call
-serve after they have finished adding all their public services. [...](../package-fuchsia_services_services/ComponentContext/ComponentContext.create.md)   _factory_
+serve after they have finished adding all their public services.   _factory_
 
 [ComponentContext.createAndServe](../package-fuchsia_services_services/ComponentContext/ComponentContext.createAndServe.md) ()
 
 Creates a ComponentContext and immediately serves the outgoing. This
 method is useful for simple programs who do not have to do any complicated
-setup. [...](../package-fuchsia_services_services/ComponentContext/ComponentContext.createAndServe.md)   _factory_
+setup.   _factory_
 
 
 ## Properties
@@ -46,7 +47,7 @@ setup. [...](../package-fuchsia_services_services/ComponentContext/ComponentCont
 
 
 
-The hash code for this object. [...](../package-fuchsia_services_services/ComponentContext/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -55,7 +56,7 @@ _read-only, inherited_
 
 
 
-Services and data exposed to other components. [...](../package-fuchsia_services_services/ComponentContext/outgoing.md)  
+Services and data exposed to other components.  
 _final_
 
 
@@ -64,7 +65,7 @@ _final_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -73,8 +74,9 @@ _read-only, inherited_
 
 
 
-Services that are available to this component. [...](../package-fuchsia_services_services/ComponentContext/svc.md)  
+Services that are available to this component.  
 _final_
+
 
 
 
@@ -85,7 +87,7 @@ _final_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_services_services/ComponentContext/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -94,8 +96,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_services_services/ComponentContext/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -106,8 +109,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_services_services/ComponentContext/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

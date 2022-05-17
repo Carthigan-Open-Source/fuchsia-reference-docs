@@ -21,35 +21,35 @@
 
 
 
-A <code>Property</code> holding a <code>bool</code>. [...](../package-fuchsia_inspect_inspect/BoolProperty-class.md)
+A <code>Property</code> holding a <code>bool</code>.
 
 
 ##### [ByteDataProperty](../package-fuchsia_inspect_inspect/ByteDataProperty-class.md)
 
 
 
-A <code>Property</code> holding a <code>ByteData</code>. [...](../package-fuchsia_inspect_inspect/ByteDataProperty-class.md)
+A <code>Property</code> holding a <code>ByteData</code>.
 
 
 ##### [DoubleProperty](../package-fuchsia_inspect_inspect/DoubleProperty-class.md)
 
 
 
-A <code>Property</code> holding a <code>double</code>. [...](../package-fuchsia_inspect_inspect/DoubleProperty-class.md)
+A <code>Property</code> holding a <code>double</code>.
 
 
 ##### [Inspect](../package-fuchsia_inspect_inspect/Inspect-class.md)
 
 
 
-<a href="../package-fuchsia_inspect_inspect/Inspect-class.md">Inspect</a> exposes a structured tree of internal component state. [...](../package-fuchsia_inspect_inspect/Inspect-class.md)
+<a href="../package-fuchsia_inspect_inspect/Inspect-class.md">Inspect</a> exposes a structured tree of internal component state.
 
 
 ##### [IntProperty](../package-fuchsia_inspect_inspect/IntProperty-class.md)
 
 
 
-A <code>Property</code> holding an <code>int</code>. [...](../package-fuchsia_inspect_inspect/IntProperty-class.md)
+A <code>Property</code> holding an <code>int</code>.
 
 
 ##### [Node](../package-fuchsia_inspect_inspect/Node-class.md)
@@ -57,14 +57,14 @@ A <code>Property</code> holding an <code>int</code>. [...](../package-fuchsia_in
 
 
 A named node in the Inspect tree that can have <a href="../package-fuchsia_inspect_inspect/Node-class.md">Node</a>s and
-properties under it. 
+properties under it.
 
 
 ##### [StringProperty](../package-fuchsia_inspect_inspect/StringProperty-class.md)
 
 
 
-A <code>Property</code> holding a <code>String</code>. [...](../package-fuchsia_inspect_inspect/StringProperty-class.md)
+A <code>Property</code> holding a <code>String</code>.
 
 
 
@@ -78,7 +78,7 @@ A <code>Property</code> holding a <code>String</code>. [...](../package-fuchsia_
 
 
 
-Utility function to Generate unique names for nodes and properties.   
+Utility function to Generate unique names for nodes and properties.  
 
 
 
@@ -92,7 +92,7 @@ Utility function to Generate unique names for nodes and properties.
 
 
 
-Thrown when the programmer misuses Inspect. 
+Thrown when the programmer misuses Inspect.
 
 
 

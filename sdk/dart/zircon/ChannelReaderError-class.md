@@ -14,11 +14,12 @@
 
 
 
+
 ## Constructors
 
 [ChannelReaderError](../zircon/ChannelReaderError/ChannelReaderError.md) (Object error, StackTrace stacktrace)
 
-    
+   
 
 
 ## Properties
@@ -27,7 +28,7 @@
 
 
 
-   
+  
 _final_
 
 
@@ -36,7 +37,7 @@ _final_
 
 
 
-The hash code for this object. [...](../zircon/ChannelReaderError/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -45,7 +46,7 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -54,8 +55,9 @@ _read-only, inherited_
 
 
 
-   
+  
 _final_
+
 
 
 
@@ -66,7 +68,7 @@ _final_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../zircon/ChannelReaderError/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -75,8 +77,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../zircon/ChannelReaderError/toString.md)  
+A string representation of this object.  
 _override_
+
 
 
 
@@ -87,8 +90,12 @@ _override_
 
 
 
-The equality operator. [...](../zircon/ChannelReaderError/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

@@ -16,11 +16,12 @@
 
 
 
+
 ## Constructors
 
 [FuchsiaView](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/FuchsiaView.md) ({required [FuchsiaViewController](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController-class.md) controller, bool hitTestable = true, bool focusable = true, dynamic viewOcclusionHint = Rect.zero})
 
-Creates a widget that is replaced by content from another process.    
+Creates a widget that is replaced by content from another process.   
 
 
 ## Properties
@@ -29,7 +30,7 @@ Creates a widget that is replaced by content from another process.
 
 
 
-The <code>PlatformViewController</code> used to control this <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md">FuchsiaView</a>.   
+The <code>PlatformViewController</code> used to control this <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md">FuchsiaView</a>.  
 _final_
 
 
@@ -38,7 +39,7 @@ _final_
 
 
 
-Whether this child and its children should be allowed to receive focus. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/focusable.md)  
+Whether this child and its children should be allowed to receive focus.  
 _final_
 
 
@@ -47,7 +48,7 @@ _final_
 
 
 
-The hash code for this object. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -56,7 +57,7 @@ _read-only, inherited_
 
 
 
-Whether this child should be included during hit testing. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/hitTestable.md)  
+Whether this child should be included during hit testing.  
 _final_
 
 
@@ -65,7 +66,7 @@ _final_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -74,8 +75,9 @@ _read-only, inherited_
 
 
 
-View occlusion hint passed to the child view. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/viewOcclusionHint.md)  
+View occlusion hint passed to the child view.  
 _final_
+
 
 
 
@@ -86,7 +88,7 @@ _final_
 
 
 
-   
+  
 
 
 
@@ -95,7 +97,7 @@ _final_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -104,8 +106,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -116,8 +119,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

@@ -16,11 +16,12 @@
 
 
 
+
 ## Constructors
 
 [InspectMetadata](../package-fuchsia_inspect_reader/InspectMetadata/InspectMetadata.md) ({required List&lt;String> errors, required String filename, required String componentUrl, required int timeStamp})
 
-    
+   
 
 
 ## Properties
@@ -29,7 +30,7 @@
 
 
 
-   
+  
 _read / write_
 
 
@@ -38,7 +39,7 @@ _read / write_
 
 
 
-   
+  
 _read / write_
 
 
@@ -47,7 +48,7 @@ _read / write_
 
 
 
-   
+  
 _read / write_
 
 
@@ -56,7 +57,7 @@ _read / write_
 
 
 
-The hash code for this object. [...](../package-fuchsia_inspect_reader/InspectMetadata/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -65,7 +66,7 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -74,8 +75,9 @@ _read-only, inherited_
 
 
 
-   
+  
 _read / write_
+
 
 
 
@@ -86,7 +88,7 @@ _read / write_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_reader/InspectMetadata/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -95,8 +97,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_inspect_reader/InspectMetadata/toString.md)  
+A string representation of this object.  
 _override_
+
 
 
 
@@ -107,8 +110,12 @@ _override_
 
 
 
-The equality operator. [...](../package-fuchsia_inspect_reader/InspectMetadata/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

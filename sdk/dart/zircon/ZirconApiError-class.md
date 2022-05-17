@@ -13,6 +13,7 @@
 
 
 
+
 **Inheritance**
 
 - Object
@@ -24,11 +25,13 @@
 
 
 
+
+
 ## Constructors
 
 [ZirconApiError](../zircon/ZirconApiError/ZirconApiError.md) (String message)
 
-    
+   
 
 
 ## Properties
@@ -37,7 +40,7 @@
 
 
 
-The hash code for this object. [...](../zircon/ZirconApiError/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -46,7 +49,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _final_
 
 
@@ -55,7 +58,7 @@ _final_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -64,8 +67,9 @@ _read-only, inherited_
 
 
 
-The stack trace at the point where this error was first thrown. [...](../zircon/ZirconApiError/stackTrace.md)  
+The stack trace at the point where this error was first thrown.  
 _read-only, inherited_
+
 
 
 
@@ -76,7 +80,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../zircon/ZirconApiError/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -85,8 +89,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../zircon/ZirconApiError/toString.md)  
+A string representation of this object.  
 _override_
+
 
 
 
@@ -97,8 +102,12 @@ _override_
 
 
 
-The equality operator. [...](../zircon/ZirconApiError/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

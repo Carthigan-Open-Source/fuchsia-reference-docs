@@ -19,11 +19,12 @@ interface and the lifecycle interface.</p>
 
 
 
+
 ## Constructors
 
 [Module](../package-fuchsia_modular_module/Module/Module.md) ()
 
-returns a shared instance of this.    _factory_
+returns a shared instance of this.   _factory_
 
 
 ## Properties
@@ -32,7 +33,7 @@ returns a shared instance of this.    _factory_
 
 
 
-The hash code for this object. [...](../package-fuchsia_modular_module/Module/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -41,8 +42,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -53,7 +55,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_modular_module/Module/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -64,7 +66,7 @@ _inherited_
 
 When <code>RemoveSelfFromStory()</code> is called the framework will stop the
 module and remove it from the story. If there are no more running modules
-in the story the story will be stopped.   
+in the story the story will be stopped.  
 
 
 
@@ -73,8 +75,9 @@ in the story the story will be stopped.
 
 
 
-A string representation of this object. [...](../package-fuchsia_modular_module/Module/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -85,8 +88,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_modular_module/Module/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

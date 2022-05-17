@@ -16,13 +16,14 @@
 
 
 
+
 ## Properties
 
 ##### [hashCode](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState/hashCode.md) &#8594; int
 
 
 
-The hash code for this object. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -31,8 +32,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -43,7 +45,7 @@ _read-only, inherited_
 
 
 
-Gets the current focus state of the root viewRef.   
+Gets the current focus state of the root viewRef.  
 
 
 
@@ -52,7 +54,7 @@ Gets the current focus state of the root viewRef.
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -62,7 +64,7 @@ _inherited_
 
 
 Requests that focus be transferred to the remote Scene represented by
-this connection.   
+this connection.  
 
 
 
@@ -72,7 +74,7 @@ this connection.
 
 
 Requests that focus be transferred to the remote Scene by ViewId
-This method is indended for use by FuchsiaViewConnection only.   
+This method is indended for use by FuchsiaViewConnection only.  
 
 
 
@@ -84,7 +86,7 @@ This method is indended for use by FuchsiaViewConnection only.
 Listen for focus state events on the host viewRef. When listening, users
 will get the current focus state, followed by any future focus states.
 The returned stream instance should be cancelled whenever users are done
-listening to prevent memory leaks. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState/stream.md)  
+listening to prevent memory leaks.  
 
 
 
@@ -93,8 +95,9 @@ listening to prevent memory leaks. [...](../package-fuchsia_scenic_flutter_fuchs
 
 
 
-A string representation of this object. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -105,8 +108,9 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState/operator_equals.md)  
+The equality operator.  
 _inherited_
+
 
 
 
@@ -117,8 +121,11 @@ _inherited_
 
 
 
-   
+  
 _final_
+
+
+
 
 
 

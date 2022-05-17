@@ -17,11 +17,12 @@ properties under it.</p>
 
 
 
+
 ## Constructors
 
 [Node.deleted](../package-fuchsia_inspect_inspect/Node/Node.deleted.md) ()
 
-Creates a Node that never does anything. [...](../package-fuchsia_inspect_inspect/Node/Node.deleted.md)   
+Creates a Node that never does anything.   
 
 
 ## Properties
@@ -30,7 +31,7 @@ Creates a Node that never does anything. [...](../package-fuchsia_inspect_inspec
 
 
 
-The hash code for this object. [...](../package-fuchsia_inspect_inspect/Node/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -39,7 +40,7 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -48,8 +49,9 @@ _read-only, inherited_
 
 
 
-Returns true only if this node is present in underlying storage.   
+Returns true only if this node is present in underlying storage.  
 _read-only_
+
 
 
 
@@ -60,7 +62,7 @@ _read-only_
 
 
 
-Returns an <a href="../package-fuchsia_inspect_inspect/BoolProperty-class.md">BoolProperty</a> with <code>name</code> on this node. [...](../package-fuchsia_inspect_inspect/Node/boolProperty.md)  
+Returns an <a href="../package-fuchsia_inspect_inspect/BoolProperty-class.md">BoolProperty</a> with <code>name</code> on this node.  
 
 
 
@@ -69,7 +71,7 @@ Returns an <a href="../package-fuchsia_inspect_inspect/BoolProperty-class.md">Bo
 
 
 
-Returns a <a href="../package-fuchsia_inspect_inspect/ByteDataProperty-class.md">ByteDataProperty</a> with <code>name</code> on this node. [...](../package-fuchsia_inspect_inspect/Node/byteDataProperty.md)  
+Returns a <a href="../package-fuchsia_inspect_inspect/ByteDataProperty-class.md">ByteDataProperty</a> with <code>name</code> on this node.  
 
 
 
@@ -78,7 +80,7 @@ Returns a <a href="../package-fuchsia_inspect_inspect/ByteDataProperty-class.md"
 
 
 
-Returns a child <a href="../package-fuchsia_inspect_inspect/Node-class.md">Node</a> with <code>name</code>. [...](../package-fuchsia_inspect_inspect/Node/child.md)  
+Returns a child <a href="../package-fuchsia_inspect_inspect/Node-class.md">Node</a> with <code>name</code>.  
 
 
 
@@ -87,7 +89,7 @@ Returns a child <a href="../package-fuchsia_inspect_inspect/Node-class.md">Node<
 
 
 
-Deletes this node and any children from underlying storage. [...](../package-fuchsia_inspect_inspect/Node/delete.md)  
+Deletes this node and any children from underlying storage.  
 
 
 
@@ -96,7 +98,7 @@ Deletes this node and any children from underlying storage. [...](../package-fuc
 
 
 
-Returns a <a href="../package-fuchsia_inspect_inspect/DoubleProperty-class.md">DoubleProperty</a> with <code>name</code> on this node. [...](../package-fuchsia_inspect_inspect/Node/doubleProperty.md)  
+Returns a <a href="../package-fuchsia_inspect_inspect/DoubleProperty-class.md">DoubleProperty</a> with <code>name</code> on this node.  
 
 
 
@@ -105,7 +107,7 @@ Returns a <a href="../package-fuchsia_inspect_inspect/DoubleProperty-class.md">D
 
 
 
-Returns an <a href="../package-fuchsia_inspect_inspect/IntProperty-class.md">IntProperty</a> with <code>name</code> on this node. [...](../package-fuchsia_inspect_inspect/Node/intProperty.md)  
+Returns an <a href="../package-fuchsia_inspect_inspect/IntProperty-class.md">IntProperty</a> with <code>name</code> on this node.  
 
 
 
@@ -114,7 +116,7 @@ Returns an <a href="../package-fuchsia_inspect_inspect/IntProperty-class.md">Int
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_inspect/Node/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -123,7 +125,7 @@ _inherited_
 
 
 
-Returns a <a href="../package-fuchsia_inspect_inspect/StringProperty-class.md">StringProperty</a> with <code>name</code> on this node. [...](../package-fuchsia_inspect_inspect/Node/stringProperty.md)  
+Returns a <a href="../package-fuchsia_inspect_inspect/StringProperty-class.md">StringProperty</a> with <code>name</code> on this node.  
 
 
 
@@ -132,8 +134,9 @@ Returns a <a href="../package-fuchsia_inspect_inspect/StringProperty-class.md">S
 
 
 
-A string representation of this object. [...](../package-fuchsia_inspect_inspect/Node/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -144,8 +147,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_inspect_inspect/Node/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

@@ -15,11 +15,12 @@
 
 
 
+
 ## Constructors
 
 [AsyncProxyController](../package-fidl_fidl/AsyncProxyController/AsyncProxyController.md) ({String $serviceName, String $interfaceName})
 
-Creates proxy controller. [...](../package-fidl_fidl/AsyncProxyController/AsyncProxyController.md)   
+Creates proxy controller.   
 
 
 ## Properties
@@ -28,7 +29,7 @@ Creates proxy controller. [...](../package-fidl_fidl/AsyncProxyController/AsyncP
 
 
 
-The name of the interface of <code>T</code>. [...](../package-fidl_fidl/AsyncProxyController/$interfaceName.md)  
+The name of the interface of <code>T</code>.  
 _final_
 
 
@@ -37,7 +38,7 @@ _final_
 
 
 
-The service name associated with <code>T</code>, if any. [...](../package-fidl_fidl/AsyncProxyController/$serviceName.md)  
+The service name associated with <code>T</code>, if any.  
 _final_
 
 
@@ -46,7 +47,7 @@ _final_
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/AsyncProxyController/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -55,7 +56,7 @@ _read-only, inherited_
 
 
 
-Is this interface bound?   
+Is this interface bound?  
 _read-only, inherited_
 
 
@@ -64,7 +65,7 @@ _read-only, inherited_
 
 
 
-Is this interface closed?   
+Is this interface closed?  
 _read-only, inherited_
 
 
@@ -73,7 +74,7 @@ _read-only, inherited_
 
 
 
-Is this interface unbound?   
+Is this interface unbound?  
 _read-only, inherited_
 
 
@@ -82,7 +83,7 @@ _read-only, inherited_
 
 
 
-Called when an epitaph is received (from channel closure).   
+Called when an epitaph is received (from channel closure).  
 _read / write_
 
 
@@ -91,7 +92,7 @@ _read / write_
 
 
 
-Called whenever this object receives a response on a bound channel. [...](../package-fidl_fidl/AsyncProxyController/onResponse.md)  
+Called whenever this object receives a response on a bound channel.  
 _read / write_
 
 
@@ -100,7 +101,7 @@ _read / write_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -109,7 +110,7 @@ _read-only, inherited_
 
 
 
-Gets the current state.   
+Gets the current state.  
 _read / write, inherited_
 
 
@@ -118,7 +119,7 @@ _read / write, inherited_
 
 
 
-A stream of state changes.   
+A stream of state changes.  
 _read-only, inherited_
 
 
@@ -127,7 +128,7 @@ _read-only, inherited_
 
 
 
-A future that completes when the interface becomes bound.   
+A future that completes when the interface becomes bound.  
 _read-only, inherited_
 
 
@@ -136,8 +137,9 @@ _read-only, inherited_
 
 
 
-A future that completes when the interface is closed.   
+A future that completes when the interface is closed.  
 _read-only, inherited_
+
 
 
 
@@ -148,7 +150,7 @@ _read-only, inherited_
 
 
 
-Binds the proxy to the given interface handle. [...](../package-fidl_fidl/AsyncProxyController/bind.md)  
+Binds the proxy to the given interface handle.  
 
 
 
@@ -157,7 +159,7 @@ Binds the proxy to the given interface handle. [...](../package-fidl_fidl/AsyncP
 
 
 
-Close the channel bound to the proxy. [...](../package-fidl_fidl/AsyncProxyController/close.md)  
+Close the channel bound to the proxy.  
 
 
 
@@ -166,7 +168,7 @@ Close the channel bound to the proxy. [...](../package-fidl_fidl/AsyncProxyContr
 
 
 
-Returns the completer associated with the given response message. [...](../package-fidl_fidl/AsyncProxyController/getCompleter.md)  
+Returns the completer associated with the given response message.  
 
 
 
@@ -175,7 +177,7 @@ Returns the completer associated with the given response message. [...](../packa
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/AsyncProxyController/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -184,7 +186,7 @@ _inherited_
 
 
 
-close the channel and forwards error to any open completers.   
+close the channel and forwards error to any open completers.  
 
 
 
@@ -193,7 +195,7 @@ close the channel and forwards error to any open completers.
 
 
 
-Creates an interface request whose peer is bound to this interface proxy. [...](../package-fidl_fidl/AsyncProxyController/request.md)  
+Creates an interface request whose peer is bound to this interface proxy.  
 
 
 
@@ -202,7 +204,7 @@ Creates an interface request whose peer is bound to this interface proxy. [...](
 
 
 
-Sends the given messages over the bound channel. [...](../package-fidl_fidl/AsyncProxyController/sendMessage.md)  
+Sends the given messages over the bound channel.  
 
 
 
@@ -212,7 +214,7 @@ Sends the given messages over the bound channel. [...](../package-fidl_fidl/Asyn
 
 
 Sends the given messages over the bound channel and registers a Completer
-to handle the response. [...](../package-fidl_fidl/AsyncProxyController/sendMessageWithResponse.md)  
+to handle the response.  
 
 
 
@@ -221,7 +223,7 @@ to handle the response. [...](../package-fidl_fidl/AsyncProxyController/sendMess
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/AsyncProxyController/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -230,7 +232,8 @@ _inherited_
 
 
 
-Unbinds the proxy and returns the unbound channel as an interface handle. [...](../package-fidl_fidl/AsyncProxyController/unbind.md)  
+Unbinds the proxy and returns the unbound channel as an interface handle.  
+
 
 
 
@@ -242,8 +245,12 @@ Unbinds the proxy and returns the unbound channel as an interface handle. [...](
 
 
 
-The equality operator. [...](../package-fidl_fidl/AsyncProxyController/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

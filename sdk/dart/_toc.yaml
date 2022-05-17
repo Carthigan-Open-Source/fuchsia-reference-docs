@@ -1550,6 +1550,12 @@ toc:
   - title: CallStrictness
     path: /reference/dart/package-fidl_fidl/CallStrictness.md
     section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/CallStrictness/values-constant.md
+    - heading: Constructors
+    - title: CallStrictness
+      path: /reference/dart/package-fidl_fidl/CallStrictness/CallStrictness.md
     - heading: Methods
     - title: noSuchMethod
       path: /reference/dart/package-fidl_fidl/CallStrictness/noSuchMethod.md
@@ -1567,6 +1573,12 @@ toc:
   - title: EnvelopeContentLocation
     path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation.md
     section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/values-constant.md
+    - heading: Constructors
+    - title: EnvelopeContentLocation
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/EnvelopeContentLocation.md
     - heading: Methods
     - title: noSuchMethod
       path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/noSuchMethod.md
@@ -1584,6 +1596,12 @@ toc:
   - title: EnvelopePresence
     path: /reference/dart/package-fidl_fidl/EnvelopePresence.md
     section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/values-constant.md
+    - heading: Constructors
+    - title: EnvelopePresence
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/EnvelopePresence.md
     - heading: Methods
     - title: noSuchMethod
       path: /reference/dart/package-fidl_fidl/EnvelopePresence/noSuchMethod.md
@@ -1601,6 +1619,12 @@ toc:
   - title: FidlErrorCode
     path: /reference/dart/package-fidl_fidl/FidlErrorCode.md
     section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/FidlErrorCode/values-constant.md
+    - heading: Constructors
+    - title: FidlErrorCode
+      path: /reference/dart/package-fidl_fidl/FidlErrorCode/FidlErrorCode.md
     - heading: Methods
     - title: noSuchMethod
       path: /reference/dart/package-fidl_fidl/FidlErrorCode/noSuchMethod.md
@@ -1618,6 +1642,12 @@ toc:
   - title: InterfaceState
     path: /reference/dart/package-fidl_fidl/InterfaceState.md
     section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/InterfaceState/values-constant.md
+    - heading: Constructors
+    - title: InterfaceState
+      path: /reference/dart/package-fidl_fidl/InterfaceState/InterfaceState.md
     - heading: Methods
     - title: noSuchMethod
       path: /reference/dart/package-fidl_fidl/InterfaceState/noSuchMethod.md
@@ -1635,6 +1665,12 @@ toc:
   - title: WireFormat
     path: /reference/dart/package-fidl_fidl/WireFormat.md
     section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/WireFormat/values-constant.md
+    - heading: Constructors
+    - title: WireFormat
+      path: /reference/dart/package-fidl_fidl/WireFormat/WireFormat.md
     - heading: Methods
     - title: noSuchMethod
       path: /reference/dart/package-fidl_fidl/WireFormat/noSuchMethod.md
@@ -2932,6 +2968,12 @@ toc:
   - title: VmoSharingMode
     path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode.md
     section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/values-constant.md
+    - heading: Constructors
+    - title: VmoSharingMode
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/VmoSharingMode.md
     - heading: Methods
     - title: noSuchMethod
       path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/noSuchMethod.md

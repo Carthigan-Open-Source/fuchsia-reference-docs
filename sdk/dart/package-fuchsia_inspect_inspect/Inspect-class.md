@@ -19,17 +19,18 @@ exposed for reading by specialized tools such as iquery.</p>
 
 
 
+
 ## Constructors
 
 [Inspect](../package-fuchsia_inspect_inspect/Inspect/Inspect.md) ()
 
-Returns a singleton <a href="../package-fuchsia_inspect_inspect/Inspect-class.md">Inspect</a> instance at root.inspect    _factory_
+Returns a singleton <a href="../package-fuchsia_inspect_inspect/Inspect-class.md">Inspect</a> instance at root.inspect   _factory_
 
 [Inspect.forTesting](../package-fuchsia_inspect_inspect/Inspect/Inspect.forTesting.md) ([FakeVmoHolder](../package-fuchsia_inspect_testing/FakeVmoHolder-class.md) vmo)
 
 Returns a new <a href="../package-fuchsia_inspect_inspect/Inspect-class.md">Inspect</a> object at root.inspect backed by a fake VMO
 intended for unit testing inspect integrations, so that they can run as
-host tests.    _factory_
+host tests.   _factory_
 
 
 ## Properties
@@ -38,7 +39,7 @@ host tests.    _factory_
 
 
 
-The hash code for this object. [...](../package-fuchsia_inspect_inspect/Inspect/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -47,7 +48,7 @@ _read-only, inherited_
 
 
 
-The health <a href="../package-fuchsia_inspect_inspect/Node-class.md">Node</a> of this Inspect tree. [...](../package-fuchsia_inspect_inspect/Inspect/health.md)  
+The health <a href="../package-fuchsia_inspect_inspect/Node-class.md">Node</a> of this Inspect tree.  
 _read-only_
 
 
@@ -56,7 +57,7 @@ _read-only_
 
 
 
-The root <a href="../package-fuchsia_inspect_inspect/Node-class.md">Node</a> of this Inspect tree. [...](../package-fuchsia_inspect_inspect/Inspect/root.md)  
+The root <a href="../package-fuchsia_inspect_inspect/Node-class.md">Node</a> of this Inspect tree.  
 _read-only_
 
 
@@ -65,8 +66,9 @@ _read-only_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -77,7 +79,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_inspect/Inspect/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -87,7 +89,7 @@ _inherited_
 
 
 Mounts an <a href="../package-fuchsia_inspect_inspect/Inspect-class.md">Inspect</a> file at <name>.inspect whose contents are
-dynamically created by rootNodeCallback on each read.</name> [...](../package-fuchsia_inspect_inspect/Inspect/onDemand.md)  
+dynamically created by rootNodeCallback on each read.</name>  
 
 
 
@@ -96,7 +98,7 @@ dynamically created by rootNodeCallback on each read.</name> [...](../package-fu
 
 
 
-Attaches the inspect to the outgoing diagnostics/debug dir.   
+Attaches the inspect to the outgoing diagnostics/debug dir.  
 
 
 
@@ -105,8 +107,9 @@ Attaches the inspect to the outgoing diagnostics/debug dir.
 
 
 
-A string representation of this object. [...](../package-fuchsia_inspect_inspect/Inspect/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -117,8 +120,9 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_inspect_inspect/Inspect/operator_equals.md)  
+The equality operator.  
 _inherited_
+
 
 
 
@@ -131,8 +135,9 @@ _inherited_
 
 Maps an inspect instance name to the number of instantiations
 of that inspector. Used to deduplicate requests for
-similarly named inspectors.   
+similarly named inspectors.  
 _read / write_
+
 
 
 
@@ -143,7 +148,7 @@ _read / write_
 
 
 
-Optionally configure global settings for inspection. [...](../package-fuchsia_inspect_inspect/Inspect/configure.md)  
+Optionally configure global settings for inspection.  
 
 
 
@@ -152,7 +157,9 @@ Optionally configure global settings for inspection. [...](../package-fuchsia_in
 
 
 
-   
+  
+
+
 
 
 

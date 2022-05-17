@@ -14,15 +14,16 @@
 
 
 
+
 ## Constructors
 
 [Decoder](../package-fidl_fidl/Decoder/Decoder.md) ([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message)
 
-    
+   
 
 [Decoder.fromRawArgs](../package-fidl_fidl/Decoder/Decoder.fromRawArgs.md) (ByteData data, List&lt;[HandleInfo](../zircon/HandleInfo-class.md)> handleInfos, [WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat)
 
-    
+   
 
 
 ## Properties
@@ -31,7 +32,7 @@
 
 
 
-   
+  
 _read / write_
 
 
@@ -40,7 +41,7 @@ _read / write_
 
 
 
-   
+  
 _read / write_
 
 
@@ -49,7 +50,7 @@ _read / write_
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/Decoder/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -58,7 +59,7 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -67,8 +68,9 @@ _read-only, inherited_
 
 
 
-   
+  
 _read / write_
+
 
 
 
@@ -79,7 +81,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -88,7 +90,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -97,7 +99,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -106,7 +108,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -115,7 +117,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -124,7 +126,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -133,7 +135,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -142,7 +144,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -151,7 +153,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -160,7 +162,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -169,7 +171,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -178,7 +180,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -187,7 +189,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -196,7 +198,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -205,7 +207,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -214,7 +216,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -223,7 +225,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -232,7 +234,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -241,7 +243,7 @@ _read / write_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/Decoder/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -250,8 +252,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/Decoder/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -262,8 +265,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fidl_fidl/Decoder/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

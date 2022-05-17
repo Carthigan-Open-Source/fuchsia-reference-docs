@@ -17,11 +17,12 @@ Inspect format nodes.</p>
 
 
 
+
 ## Constructors
 
 [InspectFlutter](../package-fuchsia_inspect_flutter_inspect_flutter/InspectFlutter/InspectFlutter.md) ()
 
-    
+   
 
 
 ## Properties
@@ -30,7 +31,7 @@ Inspect format nodes.</p>
 
 
 
-The hash code for this object. [...](../package-fuchsia_inspect_flutter_inspect_flutter/InspectFlutter/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -39,8 +40,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -51,7 +53,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_flutter_inspect_flutter/InspectFlutter/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -60,8 +62,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_inspect_flutter_inspect_flutter/InspectFlutter/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -72,8 +75,10 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_inspect_flutter_inspect_flutter/InspectFlutter/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
 
 
 
@@ -86,7 +91,7 @@ _inherited_
 
 
 Mounts an <a href="../package-fuchsia_inspect_inspect/Inspect-class.md">Inspect</a> file at name.inspect to the hub that exposes the root
-diagnostic hierarchy for this component.   
+diagnostic hierarchy for this component.  
 
 
 
@@ -98,7 +103,9 @@ diagnostic hierarchy for this component.
 Converts an diagnostics tree into a Node tree
 Creates a Node with Inspect data based on what
 information was in the DiagnosticsNode and attaches
-it to the parent   
+it to the parent  
+
+
 
 
 

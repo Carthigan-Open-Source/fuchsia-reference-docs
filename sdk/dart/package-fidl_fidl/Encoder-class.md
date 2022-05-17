@@ -14,11 +14,12 @@
 
 
 
+
 ## Constructors
 
 [Encoder](../package-fidl_fidl/Encoder/Encoder.md) ([WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat)
 
-    
+   
 
 
 ## Properties
@@ -27,7 +28,7 @@
 
 
 
-   
+  
 _read / write_
 
 
@@ -36,7 +37,7 @@ _read / write_
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/Encoder/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -45,7 +46,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _read-only_
 
 
@@ -54,7 +55,7 @@ _read-only_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -63,8 +64,9 @@ _read-only, inherited_
 
 
 
-   
+  
 _read / write_
+
 
 
 
@@ -75,7 +77,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -84,7 +86,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -93,7 +95,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -102,7 +104,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -111,7 +113,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -120,7 +122,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -129,7 +131,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -138,7 +140,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -147,7 +149,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -156,7 +158,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -165,7 +167,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -174,7 +176,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -183,7 +185,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -192,7 +194,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -201,7 +203,7 @@ _read / write_
 
 
 
-   
+  
 
 
 
@@ -215,7 +217,7 @@ ordinal value for the method and the given transaction ID. This produces
 both a message header and an encoded body. The header will have the
 provided ordinal and txid and CallStrictness.flexible (this should never
 be used with a strict method). The body will contain a union with ordinal
-3 and a value of type zx_status with the NOT_SUPPORTED error code.   
+3 and a value of type zx_status with the NOT_SUPPORTED error code.  
 
 
 
@@ -224,7 +226,7 @@ be used with a strict method). The body will contain a union with ordinal
 
 
 
-   
+  
 
 
 
@@ -233,7 +235,7 @@ be used with a strict method). The body will contain a union with ordinal
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/Encoder/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -242,8 +244,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/Encoder/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -254,8 +257,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fidl_fidl/Encoder/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

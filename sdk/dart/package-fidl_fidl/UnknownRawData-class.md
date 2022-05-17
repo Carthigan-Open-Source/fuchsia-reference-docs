@@ -17,11 +17,12 @@ decoding instances of this class.</p>
 
 
 
+
 ## Constructors
 
 [UnknownRawData](../package-fidl_fidl/UnknownRawData/UnknownRawData.md) (Uint8List data, List&lt;[Handle](../zircon/Handle-class.md)> handles)
 
-    
+   
 
 
 ## Properties
@@ -30,7 +31,7 @@ decoding instances of this class.</p>
 
 
 
-   
+  
 _read / write_
 
 
@@ -39,7 +40,7 @@ _read / write_
 
 
 
-   
+  
 _read / write_
 
 
@@ -48,7 +49,7 @@ _read / write_
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/UnknownRawData/hashCode.md)  
+The hash code for this object.  
 _read-only, override_
 
 
@@ -57,8 +58,9 @@ _read-only, override_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -69,7 +71,7 @@ _read-only, inherited_
 
 
 
-Attempts to close all stored handles, ignoring any errors.   
+Attempts to close all stored handles, ignoring any errors.  
 
 
 
@@ -78,7 +80,7 @@ Attempts to close all stored handles, ignoring any errors.
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/UnknownRawData/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -87,8 +89,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/UnknownRawData/toString.md)  
+A string representation of this object.  
 _override_
+
 
 
 
@@ -99,8 +102,12 @@ _override_
 
 
 
-The equality operator. [...](../package-fidl_fidl/UnknownRawData/operator_equals.md)  
+The equality operator.  
 _override_
+
+
+
+
 
 
 

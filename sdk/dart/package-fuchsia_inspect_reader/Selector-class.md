@@ -16,11 +16,12 @@
 
 
 
+
 ## Constructors
 
 [Selector.fromRawSelector](../package-fuchsia_inspect_reader/Selector/Selector.fromRawSelector.md) (String rawSelector)
 
-Creates <a href="../package-fuchsia_inspect_reader/Selector-class.md">Selector</a> from raw selector string. [...](../package-fuchsia_inspect_reader/Selector/Selector.fromRawSelector.md)   _factory_
+Creates <a href="../package-fuchsia_inspect_reader/Selector-class.md">Selector</a> from raw selector string.   _factory_
 
 
 ## Properties
@@ -29,7 +30,7 @@ Creates <a href="../package-fuchsia_inspect_reader/Selector-class.md">Selector</
 
 
 
-The hash code for this object. [...](../package-fuchsia_inspect_reader/Selector/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -38,8 +39,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -50,7 +52,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_reader/Selector/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -59,8 +61,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_inspect_reader/Selector/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -71,8 +74,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_inspect_reader/Selector/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

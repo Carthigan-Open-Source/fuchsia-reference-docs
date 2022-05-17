@@ -15,11 +15,12 @@
 
 
 
+
 ## Constructors
 
 [Proxy](../package-fidl_fidl/Proxy/Proxy.md) ([ProxyController](../package-fidl_fidl/ProxyController-class.md)&lt;T> ctrl)
 
-Creates a proxy object with the given <a href="../package-fidl_fidl/Proxy/ctrl.md">ctrl</a>. [...](../package-fidl_fidl/Proxy/Proxy.md)   
+Creates a proxy object with the given <a href="../package-fidl_fidl/Proxy/ctrl.md">ctrl</a>.   
 
 
 ## Properties
@@ -28,7 +29,7 @@ Creates a proxy object with the given <a href="../package-fidl_fidl/Proxy/ctrl.m
 
 
 
-The control plane for this proxy. [...](../package-fidl_fidl/Proxy/ctrl.md)  
+The control plane for this proxy.  
 _final_
 
 
@@ -37,7 +38,7 @@ _final_
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/Proxy/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -46,8 +47,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -58,7 +60,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/Proxy/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -67,8 +69,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/Proxy/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -79,8 +82,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fidl_fidl/Proxy/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

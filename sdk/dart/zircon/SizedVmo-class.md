@@ -14,6 +14,7 @@
 <p>Typed wrapper around a Zircon vmo object, which also tracks its size.</p>
 
 
+
 **Inheritance**
 
 - Object
@@ -25,20 +26,22 @@
 
 
 
+
+
 ## Constructors
 
 [SizedVmo](../zircon/SizedVmo/SizedVmo.md) ([Handle](../zircon/Handle-class.md) handle, int _size)
 
-    
+   
 
 [SizedVmo.fromFile](../zircon/SizedVmo/SizedVmo.fromFile.md) (String path)
 
 Uses fdio_get_vmo_clone() to get a VMO for the file at <code>path</code> in the
-current Isolate's namespace. [...](../zircon/SizedVmo/SizedVmo.fromFile.md)   _factory_
+current Isolate's namespace.   _factory_
 
 [SizedVmo.fromUint8List](../zircon/SizedVmo/SizedVmo.fromUint8List.md) (Uint8List bytes)
 
-Constructs a VMO using the given <code>bytes</code>. The returned Vmo is read-only.    _factory_
+Constructs a VMO using the given <code>bytes</code>. The returned Vmo is read-only.   _factory_
 
 
 ## Properties
@@ -47,7 +50,7 @@ Constructs a VMO using the given <code>bytes</code>. The returned Vmo is read-on
 
 
 
-   
+  
 _read-only, inherited_
 
 
@@ -56,7 +59,7 @@ _read-only, inherited_
 
 
 
-The hash code for this object. [...](../zircon/Vmo/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -65,7 +68,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _read-only, inherited_
 
 
@@ -74,7 +77,7 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -83,8 +86,9 @@ _read-only, inherited_
 
 
 
-Size of the Vmo in bytes.   
+Size of the Vmo in bytes.  
 _read-only_
+
 
 
 
@@ -95,7 +99,7 @@ _read-only_
 
 
 
-   
+  
 _inherited_
 
 
@@ -104,7 +108,7 @@ _inherited_
 
 
 
-Duplicate this <a href="../zircon/Vmo-class.md">Vmo</a> with the given rights.   
+Duplicate this <a href="../zircon/Vmo-class.md">Vmo</a> with the given rights.  
 _inherited_
 
 
@@ -113,7 +117,7 @@ _inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -123,7 +127,7 @@ _inherited_
 
 
 Maps the Vmo into the process's root vmar, and returns it as a typed data
-array. [...](../zircon/Vmo/map.md)  
+array.  
 _inherited_
 
 
@@ -132,7 +136,7 @@ _inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../zircon/Vmo/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -141,7 +145,7 @@ _inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -150,7 +154,7 @@ _inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -159,7 +163,7 @@ _inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -168,7 +172,7 @@ _inherited_
 
 
 
-A string representation of this object. [...](../zircon/Vmo/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -177,8 +181,9 @@ _inherited_
 
 
 
-   
+  
 _inherited_
+
 
 
 
@@ -189,8 +194,12 @@ _inherited_
 
 
 
-The equality operator. [...](../zircon/Vmo/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

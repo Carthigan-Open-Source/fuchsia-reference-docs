@@ -11,6 +11,7 @@
 
 
 
+
 **Inheritance**
 
 - Object
@@ -18,31 +19,33 @@
 - CallStrictness
 
 
-## Constants
-
-##### flexible const [CallStrictness](../package-fidl_fidl/CallStrictness.md)
-
-
-
-   
 
 
 
 
-##### strict const [CallStrictness](../package-fidl_fidl/CallStrictness.md)
+## Constructors
+
+[CallStrictness](../package-fidl_fidl/CallStrictness/CallStrictness.md) ()
+
+  _const_ 
+
+
+## Values
+
+##### [strict](../package-fidl_fidl/CallStrictness.md) const [CallStrictness](../package-fidl_fidl/CallStrictness.md)
 
 
 
-   
+  
 
 
 
 
-##### values const List&lt;[CallStrictness](../package-fidl_fidl/CallStrictness.md)>
+##### [flexible](../package-fidl_fidl/CallStrictness.md) const [CallStrictness](../package-fidl_fidl/CallStrictness.md)
 
 
 
-<p>A constant List of the values in this enum, in order of their declaration.</p>   
+  
 
 
 
@@ -54,7 +57,7 @@
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/CallStrictness/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -63,7 +66,7 @@ _read-only, inherited_
 
 
 
-A numeric identifier for the enumerated value. [...](../package-fidl_fidl/CallStrictness/index.md)  
+A numeric identifier for the enumerated value.  
 _read-only, inherited_
 
 
@@ -72,8 +75,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -84,7 +88,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/CallStrictness/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -93,8 +97,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/CallStrictness/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -105,9 +110,25 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fidl_fidl/CallStrictness/operator_equals.md)  
+The equality operator.  
 _inherited_
 
+
+
+
+
+
+
+
+
+
+## Constants
+
+##### [values](../package-fidl_fidl/CallStrictness/values-constant.md) const List&lt;[CallStrictness](../package-fidl_fidl/CallStrictness.md)>
+
+
+
+A constant List of the values in this enum, in order of their declaration.  
 
 
 

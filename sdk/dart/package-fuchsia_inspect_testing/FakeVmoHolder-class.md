@@ -16,19 +16,20 @@
 
 
 
+
 ## Constructors
 
 [FakeVmoHolder](../package-fuchsia_inspect_testing/FakeVmoHolder/FakeVmoHolder.md) (int size)
 
-Creates a new <a href="../package-fuchsia_inspect_testing/FakeVmoHolder-class.md">FakeVmoHolder</a> of the given size.    
+Creates a new <a href="../package-fuchsia_inspect_testing/FakeVmoHolder-class.md">FakeVmoHolder</a> of the given size.   
 
 [FakeVmoHolder.fromVmo](../package-fuchsia_inspect_testing/FakeVmoHolder/FakeVmoHolder.fromVmo.md) ([Vmo](../zircon/Vmo-class.md) vmo, {int retries = 1024})
 
-Snapshots and loads a real VMO in this holder.    _factory_
+Snapshots and loads a real VMO in this holder.   _factory_
 
 [FakeVmoHolder.usingData](../package-fuchsia_inspect_testing/FakeVmoHolder/FakeVmoHolder.usingData.md) (ByteData bytes)
 
-Wraps a <a href="../package-fuchsia_inspect_testing/FakeVmoHolder-class.md">FakeVmoHolder</a> around the given data.    
+Wraps a <a href="../package-fuchsia_inspect_testing/FakeVmoHolder-class.md">FakeVmoHolder</a> around the given data.   
 
 
 ## Properties
@@ -37,7 +38,7 @@ Wraps a <a href="../package-fuchsia_inspect_testing/FakeVmoHolder-class.md">Fake
 
 
 
-The memory contents of this "VMO".   
+The memory contents of this "VMO".  
 _final_
 
 
@@ -46,7 +47,7 @@ _final_
 
 
 
-The hash code for this object. [...](../package-fuchsia_inspect_testing/FakeVmoHolder/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -55,7 +56,7 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -64,7 +65,7 @@ _read-only, inherited_
 
 
 
-Size of the "VMO".   
+Size of the "VMO".  
 _final_
 
 
@@ -73,8 +74,9 @@ _final_
 
 
 
-The raw VMO   
+The raw VMO  
 _read-only_
+
 
 
 
@@ -85,7 +87,7 @@ _read-only_
 
 
 
-Starts an update.   
+Starts an update.  
 
 
 
@@ -94,7 +96,7 @@ Starts an update.
 
 
 
-/ Finishes an update   
+/ Finishes an update  
 
 
 
@@ -103,7 +105,7 @@ Starts an update.
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_testing/FakeVmoHolder/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -112,7 +114,7 @@ _inherited_
 
 
 
-Reads from the "VMO".   
+Reads from the "VMO".  
 
 
 
@@ -121,7 +123,7 @@ Reads from the "VMO".
 
 
 
-Reads int64 from VMO.   
+Reads int64 from VMO.  
 
 
 
@@ -130,7 +132,7 @@ Reads int64 from VMO.
 
 
 
-A string representation of this object. [...](../package-fuchsia_inspect_testing/FakeVmoHolder/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -139,7 +141,7 @@ _inherited_
 
 
 
-Writes to the "VMO".   
+Writes to the "VMO".  
 
 
 
@@ -148,7 +150,7 @@ Writes to the "VMO".
 
 
 
-Writes int64 to VMO.   
+Writes int64 to VMO.  
 
 
 
@@ -157,7 +159,8 @@ Writes int64 to VMO.
 
 
 
-Writes int64 directly to VMO for immediate visibility.   
+Writes int64 directly to VMO for immediate visibility.  
+
 
 
 
@@ -169,8 +172,12 @@ Writes int64 directly to VMO for immediate visibility.
 
 
 
-The equality operator. [...](../package-fuchsia_inspect_testing/FakeVmoHolder/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

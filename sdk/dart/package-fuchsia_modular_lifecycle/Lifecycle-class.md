@@ -17,11 +17,12 @@ system.</p>
 
 
 
+
 ## Constructors
 
 [Lifecycle](../package-fuchsia_modular_lifecycle/Lifecycle/Lifecycle.md) ()
 
-Obtains an instance of the shared <a href="../package-fuchsia_modular_lifecycle/Lifecycle-class.md">Lifecycle</a> instance.    _factory_
+Obtains an instance of the shared <a href="../package-fuchsia_modular_lifecycle/Lifecycle-class.md">Lifecycle</a> instance.   _factory_
 
 
 ## Properties
@@ -30,7 +31,7 @@ Obtains an instance of the shared <a href="../package-fuchsia_modular_lifecycle/
 
 
 
-The hash code for this object. [...](../package-fuchsia_modular_lifecycle/Lifecycle/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -39,8 +40,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -52,7 +54,7 @@ _read-only, inherited_
 
 
 Adds a terminate <code>listener</code> which will be called when the system starts to
-shutdown this process. Returns <code>false</code> if this listener was already added.   
+shutdown this process. Returns <code>false</code> if this listener was already added.  
 
 
 
@@ -61,7 +63,7 @@ shutdown this process. Returns <code>false</code> if this listener was already a
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_modular_lifecycle/Lifecycle/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -70,8 +72,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_modular_lifecycle/Lifecycle/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -82,8 +85,10 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_modular_lifecycle/Lifecycle/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
 
 
 
@@ -96,7 +101,9 @@ _inherited_
 
 
 Initializes the shared <a href="../package-fuchsia_modular_lifecycle/Lifecycle-class.md">Lifecycle</a> instance. This is required before
-Lifecycle can be constructed.   
+Lifecycle can be constructed.  
+
+
 
 
 

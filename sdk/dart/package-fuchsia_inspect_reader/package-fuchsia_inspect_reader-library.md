@@ -24,42 +24,42 @@ for accessing inspect data.</p>
 
 
 Wrapper for the <a href="https://fuchsia.dev/reference/fidl/fuchsia.diagnostics#ArchiveAccessor">ArchiveAccessor</a>
-service. [...](../package-fuchsia_inspect_reader/ArchiveReader-class.md)
+service.
 
 
 ##### [DiagnosticsConfiguration](../package-fuchsia_inspect_reader/DiagnosticsConfiguration-class.md)&lt;METADATA>
 
 
 
-A configuration specifying what type of data the reader should return. 
+A configuration specifying what type of data the reader should return.
 
 
 ##### [DiagnosticsData](../package-fuchsia_inspect_reader/DiagnosticsData-class.md)&lt;METADATA>
 
 
 
-Diagnostic data returned by the reader. [...](../package-fuchsia_inspect_reader/DiagnosticsData-class.md)
+Diagnostic data returned by the reader.
 
 
 ##### [InspectConfiguration](../package-fuchsia_inspect_reader/InspectConfiguration-class.md)
 
 
 
-A configuration for retrieving inspect data. 
+A configuration for retrieving inspect data.
 
 
 ##### [InspectMetadata](../package-fuchsia_inspect_reader/InspectMetadata-class.md)
 
 
 
-Metadata returned for a <code>DataType.inspect</code> request. 
+Metadata returned for a <code>DataType.inspect</code> request.
 
 
 ##### [Selector](../package-fuchsia_inspect_reader/Selector-class.md)
 
 
 
-Selector for specifying data to retrieve from <a href="../package-fuchsia_inspect_reader/ArchiveReader-class.md">ArchiveReader</a>. 
+Selector for specifying data to retrieve from <a href="../package-fuchsia_inspect_reader/ArchiveReader-class.md">ArchiveReader</a>.
 
 
 

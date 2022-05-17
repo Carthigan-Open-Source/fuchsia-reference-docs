@@ -15,11 +15,12 @@
 
 
 
+
 ## Constructors
 
 [AsyncBinding](../package-fidl_fidl/AsyncBinding/AsyncBinding.md) (String $interfaceName)
 
-Creates a binding object in an unbound state. [...](../package-fidl_fidl/AsyncBinding/AsyncBinding.md)   
+Creates a binding object in an unbound state.   
 
 
 ## Properties
@@ -28,7 +29,7 @@ Creates a binding object in an unbound state. [...](../package-fidl_fidl/AsyncBi
 
 
 
-The name of the interface <code>T</code> as a string. [...](../package-fidl_fidl/AsyncBinding/$interfaceName.md)  
+The name of the interface <code>T</code> as a string.  
 _final_
 
 
@@ -37,7 +38,7 @@ _final_
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/AsyncBinding/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -46,7 +47,7 @@ _read-only, inherited_
 
 
 
-The implementation of <code>T</code> bound using this object. [...](../package-fidl_fidl/AsyncBinding/impl.md)  
+The implementation of <code>T</code> bound using this object.  
 _read-only_
 
 
@@ -55,7 +56,7 @@ _read-only_
 
 
 
-Is this interface bound?   
+Is this interface bound?  
 _read-only, inherited_
 
 
@@ -64,7 +65,7 @@ _read-only, inherited_
 
 
 
-Is this interface closed?   
+Is this interface closed?  
 _read-only, inherited_
 
 
@@ -73,7 +74,7 @@ _read-only, inherited_
 
 
 
-Is this interface unbound?   
+Is this interface unbound?  
 _read-only, inherited_
 
 
@@ -82,7 +83,7 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -91,7 +92,7 @@ _read-only, inherited_
 
 
 
-Gets the current state.   
+Gets the current state.  
 _read / write, inherited_
 
 
@@ -100,7 +101,7 @@ _read / write, inherited_
 
 
 
-A stream of state changes.   
+A stream of state changes.  
 _read-only, inherited_
 
 
@@ -109,7 +110,7 @@ _read-only, inherited_
 
 
 
-A future that completes when the interface becomes bound.   
+A future that completes when the interface becomes bound.  
 _read-only, inherited_
 
 
@@ -118,8 +119,9 @@ _read-only, inherited_
 
 
 
-A future that completes when the interface is closed.   
+A future that completes when the interface is closed.  
 _read-only, inherited_
+
 
 
 
@@ -130,7 +132,7 @@ _read-only, inherited_
 
 
 
-Binds the given implementation to the given interface request. [...](../package-fidl_fidl/AsyncBinding/bind.md)  
+Binds the given implementation to the given interface request.  
 
 
 
@@ -139,7 +141,7 @@ Binds the given implementation to the given interface request. [...](../package-
 
 
 
-Close the bound channel. [...](../package-fidl_fidl/AsyncBinding/close.md)  
+Close the bound channel.  
 
 
 
@@ -148,7 +150,7 @@ Close the bound channel. [...](../package-fidl_fidl/AsyncBinding/close.md)
 
 
 
-Decodes the given message and dispatches the decoded message to <a href="../package-fidl_fidl/AsyncBinding/impl.md">impl</a>. [...](../package-fidl_fidl/AsyncBinding/handleMessage.md)  
+Decodes the given message and dispatches the decoded message to <a href="../package-fidl_fidl/AsyncBinding/impl.md">impl</a>.  
 
 
 
@@ -157,7 +159,7 @@ Decodes the given message and dispatches the decoded message to <a href="../pack
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/AsyncBinding/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -166,7 +168,7 @@ _inherited_
 
 
 
-Sends the given message over the bound channel. [...](../package-fidl_fidl/AsyncBinding/sendMessage.md)  
+Sends the given message over the bound channel.  
 
 
 
@@ -175,7 +177,7 @@ Sends the given message over the bound channel. [...](../package-fidl_fidl/Async
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/AsyncBinding/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -184,7 +186,7 @@ _inherited_
 
 
 
-Unbinds <a href="../package-fidl_fidl/AsyncBinding/impl.md">impl</a> and returns the unbound channel as an interface request. [...](../package-fidl_fidl/AsyncBinding/unbind.md)  
+Unbinds <a href="../package-fidl_fidl/AsyncBinding/impl.md">impl</a> and returns the unbound channel as an interface request.  
 
 
 
@@ -193,7 +195,8 @@ Unbinds <a href="../package-fidl_fidl/AsyncBinding/impl.md">impl</a> and returns
 
 
 
-Returns an interface handle whose peer is bound to the given object. [...](../package-fidl_fidl/AsyncBinding/wrap.md)  
+Returns an interface handle whose peer is bound to the given object.  
+
 
 
 
@@ -205,8 +208,12 @@ Returns an interface handle whose peer is bound to the given object. [...](../pa
 
 
 
-The equality operator. [...](../package-fidl_fidl/AsyncBinding/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

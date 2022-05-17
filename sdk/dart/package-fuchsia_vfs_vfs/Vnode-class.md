@@ -20,6 +20,7 @@ common operations that may be overwritten.</p>
 
 
 
+
 **Implementers**
 
 - [PseudoDir](../package-fuchsia_vfs_vfs/PseudoDir-class.md)
@@ -29,11 +30,13 @@ common operations that may be overwritten.</p>
 
 
 
+
+
 ## Constructors
 
 [Vnode](../package-fuchsia_vfs_vfs/Vnode/Vnode.md) ()
 
-    
+   
 
 
 ## Properties
@@ -42,7 +45,7 @@ common operations that may be overwritten.</p>
 
 
 
-The hash code for this object. [...](../package-fuchsia_vfs_vfs/Vnode/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -51,8 +54,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -63,7 +67,7 @@ _read-only, inherited_
 
 
 
-Close this node and all of its bindings and children.   
+Close this node and all of its bindings and children.  
 
 
 
@@ -74,7 +78,7 @@ Close this node and all of its bindings and children.
 
 Connect to this vnode.
 All flags and modes are defined in
-<a href="https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/">https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/</a> [...](../package-fuchsia_vfs_vfs/Vnode/connect.md)  
+<a href="https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/">https://fuchsia.googlesource.com/fuchsia/+/HEAD/sdk/fidl/fuchsia.io/</a>  
 
 
 
@@ -84,7 +88,7 @@ All flags and modes are defined in
 
 
 Filter flags when <code>OpenFlags.nodeReference</code> is passed.
-This will maintain compatibility with c++ layer.   
+This will maintain compatibility with c++ layer.  
 
 
 
@@ -93,7 +97,7 @@ This will maintain compatibility with c++ layer.
 
 
 
-Inode number as defined in fuchsia.io.   
+Inode number as defined in fuchsia.io.  
 
 
 
@@ -102,7 +106,7 @@ Inode number as defined in fuchsia.io.
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_vfs_vfs/Vnode/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -112,7 +116,7 @@ _inherited_
 
 
 This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
-This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/Vnode/open.md)  
+This function parses path and opens correct node.  
 
 
 
@@ -121,7 +125,7 @@ This function parses path and opens correct node. [...](../package-fuchsia_vfs_v
 
 
 
-Create a error node to send onOpen event with failure status.   
+Create a error node to send onOpen event with failure status.  
 
 
 
@@ -130,7 +134,7 @@ Create a error node to send onOpen event with failure status.
 
 
 
-A string representation of this object. [...](../package-fuchsia_vfs_vfs/Vnode/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -139,7 +143,8 @@ _inherited_
 
 
 
-   
+  
+
 
 
 
@@ -151,8 +156,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_vfs_vfs/Vnode/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

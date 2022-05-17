@@ -21,14 +21,14 @@
 
 
 
-Context information that this component received at startup. [...](../package-fuchsia_services_services/ComponentContext-class.md)
+Context information that this component received at startup.
 
 
 ##### [Incoming](../package-fuchsia_services_services/Incoming-class.md)
 
 
 
-Helper class to connect to incoming services. [...](../package-fuchsia_services_services/Incoming-class.md)
+Helper class to connect to incoming services.
 
 
 ##### [Outgoing](../package-fuchsia_services_services/Outgoing-class.md)
@@ -36,7 +36,7 @@ Helper class to connect to incoming services. [...](../package-fuchsia_services_
 
 
 Helper class to publish outgoing services and other directories for debug
-and control purposes 
+and control purposes
 
 
 ##### [ServiceProviderImpl](../package-fuchsia_services_services/ServiceProviderImpl-class.md)
@@ -44,7 +44,7 @@ and control purposes
 
 
 The <a href="../package-fuchsia_services_services/ServiceProviderImpl-class.md">ServiceProviderImpl</a> is a concrete implementation of the
-<code>fidl_fuchsia_sys.ServiceProvider</code> interface. 
+<code>fidl_fuchsia_sys.ServiceProvider</code> interface.
 
 
 
@@ -62,7 +62,7 @@ The <a href="../package-fuchsia_services_services/ServiceProviderImpl-class.md">
 
 
 An Exception that can be thrown if the <a href="../package-fuchsia_services_services/Incoming-class.md">Incoming</a> object is in
-a bad state. 
+a bad state.
 
 
 

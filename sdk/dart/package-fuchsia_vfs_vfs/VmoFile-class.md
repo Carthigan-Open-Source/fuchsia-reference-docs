@@ -20,6 +20,7 @@ A duplicate of the underlying VMO is exposed through <code>Node.Describe</code> 
 <a href="../package-fuchsia_vfs_vfs/VmoSharingMode.md">VmoSharingMode</a> is <code>shareDuplicate</code>.</p>
 
 
+
 **Inheritance**
 
 - Object
@@ -32,11 +33,13 @@ A duplicate of the underlying VMO is exposed through <code>Node.Describe</code> 
 
 
 
+
+
 ## Constructors
 
 [VmoFile.readOnly](../package-fuchsia_vfs_vfs/VmoFile/VmoFile.readOnly.md) ([Vmo](../zircon/Vmo-class.md) _vmo, [VmoSharingMode](../package-fuchsia_vfs_vfs/VmoSharingMode.md) _sharingMode)
 
-Constructor for read-only <a href="../zircon/Vmo-class.md">Vmo</a>    
+Constructor for read-only <a href="../zircon/Vmo-class.md">Vmo</a>   
 
 
 ## Properties
@@ -45,7 +48,7 @@ Constructor for read-only <a href="../zircon/Vmo-class.md">Vmo</a>
 
 
 
-The hash code for this object. [...](../package-fuchsia_vfs_vfs/Vnode/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -54,8 +57,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -66,7 +70,7 @@ _read-only, inherited_
 
 
 
-Close this node and all of its bindings and children.   
+Close this node and all of its bindings and children.  
 _inherited_
 
 
@@ -75,7 +79,7 @@ _inherited_
 
 
 
-Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fidl_fuchsia_io.File</code> over fidl.   
+Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fidl_fuchsia_io.File</code> over fidl.  
 _inherited_
 
 
@@ -84,7 +88,7 @@ _inherited_
 
 
 
-   
+  
 _override_
 
 
@@ -93,7 +97,7 @@ _override_
 
 
 
-   
+  
 _override_
 
 
@@ -103,7 +107,7 @@ _override_
 
 
 Filter flags when <code>OpenFlags.nodeReference</code> is passed.
-This will maintain compatibility with c++ layer.   
+This will maintain compatibility with c++ layer.  
 _inherited_
 
 
@@ -112,7 +116,7 @@ _inherited_
 
 
 
-Inode number as defined in fuchsia.io.   
+Inode number as defined in fuchsia.io.  
 _inherited_
 
 
@@ -121,7 +125,7 @@ _inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_vfs_vfs/Vnode/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -131,7 +135,7 @@ _inherited_
 
 
 This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
-This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/Vnode/open.md)  
+This function parses path and opens correct node.  
 _inherited_
 
 
@@ -140,7 +144,7 @@ _inherited_
 
 
 
-Create a error node to send onOpen event with failure status.   
+Create a error node to send onOpen event with failure status.  
 _inherited_
 
 
@@ -149,7 +153,7 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_vfs_vfs/Vnode/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -158,8 +162,9 @@ _inherited_
 
 
 
-   
+  
 _inherited_
+
 
 
 
@@ -170,8 +175,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_vfs_vfs/Vnode/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

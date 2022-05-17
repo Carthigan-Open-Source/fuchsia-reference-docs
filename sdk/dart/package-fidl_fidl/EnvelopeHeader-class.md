@@ -14,11 +14,12 @@
 
 
 
+
 ## Constructors
 
 [EnvelopeHeader](../package-fidl_fidl/EnvelopeHeader/EnvelopeHeader.md) (int numBytes, int numHandles, [EnvelopePresence](../package-fidl_fidl/EnvelopePresence.md) presence, [EnvelopeContentLocation](../package-fidl_fidl/EnvelopeContentLocation.md) contentLocation)
 
-    
+   
 
 
 ## Properties
@@ -27,7 +28,7 @@
 
 
 
-   
+  
 _read / write_
 
 
@@ -36,7 +37,7 @@ _read / write_
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/EnvelopeHeader/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -45,7 +46,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _read / write_
 
 
@@ -54,7 +55,7 @@ _read / write_
 
 
 
-   
+  
 _read / write_
 
 
@@ -63,7 +64,7 @@ _read / write_
 
 
 
-   
+  
 _read / write_
 
 
@@ -72,8 +73,9 @@ _read / write_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -84,7 +86,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/EnvelopeHeader/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -93,8 +95,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/EnvelopeHeader/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -105,8 +108,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fidl_fidl/EnvelopeHeader/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

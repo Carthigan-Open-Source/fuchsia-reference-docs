@@ -25,7 +25,7 @@
 
 
 
-The logger instance in which logs will be written. [...](../package-fuchsia_logger_logger/log.md)  
+The logger instance in which logs will be written.  
 _read / write_
 
 
@@ -37,7 +37,7 @@ _read / write_
 
 
 
-Sets up the default logger for the current Dart application. [...](../package-fuchsia_logger_logger/setupLogger.md)  
+Sets up the default logger for the current Dart application.  
 
 
 

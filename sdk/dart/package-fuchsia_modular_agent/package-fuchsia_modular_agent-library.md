@@ -23,7 +23,7 @@
 
 Agent is a globally available object which simplifies common tasks that
 agent developers will face. At a high level, it is a wrapper around the
-<code>agent_context.fidl</code> and <code>agent.fidl</code> interface. 
+<code>agent_context.fidl</code> and <code>agent.fidl</code> interface.
 
 
 
@@ -42,7 +42,7 @@ agent developers will face. At a high level, it is a wrapper around the
 
     The service provider function that is responsible to return a service that
 will be exposed upon receiving a service request. Where <code>T</code> represents the
-service type.   
+service type.  
     
 
 

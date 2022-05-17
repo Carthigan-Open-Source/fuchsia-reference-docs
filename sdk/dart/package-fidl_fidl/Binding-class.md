@@ -15,11 +15,12 @@
 
 
 
+
 ## Constructors
 
 [Binding](../package-fidl_fidl/Binding/Binding.md) ()
 
-Creates a binding object in an unbound state. [...](../package-fidl_fidl/Binding/Binding.md)   
+Creates a binding object in an unbound state.   
 
 
 ## Properties
@@ -28,7 +29,7 @@ Creates a binding object in an unbound state. [...](../package-fidl_fidl/Binding
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/Binding/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -37,7 +38,7 @@ _read-only, inherited_
 
 
 
-The implementation of <code>T</code> bound using this object. [...](../package-fidl_fidl/Binding/impl.md)  
+The implementation of <code>T</code> bound using this object.  
 _read-only_
 
 
@@ -46,7 +47,7 @@ _read-only_
 
 
 
-Whether this object is bound to a channel. [...](../package-fidl_fidl/Binding/isBound.md)  
+Whether this object is bound to a channel.  
 _read-only_
 
 
@@ -55,7 +56,7 @@ _read-only_
 
 
 
-Event for binding.   
+Event for binding.  
 _read / write_
 
 
@@ -64,7 +65,7 @@ _read / write_
 
 
 
-Event for when the binding is closed.   
+Event for when the binding is closed.  
 _read / write_
 
 
@@ -73,7 +74,7 @@ _read / write_
 
 
 
-Called when the channel underneath closes.   
+Called when the channel underneath closes.  
 _read / write_
 
 
@@ -82,7 +83,7 @@ _read / write_
 
 
 
-Event for unbinding.   
+Event for unbinding.  
 _read / write_
 
 
@@ -91,8 +92,9 @@ _read / write_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -103,7 +105,7 @@ _read-only, inherited_
 
 
 
-Binds the given implementation to the given interface request. [...](../package-fidl_fidl/Binding/bind.md)  
+Binds the given implementation to the given interface request.  
 
 
 
@@ -112,7 +114,7 @@ Binds the given implementation to the given interface request. [...](../package-
 
 
 
-Close the bound channel. [...](../package-fidl_fidl/Binding/close.md)  
+Close the bound channel.  
 
 
 
@@ -121,7 +123,7 @@ Close the bound channel. [...](../package-fidl_fidl/Binding/close.md)
 
 
 
-Decodes the given message and dispatches the decoded message to <a href="../package-fidl_fidl/Binding/impl.md">impl</a>. [...](../package-fidl_fidl/Binding/handleMessage.md)  
+Decodes the given message and dispatches the decoded message to <a href="../package-fidl_fidl/Binding/impl.md">impl</a>.  
 
 
 
@@ -130,7 +132,7 @@ Decodes the given message and dispatches the decoded message to <a href="../pack
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/Binding/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -139,7 +141,7 @@ _inherited_
 
 
 
-Sends the given message over the bound channel. [...](../package-fidl_fidl/Binding/sendMessage.md)  
+Sends the given message over the bound channel.  
 
 
 
@@ -148,7 +150,7 @@ Sends the given message over the bound channel. [...](../package-fidl_fidl/Bindi
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/Binding/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -157,7 +159,7 @@ _inherited_
 
 
 
-Unbinds <a href="../package-fidl_fidl/Binding/impl.md">impl</a> and returns the unbound channel as an interface request. [...](../package-fidl_fidl/Binding/unbind.md)  
+Unbinds <a href="../package-fidl_fidl/Binding/impl.md">impl</a> and returns the unbound channel as an interface request.  
 
 
 
@@ -166,7 +168,8 @@ Unbinds <a href="../package-fidl_fidl/Binding/impl.md">impl</a> and returns the 
 
 
 
-Returns an interface handle whose peer is bound to the given object. [...](../package-fidl_fidl/Binding/wrap.md)  
+Returns an interface handle whose peer is bound to the given object.  
+
 
 
 
@@ -178,8 +181,12 @@ Returns an interface handle whose peer is bound to the given object. [...](../pa
 
 
 
-The equality operator. [...](../package-fidl_fidl/Binding/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

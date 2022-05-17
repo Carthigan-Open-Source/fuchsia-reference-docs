@@ -20,28 +20,28 @@
 
 
 
-A VmoHolder that simply wraps some ByteData. 
+A VmoHolder that simply wraps some ByteData.
 
 
 ##### [NodeMatcher](../package-fuchsia_inspect_testing/NodeMatcher-class.md)
 
 
 
-Matcher for a particular Node in the VMO. [...](../package-fuchsia_inspect_testing/NodeMatcher-class.md)
+Matcher for a particular Node in the VMO.
 
 
 ##### [PropertyMatcher](../package-fuchsia_inspect_testing/PropertyMatcher-class.md)
 
 
 
-Matcher for a particular Property in the VMO. [...](../package-fuchsia_inspect_testing/PropertyMatcher-class.md)
+Matcher for a particular Property in the VMO.
 
 
 ##### [VmoMatcher](../package-fuchsia_inspect_testing/VmoMatcher-class.md)
 
 
 
-A matcher for testing the structure of Inspect data written to a VMO. [...](../package-fuchsia_inspect_testing/VmoMatcher-class.md)
+A matcher for testing the structure of Inspect data written to a VMO.
 
 
 
@@ -54,7 +54,7 @@ A matcher for testing the structure of Inspect data written to a VMO. [...](../p
 
 
 Matcher that asserts a VmoMatcher, NodeMatcher, or PropertyMatcher
-has no recorded errors.   
+has no recorded errors.  
 
 
 

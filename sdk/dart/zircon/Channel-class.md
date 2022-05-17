@@ -15,15 +15,16 @@
 
 
 
+
 ## Constructors
 
 [Channel](../zircon/Channel/Channel.md) ([Handle](../zircon/Handle-class.md) handle)
 
-    
+   
 
 [Channel.fromFile](../zircon/Channel/Channel.fromFile.md) (String path)
 
-Gets a Channel for accessing the file at <code>path</code>. [...](../zircon/Channel/Channel.fromFile.md)   _factory_
+Gets a Channel for accessing the file at <code>path</code>.   _factory_
 
 
 ## Properties
@@ -32,7 +33,7 @@ Gets a Channel for accessing the file at <code>path</code>. [...](../zircon/Chan
 
 
 
-   
+  
 _read-only, inherited_
 
 
@@ -41,7 +42,7 @@ _read-only, inherited_
 
 
 
-The hash code for this object. [...](../zircon/Channel/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -50,7 +51,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _read-only, inherited_
 
 
@@ -59,8 +60,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -71,7 +73,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -80,7 +82,7 @@ _inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../zircon/Channel/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -89,7 +91,7 @@ _inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -98,7 +100,7 @@ _inherited_
 
 
 
-   
+  
 
 
 
@@ -107,7 +109,7 @@ _inherited_
 
 
 
-   
+  
 
 
 
@@ -116,7 +118,7 @@ _inherited_
 
 
 
-A string representation of this object. [...](../zircon/Channel/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -125,7 +127,7 @@ _inherited_
 
 
 
-   
+  
 
 
 
@@ -134,7 +136,8 @@ _inherited_
 
 
 
-   
+  
+
 
 
 
@@ -146,8 +149,12 @@ _inherited_
 
 
 
-The equality operator. [...](../zircon/Channel/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 
@@ -160,7 +167,7 @@ _inherited_
 
 
 
-   
+  
 
 
 
@@ -169,7 +176,7 @@ _inherited_
 
 
 
-   
+  
 
 
 
@@ -178,7 +185,7 @@ _inherited_
 
 
 
-   
+  
 
 
 
@@ -187,7 +194,7 @@ _inherited_
 
 
 
-   
+  
 
 
 
@@ -196,7 +203,7 @@ _inherited_
 
 
 
-   
+  
 
 
 
@@ -205,7 +212,7 @@ _inherited_
 
 
 
-   
+  
 
 
 

@@ -23,7 +23,7 @@ rare for most mod or agent authors.</p>
 
 
 
-Typed wrapper around a Zircon channel object. 
+Typed wrapper around a Zircon channel object.
 
 
 ##### [ChannelPair](../zircon/ChannelPair-class.md)
@@ -31,28 +31,28 @@ Typed wrapper around a Zircon channel object.
 
 
 Typed wrapper around a linked pair of channel objects and the
-zx_channel_create() syscall used to create them. 
+zx_channel_create() syscall used to create them.
 
 
 ##### [ChannelReader](../zircon/ChannelReader-class.md)
 
 
 
- 
+
 
 
 ##### [ChannelReaderError](../zircon/ChannelReaderError-class.md)
 
 
 
- 
+
 
 
 ##### [EventPair](../zircon/EventPair-class.md)
 
 
 
-Typed wrapper around a Zircon eventpair object. 
+Typed wrapper around a Zircon eventpair object.
 
 
 ##### [EventPairPair](../zircon/EventPairPair-class.md)
@@ -60,98 +60,98 @@ Typed wrapper around a Zircon eventpair object.
 
 
 Typed wrapper around a linked pair of eventpair objects and the
-zx_eventpair_create() syscall used to create them. 
+zx_eventpair_create() syscall used to create them.
 
 
 ##### [FromFileResult](../zircon/FromFileResult-class.md)
 
 
 
- 
+
 
 
 ##### [GetSizeResult](../zircon/GetSizeResult-class.md)
 
 
 
- 
+
 
 
 ##### [Handle](../zircon/Handle-class.md)
 
 
 
- 
+
 
 
 ##### [HandleDisposition](../zircon/HandleDisposition-class.md)
 
 
 
- 
+
 
 
 ##### [HandleInfo](../zircon/HandleInfo-class.md)
 
 
 
- 
+
 
 
 ##### [HandlePairResult](../zircon/HandlePairResult-class.md)
 
 
 
- 
+
 
 
 ##### [HandleResult](../zircon/HandleResult-class.md)
 
 
 
- 
+
 
 
 ##### [HandleWaiter](../zircon/HandleWaiter-class.md)
 
 
 
- 
+
 
 
 ##### [MapResult](../zircon/MapResult-class.md)
 
 
 
- 
+
 
 
 ##### [ReadEtcResult](../zircon/ReadEtcResult-class.md)
 
 
 
- 
+
 
 
 ##### [ReadResult](../zircon/ReadResult-class.md)
 
 
 
- 
+
 
 
 ##### [SizedVmo](../zircon/SizedVmo-class.md)
 
 
 
-Typed wrapper around a Zircon vmo object, which also tracks its size. 
+Typed wrapper around a Zircon vmo object, which also tracks its size.
 
 
 ##### [Socket](../zircon/Socket-class.md)
 
 
 
-Typed wrapper around a Zircon socket object. 
+Typed wrapper around a Zircon socket object.
 
 
 ##### [SocketPair](../zircon/SocketPair-class.md)
@@ -159,35 +159,35 @@ Typed wrapper around a Zircon socket object.
 
 
 Typed wrapper around a linked pair of socket objects and the
-zx_socket_create() syscall used to create them. 
+zx_socket_create() syscall used to create them.
 
 
 ##### [SocketReader](../zircon/SocketReader-class.md)
 
 
 
- 
+
 
 
 ##### [System](../zircon/System-class.md)
 
 
 
- 
+
 
 
 ##### [Vmo](../zircon/Vmo-class.md)
 
 
 
-Typed wrapper around a Zircon vmo object. 
+Typed wrapper around a Zircon vmo object.
 
 
 ##### [WriteResult](../zircon/WriteResult-class.md)
 
 
 
- 
+
 
 
 
@@ -204,7 +204,7 @@ Typed wrapper around a Zircon vmo object.
     
 
 
-       
+      
     
 
 
@@ -214,7 +214,7 @@ Typed wrapper around a Zircon vmo object.
     
 
 
-       
+      
     
 
 
@@ -224,7 +224,7 @@ Typed wrapper around a Zircon vmo object.
     
 
 
-       
+      
     
 
 
@@ -234,7 +234,7 @@ Typed wrapper around a Zircon vmo object.
     
 
 
-       
+      
     
 
 
@@ -244,7 +244,7 @@ Typed wrapper around a Zircon vmo object.
     
 
 
-       
+      
     
 
 
@@ -256,21 +256,21 @@ Typed wrapper around a Zircon vmo object.
 
 
 
- 
+
 
 
 ##### [ZirconApiError](../zircon/ZirconApiError-class.md)
 
 
 
- 
+
 
 
 ##### [ZxStatusException](../zircon/ZxStatusException-class.md)
 
 
 
-An exception representing an error returned as an zx_status_t. 
+An exception representing an error returned as an zx_status_t.
 
 
 

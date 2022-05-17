@@ -29,6 +29,7 @@ Modifications are: <code>fidl_fuchsia_io.File#write()</code> calls or opening a 
 for writing with the <code>OpenFlags.truncate</code> flag set.</p>
 
 
+
 **Inheritance**
 
 - Object
@@ -44,27 +45,29 @@ for writing with the <code>OpenFlags.truncate</code> flag set.</p>
 
 
 
+
+
 ## Constructors
 
 [PseudoFile.readOnly](../package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readOnly.md) ([ReadFn](../package-fuchsia_vfs_vfs/ReadFn.md)? _readFn)
 
-Creates a new read-only <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> backed by the specified read handler. [...](../package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readOnly.md)   
+Creates a new read-only <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> backed by the specified read handler.   
 
 [PseudoFile.readOnlyStr](../package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readOnlyStr.md) ([ReadFnStr](../package-fuchsia_vfs_vfs/ReadFnStr.md) fn)
 
 See <code>#readOnly()</code>.  Wraps the callback, allowing it to return a String instead of a Uint8List,
-but otherwise behaves identical to <code>#readOnly()</code>.    
+but otherwise behaves identical to <code>#readOnly()</code>.   
 
 [PseudoFile.readWrite](../package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWrite.md) (int _capacity, [ReadFn](../package-fuchsia_vfs_vfs/ReadFn.md)? _readFn, [WriteFn](../package-fuchsia_vfs_vfs/WriteFn.md)? _writeFn)
 
-Creates new <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> backed by the specified read and write handlers. [...](../package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWrite.md)   
+Creates new <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> backed by the specified read and write handlers.   
 
 [PseudoFile.readWriteStr](../package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWriteStr.md) (int _capacity, [ReadFnStr](../package-fuchsia_vfs_vfs/ReadFnStr.md) rfn, [WriteFnStr](../package-fuchsia_vfs_vfs/WriteFnStr.md) wfn)
 
 See <code>#readWrite()</code>.  Wraps the read callback, allowing it to return a <code>String</code> instead of a
 <code>Uint8List</code>.  Wraps the write callback, only allowing valid UTF-8 content to be written into
 the file.  Written bytes are converted into a string instance, and the passed to the handler.
-In every other aspect behaves just like <code>#readWrite()</code>.    
+In every other aspect behaves just like <code>#readWrite()</code>.   
 
 
 ## Properties
@@ -73,7 +76,7 @@ In every other aspect behaves just like <code>#readWrite()</code>.
 
 
 
-The hash code for this object. [...](../package-fuchsia_vfs_vfs/Vnode/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -82,8 +85,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -94,7 +98,7 @@ _read-only, inherited_
 
 
 
-Close this node and all of its bindings and children.   
+Close this node and all of its bindings and children.  
 _override_
 
 
@@ -103,7 +107,7 @@ _override_
 
 
 
-Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fidl_fuchsia_io.File</code> over fidl.   
+Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fidl_fuchsia_io.File</code> over fidl.  
 _override_
 
 
@@ -112,7 +116,7 @@ _override_
 
 
 
-   
+  
 
 
 
@@ -121,7 +125,7 @@ _override_
 
 
 
-   
+  
 
 
 
@@ -131,7 +135,7 @@ _override_
 
 
 Filter flags when <code>OpenFlags.nodeReference</code> is passed.
-This will maintain compatibility with c++ layer.   
+This will maintain compatibility with c++ layer.  
 _inherited_
 
 
@@ -140,7 +144,7 @@ _inherited_
 
 
 
-Inode number as defined in fuchsia.io.   
+Inode number as defined in fuchsia.io.  
 _override_
 
 
@@ -149,7 +153,7 @@ _override_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_vfs_vfs/Vnode/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -159,7 +163,7 @@ _inherited_
 
 
 This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
-This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/Vnode/open.md)  
+This function parses path and opens correct node.  
 _inherited_
 
 
@@ -168,7 +172,7 @@ _inherited_
 
 
 
-Create a error node to send onOpen event with failure status.   
+Create a error node to send onOpen event with failure status.  
 _inherited_
 
 
@@ -177,7 +181,7 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_vfs_vfs/Vnode/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -186,8 +190,9 @@ _inherited_
 
 
 
-   
+  
 _override_
+
 
 
 
@@ -198,8 +203,12 @@ _override_
 
 
 
-The equality operator. [...](../package-fuchsia_vfs_vfs/Vnode/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

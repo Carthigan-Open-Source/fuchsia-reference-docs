@@ -23,7 +23,7 @@ to be notified when lifecycle events happen in the system.</p>
 
 
 Allows running components to be notified when lifecycle events happen in the
-system. 
+system.
 
 
 

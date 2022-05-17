@@ -17,11 +17,12 @@
 
 
 
+
 ## Constructors
 
 [ServiceProviderImpl](../package-fuchsia_services_services/ServiceProviderImpl/ServiceProviderImpl.md) ()
 
-    
+   
 
 
 ## Properties
@@ -30,7 +31,7 @@
 
 
 
-The hash code for this object. [...](../package-fuchsia_services_services/ServiceProviderImpl/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -39,8 +40,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -53,7 +55,7 @@ _read-only, inherited_
 
 Registers the <code>connector</code> function with the given <code>serviceName</code>. The
 <code>connector</code> function is invoked when the service provider is asked by
-the framework to connect to the service in the <a href="../package-fuchsia_services_services/ServiceProviderImpl/connectToService.md">connectToService</a> method.   
+the framework to connect to the service in the <a href="../package-fuchsia_services_services/ServiceProviderImpl/connectToService.md">connectToService</a> method.  
 
 
 
@@ -62,7 +64,7 @@ the framework to connect to the service in the <a href="../package-fuchsia_servi
 
 
 
-Binds this object to the <code>interfaceRequest</code>.   
+Binds this object to the <code>interfaceRequest</code>.  
 
 
 
@@ -71,7 +73,7 @@ Binds this object to the <code>interfaceRequest</code>.
 
 
 
-Closes the connection to the underlying binding.   
+Closes the connection to the underlying binding.  
 
 
 
@@ -80,7 +82,7 @@ Closes the connection to the underlying binding.
 
 
 
-See <code>fidl_fuchsia_sys.ServiceProvider#connectToService</code>.   
+See <code>fidl_fuchsia_sys.ServiceProvider#connectToService</code>.  
 
 
 
@@ -89,7 +91,7 @@ See <code>fidl_fuchsia_sys.ServiceProvider#connectToService</code>.
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_services_services/ServiceProviderImpl/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -98,8 +100,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_services_services/ServiceProviderImpl/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -110,8 +113,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_services_services/ServiceProviderImpl/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

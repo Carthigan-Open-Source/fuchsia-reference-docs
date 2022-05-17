@@ -53,6 +53,7 @@ system launcher in which case the action will be an empty string.</p>
 
 
 
+
 ## Constructors
 
 [Intent](../package-fuchsia_modular_module/Intent/Intent.md) ({required String? action, String? handler})
@@ -60,7 +61,7 @@ system launcher in which case the action will be an empty string.</p>
 Creates an <a href="../package-fuchsia_modular_module/Intent-class.md">Intent</a> that is used to start
 a module which can handle the specified action.
 If an explicit handler is not set the modular framework
-will search for an appropriate handler for the given action.    
+will search for an appropriate handler for the given action.   
 
 
 ## Properties
@@ -69,7 +70,7 @@ will search for an appropriate handler for the given action.
 
 
 
-The hash code for this object. [...](../package-fuchsia_modular_module/Intent/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -78,8 +79,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -90,7 +92,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_modular_module/Intent/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -99,8 +101,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fuchsia_modular_module/Intent/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -111,8 +114,12 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_modular_module/Intent/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

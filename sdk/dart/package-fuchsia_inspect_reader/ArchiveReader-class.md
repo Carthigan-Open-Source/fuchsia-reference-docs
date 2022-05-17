@@ -24,13 +24,14 @@ final snapshot = reader.snapshot;
 
 
 
+
 ## Properties
 
 ##### [diagnosticsConfiguration](../package-fuchsia_inspect_reader/ArchiveReader/diagnosticsConfiguration.md) &#8596; [DiagnosticsConfiguration](../package-fuchsia_inspect_reader/DiagnosticsConfiguration-class.md)&lt;METADATA>
 
 
 
-   
+  
 _read / write_
 
 
@@ -39,7 +40,7 @@ _read / write_
 
 
 
-The hash code for this object. [...](../package-fuchsia_inspect_reader/ArchiveReader/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -48,7 +49,7 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
 
 
@@ -57,8 +58,9 @@ _read-only, inherited_
 
 
 
-   
+  
 _read / write_
+
 
 
 
@@ -69,7 +71,7 @@ _read / write_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_reader/ArchiveReader/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -79,7 +81,7 @@ _inherited_
 
 
 Obtain a snapshot of the current inspect data as constrained by
-<code>selector</code>. [...](../package-fuchsia_inspect_reader/ArchiveReader/snapshot.md)  
+<code>selector</code>.  
 
 
 
@@ -88,8 +90,9 @@ Obtain a snapshot of the current inspect data as constrained by
 
 
 
-A string representation of this object. [...](../package-fuchsia_inspect_reader/ArchiveReader/toString.md)  
+A string representation of this object.  
 _inherited_
+
 
 
 
@@ -100,8 +103,10 @@ _inherited_
 
 
 
-The equality operator. [...](../package-fuchsia_inspect_reader/ArchiveReader/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
 
 
 
@@ -114,7 +119,9 @@ _inherited_
 
 
 Create an <a href="../package-fuchsia_inspect_reader/ArchiveReader-class.md">ArchiveReader</a> for reading the data specified by
-a <a href="../package-fuchsia_inspect_reader/InspectConfiguration-class.md">InspectConfiguration</a>, using the given <code>selectors</code>. [...](../package-fuchsia_inspect_reader/ArchiveReader/forInspect.md)  
+a <a href="../package-fuchsia_inspect_reader/InspectConfiguration-class.md">InspectConfiguration</a>, using the given <code>selectors</code>.  
+
+
 
 
 

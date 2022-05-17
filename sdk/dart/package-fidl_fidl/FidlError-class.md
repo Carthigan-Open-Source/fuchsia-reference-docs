@@ -16,6 +16,7 @@
 
 
 
+
 **Implementers**
 
 - [FidlRangeCheckError](../package-fidl_fidl/FidlRangeCheckError-class.md)
@@ -24,11 +25,13 @@
 
 
 
+
+
 ## Constructors
 
 [FidlError](../package-fidl_fidl/FidlError/FidlError.md) (String message, [[FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md) code = FidlErrorCode.unknown])
 
-   _const_ 
+  _const_ 
 
 
 ## Properties
@@ -37,7 +40,7 @@
 
 
 
-   
+  
 _final_
 
 
@@ -46,7 +49,7 @@ _final_
 
 
 
-The hash code for this object. [...](../package-fidl_fidl/FidlError/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -55,7 +58,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _final_
 
 
@@ -64,8 +67,9 @@ _final_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -76,7 +80,7 @@ _read-only, inherited_
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/FidlError/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -85,8 +89,9 @@ _inherited_
 
 
 
-A string representation of this object. [...](../package-fidl_fidl/FidlError/toString.md)  
+A string representation of this object.  
 _override_
+
 
 
 
@@ -97,8 +102,12 @@ _override_
 
 
 
-The equality operator. [...](../package-fidl_fidl/FidlError/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 

@@ -17,9 +17,12 @@
 
 
 
+
 **Implementers**
 
 - [SizedVmo](../zircon/SizedVmo-class.md)
+
+
 
 
 
@@ -27,7 +30,7 @@
 
 [Vmo](../zircon/Vmo/Vmo.md) ([Handle](../zircon/Handle-class.md) handle)
 
-    
+   
 
 
 ## Properties
@@ -36,7 +39,7 @@
 
 
 
-   
+  
 _read-only, inherited_
 
 
@@ -45,7 +48,7 @@ _read-only, inherited_
 
 
 
-The hash code for this object. [...](../zircon/Vmo/hashCode.md)  
+The hash code for this object.  
 _read-only, inherited_
 
 
@@ -54,7 +57,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _read-only, inherited_
 
 
@@ -63,8 +66,9 @@ _read-only, inherited_
 
 
 
-A representation of the runtime type of the object.   
+A representation of the runtime type of the object.  
 _read-only, inherited_
+
 
 
 
@@ -75,7 +79,7 @@ _read-only, inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -84,7 +88,7 @@ _inherited_
 
 
 
-Duplicate this <a href="../zircon/Vmo-class.md">Vmo</a> with the given rights.   
+Duplicate this <a href="../zircon/Vmo-class.md">Vmo</a> with the given rights.  
 
 
 
@@ -93,7 +97,7 @@ Duplicate this <a href="../zircon/Vmo-class.md">Vmo</a> with the given rights.
 
 
 
-   
+  
 
 
 
@@ -103,7 +107,7 @@ Duplicate this <a href="../zircon/Vmo-class.md">Vmo</a> with the given rights.
 
 
 Maps the Vmo into the process's root vmar, and returns it as a typed data
-array. [...](../zircon/Vmo/map.md)  
+array.  
 
 
 
@@ -112,7 +116,7 @@ array. [...](../zircon/Vmo/map.md)
 
 
 
-Invoked when a non-existent method or property is accessed. [...](../zircon/Vmo/noSuchMethod.md)  
+Invoked when a non-existent method or property is accessed.  
 _inherited_
 
 
@@ -121,7 +125,7 @@ _inherited_
 
 
 
-   
+  
 _inherited_
 
 
@@ -130,7 +134,7 @@ _inherited_
 
 
 
-   
+  
 
 
 
@@ -139,7 +143,7 @@ _inherited_
 
 
 
-   
+  
 
 
 
@@ -148,7 +152,7 @@ _inherited_
 
 
 
-A string representation of this object. [...](../zircon/Vmo/toString.md)  
+A string representation of this object.  
 _inherited_
 
 
@@ -157,7 +161,8 @@ _inherited_
 
 
 
-   
+  
+
 
 
 
@@ -169,8 +174,12 @@ _inherited_
 
 
 
-The equality operator. [...](../zircon/Vmo/operator_equals.md)  
+The equality operator.  
 _inherited_
+
+
+
+
 
 
 
