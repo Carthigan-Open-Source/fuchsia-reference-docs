@@ -2238,9 +2238,9 @@ instance created by the <a class='link' href='#Frame'>Frame</a>. If not set, the
 streams and <code>MEDIA</code> for all other streams.</p>
 </td>
         </tr>
-        <tr id="FrameMediaSettings.audio_capturer_session_id">
-<td><h3 id="FrameMediaSettings.audio_capturer_session_id" class="add-link hide-from-toc">2</h3></td>
-            <td><code>audio_capturer_session_id</code></td>
+        <tr id="FrameMediaSettings.audio_consumer_session_id">
+<td><h3 id="FrameMediaSettings.audio_consumer_session_id" class="add-link hide-from-toc">2</h3></td>
+            <td><code>audio_consumer_session_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
