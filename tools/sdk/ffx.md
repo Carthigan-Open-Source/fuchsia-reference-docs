@@ -196,6 +196,8 @@ __Commands:__
 
   create-system     create the system images.
   create-update     construct an UpdatePackage using images and package.
+  create-flash-manifest
+                    construct a flash manifest.
   config_data       Arguments for creating a new config data package based off
                     an existing one.
   product           Arguments for performing a high-level product assembly
@@ -227,6 +229,33 @@ __Options:__
   --out-path        the filename to write the new config data meta.far to. if it
                     is a directory, meta.far will be written to the directory.
   --meta-far        the input config data package, in the form of a meta.far.
+  --help            display usage information
+
+```
+
+### create-flash-manifest
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx assembly create-flash-manifest --partitions <partitions> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] --outdir <outdir>
+
+construct a flash manifest.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --partitions      path to a partitions config, which specifies where in the
+                    partition table the images are put.
+  --system-a        path to an images manifest, which specifies images to put in
+                    slot A.
+  --system-b        path to an images manifest, which specifies images to put in
+                    slot B.
+  --system-r        path to an images manifest, which specifies images to put in
+                    slot R.
+  --outdir          directory to write the UpdatePackage.
   --help            display usage information
 
 ```
