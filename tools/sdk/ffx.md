@@ -24,7 +24,7 @@ __Options:__
   -e, --env         override the path to the environment configuration file
                     (file path)
   --machine         produce output for a machine in the specified format;
-                    available formats: "json"
+                    available formats: "json", "json-pretty"
   --stamp           create a stamp file at the given path containing the exit
                     code
   -t, --target      apply operations across single or multiple targets
