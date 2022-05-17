@@ -12974,10 +12974,15 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  step              Execute a specific test step. This assumes that a blackout
+                    target component is already running, named blackout-target,
+                    in core/ffx-laboratory, and that it serves the
+                    fuchsia.blackout.test.Controller protocol.
   integration       Run a blackout e2e integration test
   blobfs-checkerboard
                     Run a power-failure test on blobfs with a checkerboard load
                     pattern
+  minfs-fsck        Run a power-failure test on minfs
 
 ```
 
@@ -13027,7 +13032,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout integration [--ghost]
+Usage: ffx storage blackout integration [-i <iterations>]
 
 Run a blackout e2e integration test
 
@@ -13037,8 +13042,144 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --ghost           ghost arg, doesn't do anything. There doesn't seem to be a
-                    way to have a subcommand with no options.
+  -i, --iterations  run the test N number of times, collecting statistics on the
+                    number of failures.
+  --help            display usage information
+
+```
+
+#### minfs-fsck
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx storage blackout minfs-fsck <block_device> [-s <seed>] [-r <relay>] [-i <iterations>] [-f]
+
+Run a power-failure test on minfs
+
+Positional Arguments:
+  block_device      the block device on the target device to use for testing.
+                    WARNING: the test can (and likely will!) format this device.
+                    Don't use a main system partition!
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -s, --seed        a seed to use for all random operations. Tests are NOT
+                    deterministic relative to the provided seed. The operations
+                    will be identical, but because of the non-deterministic
+                    timing-dependent nature of the tests, the exact time the
+                    reboot is triggered in relation to the operations is not
+                    guaranteed. One will be randomly generated if not provided.
+                    When performing the same test multiple times in one run, a
+                    new seed will be generated for each run if one was not
+                    provided.
+  -r, --relay       path to a power relay for cutting the power to a device.
+                    Probably the highest-numbered /dev/ttyUSB[N]. If in doubt,
+                    try removing it and seeing what disappears from /dev. When a
+                    relay is provided, the harness automatically switches to use
+                    hardware reboots.
+  -i, --iterations  run the test N number of times, collecting statistics on the
+                    number of failures.
+  -f, --run-until-failure
+                    run the test until a verification failure is detected, then
+                    exit.
+  --help            display usage information
+
+```
+
+#### step
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx storage blackout step <command> [<args>]
+
+Execute a specific test step. This assumes that a blackout target component is already running, named blackout-target, in core/ffx-laboratory, and that it serves the fuchsia.blackout.test.Controller protocol.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  setup             Run the setup step
+  test              Run the test step
+  verify            Run the verify step
+
+```
+
+##### setup
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx storage blackout step setup <block_device> <seed>
+
+Run the setup step
+
+Positional Arguments:
+  block_device      block device to run the test on.
+  seed              seed to use for any random operations.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### test
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx storage blackout step test <block_device> <seed>
+
+Run the test step
+
+Positional Arguments:
+  block_device      block device to run the test on.
+  seed              seed to use for any random operations.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+##### verify
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx storage blackout step verify <block_device> <seed>
+
+Run the verify step
+
+Positional Arguments:
+  block_device      block device to run the test on.
+  seed              seed to use for any random operations.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
