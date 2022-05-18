@@ -47,6 +47,7 @@ __Commands:__
   assembly          Assemble images
   component         Discover and manage components
   config            View and switch default and user configurations
+  coverage          Show coverage from test outputs
   cts               Build and run CTS tests.
   daemon            Interact with/control the ffx daemon
   debug             Start a debugging session.
@@ -1558,6 +1559,24 @@ __Options:__
                     Defaults to "user".
   -b, --build-dir   an optional build directory to associate the build config
                     provided - use used for "build" configs
+  --help            display usage information
+
+```
+
+## coverage
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx coverage
+
+Show coverage from test outputs
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
