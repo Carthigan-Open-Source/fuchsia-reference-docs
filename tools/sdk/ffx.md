@@ -1567,9 +1567,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx coverage
+Usage: ffx coverage [<src_files...>] --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--bin-file <bin-file...>]
 
 Show coverage from test outputs
+
+Positional Arguments:
+  src_files         paths to source files to show coverage for
 
 ```
 
@@ -1577,6 +1580,10 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --test-output-dir path to ffx test output directory
+  --clang-dir       path to clang directory, llvm-profdata and llvm-cov are
+                    expected in clang_dir/bin
+  --bin-file        paths to instrumented binary files
   --help            display usage information
 
 ```
