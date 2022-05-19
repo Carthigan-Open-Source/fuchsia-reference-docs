@@ -419,6 +419,9 @@ __Commands:__
   graph             Outputs a Graphviz dot graph for the component topology
   knock             Connects to a capability described by a given selector
   list              Lists all components in the component topology
+  reload            Recursively stops, unresolves, and starts a component
+                    instance, updating the code and topology while preserving
+                    resources
   resolve           Resolves a component instance
   run               Creates and starts a component instance
   run-legacy        Runs a legacy (CMX) component instance on the target
@@ -825,6 +828,35 @@ Examples:
       To list both the ancestors and descendants of a component named `foo`:
   
       $ ffx component list --only relatives:foo
+
+```
+
+### reload
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component reload <moniker>
+
+Recursively stops, unresolves, and starts a component instance, updating the code and topology while preserving resources
+
+Positional Arguments:
+  moniker           moniker of a component instance or realm
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To reload a component instance designated by the moniker `/core/ffx-laboratory:foo`:
+  
+      $ ffx component reload /core/ffx-laboratory:foo
+
+Notes:
+  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
 
 ```
 
