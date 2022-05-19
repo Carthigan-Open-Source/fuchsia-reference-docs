@@ -2417,6 +2417,8 @@ __Commands:__
 
   bind              Binds the driver specified to the specified device.
   unbind            Unbinds the driver bound to the specified device.
+  rebind            Unbinds the driver bound to a device and then attempts to
+                    bind a new driver.
   log-level         Sets or prints the log level for the specified device. If
                     log_level is not specified, will print current log level.
 
@@ -2427,6 +2429,31 @@ Examples:
 
 Error codes:
   1 Failed to open device
+
+```
+
+#### bind
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver device bind <driver_path> <device_path>
+
+Binds the driver specified to the specified device.
+
+Positional Arguments:
+  driver_path       the path of the driver to debug, e.g.
+                    "/system/driver/usb_video.so"
+  device_path       the path of the device to unbind, relative to the /dev
+                    directory. E.g. "sys/platform/pci/00:1f.6" or
+                    "class/usb-device/000"
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
@@ -2468,6 +2495,31 @@ Positional Arguments:
                     directory. E.g. "sys/platform/pci/00:1f.6" or
                     "class/usb-device/000"
   log_level         the log level to set
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+#### rebind
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver device rebind <driver_path> <device_path>
+
+Unbinds the driver bound to a device and then attempts to bind a new driver.
+
+Positional Arguments:
+  driver_path       the path of the driver to debug, e.g.
+                    "/system/driver/usb_video.so"
+  device_path       the path of the device to unbind, relative to the /dev
+                    directory. E.g. "sys/platform/pci/00:1f.6" or
+                    "class/usb-device/000"
 
 ```
 
