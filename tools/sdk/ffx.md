@@ -13008,7 +13008,8 @@ __Commands:__
   blobfs-checkerboard
                     Run a power-failure test on blobfs with a checkerboard load
                     pattern
-  minfs-fsck        Run a power-failure test on minfs
+  minfs-tree        Run a power-failure test on minfs. Load pattern: generate,
+                    move, and delete random directory trees.
 
 ```
 
@@ -13074,13 +13075,13 @@ __Options:__
 
 ```
 
-#### minfs-fsck
+#### minfs-tree
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout minfs-fsck <block_device> [-s <seed>] [-r <relay>] [-i <iterations>] [-f]
+Usage: ffx storage blackout minfs-tree <block_device> [-s <seed>] [-r <relay>] [-i <iterations>] [-f]
 
-Run a power-failure test on minfs
+Run a power-failure test on minfs. Load pattern: generate, move, and delete random directory trees.
 
 Positional Arguments:
   block_device      the block device on the target device to use for testing.
