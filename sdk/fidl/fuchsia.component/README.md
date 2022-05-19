@@ -357,6 +357,12 @@ or one of the handles provided to the call had insufficient rights.</p>
             <td><p>The requested resource does not exist.</p>
 </td>
         </tr>
+        <tr id="Error.INSTANCE_CANNOT_UNRESOLVE">
+<td><h3 id="Error.INSTANCE_CANNOT_UNRESOLVE" class="add-link hide-from-toc">INSTANCE_CANNOT_UNRESOLVE</h3></td>
+            <td><code>13</code></td>
+            <td><p>Failed to unresolve the component.</p>
+</td>
+        </tr>
 </table>
 
 
