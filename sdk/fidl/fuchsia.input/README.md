@@ -684,20 +684,6 @@ Actual behavior varies by layout.</p>
             <td><p>Volume Decrement</p>
 </td>
         </tr>
-        <tr id="Key.ASSISTANT">
-<td><h3 id="Key.ASSISTANT" class="add-link hide-from-toc">ASSISTANT</h3></td>
-            <td><code>4294901761</code></td>
-            <td><p>NOTE: the following are self-defined and do not have to follow the HID usage pages.
-We use HID-Vendor-Specific page 0xFFFF to represent Fuchsia defined keys.
-Assistant Key.</p>
-</td>
-        </tr>
-        <tr id="Key.POWER">
-<td><h3 id="Key.POWER" class="add-link hide-from-toc">POWER</h3></td>
-            <td><code>4294901762</code></td>
-            <td><p>Power Button.</p>
-</td>
-        </tr>
 </table>
 
 ### KeymapId [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeymapId data-text="KeymapId"}
