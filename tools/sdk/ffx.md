@@ -203,10 +203,8 @@ __Commands:__
                     an existing one.
   product           Arguments for performing a high-level product assembly
                     operation.
-  size-check        measure package sizes and verify they fit in the specified
-                    budgets. Exit status is 2 when one or more budgets are
-                    exceeded, and 1 when a failure prevented the budget
-                    verification to happen.
+  size-check        Perform size checks (on packages or product based on the
+                    sub-command).
 
 ```
 
@@ -360,9 +358,40 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly size-check --budgets <budgets> [--blob-sizes <blob-sizes...>] [--blobfs-layout <blobfs-layout>] [--gerrit-output <gerrit-output>] [-v] [--verbose-json-output <verbose-json-output>]
+Usage: ffx assembly size-check <command> [<args>]
 
-measure package sizes and verify they fit in the specified budgets. Exit status is 2 when one or more budgets are exceeded, and 1 when a failure prevented the budget verification to happen.
+Perform size checks (on packages or product based on the sub-command).
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  product           (Not implemented yet) Check that the set of all blobs
+                    included in the product fit in the blobfs capacity.
+  package           Measure package sizes and verify they fit in the specified
+                    budgets. Exit status is 2 when one or more budgets are
+                    exceeded, and 1 when a failure prevented the budget
+                    verification to happen.
+
+```
+
+#### package
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx assembly size-check package --budgets <budgets> [--blob-sizes <blob-sizes...>] [--blobfs-layout <blobfs-layout>] [--gerrit-output <gerrit-output>] [-v] [--verbose-json-output <verbose-json-output>]
+
+Measure package sizes and verify they fit in the specified budgets. Exit status is 2 when one or more budgets are exceeded, and 1 when a failure prevented the budget verification to happen.
 
 ```
 
@@ -383,6 +412,31 @@ __Options:__
                     budget.
   --verbose-json-output
                     path where to write the verbose JSON output.
+  --help            display usage information
+
+```
+
+#### product
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v]
+
+(Not implemented yet) Check that the set of all blobs included in the product fit in the blobfs capacity.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --assembly-manifest
+                    path to assembly_manifest.json.
+  --base-assembly-manifest
+                    path to the bast assembly_manifest.json which will be used
+                    to compare with the current assembly_manifest.json to
+                    produce a diff.
+  -v, --verbose     whether to show the verbose output.
   --help            display usage information
 
 ```
