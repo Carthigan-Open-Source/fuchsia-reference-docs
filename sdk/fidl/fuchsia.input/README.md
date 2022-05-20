@@ -9,7 +9,7 @@
 
 ## **ENUMS**
 
-### Key [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Key data-text="Key"}
+### Key [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Key data-text="Key"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input/keys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/keys.fidl;l=16)*
@@ -24,6 +24,12 @@ Actual behavior varies by layout.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Key.UNKNOWN">
+<td><h3 id="Key.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
+            <td><code>0</code></td>
+            <td><p>Used when the value of Key is not known.</p>
+</td>
+        </tr>
         <tr id="Key.A">
 <td><h3 id="Key.A" class="add-link hide-from-toc">A</h3></td>
             <td><code>458756</code></td>
