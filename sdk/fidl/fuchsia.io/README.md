@@ -69,7 +69,7 @@ to acquire the given type of lock.</li>
 </table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=184)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=187)*
 
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
 
@@ -243,28 +243,6 @@ status.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### CloseDeprecated {#Directory.CloseDeprecated}
-
-<p>Terminates connection with object.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
-#### Request {#Directory.CloseDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory.CloseDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -992,28 +970,6 @@ between operations.</p>
         </tr>
 </table>
 
-### SyncDeprecated {#Directory.SyncDeprecated}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
-#### Request {#Directory.SyncDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory.SyncDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Unlink {#Directory.Unlink}
 
 <p>Removes a child node from the this directory's list of entries.</p>
@@ -1150,7 +1106,7 @@ watcher request channel.</p>
 </table>
 
 ## Directory1 {#Directory1}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=190)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=193)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 ### Clone {#Directory1.Clone}
@@ -1216,28 +1172,6 @@ status.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### CloseDeprecated {#Directory1.CloseDeprecated}
-
-<p>Terminates connection with object.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
-#### Request {#Directory1.CloseDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory1.CloseDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -1816,28 +1750,6 @@ between operations.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### SyncDeprecated {#Directory1.SyncDeprecated}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
-#### Request {#Directory1.SyncDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory1.SyncDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -2497,7 +2409,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 </table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=156)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=159)*
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
@@ -2512,7 +2424,7 @@ filter which events they want to receive notifications for.</p>
 <p>Where names are NOT null-terminated.</p>
 
 ## File {#File}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=14)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=9)*
 
 ### AdvisoryLock {#File.AdvisoryLock}
 
@@ -2626,28 +2538,6 @@ status.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### CloseDeprecated {#File.CloseDeprecated}
-
-<p>Terminates connection with object.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
-#### Request {#File.CloseDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File.CloseDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -2825,48 +2715,6 @@ there is one, with the requested access rights.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#File2_GetBackingMemory_Result'>File2_GetBackingMemory_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetBufferDeprecatedUseGetBackingMemory {#File.GetBufferDeprecatedUseGetBackingMemory}
-
-<p>Acquires a buffer representing this file, if there is one, with the
-requested access rights.</p>
-<p>This method requires following rights:</p>
-<ul>
-<li><code>OpenFlags.RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags.WRITE</code>.</li>
-<li><code>OpenFlags.RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags.READ</code> or <code>VmoFlags.EXECUTE</code>.</li>
-<li><code>OpenFlags.RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags.EXECUTE</code>.</li>
-</ul>
-<p><b>DEPRECATED </b>- replaced by File2.GetBackingMemory</p>
-#### Request {#File.GetBufferDeprecatedUseGetBackingMemory_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#VmoFlags'>VmoFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.GetBufferDeprecatedUseGetBackingMemory_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
             </td>
         </tr>
 </table>
@@ -3070,90 +2918,6 @@ read access without actually reading anything, and return an empty
         </tr>
 </table>
 
-### ReadAtDeprecated {#File.ReadAtDeprecated}
-
-<p>Reads up to <code>count</code> bytes at the provided offset.
-Does not affect the seek offset.</p>
-<p>This method requires the following rights: <code>OpenFlags.RIGHT_READABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
-<p><b>DEPRECATED </b>- replaced by File2.ReadAt</p>
-#### Request {#File.ReadAtDeprecated_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.ReadAtDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr>
-</table>
-
-### ReadDeprecated {#File.ReadDeprecated}
-
-<p>Reads up to <code>count</code> bytes at the seek offset.
-The seek offset is moved forward by the number of bytes read.</p>
-<p>This method requires the following rights: <code>OpenFlags.RIGHT_READABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
-<p><b>DEPRECATED </b>- replaced by File2.Read</p>
-#### Request {#File.ReadDeprecated_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.ReadDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr>
-</table>
-
 ### Reopen {#File.Reopen}
 
 <p>Creates another connection to the same node.</p>
@@ -3266,49 +3030,6 @@ of the file.</li>
         </tr>
 </table>
 
-### SeekDeprecated {#File.SeekDeprecated}
-
-<p>Moves the offset at which the next invocation of <code>Read()</code> or <code>Write()</code> will
-occur.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by File2.Seek</p>
-#### Request {#File.SeekDeprecated_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>start</code></td>
-            <td>
-                <code><a class='link' href='#SeekOrigin'>SeekOrigin</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.SeekDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
 ### SetAttr {#File.SetAttr}
 
 <p>Updates information about the node.</p>
@@ -3403,59 +3124,6 @@ between operations.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### SyncDeprecated {#File.SyncDeprecated}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
-#### Request {#File.SyncDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File.SyncDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-</table>
-
-### TruncateDeprecatedUseResize {#File.TruncateDeprecatedUseResize}
-
-<p>Shrinks the file size to 'length' bytes.</p>
-<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-<p><b>DEPRECATED </b>- replaced by File2.Resize</p>
-#### Request {#File.TruncateDeprecatedUseResize_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>length</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.TruncateDeprecatedUseResize_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -3598,50 +3266,6 @@ ensuring write access without mutating the file.</li>
         </tr>
 </table>
 
-### WriteAtDeprecated {#File.WriteAtDeprecated}
-
-<p>Writes data to the provided offset.
-Does not affect the seek offset.</p>
-<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-<p><b>DEPRECATED </b>- replaced by File2.WriteAt</p>
-#### Request {#File.WriteAtDeprecated_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File.WriteAtDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>actual</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
 ### WriteDeprecated {#File.WriteDeprecated}
 
 <p>Writes data at the seek offset.
@@ -3681,7 +3305,7 @@ The seek offset is moved forward by the number of bytes written.</p>
 </table>
 
 ## File1 {#File1}
-*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=20)*
+*Defined in [fuchsia.io/file.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=15)*
 <p>File defines the interface of a node which contains a flat layout of data.</p>
 
 ### Clone {#File1.Clone}
@@ -3747,28 +3371,6 @@ status.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### CloseDeprecated {#File1.CloseDeprecated}
-
-<p>Terminates connection with object.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
-#### Request {#File1.CloseDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File1.CloseDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -3905,48 +3507,6 @@ should not return more than necessary.</li>
         </tr>
 </table>
 
-### GetBufferDeprecatedUseGetBackingMemory {#File1.GetBufferDeprecatedUseGetBackingMemory}
-
-<p>Acquires a buffer representing this file, if there is one, with the
-requested access rights.</p>
-<p>This method requires following rights:</p>
-<ul>
-<li><code>OpenFlags.RIGHT_WRITABLE</code> if <code>flags</code> includes <code>VmoFlags.WRITE</code>.</li>
-<li><code>OpenFlags.RIGHT_READABLE</code> if <code>flags</code> includes <code>VmoFlags.READ</code> or <code>VmoFlags.EXECUTE</code>.</li>
-<li><code>OpenFlags.RIGHT_EXECUTABLE</code> if <code>flags</code> includes <code>VmoFlags.EXECUTE</code>.</li>
-</ul>
-<p><b>DEPRECATED </b>- replaced by File2.GetBackingMemory</p>
-#### Request {#File1.GetBufferDeprecatedUseGetBackingMemory_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#VmoFlags'>VmoFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File1.GetBufferDeprecatedUseGetBackingMemory_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
-            </td>
-        </tr>
-</table>
-
 ### GetFlags {#File1.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
@@ -4053,90 +3613,6 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### ReadAtDeprecated {#File1.ReadAtDeprecated}
-
-<p>Reads up to <code>count</code> bytes at the provided offset.
-Does not affect the seek offset.</p>
-<p>This method requires the following rights: <code>OpenFlags.RIGHT_READABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
-<p><b>DEPRECATED </b>- replaced by File2.ReadAt</p>
-#### Request {#File1.ReadAtDeprecated_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File1.ReadAtDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr>
-</table>
-
-### ReadDeprecated {#File1.ReadDeprecated}
-
-<p>Reads up to <code>count</code> bytes at the seek offset.
-The seek offset is moved forward by the number of bytes read.</p>
-<p>This method requires the following rights: <code>OpenFlags.RIGHT_READABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_BUF</code>.</p>
-<p><b>DEPRECATED </b>- replaced by File2.Read</p>
-#### Request {#File1.ReadDeprecated_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File1.ReadDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr>
-</table>
-
 ### Reopen {#File1.Reopen}
 
 <p>Creates another connection to the same node.</p>
@@ -4169,49 +3645,6 @@ independent seek offsets.</p>
         </tr>
 </table>
 
-
-### SeekDeprecated {#File1.SeekDeprecated}
-
-<p>Moves the offset at which the next invocation of <code>Read()</code> or <code>Write()</code> will
-occur.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by File2.Seek</p>
-#### Request {#File1.SeekDeprecated_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>start</code></td>
-            <td>
-                <code><a class='link' href='#SeekOrigin'>SeekOrigin</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File1.SeekDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
 
 ### SetAttr {#File1.SetAttr}
 
@@ -4311,59 +3744,6 @@ between operations.</p>
         </tr>
 </table>
 
-### SyncDeprecated {#File1.SyncDeprecated}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
-#### Request {#File1.SyncDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File1.SyncDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-</table>
-
-### TruncateDeprecatedUseResize {#File1.TruncateDeprecatedUseResize}
-
-<p>Shrinks the file size to 'length' bytes.</p>
-<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-<p><b>DEPRECATED </b>- replaced by File2.Resize</p>
-#### Request {#File1.TruncateDeprecatedUseResize_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>length</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File1.TruncateDeprecatedUseResize_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-</table>
-
 ### UpdateAttributes {#File1.UpdateAttributes}
 
 <p>Updates information about the node.</p>
@@ -4394,50 +3774,6 @@ the intent to update the corresponding attribute.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_UpdateAttributes_Result'>Node2_UpdateAttributes_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### WriteAtDeprecated {#File1.WriteAtDeprecated}
-
-<p>Writes data to the provided offset.
-Does not affect the seek offset.</p>
-<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-<p><b>DEPRECATED </b>- replaced by File2.WriteAt</p>
-#### Request {#File1.WriteAtDeprecated_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File1.WriteAtDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>actual</code></td>
-            <td>
-                <code>uint64</code>
             </td>
         </tr>
 </table>
@@ -5162,28 +4498,6 @@ status.</p>
         </tr>
 </table>
 
-### CloseDeprecated {#Node.CloseDeprecated}
-
-<p>Terminates connection with object.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
-#### Request {#Node.CloseDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node.CloseDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Describe {#Node.Describe}
 
 <p>Returns extra information about the type of the object.
@@ -5553,28 +4867,6 @@ between operations.</p>
         </tr>
 </table>
 
-### SyncDeprecated {#Node.SyncDeprecated}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
-#### Request {#Node.SyncDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node.SyncDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-</table>
-
 ### UpdateAttributes {#Node.UpdateAttributes}
 
 <p>Updates information about the node.</p>
@@ -5676,28 +4968,6 @@ status.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_Close_Result'>Node2_Close_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### CloseDeprecated {#Node1.CloseDeprecated}
-
-<p>Terminates connection with object.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Close</p>
-#### Request {#Node1.CloseDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node1.CloseDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -6067,28 +5337,6 @@ between operations.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### SyncDeprecated {#Node1.SyncDeprecated}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by Node2.Sync</p>
-#### Request {#Node1.SyncDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node1.SyncDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -6618,7 +5866,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=240)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=222)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -7107,7 +6355,7 @@ on that file.</p>
 ### DirentType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DirentType data-text="DirentType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=123)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=126)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7260,7 +6508,7 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### WatchEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchEvent data-text="WatchEvent"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=158)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=161)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -9247,7 +8495,7 @@ May not be supplied with <code>PRIVATE_CLONE</code>.</p>
 ### WatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchMask}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=171)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=174)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -9293,7 +8541,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="INO_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=140">INO_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=143">INO_UNKNOWN</a></td>
                 <td>
                     <code>18446744073709551615</code>
                 </td>
@@ -9303,7 +8551,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
         <tr id="MAX_BUF">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file.fidl;l=12">MAX_BUF</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=116">MAX_BUF</a></td>
                 <td>
                     <code>8192</code>
                 </td>
@@ -9313,7 +8561,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_FILENAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=119">MAX_FILENAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=122">MAX_FILENAME</a></td>
                 <td>
                     <code>255</code>
                 </td>
@@ -9339,7 +8587,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_PATH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=117">MAX_PATH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=120">MAX_PATH</a></td>
                 <td>
                     <code>4096</code>
                 </td>
