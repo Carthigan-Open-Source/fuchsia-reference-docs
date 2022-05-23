@@ -1108,6 +1108,22 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+        <tr id="HT_CAP_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=80">HT_CAP_LEN</a></td>
+                <td>
+                    <code>26</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+        <tr id="HT_OP_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=84">HT_OP_LEN</a></td>
+                <td>
+                    <code>22</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
         <tr id="MAC_ADDR_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=29">MAC_ADDR_LEN</a></td>
                 <td>
@@ -1212,6 +1228,22 @@ more than one SSID is valid but unnecessary since it is the wildcard SSID.)</p>
                 <td><code>uint32</code></td>
             <td><p>IEEE Std 802.11-2016, 9.2.4.5</p>
 </td>
+        </tr>
+        <tr id="VHT_CAP_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=88">VHT_CAP_LEN</a></td>
+                <td>
+                    <code>12</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+        <tr id="VHT_OP_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=92">VHT_OP_LEN</a></td>
+                <td>
+                    <code>5</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
         </tr>
         <tr id="WLAN_IE_BODY_MAX_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=61">WLAN_IE_BODY_MAX_LEN</a></td>
