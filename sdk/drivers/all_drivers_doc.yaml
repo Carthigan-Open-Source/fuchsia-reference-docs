@@ -3290,30 +3290,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Media
-  - Test
-  - Audio
-  families: []
-  manufacturer: ''
-  models: []
-  name: test-codec
-  path: //src/media/audio/drivers/codecs/test
-  short_description: Test driver with good behavior for DriverTestRealm integration
-    tests
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Test
-  - Audio
-  families: []
-  manufacturer: ''
-  models: []
-  name: test-codec2
-  path: //src/media/audio/drivers/codecs/test
-  short_description: Test driver with bad bahavior for DriverTestRealm integration
-    tests
-  supported_system_configurations: []
-- areas:
-  - Media
   - Audio
   - Test
   families: []
@@ -3368,6 +3344,30 @@ drivers_documentation:
   name: intel-hda
   path: //src/media/audio/drivers/intel-hda/controller
   short_description: Intel HDA controller driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Test
+  - Audio
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-codec
+  path: //src/media/audio/drivers/tests/realm
+  short_description: Test driver with good behavior for DriverTestRealm integration
+    tests
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Test
+  - Audio
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-codec2
+  path: //src/media/audio/drivers/tests/realm
+  short_description: Test driver with bad bahavior for DriverTestRealm integration
+    tests
   supported_system_configurations: []
 - areas:
   - Media
