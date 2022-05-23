@@ -164,7 +164,7 @@ in FIDL declarations.</p>
 ### AllowedOffers [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AllowedOffers data-text="AllowedOffers"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=50)*
+*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=64)*
 <p>The kinds of offers that can target the children in a collection.</p>
 
 <table>
@@ -312,7 +312,7 @@ migrated v1 components.</p>
 ### Durability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Durability data-text="Durability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=38)*
+*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=52)*
 <p>The durability of component instances created in a collection.</p>
 
 <table>
@@ -562,6 +562,23 @@ this field.</p>
 the default length limit of 100.</p>
 <p>Only components using the <code>allow_long_names</code> restricted feature may set
 this field.</p>
+</td>
+        </tr>
+        <tr id="Collection.persistent_storage">
+<td><h3 id="Collection.persistent_storage" class="add-link hide-from-toc">6</h3></td>
+            <td><code>persistent_storage</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the data in isolated storage used by dynamic child instances and
+their descendants will persist after the instances are destroyed. New
+dynamic instances inherit the previous instances' data stores.</p>
+<p>This setting can be overridden by a lower-level collection that is a
+descendant of a collection that enables/disables this setting.</p>
+<p>This setting applies to all storage capabilities consumed by the
+collection components and their descendants.</p>
+<p>The default is the value inherited from an ancestral collection if set,
+otherwise <code>false</code>.</p>
 </td>
         </tr>
 </table>
