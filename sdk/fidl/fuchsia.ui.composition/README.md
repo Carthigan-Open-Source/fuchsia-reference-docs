@@ -785,9 +785,10 @@ available, please refer to the BlendMode enum.</p>
 
 ### SetImageDestinationSize {#Flatland.SetImageDestinationSize}
 
-<p>The content size for an Image is the size of the rectangle in the parent's space that the
-image occupies. This combined with the global translation of the transform it is attached
-to determines the size and location of where the content is rendered on the display.</p>
+<p>The content size for an Image is the size of the rectangle in the parent's logical
+coordinate space that the image occupies. This combined with the global translation of the
+transform it is attached to determines the size and location of where the content is
+rendered on the display.</p>
 
 #### Request {#Flatland.SetImageDestinationSize_Request}
 
@@ -1065,7 +1066,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=887)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=888)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
