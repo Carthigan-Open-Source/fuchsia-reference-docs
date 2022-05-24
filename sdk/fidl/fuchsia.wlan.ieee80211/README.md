@@ -31,6 +31,21 @@
         </tr>
 </table>
 
+### HtCapabilities  {#HtCapabilities data-text="HtCapabilities"}
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=34)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="HtCapabilities.bytes">
+            <td><code>bytes</code></td>
+            <td>
+                <code>uint8[26]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### HtCapabilitiesFields  {#HtCapabilitiesFields data-text="HtCapabilitiesFields"}
 *Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=17)*
 <p>The HT capabilities element, as defined in 9.4.2.56.</p>
@@ -87,6 +102,36 @@
         </tr>
 </table>
 
+### HtOperation  {#HtOperation data-text="HtOperation"}
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=39)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="HtOperation.bytes">
+            <td><code>bytes</code></td>
+            <td>
+                <code>uint8[22]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VhtCapabilities  {#VhtCapabilities data-text="VhtCapabilities"}
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=44)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="VhtCapabilities.bytes">
+            <td><code>bytes</code></td>
+            <td>
+                <code>uint8[12]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### VhtCapabilitiesFields  {#VhtCapabilitiesFields data-text="VhtCapabilitiesFields"}
 *Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=28)*
 <p>The VHT capabilities element, as defined in 9.4.2.158.</p>
@@ -105,6 +150,21 @@
             <td><code>supported_vht_mcs_and_nss_set</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VhtOperation  {#VhtOperation data-text="VhtOperation"}
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=49)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="VhtOperation.bytes">
+            <td><code>bytes</code></td>
+            <td>
+                <code>uint8[5]</code>
             </td>
             <td></td>
             <td>No default</td>
