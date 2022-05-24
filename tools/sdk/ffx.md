@@ -1653,7 +1653,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx coverage [<src_files...>] --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--bin-file <bin-file...>]
+Usage: ffx coverage [<src_files...>] --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--symbol-index-json <symbol-index-json>]
 
 Show coverage from test outputs
 
@@ -1669,7 +1669,8 @@ __Options:__
   --test-output-dir path to ffx test output directory
   --clang-dir       path to clang directory, llvm-profdata and llvm-cov are
                     expected in clang_dir/bin
-  --bin-file        paths to instrumented binary files
+  --symbol-index-json
+                    path to symbol index json to load symbol index from
   --help            display usage information
 
 ```
