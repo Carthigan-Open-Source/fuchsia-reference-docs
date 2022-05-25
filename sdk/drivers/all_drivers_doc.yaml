@@ -3354,7 +3354,7 @@ drivers_documentation:
   models: []
   name: test-codec
   path: //src/media/audio/drivers/tests/realm
-  short_description: Test driver with good behavior for DriverTestRealm integration
+  short_description: Test driver with good Codec behavior for DriverTestRealm integration
     tests
   supported_system_configurations: []
 - areas:
@@ -3366,7 +3366,19 @@ drivers_documentation:
   models: []
   name: test-codec2
   path: //src/media/audio/drivers/tests/realm
-  short_description: Test driver with bad bahavior for DriverTestRealm integration
+  short_description: Test driver with bad Codec bahavior for DriverTestRealm integration
+    tests
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Test
+  - Audio
+  families: []
+  manufacturer: ''
+  models: []
+  name: test-dai
+  path: //src/media/audio/drivers/tests/realm
+  short_description: Test driver with DAI support for DriverTestRealm integration
     tests
   supported_system_configurations: []
 - areas:
