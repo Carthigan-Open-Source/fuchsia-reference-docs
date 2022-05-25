@@ -5,6 +5,7 @@ Command | Description
 [cipd](cmd/cipd.md) | run the cipd command line tool
 [create](cmd/create.md) | Scaffold new projects
 [jiri](cmd/jiri.md) | multi-purpose tool for multi-repo development.
+[rfc](cmd/rfc.md) | Scaffold new RFCs
 [sync-to](cmd/sync-to.md) | Sync the local Fuchsia source tree to a given state
 [clang-tidy](cmd/clang-tidy.md) | runs clang-tidy on specified files
 [format-code](cmd/format-code.md) | runs source formatters on modified files
