@@ -1296,7 +1296,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 </table>
 
 ### TextRange  {#TextRange data-text="TextRange"}
-*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=31)*
+*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=33)*
 <p>A range of characters in a string of text. Although strings in FIDL's wire
 format are UTF-8 encoded, these indices are measured in UTF-16 code units
 for legacy reasons. These text input APIs will eventually be replaced by
@@ -1327,7 +1327,7 @@ fuchsia.ui.text, which uses code points instead.</p>
 </table>
 
 ### TextSelection  {#TextSelection data-text="TextSelection"}
-*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=50)*
+*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=52)*
 <p>A range of text that represents a selection. Although strings in FIDL's wire
 format are UTF-8 encoded, these indices are measured in UTF-16 code units
 for legacy reasons. These text input APIs will eventually be replaced by
@@ -1469,7 +1469,7 @@ painting the caret.</p>
 
 ## **ENUMS**
 
-### AxisScale [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AxisScale data-text="AxisScale"}
+### AxisScale [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AxisScale data-text="AxisScale"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=28)*
@@ -1537,7 +1537,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### KeyboardEventPhase [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyboardEventPhase data-text="KeyboardEventPhase"}
+### KeyboardEventPhase [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyboardEventPhase data-text="KeyboardEventPhase"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=6)*
@@ -1693,7 +1693,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### SensorLocation [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorLocation data-text="SensorLocation"}
+### SensorLocation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorLocation data-text="SensorLocation"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=187)*
@@ -1717,7 +1717,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### SensorType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorType data-text="SensorType"}
+### SensorType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SensorType data-text="SensorType"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_reports.fidl;l=180)*
@@ -1749,13 +1749,14 @@ Type: <code>uint32</code>
 ### TextAffinity [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#TextAffinity data-text="TextAffinity"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=13)*
+*Defined in [fuchsia.ui.input/text_editing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_editing.fidl;l=15)*
 <p>Whether a TextPosition is visually upstream or downstream of its offset.</p>
 <p>For example, when a text position exists at a line break, a single offset has
 two visual positions, one prior to the line break (at the end of the first
 line) and one after the line break (at the start of the second line). A text
 affinity disambiguates between those cases. (Something similar happens with
 between runs of bidirectional text.)</p>
+<p>We do not expect new values to be added to this enum.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
