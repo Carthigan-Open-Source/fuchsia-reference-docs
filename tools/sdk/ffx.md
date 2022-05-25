@@ -2430,6 +2430,8 @@ __Commands:__
   lsblk             Prints out block device info
   lspci             Prints out pci device info
   lsusb             Print the device tree of the target to stdout
+  print-input-report
+                    Prints input reports and other information of input devices
   register          Informs the driver manager that a new driver package is
                     available. The driver manager will cache a copy of the
                     driver
@@ -2868,6 +2870,179 @@ Examples:
 
 Error codes:
   1 Failed to connect to the device manager service
+
+```
+
+### print-input-report
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver print-input-report <command> [<args>]
+
+Prints input reports and other information of input devices
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  descriptor        Prints the descriptors of all input devices
+  feature           Prints the features of a given input device
+  get               Gets and prints an input report from an input device
+  read              Prints the input reports of all input devices in real-time
+
+```
+
+#### descriptor
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver print-input-report descriptor [<device_path>]
+
+Prints the descriptors of all input devices
+
+Positional Arguments:
+  device_path       print the descriptor of only the input device specified by
+                    this device path which is relative to the /dev directory.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  Print the descriptors of all input devices:
+  
+      $ driver print-input-report descriptor
+  Print the descriptor of input device 001:
+  
+      $ driver print-input-report descriptor class/input-report/001
+
+```
+
+#### feature
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver print-input-report feature <device_path>
+
+Prints the features of a given input device
+
+Positional Arguments:
+  device_path       print the features of only the input device specified by
+                    this device path which is relative to the /dev directory.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  Print the features of input device 001:
+  
+      $ driver print-input-report feature class/input-report/001
+
+```
+
+#### get
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver print-input-report get <device_path> <device_type>
+
+Gets and prints an input report from an input device
+
+Positional Arguments:
+  device_path       get and print the input report of only the input device
+                    specified by this device path which is relative to the /dev
+                    directory.
+  device_type       mouse, sensor, touch, keyboard, or consumer_control.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  Get and print the touch input report of input device 001:
+  
+      $ driver print-input-report get class/input-report/001 touch
+
+```
+
+#### read
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver print-input-report read [<command>] [<args>]
+
+Prints the input reports of all input devices in real-time
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  devpath           Prints the input reports of only a specified input device
+
+Examples:
+  Print the input reports of all input devices in real-time:
+  
+      $ driver print-input-report read
+
+```
+
+##### devpath
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver print-input-report read devpath <device_path> [--num-reads <num-reads>]
+
+Prints the input reports of only a specified input device
+
+Positional Arguments:
+  device_path       device path of the device, relative to the /dev directory.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --num-reads       how many input reports to read.
+  --help            display usage information
+
+Examples:
+  Print the next 5 input reports of the input device 001:
+  
+      $ driver print-input-report read class/input-report/001 --num-reads 5
 
 ```
 
