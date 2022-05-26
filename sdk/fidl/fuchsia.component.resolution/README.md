@@ -21,7 +21,7 @@ interface.</p>
 
 ### Resolve {#Resolver.Resolve}
 
-<p>Resolves a component with the given URL.</p>
+<p>Resolves a component with the given absolute URL.</p>
 <p><code>component_url</code> is the unescaped URL of the component to resolve.</p>
 <p>If successful, returns information about the component
 that was resolved.</p>
@@ -52,8 +52,69 @@ that was resolved.</p>
         </tr>
 </table>
 
+### ResolveWithContext {#Resolver.ResolveWithContext}
+
+<p>Resolves a component with the absolute or relative URL. If relative, the
+component will be resolved relative to the supplied <code>context</code>.</p>
+<p><code>component_url</code> is the unescaped URL of the component to resolve, the
+format of which can be either:</p>
+<ul>
+<li>a fully-qualified absolute component URL; or</li>
+<li>a subpackaged-component reference, prefixed by a URI relative
+path to its containing subpackage (for example,
+<code>child_package#meta/some_component.cm</code>)</li>
+</ul>
+<p><code>context</code> is the <code>resolution_context</code> of a previously-resolved
+<code>Component</code>, providing the context for resoving a relative URL.</p>
+
+#### Request {#Resolver.ResolveWithContext_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>component_url</code></td>
+            <td>
+                <code>string[2083]</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>context</code></td>
+            <td>
+                <code><a class='link' href='#Context'>Context</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Resolver.ResolveWithContext_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Resolver_ResolveWithContext_Result'>Resolver_ResolveWithContext_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
+
+### Resolver_ResolveWithContext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Resolver_ResolveWithContext_Response data-text="Resolver_ResolveWithContext_Response"}
+*Defined in [fuchsia.component.resolution/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/resolver.fidl;l=50)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Resolver_ResolveWithContext_Response.component">
+            <td><code>component</code></td>
+            <td>
+                <code><a class='link' href='#Component'>Component</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Resolver_Resolve_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Resolver_Resolve_Response data-text="Resolver_Resolve_Response"}
 *Defined in [fuchsia.component.resolution/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/resolver.fidl;l=30)*
@@ -76,7 +137,7 @@ that was resolved.</p>
 ### ResolverError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ResolverError data-text="ResolverError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.resolution/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/resolver.fidl;l=37)*
+*Defined in [fuchsia.component.resolution/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/resolver.fidl;l=57)*
 <p>The possible error conditions returned by ComponentResolver.</p>
 
 <table>
@@ -206,6 +267,25 @@ rights in order to run the resolved component.</p>
 (<code>fuchsia.component.config.ValuesData</code>).</p>
 </td>
         </tr>
+        <tr id="Component.resolution_context">
+<td><h3 id="Component.resolution_context" class="add-link hide-from-toc">5</h3></td>
+            <td><code>resolution_context</code></td>
+            <td>
+                <code><a class='link' href='#Context'>Context</a></code>
+            </td>
+            <td><p>The context used to resolve <code>component_url</code>s relative to this
+component. Pass this value to <code>Resolver::ResolveWithContext()</code> when
+resolving a component URL that <em>may</em> be relative to this <code>Component</code>.</p>
+<p>The <code>resolution_context</code> is an opaque value (from the perspective of
+component resolution) that is provided by a component <code>Resolver</code> to save
+with a parent <code>Component</code>.</p>
+<p><code>Resolver</code>s that can resolve relative path component URLs, via
+<code>ResolveWithContext</code>, should return a <code>resolution_context</code> from both
+<code>Resolve</code> and <code>ResolveWithContext</code>. Relative path component URLs can
+only be resolved via <code>ResolveWithContext</code>, which requires a valid
+resolution <code>Context</code>.</p>
+</td>
+        </tr>
 </table>
 
 ### Package [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Package data-text="Package"}
@@ -239,6 +319,28 @@ rights in order to run the resolved component.</p>
 
 
 ## **UNIONS**
+
+### Resolver_ResolveWithContext_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Resolver_ResolveWithContext_Result data-text="Resolver_ResolveWithContext_Result"}
+*Defined in [fuchsia.component.resolution/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/resolver.fidl;l=50)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Resolver_ResolveWithContext_Result.response">
+<td><h3 id="Resolver_ResolveWithContext_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Resolver_ResolveWithContext_Response'>Resolver_ResolveWithContext_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Resolver_ResolveWithContext_Result.err">
+<td><h3 id="Resolver_ResolveWithContext_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ResolverError'>ResolverError</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### Resolver_Resolve_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Resolver_Resolve_Result data-text="Resolver_Resolve_Result"}
 *Defined in [fuchsia.component.resolution/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/resolver.fidl;l=30)*
@@ -275,6 +377,30 @@ rights in order to run the resolved component.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Max length of component URL.</p>
+</td>
+        </tr>
+        <tr id="MAX_RESOLUTION_CONTEXT_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=67">MAX_RESOLUTION_CONTEXT_LENGTH</a></td>
+                <td>
+                    <code>8192</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of bytes for a <code>Context</code>.</p>
+</td>
+        </tr>
+</table>
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Context">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=72">Context</a></td>
+            <td>
+                <code>vector</code>[<code><a class='link' href='#MAX_RESOLUTION_CONTEXT_LENGTH'>MAX_RESOLUTION_CONTEXT_LENGTH</a></code>]</td>
+            <td><p>A byte array that persists a value used by the target <code>Resolver</code> to locate
+and resolve a component by relative path (for example, by a subpackage
+name).</p>
 </td>
         </tr>
 </table>
