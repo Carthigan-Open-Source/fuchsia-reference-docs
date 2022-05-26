@@ -51,8 +51,6 @@ toc:
     path: /reference/fidl/fuchsia.castsysteminfo
   - title: fuchsia.castwindow
     path: /reference/fidl/fuchsia.castwindow
-  - title: fuchsia.cobalt
-    path: /reference/fidl/fuchsia.cobalt
   - title: fuchsia.component
     path: /reference/fidl/fuchsia.component
   - title: fuchsia.component.config
