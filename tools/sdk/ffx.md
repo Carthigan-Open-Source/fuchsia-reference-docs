@@ -134,12 +134,13 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx agis register <process_id> <process_name>
+Usage: ffx agis register <id> <process_koid> <process_name>
 
 register a process with AGIS for tracing
 
 Positional Arguments:
-  process_id        process ID
+  id                unique id for this registration
+  process_koid      process koid
   process_name      process name
 
 ```
@@ -156,12 +157,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx agis unregister <process_id>
+Usage: ffx agis unregister <id>
 
 unregister a process from AGIS
 
 Positional Arguments:
-  process_id        process ID
+  id                id
 
 ```
 
