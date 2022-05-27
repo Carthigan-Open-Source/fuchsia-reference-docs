@@ -10766,9 +10766,13 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx package build --build-manifest-path <build-manifest-path> [--package-manifest-path <package-manifest-path>] [-o <out>] --published-name <published-name>
+Usage: ffx package build <creation_manifest_path> [-o <out>] [--api-level <api-level>] [--abi-revision <abi-revision>] [--published-name <published-name>] [--repository <repository>] [--depfile] [--meta-far-merkle] [--blobs-json] [--blobs-manifest]
 
 Builds a package.
+
+Positional Arguments:
+  creation_manifest_path
+                    path to the creation manifest file
 
 ```
 
@@ -10776,12 +10780,15 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --build-manifest-path
-                    path to the build manifest file
-  --package-manifest-path
-                    write package manifest to this path
   -o, --out         directory to save package artifacts
+  --api-level       package API level
+  --abi-revision    package ABI revision
   --published-name  name of the package
+  --repository      repository of the package
+  --depfile         produce a depfile file
+  --meta-far-merkle produce a meta.far.merkle file
+  --blobs-json      produce a blobs.json file
+  --blobs-manifest  produce a blobs.manifest file
   --help            display usage information
 
 ```
