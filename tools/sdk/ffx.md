@@ -12362,32 +12362,6 @@ __Commands:__
 
   version           Retrieve the version of the current SDK
   set               Set sdk-related configuration options
-  list              List various metadata about the SDK
-
-```
-
-### list
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx sdk list <command> [<args>]
-
-List various metadata about the SDK
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
 
 ```
 
