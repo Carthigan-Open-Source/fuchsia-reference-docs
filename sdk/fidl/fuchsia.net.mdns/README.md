@@ -1032,7 +1032,7 @@ channel being closed.</p>
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=194)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=199)*
 <p>Error values for instance publishing.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
 <table>
@@ -1750,7 +1750,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="DEFAULT_PTR_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=186">DEFAULT_PTR_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=191">DEFAULT_PTR_TTL</a></td>
                 <td>
                     <code>120000000000</code>
                 </td>
@@ -1758,7 +1758,7 @@ Type: <code>uint32</code>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div></td>
         </tr>
         <tr id="DEFAULT_SRV_PRIORITY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=182">DEFAULT_SRV_PRIORITY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=187">DEFAULT_SRV_PRIORITY</a></td>
                 <td>
                     <code>0</code>
                 </td>
@@ -1766,7 +1766,7 @@ Type: <code>uint32</code>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div></td>
         </tr>
         <tr id="DEFAULT_SRV_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=188">DEFAULT_SRV_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=193">DEFAULT_SRV_TTL</a></td>
                 <td>
                     <code>120000000000</code>
                 </td>
@@ -1774,7 +1774,7 @@ Type: <code>uint32</code>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div></td>
         </tr>
         <tr id="DEFAULT_SRV_WEIGHT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=184">DEFAULT_SRV_WEIGHT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=189">DEFAULT_SRV_WEIGHT</a></td>
                 <td>
                     <code>0</code>
                 </td>
@@ -1782,7 +1782,7 @@ Type: <code>uint32</code>
             <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div></td>
         </tr>
         <tr id="DEFAULT_TXT_TTL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=190">DEFAULT_TXT_TTL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=195">DEFAULT_TXT_TTL</a></td>
                 <td>
                     <code>4500000000000</code>
                 </td>
