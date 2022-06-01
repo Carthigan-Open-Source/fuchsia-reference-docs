@@ -999,6 +999,15 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: av400
+  path: //src/devices/board/drivers/av400
+  short_description: AV400 board driver
+  supported_system_configurations: []
+- areas:
+  - Board
   - Test
   families: []
   manufacturer: ''
