@@ -516,7 +516,7 @@ Examples:
       $ ffx component create /core/ffx-laboratory:foo fuchsia-pkg://fuchsia.com/hello-world#meta/hello-world-rust.cm
 
 Notes:
-  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
+  To learn more about running components, see https://fuchsia.dev/go/components/run
 
 ```
 
@@ -584,7 +584,7 @@ Examples:
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
+  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
 ```
 
@@ -623,7 +623,7 @@ Examples:
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
+  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
 ```
 
@@ -658,7 +658,7 @@ Examples:
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
+  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
 ```
 
@@ -689,7 +689,7 @@ Examples:
       $ ffx component destroy /core/ffx-laboratory:foo
 
 Notes:
-  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
+  To learn more about running components, see https://fuchsia.dev/go/components/run
 
 ```
 
@@ -911,7 +911,7 @@ Examples:
       $ ffx component reload /core/ffx-laboratory:foo
 
 Notes:
-  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
+  To learn more about running components, see https://fuchsia.dev/go/components/run
 
 ```
 
@@ -976,7 +976,7 @@ Notes:
       $ ffx component create /core/ffx-laboratory:<instance-name> <component-url>
       $ ffx component start /core/ffx-laboratory:<instance-name>
   
-  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
+  To learn more about running components, see https://fuchsia.dev/go/components/run
 
 ```
 
@@ -1008,7 +1008,7 @@ Examples:
       fuchsia-pkg://fuchsia.com/hello_world_rust#meta/hello_world_rust.cmx
 
 Notes:
-  To learn more about component URLs, visit https://fuchsia.dev/fuchsia-src/concepts/components/component_urls
+  To learn more, see https://fuchsia.dev/go/components/url
 
 ```
 
@@ -1166,7 +1166,7 @@ Examples:
       $ ffx component start /core/brightness_manager
 
 Notes:
-  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
+  To learn more about running components, see https://fuchsia.dev/go/components/run
 
 ```
 
@@ -1196,7 +1196,7 @@ Examples:
       $ ffx component stop /core/brightness_manager
 
 Notes:
-  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
+  To learn more about running components, see https://fuchsia.dev/go/components/run
 
 ```
 
@@ -1268,7 +1268,7 @@ Examples:
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
+  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
 ```
 
@@ -1307,7 +1307,7 @@ Examples:
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
+  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
 ```
 
@@ -1342,7 +1342,7 @@ Examples:
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
   the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
+  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
 ```
 
