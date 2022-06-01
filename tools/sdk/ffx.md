@@ -945,7 +945,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component run <url> [-n <name>] [-r]
+Usage: ffx component run <url> [-n <name>] [-r] [-f]
 
 Creates and starts a component instance
 
@@ -963,6 +963,8 @@ __Options:__
                     URL.
   -r, --recreate    destroy and recreate the component instance if it already
                     exists
+  -f, --follow-logs start printing logs from the started component after it has
+                    started
   --help            display usage information
 
 Examples:
