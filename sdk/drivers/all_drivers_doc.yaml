@@ -1468,6 +1468,7 @@ drivers_documentation:
   - T931
   - S905D3
   - A311D
+  - A5
   name: aml-axg-gpio
   path: //src/devices/gpio/drivers/aml-axg-gpio
   short_description: AMLogic GPIO driver
