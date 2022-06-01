@@ -1417,6 +1417,7 @@ drivers_documentation:
   - g12a
   - g12b
   - sm1
+  - a5
   manufacturer: AMLogic
   models: []
   name: amlogic-clk
