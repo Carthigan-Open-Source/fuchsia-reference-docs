@@ -993,6 +993,15 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: acpi-arm64
+  path: //src/devices/board/drivers/acpi-arm64
+  short_description: ACPI ARM64 board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
   name: astro
   path: //src/devices/board/drivers/astro
   short_description: Astro board driver
