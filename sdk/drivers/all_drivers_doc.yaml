@@ -1517,6 +1517,7 @@ drivers_documentation:
   - T931
   - S905D3
   - A311D
+  - A5
   name: aml-i2c
   path: //src/devices/i2c/drivers/aml-i2c
   short_description: AMLogic I2C driver
