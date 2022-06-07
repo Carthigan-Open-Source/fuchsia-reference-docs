@@ -2597,6 +2597,26 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: leaf
+  path: //src/devices/tests/v2/driver-runtime
+  short_description: Driver Framework runtime integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/driver-runtime
+  short_description: Driver Framework runtime integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
   path: //src/devices/tests/v2/dynamic_offers
   short_description: Driver Framework dynamic offers integration test leaf driver
   supported_system_configurations: []
