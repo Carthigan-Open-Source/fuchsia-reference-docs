@@ -3309,17 +3309,6 @@ drivers_documentation:
 - areas:
   - Media
   - Audio
-  families: []
-  manufacturer: Texas Instruments
-  models:
-  - Tas5782
-  name: tas5782
-  path: //src/media/audio/drivers/codecs/tas5782
-  short_description: Texas Instruments 5782 audio hardware codec driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
   families:
   - tas58xx
   manufacturer: Texas Instruments
