@@ -2196,8 +2196,8 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: bindlib-to-fidl-codegen-child
-  path: //src/devices/tests/bindlib-to-fidl-codegen-test
+  name: bindlib-codegen-child
+  path: //src/devices/tests/bindlib-codegen-test
   short_description: Driver Framework bind test child driver
   supported_system_configurations: []
 - areas:
@@ -2206,8 +2206,8 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: bindlib-to-fidl-codegen-parent
-  path: //src/devices/tests/bindlib-to-fidl-codegen-test
+  name: bindlib-codegen-parent
+  path: //src/devices/tests/bindlib-codegen-test
   short_description: Driver Framework bind test parent driver
   supported_system_configurations: []
 - areas:
