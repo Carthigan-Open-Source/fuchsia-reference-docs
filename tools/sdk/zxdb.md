@@ -77,6 +77,11 @@ Options
       "ids.txt", serves as a mapping from build ID to symbol file path and
       should contain multiple lines in the format of "<build ID> <file path>".
 
+  --no-auto-attach-limbo
+  -n
+      Disables automatically attaching to all processes found in Process Limbo
+      upon successful connection.
+
   --quit-agent-on-exit
       Will send a quit message to a connected debug agent in order for it to
       shutdown. This is so that zxdb doesn't leak unwanted debug agents on
