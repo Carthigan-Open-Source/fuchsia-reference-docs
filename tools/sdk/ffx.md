@@ -1903,7 +1903,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug connect [<zxdb_args...>] [--debugger <debugger>]
+Usage: ffx debug connect [<zxdb_args...>] [--debugger <debugger>] [--agent-only]
 
 start the debugger and connect to the target
 
@@ -1919,6 +1919,9 @@ __Options:__
 
   --debugger        start zxdb in another debugger. Valid options are lldb
                     (preferred) and gdb.
+  --agent-only      only start the debug agent but not the zxdb. The path to the
+                    UNIX socket will be printed and can be connected via
+                    "connect -u" in zxdb shell.
   --help            display usage information
 
 ```
