@@ -3,7 +3,7 @@
 build Fuchsia and push to device
 
 ```none
-usage: fx run [--no-build|[NINJA OPTION,...]] [--no-pkg-check] [--no-kill] [--no-restart-session] TARGET [ARG,...]
+usage: fx run [--no-build|[NINJA OPTION,...]] [--no-pkg-check] [--no-kill] TARGET [ARG,...]
 
 Build ALL targets.
 Execute 'fx shell killall TARGET'.
@@ -12,7 +12,6 @@ Execute 'fx shell run TARGET [ARGS].
   --no-build               do not execute a build
   --no-pkg-check           do not check for a package server
   --no-kill                do not kill all instances of matching components
-  --no-restart-session     do not perform a sessionctl restart_session
 
 NINJA OPTION
 The following ninja options are passed to the build if invoked:
