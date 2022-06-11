@@ -1903,7 +1903,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug connect [<zxdb_args...>] [--debugger <debugger>] [--agent-only]
+Usage: ffx debug connect [<zxdb_args...>] [--debugger <debugger>] [--agent-only] [-n]
 
 start the debugger and connect to the target
 
@@ -1922,6 +1922,10 @@ __Options:__
   --agent-only      only start the debug agent but not the zxdb. The path to the
                     UNIX socket will be printed and can be connected via
                     "connect -u" in zxdb shell.
+  -n, --no-auto-attach-limbo
+                    do not automatically attach to processes found in Process
+                    Limbo upon successful connection. convenience switch for the
+                    zxdb option of the same name.
   --help            display usage information
 
 ```
