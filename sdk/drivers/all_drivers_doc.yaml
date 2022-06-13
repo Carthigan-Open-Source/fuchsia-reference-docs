@@ -2446,6 +2446,26 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: fidl-bindlib-generation-child
+  path: //src/devices/tests/fidl-bindlib-generation/child-driver
+  short_description: Driver Framework FIDL to Bind Library Generation test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: fidl-bindlib-generation-parent
+  path: //src/devices/tests/fidl-bindlib-generation/parent-driver
+  short_description: Driver Framework FIDL to Bind Library Generation test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: child
   path: //src/devices/tests/fidl-protocol
   short_description: Driver Framework FIDL test driver
