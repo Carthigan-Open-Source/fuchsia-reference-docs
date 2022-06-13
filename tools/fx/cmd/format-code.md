@@ -26,6 +26,12 @@ Usage: fx format-code
             (currently, just C++). Unsupported languages will continue to have
             the entire file formatted. "Changes" are relative to the git
             commit that would be used by "--git".
+  --parallel
+            Formats all files in the background rather than waiting on each one
+            before starting the next.
+            WARNING: with this flag enabled, output from multiple formatters
+            may be interleaved, and format-code will exit with status 0 even
+            if some formatters failed.
   --verbose Print all formatting commands prior to execution.
    -- PATTERN
             For --all or --git, passes along -- PATTERN to `git ls-files`
