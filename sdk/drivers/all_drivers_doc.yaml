@@ -93,6 +93,44 @@ drivers_documentation:
   short_description: USB QMI telephony driver
   supported_system_configurations: []
 - areas:
+  - Connectivity
+  - Wlan
+  families:
+  - iwlwifi
+  manufacturer: Intel
+  models:
+  - '7265'
+  - '8265'
+  - '9260'
+  name: iwlwifi
+  path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
+  short_description: Intel WLAN SoftMAC driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: wlan
+  path: //src/connectivity/wlan/drivers/wlan
+  short_description: WLAN SoftMAC driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: wlanphy
+  path: //src/connectivity/wlan/drivers/wlanphy
+  short_description: WLAN PHY layer driver
+  supported_system_configurations: []
+- areas:
   - ACPI
   families:
   - generic
@@ -607,32 +645,6 @@ drivers_documentation:
   - Connectivity
   - Wlan
   families:
-  - iwlwifi
-  manufacturer: Intel
-  models:
-  - '7265'
-  - '8265'
-  - '9260'
-  name: iwlwifi
-  path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
-  short_description: Intel WLAN SoftMAC driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Wlan
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: wlan
-  path: //src/connectivity/wlan/drivers/wlan
-  short_description: WLAN SoftMAC driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Wlan
-  families:
   - generic
   manufacturer: ''
   models:
@@ -640,18 +652,6 @@ drivers_documentation:
   name: wlanif
   path: //src/connectivity/wlan/drivers/wlanif
   short_description: WLAN FullMAC driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Wlan
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: wlanphy
-  path: //src/connectivity/wlan/drivers/wlanphy
-  short_description: WLAN PHY layer driver
   supported_system_configurations: []
 - areas:
   - Connectivity
