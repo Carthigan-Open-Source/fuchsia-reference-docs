@@ -35,7 +35,8 @@ Usage: fx format-code
   --verbose Print all formatting commands prior to execution.
    -- PATTERN
             For --all or --git, passes along -- PATTERN to `git ls-files`
-            to filter what files are affected.
+            to filter what files are affected. For example, to format all
+            rust source files use `fx format-code --all -- "*.rs"`
 
 Supported Languages: C, C++, cml, Dart, FIDL, GN, Go, Python, Rust, JSON
 ```
