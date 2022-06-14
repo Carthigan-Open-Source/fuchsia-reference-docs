@@ -542,13 +542,12 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  copy              Copy files to/from a component's persistent data storage. If
-                    the file already exists at the destination it is
-                    overwritten.
-  list              List the contents of a component's persistent data storage.
-  make-directory    Create a new directory in a component's persistent data
-                    storage. If the directory already exists, this operation is
-                    a no-op.
+  copy              Copy files to/from a component's storage. If the file
+                    already exists at the destination it is overwritten.
+  delete            Delete files from a component's storage.
+  list              List the contents of a component's storage.
+  make-directory    Create a new directory in a component's storage. If the
+                    directory already exists, this operation is a no-op.
 
 ```
 
@@ -558,7 +557,7 @@ __Commands:__
 
 Usage: ffx component data copy <source_path> <destination_path>
 
-Copy files to/from a component's persistent data storage. If the file already exists at the destination it is overwritten.
+Copy files to/from a component's storage. If the file already exists at the destination it is overwritten.
 
 Positional Arguments:
   source_path       the source path of the file to be copied
@@ -573,7 +572,7 @@ __Options:__
   --help            display usage information
 
 Examples:
-  To copy `credentials.json` from the current working directory on the host to the `settings` directory of a component's persistent data storage:
+  To copy `credentials.json` from the current working directory on the host to the `settings` directory of a component's storage:
   
       $ ffx component storage copy ./credentials.json 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings/credentials.json
   
@@ -582,7 +581,38 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data copy ./credentials.json f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings/credentials.json
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose persistent data storage is being accessed.
+  the component whose storage is being accessed.
+  
+  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
+
+```
+
+#### delete
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component data delete <path>
+
+Delete files from a component's storage.
+
+Positional Arguments:
+  path              the path of the file to be deleted
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To delete `credentials.json` from the root directory of a component's persistent storage:
+  
+      $ ffx component storage delete 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::credentials.json
+  
+  Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
+  the component whose storage is being accessed.
   
   To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
@@ -594,7 +624,7 @@ Examples:
 
 Usage: ffx component data list <path>
 
-List the contents of a component's persistent data storage.
+List the contents of a component's storage.
 
 Positional Arguments:
   path              a path to a remote directory
@@ -608,11 +638,11 @@ __Options:__
   --help            display usage information
 
 Examples:
-  To list the contents of the `settings` directory in a component's persistent data storage:
+  To list the contents of the `settings` directory in a component's storage:
   
       $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
   
-  To list the contents of the root directory of a component's persistent data storage:
+  To list the contents of the root directory of a component's storage:
   
       $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::/
   
@@ -621,7 +651,7 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data list f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::/
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose persistent data storage is being accessed.
+  the component whose storage is being accessed.
   
   To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
@@ -633,7 +663,7 @@ Examples:
 
 Usage: ffx component data make-directory <path>
 
-Create a new directory in a component's persistent data storage. If the directory already exists, this operation is a no-op.
+Create a new directory in a component's storage. If the directory already exists, this operation is a no-op.
 
 Positional Arguments:
   path              a path to a non-existent remote directory
@@ -656,7 +686,7 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data make-directory f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose persistent data storage is being accessed.
+  the component whose storage is being accessed.
   
   To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
@@ -1228,13 +1258,12 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  copy              Copy files to/from a component's persistent data storage. If
-                    the file already exists at the destination it is
-                    overwritten.
-  list              List the contents of a component's persistent data storage.
-  make-directory    Create a new directory in a component's persistent data
-                    storage. If the directory already exists, this operation is
-                    a no-op.
+  copy              Copy files to/from a component's storage. If the file
+                    already exists at the destination it is overwritten.
+  delete            Delete files from a component's storage.
+  list              List the contents of a component's storage.
+  make-directory    Create a new directory in a component's storage. If the
+                    directory already exists, this operation is a no-op.
 
 ```
 
@@ -1244,7 +1273,7 @@ __Commands:__
 
 Usage: ffx component storage copy <source_path> <destination_path>
 
-Copy files to/from a component's persistent data storage. If the file already exists at the destination it is overwritten.
+Copy files to/from a component's storage. If the file already exists at the destination it is overwritten.
 
 Positional Arguments:
   source_path       the source path of the file to be copied
@@ -1259,7 +1288,7 @@ __Options:__
   --help            display usage information
 
 Examples:
-  To copy `credentials.json` from the current working directory on the host to the `settings` directory of a component's persistent data storage:
+  To copy `credentials.json` from the current working directory on the host to the `settings` directory of a component's storage:
   
       $ ffx component storage copy ./credentials.json 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings/credentials.json
   
@@ -1268,7 +1297,38 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data copy ./credentials.json f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings/credentials.json
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose persistent data storage is being accessed.
+  the component whose storage is being accessed.
+  
+  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
+
+```
+
+#### delete
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component storage delete <path>
+
+Delete files from a component's storage.
+
+Positional Arguments:
+  path              the path of the file to be deleted
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To delete `credentials.json` from the root directory of a component's persistent storage:
+  
+      $ ffx component storage delete 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::credentials.json
+  
+  Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
+  the component whose storage is being accessed.
   
   To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
@@ -1280,7 +1340,7 @@ Examples:
 
 Usage: ffx component storage list <path>
 
-List the contents of a component's persistent data storage.
+List the contents of a component's storage.
 
 Positional Arguments:
   path              a path to a remote directory
@@ -1294,11 +1354,11 @@ __Options:__
   --help            display usage information
 
 Examples:
-  To list the contents of the `settings` directory in a component's persistent data storage:
+  To list the contents of the `settings` directory in a component's storage:
   
       $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
   
-  To list the contents of the root directory of a component's persistent data storage:
+  To list the contents of the root directory of a component's storage:
   
       $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::/
   
@@ -1307,7 +1367,7 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data list f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::/
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose persistent data storage is being accessed.
+  the component whose storage is being accessed.
   
   To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
@@ -1319,7 +1379,7 @@ Examples:
 
 Usage: ffx component storage make-directory <path>
 
-Create a new directory in a component's persistent data storage. If the directory already exists, this operation is a no-op.
+Create a new directory in a component's storage. If the directory already exists, this operation is a no-op.
 
 Positional Arguments:
   path              a path to a non-existent remote directory
@@ -1342,7 +1402,7 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data make-directory f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose persistent data storage is being accessed.
+  the component whose storage is being accessed.
   
   To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
