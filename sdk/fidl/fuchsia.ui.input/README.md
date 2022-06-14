@@ -122,7 +122,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 ### DispatchKey3 {#InputMethodEditor.DispatchKey3}
 
-
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 8</span></div>
 #### Request {#InputMethodEditor.DispatchKey3_Request}
 
 <table>
@@ -158,7 +158,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 ### InjectInput {#InputMethodEditor.InjectInput}
 
-
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 8</span></div>
 #### Request {#InputMethodEditor.InjectInput_Request}
 
 <table>
