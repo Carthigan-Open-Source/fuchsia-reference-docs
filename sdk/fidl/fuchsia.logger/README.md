@@ -406,11 +406,6 @@ printable logs.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="LogLevelFilter.DEPRECATED_INFO_LOAD_BEARING_IN_CHROMIUM">
-<td><h3 id="LogLevelFilter.DEPRECATED_INFO_LOAD_BEARING_IN_CHROMIUM" class="add-link hide-from-toc">DEPRECATED_INFO_LOAD_BEARING_IN_CHROMIUM</h3></td>
-            <td><code>0</code></td>
-            <td><p><b>DEPRECATED </b>- TODO(https://crrev.com/c/3606917): Remove when no longer used in Chromium</p></td>
-        </tr>
         <tr id="LogLevelFilter.TRACE">
 <td><h3 id="LogLevelFilter.TRACE" class="add-link hide-from-toc">TRACE</h3></td>
             <td><code>16</code></td>
