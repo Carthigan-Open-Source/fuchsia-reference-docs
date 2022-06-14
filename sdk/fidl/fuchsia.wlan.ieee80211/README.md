@@ -32,7 +32,7 @@
 </table>
 
 ### HtCapabilities  {#HtCapabilities data-text="HtCapabilities"}
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=34)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=36)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -46,64 +46,8 @@
         </tr>
 </table>
 
-### HtCapabilitiesFields  {#HtCapabilitiesFields data-text="HtCapabilitiesFields"}
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=17)*
-<p>The HT capabilities element, as defined in 9.4.2.56.</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="HtCapabilitiesFields.ht_capability_info">
-            <td><code>ht_capability_info</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="HtCapabilitiesFields.ampdu_params">
-            <td><code>ampdu_params</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="HtCapabilitiesFields.supported_mcs_set">
-            <td><code>supported_mcs_set</code></td>
-            <td>
-                <code>uint8[16]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="HtCapabilitiesFields.ht_ext_capabilities">
-            <td><code>ht_ext_capabilities</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="HtCapabilitiesFields.tx_beamforming_capabilities">
-            <td><code>tx_beamforming_capabilities</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="HtCapabilitiesFields.asel_capabilities">
-            <td><code>asel_capabilities</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### HtOperation  {#HtOperation data-text="HtOperation"}
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=39)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=41)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -118,7 +62,7 @@
 </table>
 
 ### VhtCapabilities  {#VhtCapabilities data-text="VhtCapabilities"}
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=44)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=46)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -132,32 +76,8 @@
         </tr>
 </table>
 
-### VhtCapabilitiesFields  {#VhtCapabilitiesFields data-text="VhtCapabilitiesFields"}
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=28)*
-<p>The VHT capabilities element, as defined in 9.4.2.158.</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="VhtCapabilitiesFields.vht_capability_info">
-            <td><code>vht_capability_info</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="VhtCapabilitiesFields.supported_vht_mcs_and_nss_set">
-            <td><code>supported_vht_mcs_and_nss_set</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### VhtOperation  {#VhtOperation data-text="VhtOperation"}
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=49)*
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=51)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
