@@ -414,7 +414,7 @@ started by binding to it.</p>
 ### StorageId [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#StorageId data-text="StorageId"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=82)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=84)*
 <p>Declares which identifier to use to key a component's isolated storage directory.</p>
 
 <table>
@@ -811,7 +811,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### Directory  {#Directory data-text="Directory"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=47)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=49)*
 <p>Declares a directory capability backed by this component.</p>
 <p>To learn more about directories, see:
 https://fuchsia.dev/fuchsia-src/glossary#directory</p>
@@ -924,7 +924,7 @@ it is killed.</p>
 ### Event  {#Event data-text="Event"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=118)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=120)*
 <p>Declares an event capability which component instances may subscribe to.
 This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
 used for the framework's built-in capabilities declared in
@@ -939,6 +939,29 @@ used for the framework's built-in capabilities declared in
                 <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>The name of this event.
+Must be non-empty, unique among built-in capabilities.</p>
+</td>
+        </tr>
+</table>
+
+### EventStream  {#EventStream data-text="EventStream"}
+
+
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=131)*
+<p>Declares an event_stream capability
+This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is only
+used for the framework's built-in capabilities declared in
+<code>internal.Config</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="EventStream.name">
+<td><h3 id="EventStream.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>The name of this event stream.
 Must be non-empty, unique among built-in capabilities.</p>
 </td>
         </tr>
@@ -1919,7 +1942,7 @@ vector.</li>
 ### Protocol  {#Protocol data-text="Protocol"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=35)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=37)*
 <p>Declares a protocol capability backed by this component.</p>
 <p>To learn more about protocols, see:
 https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
@@ -1949,7 +1972,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### Resolver  {#Resolver data-text="Resolver"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=105)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=107)*
 <p>Declares a resolver which is responsible for resolving component URLs to actual components.
 See <code>fuchsia.component.resolution.Resolver</code> for the protocol resolvers are expected to implement.</p>
 
@@ -2020,7 +2043,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 ### Runner  {#Runner data-text="Runner"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=94)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=96)*
 <p>Declares a runner capability backed by a service.</p>
 
 <table>
@@ -2088,7 +2111,7 @@ defined by this component.</p>
 ### Service  {#Service data-text="Service"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=23)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=25)*
 <p>Declares a service capability backed by this component.</p>
 <p>To learn more about services, see:
 https://fuchsia.dev/fuchsia-src/glossary#service</p>
@@ -2118,7 +2141,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### Storage  {#Storage data-text="Storage"}
 
 
-*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=60)*
+*Defined in [fuchsia.component.decl/capability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/capability.fidl;l=62)*
 <p>Declares a storage capability backed by a directory from which data, cache,
 or meta storage can be offered.</p>
 
@@ -2685,6 +2708,14 @@ is likely to malfunction if this capability is not provided. If set to
                 <code><a class='link' href='#Event'>Event</a></code>
             </td>
             <td></td>
+        </tr>
+        <tr id="Capability.event_stream">
+<td><h3 id="Capability.event_stream" class="add-link hide-from-toc">8</h3></td>
+            <td><code>event_stream</code></td>
+            <td>
+                <code><a class='link' href='#EventStream'>EventStream</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
         </tr>
 </table>
 
