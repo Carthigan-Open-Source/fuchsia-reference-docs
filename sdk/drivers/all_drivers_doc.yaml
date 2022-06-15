@@ -2095,6 +2095,7 @@ drivers_documentation:
   models:
   - T931
   - S905D3
+  - A5
   name: aml-spi
   path: //src/devices/spi/drivers/aml-spi
   short_description: AMLogic SPI driver
