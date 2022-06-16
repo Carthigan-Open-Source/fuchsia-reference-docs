@@ -13644,7 +13644,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target add <addr> [-w]
+Usage: ffx target add <addr> [-n]
 
 Make the daemon aware of a specific target
 
@@ -13657,9 +13657,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -w, --wait        determines whether to wait for the target after adding it.
-                    This will verify whether o not an RCS connection can be
-                    established.
+  -n, --nowait      do not wait for a connection to be verified on the Fuchsia
+                    device.
   --help            display usage information
 
 Examples:
@@ -13678,6 +13677,16 @@ Notes:
   Typically, the daemon automatically discovers targets as they come online.
   However, manually adding a target allows for specifying a port number or
   address, often used for remote workflows.
+  
+  This command will attempt to connect to the target in order to verify that RCS can
+  be used, allowing for typical FFX related workflows. If you do not wish to use
+  this, then you can run use the `--nowait` flag to return immediately. This can be
+  useful for debugging connection issues.
+  
+  If you send SIGINT (Ctrl-C) to the command before the connection to the target is
+  verified, the target will be removed. If RCS cannot be connected to (e.g. some
+  connectivity error is encountered), the target will also be removed.
+  
 
 ```
 
