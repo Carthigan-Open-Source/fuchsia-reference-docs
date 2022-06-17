@@ -117,7 +117,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ## InputMethodEditor {#InputMethodEditor}
-*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=41)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=78)*
 <p>A interface for interacting with a text input control.</p>
 
 ### DispatchKey3 {#InputMethodEditor.DispatchKey3}
@@ -213,7 +213,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ## InputMethodEditorClient {#InputMethodEditorClient}
-*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=71)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=108)*
 <p>An interface to receive information from <code>TextInputService</code>.</p>
 
 ### DidUpdateState {#InputMethodEditorClient.DidUpdateState}
@@ -1252,7 +1252,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 </table>
 
 ### TextInputState  {#TextInputState data-text="TextInputState"}
-*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=26)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=63)*
 <p>The current text, selection, and composing state for editing a run of text.</p>
 
 <table>
@@ -1491,49 +1491,70 @@ Type: <code>uint32</code>
 ### InputMethodAction [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InputMethodAction data-text="InputMethodAction"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=14)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=36)*
+<p>Determines what happens if the &quot;action&quot; key is pressed on the keyboard,
+typically would either be the &quot;Enter&quot; key on a physical keyboard, or an
+action button on a virtual keyboard, which is usually placed where Enter
+would be, but with a custom label.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="InputMethodAction.UNSPECIFIED">
 <td><h3 id="InputMethodAction.UNSPECIFIED" class="add-link hide-from-toc">UNSPECIFIED</h3></td>
             <td><code>0</code></td>
-            <td></td>
+            <td><p>The method action was not specified at all.</p>
+</td>
         </tr>
         <tr id="InputMethodAction.NONE">
 <td><h3 id="InputMethodAction.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>No special action is requested.</p>
+</td>
         </tr>
         <tr id="InputMethodAction.GO">
 <td><h3 id="InputMethodAction.GO" class="add-link hide-from-toc">GO</h3></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>The action is &quot;Go&quot;, e.g. execute a command.</p>
+</td>
         </tr>
         <tr id="InputMethodAction.SEARCH">
 <td><h3 id="InputMethodAction.SEARCH" class="add-link hide-from-toc">SEARCH</h3></td>
             <td><code>3</code></td>
-            <td></td>
+            <td><p>The action is to invoke a search.</p>
+</td>
         </tr>
         <tr id="InputMethodAction.SEND">
 <td><h3 id="InputMethodAction.SEND" class="add-link hide-from-toc">SEND</h3></td>
             <td><code>4</code></td>
-            <td></td>
+            <td><p>The action is to invoke &quot;send&quot;, e.g. if this is an email or a SMS
+message.</p>
+</td>
         </tr>
         <tr id="InputMethodAction.NEXT">
 <td><h3 id="InputMethodAction.NEXT" class="add-link hide-from-toc">NEXT</h3></td>
             <td><code>5</code></td>
-            <td></td>
+            <td><p>The action is to move to the next field in the focus sequence.</p>
+</td>
         </tr>
         <tr id="InputMethodAction.DONE">
 <td><h3 id="InputMethodAction.DONE" class="add-link hide-from-toc">DONE</h3></td>
             <td><code>6</code></td>
-            <td></td>
+            <td><p>The action is to end the text editing.</p>
+</td>
         </tr>
         <tr id="InputMethodAction.PREVIOUS">
 <td><h3 id="InputMethodAction.PREVIOUS" class="add-link hide-from-toc">PREVIOUS</h3></td>
             <td><code>7</code></td>
-            <td></td>
+            <td><p>The action is to move to the previous field in the focus sequence.</p>
+</td>
+        </tr>
+        <tr id="InputMethodAction.NEWLINE">
+<td><h3 id="InputMethodAction.NEWLINE" class="add-link hide-from-toc">NEWLINE</h3></td>
+            <td><code>8</code></td>
+            <td><p>Pressing the action key inserts a new line into the text field. In
+contrast to other values, which all stop editing and invoke a specific
+action.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
         </tr>
 </table>
 
@@ -1573,29 +1594,47 @@ Type: <code>uint32</code>
 ### KeyboardType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyboardType data-text="KeyboardType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=7)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=15)*
+<p>Requests a specific keyboard type from the text editing subsystem.</p>
+<p>This is most relevant for virtual keyboards which have some leeway in how
+the keyboard is presented to the user, as well as which input is acceptable.</p>
+<p>For example, a <code>NUMBER</code> keyboard type may only allow decimal numbers to be
+entered.  In addition, a virtual keyboard might only show a numeric keypad
+for text entry.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="KeyboardType.TEXT">
 <td><h3 id="KeyboardType.TEXT" class="add-link hide-from-toc">TEXT</h3></td>
             <td><code>0</code></td>
-            <td></td>
+            <td><p>Single-line text fields only.  Use MULTILINE below for multiline text.</p>
+</td>
         </tr>
         <tr id="KeyboardType.NUMBER">
 <td><h3 id="KeyboardType.NUMBER" class="add-link hide-from-toc">NUMBER</h3></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>A text field intended for entering numbers only.</p>
+</td>
         </tr>
         <tr id="KeyboardType.PHONE">
 <td><h3 id="KeyboardType.PHONE" class="add-link hide-from-toc">PHONE</h3></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>A text field for entering phone numbers only (e.g. digits, limited
+punctuation, perhaps some validation).</p>
+</td>
         </tr>
         <tr id="KeyboardType.DATETIME">
 <td><h3 id="KeyboardType.DATETIME" class="add-link hide-from-toc">DATETIME</h3></td>
             <td><code>3</code></td>
-            <td></td>
+            <td><p>A text field for entering date and time. For example, may have a
+calendar widget on the side, to aid in date time entry.</p>
+</td>
+        </tr>
+        <tr id="KeyboardType.MULTILINE">
+<td><h3 id="KeyboardType.MULTILINE" class="add-link hide-from-toc">MULTILINE</h3></td>
+            <td><code>4</code></td>
+            <td><p>Multi-line text.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
         </tr>
 </table>
 
