@@ -36,13 +36,6 @@ for accessing inspect data.
 
 
 
-## fuchsia_inspect_flutter
-
-##### [inspect_flutter](package-fuchsia_inspect_flutter_inspect_flutter/package-fuchsia_inspect_flutter_inspect_flutter-library.md)
-The Inspect_Flutter API for Dart.
-
-
-
 ## fuchsia_logger
 
 ##### [logger](package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md)
