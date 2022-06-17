@@ -179,6 +179,8 @@ toc:
     path: /reference/fidl/fuchsia.net.interfaces
   - title: fuchsia.net.mdns
     path: /reference/fidl/fuchsia.net.mdns
+  - title: fuchsia.net.reachability
+    path: /reference/fidl/fuchsia.net.reachability
   - title: fuchsia.net.routes
     path: /reference/fidl/fuchsia.net.routes
   - title: fuchsia.power.clientlevel

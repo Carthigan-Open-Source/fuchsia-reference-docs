@@ -375,6 +375,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.reachability/index">fuchsia.net.reachability</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.net.routes/index">fuchsia.net.routes</a></td>
     <td></td>
 </tr>
