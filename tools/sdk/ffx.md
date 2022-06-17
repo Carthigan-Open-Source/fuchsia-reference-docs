@@ -471,6 +471,7 @@ __Commands:__
   destroy           Destroys a dynamic component instance, removing it from the
                     collection designated by <moniker>
   doctor            Perform diagnostic checks on a component at runtime.
+  explore           Spawns a dash process scoped to a component instance.
   graph             Outputs a Graphviz dot graph for the component topology
   knock             Connects to a capability described by a given selector
   list              Lists all components in the component topology
@@ -758,6 +759,52 @@ Notes:
   All the checks are ran consecutively. In the case of a check failing, the following checks WILL be
   ran and the command will return an error code afterwards.
       
+
+```
+
+### explore
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component explore <moniker>
+
+Spawns a dash process scoped to a component instance.
+
+Positional Arguments:
+  moniker           moniker of a component instance
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To explore the Archivist instance:
+  
+  > ffx component explore /bootstrap/archivist
+  $ ls
+  bin
+  exposed
+  ns
+  out
+  runtime
+  svc
+  $ exit
+  Connection to terminal closed
+
+Notes:
+  The environment may contain the following directories of the explored instance:
+  * /ns       The namespace of the instance, if it is resolved
+  * /exposed  The capabilities exposed by the instance, if it is resolved
+  * /out      The outgoing directory of the instance, if it is running
+  * /runtime  The runtime directory of the instance, if it is running
+  
+  The environment also contains the following directories, irrespective of the explored instance:
+  * /bin      Basic command-line tools like ls, cat and more
+  * /svc      Protocols required by dash
 
 ```
 
