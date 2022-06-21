@@ -108,25 +108,7 @@ __Commands:__
 
   register          register a process with AGIS for tracing
   unregister        unregister a process from AGIS
-  connections       list all connected processes
-
-```
-
-### connections
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx agis connections
-
-list all connected processes
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
+  vtcs              list all vulkan traceable components
 
 ```
 
@@ -163,6 +145,24 @@ unregister a process from AGIS
 
 Positional Arguments:
   id                id
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### vtcs
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx agis vtcs
+
+list all vulkan traceable components
 
 ```
 
