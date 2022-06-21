@@ -720,6 +720,9 @@ type. When there are multiple hit regions that intersect with a hit test, the pr
 rules given below dictate which hit region has interacted with the hit test. Only Transforms
 that transitively connect to the root Transform have their hit regions interact with a hit
 test.</p>
+<p>To reset a Transform to &quot;no hit testing&quot;: send an empty vector.</p>
+<p>Note that root transforms get a default hit region installed by Flatland. For more details,
+see the <a class='link' href='#SetRootTransform'>SetRootTransform</a> documentation.</p>
 <p>Precedence rules
 Within a Transform, if multiple hit regions overlap, the hit test examines each
 intersecting hit region for a possible interaction. Thus, for a regular hit test R and an
@@ -736,7 +739,6 @@ Transform's hit regions take precedence over those behind. This follows the expe
 reverse &quot;render order&quot; of views, where a user expects to interact with the View that is
 visible, or front-most. For example, if a child View owns Content that is rendered over
 the parent View, the user expects to interact with the child's Content.</p>
-<p>To reset a Transform to &quot;no hit testing&quot;: send an empty vector.</p>
 
 #### Request {#Flatland.SetHitRegions_Request}
 
@@ -929,6 +931,23 @@ released (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for 
 <p>There is only ever one Root. Since 0 is not a valid transform id (see <a class='link' href='#CreateTransform'>CreateTransform</a>),
 calling SetRootTransform(0) clears the current Root, destroying any previously released
 objects that are not referenced by the new root.</p>
+<p>Setting the root transform installs a full screen hit region on the root transform. Clients
+may remove this hit region if they don't want users to be able to interact with the root
+transform's content. For additional details on hit regions, see the <a class='link' href='#SetHitRegions'>SetHitRegions</a>
+documentation.</p>
+<p>Default hit region rules</p>
+<p>A default hit region follows these rules:</p>
+<ul>
+<li>When <a class='link' href='#SetRootTransform'>SetRootTransform</a>(T) is called, T receives a maximal hit region, covering the
+entire view.</li>
+<li>If <a class='link' href='#SetHitRegions'>SetHitRegions</a> is called on T, either before or after <a class='link' href='#SetRootTransform'>SetRootTransform</a>(T),
+then no default hit region is active and the client specified hit regions are used.</li>
+<li>If a transform is no longer the root transform, i.e., <a class='link' href='#SetRootTransform'>SetRootTransform</a>(U) is
+called, then the original transform no longer has its default hit region.</li>
+<li>Clients can remove or modify the root transform's hit regions the same way they would
+reset any other transform's hit regions, by calling <a class='link' href='#SetHitRegions'>SetHitRegions</a> with the appropriate
+vector.</li>
+</ul>
 
 #### Request {#Flatland.SetRootTransform_Request}
 
@@ -1066,7 +1085,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=888)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=909)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
