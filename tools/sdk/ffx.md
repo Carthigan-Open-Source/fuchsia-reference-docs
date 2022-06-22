@@ -13318,8 +13318,30 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  adb               Bridge from host adb to adbd running inside starnix
   shell             Start a shell inside starnix
   start             Start a component inside starnix
+
+```
+
+### adb
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx starnix adb
+
+Bridge from host adb to adbd running inside starnix
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  ffx starnix adb
 
 ```
 
