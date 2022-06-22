@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## AddressSpaceChildDriver {#AddressSpaceChildDriver}
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=74)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=75)*
 
 ### AllocateBlock {#AddressSpaceChildDriver.AllocateBlock}
 
@@ -192,7 +192,7 @@ claimed region in the current connection. Otherwise,
 </table>
 
 ## AddressSpaceDevice {#AddressSpaceDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=35)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=36)*
 <p>State
 The driver consists of three main pieces of state:</p>
 <ol>
@@ -794,7 +794,7 @@ Once the command ends, <code>event</code> will signal its peer.</p>
 ## **STRUCTS**
 
 ### AddressSpaceChildDriverPingMessage  {#AddressSpaceChildDriverPingMessage data-text="AddressSpaceChildDriverPingMessage"}
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=64)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=65)*
 <p>Child driver protocol</p>
 <p>By default, creating connection to the driver does not associate any child
 driver with the connection.</p>
