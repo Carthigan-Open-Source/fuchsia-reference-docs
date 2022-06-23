@@ -803,12 +803,30 @@ considered as a synonym to Role::ROUTER.</p>
 <p>Reset the counters to clear this flag.</p>
 </td>
         </tr>
+        <tr id="AllCounters.ip_tx">
+<td><h3 id="AllCounters.ip_tx" class="add-link hide-from-toc">6</h3></td>
+            <td><code>ip_tx</code></td>
+            <td>
+                <code><a class='link' href='#IpCounters'>IpCounters</a></code>
+            </td>
+            <td><p>IP Counters for TX.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
+        </tr>
+        <tr id="AllCounters.ip_rx">
+<td><h3 id="AllCounters.ip_rx" class="add-link hide-from-toc">7</h3></td>
+            <td><code>ip_rx</code></td>
+            <td>
+                <code><a class='link' href='#IpCounters'>IpCounters</a></code>
+            </td>
+            <td><p>IP Counters for RX.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
+        </tr>
 </table>
 
 ### CoexCounters  {#CoexCounters data-text="CoexCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=171)*
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=179)*
 <p>Counters associated with RF Coexistance.</p>
 <p>Some counters are only valid for RX or TX. See <a href="https://github.com/openthread/wpantund/blob/4ae4619/third_party/openthread/src/ncp/spinel.h#L1738-L1775">this</a> for more info.</p>
 
@@ -1099,10 +1117,38 @@ must be ignored when read and zero when set.</p>
         </tr>
 </table>
 
+### IpCounters  {#IpCounters data-text="IpCounters"}
+
+
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=214)*
+<p>Counters associated with the IP layer.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="IpCounters.success">
+<td><h3 id="IpCounters.success" class="add-link hide-from-toc">1</h3></td>
+            <td><code>success</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of IPv6 packets successfully transmitted/received.</p>
+</td>
+        </tr>
+        <tr id="IpCounters.failure">
+<td><h3 id="IpCounters.failure" class="add-link hide-from-toc">2</h3></td>
+            <td><code>failure</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of IPv6 packets failed to transmit/receive.</p>
+</td>
+        </tr>
+</table>
+
 ### MacCounters  {#MacCounters data-text="MacCounters"}
 
 
-*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=72)*
+*Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=80)*
 <p>Counters associated with the MAC layer.</p>
 <p>Some counters are only valid for RX or TX.</p>
 
