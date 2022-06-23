@@ -1691,9 +1691,9 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -p, --process     how to process results. Possible values are "r/raw", and
-                    "s/sub/substitute".  Defaults to "substitute". Currently
-                    only supported if a name is given.
+  -p, --process     how to process results. Possible values are "r/raw",
+                    "s/sub/substitute", or "f/file". Defaults to "substitute".
+                    Currently only supported if a name is given.
   -s, --select      how to collect results. Possible values are "first" and
                     "all".  Defaults to "first".  If the value is "first", the
                     first value found in terms of priority is returned. If the
