@@ -3177,10 +3177,12 @@ the current end of file.</p>
 <ul>
 <li>The returned <code>actual_count</code> will never be greater than <code>data.length</code>.</li>
 <li>If the server is unable to write all the data due to e.g. not enough
-space, <code>actual_count</code> may be less than <code>data.length</code>.</li>
+space, <code>actual_count</code> may be less than <code>data.length</code>.  If no bytes
+could be written, an error is returned.</li>
 <li>If <code>data.length</code> is zero, the server should perform all the checks
-ensuring write access without mutating the file. The seek offset
-is still updated if in append mode.</li>
+ensuring write access without mutating the file and return a
+successful write of zero bytes.  The seek offset is still updated if
+in append mode.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 
@@ -3226,9 +3228,11 @@ current end of file.</p>
 <ul>
 <li>The returned <code>actual_count</code> will never be greater than <code>data.length</code>.</li>
 <li>If the server is unable to write all the data due to e.g. not enough
-space, <code>actual_count</code> may be less than <code>data.length</code>.</li>
+space, <code>actual_count</code> may be less than <code>data.length</code>.  If no bytes
+could be written, an error is returned.</li>
 <li>If <code>data.length</code> is zero, the server should perform all the checks
-ensuring write access without mutating the file.</li>
+ensuring write access without mutating the file, and will return a
+successful write of zero bytes.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 
@@ -4329,10 +4333,12 @@ the current end of file.</p>
 <ul>
 <li>The returned <code>actual_count</code> will never be greater than <code>data.length</code>.</li>
 <li>If the server is unable to write all the data due to e.g. not enough
-space, <code>actual_count</code> may be less than <code>data.length</code>.</li>
+space, <code>actual_count</code> may be less than <code>data.length</code>.  If no bytes
+could be written, an error is returned.</li>
 <li>If <code>data.length</code> is zero, the server should perform all the checks
-ensuring write access without mutating the file. The seek offset
-is still updated if in append mode.</li>
+ensuring write access without mutating the file and return a
+successful write of zero bytes.  The seek offset is still updated if
+in append mode.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 
@@ -4378,9 +4384,11 @@ current end of file.</p>
 <ul>
 <li>The returned <code>actual_count</code> will never be greater than <code>data.length</code>.</li>
 <li>If the server is unable to write all the data due to e.g. not enough
-space, <code>actual_count</code> may be less than <code>data.length</code>.</li>
+space, <code>actual_count</code> may be less than <code>data.length</code>.  If no bytes
+could be written, an error is returned.</li>
 <li>If <code>data.length</code> is zero, the server should perform all the checks
-ensuring write access without mutating the file.</li>
+ensuring write access without mutating the file, and will return a
+successful write of zero bytes.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 
@@ -5735,7 +5743,7 @@ implementations should leave the corresponding field absent.</p>
 &lt;EMPTY&gt;
 
 ### File2_GetBackingMemory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Response data-text="File2_GetBackingMemory_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=173)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=177)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5750,7 +5758,7 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### File2_ReadAt_Response  {#File2_ReadAt_Response data-text="File2_ReadAt_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=114)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=116)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5780,7 +5788,7 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### File2_Resize_Response  {#File2_Resize_Response data-text="File2_Resize_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=156)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=160)*
 
 &lt;EMPTY&gt;
 
@@ -5800,7 +5808,7 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### File2_WriteAt_Response  {#File2_WriteAt_Response data-text="File2_WriteAt_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=141)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=145)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5815,7 +5823,7 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### File2_Write_Response  {#File2_Write_Response data-text="File2_Write_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=89)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=91)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6469,7 +6477,7 @@ connections to never exceed that of its containing directory connection.</p>
 ### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin data-text="SeekOrigin"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=203)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=207)*
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
 <p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
 
@@ -7291,7 +7299,7 @@ node connection.</p>
 </table>
 
 ### File2_GetBackingMemory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Result data-text="File2_GetBackingMemory_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=173)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=177)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_GetBackingMemory_Result.response">
@@ -7313,7 +7321,7 @@ node connection.</p>
 </table>
 
 ### File2_ReadAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_ReadAt_Result data-text="File2_ReadAt_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=114)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=116)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_ReadAt_Result.response">
@@ -7357,7 +7365,7 @@ node connection.</p>
 </table>
 
 ### File2_Resize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Resize_Result data-text="File2_Resize_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=156)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=160)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_Resize_Result.response">
@@ -7401,7 +7409,7 @@ node connection.</p>
 </table>
 
 ### File2_WriteAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_WriteAt_Result data-text="File2_WriteAt_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=141)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=145)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_WriteAt_Result.response">
@@ -7423,7 +7431,7 @@ node connection.</p>
 </table>
 
 ### File2_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Write_Result data-text="File2_Write_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=89)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=91)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_Write_Result.response">
@@ -7878,7 +7886,7 @@ Type: <code>uint64</code>
 ### FileSignal [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileSignal}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=218)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=222)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8439,7 +8447,7 @@ Type: <code>uint64</code>
 ### VmoFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VmoFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=178)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=182)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
