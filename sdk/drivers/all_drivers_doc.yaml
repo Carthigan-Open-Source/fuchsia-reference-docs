@@ -2486,6 +2486,16 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: test-nonbindable
+  path: //src/devices/tests/nonbindable
+  short_description: Driver Framework nonbindable test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: string-bind-child
   path: //src/devices/tests/string-bind-test
   short_description: Driver Framework bind test driver
