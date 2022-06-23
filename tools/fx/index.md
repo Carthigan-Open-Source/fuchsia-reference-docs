@@ -189,7 +189,6 @@ Command | Category | Description
 [rustdoc](cmd/rustdoc.md) | [Documentation](documentation.md) | generate documentation for Rust code
 [rustfmt](cmd/rustfmt.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment
 [rustfmt](cmd/rustfmt.md) | [Source tree](source_tree.md) | format Rust code
-[screenshot](cmd/screenshot.md) | [Device management](device_management.md) | takes a screenshot and copies it to the host
 [scrutiny](cmd/scrutiny.md) | [Run, inspect and debug](run_inspect_and_debug.md) | An extensible security auditing framework and toolkit for Fuchsia.
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree.md) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
