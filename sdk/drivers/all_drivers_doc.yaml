@@ -1898,6 +1898,7 @@ drivers_documentation:
   - S905D2
   - T931
   - S905D3
+  - A5
   name: aml-pwm-init
   path: //src/devices/pwm/drivers/aml-pwm-init
   short_description: AMLogic PWM initialization driver
