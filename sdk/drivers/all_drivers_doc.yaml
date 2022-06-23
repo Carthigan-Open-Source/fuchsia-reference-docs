@@ -2889,6 +2889,16 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - USB
+  families: []
+  manufacturer: AMLogic
+  models:
+  - A311D
+  name: vim3-usb-phy
+  path: //src/devices/usb/drivers/vim3-usb-phy
+  short_description: AMLogic USB PHY driver for vim3
+  supported_system_configurations: []
+- areas:
+  - USB
   families:
   - generic
   manufacturer: ''
