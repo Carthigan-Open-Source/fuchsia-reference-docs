@@ -62,6 +62,7 @@ __Commands:__
   package           Create and publish Fuchsia packages
   pdk               PDK related tool.
   platform          Manage platform build prerequisites
+  product           Discover and access product bundle metadata and image data.
   product-bundle    Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
@@ -11057,6 +11058,105 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --json            outputs json instead of human-readable text.
+  --help            display usage information
+
+```
+
+## product
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product <command> [<args>]
+
+Discover and access product bundle metadata and image data.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  list              Display a list of product bundle names.
+  get               Retrieve image data.
+  create            Create product bundle manifest file.
+
+```
+
+### create
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product create -t <types> -p <packages> -i <images> [-m <multiboot-bin>] [-d <device-name>] -b <build-info> [-f <flash-manifest>] [-o <out>]
+
+Create product bundle manifest file.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -t, --types       is this product_bundle.json for emulator or flash.
+  -p, --packages    location of packages directory.
+  -i, --images      location of images directory.
+  -m, --multiboot-bin
+                    path to multiboot.bin file.
+  -d, --device-name device_spec name.
+  -b, --build-info  path to build_info.json file.
+  -f, --flash-manifest
+                    path to flash manifest file.
+  -o, --out         path to output directory.
+  --help            display usage information
+
+```
+
+### get
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product get [<product_bundle_name>] [--cached] [--verbose]
+
+Retrieve image data.
+
+Positional Arguments:
+  product_bundle_name
+                    get (and cache) data for specific product bundle.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --cached          do no network IO, use the locally cached version or fail.
+  --verbose         display list of downloaded files and other details.
+  --help            display usage information
+
+```
+
+### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product list [--cached]
+
+Display a list of product bundle names.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --cached          do no network IO, use the locally cached version or fail.
   --help            display usage information
 
 ```
