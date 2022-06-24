@@ -733,7 +733,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component doctor [<moniker...>]
+Usage: ffx component doctor <moniker>
 
 Perform diagnostic checks on a component at runtime.
 
@@ -753,17 +753,8 @@ Examples:
   
   $ ffx component doctor /core/appmgr
   
-  This will run the following checks:
-      * Verify that the component's lists of outgoing and exposed capabilities match
-
-Notes:
-  When using the `doctor` subcommand, the following diagnostic checks are ran on a component:
-  
-      1- Check that the lists of `outgoing` and `exposed` capabilities match
-  
-  All the checks are ran consecutively. In the case of a check failing, the following checks WILL be
-  ran and the command will return an error code afterwards.
-      
+  This will run checks on the capabilities configuration of the component, checking that all of the
+  `use` and `expose` capabilities can be routed successfully by the component manager.
 
 ```
 
