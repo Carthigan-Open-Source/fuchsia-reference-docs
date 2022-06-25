@@ -46,6 +46,8 @@ For help with individual commands run "pm <command> --help"
     	archive output directory (default ".")
   -r string
     	repository of the packages
+  -subpackages string
+    	metafile of subpackages
   -t string
     	temporary directory (default "/b/s/w/ir/x/t")
   -trace file
