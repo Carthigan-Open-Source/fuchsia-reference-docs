@@ -56,6 +56,7 @@ __Commands:__
   efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators.
   flutter           Interact with Flutter components on the target.
+  input             Config input feature
   inspect           Query component nodes exposed via the Inspect API
   log               Display logs from a target device
   overnet           Interact with the Overnet mesh
@@ -3597,6 +3598,32 @@ Notes:
   the vm_service_port.
   
   A url for the location of the listening socket is printed out for users.
+
+```
+
+## input
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx input [--enable <enable>] [--disable <disable>]
+
+Config input feature
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --enable          enable a feature.
+  --disable         disable a feature.
+  --help            display usage information
+
+Examples:
+  To enable / disable touchpad_mode:
+  
+      $ ffx component input --enable touchpad_mode
+      $ ffx component input --disable touchpad_mode
 
 ```
 
