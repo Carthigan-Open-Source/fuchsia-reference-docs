@@ -126,7 +126,7 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: wlanphy
+  name: wlanphy_dfv2
   path: //src/connectivity/wlan/drivers/wlanphy
   short_description: WLAN PHY layer driver
   supported_system_configurations: []
@@ -652,6 +652,18 @@ drivers_documentation:
   name: wlanif
   path: //src/connectivity/wlan/drivers/wlanif
   short_description: WLAN FullMAC driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: wlanphy
+  path: //src/connectivity/wlan/drivers/wlanphy
+  short_description: WLAN PHY layer driver
   supported_system_configurations: []
 - areas:
   - Connectivity
