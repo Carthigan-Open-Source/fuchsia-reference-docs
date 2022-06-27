@@ -3490,6 +3490,17 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Input
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: ctaphid
+  path: //src/ui/input/drivers/ctaphid
+  short_description: CTAP HID driver
+  supported_system_configurations: []
+- areas:
+  - Input
   families: []
   manufacturer: Cypress Semiconductor
   models:
