@@ -719,7 +719,7 @@ TODO(fxbug.dev/6547): Unify <code>device</code> and <code>pipe</code>.</p>
 
 
 ## SyncDevice {#SyncDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl;l=16)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl;l=17)*
 <p>Goldfish sync device provides a simple and lightweight path to let
 device (or &quot;host&quot;) run specific commands (mostly graphics-related, such as
 waiting on GPU command completion) triggered by Fuchsia (or &quot;guest&quot;) and
@@ -753,7 +753,7 @@ time.</p>
 &lt;EMPTY&gt;
 
 ## SyncTimeline {#SyncTimeline}
-*Defined in [fuchsia.hardware.goldfish/goldfish_sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl;l=32)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl;l=33)*
 <p>Timelines can run &quot;guest-&gt;host&quot; commands and notifies Fuchsia once a
 command finishes executing.</p>
 <p>The SyncTimeline should be kept alive until both the timeline connection
