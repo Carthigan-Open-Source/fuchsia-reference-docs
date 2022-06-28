@@ -1012,6 +1012,15 @@ drivers_documentation:
 - areas:
   - Board
   families: []
+  manufacturer: Synaptics
+  models: []
+  name: as370
+  path: //src/devices/board/drivers/as370
+  short_description: AS370 board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
   manufacturer: ''
   models: []
   name: astro
