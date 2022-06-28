@@ -1494,6 +1494,15 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - GPIO
+  families: []
+  manufacturer: Synaptics
+  models: []
+  name: as370-gpio
+  path: //src/devices/gpio/drivers/as370-gpio
+  short_description: Synaptics GPIO driver
+  supported_system_configurations: []
+- areas:
+  - GPIO
   families:
   - generic
   manufacturer: ''
