@@ -814,6 +814,16 @@ drivers_documentation:
 - areas:
   - Block
   - Storage
+  families: []
+  manufacturer: Synaptics
+  models: []
+  name: as370-sdhci
+  path: //src/devices/block/drivers/as370-sdhci
+  short_description: AS370 SDMMC block driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
   families:
   - generic
   manufacturer: ''
