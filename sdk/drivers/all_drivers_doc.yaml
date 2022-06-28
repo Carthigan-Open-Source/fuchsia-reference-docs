@@ -1445,6 +1445,16 @@ drivers_documentation:
 - areas:
   - Clock
   families:
+  - as370
+  manufacturer: Synaptics
+  models: []
+  name: as370-clk
+  path: //src/devices/clock/drivers/as370-clk
+  short_description: Synaptics clock subsystem driver
+  supported_system_configurations: []
+- areas:
+  - Clock
+  families:
   - generic
   manufacturer: ''
   models:
