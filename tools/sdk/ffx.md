@@ -2539,6 +2539,7 @@ __Commands:__
   debug-bind        Allows you to debug bind decisions.
   device            Performs specified subcommand on device
   dump              Dump device tree
+  i2cutil           Perform reads and writes on an I2C device
   list              List drivers
   list-devices      List devices
   list-hosts        List driver hosts and drivers loaded within them
@@ -2788,6 +2789,142 @@ Examples:
 
 Error codes:
   1 Failed to connect to the driver development service
+
+```
+
+### i2cutil
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver i2cutil <command> [<args>]
+
+Perform reads and writes on an I2C device
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  ping              Pings all I2C devices found in /dev/class/i2c/
+  read              Reads a single byte from the address of an I2C device
+  transact          Sends a sequence of I2C transactions to an I2C device in the
+                    order they are written
+  write             Writes data to an I2C device
+
+```
+
+#### ping
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver i2cutil ping
+
+Pings all I2C devices found in /dev/class/i2c/
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  Ping all I2C devices found in /dev/class/i2c/:
+  
+      $ driver i2cutil ping
+
+```
+
+#### read
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver i2cutil read <device_path> [<address...>]
+
+Reads a single byte from the address of an I2C device
+
+Positional Arguments:
+  device_path       path of the I2C device relative to devfs
+  address           space-separated bytes, in decimal format, that represent the
+                    address of the byte to read
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  Read a single byte from the address 0xff04 of the I2C device 000:
+  
+      $ driver i2cutil read class/i2c/000 255 4
+
+```
+
+#### transact
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver i2cutil transact <device_path> [<transactions...>]
+
+Sends a sequence of I2C transactions to an I2C device in the order they are written
+
+Positional Arguments:
+  device_path       path of the I2C device relative to devfs
+  transactions      transactions to send to I2C device
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  Send transactions to read 100 bytes, then write the bytes 0xab, 0x02, and 0xff; and then read 4 bytes to I2C device 004:
+  
+      $ driver i2cutil transact r 100 w 171 2 255 r 4
+
+```
+
+#### write
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver i2cutil write <device_path> [<data...>]
+
+Writes data to an I2C device
+
+Positional Arguments:
+  device_path       path of the I2C device relative to devfs
+  data              spaces-separated bytes, in decimal format, to be written to
+                    the I2C device
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  Write the bytes 0xab and 0x01 to I2C device 001:
+  
+      $ driver i2cutil write class/i2c/001 171 1
 
 ```
 
