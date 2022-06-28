@@ -1885,6 +1885,15 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Power
+  families: []
+  manufacturer: Synaptics
+  models: []
+  name: as370-power
+  path: //src/devices/power/drivers/as370-power
+  short_description: Synaptics power driver
+  supported_system_configurations: []
+- areas:
+  - Power
   - USB
   families: []
   manufacturer: ON Semiconductor
