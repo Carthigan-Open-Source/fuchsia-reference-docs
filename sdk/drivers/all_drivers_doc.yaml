@@ -2797,6 +2797,15 @@ drivers_documentation:
 - areas:
   - USB
   families: []
+  manufacturer: Synaptics
+  models: []
+  name: as370-usb-phy
+  path: //src/devices/usb/drivers/as370-usb-phy
+  short_description: Synaptics USB PHY driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families: []
   manufacturer: Designware
   models: []
   name: dwc2
