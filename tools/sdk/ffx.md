@@ -16451,7 +16451,6 @@ __Commands:__
   del               Destroy a WLAN interface.
   list              Lists all interface IDs.
   query             Query the properties of a WLAN interface.
-  stats             Query WLAN interface stats.
   minstrel          Query interface minstrel stats.
   status            Query status of the target interface.
 
@@ -16597,28 +16596,6 @@ Query the properties of a WLAN interface.
 
 Positional Arguments:
   iface_id          interface ID to query.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-##### stats
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx wlan dev iface stats [<iface_id>]
-
-Query WLAN interface stats.
-
-Positional Arguments:
-  iface_id          interface ID to display stats from, if no ID is provided,
-                    all interfaces are queried.
 
 ```
 
