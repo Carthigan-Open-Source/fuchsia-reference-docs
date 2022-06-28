@@ -2793,6 +2793,15 @@ drivers_documentation:
   short_description: AMLogic thermistor driver
   supported_system_configurations: []
 - areas:
+  - Thermal
+  families: []
+  manufacturer: Synaptics
+  models: []
+  name: aml-thermal
+  path: //src/devices/thermal/drivers/as370-thermal
+  short_description: Synaptics thermal driver
+  supported_system_configurations: []
+- areas:
   - Misc
   families: []
   manufacturer: Google
