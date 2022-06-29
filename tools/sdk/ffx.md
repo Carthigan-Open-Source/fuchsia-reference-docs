@@ -1504,7 +1504,8 @@ __Options:__
   -l, --level       config level. Possible values are "user", "build", "global".
                     Defaults to "user".
   -b, --build-dir   an optional build directory to associate the build config
-                    provided - use used for "build" configs
+                    provided - used for "build" configs. If not provided, it may
+                    attempt to autodiscover your active build directory.
   --help            display usage information
 
 Notes:
@@ -1662,7 +1663,8 @@ __Options:__
   -l, --level       config level. Possible values are "user", "build", "global".
                     Defaults to "user".
   -b, --build-dir   an optional build directory to associate the build config
-                    provided - use used for "build" configs
+                    provided - used for "build" configs. If not provided, it may
+                    attempt to autodiscover your active build directory.
   --help            display usage information
 
 ```
@@ -1694,7 +1696,8 @@ __Options:__
                     are aggregrated and returned. Currently only supported if a
                     name is given.
   -b, --build-dir   an optional build directory to associate the build config
-                    provided - use used for "build" configs
+                    provided - used for "build" configs. If not provided, it may
+                    attempt to autodiscover your active build directory.
   --help            display usage information
 
 Error codes:
@@ -1722,7 +1725,8 @@ __Options:__
   -l, --level       config level. Possible values are "user", "build", "global".
                     Defaults to "user".
   -b, --build-dir   an optional build directory to associate the build config
-                    provided - use used for "build" configs
+                    provided - used for "build" configs. If not provided, it may
+                    attempt to autodiscover your active build directory.
   --help            display usage information
 
 Notes:
@@ -1751,7 +1755,8 @@ __Options:__
   -l, --level       config level. Possible values are "user", "build", "global".
                     Defaults to "user".
   -b, --build-dir   an optional build directory to associate the build config
-                    provided - use used for "build" configs
+                    provided - used for "build" configs. If not provided, it may
+                    attempt to autodiscover your active build directory.
   --help            display usage information
 
 ```
