@@ -11382,7 +11382,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundle get [<product_bundle_name>] [--cached] [--verbose]
+Usage: ffx product-bundle get [<product_bundle_name>] [--cached] [--verbose] [--repository <repository>]
 
 Retrieve image data.
 
@@ -11398,6 +11398,8 @@ __Options:__
 
   --cached          do no network IO, use the locally cached version or fail.
   --verbose         display list of downloaded files and other details.
+  --repository      repositories will be named `NAME`. Defaults to the product
+                    bundle name.
   --help            display usage information
 
 ```
