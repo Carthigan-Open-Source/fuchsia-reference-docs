@@ -913,6 +913,18 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: nvme-cpp
+  path: //src/devices/block/drivers/nvme-cpp
+  short_description: NVMe controller driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
   name: pci-sdhci
   path: //src/devices/block/drivers/pci-sdhci
   short_description: PCI SDHCI driver
