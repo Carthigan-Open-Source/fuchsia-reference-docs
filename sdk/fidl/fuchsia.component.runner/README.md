@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=182)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=183)*
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
 intended direct client of this protocol.</p>
@@ -257,7 +257,8 @@ invalid.</p>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
             <td><p>The directory served by the runner to present runtime information about
-the component.</p>
+the component. The runner must either serve it, or drop it to avoid
+blocking any consumers indefinitely.</p>
 </td>
         </tr>
         <tr id="ComponentStartInfo.numbered_handles">
