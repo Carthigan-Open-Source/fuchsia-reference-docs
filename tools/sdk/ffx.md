@@ -75,6 +75,7 @@ __Commands:__
                     https://fuchsia.dev/fuchsia-src/concepts/session/introduction
                     for details.
   setui             Modify and query settings.
+  sl4f              Manage the sl4f server
   starnix           Control starnix processes
   target            Interact with a target device or emulator
   test              Run test suite
@@ -13556,6 +13557,50 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -p, --policy-id   removes a policy transform by its policy ID.
+  --help            display usage information
+
+```
+
+## sl4f
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx sl4f <command> [<args>]
+
+Manage the sl4f server
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             start the host-side SL4FBridge HTTP server
+
+```
+
+### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx sl4f start
+
+start the host-side SL4FBridge HTTP server
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
