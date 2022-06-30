@@ -3629,7 +3629,7 @@ __Options:__
 
 Examples:
   ffx emu start
-  ffx emu start workstation.qemu-x64 --name my-emulator --engine femu
+  ffx emu start workstation_eng.qemu-x64 --name my-emulator --engine femu
 
 Notes:
   The `start` subcommand is the starting point for all emulator interactions.
@@ -12962,7 +12962,7 @@ __Options:__
 Examples:
   To use the tiling session manager:
   
-         $ fx set workstation.x64 --with //src/session/examples/tiles-session:packages
+         $ fx set workstation_eng.x64 --with //src/session/examples/tiles-session:packages
   
          $ ffx session launch fuchsia-pkg://fuchsia.com/tiles-session-routing#meta/tiles-session-routing.cm
   
