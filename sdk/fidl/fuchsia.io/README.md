@@ -304,7 +304,7 @@ associated error.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -370,6 +370,8 @@ absent, <code>iterator</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
 specific protocol used to access it.</p>
+<p>If a particular attribute is not applicable or not supported,
+filesystems should leave the corresponding field absent.</p>
 <ul>
 <li><code>query</code> a bit-mask specifying which attributes to fetch. The server
 should not return more than necessary.</li>
@@ -528,7 +530,7 @@ always manifested as an epitaph.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -1040,9 +1042,9 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>attributes</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
             </td>
         </tr>
 </table>
@@ -1232,7 +1234,7 @@ associated error.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -1272,6 +1274,8 @@ associated error.</p>
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
 specific protocol used to access it.</p>
+<p>If a particular attribute is not applicable or not supported,
+filesystems should leave the corresponding field absent.</p>
 <ul>
 <li><code>query</code> a bit-mask specifying which attributes to fetch. The server
 should not return more than necessary.</li>
@@ -1430,7 +1434,7 @@ always manifested as an epitaph.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -1766,9 +1770,9 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>attributes</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
             </td>
         </tr>
 </table>
@@ -2006,7 +2010,7 @@ associated error.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -2044,6 +2048,8 @@ absent, <code>iterator</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
 specific protocol used to access it.</p>
+<p>If a particular attribute is not applicable or not supported,
+filesystems should leave the corresponding field absent.</p>
 <ul>
 <li><code>query</code> a bit-mask specifying which attributes to fetch. The server
 should not return more than necessary.</li>
@@ -2096,7 +2102,7 @@ always manifested as an epitaph.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -2353,9 +2359,9 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>attributes</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
             </td>
         </tr>
 </table>
@@ -2597,7 +2603,7 @@ associated error.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -2637,6 +2643,8 @@ associated error.</p>
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
 specific protocol used to access it.</p>
+<p>If a particular attribute is not applicable or not supported,
+filesystems should leave the corresponding field absent.</p>
 <ul>
 <li><code>query</code> a bit-mask specifying which attributes to fetch. The server
 should not return more than necessary.</li>
@@ -2762,7 +2770,7 @@ always manifested as an epitaph.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -3139,9 +3147,9 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>attributes</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
             </td>
         </tr>
 </table>
@@ -3433,7 +3441,7 @@ associated error.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -3473,6 +3481,8 @@ associated error.</p>
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
 specific protocol used to access it.</p>
+<p>If a particular attribute is not applicable or not supported,
+filesystems should leave the corresponding field absent.</p>
 <ul>
 <li><code>query</code> a bit-mask specifying which attributes to fetch. The server
 should not return more than necessary.</li>
@@ -3553,7 +3563,7 @@ always manifested as an epitaph.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -3758,9 +3768,9 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>attributes</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
             </td>
         </tr>
 </table>
@@ -3933,7 +3943,7 @@ associated error.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -3945,6 +3955,8 @@ associated error.</p>
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
 specific protocol used to access it.</p>
+<p>If a particular attribute is not applicable or not supported,
+filesystems should leave the corresponding field absent.</p>
 <ul>
 <li><code>query</code> a bit-mask specifying which attributes to fetch. The server
 should not return more than necessary.</li>
@@ -4042,7 +4054,7 @@ always manifested as an epitaph.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -4295,9 +4307,9 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>attributes</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
             </td>
         </tr>
 </table>
@@ -4559,7 +4571,7 @@ associated error.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -4599,6 +4611,8 @@ associated error.</p>
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
 specific protocol used to access it.</p>
+<p>If a particular attribute is not applicable or not supported,
+filesystems should leave the corresponding field absent.</p>
 <ul>
 <li><code>query</code> a bit-mask specifying which attributes to fetch. The server
 should not return more than necessary.</li>
@@ -4679,7 +4693,7 @@ always manifested as an epitaph.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -4884,9 +4898,9 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>attributes</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
             </td>
         </tr>
 </table>
@@ -5032,7 +5046,7 @@ associated error.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -5072,6 +5086,8 @@ associated error.</p>
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
 specific protocol used to access it.</p>
+<p>If a particular attribute is not applicable or not supported,
+filesystems should leave the corresponding field absent.</p>
 <ul>
 <li><code>query</code> a bit-mask specifying which attributes to fetch. The server
 should not return more than necessary.</li>
@@ -5152,7 +5168,7 @@ always manifested as an epitaph.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -5357,9 +5373,9 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>attributes</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
             </td>
         </tr>
 </table>
@@ -5378,7 +5394,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ## Node2 {#Node2}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=61)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=18)*
 <p>Node defines the minimal protocol for entities which can be accessed
 in a filesystem.</p>
 
@@ -5445,7 +5461,7 @@ associated error.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -5457,6 +5473,8 @@ associated error.</p>
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
 specific protocol used to access it.</p>
+<p>If a particular attribute is not applicable or not supported,
+filesystems should leave the corresponding field absent.</p>
 <ul>
 <li><code>query</code> a bit-mask specifying which attributes to fetch. The server
 should not return more than necessary.</li>
@@ -5509,7 +5527,7 @@ always manifested as an epitaph.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>info</code></td>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
@@ -5590,9 +5608,9 @@ the intent to update the corresponding attribute.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>attributes</code></td>
+            <td><code>payload</code></td>
             <td>
-                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
             </td>
         </tr>
 </table>
@@ -6026,32 +6044,17 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### Node2_Close_Response  {#Node2_Close_Response data-text="Node2_Close_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=92)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=49)*
 
 &lt;EMPTY&gt;
 
-### Node2_GetAttributes_Response  {#Node2_GetAttributes_Response data-text="Node2_GetAttributes_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=190)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Node2_GetAttributes_Response.attributes">
-            <td><code>attributes</code></td>
-            <td>
-                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Node2_Sync_Response  {#Node2_Sync_Response data-text="Node2_Sync_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=216)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=195)*
 
 &lt;EMPTY&gt;
 
 ### Node2_UpdateAttributes_Response  {#Node2_UpdateAttributes_Response data-text="Node2_UpdateAttributes_Response"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=204)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=183)*
 
 &lt;EMPTY&gt;
 
@@ -6122,6 +6125,29 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
             </td>
             <td><p>Time of last modification in ns since Unix epoch, UTC.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### NodeAttributes2  {#NodeAttributes2 data-text="NodeAttributes2"}
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=146)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="NodeAttributes2.mutable_attributes">
+            <td><code>mutable_attributes</code></td>
+            <td>
+                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="NodeAttributes2.immutable_attributes">
+            <td><code>immutable_attributes</code></td>
+            <td>
+                <code><a class='link' href='#ImmutableNodeAttributes'>ImmutableNodeAttributes</a></code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -6948,6 +6974,73 @@ operations in the <a class='link' href='#File'>File</a> protocol.</p>
         </tr>
 </table>
 
+### ImmutableNodeAttributes  {#ImmutableNodeAttributes data-text="ImmutableNodeAttributes"}
+
+
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=150)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ImmutableNodeAttributes.protocols">
+<td><h3 id="ImmutableNodeAttributes.protocols" class="add-link hide-from-toc">1</h3></td>
+            <td><code>protocols</code></td>
+            <td>
+                <code><a class='link' href='#NodeProtocols'>NodeProtocols</a></code>
+            </td>
+            <td><p>Describes the kinds of representations supported by the node.
+Note: This is not the result of the connection-time negotiation,
+which is conveyed via <code>representation</code>.</p>
+</td>
+        </tr>
+        <tr id="ImmutableNodeAttributes.abilities">
+<td><h3 id="ImmutableNodeAttributes.abilities" class="add-link hide-from-toc">2</h3></td>
+            <td><code>abilities</code></td>
+            <td>
+                <code><a class='link' href='#Abilities'>Abilities</a></code>
+            </td>
+            <td><p>Describes the kinds of operations supported by the node.
+Note: This is distinct from the rights used at connection time.</p>
+</td>
+        </tr>
+        <tr id="ImmutableNodeAttributes.content_size">
+<td><h3 id="ImmutableNodeAttributes.content_size" class="add-link hide-from-toc">3</h3></td>
+            <td><code>content_size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Node size, in bytes.</p>
+</td>
+        </tr>
+        <tr id="ImmutableNodeAttributes.storage_size">
+<td><h3 id="ImmutableNodeAttributes.storage_size" class="add-link hide-from-toc">4</h3></td>
+            <td><code>storage_size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Space needed to store the node (possibly larger than size), in bytes.</p>
+</td>
+        </tr>
+        <tr id="ImmutableNodeAttributes.link_count">
+<td><h3 id="ImmutableNodeAttributes.link_count" class="add-link hide-from-toc">5</h3></td>
+            <td><code>link_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of hard links to the node. It must be at least one.</p>
+</td>
+        </tr>
+        <tr id="ImmutableNodeAttributes.id">
+<td><h3 id="ImmutableNodeAttributes.id" class="add-link hide-from-toc">6</h3></td>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+            <td><p>An ID for the node. See <a class='link' href='#Id'>Id</a>.
+This <code>id</code> should be unique among all entries of a directory.</p>
+</td>
+        </tr>
+</table>
+
 ### MemoryInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MemoryInfo data-text="MemoryInfo"}
 
 
@@ -6974,100 +7067,29 @@ node connection.</p>
         </tr>
 </table>
 
-### NodeAttributes2  {#NodeAttributes2 data-text="NodeAttributes2"}
+### MutableNodeAttributes  {#MutableNodeAttributes data-text="MutableNodeAttributes"}
 
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=16)*
-<p>Objective information about a filesystem node.
-See <a class='link' href='#Node.GetAttributes'>Node.GetAttributes</a> and <a class='link' href='#Node.UpdateAttributes'>Node.UpdateAttributes</a>.</p>
-<p>The attributes of a node should be stable, independent of the
-specific protocol used to access it.</p>
-<p>If a particular attribute is not applicable or not supported,
-filesystems should leave the corresponding field absent.</p>
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=8)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="NodeAttributes2.protocols">
-<td><h3 id="NodeAttributes2.protocols" class="add-link hide-from-toc">1</h3></td>
-            <td><code>protocols</code></td>
-            <td>
-                <code><a class='link' href='#NodeProtocols'>NodeProtocols</a></code>
-            </td>
-            <td><p>Describes the kinds of representations supported by the node.
-Note: This is not the result of the connection-time negotiation,
-which is conveyed via <code>representation</code>.</p>
-<p>This attribute is read-only.</p>
-</td>
-        </tr>
-        <tr id="NodeAttributes2.abilities">
-<td><h3 id="NodeAttributes2.abilities" class="add-link hide-from-toc">2</h3></td>
-            <td><code>abilities</code></td>
-            <td>
-                <code><a class='link' href='#Abilities'>Abilities</a></code>
-            </td>
-            <td><p>Describes the kinds of operations supported by the node.
-Note: This is distinct from the rights used at connection time.</p>
-<p>This attribute is read-only.</p>
-</td>
-        </tr>
-        <tr id="NodeAttributes2.content_size">
-<td><h3 id="NodeAttributes2.content_size" class="add-link hide-from-toc">3</h3></td>
-            <td><code>content_size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Node size, in bytes.</p>
-<p>This attribute is read-only.</p>
-</td>
-        </tr>
-        <tr id="NodeAttributes2.storage_size">
-<td><h3 id="NodeAttributes2.storage_size" class="add-link hide-from-toc">4</h3></td>
-            <td><code>storage_size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Space needed to store the node (possibly larger than size), in bytes.</p>
-<p>This attribute is read-only.</p>
-</td>
-        </tr>
-        <tr id="NodeAttributes2.link_count">
-<td><h3 id="NodeAttributes2.link_count" class="add-link hide-from-toc">5</h3></td>
-            <td><code>link_count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Number of hard links to the node. It must be at least one.</p>
-<p>This attribute is read-only.</p>
-</td>
-        </tr>
-        <tr id="NodeAttributes2.creation_time">
-<td><h3 id="NodeAttributes2.creation_time" class="add-link hide-from-toc">6</h3></td>
+        <tr id="MutableNodeAttributes.creation_time">
+<td><h3 id="MutableNodeAttributes.creation_time" class="add-link hide-from-toc">1</h3></td>
             <td><code>creation_time</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Time of creation in nanoseconds since the Unix epoch, UTC.
-It may be updated manually after creation.</p>
+            <td><p>Time of creation in nanoseconds since the Unix epoch, UTC.</p>
 </td>
         </tr>
-        <tr id="NodeAttributes2.modification_time">
-<td><h3 id="NodeAttributes2.modification_time" class="add-link hide-from-toc">7</h3></td>
+        <tr id="MutableNodeAttributes.modification_time">
+<td><h3 id="MutableNodeAttributes.modification_time" class="add-link hide-from-toc">2</h3></td>
             <td><code>modification_time</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td><p>Time of last modification in nanoseconds since the Unix epoch, UTC.</p>
-</td>
-        </tr>
-        <tr id="NodeAttributes2.id">
-<td><h3 id="NodeAttributes2.id" class="add-link hide-from-toc">8</h3></td>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td><p>An ID for the node. See <a class='link' href='#Id'>Id</a>.
-This <code>id</code> should be unique among all entries of a directory.</p>
-<p>This attribute is read-only.</p>
 </td>
         </tr>
 </table>
@@ -7443,7 +7465,7 @@ node connection.</p>
 </table>
 
 ### Node2_Close_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Close_Result data-text="Node2_Close_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=92)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=49)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_Close_Result.response">
@@ -7465,14 +7487,14 @@ node connection.</p>
 </table>
 
 ### Node2_GetAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_GetAttributes_Result data-text="Node2_GetAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=190)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=146)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_GetAttributes_Result.response">
 <td><h3 id="Node2_GetAttributes_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Node2_GetAttributes_Response'>Node2_GetAttributes_Response</a></code>
+                <code><a class='link' href='#NodeAttributes2'>NodeAttributes2</a></code>
             </td>
             <td></td>
         </tr>
@@ -7487,7 +7509,7 @@ node connection.</p>
 </table>
 
 ### Node2_Sync_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_Sync_Result data-text="Node2_Sync_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=216)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=195)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_Sync_Result.response">
@@ -7509,7 +7531,7 @@ node connection.</p>
 </table>
 
 ### Node2_UpdateAttributes_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node2_UpdateAttributes_Result data-text="Node2_UpdateAttributes_Result"}
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=204)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=183)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Node2_UpdateAttributes_Result.response">
@@ -7849,7 +7871,7 @@ Requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> r
 ### ConnectionInfoQuery [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectionInfoQuery}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=110)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=67)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8040,7 +8062,7 @@ by the 'flags' argument.</p>
 ### NodeAttributesQuery [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeAttributesQuery}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=165)*
+*Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=121)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
