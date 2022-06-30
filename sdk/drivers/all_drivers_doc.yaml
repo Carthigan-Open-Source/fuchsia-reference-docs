@@ -2000,6 +2000,16 @@ drivers_documentation:
 - areas:
   - RTC
   families: []
+  manufacturer: Amlogic
+  models:
+  - aml
+  name: aml-rtc
+  path: //src/devices/rtc/drivers/aml-rtc
+  short_description: Amlogic RTC driver
+  supported_system_configurations: []
+- areas:
+  - RTC
+  families: []
   manufacturer: NXP
   models:
   - PCF8563
