@@ -985,8 +985,8 @@ support writing.</li>
 <li>error <code>ZX_ERR_NOT_EMPTY</code> if <code>name</code> refers to a non-empty directory.</li>
 <li>error <code>ZX_ERR_UNAVAILABLE</code> if <code>name</code> refers to a mount point,
 containing a remote channel.</li>
-<li>error <code>ZX_ERR_NOT_DIR</code> if the options requested a directory but something other than a
-directory was found.</li>
+<li>error <code>ZX_ERR_NOT_DIR</code> if the options requested a directory but
+something other than a directory was found.</li>
 </ul>
 <p>Other errors may be returned for filesystem-specific reasons.</p>
 <p>This method requires the following rights:</p>
@@ -2298,8 +2298,8 @@ support writing.</li>
 <li>error <code>ZX_ERR_NOT_EMPTY</code> if <code>name</code> refers to a non-empty directory.</li>
 <li>error <code>ZX_ERR_UNAVAILABLE</code> if <code>name</code> refers to a mount point,
 containing a remote channel.</li>
-<li>error <code>ZX_ERR_NOT_DIR</code> if the options requested a directory but something other than a
-directory was found.</li>
+<li>error <code>ZX_ERR_NOT_DIR</code> if the options requested a directory but
+something other than a directory was found.</li>
 </ul>
 <p>Other errors may be returned for filesystem-specific reasons.</p>
 <p>This method requires the following rights:</p>
@@ -5710,12 +5710,12 @@ not extend beyond the beginning of the file.</p>
 </table>
 
 ### Directory2_Rename_Response  {#Directory2_Rename_Response data-text="Directory2_Rename_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=173)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=197)*
 
 &lt;EMPTY&gt;
 
 ### Directory2_Unlink_Response  {#Directory2_Unlink_Response data-text="Directory2_Unlink_Response"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=141)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=165)*
 
 &lt;EMPTY&gt;
 
@@ -6402,8 +6402,7 @@ Type: <code>uint8</code>
 ### OpenMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OpenMode data-text="OpenMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=201)*
-<p>Options related to node creation during <a class='link' href='#Directory.Open'>Directory.Open</a>.</p>
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=81)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6890,7 +6889,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### DirectoryEnumerateOptions  {#DirectoryEnumerateOptions data-text="DirectoryEnumerateOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=151)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=175)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7192,8 +7191,7 @@ node connection.</p>
 ### UnlinkOptions  {#UnlinkOptions data-text="UnlinkOptions"}
 
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=222)*
-<p>Options for <a class='link' href='#Directory.Unlink'>Directory.Unlink</a>.</p>
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=158)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7233,7 +7231,7 @@ node connection.</p>
 </table>
 
 ### Directory2_Rename_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Rename_Result data-text="Directory2_Rename_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=173)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=197)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Rename_Result.response">
@@ -7255,7 +7253,7 @@ node connection.</p>
 </table>
 
 ### Directory2_Unlink_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Directory2_Unlink_Result data-text="Directory2_Unlink_Result"}
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=141)*
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=165)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Directory2_Unlink_Result.response">
@@ -8431,15 +8429,15 @@ contents by triggering name conflicts during node creation.</p>
 ### UnlinkFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#UnlinkFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=227)*
-<p>Flags for <a class='link' href='#Directory.Unlink'>Directory.Unlink</a>.</p>
+*Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=159)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="UnlinkFlags.MUST_BE_DIRECTORY">
 <td><h3 id="UnlinkFlags.MUST_BE_DIRECTORY" class="add-link hide-from-toc">MUST_BE_DIRECTORY</h3></td>
             <td>1</td>
-            <td><p>If set, the unlink will fail (with ZX_ERR_NOT_DIR) if the object is not a directory.</p>
+            <td><p>If set, the unlink will fail (with ZX_ERR_NOT_DIR) if the
+object is not a directory.</p>
 </td>
         </tr>
 </table>
