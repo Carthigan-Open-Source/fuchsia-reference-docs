@@ -7859,41 +7859,6 @@ representing the contents of the file.</p>
 The connection will speak the <a class='link' href='#Pipe'>Pipe</a> protocol.</p>
 </td>
         </tr>
-        <tr id="NodeProtocols.SYNCHRONOUS_DATAGRAM_SOCKET">
-<td><h3 id="NodeProtocols.SYNCHRONOUS_DATAGRAM_SOCKET" class="add-link hide-from-toc">SYNCHRONOUS_DATAGRAM_SOCKET</h3></td>
-            <td>32</td>
-            <td><p>The datagram socket representation of a node.
-The connection will speak the <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#SynchronousDatagramSocket'>SynchronousDatagramSocket</a> protocol.</p>
-</td>
-        </tr>
-        <tr id="NodeProtocols.STREAM_SOCKET">
-<td><h3 id="NodeProtocols.STREAM_SOCKET" class="add-link hide-from-toc">STREAM_SOCKET</h3></td>
-            <td>64</td>
-            <td><p>The stream socket representation of a node.
-The connection will speak the <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#StreamSocket'>StreamSocket</a> protocol.</p>
-</td>
-        </tr>
-        <tr id="NodeProtocols.RAW_SOCKET">
-<td><h3 id="NodeProtocols.RAW_SOCKET" class="add-link hide-from-toc">RAW_SOCKET</h3></td>
-            <td>128</td>
-            <td><p>The raw socket representation of a node.
-The connection will speak the <a class='link' href='../fuchsia.posix.socket.raw/'>fuchsia.posix.socket.raw</a>/<a class='link' href='../fuchsia.posix.socket.raw/#Socket'>Socket</a> protocol.</p>
-</td>
-        </tr>
-        <tr id="NodeProtocols.PACKET_SOCKET">
-<td><h3 id="NodeProtocols.PACKET_SOCKET" class="add-link hide-from-toc">PACKET_SOCKET</h3></td>
-            <td>256</td>
-            <td><p>The packet socket representation of a node.
-The connection will speak the <a class='link' href='../fuchsia.posix.socket.packet/'>fuchsia.posix.socket.packet</a>/<a class='link' href='../fuchsia.posix.socket.packet/#Socket'>Socket</a> protocol.</p>
-</td>
-        </tr>
-        <tr id="NodeProtocols.DATAGRAM_SOCKET">
-<td><h3 id="NodeProtocols.DATAGRAM_SOCKET" class="add-link hide-from-toc">DATAGRAM_SOCKET</h3></td>
-            <td>512</td>
-            <td><p>The datagram socket representation of a node.
-The connection will speak the <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#DatagramSocket'>DatagramSocket</a> protocol.</p>
-</td>
-        </tr>
         <tr id="NodeProtocols.DEVICE">
 <td><h3 id="NodeProtocols.DEVICE" class="add-link hide-from-toc">DEVICE</h3></td>
             <td>268435456</td>
