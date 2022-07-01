@@ -380,7 +380,7 @@ resolution <code>Context</code>.</p>
 </td>
         </tr>
         <tr id="MAX_RESOLUTION_CONTEXT_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=67">MAX_RESOLUTION_CONTEXT_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=70">MAX_RESOLUTION_CONTEXT_LENGTH</a></td>
                 <td>
                     <code>8192</code>
                 </td>
@@ -395,7 +395,7 @@ resolution <code>Context</code>.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="Context">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=72">Context</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=75">Context</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_RESOLUTION_CONTEXT_LENGTH'>MAX_RESOLUTION_CONTEXT_LENGTH</a></code>]</td>
             <td><p>A byte array that persists a value used by the target <code>Resolver</code> to locate
