@@ -12520,8 +12520,7 @@ __Commands:__
   component-resolvers
                     Verifies that component configured to use custom component
                     resolvers are permitted by an allowlist.
-  kernel-cmdline    Verifies that kernel commandline arguments match golden
-                    files.
+  kernel-cmdline    Verifies that kernel cmdline arguments match golden files.
   route-sources     Verifies that routes to designated components are routed
                     from designated sources.
   routes            Verifies capability routes in the component tree
@@ -12544,14 +12543,19 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --zbi             path to ZBI image file that contains bootfs.
-  --golden          path(s) to golden file(s) for verifying bootfs paths.
+  --zbi             absolute or working directory-relative path to ZBI image
+                    file that contains bootfs.
+  --golden          absolute or working directory-relative path(s) to golden
+                    file(s) for verifying bootfs paths.
   --help            display usage information
 
 Examples:
   To verify bootfs on your current build:
   
-          $ ffx scrutiny verify bootfs --zbi path/to/image.zbi --golden path/to/bootfs_golden
+      $ ffx scrutiny verify bootfs \
+          --zbi $(fx get-build-dir)/obj/build/images/fuchsia/fuchsia/fuchsia.zbi \
+          --golden /path/to/goldens/product.txt \
+          --golden /path/to/goldens/board.txt
 
 Notes:
   Verifies all file paths in bootfs.
@@ -12572,18 +12576,21 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --build-path      path to fuchsia build directory.
-  --update          path to fuchsia update package.
-  --blobfs          path to one or more blobfs archives that contain fuchsia
-                    packages and their packages.
-  --allowlist       path to allowlist file that specifies which components may
-                    use particular custom component resolvers.
+  --build-path      absolute or working directory-relative path to fuchsia build
+                    directory.
+  --update          absolute or build path-relative path to fuchsia update
+                    package.
+  --blobfs          absolute or build path-relative path to one or more blobfs
+                    archives that contain fuchsia packages and their packages.
+  --allowlist       absolute or build path-relative path to allowlist file that
+                    specifies which components may use particular custom
+                    component resolvers.
   --help            display usage information
 
 Examples:
   To verify component resolvers on your current eng build:
   
-          $ ffx scrutiny verify component-resolvers --build-path $(fx get-build-dir) --repository-path $(fx get-build-dir)/amber-files/repository --allowlist path/to/allowlist.json5
+      $ ffx scrutiny verify component-resolvers --build-path $(fx get-build-dir) --update obj/build/images/fuchsia/update/update.far --blobfs obj/build/images/fuchsia/fuchsia/blob.blk --blobfs obj/build/images/fuchsia/update/gen/update.blob.blk --allowlist ../../src/security/policy/component_resolvers_policy.json5
 
 Notes:
   Verifies all components that use a custom component resolver.
@@ -12596,7 +12603,7 @@ Notes:
 
 Usage: ffx scrutiny verify kernel-cmdline --zbi <zbi> [--golden <golden...>]
 
-Verifies that kernel commandline arguments match golden files.
+Verifies that kernel cmdline arguments match golden files.
 
 ```
 
@@ -12604,15 +12611,18 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --zbi             path to ZBI image file that contains bootfs.
-  --golden          path(s) to golden files to compare against during
-                    verification.
+  --zbi             absolute or working directory-relative path to ZBI image
+                    file that contains bootfs.
+  --golden          absolute or working directory-relative path(s) to golden
+                    files to compare against during verification.
   --help            display usage information
 
 Examples:
   To verify kernel cmdline arguments on your current build:
   
-          $ ffx scrutiny verify kernel-cmdline --zbi path/to/image.zbi --golden path/to/golden
+      $ ffx scrutiny verify kernel-cmdline \
+          --zbi $(fx get-build-dir)/obj/build/images/fuchsia/fuchsia/fuchsia.zbi \
+          --golden path/to/golden
 
 ```
 
@@ -12630,19 +12640,25 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --build-path      path to root output directory of build.
-  --update          path to fuchsia update package.
-  --blobfs          path to one or more blobfs archives that contain fuchsia
-                    packages and their packages.
-  --config          path to configuration file that specifies components and
-                    their expected route sources.
+  --build-path      absolute or working directory-relative path to root output
+                    directory of build.
+  --update          absolute or build path-relative path to fuchsia update
+                    package.
+  --blobfs          absolute or build path-relative path to one or more blobfs
+                    archives that contain fuchsia packages and their packages.
+  --config          absolute or build path-relative path to configuration file
+                    that specifies components and their expected route sources.
   --help            display usage information
 
 Examples:
   To verify route sources according to a configuration file on your current build:
   
-          $ ffx scrutiny verify route-sources
-              --build-path $(fx get-build-dir) --update path/to/update.far --blobfs path/to/blob.blk --config path/to/verify_route_sources_config.json
+      $ ffx scrutiny verify route-sources
+          --build-path $(fx get-build-dir) \
+          --update obj/build/images/fuchsia/update/update.far \
+          --blobfs obj/build/images/fuchsia/fuchsia/blob.blk \
+          --blobfs obj/build/images/fuchsia/update/gen/update.blob.blk \
+          --config path/to/verify_route_sources/product.board.json5
 
 ```
 
@@ -12662,20 +12678,31 @@ __Options:__
 
   --capability-type capability types to verify.
   --response-level  response level to report from routes scrutiny plugin.
-  --build-path      path to root output directory of build.
-  --update          path to fuchsia update package.
-  --blobfs          path to one or more blobfs archives that contain fuchsia
-                    packages and their packages.
-  --allowlist       path(s) to allowlist(s) used to verify routes.
+  --build-path      absolute or working directory-relative path to root output
+                    directory of build.
+  --update          absolute or build path-relative path to fuchsia update
+                    package.
+  --blobfs          absolute or build path-relative path to one or more blobfs
+                    archives that contain fuchsia packages and their packages,
+                    typically repeated for a system blobfs archive and a blobfs
+                    archive of blobs in the update package.
+  --allowlist       absolute or build path-relative path(s) to allowlist(s) used
+                    to verify routes.
   --component-tree-config
-                    path to component tree configuration file that affects how
-                    component tree data is gathered.
+                    absolute or build path-relative path to component tree
+                    configuration file that affects how component tree data is
+                    gathered.
   --help            display usage information
 
 Examples:
   To verify routes on your current build:
   
-          $ ffx scrutiny verify routes --build-path $(fx get-build-dir) --repository-path $(fx get-build-dir)/amber-files/repository
+      $ ffx scrutiny verify routes \
+          --build-path $(fx get-build-dir) \
+          --update obj/build/images/fuchsia/update/update.far \
+          --blobfs obj/build/images/fuchsia/fuchsia/blob.blk \
+          --blobfs obj/build/images/fuchsia/update/gen/update.blob.blk \
+          --allowlist ../../src/security/policy/build/verify_routes_exceptions_allowlist.json5
 
 ```
 
