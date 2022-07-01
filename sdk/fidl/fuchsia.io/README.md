@@ -4135,7 +4135,7 @@ return events for the directory itself, and for files inside the
 directory.</p>
 
 ## Node {#Node}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=119)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=125)*
 
 ### Clone {#Node.Clone}
 
@@ -4609,7 +4609,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ## Node1 {#Node1}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=125)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=131)*
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
 ### Clone {#Node1.Clone}
@@ -5367,7 +5367,7 @@ not extend beyond the beginning of the file.</p>
 &lt;EMPTY&gt;
 
 ### DatagramSocket [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocket data-text="DatagramSocket"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=82)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=88)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5401,7 +5401,7 @@ not extend beyond the beginning of the file.</p>
 </table>
 
 ### Device [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Device data-text="Device"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=46)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=52)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5576,7 +5576,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=218)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=224)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5749,7 +5749,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 &lt;EMPTY&gt;
 
 ### NodeAttributes  {#NodeAttributes data-text="NodeAttributes"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=100)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=106)*
 <p>NodeAttributes defines generic information about a filesystem node.</p>
 
 <table>
@@ -5843,7 +5843,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### PacketSocket [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PacketSocket data-text="PacketSocket"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=76)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=82)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5859,7 +5859,7 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
 </table>
 
 ### RawSocket [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RawSocket data-text="RawSocket"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=70)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=76)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5944,7 +5944,7 @@ assign rights on the new connection based on one of these modes.</p>
 &lt;EMPTY&gt;
 
 ### StreamSocket [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamSocket data-text="StreamSocket"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=65)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=71)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5959,7 +5959,7 @@ assign rights on the new connection based on one of these modes.</p>
 </table>
 
 ### SynchronousDatagramSocket [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SynchronousDatagramSocket data-text="SynchronousDatagramSocket"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=59)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=65)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5975,7 +5975,7 @@ assign rights on the new connection based on one of these modes.</p>
 </table>
 
 ### Tty [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Tty data-text="Tty"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=52)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=58)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6475,7 +6475,7 @@ We recommend client libraries to define a helper function like follows:</p>
 ### DatagramSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocketInfo data-text="DatagramSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=131)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=134)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6511,7 +6511,7 @@ We recommend client libraries to define a helper function like follows:</p>
 ### DeviceInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceInfo data-text="DeviceInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=103)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=106)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6766,7 +6766,7 @@ node connection.</p>
 ### PacketSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PacketSocketInfo data-text="PacketSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=157)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=160)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6784,7 +6784,7 @@ node connection.</p>
 ### RawSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RawSocketInfo data-text="RawSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=150)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=153)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6801,7 +6801,7 @@ node connection.</p>
 ### StreamSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamSocketInfo data-text="StreamSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=143)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=146)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6818,7 +6818,7 @@ node connection.</p>
 ### SynchronousDatagramSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SynchronousDatagramSocketInfo data-text="SynchronousDatagramSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=124)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=127)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6835,7 +6835,7 @@ node connection.</p>
 ### TtyInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TtyInfo data-text="TtyInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=112)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=115)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7257,7 +7257,11 @@ node connection.</p>
             <td>
                 <code><a class='link' href='#Device'>Device</a></code>
             </td>
-            <td></td>
+            <td><p>The connection composes <a class='link' href='#fuchsia.hardware.block.BlockAndNode'>fuchsia.hardware.block.BlockAndNode</a> OR
+<a class='link' href='#fuchsia.hardware.block.volume.VolumeAndNode'>fuchsia.hardware.block.volume.VolumeAndNode</a>.</p>
+<p>TODO(https://fxbug.dev/103827): Document why this is needed or remove
+it.</p>
+</td>
         </tr>
         <tr id="NodeInfo.tty">
 <td><h3 id="NodeInfo.tty" class="add-link hide-from-toc">7</h3></td>
@@ -7382,8 +7386,11 @@ connection speaks the <a class='link' href='#Memory'>Memory</a> protocol.</p>
             <td>
                 <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
             </td>
-            <td><p>The object may be cast to the shared interface of devices.</p>
-<p><b>DEPRECATED </b>- devices will be services in the future</p></td>
+            <td><p>The connection composes <a class='link' href='#fuchsia.hardware.block.BlockAndNode'>fuchsia.hardware.block.BlockAndNode</a> OR
+<a class='link' href='#fuchsia.hardware.block.volume.VolumeAndNode'>fuchsia.hardware.block.volume.VolumeAndNode</a>.</p>
+<p>TODO(https://fxbug.dev/103827): Document why this is needed or
+remove it.</p>
+</td>
         </tr>
         <tr id="Representation.tty">
 <td><h3 id="Representation.tty" class="add-link hide-from-toc">6</h3></td>
@@ -7675,7 +7682,7 @@ that occurred on server side, to be notified to clients. See InotifyEvent.</p>
 ### NodeAttributeFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NodeAttributeFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=94)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=100)*
 <p>The fields of 'attributes' which are used to update the Node are indicated
 by the 'flags' argument.</p>
 
@@ -7805,7 +7812,11 @@ representing the contents of the file.</p>
         <tr id="NodeProtocols.DEVICE">
 <td><h3 id="NodeProtocols.DEVICE" class="add-link hide-from-toc">DEVICE</h3></td>
             <td>268435456</td>
-            <td><p><b>DEPRECATED </b>- devices will be services in the future</p></td>
+            <td><p>The device representation of a node.</p>
+<p>The connection will speak <a class='link' href='#fuchsia.hardware.block.BlockAndNode'>fuchsia.hardware.block.BlockAndNode</a> OR
+<a class='link' href='#fuchsia.hardware.block.volume.VolumeAndNode'>fuchsia.hardware.block.volume.VolumeAndNode</a>.</p>
+<p>TODO(https://fxbug.dev/103827): Document why this is needed or remove it.</p>
+</td>
         </tr>
         <tr id="NodeProtocols.TTY">
 <td><h3 id="NodeProtocols.TTY" class="add-link hide-from-toc">TTY</h3></td>
@@ -8170,7 +8181,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
         <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=117">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=123">MAX_FS_NAME_BUFFER</a></td>
                 <td>
                     <code>32</code>
                 </td>
