@@ -110,7 +110,6 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   register          register a process with AGIS for tracing
-  unregister        unregister a process from AGIS
   vtcs              list all vulkan traceable components
 
 ```
@@ -127,27 +126,6 @@ Positional Arguments:
   id                unique id for this registration
   process_koid      process koid
   process_name      process name
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-### unregister
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx agis unregister <id>
-
-unregister a process from AGIS
-
-Positional Arguments:
-  id                id
 
 ```
 
