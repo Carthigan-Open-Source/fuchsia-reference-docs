@@ -164,7 +164,7 @@ in FIDL declarations.</p>
 ### AllowedOffers [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AllowedOffers data-text="AllowedOffers"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=64)*
+*Defined in [fuchsia.component.decl/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.decl/collection.fidl;l=65)*
 <p>The kinds of offers that can target the children in a collection.</p>
 
 <table>
@@ -317,12 +317,6 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="Durability.PERSISTENT">
-<td><h3 id="Durability.PERSISTENT" class="add-link hide-from-toc">PERSISTENT</h3></td>
-            <td><code>1</code></td>
-            <td><p>An instance exists until either it or its parent is destroyed.</p>
-</td>
-        </tr>
         <tr id="Durability.TRANSIENT">
 <td><h3 id="Durability.TRANSIENT" class="add-link hide-from-toc">TRANSIENT</h3></td>
             <td><code>2</code></td>
