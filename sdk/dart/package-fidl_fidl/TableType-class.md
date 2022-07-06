@@ -30,7 +30,7 @@
 
 ## Constructors
 
-[TableType](../package-fidl_fidl/TableType/TableType.md) ({required int inlineSize, dynamic members, dynamic ctor, dynamic resource})
+[TableType](../package-fidl_fidl/TableType/TableType.md) ({int inlineSize, dynamic members, dynamic ctor, dynamic resource})
 
   _const_ 
 

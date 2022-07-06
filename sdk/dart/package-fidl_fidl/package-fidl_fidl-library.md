@@ -160,13 +160,6 @@ Listens for messages and dispatches them to an implementation of T.
 
 
 
-##### [Int8Type](../package-fidl_fidl/Int8Type-class.md)
-
-
-
-
-
-
 ##### [Int16Type](../package-fidl_fidl/Int16Type-class.md)
 
 
@@ -182,6 +175,13 @@ Listens for messages and dispatches them to an implementation of T.
 
 
 ##### [Int64Type](../package-fidl_fidl/Int64Type-class.md)
+
+
+
+
+
+
+##### [Int8Type](../package-fidl_fidl/Int8Type-class.md)
 
 
 
@@ -410,13 +410,6 @@ convey the value should be used instead of a default.
 
 
 
-##### [Uint8Type](../package-fidl_fidl/Uint8Type-class.md)
-
-
-
-
-
-
 ##### [Uint16Type](../package-fidl_fidl/Uint16Type-class.md)
 
 
@@ -432,6 +425,13 @@ convey the value should be used instead of a default.
 
 
 ##### [Uint64Type](../package-fidl_fidl/Uint64Type-class.md)
+
+
+
+
+
+
+##### [Uint8Type](../package-fidl_fidl/Uint8Type-class.md)
 
 
 

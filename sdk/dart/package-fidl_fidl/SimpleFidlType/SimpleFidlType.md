@@ -9,7 +9,7 @@
 
 
 const
-SimpleFidlType&lt;T>({required int inlineSize})
+SimpleFidlType&lt;T>({int inlineSize})
 
 
 

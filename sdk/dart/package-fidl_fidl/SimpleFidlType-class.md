@@ -55,7 +55,7 @@
 
 ## Constructors
 
-[SimpleFidlType](../package-fidl_fidl/SimpleFidlType/SimpleFidlType.md) ({required int inlineSize})
+[SimpleFidlType](../package-fidl_fidl/SimpleFidlType/SimpleFidlType.md) ({int inlineSize})
 
   _const_ 
 

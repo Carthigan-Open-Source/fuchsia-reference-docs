@@ -9,7 +9,7 @@
 
 
 const
-StructType&lt;T extends Struct>({required int inlineSize, dynamic structDecode})
+StructType&lt;T extends Struct>({int inlineSize, dynamic structDecode})
 
 
 

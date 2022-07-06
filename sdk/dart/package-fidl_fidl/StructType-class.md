@@ -30,7 +30,7 @@
 
 ## Constructors
 
-[StructType](../package-fidl_fidl/StructType/StructType.md) ({required int inlineSize, dynamic structDecode})
+[StructType](../package-fidl_fidl/StructType/StructType.md) ({int inlineSize, dynamic structDecode})
 
   _const_ 
 

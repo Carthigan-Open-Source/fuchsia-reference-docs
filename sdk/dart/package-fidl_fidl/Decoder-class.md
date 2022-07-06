@@ -158,15 +158,6 @@ _read / write_
 
 
 
-##### [decodeInt8](../package-fidl_fidl/Decoder/decodeInt8.md)(int offset) int
-
-
-
-  
-
-
-
-
 ##### [decodeInt16](../package-fidl_fidl/Decoder/decodeInt16.md)(int offset) int
 
 
@@ -194,7 +185,7 @@ _read / write_
 
 
 
-##### [decodeUint8](../package-fidl_fidl/Decoder/decodeUint8.md)(int offset) int
+##### [decodeInt8](../package-fidl_fidl/Decoder/decodeInt8.md)(int offset) int
 
 
 
@@ -222,6 +213,15 @@ _read / write_
 
 
 ##### [decodeUint64](../package-fidl_fidl/Decoder/decodeUint64.md)(int offset) int
+
+
+
+  
+
+
+
+
+##### [decodeUint8](../package-fidl_fidl/Decoder/decodeUint8.md)(int offset) int
 
 
 
