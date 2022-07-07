@@ -791,6 +791,9 @@ available, please refer to the BlendMode enum.</p>
 coordinate space that the image occupies. This combined with the global translation of the
 transform it is attached to determines the size and location of where the content is
 rendered on the display.</p>
+<p>If this method is not called, the default image destination size is the width and height set
+at ImageProperties from <a class='link' href='#CreateImage'>CreateImage</a>. The destination size will be affected by scaling if
+<a class='link' href='#SetScale'>SetScale</a> is used on the attached Transform or its parents.</p>
 
 #### Request {#Flatland.SetImageDestinationSize_Request}
 
@@ -845,6 +848,8 @@ on non-image content, or to sample a region outside of the texel space of the im
 other words, the region specifed by <a class='link' href='#rect'>rect</a> must not exceed the ranges (0, image_width) and
 (0, image_height). If (rect.x + rect.width &gt; image_width) or (rect.y + rect.height &gt;
 image_height) or if any of the values are negative, this will result in an error.</p>
+<p>If this method is not called, the default sample region is the rectangle with origin at
+(0, 0) and width and height set at ImageProperties from <a class='link' href='#CreateImage'>CreateImage</a>.</p>
 
 #### Request {#Flatland.SetImageSampleRegion_Request}
 
@@ -1085,7 +1090,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=909)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=916)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
