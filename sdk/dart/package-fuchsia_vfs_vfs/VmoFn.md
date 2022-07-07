@@ -13,7 +13,7 @@
 
 
 
-    [Vmo](../zircon/Vmo-class.md)? VmoFn = [Vmo](../zircon/Vmo-class.md)? Function()
+    [Vmo](../zircon/Vmo-class.md) VmoFn = [Vmo](../zircon/Vmo-class.md) Function()
 
 
 
@@ -23,7 +23,7 @@
 ## Implementation
 
 ```dart
-typedef VmoFn = Vmo? Function();
+typedef VmoFn = Vmo Function();
 ```
 
 

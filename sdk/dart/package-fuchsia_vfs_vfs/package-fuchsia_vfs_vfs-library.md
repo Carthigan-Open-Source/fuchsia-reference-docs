@@ -130,7 +130,7 @@ used to serve connection over <code>request</code>.
 
 
 
-    ##### [VmoFn](../package-fuchsia_vfs_vfs/VmoFn.md) = [Vmo](../zircon/Vmo-class.md)? Function()
+    ##### [VmoFn](../package-fuchsia_vfs_vfs/VmoFn.md) = [Vmo](../zircon/Vmo-class.md) Function()
     
 
 

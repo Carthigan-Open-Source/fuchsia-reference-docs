@@ -27,7 +27,7 @@ _override_
 ```dart
 @override
 ConnectionInfo describe2(ConnectionInfoQuery query) {
-  var vmo = _getVmoForDescription();
+  final vmo = _getVmo();
   if (vmo != null) {
     return ConnectionInfo(
         representation: Representation.withMemory(MemoryInfo(

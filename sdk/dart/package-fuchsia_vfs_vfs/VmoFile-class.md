@@ -112,6 +112,15 @@ _inherited_
 
 
 
+##### [getBackingMemory](../package-fuchsia_vfs_vfs/VmoFile/getBackingMemory.md)(dynamic flags) [Vmo](../zircon/Vmo-class.md)
+
+
+
+  
+_override_
+
+
+
 ##### [inodeNumber](../package-fuchsia_vfs_vfs/PseudoFile/inodeNumber.md)() int
 
 

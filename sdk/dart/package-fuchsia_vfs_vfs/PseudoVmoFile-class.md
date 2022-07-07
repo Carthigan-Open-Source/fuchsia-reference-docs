@@ -17,7 +17,7 @@ from a <a href="../zircon/Vmo-class.md">Vmo</a> dynamically produced by a suppli
 <p>Each FIDL connection to a <a href="../package-fuchsia_vfs_vfs/PseudoVmoFile-class.md">PseudoVmoFile</a> calls the supplied callback once
 and reads the content of the produced <a href="../zircon/Vmo-class.md">Vmo</a> into a buffer. Therefore,
 connection order is important.</p>
-<p>Reads on each connection are seperately buffered.</p>
+<p>Reads on each connection are separately buffered.</p>
 
 
 
@@ -37,7 +37,7 @@ connection order is important.</p>
 
 ## Constructors
 
-[PseudoVmoFile.readOnly](../package-fuchsia_vfs_vfs/PseudoVmoFile/PseudoVmoFile.readOnly.md) ([VmoFn](../package-fuchsia_vfs_vfs/VmoFn.md)? _vmoFn)
+[PseudoVmoFile.readOnly](../package-fuchsia_vfs_vfs/PseudoVmoFile/PseudoVmoFile.readOnly.md) ([VmoFn](../package-fuchsia_vfs_vfs/VmoFn.md) _vmoFn)
 
 Constructor for read-only <a href="../zircon/Vmo-class.md">Vmo</a>   
 
@@ -109,6 +109,15 @@ _override_
 Filter flags when <code>OpenFlags.nodeReference</code> is passed.
 This will maintain compatibility with c++ layer.  
 _inherited_
+
+
+
+##### [getBackingMemory](../package-fuchsia_vfs_vfs/PseudoVmoFile/getBackingMemory.md)(dynamic flags) [Vmo](../zircon/Vmo-class.md)
+
+
+
+  
+_override_
 
 
 

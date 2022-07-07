@@ -2847,6 +2847,8 @@ toc:
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describe.md
     - title: describe2
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describe2.md
+    - title: getBackingMemory
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/getBackingMemory.md
     - title: inodeNumber
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/inodeNumber.md
     - title: type
@@ -2862,6 +2864,8 @@ toc:
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe.md
     - title: describe2
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe2.md
+    - title: getBackingMemory
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/getBackingMemory.md
   - title: RemoteDir
     path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir-class.md
     section:
@@ -2905,6 +2909,8 @@ toc:
       path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describe.md
     - title: describe2
       path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describe2.md
+    - title: getBackingMemory
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/getBackingMemory.md
   - title: Vnode
     path: /reference/dart/package-fuchsia_vfs_vfs/Vnode-class.md
     section:
