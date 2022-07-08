@@ -11471,7 +11471,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx profile memory [<command>] [<args>]
+Usage: ffx profile memory [--print-json-from-memory-monitor <print-json-from-memory-monitor>] [<command>] [<args>]
 
 Query memory related information
 
@@ -11481,6 +11481,10 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --print-json-from-memory-monitor
+                    outputs the json returned by memory_monitor. For debug
+                    purposes only, no garantee is made on the stability of the
+                    output of this command.
   --help            display usage information
 
 ```
