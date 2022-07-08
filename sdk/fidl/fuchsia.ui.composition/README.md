@@ -1312,6 +1312,46 @@ the VMO index of the buffer so that the server can reuse it in the future.</p>
         </tr>
 </table>
 
+## Screenshot {#Screenshot}
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=20)*
+<p>Collects the current graphical content of a display.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+### Take {#Screenshot.Take}
+
+<p>Collects the current graphical content of a display in a specified buffer <code>format</code> in the
+sRGB color space.</p>
+<p>Screenshot is taken immediately, populated with the display's content from the most recent
+VSYNC.</p>
+<p>If the client calls <a class='link' href='#Take'>Take</a> a second time before a first <a class='link' href='#Take'>Take</a> call returns, the server
+will close the Screenshot connection with a ZX_ERR_SHOULD_WAIT epitaph.</p>
+<p>If capture fails due to an internal error, the server will close the Screenshot connection
+with a ZX_ERR_INTERNAL epitaph.</p>
+
+#### Request {#Screenshot.Take_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ScreenshotTakeRequest'>ScreenshotTakeRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Screenshot.Take_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ScreenshotTakeResponse'>ScreenshotTakeResponse</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -1730,6 +1770,22 @@ successful call to GetNextFrame can be made.</p>
         </tr>
 </table>
 
+### ScreenshotFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ScreenshotFormat data-text="ScreenshotFormat"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=11)*
+<p>The different formats of Screenshot that can be requested.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="ScreenshotFormat.BGRA_RAW">
+<td><h3 id="ScreenshotFormat.BGRA_RAW" class="add-link hide-from-toc">BGRA_RAW</h3></td>
+            <td><code>0</code></td>
+            <td><p>The default format, requesting a tightly packed pixel data with 32 bit BGRA pixels.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
@@ -2065,6 +2121,57 @@ Allocator. Required.</p>
             </td>
             <td><p>The rotation to be applied to the stream of images. Optional; if absent no rotation is
 applied.</p>
+</td>
+        </tr>
+</table>
+
+### ScreenshotTakeRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotTakeRequest data-text="ScreenshotTakeRequest"}
+
+
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=32)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ScreenshotTakeRequest.format">
+<td><h3 id="ScreenshotTakeRequest.format" class="add-link hide-from-toc">1</h3></td>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#ScreenshotFormat'>ScreenshotFormat</a></code>
+            </td>
+            <td><p>Format of the requested screenshot.</p>
+</td>
+        </tr>
+</table>
+
+### ScreenshotTakeResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotTakeResponse data-text="ScreenshotTakeResponse"}
+
+
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=35)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ScreenshotTakeResponse.vmo">
+<td><h3 id="ScreenshotTakeResponse.vmo" class="add-link hide-from-toc">1</h3></td>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>CPU accessible read-only VMO that contains screenshot data. The server owns the VMO and
+may reuse for the next <a class='link' href='#Take'>Take</a>.</p>
+<p>Basic usage: After the client receives a VMO handle, to ensure data stability, it should
+finish reading the VMO before calling <a class='link' href='#Take'>Take</a> again. When finished reading, the client
+should drop the VMO handle.</p>
+<p>Advanced usage: To edit the data, or to persist it beyond the next <a class='link' href='#Take'>Take</a> call, the
+client should copy the data to a private VMO.</p>
+</td>
+        </tr>
+        <tr id="ScreenshotTakeResponse.size">
+<td><h3 id="ScreenshotTakeResponse.size" class="add-link hide-from-toc">2</h3></td>
+            <td><code>size</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
+            </td>
+            <td><p>Size of the screenshot in pixels.</p>
 </td>
         </tr>
 </table>
