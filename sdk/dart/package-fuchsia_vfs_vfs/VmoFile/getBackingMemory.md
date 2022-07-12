@@ -27,9 +27,11 @@ _override_
 ```dart
 @override
 Vmo getBackingMemory(VmoFlags flags) {
-  final vmo = _getVmo();
-  if (vmo != null) {
-    return vmo;
+  if (_sharingMode == VmoSharingMode.shareDuplicate) {
+    return _vmo.duplicate(ZX.RIGHTS_BASIC |
+        ZX.RIGHT_READ |
+        ZX.RIGHT_MAP |
+        ZX.RIGHT_GET_PROPERTY);
   }
   throw fidl.MethodException(ZX.ERR_NOT_SUPPORTED);
 }

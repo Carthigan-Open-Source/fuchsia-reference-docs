@@ -27,12 +27,6 @@ _override_
 ```dart
 @override
 ConnectionInfo describe2(ConnectionInfoQuery query) {
-  final vmo = _getVmo();
-  if (vmo != null) {
-    return ConnectionInfo(
-        representation: Representation.withMemory(MemoryInfo(
-            buffer: Range(vmo: vmo, offset: 0, size: vmo.getSize().size))));
-  }
   return ConnectionInfo(representation: Representation.withFile(FileInfo()));
 }
 ```

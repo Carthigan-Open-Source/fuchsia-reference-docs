@@ -27,9 +27,7 @@ _override_
 ```dart
 @override
 NodeInfo describe() {
-  final vmo = _getVmo();
-  return NodeInfo.withVmofile(
-      Vmofile(vmo: vmo, offset: 0, length: vmo.getSize().size));
+  return NodeInfo.withFile(FileObject());
 }
 ```
 

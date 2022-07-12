@@ -27,7 +27,8 @@ _override_
 ```dart
 @override
 Vmo getBackingMemory(VmoFlags flags) {
-  return _getVmo();
+  return _vmoFn().duplicate(
+      ZX.RIGHTS_BASIC | ZX.RIGHT_READ | ZX.RIGHT_MAP | ZX.RIGHT_GET_PROPERTY);
 }
 ```
 
