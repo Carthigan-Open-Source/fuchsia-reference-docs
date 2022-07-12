@@ -18,7 +18,8 @@ UnknownMethodException()
 ## Implementation
 
 ```dart
-const UnknownMethodException();
+const UnknownMethodException()
+    : super('UnknownMethodException', FidlErrorCode.fidlUnknownMethod);
 ```
 
 

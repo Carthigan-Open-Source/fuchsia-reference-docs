@@ -44,6 +44,7 @@
 - [StringType](../package-fidl_fidl/StringType-class.md)
 - [StructType](../package-fidl_fidl/StructType-class.md)
 - [TableType](../package-fidl_fidl/TableType-class.md)
+- [TransportErrType](../package-fidl_fidl/TransportErrType-class.md)
 - [UnionType](../package-fidl_fidl/UnionType-class.md)
 - [UnknownRawDataType](../package-fidl_fidl/UnknownRawDataType-class.md)
 - [VectorType](../package-fidl_fidl/VectorType-class.md)

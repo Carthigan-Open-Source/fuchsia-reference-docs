@@ -26,9 +26,9 @@ object.add(42); // Statically allowed, run-time error
 <p>This invalid code will invoke the <code>noSuchMethod</code> method
 of the integer <code>1</code> with an <code>Invocation</code> representing the
 <code>.add(42)</code> call and arguments (which then throws).</p>
-<p>Classes can override <a href="../../package-fidl_fidl/UnknownMethodException/noSuchMethod.md">noSuchMethod</a> to provide custom behavior
+<p>Classes can override <a href="../../package-fidl_fidl/TransportErr/noSuchMethod.md">noSuchMethod</a> to provide custom behavior
 for such invalid dynamic invocations.</p>
-<p>A class with a non-default <a href="../../package-fidl_fidl/UnknownMethodException/noSuchMethod.md">noSuchMethod</a> invocation can also
+<p>A class with a non-default <a href="../../package-fidl_fidl/TransportErr/noSuchMethod.md">noSuchMethod</a> invocation can also
 omit implementations for members of its interface.
 Example:</p>
 <pre class="language-dart"><code class="language-dart">class MockList&lt;T&gt; implements List&lt;T&gt; {

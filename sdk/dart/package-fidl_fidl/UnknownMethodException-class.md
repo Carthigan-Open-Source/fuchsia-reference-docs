@@ -14,6 +14,18 @@
 
 
 
+**Inheritance**
+
+- Object
+- [FidlError](../package-fidl_fidl/FidlError-class.md)
+- UnknownMethodException
+
+
+
+
+
+
+
 
 ## Constructors
 
@@ -24,7 +36,16 @@
 
 ## Properties
 
-##### [hashCode](../package-fidl_fidl/UnknownMethodException/hashCode.md) &#8594; int
+##### [code](../package-fidl_fidl/FidlError/code.md) &#8594; [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+
+
+
+  
+_final, inherited_
+
+
+
+##### [hashCode](../package-fidl_fidl/FidlError/hashCode.md) &#8594; int
 
 
 
@@ -33,7 +54,16 @@ _read-only, inherited_
 
 
 
-##### [runtimeType](../package-fidl_fidl/UnknownMethodException/runtimeType.md) &#8594; Type
+##### [message](../package-fidl_fidl/FidlError/message.md) &#8594; String
+
+
+
+  
+_final, inherited_
+
+
+
+##### [runtimeType](../package-fidl_fidl/FidlError/runtimeType.md) &#8594; Type
 
 
 
@@ -46,7 +76,7 @@ _read-only, inherited_
 
 ## Methods
 
-##### [noSuchMethod](../package-fidl_fidl/UnknownMethodException/noSuchMethod.md)(Invocation invocation) dynamic
+##### [noSuchMethod](../package-fidl_fidl/FidlError/noSuchMethod.md)(Invocation invocation) dynamic
 
 
 
@@ -55,12 +85,12 @@ _inherited_
 
 
 
-##### [toString](../package-fidl_fidl/UnknownMethodException/toString.md)() String
+##### [toString](../package-fidl_fidl/FidlError/toString.md)() String
 
 
 
 A string representation of this object.  
-_override_
+_inherited_
 
 
 
@@ -68,7 +98,7 @@ _override_
 
 ## Operators
 
-##### [operator ==](../package-fidl_fidl/UnknownMethodException/operator_equals.md)(Object other) bool
+##### [operator ==](../package-fidl_fidl/FidlError/operator_equals.md)(Object other) bool
 
 
 

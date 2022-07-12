@@ -480,6 +480,8 @@ toc:
     - heading: Constructors
     - title: FidlError
       path: /reference/dart/package-fidl_fidl/FidlError/FidlError.md
+    - title: FidlError.fromTransportErr
+      path: /reference/dart/package-fidl_fidl/FidlError/FidlError.fromTransportErr.md
     - heading: Methods
     - title: noSuchMethod
       path: /reference/dart/package-fidl_fidl/FidlError/noSuchMethod.md
@@ -552,22 +554,6 @@ toc:
       path: /reference/dart/package-fidl_fidl/FidlType/inlineSize.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/FidlType/runtimeType.md
-  - title: FidlUnrecognizedTransportErrorError
-    path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError-class.md
-    section:
-    - heading: Constructors
-    - title: FidlUnrecognizedTransportErrorError
-      path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError/FidlUnrecognizedTransportErrorError.md
-    - heading: Methods
-    - title: toString
-      path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError/toString.md
-    - heading: Properties
-    - title: code
-      path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError/code.md
-    - title: message
-      path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError/message.md
-    - title: transportErr
-      path: /reference/dart/package-fidl_fidl/FidlUnrecognizedTransportErrorError/transportErr.md
   - title: Float32Type
     path: /reference/dart/package-fidl_fidl/Float32Type-class.md
     section:
@@ -1330,6 +1316,17 @@ toc:
       path: /reference/dart/package-fidl_fidl/TableType/members.md
     - title: resource
       path: /reference/dart/package-fidl_fidl/TableType/resource.md
+  - title: TransportErrType
+    path: /reference/dart/package-fidl_fidl/TransportErrType-class.md
+    section:
+    - heading: Constructors
+    - title: TransportErrType
+      path: /reference/dart/package-fidl_fidl/TransportErrType/TransportErrType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/TransportErrType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/TransportErrType/encode.md
   - title: Uint16Type
     path: /reference/dart/package-fidl_fidl/Uint16Type-class.md
     section:
@@ -1458,18 +1455,6 @@ toc:
     - heading: Constructors
     - title: UnknownMethodException
       path: /reference/dart/package-fidl_fidl/UnknownMethodException/UnknownMethodException.md
-    - heading: Methods
-    - title: noSuchMethod
-      path: /reference/dart/package-fidl_fidl/UnknownMethodException/noSuchMethod.md
-    - title: operator ==
-      path: /reference/dart/package-fidl_fidl/UnknownMethodException/operator_equals.md
-    - title: toString
-      path: /reference/dart/package-fidl_fidl/UnknownMethodException/toString.md
-    - heading: Properties
-    - title: hashCode
-      path: /reference/dart/package-fidl_fidl/UnknownMethodException/hashCode.md
-    - title: runtimeType
-      path: /reference/dart/package-fidl_fidl/UnknownMethodException/runtimeType.md
   - title: UnknownRawData
     path: /reference/dart/package-fidl_fidl/UnknownRawData-class.md
     section:
@@ -1662,6 +1647,29 @@ toc:
       path: /reference/dart/package-fidl_fidl/InterfaceState/index.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/InterfaceState/runtimeType.md
+  - title: TransportErr
+    path: /reference/dart/package-fidl_fidl/TransportErr.md
+    section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/TransportErr/values-constant.md
+    - heading: Constructors
+    - title: TransportErr
+      path: /reference/dart/package-fidl_fidl/TransportErr/TransportErr.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/TransportErr/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/TransportErr/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/TransportErr/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/TransportErr/hashCode.md
+    - title: index
+      path: /reference/dart/package-fidl_fidl/TransportErr/index.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/TransportErr/runtimeType.md
   - title: WireFormat
     path: /reference/dart/package-fidl_fidl/WireFormat.md
     section:

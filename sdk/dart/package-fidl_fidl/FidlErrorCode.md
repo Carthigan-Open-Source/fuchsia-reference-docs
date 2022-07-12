@@ -266,7 +266,7 @@
 
 
 
-##### [fidlUnrecognizedTransportErr](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
+##### [fidlUnknownMethod](../package-fidl_fidl/FidlErrorCode.md) const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md)
 
 
 
