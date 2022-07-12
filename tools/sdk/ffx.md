@@ -1631,7 +1631,7 @@ Usage: ffx config env set <file> [-l <level>] [-b <build-dir>]
 set environment settings
 
 Positional Arguments:
-  file              path to the config file for the configruation level provided
+  file              path to the config file for the configuration level provided
 
 ```
 
