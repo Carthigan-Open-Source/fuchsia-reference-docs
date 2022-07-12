@@ -3389,6 +3389,17 @@ drivers_documentation:
   families: []
   manufacturer: Texas Instruments
   models:
+  - Tas5707
+  name: tas5707
+  path: //src/media/audio/drivers/codecs/tas5707
+  short_description: Texas Instruments 5707 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Texas Instruments
+  models:
   - Tas5720
   name: tas5720
   path: //src/media/audio/drivers/codecs/tas5720
