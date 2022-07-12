@@ -328,6 +328,31 @@ then this method returns nothing.</p>
         </tr>
 </table>
 
+### GetCurrentMacAddress {#DeviceExtra.GetCurrentMacAddress}
+
+<p>Returns the current MAC address being used for this device,
+which may differ from the static factory-assigned MAC address.</p>
+<p>This address is generally static, but may change when the
+device is re-associated to a different network or a factory
+reset is performed.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#DeviceExtra.GetCurrentMacAddress_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#DeviceExtra.GetCurrentMacAddress_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#MacAddress'>MacAddress</a></code>
+            </td>
+        </tr>
+</table>
+
 ### WatchIdentity {#DeviceExtra.WatchIdentity}
 
 <p>Observes changes to the current network identity.</p>
