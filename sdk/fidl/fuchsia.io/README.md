@@ -5989,12 +5989,12 @@ assign rights on the new connection based on one of these modes.</p>
         </tr>
 </table>
 
-### Vmofile [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Vmofile data-text="Vmofile"}
+### VmofileDeprecated [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#VmofileDeprecated data-text="VmofileDeprecated"}
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=38)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Vmofile.vmo">
+        <tr id="VmofileDeprecated.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -6003,7 +6003,7 @@ assign rights on the new connection based on one of these modes.</p>
 </td>
             <td>No default</td>
         </tr>
-        <tr id="Vmofile.offset">
+        <tr id="VmofileDeprecated.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
@@ -6012,7 +6012,7 @@ assign rights on the new connection based on one of these modes.</p>
 </td>
             <td>No default</td>
         </tr>
-        <tr id="Vmofile.length">
+        <tr id="VmofileDeprecated.length">
             <td><code>length</code></td>
             <td>
                 <code>uint64</code>
@@ -6281,7 +6281,7 @@ method until the requested lock can be acquired.</p>
 ### ConnectionInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ConnectionInfo data-text="ConnectionInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=11)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=10)*
 <p>Returns run-time information about a node that is specific to the
 current connection.</p>
 
@@ -6466,7 +6466,7 @@ We recommend client libraries to define a helper function like follows:</p>
 ### ConnectorInfo  {#ConnectorInfo data-text="ConnectorInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=37)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=36)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6475,7 +6475,7 @@ We recommend client libraries to define a helper function like follows:</p>
 ### DatagramSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DatagramSocketInfo data-text="DatagramSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=134)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=112)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6511,7 +6511,7 @@ We recommend client libraries to define a helper function like follows:</p>
 ### DeviceInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DeviceInfo data-text="DeviceInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=106)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=84)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6585,7 +6585,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### DirectoryInfo  {#DirectoryInfo data-text="DirectoryInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=44)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=43)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6594,7 +6594,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### FileInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileInfo data-text="FileInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=51)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=50)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6710,32 +6710,6 @@ This <code>id</code> should be unique among all entries of a directory.</p>
         </tr>
 </table>
 
-### MemoryInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#MemoryInfo data-text="MemoryInfo"}
-
-
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=86)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="MemoryInfo.buffer">
-<td><h3 id="MemoryInfo.buffer" class="add-link hide-from-toc">1</h3></td>
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
-            </td>
-            <td><p>Although a VMO is returned as a part of this structure, that VMO may
-back multiple files. To identify the logical portion of the VMO that
-represents the single file, offset and size are also supplied.</p>
-<p>If the range covers the entire VMO (i.e. the offset is zero and the
-length matches the size of the VMO), then all clients must receive a
-VMO with the same koid. This can be a duplicate of the same underlying
-page-aligned VMO.</p>
-<p>The rights on this VMO should correspond to the rights on the
-node connection.</p>
-</td>
-        </tr>
-</table>
-
 ### MutableNodeAttributes  {#MutableNodeAttributes data-text="MutableNodeAttributes"}
 
 
@@ -6766,7 +6740,7 @@ node connection.</p>
 ### PacketSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PacketSocketInfo data-text="PacketSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=160)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=138)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6784,7 +6758,7 @@ node connection.</p>
 ### RawSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RawSocketInfo data-text="RawSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=153)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=131)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6801,7 +6775,7 @@ node connection.</p>
 ### StreamSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StreamSocketInfo data-text="StreamSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=146)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=124)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6818,7 +6792,7 @@ node connection.</p>
 ### SynchronousDatagramSocketInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#SynchronousDatagramSocketInfo data-text="SynchronousDatagramSocketInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=127)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=105)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -6835,7 +6809,7 @@ node connection.</p>
 ### TtyInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TtyInfo data-text="TtyInfo"}
 
 
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=115)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=93)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -7242,11 +7216,11 @@ node connection.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="NodeInfo.vmofile">
-<td><h3 id="NodeInfo.vmofile" class="add-link hide-from-toc">5</h3></td>
-            <td><code>vmofile</code></td>
+        <tr id="NodeInfo.vmofile_deprecated">
+<td><h3 id="NodeInfo.vmofile_deprecated" class="add-link hide-from-toc">5</h3></td>
+            <td><code>vmofile_deprecated</code></td>
             <td>
-                <code><a class='link' href='#Vmofile'>Vmofile</a></code>
+                <code><a class='link' href='#VmofileDeprecated'>VmofileDeprecated</a></code>
             </td>
             <td><p>The connection composes <a class='link' href='#File'>File</a>. Its implementation is backed by a VMO.</p>
 </td>
@@ -7327,7 +7301,7 @@ it.</p>
 </table>
 
 ### Representation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Representation data-text="Representation"}
-*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=29)*
+*Defined in [fuchsia.io/connection-info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/connection-info.fidl;l=28)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Representation.connector">
@@ -7367,21 +7341,8 @@ connection speaks the <a class='link' href='#File'>File</a> protocol.</p>
 <p>See <a class='link' href='#NodeProtocols.FILE'>NodeProtocols.FILE</a>.</p>
 </td>
         </tr>
-        <tr id="Representation.memory">
-<td><h3 id="Representation.memory" class="add-link hide-from-toc">4</h3></td>
-            <td><code>memory</code></td>
-            <td>
-                <code><a class='link' href='#MemoryInfo'>MemoryInfo</a></code>
-            </td>
-            <td><p>Auxiliary data for the memory object representation of a node.
-The node is a file which is represented as a VMO.
-The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
-connection speaks the <a class='link' href='#Memory'>Memory</a> protocol.</p>
-<p>See <a class='link' href='#NodeProtocols.MEMORY'>NodeProtocols.MEMORY</a>.</p>
-</td>
-        </tr>
         <tr id="Representation.device">
-<td><h3 id="Representation.device" class="add-link hide-from-toc">5</h3></td>
+<td><h3 id="Representation.device" class="add-link hide-from-toc">4</h3></td>
             <td><code>device</code></td>
             <td>
                 <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
@@ -7393,7 +7354,7 @@ remove it.</p>
 </td>
         </tr>
         <tr id="Representation.tty">
-<td><h3 id="Representation.tty" class="add-link hide-from-toc">6</h3></td>
+<td><h3 id="Representation.tty" class="add-link hide-from-toc">5</h3></td>
             <td><code>tty</code></td>
             <td>
                 <code><a class='link' href='#TtyInfo'>TtyInfo</a></code>
@@ -7402,7 +7363,7 @@ remove it.</p>
 <p><b>DEPRECATED </b>- tty functionalities may be covered by a tty service</p></td>
         </tr>
         <tr id="Representation.synchronous_datagram_socket">
-<td><h3 id="Representation.synchronous_datagram_socket" class="add-link hide-from-toc">7</h3></td>
+<td><h3 id="Representation.synchronous_datagram_socket" class="add-link hide-from-toc">6</h3></td>
             <td><code>synchronous_datagram_socket</code></td>
             <td>
                 <code><a class='link' href='#SynchronousDatagramSocketInfo'>SynchronousDatagramSocketInfo</a></code>
@@ -7412,7 +7373,7 @@ remove it.</p>
 </td>
         </tr>
         <tr id="Representation.datagram_socket">
-<td><h3 id="Representation.datagram_socket" class="add-link hide-from-toc">8</h3></td>
+<td><h3 id="Representation.datagram_socket" class="add-link hide-from-toc">7</h3></td>
             <td><code>datagram_socket</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocketInfo'>DatagramSocketInfo</a></code>
@@ -7422,7 +7383,7 @@ remove it.</p>
 </td>
         </tr>
         <tr id="Representation.stream_socket">
-<td><h3 id="Representation.stream_socket" class="add-link hide-from-toc">9</h3></td>
+<td><h3 id="Representation.stream_socket" class="add-link hide-from-toc">8</h3></td>
             <td><code>stream_socket</code></td>
             <td>
                 <code><a class='link' href='#StreamSocketInfo'>StreamSocketInfo</a></code>
@@ -7432,7 +7393,7 @@ remove it.</p>
 </td>
         </tr>
         <tr id="Representation.raw_socket">
-<td><h3 id="Representation.raw_socket" class="add-link hide-from-toc">10</h3></td>
+<td><h3 id="Representation.raw_socket" class="add-link hide-from-toc">9</h3></td>
             <td><code>raw_socket</code></td>
             <td>
                 <code><a class='link' href='#RawSocketInfo'>RawSocketInfo</a></code>
@@ -7442,7 +7403,7 @@ remove it.</p>
 </td>
         </tr>
         <tr id="Representation.packet_socket">
-<td><h3 id="Representation.packet_socket" class="add-link hide-from-toc">11</h3></td>
+<td><h3 id="Representation.packet_socket" class="add-link hide-from-toc">10</h3></td>
             <td><code>packet_socket</code></td>
             <td>
                 <code><a class='link' href='#PacketSocketInfo'>PacketSocketInfo</a></code>
@@ -7797,16 +7758,6 @@ The connection will speak the <a class='link' href='#Directory'>Directory</a> pr
             <td>4</td>
             <td><p>The file representation of a node.
 The connection will speak the <a class='link' href='#File'>File</a> protocol.</p>
-</td>
-        </tr>
-        <tr id="NodeProtocols.MEMORY">
-<td><h3 id="NodeProtocols.MEMORY" class="add-link hide-from-toc">MEMORY</h3></td>
-            <td>8</td>
-            <td><p>The memory representation of a node. A memory object is a file whose
-contents are explicitly backed by some VMO.
-The connection will speak the <a class='link' href='#Memory'>Memory</a> protocol, and
-<a class='link' href='#Representation'>Representation</a> would contain a <a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a> object
-representing the contents of the file.</p>
 </td>
         </tr>
         <tr id="NodeProtocols.DEVICE">
