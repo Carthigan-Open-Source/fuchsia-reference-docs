@@ -3284,6 +3284,7 @@ drivers_documentation:
   - S905D2
   - T931
   - S905D3
+  - A5
   name: aml-g12-pdm
   path: //src/media/audio/drivers/aml-g12-pdm
   short_description: AMLogic g12 audio subsystem PDM driver
