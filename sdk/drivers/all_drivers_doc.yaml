@@ -3772,6 +3772,20 @@ drivers_documentation:
   short_description: GPIO lights core driver
   supported_system_configurations: []
 - areas:
+  - Light
+  families:
+  - Lp
+  manufacturer: Texas Instruments
+  models:
+  - Lp5018
+  - Lp5024
+  - Lp5030
+  - Lp5036
+  name: lp50xx-light
+  path: //src/ui/light/drivers/lp50xx-light
+  short_description: Texas Instruments Lp LED driver
+  supported_system_configurations: []
+- areas:
   - Connectivity
   - Ethernet
   families: []
