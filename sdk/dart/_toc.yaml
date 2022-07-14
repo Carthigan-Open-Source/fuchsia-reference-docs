@@ -2552,6 +2552,8 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/useFlatland.md
     - title: usePointerInjection
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/usePointerInjection.md
+    - title: usePointerInjection2
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/usePointerInjection2.md
     - title: viewHolderToken
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/viewHolderToken.md
     - title: viewRef
@@ -2616,6 +2618,8 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/deregister.md
     - title: destroyView
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/destroyView.md
+    - title: dispatchPointerEvent
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/dispatchPointerEvent.md
     - title: noSuchMethod
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/noSuchMethod.md
     - title: operator ==
