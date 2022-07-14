@@ -150,11 +150,6 @@ __Options:__
       The log verbosity.  Legal values are "info", "warning", "error", "fatal",
       or a number, starting from 0. Extra verbosity comes with lower levels.
 
-  --quit-agent-on-exit
-      Will send a quit message to a connected debug agent in order for it to
-      shutdown. This is so that fidlcat doesn't leak unwanted debug agents on
-      "on-the-fly" debugging sessions.
-
   --remote-job-id
       The koid of a remote job for which we want to monitor all the processes.
       Can be provided multiple times for multiple jobs.

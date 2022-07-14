@@ -82,11 +82,6 @@ Options
       Disables automatically attaching to all processes found in Process Limbo
       upon successful connection.
 
-  --quit-agent-on-exit
-      Will send a quit message to a connected debug agent in order for it to
-      shutdown. This is so that zxdb doesn't leak unwanted debug agents on
-      "on-the-fly" debugging sessions.
-
   --run=<program>
   -r <program>
       Attempts to run a binary in the target system. The debugger must be
