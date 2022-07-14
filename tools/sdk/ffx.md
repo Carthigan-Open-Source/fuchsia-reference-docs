@@ -3950,7 +3950,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--no-symbols] [--select <select...>] [--spam-list-path <spam-list-path>] [<command>] [<args>]
+Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--no-symbols] [--select <select...>] [--spam-list-path <spam-list-path>] [--disable-spam-filter] [<command>] [<args>]
 
 Display logs from a target device
 
@@ -3995,9 +3995,11 @@ __Options:__
                     logging session. Specify using the format
                     <component-selector>#<log-level>, with level as one of
                     FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated.
-  --spam-list-path  if provided, enable log spam filtering
-                    TODO(fxbug.dev/102481): Support disabling spamfilter and
-                    default path.
+  --spam-list-path  if provided, overrides the default log spam list path that's
+                    optionally specified in FFX config under the
+                    "log_cmd.spam_filepath" key.
+  --disable-spam-filter
+                    if set, disable log spam filtering
   --help            display usage information
 
 ```
