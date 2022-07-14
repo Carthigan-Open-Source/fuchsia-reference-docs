@@ -1734,15 +1734,6 @@ drivers_documentation:
   short_description: Virtio emulation entropy driver
   supported_system_configurations: []
 - areas:
-  - Misc
-  families: []
-  manufacturer: ''
-  models: []
-  name: virtio_socket
-  path: //src/devices/misc/drivers/virtio-socket
-  short_description: Virtio emulation socket driver
-  supported_system_configurations: []
-- areas:
   - ML
   families: []
   manufacturer: AMLogic
