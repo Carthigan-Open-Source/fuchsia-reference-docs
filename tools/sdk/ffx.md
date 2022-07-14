@@ -3551,7 +3551,8 @@ __Options:__
   --engine          emulation engine to use for this instance. Allowed values
                     are "femu" which is based on Android Emulator, and "qemu"
                     which uses the version of Qemu packaged with Fuchsia.
-                    Default is "femu".
+                    Default is "femu". This can be overridden by running `ffx
+                    config set emu.engine <type>`.
   --gpu             GPU acceleration mode. Allowed values are "host", "guest",
                     "swiftshader_indirect", or "auto". Default is "auto". Note:
                     this is unused when using the "qemu" engine type. See
