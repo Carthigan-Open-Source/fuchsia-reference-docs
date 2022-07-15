@@ -1536,24 +1536,6 @@ that explains what is happening visually while there is no dialogue.</p>
         </tr>
 </table>
 
-### AudioInput  {#AudioInput data-text="AudioInput"}
-
-
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=79)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="AudioInput.muted">
-<td><h3 id="AudioInput.muted" class="add-link hide-from-toc">1</h3></td>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether the audio input is muted. Takes into consideration the hardware state.</p>
-</td>
-        </tr>
-</table>
-
 ### AudioSettings  {#AudioSettings data-text="AudioSettings"}
 
 
@@ -1569,15 +1551,6 @@ that explains what is happening visually while there is no dialogue.</p>
             </td>
             <td><p>Contains the volume setting for all audio stream settings. There should only be
 one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
-</td>
-        </tr>
-        <tr id="AudioSettings.input">
-<td><h3 id="AudioSettings.input" class="add-link hide-from-toc">2</h3></td>
-            <td><code>input</code></td>
-            <td>
-                <code><a class='link' href='#AudioInput'>AudioInput</a></code>
-            </td>
-            <td><p>To be deprecated in favor of fuchsia.settings.InputDeviceSettings.</p>
 </td>
         </tr>
 </table>
