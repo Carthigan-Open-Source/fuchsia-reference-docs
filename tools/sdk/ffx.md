@@ -13154,7 +13154,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx setui audio [-t <stream>] [-s <source>] [-l <level>] [-v <volume-muted>] [-m <input-muted>]
+Usage: ffx setui audio [-t <stream>] [-s <source>] [-l <level>] [-v <volume-muted>]
 
 get or set audio settings
 
@@ -13172,7 +13172,6 @@ __Options:__
   -l, --level       the volume level specified as a float in the range [0, 1]
   -v, --volume-muted
                     whether or not the volume is muted
-  -m, --input-muted whether or not the input, e.g. microphone, is muted
   --help            display usage information
 
 ```
