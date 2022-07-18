@@ -713,7 +713,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component doctor <moniker>
+Usage: ffx component doctor <moniker> [-p]
 
 Perform diagnostic checks on a component at runtime.
 
@@ -726,6 +726,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -p, --plain       whether or not to display the output without color and
+                    wrapping.
   --help            display usage information
 
 Examples:
