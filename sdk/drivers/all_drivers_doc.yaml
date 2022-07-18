@@ -234,6 +234,19 @@ drivers_documentation:
   short_description: Sony IMX227 image sensor driver
   supported_system_configurations: []
 - areas:
+  - Media
+  - Camera
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb_video
+  path: //src/camera/drivers/usb_video
+  short_description: USB UVC driver
+  supported_system_configurations: []
+- areas:
   - Bluetooth
   - Connectivity
   - Test
