@@ -12479,7 +12479,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny verify [--depfile <depfile>] [--stamp <stamp>] <command> [<args>]
+Usage: ffx scrutiny verify [--depfile <depfile>] [--stamp <stamp>] [--tmp-dir <tmp-dir>] <command> [<args>]
 
 Verify the build
 
@@ -12492,6 +12492,7 @@ __Options:__
   --depfile         path to depfile that gathers dependencies during execution.
   --stamp           path to stamp file to write to if and only if verification
                     succeeds.
+  --tmp-dir         path to directory to use for temporary files.
   --help            display usage information
 
 ```
