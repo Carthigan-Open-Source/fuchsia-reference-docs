@@ -13021,7 +13021,6 @@ __Commands:__
   do_not_disturb    get or set DnD settings
   factory_reset     get or set factory reset settings
   input             get or set input settings
-  input2            get or set input settings
   intl              get or set internationalization settings
   keyboard          get or set keyboard settings
   light             get or set light settings
@@ -13260,30 +13259,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage: ffx setui input [-t <device-type>] [-n <name>] [-s <state>]
-
-get or set input settings
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -t, --device-type the type of input device. Valid options are camera and
-                    microphone
-  -n, --name        the name of the device. Must be unique within a device type
-  -s, --state       the device state flags, pass a comma separated string of the
-                    values available, active, muted, disabled and error. E.g.
-                    "-s available,active"
-  --help            display usage information
-
-```
-
-### input2
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx setui input2 [-t <device-type>] [-n <name>] [-s <state>]
 
 get or set input settings
 
