@@ -653,7 +653,8 @@ call will still succeed, but the light's value may not change.</p>
 given name. Returns immediately on first call; subsequent calls return
 when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
-will be closed.</p>
+will be closed. If the failure is due to an invalid light group name,
+the channel will be closed with a NOT_FOUND epitaph.</p>
 
 #### Request {#Light.WatchLightGroup_Request}
 
@@ -973,7 +974,7 @@ generated per second.</p>
 &lt;EMPTY&gt;
 
 ### Light_SetLightGroupValues_Response  {#Light_SetLightGroupValues_Response data-text="Light_SetLightGroupValues_Response"}
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=117)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=118)*
 
 &lt;EMPTY&gt;
 
@@ -2430,7 +2431,7 @@ INVALID_VALUE.</p>
 </table>
 
 ### Light_SetLightGroupValues_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_SetLightGroupValues_Result data-text="Light_SetLightGroupValues_Result"}
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=117)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=118)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Light_SetLightGroupValues_Result.response">
