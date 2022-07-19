@@ -744,7 +744,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component explore <moniker>
+Usage: ffx component explore <moniker> [--tools <tools>]
 
 Spawns a dash process scoped to a component instance.
 
@@ -757,6 +757,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --tools           URL of a tools package to include
   --help            display usage information
 
 Examples:
