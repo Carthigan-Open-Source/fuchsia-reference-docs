@@ -2449,6 +2449,16 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: parent_device
+  path: //src/devices/tests/driver-multiname-test
+  short_description: Test driver for DriverTestRealm
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: child
   path: //src/devices/tests/driver-runtime
   short_description: Driver Framework driver runtime test driver
