@@ -2681,8 +2681,14 @@ should not return more than necessary.</li>
 
 ### GetBackingMemory {#File.GetBackingMemory}
 
-<p>Acquires a <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a> representing this file, if
-there is one, with the requested access rights.</p>
+<p>Acquires a <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a> representing this file, if there is one,
+with the requested access rights.</p>
+<p>Implementations are not required to implement files backed by VMOs so
+this request may fail. Additionally, implementations may only support
+a certain subset of the flags. Clients should be prepared with fallback
+behavior if this request fails.</p>
+<p>If a client specifies neither <code>PRIVATE_CLONE</code> nor <code>SHARED_BUFFER</code>, the
+implementation is free to choose the semantics of the returned VMO.</p>
 <ul>
 <li>request <code>flags</code> a <a class='link' href='#VmoFlags'>VmoFlags</a> indicating the desired mode of access.</li>
 </ul>
@@ -3531,8 +3537,14 @@ should not return more than necessary.</li>
 
 ### GetBackingMemory {#File2.GetBackingMemory}
 
-<p>Acquires a <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a> representing this file, if
-there is one, with the requested access rights.</p>
+<p>Acquires a <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a> representing this file, if there is one,
+with the requested access rights.</p>
+<p>Implementations are not required to implement files backed by VMOs so
+this request may fail. Additionally, implementations may only support
+a certain subset of the flags. Clients should be prepared with fallback
+behavior if this request fails.</p>
+<p>If a client specifies neither <code>PRIVATE_CLONE</code> nor <code>SHARED_BUFFER</code>, the
+implementation is free to choose the semantics of the returned VMO.</p>
 <ul>
 <li>request <code>flags</code> a <a class='link' href='#VmoFlags'>VmoFlags</a> indicating the desired mode of access.</li>
 </ul>
@@ -5451,7 +5463,7 @@ implementations should leave the corresponding field absent.</p>
 &lt;EMPTY&gt;
 
 ### File2_GetBackingMemory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Response data-text="File2_GetBackingMemory_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=202)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=231)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6129,7 +6141,7 @@ connections to never exceed that of its containing directory connection.</p>
 ### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin data-text="SeekOrigin"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=210)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=239)*
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
 <p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
 
@@ -6900,7 +6912,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 </table>
 
 ### File2_GetBackingMemory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Result data-text="File2_GetBackingMemory_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=202)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=231)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_GetBackingMemory_Result.response">
@@ -7465,7 +7477,7 @@ Type: <code>uint64</code>
 ### FileSignal [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileSignal}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=225)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=254)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7978,7 +7990,7 @@ object is not a directory.</p>
 ### VmoFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VmoFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=181)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=189)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -8003,18 +8015,36 @@ Type: <code>uint32</code>
         <tr id="VmoFlags.PRIVATE_CLONE">
 <td><h3 id="VmoFlags.PRIVATE_CLONE" class="add-link hide-from-toc">PRIVATE_CLONE</h3></td>
             <td>65536</td>
-            <td><p>Require a copy-on-write clone of the underlying VMO.
-The request should fail if the VMO cannot be cloned.
-May not be supplied with <code>SHARED_BUFFER</code>.</p>
+            <td><p>Require a copy-on-write clone of the underlying VMO. The request
+should fail if the VMO cannot be cloned. May not be supplied
+with <code>SHARED_BUFFER</code>.</p>
+<p>A private clone uses at least the guarantees of the
+<code>ZX_VMO_CHILD_SNAPSHOT_AT_LEAST_ON_WRITE</code> flag to
+<code>zx_vmo_create_child()</code>. This means that the returned VMO will
+be copy-on-write (if <code>WRITE</code> is requested) but that it may or
+may not reflect subsequent content changes to the underlying
+file. The returned VMO will not reflect size changes to the
+file. These semantics match those of the POSIX <code>mmap()</code>
+<code>MAP_PRIVATE</code> flag.</p>
+<p>In some cases, clients requiring a guaranteed snapshot of the
+file can use <code>SHARED_BUFFER</code> and then use
+<code>zx_vmo_create_child()</code> with <code>ZX_VMO_CHILD_SNAPSHOT</code>. However,
+in addition to cases where the implementation can't return a
+<code>SHARED_BUFFER</code>, creating a full snapshot will fail if the VMO
+is attached to the pager. Since most filesystems will use the
+paging system, the full snapshot approach should only be used in
+specific cases where the client is talking to a known server.</p>
 </td>
         </tr>
         <tr id="VmoFlags.SHARED_BUFFER">
 <td><h3 id="VmoFlags.SHARED_BUFFER" class="add-link hide-from-toc">SHARED_BUFFER</h3></td>
             <td>131072</td>
-            <td><p>Require an exact (non-cloned) handle to the underlying VMO.
-All clients using this flag would get a VMO with the same koid.
-The request should fail if a handle to the exact VMO cannot be returned.
-May not be supplied with <code>PRIVATE_CLONE</code>.</p>
+            <td><p>Require an exact (non-cloned) handle to the underlying VMO. All
+clients using this flag would get a VMO with the same koid, and
+this VMO will reflect content and size changes as they are made
+to the underlying file.</p>
+<p>The request should fail if a handle to the exact VMO cannot be
+returned. May not be supplied with <code>PRIVATE_CLONE</code>.</p>
 </td>
         </tr>
 </table>
