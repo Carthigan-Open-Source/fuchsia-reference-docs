@@ -744,7 +744,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component explore <moniker> [--tools <tools>]
+Usage: ffx component explore <moniker> [--tools <tools>] [-c <command>]
 
 Spawns a dash process scoped to a component instance.
 
@@ -758,10 +758,11 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --tools           URL of a tools package to include
+  -c, --command     optional command to execute
   --help            display usage information
 
 Examples:
-  To explore the Archivist instance:
+  To explore the Archivist instance interactively:
   
   > ffx component explore /bootstrap/archivist
   $ ls
@@ -773,6 +774,12 @@ Examples:
   svc
   $ exit
   Connection to terminal closed
+  
+  To run a command directly from the command line:
+  > ffx component explore /bootstrap/archivist -c 'printenv'
+  PATH=/bin:/ns/pkg/bin
+  PWD=/
+  
 
 Notes:
   The environment may contain the following directories of the explored instance:
