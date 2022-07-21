@@ -996,7 +996,10 @@ floating point values: https://en.wikipedia.org/wiki/Normal_number_%28computing%
 ### SetSolidFill {#Flatland.SetSolidFill}
 
 <p>Defines the color and size of a filled rect. |rect_id| must refer to content that
-was created via a call to CreateFilledRect. The color is not premultiplied.</p>
+was created via a call to CreateFilledRect. The color is not premultiplied. Color values
+must be within the range [0,1] inclusive, and normal 32-bit
+floating point values: https://en.wikipedia.org/wiki/Normal_number_%28computing%29. Values
+that do not conform to these specifications will cause the channel to close.</p>
 
 #### Request {#Flatland.SetSolidFill_Request}
 
@@ -1090,7 +1093,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=916)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=919)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
