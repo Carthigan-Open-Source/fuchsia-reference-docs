@@ -14367,9 +14367,8 @@ __Options:__
   -b, --product-bundle
                     optional product bundle name
   --oem-stage       oem staged file - can be supplied multiple times
-  --authorized-keys path to authorized keys file - will default to the value
-                    configured for `ssh.pub` key in ffx config. If the file does
-                    not exist, it will be created.
+  --authorized-keys path to authorized keys file - will default to the `ssh.pub`
+                    key in ffx config
   --no-bootloader-reboot
                     the device should not reboot after bootloader images are
                     flashed
