@@ -3120,6 +3120,17 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Display
+  families:
+  - Tiger Lake
+  manufacturer: Intel
+  models: []
+  name: intel-i915-tgl
+  path: //src/graphics/display/drivers/intel-i915-tgl
+  short_description: PCI Intel display and GPU core driver (temporary fork for Tiger
+    Lake enablement
+  supported_system_configurations: []
+- areas:
+  - Display
   families: []
   manufacturer: AMD
   models:
