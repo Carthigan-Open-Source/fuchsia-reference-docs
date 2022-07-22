@@ -16261,7 +16261,6 @@ __Commands:__
   iface             Create, destroy, and query the states of WLAN interfaces.
   client            Controls a WLAN client interface.
   ap                Controls a WLAN AP interface.
-  mesh              Controls a WLAN mesh interface.
 
 ```
 
@@ -16646,93 +16645,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -i, --iface       iface ID to query status on.
-  --help            display usage information
-
-```
-
-#### mesh
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx wlan dev mesh <command> [<args>]
-
-Controls a WLAN mesh interface.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  join              Joins a mesh
-  leave             Leaves a mesh
-  paths             Retrieves mesh paths
-
-```
-
-##### join
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx wlan dev mesh join [-i <iface>] -m <mesh-id> -c <channel>
-
-Joins a mesh
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -i, --iface       interface ID to join mesh on
-  -m, --mesh-id     WLAN mesh ID to join
-  -c, --channel     channel to start AP on
-  --help            display usage information
-
-```
-
-##### leave
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx wlan dev mesh leave [-i <iface>]
-
-Leaves a mesh
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -i, --iface       interface ID that should leave a mesh
-  --help            display usage information
-
-```
-
-##### paths
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx wlan dev mesh paths [-i <iface>]
-
-Retrieves mesh paths
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -i, --iface       interface ID for which mesh paths will be queried
   --help            display usage information
 
 ```
