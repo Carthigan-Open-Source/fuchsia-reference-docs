@@ -148,6 +148,17 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: acpi-lid
+  path: //src/devices/acpi/drivers/acpi-lid
+  short_description: ACPI lid driver
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
   name: acpi-pwrsrc
   path: //src/devices/acpi/drivers/acpi-pwrsrc
   short_description: ACPI power driver
