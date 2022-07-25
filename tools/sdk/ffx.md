@@ -3523,7 +3523,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--reuse] [-s <startup-timeout>] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--edit] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--reuse] [-s <startup-timeout>] [-V]
 
 Start the Fuchsia emulator.
 
@@ -3558,6 +3558,8 @@ __Options:__
   --dry-run         sets up the emulation, but doesn't start the emulator. The
                     command line arguments that the current configuration
                     generates will be printed to stdout for review.
+  --edit            open the user's default editor to modify the command line
+                    flags for the emulator.
   --engine          emulation engine to use for this instance. Allowed values
                     are "femu" which is based on Android Emulator, and "qemu"
                     which uses the version of Qemu packaged with Fuchsia.
