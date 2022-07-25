@@ -408,7 +408,8 @@
 </tr>
 <tr>
     <td><a href="fuchsia.recovery.ui/index">fuchsia.recovery.ui</a></td>
-    <td></td>
+    <td> This library defines the interfaces for communicating with Recovery UI components
+</td>
 </tr>
 <tr>
     <td><a href="fuchsia.scenic.scheduling/index">fuchsia.scenic.scheduling</a></td>
