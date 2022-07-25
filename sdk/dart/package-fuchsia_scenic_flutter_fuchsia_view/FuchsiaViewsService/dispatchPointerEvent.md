@@ -29,7 +29,7 @@ Future<void> dispatchPointerEvent(
     {required int viewId,
     required PointerEvent pointer,
     int? viewRef}) async {
-  if (!_isValidPointerEvent(pointer)) {
+  if (!_hasFuchsiaEventPhase(pointer)) {
     return;
   }
 
@@ -64,9 +64,11 @@ Future<void> dispatchPointerEvent(
       y: y,
       phase: _getEventPhaseValue(phase),
       pointerId: ((pointer.device << 32) >> 32),
+      // `traceFlowId` and `pointer.pointer` are program specific nonces.
       traceFlowId: pointer.pointer,
       logicalWidth: window.width,
       logicalHeight: window.height,
+      timestamp: pointer.timeStamp.inMicroseconds * 1000,
       viewRef: viewRef);
 
   return platformViewChannel.invokeMethod(
