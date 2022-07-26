@@ -12531,7 +12531,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny verify bootfs --zbi <zbi> [--golden <golden...>]
+Usage: ffx scrutiny verify bootfs --zbi <zbi> [--golden <golden...>] [--golden-packages <golden-packages...>]
 
 Verifies list of files in bootfs embedded in ZBI image against a golden file
 
@@ -12545,6 +12545,8 @@ __Options:__
                     file that contains bootfs.
   --golden          absolute or working directory-relative path(s) to golden
                     file(s) for verifying bootfs paths.
+  --golden-packages absolute or working directory-relative path(s) to golden
+                    file(s) for verifying bootfs packages.
   --help            display usage information
 
 Examples:
