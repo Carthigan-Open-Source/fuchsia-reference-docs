@@ -1152,7 +1152,8 @@ Instead it is a name used for routing.</p>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>A rename of the capability, which can be set when routing to another</p>
+            <td><p>A rename of the capability, which can be set when routing to another
+component. This field is optional.</p>
 </td>
         </tr>
         <tr id="Directory.type">
@@ -1224,7 +1225,8 @@ is required.</p>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>A rename of the capability, which can be set when routing to another</p>
+            <td><p>A rename of the capability, which can be set when routing to another
+component. This field is optional.</p>
 </td>
         </tr>
         <tr id="Event.filter">
@@ -1254,7 +1256,8 @@ is required.</p>
             </td>
             <td><p>The name of the capability. This is usually the name of the FIDL
 protocol, e.g. <code>fuchsia.logger.LogSink</code>. If path is not set, the
-protocol will be installed in a target component's namespace at</p>
+protocol will be installed in a target component's namespace at
+<code>/svc/{name}</code>.</p>
 </td>
         </tr>
         <tr id="Protocol.as">
@@ -1263,7 +1266,8 @@ protocol will be installed in a target component's namespace at</p>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>A rename of the capability, which can be set when routing to another</p>
+            <td><p>A rename of the capability, which can be set when routing to another
+component. This field is optional.</p>
 </td>
         </tr>
         <tr id="Protocol.type">
@@ -1307,7 +1311,8 @@ leading slash and omit a trailing slash, e.g.
             </td>
             <td><p>The name of the capability. This is usually the name of the FIDL
 service, e.g. <code>fuchsia.echo.EchoService</code>. If path is not set, the
-service will be installed in a target component's namespace at</p>
+service will be installed in a target component's namespace at
+<code>/svc/{name}</code>.</p>
 </td>
         </tr>
         <tr id="Service.as">
@@ -1316,7 +1321,8 @@ service will be installed in a target component's namespace at</p>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>A rename of the capability, which can be set when routing to another</p>
+            <td><p>A rename of the capability, which can be set when routing to another
+component. This field is optional.</p>
 </td>
         </tr>
         <tr id="Service.path">
@@ -1357,7 +1363,8 @@ Instead it is a name used for routing.</p>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>A rename of the capability, which can be set when routing to another</p>
+            <td><p>A rename of the capability, which can be set when routing to another
+component. This field is optional.</p>
 </td>
         </tr>
         <tr id="Storage.path">
