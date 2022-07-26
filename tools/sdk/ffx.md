@@ -14623,12 +14623,12 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target remove <id>
+Usage: ffx target remove <name_or_addr>
 
 Make the daemon forget a specific target
 
 Positional Arguments:
-  id                name or IP of the target.
+  name_or_addr      name or IP address of the target.
 
 ```
 
