@@ -2860,6 +2860,15 @@ drivers_documentation:
   short_description: TPM core driver
   supported_system_configurations: []
 - areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models: []
+  name: tpm-lpc
+  path: //src/devices/tpm/drivers/tpm-lpc
+  short_description: TPM LPC Driver
+  supported_system_configurations: []
+- areas:
   - USB
   families: []
   manufacturer: AMLogic
