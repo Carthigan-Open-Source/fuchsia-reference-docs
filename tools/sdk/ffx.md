@@ -13742,7 +13742,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout blobfs-checkerboard <block_device> [-s <seed>] [-r <relay>] [-i <iterations>] [-f]
+Usage: ffx storage blackout blobfs-checkerboard <block_device> [-s <seed>] [-r <relay>] [-i <iterations>] [-f] [--bootserver]
 
 Run a power-failure test on blobfs with a checkerboard load pattern
 
@@ -13776,6 +13776,8 @@ __Options:__
   -f, --run-until-failure
                     run the test until a verification failure is detected, then
                     exit.
+  --bootserver      run a bootserver to serve netboot images to a device. This
+                    will only work in infra!
   --help            display usage information
 
 ```
@@ -13784,7 +13786,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout integration [-i <iterations>]
+Usage: ffx storage blackout integration [-i <iterations>] [--reboot] [--bootserver]
 
 Run a blackout e2e integration test
 
@@ -13796,6 +13798,12 @@ __Options:__
 
   -i, --iterations  run the test N number of times, collecting statistics on the
                     number of failures.
+  --reboot          configure the tests to add a reboot step between the load
+                    and verification steps.
+  --bootserver      run a bootserver in the background for serving netboot
+                    images. This only works when the test is run by botanist, as
+                    the environment variables and bootserver arguments are
+                    specific to that environment.
   --help            display usage information
 
 ```
