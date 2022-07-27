@@ -181,36 +181,10 @@ __Commands:__
   create-update     construct an UpdatePackage using images and package.
   create-flash-manifest
                     construct a flash manifest.
-  config_data       Arguments for creating a new config data package based off
-                    an existing one.
   product           Arguments for performing a high-level product assembly
                     operation.
   size-check        Perform size checks (on packages or product based on the
                     sub-command).
-
-```
-
-### config_data
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx assembly config_data [<changes...>] --out-path <out-path> --meta-far <meta-far>
-
-Arguments for creating a new config data package based off an existing one.
-
-Positional Arguments:
-  changes           changes to the config data package, in JSON format.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --out-path        the filename to write the new config data meta.far to. if it
-                    is a directory, meta.far will be written to the directory.
-  --meta-far        the input config data package, in the form of a meta.far.
-  --help            display usage information
 
 ```
 
