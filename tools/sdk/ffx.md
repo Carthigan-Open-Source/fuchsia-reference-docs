@@ -61,7 +61,6 @@ __Commands:__
   log               Display logs from a target device
   overnet           Interact with the Overnet mesh
   package           Create and publish Fuchsia packages
-  pdk               PDK related tool.
   platform          Manage platform build prerequisites
   product           Discover and access product bundle metadata and image data.
   product-bundle    Discover and access product bundle metadata and image data.
@@ -11066,81 +11065,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -o, --output-path directory to save package
-  --help            display usage information
-
-```
-
-## pdk
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx pdk <command> [<args>]
-
-PDK related tool.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  fetch             Fetch the artifacts based on artifact_lock.json
-  update            Update the artifact_lock.json
-
-```
-
-### fetch
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx pdk fetch --lock-file <lock-file> [-o <out>] [-m <merkle>] [-a <artifact>] [--local-dir <local-dir>] [--show-progress]
-
-Fetch the artifacts based on artifact_lock.json
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --lock-file       path to the artifact_lock.json file
-  -o, --out         path to the output directory
-  -m, --merkle      merkle of the blob to download
-  -a, --artifact    name of the artifact to download
-  --local-dir       path to local artifact_store. This parameter is required
-                    only when a local artifact store is used.
-  --show-progress   fetch progress will be shown if this flag is set.
-  --help            display usage information
-
-```
-
-### update
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx pdk update --spec-file <spec-file> [-o <out>] [--artifact-root <artifact-root>]
-
-Update the artifact_lock.json
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --spec-file       path to the artifact_spec.json file.
-  -o, --out         path to the output artifact_lock.json file.
-  --artifact-root   path to root directory for local artifact_groups.json file.
-                    This parameter is required only when a local artifact store
-                    is used.
   --help            display usage information
 
 ```
