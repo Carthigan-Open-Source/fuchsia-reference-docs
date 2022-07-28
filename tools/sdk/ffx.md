@@ -11383,7 +11383,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx profile memory [--print-json-from-memory-monitor <print-json-from-memory-monitor>] [<command>] [<args>]
+Usage: ffx profile memory [--print-json-from-memory-monitor <print-json-from-memory-monitor>] [--process-koids <process-koids...>] [<command>] [<args>]
 
 Query memory related information
 
@@ -11397,6 +11397,7 @@ __Options:__
                     outputs the json returned by memory_monitor. For debug
                     purposes only, no garantee is made on the stability of the
                     output of this command.
+  --process-koids   filters by process koids. Repeatable flag.
   --help            display usage information
 
 ```
