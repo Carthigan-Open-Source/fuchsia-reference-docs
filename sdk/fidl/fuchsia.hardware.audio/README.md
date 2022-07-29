@@ -785,7 +785,7 @@ Must be delivered with timestamps that are monotonically increasing.</p>
 </table>
 
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=212)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=218)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
 
@@ -2078,7 +2078,13 @@ If not included <code>turn_on_delay</code> is unknown.</li>
             <td>
                 <code>uint8[16]</code>
             </td>
-            <td><p>A unique identifier. If not included, there is no unique id for the StreamConfig.</p>
+            <td><p>A unique identifier. If not included, there is no unique id for the StreamConfig.
+<code>unique_id</code> arrays starting with 0x42, 0x54, ... (or <code>BT</code> in ASCII) are
+reserved for drivers implementing Bluetooth technologies.
+<code>unique_id</code> arrays starting with 0x55, 0x53, 0x42, ... (or <code>USB</code> in ASCII) are
+reserved for drivers implementing USB technologies.
+Note that even though the above values map to readable ASCII characters, array
+values can span the entire uint8 range (0-255).</p>
 </td>
         </tr>
         <tr id="StreamProperties.is_input">
