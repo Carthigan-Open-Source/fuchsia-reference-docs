@@ -96,20 +96,6 @@ drivers_documentation:
   - Connectivity
   - Wlan
   families:
-  - iwlwifi
-  manufacturer: Intel
-  models:
-  - '7265'
-  - '8265'
-  - '9260'
-  name: iwlwifi
-  path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
-  short_description: Intel WLAN SoftMAC driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Wlan
-  families:
   - generic
   manufacturer: ''
   models:
@@ -129,6 +115,20 @@ drivers_documentation:
   name: wlanphy_dfv2
   path: //src/connectivity/wlan/drivers/wlanphy
   short_description: WLAN PHY layer driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - iwlwifi
+  manufacturer: Intel
+  models:
+  - '7265'
+  - '8265'
+  - '9260'
+  name: iwlwifi
+  path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
+  short_description: Intel WLAN SoftMAC driver
   supported_system_configurations: []
 - areas:
   - ACPI
