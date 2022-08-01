@@ -8962,7 +8962,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name>
+Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
 
 Attaches an interface to the hermetic Netstack.
 
@@ -8978,6 +8978,11 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --wait-any-ip-address
+                    whether to wait for any IP address to be assigned to the
+                    interface before returning. This is helpful for tests that
+                    want to ensure the autoconfigured IP address is assigned and
+                    has completed duplicate address detection before proceeding.
   --help            display usage information
 
 ```
@@ -9212,7 +9217,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name>
+Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
 
 Attaches an interface to the hermetic Netstack.
 
@@ -9228,6 +9233,11 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --wait-any-ip-address
+                    whether to wait for any IP address to be assigned to the
+                    interface before returning. This is helpful for tests that
+                    want to ensure the autoconfigured IP address is assigned and
+                    has completed duplicate address detection before proceeding.
   --help            display usage information
 
 ```
@@ -9462,7 +9472,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name>
+Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
 
 Attaches an interface to the hermetic Netstack.
 
@@ -9478,6 +9488,11 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --wait-any-ip-address
+                    whether to wait for any IP address to be assigned to the
+                    interface before returning. This is helpful for tests that
+                    want to ensure the autoconfigured IP address is assigned and
+                    has completed duplicate address detection before proceeding.
   --help            display usage information
 
 ```
@@ -9712,7 +9727,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name>
+Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
 
 Attaches an interface to the hermetic Netstack.
 
@@ -9728,6 +9743,11 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --wait-any-ip-address
+                    whether to wait for any IP address to be assigned to the
+                    interface before returning. This is helpful for tests that
+                    want to ensure the autoconfigured IP address is assigned and
+                    has completed duplicate address detection before proceeding.
   --help            display usage information
 
 ```
@@ -9911,7 +9931,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name>
+Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
 
 Attaches an interface to the hermetic Netstack.
 
@@ -9927,6 +9947,11 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --wait-any-ip-address
+                    whether to wait for any IP address to be assigned to the
+                    interface before returning. This is helpful for tests that
+                    want to ensure the autoconfigured IP address is assigned and
+                    has completed duplicate address detection before proceeding.
   --help            display usage information
 
 ```
@@ -9986,7 +10011,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name>
+Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
 
 Attaches an interface to the hermetic Netstack.
 
@@ -10002,6 +10027,11 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --wait-any-ip-address
+                    whether to wait for any IP address to be assigned to the
+                    interface before returning. This is helpful for tests that
+                    want to ensure the autoconfigured IP address is assigned and
+                    has completed duplicate address detection before proceeding.
   --help            display usage information
 
 ```
@@ -10236,7 +10266,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name>
+Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
 
 Attaches an interface to the hermetic Netstack.
 
@@ -10252,6 +10282,11 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --wait-any-ip-address
+                    whether to wait for any IP address to be assigned to the
+                    interface before returning. This is helpful for tests that
+                    want to ensure the autoconfigured IP address is assigned and
+                    has completed duplicate address detection before proceeding.
   --help            display usage information
 
 ```
@@ -10583,7 +10618,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name>
+Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
 
 Attaches an interface to the hermetic Netstack.
 
@@ -10599,6 +10634,11 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --wait-any-ip-address
+                    whether to wait for any IP address to be assigned to the
+                    interface before returning. This is helpful for tests that
+                    want to ensure the autoconfigured IP address is assigned and
+                    has completed duplicate address detection before proceeding.
   --help            display usage information
 
 ```
