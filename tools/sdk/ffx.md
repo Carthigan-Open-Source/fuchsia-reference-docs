@@ -11018,7 +11018,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx package build <creation_manifest_path> [-o <out>] [--api-level <api-level>] [--abi-revision <abi-revision>] [--published-name <published-name>] [--repository <repository>] [--depfile] [--meta-far-merkle] [--blobs-json] [--blobs-manifest]
+Usage: ffx package build <creation_manifest_path> [-o <out>] [--api-level <api-level>] [--abi-revision <abi-revision>] [--published-name <published-name>] [--repository <repository>] [--depfile] [--meta-far-merkle] [--blobs-json] [--blobs-manifest] [--subpackages-manifest-path <subpackages-manifest-path>]
 
 Builds a package.
 
@@ -11041,6 +11041,8 @@ __Options:__
   --meta-far-merkle produce a meta.far.merkle file
   --blobs-json      produce a blobs.json file
   --blobs-manifest  produce a blobs.manifest file
+  --subpackages-manifest-path
+                    path to the subpackages manifest file (experimental)
   --help            display usage information
 
 ```
