@@ -13682,7 +13682,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout blobfs-checkerboard <block_device> [-s <seed>] [-r <relay>] [-i <iterations>] [-f] [--bootserver]
+Usage: ffx storage blackout blobfs-checkerboard <block_device> [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f] [--bootserver]
 
 Run a power-failure test on blobfs with a checkerboard load pattern
 
@@ -13711,6 +13711,7 @@ __Options:__
                     try removing it and seeing what disappears from /dev. When a
                     relay is provided, the harness automatically switches to use
                     hardware reboots.
+  --dmc-reboot      use dmc to trigger reboots. Only works in infra.
   -i, --iterations  run the test N number of times, collecting statistics on the
                     number of failures.
   -f, --run-until-failure
@@ -13726,7 +13727,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout integration [-i <iterations>] [--reboot] [--bootserver]
+Usage: ffx storage blackout integration [-i <iterations>] [--reboot] [--dmc-reboot] [--bootserver]
 
 Run a blackout e2e integration test
 
@@ -13740,6 +13741,7 @@ __Options:__
                     number of failures.
   --reboot          configure the tests to add a reboot step between the load
                     and verification steps.
+  --dmc-reboot      use dmc to trigger reboots. Only works in infra.
   --bootserver      run a bootserver in the background for serving netboot
                     images. This only works when the test is run by botanist, as
                     the environment variables and bootserver arguments are
@@ -13752,7 +13754,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout minfs-tree <block_device> [-s <seed>] [-r <relay>] [-i <iterations>] [-f]
+Usage: ffx storage blackout minfs-tree <block_device> [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f]
 
 Run a power-failure test on minfs. Load pattern: generate, move, and delete random directory trees.
 
@@ -13781,6 +13783,7 @@ __Options:__
                     try removing it and seeing what disappears from /dev. When a
                     relay is provided, the harness automatically switches to use
                     hardware reboots.
+  --dmc-reboot      use dmc to trigger reboots. Only works in infra.
   -i, --iterations  run the test N number of times, collecting statistics on the
                     number of failures.
   -f, --run-until-failure
