@@ -285,7 +285,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly product --product <product> --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir> --legacy-bundle-dir <legacy-bundle-dir> [--additional-packages-path <additional-packages-path>]
+Usage: ffx assembly product --product <product> [--board-info <board-info>] --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir> --legacy-bundle-dir <legacy-bundle-dir> [--additional-packages-path <additional-packages-path>]
 
 Arguments for performing a high-level product assembly operation.
 
@@ -297,6 +297,8 @@ __Options:__
 
   --product         the configuration file that describes the product assembly
                     to perform.
+  --board-info      the file containing information about the board that the
+                    product is being assembled to run on.
   --outdir          the directory to write assembled outputs to.
   --gendir          the directory to write generated intermediate files to.
   --input-bundles-dir
