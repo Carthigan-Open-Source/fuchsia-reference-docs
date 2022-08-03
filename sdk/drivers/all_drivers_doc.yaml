@@ -2154,6 +2154,16 @@ drivers_documentation:
   short_description: Virtio emulation console driver
   supported_system_configurations: []
 - areas:
+  - Misc
+  families: []
+  manufacturer: Synaptics
+  models:
+  - AS370
+  name: syn-dma
+  path: //src/devices/shareddma/drivers/syn-dma
+  short_description: Synaptics AS370 DMA engine driver
+  supported_system_configurations: []
+- areas:
   - SPI
   families: []
   manufacturer: AMLogic
@@ -3393,6 +3403,28 @@ drivers_documentation:
   name: aml-g12-tdm-dai
   path: //src/media/audio/drivers/aml-g12-tdm
   short_description: AMLogic g12 audio subsystem DAI TDM driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Synaptics
+  models:
+  - AS370
+  name: as370-pdm-input
+  path: //src/media/audio/drivers/as370-pdm-input
+  short_description: Synaptics AS370 audio subsystem PDM input driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Synaptics
+  models:
+  - AS370
+  name: as370-tdm-output
+  path: //src/media/audio/drivers/as370-tdm-output
+  short_description: Synaptics AS370 audio subsystem TDM output driver
   supported_system_configurations: []
 - areas:
   - Media
