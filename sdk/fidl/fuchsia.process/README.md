@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=117)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=114)*
 <p>A low-level interface for launching processes.</p>
 <p>This interface is used for manually assembling a process. The caller supplies
 all the capabilities for the newly created process.</p>
@@ -435,14 +435,6 @@ their intended use by the new process as namespace entries.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=101">MAX</a></td>
-                <td>
-                    <code>4294967295</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
         <tr id="MAX_RESOLVE_NAME_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/resolver.fidl;l=10">MAX_RESOLVE_NAME_SIZE</a></td>
                 <td>
