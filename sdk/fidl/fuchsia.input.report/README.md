@@ -1046,6 +1046,18 @@ and they should be in the same units as <code>position_x</code> and <code>positi
 and they should be in the same units as <code>position_x</code> and <code>position_y</code>.</p>
 </td>
         </tr>
+        <tr id="ContactInputReport.confidence">
+<td><h3 id="ContactInputReport.confidence" class="add-link hide-from-toc">7</h3></td>
+            <td><code>confidence</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Also known as touch valid. Indicates the device’s confidence that the touch
+contact was an intended, valid contact. The device should report 0 if the
+contact is not a valid touch. The device should report 1 if the contact is
+intended and valid (e.g. a pointing touch)</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
+        </tr>
 </table>
 
 ### DeviceDescriptor  {#DeviceDescriptor data-text="DeviceDescriptor"}
@@ -1564,7 +1576,7 @@ Output information typically represents device output to the user
 ### SelectiveReportingFeatureReport  {#SelectiveReportingFeatureReport data-text="SelectiveReportingFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=120)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=127)*
 <p>Selective Reporting Feature Report indicating which types of input are reported.</p>
 
 <table>
@@ -1871,7 +1883,7 @@ can be requested from the touchpad, or sent to the touchpad.</p>
 ### TouchFeatureReport  {#TouchFeatureReport data-text="TouchFeatureReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=132)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=139)*
 <p>A TouchFeatureReport describes the features of a given touch device. If a
 FeatureReport is sent to the Input Device it sets the configuration of the device.
 If a FeatureReport is requested from the Input Device it shows the device's
@@ -1949,7 +1961,7 @@ to the device.</p>
 ### TouchInputReport  {#TouchInputReport data-text="TouchInputReport"}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=111)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=118)*
 <p><code>TouchInputReport</code> describes the current contacts recorded by the touchscreen.</p>
 
 <table>
