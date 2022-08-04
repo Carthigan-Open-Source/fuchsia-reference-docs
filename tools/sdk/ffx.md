@@ -2505,6 +2505,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  conformance       Download or run driver conformance tests.
   debug-bind        Allows you to debug bind decisions.
   device            Performs specified subcommand on device
   dump              Dump device tree
@@ -2523,6 +2524,147 @@ __Commands:__
   restart           Restart all driver hosts containing the driver specified by
                     driver_path.
   run-tool          Runs a driver tool executable in the driver_playground.
+
+```
+
+### conformance
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver conformance <command> [<args>]
+
+Download or run driver conformance tests.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  test              Runs driver conformance tests.
+
+Examples:
+  To run all tests for a given device:
+  
+  $ ffx driver conformance device /dev/pci-00:05.0
+  
+  To run all tests of a given categor(ies) for a given device:
+  
+  $ ffx driver conformance category --device /dev/pci-00:05.0 functional,performance
+  
+  To run an arbitrary test(s) against a given device:
+  
+  $ ffx driver conformance test custom --device /dev/pci-00:05.0 fuchsia-pkg://fuchsia.com/my-test#meta/my-test.cm
+
+```
+
+#### test
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver conformance test <command> [<args>]
+
+Runs driver conformance tests.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  device            Run all relevant tests against a given device.
+  category          Run tests for a given category. e.g. functional
+  custom            Run the tests listed. comma-separated list of test component
+                    URLs.
+
+```
+
+##### category
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver conformance test category <category_name> [--cache <cache>] -d <device>
+
+Run tests for a given category. e.g. functional
+
+Positional Arguments:
+  category_name     category of tests to run against the driver. e.g.
+                    performance
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --cache           local directory storing the resources required for offline
+                    testing.
+  -d, --device      device ID, e.g. /dev/pci-00:0a.0
+  --help            display usage information
+
+```
+
+##### custom
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver conformance test custom <custom_list> [--cache <cache>] -d <device>
+
+Run the tests listed. comma-separated list of test component URLs.
+
+Positional Arguments:
+  custom_list       comma-separated list of test components. e.g.
+                    fuchsia-pkg://fuchsia.dev/sometest#meta/sometest.cm
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --cache           local directory storing the resources required for offline
+                    testing.
+  -d, --device      device ID, e.g. /dev/pci-00:0a.0
+  --help            display usage information
+
+```
+
+##### device
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver conformance test device <device> [--cache <cache>]
+
+Run all relevant tests against a given device.
+
+Positional Arguments:
+  device            device ID. e.g. /dev/pci-00:0a.0
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --cache           local directory storing the resources required for offline
+                    testing.
+  --help            display usage information
 
 ```
 
