@@ -533,19 +533,23 @@ only if this list has changed since the last time the client has sent this messa
 </table>
 
 ## Pairing {#Pairing}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=11)*
 <p>Allows system clients to enable Bluetooth pairing.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 ### SetPairingDelegate {#Pairing.SetPairingDelegate}
 
 <p>Assign a PairingDelegate to respond to pairing procedures. The provided I/O capabilities
 will be used to determine the pairing methods used.</p>
-<p>Only one PairingDelegate can be registered at a time. Closing a PairingDelegate aborts all
-ongoing pairing procedures.</p>
+<p>Only one PairingDelegate can be set at a time system-wide - if this is called
+while another delegate is set, the new delegate will be closed immediately.
+Closing a PairingDelegate after it is set aborts all ongoing pairing procedures
+without accepting and unsets the delegate.</p>
+<p>If no PairingDelegate is set, all pairings will be rejected even if the
+peer connection was initiated by the local device.</p>
 <ul>
-<li>request <code>input</code> Bluetooth input capability</li>
-<li>request <code>output</code> Bluetooth output capability</li>
-<li>request <code>delegate</code> The client end of a PairingDelegate channel.</li>
+<li>request <code>input</code> Bluetooth input capability, see <code>InputCapability</code></li>
+<li>request <code>output</code> Bluetooth output capability, see <code>OutputCapability</code></li>
+<li>request <code>delegate</code> PairingDelegate which will receive pairing requests</li>
 </ul>
 
 #### Request {#Pairing.SetPairingDelegate_Request}
@@ -574,12 +578,30 @@ ongoing pairing procedures.</p>
 
 
 ## PairingDelegate {#PairingDelegate}
-*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=54)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=114)*
+<p>A Bluetooth Pairing Delegate is responsible for confirming or denying
+pairing requests received from Bluetooth peers that connect or are
+being connected to the local device.</p>
+<p>Any new pairing will result in a call to <code>PairingDelegate.OnPairingRequest</code>,
+including pairings where the InputCapability and OutputCapability are set
+to none. The delegate is expected to have enough context to derive whether
+to accept or deny the pairing.</p>
+<p>Only one delegate is allowed to be set per system at a time. See
+<code>fuchsia.bluetooth.sys.Pairing</code> for how to set the pairing delegate.</p>
 
 ### OnLocalKeypress {#PairingDelegate.OnLocalKeypress}
 
 <p>The delegate can send this event to notify the peer of local keypresses
 during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
+<p>Sending local keypress events can allow the user additional time for
+pairing when entering a passkey.</p>
+<p>This should only be sent after an OnPairingRequest has been received
+with a PASSKEY_ENTRY method, and before the reponse for that pairing
+request.</p>
+<ul>
+<li>request <code>id</code> id of a peer with a pairing request active</li>
+<li>request <code>keypress</code> the type of notification which should be sent</li>
+</ul>
 
 
 #### Response {#PairingDelegate.OnLocalKeypress_Response}
@@ -602,9 +624,13 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 
 ### OnPairingComplete {#PairingDelegate.OnPairingComplete}
 
-<p>Called if the pairing procedure for the device with the given ID is completed.
+<p>Called when the pairing procedure for a peer has been completed.
 This can be due to successful completion or an error (e.g. due to cancellation
-by the peer, a timeout, or disconnection) which is indicated by <code>success</code>.</p>
+by the peer, a timeout, or disconnection).</p>
+<ul>
+<li>request <code>id</code> The Bluetooth peer ID of the peer which was being paired.</li>
+<li>request <code>success</code> true if the pairing succeeded, otherwise false.</li>
+</ul>
 
 #### Request {#PairingDelegate.OnPairingComplete_Request}
 
@@ -627,16 +653,26 @@ by the peer, a timeout, or disconnection) which is indicated by <code>success</c
 
 ### OnPairingRequest {#PairingDelegate.OnPairingRequest}
 
-<p>Called to initiate a pairing request. The delegate must respond with &quot;true&quot; or &quot;false&quot; to
-either accept or reject the pairing request. If the pairing method requires a passkey
-this is returned as well.</p>
-<p>Any response from this method will be ignored if the OnPairingComplete
-event has already been sent for <code>peer</code>.</p>
-<p>The <code>displayed_passkey</code> parameter should be displayed to the user if <code>method</code> equals
-<code>PairingMethod.PASSKEY_DISPLAY</code> or <code>PairingMethod.PASSKEY_COMPARISON</code>. Otherwise, this parameter
-has no meaning and should be ignored.</p>
-<p>The <code>entered_passkey</code> parameter only has meaning if <code>method</code> equals
-<code>PairingMethod.PASSKEY_ENTRY</code>. It will be ignored otherwise.</p>
+<p>Called to confirm a pairing. The pairing process will be continued if
+<code>accept</code> response is true and rejected otherwise.
+If the pairing method requires a passkey it must be included as well.
+Pairing methods that do not require a passkey ignore the <code>entered_passkey</code>
+repsonse.</p>
+<p>The pairing can fail (usually by timeout or peer disconnect) before the
+response is received. The OnPairingComplete method will be called when this
+occurs.  Any response sent in this case will be ignored.</p>
+<ul>
+<li>request <code>peer</code> information about the peer being paired</li>
+<li>request <code>method</code> method of pairing active. See <code>PairingMethod</code></li>
+<li>request <code>displayed_passkey</code> a passkey to display to the user if
+PASSKEY_DISPLAY or PASSKEY_COMPARISON is being used. Meaningless
+otherwise.</li>
+</ul>
+<ul>
+<li>response <code>accept</code> true if the pairing is accepted</li>
+<li>response <code>entered_passkey</code> passkey entered by the user. Ignored unless
+method is PASSKEY_ENTRY.</li>
+</ul>
 
 #### Request {#PairingDelegate.OnPairingRequest_Request}
 
@@ -687,7 +723,14 @@ has no meaning and should be ignored.</p>
 <code>PairingMethod.PASSKEY_DISPLAY</code>.</p>
 <p>This event is used to provide key press events to the delegate for a responsive user
 experience as the user types the passkey on the peer device. This event will be called
-once for each key-press.</p>
+once for each keypress.</p>
+<p>This event will only be called between when an OnPairingRequest has been sent for
+<code>id</code> and when OnPairingComplete is sent.</p>
+<p>Note: many devices do not send these events</p>
+<ul>
+<li>request <code>id</code> The peer id of the peer that sent the keypress event.</li>
+<li>request <code>keypress</code> The type of event which was received.</li>
+</ul>
 
 #### Request {#PairingDelegate.OnRemoteKeypress_Request}
 
@@ -997,26 +1040,35 @@ Type: <code>uint32</code>
 ### InputCapability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InputCapability data-text="InputCapability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=10)*
-<p>Input and Output Capabilities for pairing exchanges.
-See Volume 3, Part C, Table 5.3 and 5.4</p>
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=37)*
+<p>Input Capabilities for pairing exchanges.
+These should be set based on the ability of the local system to enter
+responses to pairing requests.
+See Volume 3, Part C, Table 5.3 for more information.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="InputCapability.NONE">
 <td><h3 id="InputCapability.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>There is no user input method available for responding 'yes' or 'no' to
+a pairing request.
+Note: setting this setting will mean most pairings are considered
+unauthenticated and vulnerable to machine-in-the-middle attacks.</p>
+</td>
         </tr>
         <tr id="InputCapability.CONFIRMATION">
 <td><h3 id="InputCapability.CONFIRMATION" class="add-link hide-from-toc">CONFIRMATION</h3></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>The user can respond yes or no to a request.</p>
+</td>
         </tr>
         <tr id="InputCapability.KEYBOARD">
 <td><h3 id="InputCapability.KEYBOARD" class="add-link hide-from-toc">KEYBOARD</h3></td>
             <td><code>3</code></td>
-            <td></td>
+            <td><p>The user has a keyboard (or other UI) where they can type a numerical code
+and signal they have finished or cancel.</p>
+</td>
         </tr>
 </table>
 
@@ -1054,26 +1106,35 @@ communication; it merely enforces stricter policies on all encrypted communicati
 ### OutputCapability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OutputCapability data-text="OutputCapability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=16)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=54)*
+<p>Output Capabilities for pairing excanges.
+These should be set based on the ability of the local system to display
+information to the user initiating or accepting a Bluetooth pairing.
+See Volume 3, Part C, Table 5.4 for more information.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="OutputCapability.NONE">
 <td><h3 id="OutputCapability.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>There is no display available for pairing.</p>
+</td>
         </tr>
         <tr id="OutputCapability.DISPLAY">
 <td><h3 id="OutputCapability.DISPLAY" class="add-link hide-from-toc">DISPLAY</h3></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>There is a display that can show at least a six-digit decimal number.</p>
+</td>
         </tr>
 </table>
 
 ### PairingKeypress [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PairingKeypress data-text="PairingKeypress"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=40)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=88)*
+<p>Used to convey information to the peer on progress typing a passkey. The
+various types of keypresses can be used to customize what is communicated to
+the user requesting a pairing.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1106,7 +1167,7 @@ Type: <code>uint32</code>
 ### PairingMethod [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PairingMethod data-text="PairingMethod"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=23)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=63)*
 <p>Different types required by the Security Manager for pairing methods.
 Bluetooth SIG has different requirements for different device capabilities.</p>
 
@@ -1115,28 +1176,32 @@ Bluetooth SIG has different requirements for different device capabilities.</p>
         <tr id="PairingMethod.CONSENT">
 <td><h3 id="PairingMethod.CONSENT" class="add-link hide-from-toc">CONSENT</h3></td>
             <td><code>1</code></td>
-            <td><p>The user is asked to accept or reject pairing.</p>
+            <td><p>The user is asked to accept or reject pairing.
+This is the minimum method - even when both devices do not support
+input or output, the delegate will be asked to confirm any pairing
+not initiated with user intent.</p>
 </td>
         </tr>
         <tr id="PairingMethod.PASSKEY_DISPLAY">
 <td><h3 id="PairingMethod.PASSKEY_DISPLAY" class="add-link hide-from-toc">PASSKEY_DISPLAY</h3></td>
             <td><code>2</code></td>
-            <td><p>The user is shown a 6-digit numerical passkey which they must enter on the
-peer device.</p>
+            <td><p>The user is shown a 6-digit numerical passkey on this device which they
+must enter on the peer device.</p>
 </td>
         </tr>
         <tr id="PairingMethod.PASSKEY_COMPARISON">
 <td><h3 id="PairingMethod.PASSKEY_COMPARISON" class="add-link hide-from-toc">PASSKEY_COMPARISON</h3></td>
             <td><code>3</code></td>
-            <td><p>The user is shown a 6-digit numerical passkey which will also shown on the
-peer device. The user must compare the passkeys and accept the pairing if
-the passkeys match.</p>
+            <td><p>The user is shown a 6-digit numerical passkey on this device which will
+also shown on the peer device. The user must compare the passkeys and
+accept the pairing if the passkeys match.</p>
 </td>
         </tr>
         <tr id="PairingMethod.PASSKEY_ENTRY">
 <td><h3 id="PairingMethod.PASSKEY_ENTRY" class="add-link hide-from-toc">PASSKEY_ENTRY</h3></td>
             <td><code>4</code></td>
-            <td><p>The user is asked to enter a 6-digit passkey.</p>
+            <td><p>The user is asked to enter a 6-digit passkey on this device which is
+communicated via the peer device.</p>
 </td>
         </tr>
 </table>
