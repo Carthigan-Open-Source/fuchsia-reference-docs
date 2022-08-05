@@ -15499,7 +15499,8 @@ __Options:__
   --experimental-parallel-execution
                     enables experimental parallel test scheduler. The provided
                     number specifies the max number of test suites to run in
-                    parallel
+                    parallel. If the value provided is 0, a default value will
+                    be chosen by the server implementation.
   --disable-output-directory
                     when set, disables structured output to a directory.
   --help            display usage information
