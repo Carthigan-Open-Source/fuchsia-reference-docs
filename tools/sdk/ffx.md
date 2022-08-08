@@ -11322,7 +11322,6 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  list              Display a list of product bundle names.
   get               Retrieve image data.
 
 ```
@@ -11347,25 +11346,6 @@ __Options:__
 
   --cached          do no network IO, use the locally cached version or fail.
   --verbose         display list of downloaded files and other details.
-  --help            display usage information
-
-```
-
-### list
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx product list [--cached]
-
-Display a list of product bundle names.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --cached          do no network IO, use the locally cached version or fail.
   --help            display usage information
 
 ```
