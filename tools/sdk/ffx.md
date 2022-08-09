@@ -3574,6 +3574,8 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  console           [EXPERIMENTAL] Connect to a running Fuchsia emulator's
+                    console.
   list              List running Fuchsia emulators.
   show              Show Fuchsia emulator details.
   start             Start the Fuchsia emulator.
@@ -3591,6 +3593,42 @@ Notes:
   
   For more information on the Fuchsia emulator, see the Getting Started page at
   https://fuchsia.dev/fuchsia-src/get-started/set_up_femu.
+
+```
+
+### console
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx emu console [<name>] [--console-type <console-type>] [-c] [-m] [-s]
+
+[EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
+
+Positional Arguments:
+  name              name of the emulator to connect to, as specified to the
+                    start command. See a list of available instances by running
+                    `ffx emu list`. If no name is specified, and only one
+                    emulator is running, it will be selected.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --console-type    selector for which console to attach to. Accepted values
+                    are:     command     machine     serial
+  -c, --command     attach to the user-interactive command console. Equivalent
+                    to "--console-type command".
+  -m, --machine     attach to the machine-readable command console. Equivalent
+                    to "--console-type machine".
+  -s, --serial      attach to the Fuchsia serial console. Equivalent to
+                    "--console-type serial".
+  --help            display usage information
+
+Examples:
+  ffx emu console -s
+  ffx emu console fuchsia-emulator --console-type serial
 
 ```
 
