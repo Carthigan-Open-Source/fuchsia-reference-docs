@@ -173,7 +173,7 @@ state and is ready to launch another process.</p>
 </table>
 
 ## Resolver {#Resolver}
-*Defined in [fuchsia.process/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/resolver.fidl;l=28)*
+*Defined in [fuchsia.process/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/resolver.fidl;l=31)*
 <p>An interface for resolving names to executables and library loaders.</p>
 <p>An executable itself is often not sufficient to create a working process
 because many executables also load shared libraries. On Fuchsia, there is no
@@ -186,7 +186,7 @@ associated shared libraries.</p>
 <p>This interface is rarely used directly. Instead, <code>fdio_spawn</code> and
 <code>fdio_spawn_etc</code> use this interface internally when they try to run a file
 with a <code>#!resolve</code> directive.</p>
-
+<p><b>DEPRECATED </b></p>
 ### Resolve {#Resolver.Resolve}
 
 <p>Resolves the given <code>name</code> to an <code>executable</code> and an shared library
