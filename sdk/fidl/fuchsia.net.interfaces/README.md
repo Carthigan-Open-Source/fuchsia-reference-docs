@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=63)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=109)*
 <p>Network interface state inspection and observation.</p>
 
 ### GetWatcher {#State.GetWatcher}
@@ -43,7 +43,7 @@ to enqueue an event.</li>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=85)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=131)*
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
 
@@ -103,7 +103,7 @@ if the property has changed.</li>
 ### Address  {#Address data-text="Address"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=28)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=65)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -114,6 +114,7 @@ if the property has changed.</li>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
             </td>
             <td><p>The address and prefix length.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="Address.valid_until">
@@ -130,14 +131,25 @@ derived from the monotonic clock.</p>
 <a href="https://fuchsia.dev/fuchsia-src/concepts/time/monotonic">monotonic clock semantics</a>,
 which implies that it has no meaning outside of the host on which it
 was generated and no meaning across host restarts.</p>
+<p>Required.</p>
 </td>
+        </tr>
+        <tr id="Address.preferred_lifetime_info">
+<td><h3 id="Address.preferred_lifetime_info" class="add-link hide-from-toc">3</h3></td>
+            <td><code>preferred_lifetime_info</code></td>
+            <td>
+                <code><a class='link' href='#PreferredLifetimeInfo'>PreferredLifetimeInfo</a></code>
+            </td>
+            <td><p>Preferred lifetime information.</p>
+<p>Required.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
 </table>
 
 ### Properties  {#Properties data-text="Properties"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=23)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=60)*
 <p>Properties of a network interface.</p>
 
 <table>
@@ -211,7 +223,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 ### WatcherOptions  {#WatcherOptions data-text="WatcherOptions"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=78)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=124)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -221,7 +233,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 ## **UNIONS**
 
 ### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceClass data-text="DeviceClass"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=46)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=92)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceClass.loopback">
@@ -245,7 +257,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 </table>
 
 ### Event [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=110)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=156)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Event.existing">
@@ -295,6 +307,51 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             </td>
             <td><p>Sentinel value indicating no more <a class='link' href='#existing'>existing</a> events will be
 sent.</p>
+</td>
+        </tr>
+</table>
+
+### PreferredLifetimeInfo [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PreferredLifetimeInfo data-text="PreferredLifetimeInfo"}
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=25)*
+<p>Information about the preferred lifetime of an IP address or delegated
+prefix.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div><table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="PreferredLifetimeInfo.preferred_until">
+<td><h3 id="PreferredLifetimeInfo.preferred_until" class="add-link hide-from-toc">1</h3></td>
+            <td><code>preferred_until</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The end of the preferred lifetime.</p>
+<p>The address/prefix should <em>not</em> be considered deprecated if <code>zx.time</code>
+is in the past. <code>preferred_until</code> is exchanged as a means to inform
+the deadline where deprecation is expected to happen.</p>
+<p>The preferred lifetime of addresses is defined in
+<a href="https://tools.ietf.org/html/rfc4862#section-2">RFC 4862, section 2</a>.</p>
+<p>Addresses configured using a delegated prefix must have a preferred
+lifetime no longer than that of the prefix according to
+<a href="https://datatracker.ietf.org/doc/html/rfc8415#section-6.3">RFC 8415, section 6.3</a>.</p>
+<p>Must be greater than 0. If <code>zx.time.INFINITE</code>, the preferred lifetime
+does not expire.</p>
+</td>
+        </tr>
+        <tr id="PreferredLifetimeInfo.deprecated">
+<td><h3 id="PreferredLifetimeInfo.deprecated" class="add-link hide-from-toc">2</h3></td>
+            <td><code>deprecated</code></td>
+            <td>
+                <code><a class='link' href='#Empty'>Empty</a></code>
+            </td>
+            <td><p>The address/prefix is deprecated.</p>
+<p>Deprecated addresses should no longer be used for initiating
+new connections unless explicitly requested, or if no other
+non-deprecated addresses are assigned (as described in
+<a href="https://tools.ietf.org/html/rfc4862#section-1">RFC 4862, section 1</a>).</p>
+<p>Addresses configured using a deprecated delegated prefix must also be
+deprecated according to
+<a href="https://datatracker.ietf.org/doc/html/rfc8415#section-6.3">RFC 8415, section 6.3</a>.</p>
+<p>An address/prefix can become undeprecated if its preferred lifetime is
+extended.</p>
 </td>
         </tr>
 </table>
