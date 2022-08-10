@@ -2752,6 +2752,16 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: init-child-first
+  path: //src/devices/tests/v2/init-child-first
+  short_description: Driver to test child init
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: leaf
   path: //src/devices/tests/v2/interop
   short_description: Driver Framework interop integration test leaf driver
