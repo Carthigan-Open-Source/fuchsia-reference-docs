@@ -56,6 +56,7 @@ __Commands:__
   efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators.
   flutter           Interact with Flutter components on the target.
+  fuzz              Start and manage fuzzers.
   input             Config input feature
   inspect           Query component nodes exposed via the Inspect API
   log               Display logs from a target device
@@ -3887,6 +3888,375 @@ Notes:
   the vm_service_port.
   
   A url for the location of the listening socket is printed out for users.
+
+```
+
+## fuzz
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz <command> [<args>]
+
+Start and manage fuzzers.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  shell             Starts an interactive fuzzing session.
+  list              Lists available fuzzers.
+  get               Gets option(s) from a fuzzer.
+  set               Sets options on a fuzzer.
+  add               Adds an input to a fuzzer's corpus.
+  try               Tests a specific input with a fuzzer.
+  run               Generates inputs and fuzz the target.
+  cleanse           Clears extraneous bytes from an error input.
+  minimize          Reduce the size of an error input.
+  merge             Compacts the attached fuzzer's corpus.
+  status            Gets a fuzzer's execution status.
+  fetch             Retrieves the attached fuzzer's corpus.
+  stop              Stops the attached fuzzer.
+
+```
+
+### add
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz add <url> <input> [-o <output>] [-q] [-s]
+
+Adds an input to a fuzzer's corpus.
+
+Positional Arguments:
+  url               package URL for the fuzzer
+  input             input(s) to add; may be a filename, a directory path or a
+                    hex string
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      where to send fuzzer logs and artifacts; default is stdout
+                    and the current directory
+  -q, --quiet       if present, suppress non-error output from the ffx tool
+                    itself
+  -s, --seed        add to the seed corpus; default is to add to live corpus
+  --help            display usage information
+
+```
+
+### cleanse
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz cleanse <url> <input> [-o <output>] [-q]
+
+Clears extraneous bytes from an error input.
+
+Positional Arguments:
+  url               package URL for the fuzzer
+  input             input to cleanse.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      where to send fuzzer logs and artifacts; default is stdout
+                    and the current directory
+  -q, --quiet       if present, suppress non-error output from the ffx tool
+                    itself
+  --help            display usage information
+
+```
+
+### fetch
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz fetch <url> [-o <output>] [-q] [-c <corpus>] [-s]
+
+Retrieves the attached fuzzer's corpus.
+
+Positional Arguments:
+  url               package URL for the fuzzer
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      where to send fuzzer logs and artifacts; default is stdout
+                    and the current directory
+  -q, --quiet       if present, suppress non-error output from the ffx tool
+                    itself
+  -c, --corpus      where to store a local copy of the corpus; defaults to
+                    './corpus'
+  -s, --seed        fetch the seed corpus; default is to fetch the live corpus
+  --help            display usage information
+
+```
+
+### get
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz get <url> [<name>] [-o <output>] [-q]
+
+Gets option(s) from a fuzzer.
+
+Positional Arguments:
+  url               package URL for the fuzzer
+  name              option name; default is to display all values
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      where to send fuzzer logs and artifacts; default is stdout
+                    and the current directory
+  -q, --quiet       if present, suppress non-error output from the ffx tool
+                    itself
+  --help            display usage information
+
+```
+
+### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz list [-p <pattern>]
+
+Lists available fuzzers.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -p, --pattern     list all fuzzers matching shell-style glob pattern; default
+                    is to list all fuzzers
+  --help            display usage information
+
+```
+
+### merge
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz merge <url> [-o <output>] [-q] [-c <corpus>]
+
+Compacts the attached fuzzer's corpus.
+
+Positional Arguments:
+  url               package URL for the fuzzer
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      where to send fuzzer logs and artifacts; default is stdout
+                    and the current directory
+  -q, --quiet       if present, suppress non-error output from the ffx tool
+                    itself
+  -c, --corpus      where to store a local copy of the merged live corpus;
+                    defaults to './corpus'
+  --help            display usage information
+
+```
+
+### minimize
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz minimize <url> <input> [-o <output>] [-q] [-r <runs>] [-t <time>]
+
+Reduce the size of an error input.
+
+Positional Arguments:
+  url               package URL for the fuzzer
+  input             input to minimize.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      where to send fuzzer logs and artifacts; default is stdout
+                    and the current directory
+  -q, --quiet       if present, suppress non-error output from the ffx tool
+                    itself
+  -r, --runs        convenient shortcut for "set runs <n>"
+  -t, --time        convenient shortcut for "set max_total_time <n>"
+  --help            display usage information
+
+```
+
+### run
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz run <url> [-o <output>] [-q] [-r <runs>] [-t <time>]
+
+Generates inputs and fuzz the target.
+
+Positional Arguments:
+  url               package URL for the fuzzer
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      where to send fuzzer logs and artifacts; default is stdout
+                    and the current directory
+  -q, --quiet       if present, suppress non-error output from the ffx tool
+                    itself
+  -r, --runs        convenient shortcut for "set runs <n>"
+  -t, --time        convenient shortcut for "set max_total_time <n>"
+  --help            display usage information
+
+```
+
+### set
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz set <url> <name> <value> [-o <output>] [-q]
+
+Sets options on a fuzzer.
+
+Positional Arguments:
+  url               package URL for the fuzzer
+  name              option name
+  value             option value
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      where to send fuzzer logs and artifacts; default is stdout
+                    and the current directory
+  -q, --quiet       if present, suppress non-error output from the ffx tool
+                    itself
+  --help            display usage information
+
+```
+
+### shell
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz shell
+
+Starts an interactive fuzzing session.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### status
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz status <url> [-o <output>] [-q]
+
+Gets a fuzzer's execution status.
+
+Positional Arguments:
+  url               package URL for the fuzzer
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      where to send fuzzer logs and artifacts; default is stdout
+                    and the current directory
+  -q, --quiet       if present, suppress non-error output from the ffx tool
+                    itself
+  --help            display usage information
+
+```
+
+### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz stop <url> [-o <output>] [-q]
+
+Stops the attached fuzzer.
+
+Positional Arguments:
+  url               package URL for the fuzzer
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      where to send fuzzer logs and artifacts; default is stdout
+                    and the current directory
+  -q, --quiet       if present, suppress non-error output from the ffx tool
+                    itself
+  --help            display usage information
+
+```
+
+### try
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx fuzz try <url> <input> [-o <output>] [-q]
+
+Tests a specific input with a fuzzer.
+
+Positional Arguments:
+  url               package URL for the fuzzer
+  input             input to execute; may be a filename or hex string
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      where to send fuzzer logs and artifacts; default is stdout
+                    and the current directory
+  -q, --quiet       if present, suppress non-error output from the ffx tool
+                    itself
+  --help            display usage information
 
 ```
 
