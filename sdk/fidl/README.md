@@ -485,7 +485,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.input3/index">fuchsia.ui.input3</a></td>
-    <td></td>
+    <td> # Physical keyboard events</td>
 </tr>
 <tr>
     <td><a href="fuchsia.ui.pointer/index">fuchsia.ui.pointer</a></td>

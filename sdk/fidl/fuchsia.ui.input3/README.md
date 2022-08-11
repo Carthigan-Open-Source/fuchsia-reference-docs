@@ -3,6 +3,58 @@
 [TOC]
 # fuchsia.ui.input3
 
+<h1>Physical keyboard events</h1>
+<p>Fuchsia's Keyboard service provides a mechanism for delivering physical keyboard
+events to all interested clients.</p>
+<h2>Rendered Docs</h2>
+<ul>
+<li><a href="https://fuchsia.dev/reference/fidl/fuchsia.ui.input3">FIDL</a></li>
+<li><a href="https://fuchsia-docs.firebaseapp.com/rust/fidl_fuchsia_ui_input3/index.html">Rust</a></li>
+</ul>
+<h2>Overview</h2>
+<p>Key events are delivered only to the components subscribed via <code>Keyboard</code> FIDL
+protocol. Components interested in the service, should list FIDL service in the
+components manifest, and it will be injected when the component is started.</p>
+<p>Typical use-cases:</p>
+<ul>
+<li>TAB navigation between form fields.</li>
+<li>Arrow keys navigation in menus, lists.</li>
+<li>Pressing “f” to open a <strong>F</strong>ile from a menu.</li>
+<li>Closing popups on ESC.</li>
+<li>WASD navigation in games.</li>
+</ul>
+<p>Media buttons, shortcuts, and text entry (IME) related events are delivered
+separately via specialized interfaces.</p>
+<p>Key events are only delivered to components in the Scenic focus chain.
+Only focused components receive key events.</p>
+<p>Key events are delivered in root to leaf order - i.e. parent components first.</p>
+<p>Parent components have the ability to block further event propagation via
+<code>KeyboardListener.OnKeyEvent</code> by returning <code>KeyEventStatus.Handled</code> to prevent
+event’s propagation.</p>
+<p>Clients are notified of keys being pressed or released via <code>Pressed</code> and
+<code>Released</code> event types.</p>
+<p>Clients are notified of keys pressed or released while client wasn't available
+(e.g. not focused, or not started) via <code>Sync</code> and <code>Cancel</code> event types. Those
+events will delivered for relevant events only, e.g. keys pressed and held while
+client was not available.</p>
+<h2>Example</h2>
+<pre><code class="language-rust">use fidl_fuchsia_ui_input3 as ui_input;
+
+let keyboard = connect_to_protocol::&lt;ui_input::KeyboardMarker&gt;()
+    .context(&quot;Failed to connect to Keyboard service&quot;)?;
+
+let (listener_client_end, mut listener_stream) =
+    create_request_stream::&lt;ui_input::KeyboardListenerMarker&gt;()?;
+
+keyboard.add_listener(view_ref, listener_client_end).await.expect(&quot;add_listener&quot;);
+
+match listener_stream.next().await {
+    Some(Ok(ui_input::KeyboardListenerRequest::OnKeyEvent { event, responder, .. })) =&gt; {
+        assert_eq!(event.key, Some(fuchsia_input::Key::A));
+        responder.send(ui_input::Status::Handled).expect(&quot;response from key listener&quot;)
+    },
+}
+</code></pre>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 ## **PROTOCOLS**
