@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=75)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=100)*
 
 ### RegisterBufferCollection {#Allocator.RegisterBufferCollection}
 
@@ -1359,7 +1359,7 @@ with a ZX_ERR_INTERNAL epitaph.</p>
 ## **STRUCTS**
 
 ### Allocator_RegisterBufferCollection_Response  {#Allocator_RegisterBufferCollection_Response data-text="Allocator_RegisterBufferCollection_Response"}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=83)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=108)*
 
 &lt;EMPTY&gt;
 
@@ -2028,7 +2028,7 @@ to the client about when it is safe to reuse shared buffers.</p>
 ### RegisterBufferCollectionArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegisterBufferCollectionArgs data-text="RegisterBufferCollectionArgs"}
 
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=40)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=52)*
 <p>The table of arguments for <a class='link' href='#RegisterBufferCollection'>RegisterBufferCollection</a>. Note that some
 fields below are REQUIRED.</p>
 
@@ -2076,7 +2076,21 @@ are released.</p>
 coming with their own unique constraints.</p>
 <p>This field is OPTIONAL. If <code>usage</code> is omitted it will be treated as if
 it has the DEFAULT option.</p>
-</td>
+<h1>Deprecation</h1>
+<p>This arg is deprecated at API version 9 with addition of |usages|.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div></td>
+        </tr>
+        <tr id="RegisterBufferCollectionArgs.usages">
+<td><h3 id="RegisterBufferCollectionArgs.usages" class="add-link hide-from-toc">4</h3></td>
+            <td><code>usages</code></td>
+            <td>
+                <code><a class='link' href='#RegisterBufferCollectionUsages'>RegisterBufferCollectionUsages</a></code>
+            </td>
+            <td><p>The client can register a buffer collection for various uses and has the ability to
+combine usages if multiple are needed.</p>
+<p>This field is OPTIONAL. If <code>usages</code> is omitted it will be treated as if
+it has only the DEFAULT option.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
 </table>
 
@@ -2259,7 +2273,7 @@ LayoutInfo.</p>
 ## **UNIONS**
 
 ### Allocator_RegisterBufferCollection_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Allocator_RegisterBufferCollection_Result data-text="Allocator_RegisterBufferCollection_Result"}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=83)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=108)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Allocator_RegisterBufferCollection_Result.response">
@@ -2346,6 +2360,31 @@ LayoutInfo.</p>
         </tr>
 </table>
 
+
+## **BITS**
+
+### RegisterBufferCollectionUsages [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegisterBufferCollectionUsages}
+Type: <code>uint16</code>
+
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=40)*
+<p>The possible usages for a registered buffer collection. Can be a combination of options.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="RegisterBufferCollectionUsages.DEFAULT">
+<td><h3 id="RegisterBufferCollectionUsages.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
+            <td>1</td>
+            <td><p>The specified buffer collection can be used for Flatland and GFX image creation.</p>
+<p>See <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.CreateImage'>Flatland.CreateImage</a> for more.</p>
+</td>
+        </tr>
+        <tr id="RegisterBufferCollectionUsages.SCREENSHOT">
+<td><h3 id="RegisterBufferCollectionUsages.SCREENSHOT" class="add-link hide-from-toc">SCREENSHOT</h3></td>
+            <td>2</td>
+            <td><p>The specified buffer collection can be used for screenshotting purposes.</p>
+</td>
+        </tr>
+</table>
 
 
 ## **CONSTANTS**
