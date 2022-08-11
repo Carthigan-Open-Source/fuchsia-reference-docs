@@ -7,40 +7,6 @@
 
 ## **PROTOCOLS**
 
-## Calibrator {#Calibrator}
-*Defined in [fuchsia.lightsensor/calibrator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lightsensor/calibrator.fidl;l=9)*
-<p><code>Calibrator</code> is responsible for calibrating the raw data that comes from the
-product-configured light sensor. It is only intended to be used internally.</p>
-
-### Calibrate {#Calibrator.Calibrate}
-
-<p>Calibrates the supplied raw [Rgbc] and returns calibrated [Rgbc].</p>
-
-#### Request {#Calibrator.Calibrate_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Rgbc'>Rgbc</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Calibrator.Calibrate_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Calibrator_Calibrate_Result'>Calibrator_Calibrate_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ## Sensor {#Sensor}
 *Defined in [fuchsia.lightsensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lightsensor/sensor.fidl;l=9)*
 <p><code>Sensor</code> will return calibrated readings from a product-configured light
@@ -71,24 +37,9 @@ subsequent calls return when the value changes.</p>
 
 ## **STRUCTS**
 
-### Calibrator_Calibrate_Response  {#Calibrator_Calibrate_Response data-text="Calibrator_Calibrate_Response"}
-*Defined in [fuchsia.lightsensor/calibrator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lightsensor/calibrator.fidl;l=13)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Calibrator_Calibrate_Response.data">
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Rgbc'>Rgbc</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Rgbc  {#Rgbc data-text="Rgbc"}
 *Defined in [fuchsia.lightsensor/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lightsensor/types.fidl;l=7)*
-<p>The color intensities that can be returned from a light sensor.</p>
+<p>Device-specific intensity values for the color channels in the light sensor.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -131,25 +82,6 @@ subsequent calls return when the value changes.</p>
 </table>
 
 
-## **ENUMS**
-
-### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.lightsensor/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lightsensor/types.fidl;l=22)*
-<p>Possible error results from API calls.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="Error.INVALID_INPUT">
-<td><h3 id="Error.INVALID_INPUT" class="add-link hide-from-toc">INVALID_INPUT</h3></td>
-            <td><code>1</code></td>
-            <td><p>The input provided to the API was outside of the valid range of input, or required
-parameters were missing from a table.</p>
-</td>
-        </tr>
-</table>
-
 
 ## **TABLES**
 
@@ -189,30 +121,6 @@ parameters were missing from a table.</p>
         </tr>
 </table>
 
-
-## **UNIONS**
-
-### Calibrator_Calibrate_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Calibrator_Calibrate_Result data-text="Calibrator_Calibrate_Result"}
-*Defined in [fuchsia.lightsensor/calibrator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lightsensor/calibrator.fidl;l=13)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Calibrator_Calibrate_Result.response">
-<td><h3 id="Calibrator_Calibrate_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Calibrator_Calibrate_Response'>Calibrator_Calibrate_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Calibrator_Calibrate_Result.err">
-<td><h3 id="Calibrator_Calibrate_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
 
 
 
