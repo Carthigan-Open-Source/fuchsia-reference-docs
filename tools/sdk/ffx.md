@@ -11731,6 +11731,8 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   get               Retrieve image data.
+  verify            Verify that the contents of the product bundle are valid and
+                    ready for use.
 
 ```
 
@@ -11756,6 +11758,27 @@ __Options:__
   --force           get the data again, even if it's already present locally.
   --repository      repositories will be named `NAME`. Defaults to the product
                     bundle name.
+  --help            display usage information
+
+```
+
+### verify
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product verify <product_bundle>
+
+Verify that the contents of the product bundle are valid and ready for use.
+
+Positional Arguments:
+  product_bundle    local directory containing the product bundle.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
