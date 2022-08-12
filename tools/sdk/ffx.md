@@ -12706,6 +12706,8 @@ __Commands:__
   blobfs            Extracts a Blobfs block file
   fvm               Extracts a FVM file
   package           Extracts a Fuchsia package from a Url
+  structured-config Extracts the structured configuration from Fuchsia build
+                    artifacts.
   zbi               Extracts the Zircon Boot Image
 
 ```
@@ -12797,6 +12799,34 @@ Examples:
 
 Notes:
   Extracts a package to a specific directory.
+
+```
+
+#### structured-config
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx scrutiny extract structured-config --build-path <build-path> --update <update> [--blobfs <blobfs...>] --depfile <depfile> --output <output>
+
+Extracts the structured configuration from Fuchsia build artifacts.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --build-path      path to the build directory.
+  --update          relative path to the update package within the build
+                    directory.
+  --blobfs          build_path-relative paths to blobfs images.
+  --depfile         path to a depfile that should be written for build
+                    integration
+  --output          path to file to which to write the extracted configuration.
+  --help            display usage information
+
+Notes:
+  Extracts structured configuration
 
 ```
 
