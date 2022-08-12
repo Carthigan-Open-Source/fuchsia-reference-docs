@@ -58,7 +58,7 @@ Future<void> dispatchPointerEvent(
               ? EventPhase.change
               : EventPhase.cancel;
 
-  final args = _MakeInjectArgs(
+  final args = _makeInjectArgs(
       viewId: viewId,
       x: x,
       y: y,
