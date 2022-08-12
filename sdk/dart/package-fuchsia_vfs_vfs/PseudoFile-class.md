@@ -121,7 +121,7 @@ _override_
 
 
 
-##### [describe2](../package-fuchsia_vfs_vfs/PseudoFile/describe2.md)(dynamic query) dynamic
+##### [describe2](../package-fuchsia_vfs_vfs/PseudoFile/describe2.md)() dynamic
 
 
 
@@ -141,6 +141,15 @@ _inherited_
 
 
 ##### [getBackingMemory](../package-fuchsia_vfs_vfs/PseudoFile/getBackingMemory.md)(dynamic flags) [Vmo](../zircon/Vmo-class.md)
+
+
+
+  
+
+
+
+
+##### [getConnectionInfo](../package-fuchsia_vfs_vfs/PseudoFile/getConnectionInfo.md)() dynamic
 
 
 

@@ -12,7 +12,7 @@
 
 
 dynamic describe2
-(dynamic query)
+()
 
 
 
@@ -24,8 +24,8 @@ dynamic describe2
 ## Implementation
 
 ```dart
-ConnectionInfo describe2(ConnectionInfoQuery query) {
-  return ConnectionInfo(representation: Representation.withFile(FileInfo()));
+FileInfo describe2() {
+  return FileInfo();
 }
 ```
 
