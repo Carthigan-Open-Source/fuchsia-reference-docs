@@ -27,7 +27,7 @@ FuchsiaViewConnection.flatland(
   FuchsiaViewConnectionStateCallback? onViewStateChanged,
   this.usePointerInjection2 = false,
   this.useFlatland = true,
-})  : usePointerInjection = false,
+})  : this.usePointerInjection = false,
       assert(viewportCreationToken!.value != null &&
           viewportCreationToken.value.isValid),
       viewHolderToken = null,
