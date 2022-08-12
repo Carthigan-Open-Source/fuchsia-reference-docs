@@ -11738,13 +11738,14 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product get [<product_bundle_name>] [--cached] [--verbose]
+Usage: ffx product get <product_bundle_url> [<out_dir>] [--force] [--repository <repository>]
 
 Retrieve image data.
 
 Positional Arguments:
-  product_bundle_name
-                    get (and cache) data for specific product bundle.
+  product_bundle_url
+                    url to the product bundle to download.
+  out_dir           local directory to download the product bundle into.
 
 ```
 
@@ -11752,8 +11753,9 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --cached          do no network IO, use the locally cached version or fail.
-  --verbose         display list of downloaded files and other details.
+  --force           get the data again, even if it's already present locally.
+  --repository      repositories will be named `NAME`. Defaults to the product
+                    bundle name.
   --help            display usage information
 
 ```
