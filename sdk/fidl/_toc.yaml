@@ -251,6 +251,8 @@ toc:
     path: /reference/fidl/fuchsia.ui.views
   - title: fuchsia.ultrasound
     path: /reference/fidl/fuchsia.ultrasound
+  - title: fuchsia.unknown
+    path: /reference/fidl/fuchsia.unknown
   - title: fuchsia.update
     path: /reference/fidl/fuchsia.update
   - title: fuchsia.update.channel
