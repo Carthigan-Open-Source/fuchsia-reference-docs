@@ -11731,6 +11731,8 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   get               Retrieve image data.
+  verify            Verify that the contents of the product bundle are valid and
+                    ready for use.
 
 ```
 
@@ -11738,13 +11740,14 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product get [<product_bundle_name>] [--cached] [--verbose]
+Usage: ffx product get <product_bundle_url> [<out_dir>] [--force] [--repository <repository>]
 
 Retrieve image data.
 
 Positional Arguments:
-  product_bundle_name
-                    get (and cache) data for specific product bundle.
+  product_bundle_url
+                    url to the product bundle to download.
+  out_dir           local directory to download the product bundle into.
 
 ```
 
@@ -11752,8 +11755,30 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --cached          do no network IO, use the locally cached version or fail.
-  --verbose         display list of downloaded files and other details.
+  --force           get the data again, even if it's already present locally.
+  --repository      repositories will be named `NAME`. Defaults to the product
+                    bundle name.
+  --help            display usage information
+
+```
+
+### verify
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product verify <product_bundle>
+
+Verify that the contents of the product bundle are valid and ready for use.
+
+Positional Arguments:
+  product_bundle    local directory containing the product bundle.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -12681,6 +12706,8 @@ __Commands:__
   blobfs            Extracts a Blobfs block file
   fvm               Extracts a FVM file
   package           Extracts a Fuchsia package from a Url
+  structured-config Extracts the structured configuration from Fuchsia build
+                    artifacts.
   zbi               Extracts the Zircon Boot Image
 
 ```
@@ -12772,6 +12799,34 @@ Examples:
 
 Notes:
   Extracts a package to a specific directory.
+
+```
+
+#### structured-config
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx scrutiny extract structured-config --build-path <build-path> --update <update> [--blobfs <blobfs...>] --depfile <depfile> --output <output>
+
+Extracts the structured configuration from Fuchsia build artifacts.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --build-path      path to the build directory.
+  --update          relative path to the update package within the build
+                    directory.
+  --blobfs          build_path-relative paths to blobfs images.
+  --depfile         path to a depfile that should be written for build
+                    integration
+  --output          path to file to which to write the extracted configuration.
+  --help            display usage information
+
+Notes:
+  Extracts structured configuration
 
 ```
 
