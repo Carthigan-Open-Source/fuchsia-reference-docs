@@ -554,10 +554,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.unknown/index">fuchsia.unknown</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.update/index">fuchsia.update</a></td>
     <td></td>
 </tr>

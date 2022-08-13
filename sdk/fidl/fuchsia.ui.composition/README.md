@@ -2173,9 +2173,8 @@ applied.</p>
             <td>
                 <code>handle&lt;vmo&gt;</code>
             </td>
-            <td><p>CPU mappable read-only VMO that contains screenshot data. The server owns the VMO and
-may reuse for the next <a class='link' href='#Take'>Take</a>. The VMO is guaranteed to be accessible after mapping.
-In some allocations, VMO::read() might not be available, i.e. on emulator.</p>
+            <td><p>CPU accessible read-only VMO that contains screenshot data. The server owns the VMO and
+may reuse for the next <a class='link' href='#Take'>Take</a>.</p>
 <p>Basic usage: After the client receives a VMO handle, to ensure data stability, it should
 finish reading the VMO before calling <a class='link' href='#Take'>Take</a> again. When finished reading, the client
 should drop the VMO handle.</p>
