@@ -1126,33 +1126,6 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
 </table>
 
 
-### Close {#Directory1.Close}
-
-<p>Terminates the connection.</p>
-<p>After calling <code>Close</code>, the client must not send any other requests.</p>
-<p>Servers, after sending the status response, should close the connection
-regardless of status and without sending an epitaph.</p>
-<p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without knowing when the close has completed or its
-status.</p>
-
-#### Request {#Directory1.Close_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory1.Close_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Describe {#Directory1.Describe}
 
 <p>Returns extra information about the type of the object.
@@ -1200,69 +1173,6 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             <td><code>attributes</code></td>
             <td>
                 <code><a class='link' href='#NodeAttributes'>NodeAttributes</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetAttributes {#Directory1.GetAttributes}
-
-<p>Acquires information about the node.</p>
-<p>The attributes of a node should be stable, independent of the
-specific protocol used to access it.</p>
-<p>If a particular attribute is not applicable or not supported,
-filesystems should leave the corresponding field absent.</p>
-<ul>
-<li><code>query</code> a bit-mask specifying which attributes to fetch. The server
-should not return more than necessary.</li>
-</ul>
-<ul>
-<li><code>attributes</code> the returned attributes.</li>
-</ul>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-
-#### Request {#Directory1.GetAttributes_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>query</code></td>
-            <td>
-                <code><a class='link' href='#NodeAttributesQuery'>NodeAttributesQuery</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory1.GetAttributes_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetConnectionInfo {#Directory1.GetConnectionInfo}
-
-<p>Acquires information about the connection.</p>
-<p>This method does not require any rights.</p>
-
-#### Request {#Directory1.GetConnectionInfo_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory1.GetConnectionInfo_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
         </tr>
 </table>
@@ -1400,36 +1310,6 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### OnRepresentation {#Directory1.OnRepresentation}
-
-<p>An event produced eagerly by the server if requested by
-<a class='link' href='#NodeFlags.GET_REPRESENTATION'>NodeFlags.GET_REPRESENTATION</a>. This event will be the first message
-from the server, and is sent exactly once.</p>
-<p>The active variant corresponds to one of the supported protocols of
-the node, and represents the result of the connection-time
-negotiation. Provides auxiliary handles if applicable.</p>
-<p>If the client specified more than one protocol in <code>protocols</code> during
-<a class='link' href='#Directory.Open'>Directory.Open</a>, the <a class='link' href='#Representation'>Representation</a> carries additionally the
-result of the connection-time negotiation via its tag.</p>
-<p>The elements have one-to-one correspondence with the members of
-<a class='link' href='#NodeProtocolKinds'>NodeProtocolKinds</a>.</p>
-<p>This is a special case of <a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Queryable.Query'>Queryable.Query</a> +
-inherent <code>Describe</code> methods on the specific protocols. It exists as
-an optimization to avoid an additional round trip.</p>
-
-
-#### Response {#Directory1.OnRepresentation_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Representation'>Representation</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Open {#Directory1.Open}
 
 <p>Opens a new object relative to this directory object.</p>
@@ -1483,26 +1363,6 @@ implicitly), or otherwise a server chosen object type.</p>
         </tr>
 </table>
 
-
-### Query {#Directory1.Query}
-
-
-#### Request {#Directory1.Query_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory1.Query_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
 
 ### QueryFilesystem {#Directory1.QueryFilesystem}
 
@@ -1585,34 +1445,6 @@ directory contents by triggering name conflicts during file creation.</p>
             </td>
         </tr>
 </table>
-
-### Reopen {#Directory1.Reopen}
-
-<p>Creates another connection to the same node.</p>
-<ul>
-<li><code>object_request</code> is the server end of a channel created for the new
-connection. The caller may proceed to send messages on the
-corresponding client end right away.</li>
-</ul>
-
-#### Request {#Directory1.Reopen_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>rights_request</code></td>
-            <td>
-                <code><a class='link' href='#RightsRequest'>RightsRequest</a>?</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object_request</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr>
-</table>
-
 
 ### Rewind {#Directory1.Rewind}
 
@@ -1703,67 +1535,6 @@ Supported flags which can be turned on / off:</p>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-</table>
-
-### Sync {#Directory1.Sync}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method will return when the filesystem server has flushed the
-relevant updates to the underlying media, but does not guarantee the
-underlying media has persisted the information, nor that any information
-is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
-between operations.</p>
-<p>This method does not require any rights.</p>
-
-#### Request {#Directory1.Sync_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory1.Sync_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### UpdateAttributes {#Directory1.UpdateAttributes}
-
-<p>Updates information about the node.</p>
-<ul>
-<li><code>attributes</code> the presence of a table field in <code>attributes</code> indicates
-the intent to update the corresponding attribute.</li>
-</ul>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-
-#### Request {#Directory1.UpdateAttributes_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Directory1.UpdateAttributes_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_UpdateAttributes_Result'>Node2_UpdateAttributes_Result</a></code>
             </td>
         </tr>
 </table>
@@ -3257,49 +3028,11 @@ successful write of zero bytes.</li>
 </table>
 
 ## File2 {#File2}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=64)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=62)*
 <p>A <a class='link' href='#Node2'>Node2</a> which contains a sequence of bytes of definite
 length.</p>
 <p>NOTE: cloned connections do not share their seek offset with their source
 connection.</p>
-
-### Clone {#File2.Clone}
-
-<p>Create another connection to the same remote object.</p>
-<p><code>flags</code> may be any of:</p>
-<ul>
-<li><code>OpenFlags.RIGHT_*</code></li>
-<li><code>OpenFlags.APPEND</code></li>
-<li><code>OpenFlags.DESCRIBE</code></li>
-<li><code>OpenFlags.CLONE_SAME_RIGHTS</code></li>
-</ul>
-<p>All other flags are ignored.</p>
-<p>The <code>OpenFlags.RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
-cloned object.
-The cloned object must have rights less than or equal to the original object, otherwise
-returns <code>ZX_ERR_ACCESS_DENIED</code>.
-Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
-It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
-<code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
-
-#### Request {#File2.Clone_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
 
 ### Close {#File2.Close}
 
@@ -3324,57 +3057,6 @@ status.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### Describe {#File2.Describe}
-
-<p>Returns extra information about the type of the object.
-If the <code>Describe</code> operation fails, the connection is closed.</p>
-<p>This method does not require any rights.</p>
-
-#### Request {#File2.Describe_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File2.Describe_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#NodeInfo'>NodeInfo</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetAttr {#File2.GetAttr}
-
-<p>Acquires information about the node.</p>
-<p>This method does not require any rights.</p>
-
-#### Request {#File2.GetAttr_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File2.GetAttr_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>attributes</code></td>
-            <td>
-                <code><a class='link' href='#NodeAttributes'>NodeAttributes</a></code>
             </td>
         </tr>
 </table>
@@ -3493,60 +3175,6 @@ implementation is free to choose the semantics of the returned VMO.</p>
         </tr>
 </table>
 
-### GetFlags {#File2.GetFlags}
-
-<p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
-<p>This method does not require any rights.</p>
-
-#### Request {#File2.GetFlags_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File2.GetFlags_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-### OnOpen {#File2.OnOpen}
-
-<p>An event produced eagerly by a FIDL server if requested by <code>OpenFlags.DESCRIBE</code>.</p>
-<p>Indicates the success or failure of the open operation, and optionally describes the
-object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
-(the same as would be returned by <code>Describe</code>).</p>
-
-
-#### Response {#File2.OnOpen_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#NodeInfo'>NodeInfo</a>?</code>
-            </td>
-        </tr>
-</table>
-
 ### OnRepresentation {#File2.OnRepresentation}
 
 <p>An event produced eagerly by the server if requested by
@@ -3593,33 +3221,6 @@ an optimization to avoid an additional round trip.</p>
             <td><code>protocol</code></td>
             <td>
                 <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-### QueryFilesystem {#File2.QueryFilesystem}
-
-<p>Query the filesystem for filesystem-specific information.</p>
-
-#### Request {#File2.QueryFilesystem_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File2.QueryFilesystem_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#FilesystemInfo'>FilesystemInfo</a>?</code>
             </td>
         </tr>
 </table>
@@ -3820,77 +3421,6 @@ of the file.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#File2_Seek_Result'>File2_Seek_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetAttr {#File2.SetAttr}
-
-<p>Updates information about the node.</p>
-<p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
-<code>ZX_ERR_BAD_HANDLE</code>.</p>
-
-#### Request {#File2.SetAttr_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#NodeAttributeFlags'>NodeAttributeFlags</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>attributes</code></td>
-            <td>
-                <code><a class='link' href='#NodeAttributes'>NodeAttributes</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File2.SetAttr_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetFlags {#File2.SetFlags}
-
-<p>Changes the <code>Directory.Open</code> flags used to access the file.
-Supported flags which can be turned on / off:</p>
-<ul>
-<li><code>OpenFlags.APPEND</code></li>
-</ul>
-<p>This method does not require any rights.</p>
-
-#### Request {#File2.SetFlags_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File2.SetFlags_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr>
 </table>
@@ -4588,33 +4118,6 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
 </table>
 
 
-### Close {#Node1.Close}
-
-<p>Terminates the connection.</p>
-<p>After calling <code>Close</code>, the client must not send any other requests.</p>
-<p>Servers, after sending the status response, should close the connection
-regardless of status and without sending an epitaph.</p>
-<p>Closing the client end of the channel should be semantically equivalent
-to calling <code>Close</code> without knowing when the close has completed or its
-status.</p>
-
-#### Request {#Node1.Close_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node1.Close_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Closeable_Close_Result'>Closeable_Close_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Describe {#Node1.Describe}
 
 <p>Returns extra information about the type of the object.
@@ -4662,69 +4165,6 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             <td><code>attributes</code></td>
             <td>
                 <code><a class='link' href='#NodeAttributes'>NodeAttributes</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetAttributes {#Node1.GetAttributes}
-
-<p>Acquires information about the node.</p>
-<p>The attributes of a node should be stable, independent of the
-specific protocol used to access it.</p>
-<p>If a particular attribute is not applicable or not supported,
-filesystems should leave the corresponding field absent.</p>
-<ul>
-<li><code>query</code> a bit-mask specifying which attributes to fetch. The server
-should not return more than necessary.</li>
-</ul>
-<ul>
-<li><code>attributes</code> the returned attributes.</li>
-</ul>
-<p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
-
-#### Request {#Node1.GetAttributes_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>query</code></td>
-            <td>
-                <code><a class='link' href='#NodeAttributesQuery'>NodeAttributesQuery</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Node1.GetAttributes_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_GetAttributes_Result'>Node2_GetAttributes_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### GetConnectionInfo {#Node1.GetConnectionInfo}
-
-<p>Acquires information about the connection.</p>
-<p>This method does not require any rights.</p>
-
-#### Request {#Node1.GetConnectionInfo_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node1.GetConnectionInfo_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#ConnectionInfo'>ConnectionInfo</a></code>
             </td>
         </tr>
 </table>
@@ -4783,56 +4223,6 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
-### OnRepresentation {#Node1.OnRepresentation}
-
-<p>An event produced eagerly by the server if requested by
-<a class='link' href='#NodeFlags.GET_REPRESENTATION'>NodeFlags.GET_REPRESENTATION</a>. This event will be the first message
-from the server, and is sent exactly once.</p>
-<p>The active variant corresponds to one of the supported protocols of
-the node, and represents the result of the connection-time
-negotiation. Provides auxiliary handles if applicable.</p>
-<p>If the client specified more than one protocol in <code>protocols</code> during
-<a class='link' href='#Directory.Open'>Directory.Open</a>, the <a class='link' href='#Representation'>Representation</a> carries additionally the
-result of the connection-time negotiation via its tag.</p>
-<p>The elements have one-to-one correspondence with the members of
-<a class='link' href='#NodeProtocolKinds'>NodeProtocolKinds</a>.</p>
-<p>This is a special case of <a class='link' href='../fuchsia.unknown/'>fuchsia.unknown</a>/<a class='link' href='../fuchsia.unknown/#Queryable.Query'>Queryable.Query</a> +
-inherent <code>Describe</code> methods on the specific protocols. It exists as
-an optimization to avoid an additional round trip.</p>
-
-
-#### Response {#Node1.OnRepresentation_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#Representation'>Representation</a></code>
-            </td>
-        </tr>
-</table>
-
-### Query {#Node1.Query}
-
-
-#### Request {#Node1.Query_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node1.Query_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
 ### QueryFilesystem {#Node1.QueryFilesystem}
 
 <p>Query the filesystem for filesystem-specific information.</p>
@@ -4859,34 +4249,6 @@ an optimization to avoid an additional round trip.</p>
             </td>
         </tr>
 </table>
-
-### Reopen {#Node1.Reopen}
-
-<p>Creates another connection to the same node.</p>
-<ul>
-<li><code>object_request</code> is the server end of a channel created for the new
-connection. The caller may proceed to send messages on the
-corresponding client end right away.</li>
-</ul>
-
-#### Request {#Node1.Reopen_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>rights_request</code></td>
-            <td>
-                <code><a class='link' href='#RightsRequest'>RightsRequest</a>?</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>object_request</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr>
-</table>
-
 
 ### SetAttr {#Node1.SetAttr}
 
@@ -4955,67 +4317,6 @@ Supported flags which can be turned on / off:</p>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-</table>
-
-### Sync {#Node1.Sync}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method will return when the filesystem server has flushed the
-relevant updates to the underlying media, but does not guarantee the
-underlying media has persisted the information, nor that any information
-is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
-between operations.</p>
-<p>This method does not require any rights.</p>
-
-#### Request {#Node1.Sync_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node1.Sync_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_Sync_Result'>Node2_Sync_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### UpdateAttributes {#Node1.UpdateAttributes}
-
-<p>Updates information about the node.</p>
-<ul>
-<li><code>attributes</code> the presence of a table field in <code>attributes</code> indicates
-the intent to update the corresponding attribute.</li>
-</ul>
-<p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
-
-#### Request {#Node1.UpdateAttributes_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#MutableNodeAttributes'>MutableNodeAttributes</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Node1.UpdateAttributes_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node2_UpdateAttributes_Result'>Node2_UpdateAttributes_Result</a></code>
             </td>
         </tr>
 </table>
@@ -5392,7 +4693,7 @@ implementations should leave the corresponding field absent.</p>
 &lt;EMPTY&gt;
 
 ### File2_GetBackingMemory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Response data-text="File2_GetBackingMemory_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=271)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=268)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5407,7 +4708,7 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### File2_ReadAt_Response  {#File2_ReadAt_Response data-text="File2_ReadAt_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=161)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=158)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5422,7 +4723,7 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### File2_Read_Response  {#File2_Read_Response data-text="File2_Read_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=106)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=103)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5437,12 +4738,12 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### File2_Resize_Response  {#File2_Resize_Response data-text="File2_Resize_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=205)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=202)*
 
 &lt;EMPTY&gt;
 
 ### File2_Seek_Response  {#File2_Seek_Response data-text="File2_Seek_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=81)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=78)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5457,7 +4758,7 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### File2_WriteAt_Response  {#File2_WriteAt_Response data-text="File2_WriteAt_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=190)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=187)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5472,7 +4773,7 @@ implementations should leave the corresponding field absent.</p>
 </table>
 
 ### File2_Write_Response  {#File2_Write_Response data-text="File2_Write_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=136)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=133)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -5517,7 +4818,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=226)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=224)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -6150,7 +5451,7 @@ connections to never exceed that of its containing directory connection.</p>
 ### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin data-text="SeekOrigin"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=279)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=276)*
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
 <p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
 
@@ -6745,7 +6046,7 @@ connection.</p>
 </table>
 
 ### File2_GetBackingMemory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Result data-text="File2_GetBackingMemory_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=271)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=268)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_GetBackingMemory_Result.response">
@@ -6767,7 +6068,7 @@ connection.</p>
 </table>
 
 ### File2_ReadAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_ReadAt_Result data-text="File2_ReadAt_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=161)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=158)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_ReadAt_Result.response">
@@ -6789,7 +6090,7 @@ connection.</p>
 </table>
 
 ### File2_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Read_Result data-text="File2_Read_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=106)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=103)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_Read_Result.response">
@@ -6811,7 +6112,7 @@ connection.</p>
 </table>
 
 ### File2_Resize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Resize_Result data-text="File2_Resize_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=205)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=202)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_Resize_Result.response">
@@ -6833,7 +6134,7 @@ connection.</p>
 </table>
 
 ### File2_Seek_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Seek_Result data-text="File2_Seek_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=81)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=78)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_Seek_Result.response">
@@ -6855,7 +6156,7 @@ connection.</p>
 </table>
 
 ### File2_WriteAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_WriteAt_Result data-text="File2_WriteAt_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=190)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=187)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_WriteAt_Result.response">
@@ -6877,7 +6178,7 @@ connection.</p>
 </table>
 
 ### File2_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Write_Result data-text="File2_Write_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=136)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=133)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="File2_Write_Result.response">
@@ -7180,7 +6481,7 @@ result in a <code>ZX_ERR_NOT_SUPPORTED</code> epitaph.</p>
 ### FileSignal [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileSignal}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=294)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=291)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -7694,7 +6995,7 @@ object is not a directory.</p>
 ### VmoFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VmoFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=229)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=226)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
