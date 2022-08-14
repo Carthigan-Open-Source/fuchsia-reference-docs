@@ -12,7 +12,7 @@
 - @override
 
 bool operator ==
-(dynamic other)
+(Object other)
 
 _override_
 
@@ -52,7 +52,7 @@ the <a href="../../package-fidl_fidl/Bits/hashCode.md">hashCode</a> method as we
 
 ```dart
 @override
-bool operator ==(dynamic other) {
+bool operator ==(Object other) {
   if (other is Bits) {
     return $value == other.$value;
   }

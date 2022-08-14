@@ -12,7 +12,7 @@
 - @override
 
 bool operator ==
-(dynamic other)
+(Object other)
 
 _override_
 
@@ -52,14 +52,14 @@ the <a href="../../package-fidl_fidl/Struct/hashCode.md">hashCode</a> method as 
 
 ```dart
 @override
-bool operator ==(dynamic other) {
+bool operator ==(Object other) {
   if (identical(this, other)) {
     return true;
   }
   if (runtimeType != other.runtimeType) {
     return false;
   }
-  final Struct otherStruct = other;
+  final otherStruct = other as Struct;
   return deepEquals($fields, otherStruct.$fields);
 }
 ```
