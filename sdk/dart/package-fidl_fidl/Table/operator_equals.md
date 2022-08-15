@@ -59,8 +59,10 @@ bool operator ==(Object other) {
   if (runtimeType != other.runtimeType) {
     return false;
   }
-  final otherTable = other as Table;
-  return deepEquals($fields, otherTable.$fields);
+  if (other is Table) {
+    return deepEquals($fields, other.$fields);
+  }
+  return false;
 }
 ```
 
