@@ -11843,7 +11843,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundle get [<product_bundle_name>] [--cached] [--out-dir <out-dir>] [--repository <repository>]
+Usage: ffx product-bundle get [<product_bundle_name>] [--cached] [--repository <repository>]
 
 Retrieve image data.
 
@@ -11858,7 +11858,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --cached          do no network IO, use the locally cached version or fail.
-  --out-dir         download to directory (Experimental).
   --repository      repositories will be named `NAME`. Defaults to the product
                     bundle name.
   --help            display usage information
