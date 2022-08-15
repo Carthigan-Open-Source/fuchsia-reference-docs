@@ -11766,7 +11766,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product verify <product_bundle>
+Usage: ffx product verify <product_bundle> [--verified-file <verified-file>]
 
 Verify that the contents of the product bundle are valid and ready for use.
 
@@ -11779,6 +11779,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --verified-file   optional verified file to write after successfully
+                    verifying, so that build systems have an output to watch.
   --help            display usage information
 
 ```
