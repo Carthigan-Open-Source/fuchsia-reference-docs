@@ -2510,7 +2510,7 @@ __Commands:__
   debug-bind        Allows you to debug bind decisions.
   device            Performs specified subcommand on device
   dump              Dump device tree
-  i2cutil           Perform reads and writes on an I2C device
+  i2c               Perform reads and writes on an I2C device
   list              List drivers
   list-devices      List devices
   list-hosts        List driver hosts and drivers loaded within them
@@ -2904,11 +2904,11 @@ Error codes:
 
 ```
 
-### i2cutil
+### i2c
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver i2cutil <command> [<args>]
+Usage: ffx driver i2c <command> [<args>]
 
 Perform reads and writes on an I2C device
 
@@ -2938,7 +2938,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver i2cutil ping
+Usage: ffx driver i2c ping
 
 Pings all I2C devices found in /dev/class/i2c/
 
@@ -2961,7 +2961,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver i2cutil read <device_path> [<address...>]
+Usage: ffx driver i2c read <device_path> [<address...>]
 
 Reads a single byte from the address of an I2C device
 
@@ -2989,7 +2989,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver i2cutil transact <device_path> [<transactions...>]
+Usage: ffx driver i2c transact <device_path> [<transactions...>]
 
 Sends a sequence of I2C transactions to an I2C device in the order they are written
 
@@ -3016,7 +3016,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver i2cutil write <device_path> [<data...>]
+Usage: ffx driver i2c write <device_path> [<data...>]
 
 Writes data to an I2C device
 
