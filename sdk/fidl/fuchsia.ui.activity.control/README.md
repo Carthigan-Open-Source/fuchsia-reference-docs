@@ -25,7 +25,7 @@ All listeners registered through the Provider protocol will immediately
 be notified of the new state.</p>
 <p>Typically, state transitions should occur minutes apart (e.g.
 transition from ACTIVE to IDLE after 15 minutes of inactivity).</p>
-
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 #### Request {#Control.SetState_Request}
 
 <table>
