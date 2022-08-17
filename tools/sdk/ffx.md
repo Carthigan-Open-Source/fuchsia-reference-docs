@@ -14593,7 +14593,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx starnix shell
+Usage: ffx starnix shell [-u <url>]
 
 Start a shell inside starnix
 
@@ -14603,6 +14603,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -u, --url         the URL of the shell component to connect to.
   --help            display usage information
 
 Examples:
