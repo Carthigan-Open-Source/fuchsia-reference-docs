@@ -196,6 +196,7 @@ Command | Category | Description
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | [Other](other.md) | Setup udev rules for USB CDC ethernet
 [show-package](cmd/show-package.md) | [Software delivery](software_delivery.md) | lists package contents
 [shush](cmd/shush.md) | [Source tree](source_tree.md) | silence rust lints with allows or compiler suggested fixes
+[size-check](cmd/size-check.md) | [Other](other.md) | Convenience wrapper for running the product size checker.
 [smoke-test](cmd/smoke-test.md) | [Other](other.md) | Runs a Python helper script inside the fx environment
 [smoke-test](cmd/smoke-test.md) | [Test](test.md) | Finds and runs tests affected by the current change.
 [snapshot](cmd/snapshot.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Obtain and parse a snapshot from a connected target.

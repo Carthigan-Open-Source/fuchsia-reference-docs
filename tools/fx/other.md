@@ -39,6 +39,7 @@ Command | Description
 [set-relay](cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-go](cmd/setup-go.md) | Set up the checkout for Go development.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
+[size-check](cmd/size-check.md) | Convenience wrapper for running the product size checker.
 [smoke-test](cmd/smoke-test.md) | Runs a Python helper script inside the fx environment
 [sniff.py](cmd/sniff.py.md) | 
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables
