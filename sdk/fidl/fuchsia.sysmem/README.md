@@ -199,7 +199,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
 </table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=367)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=409)*
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
 with other participants.  In other words, an instance of the BufferCollection
@@ -629,12 +629,20 @@ be an arbitrary string, but the current process name (see
 fsl::GetCurrentProcessName()) is a good default. |id| can be an
 arbitrary id, but the current process ID (see
 fsl::GetCurrentProcessKoid()) is a good default.</p>
+<p>Also used when verbose logging is enabled (see SetVerboseLogging()) to
+indicate which client is closing their channel first, leading to
+sub-tree failure (which can be normal if the purpose of the sub-tree is
+over, but if happening earlier than expected, the
+client-channel-specific name can help diagnose where the failure is
+first coming from, from sysmem's point of view).</p>
 <p>By default (unless overriden by this message or using
 Allocator.SetDebugClientInfo()), a Node will copy info from its
 parent Node at the time the child Node is created.  While this can be
 better than nothing, it's often better for each participant to use
 Node.SetDebugClientInfo() or Allocator.SetDebugClientInfo() to keep the
-info directly relevant to the current client.</p>
+info directly relevant to the current client.  Also, SetVerboseLogging()
+can be used to help disambiguate if a Node is suspected of having info
+that was copied from its parent.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#BufferCollection.SetDebugClientInfo_Request}
 
@@ -699,6 +707,38 @@ then the larger priority value will win.</p>
             </td>
         </tr>
 </table>
+
+
+### SetVerboseLogging {#BufferCollection.SetVerboseLogging}
+
+<p>Verbose logging includes constraints set via SetConstraints() from each
+client along with info set via SetDebugClientInfo() and the structure of
+the tree of Node(s).</p>
+<p>Normally sysmem prints only a single line complaint when aggregation
+fails, with just the specific detailed reason that aggregation failed,
+with minimal context.  While this is often enough to diagnose a problem
+if only a small change was made and the system had been working before
+the small change, it's often not particularly helpful for getting a new
+buffer collection to work for the first time.  Especially with more
+complex trees of nodes, involving things like AttachToken(),
+SetDispensable(), BufferCollectionTokenGroup nodes, and associated
+sub-trees of nodes, verbose logging may help in diagnosing what the tree
+looks like and why it's failing a logical allocation, or why a tree or
+sub-tree is failing sooner than expected.</p>
+<p>The intent of the extra logging is to be acceptable from a performance
+point of view, if only enabled on a low number of buffer collections.
+If we're not tracking down a bug, we shouldn't send this message.</p>
+<p>If too many participants leave verbose logging enabled, we may end up
+needing to require that system-wide sysmem verbose logging be permitted
+via some other setting, to avoid sysmem spamming the log too much due to
+this message.</p>
+<p>This may be a NOP for some nodes due to intentional policy associated
+with the node, if we don't trust a node enough to let it turn on verbose
+logging.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollection.SetVerboseLogging_Request}
+
+&lt;EMPTY&gt;
 
 
 ### Sync {#BufferCollection.Sync}
@@ -787,7 +827,7 @@ satisfied, perhaps due to hardware limitations.</p>
 </table>
 
 ## BufferCollectionToken {#BufferCollectionToken}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=159)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=201)*
 <p>A BufferCollectionToken is not a BufferCollection, but rather a way to
 identify a potential shared BufferCollection prior to the BufferCollection
 being allocated.</p>
@@ -1034,12 +1074,20 @@ be an arbitrary string, but the current process name (see
 fsl::GetCurrentProcessName()) is a good default. |id| can be an
 arbitrary id, but the current process ID (see
 fsl::GetCurrentProcessKoid()) is a good default.</p>
+<p>Also used when verbose logging is enabled (see SetVerboseLogging()) to
+indicate which client is closing their channel first, leading to
+sub-tree failure (which can be normal if the purpose of the sub-tree is
+over, but if happening earlier than expected, the
+client-channel-specific name can help diagnose where the failure is
+first coming from, from sysmem's point of view).</p>
 <p>By default (unless overriden by this message or using
 Allocator.SetDebugClientInfo()), a Node will copy info from its
 parent Node at the time the child Node is created.  While this can be
 better than nothing, it's often better for each participant to use
 Node.SetDebugClientInfo() or Allocator.SetDebugClientInfo() to keep the
-info directly relevant to the current client.</p>
+info directly relevant to the current client.  Also, SetVerboseLogging()
+can be used to help disambiguate if a Node is suspected of having info
+that was copied from its parent.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#BufferCollectionToken.SetDebugClientInfo_Request}
 
@@ -1145,6 +1193,38 @@ then the larger priority value will win.</p>
             </td>
         </tr>
 </table>
+
+
+### SetVerboseLogging {#BufferCollectionToken.SetVerboseLogging}
+
+<p>Verbose logging includes constraints set via SetConstraints() from each
+client along with info set via SetDebugClientInfo() and the structure of
+the tree of Node(s).</p>
+<p>Normally sysmem prints only a single line complaint when aggregation
+fails, with just the specific detailed reason that aggregation failed,
+with minimal context.  While this is often enough to diagnose a problem
+if only a small change was made and the system had been working before
+the small change, it's often not particularly helpful for getting a new
+buffer collection to work for the first time.  Especially with more
+complex trees of nodes, involving things like AttachToken(),
+SetDispensable(), BufferCollectionTokenGroup nodes, and associated
+sub-trees of nodes, verbose logging may help in diagnosing what the tree
+looks like and why it's failing a logical allocation, or why a tree or
+sub-tree is failing sooner than expected.</p>
+<p>The intent of the extra logging is to be acceptable from a performance
+point of view, if only enabled on a low number of buffer collections.
+If we're not tracking down a bug, we shouldn't send this message.</p>
+<p>If too many participants leave verbose logging enabled, we may end up
+needing to require that system-wide sysmem verbose logging be permitted
+via some other setting, to avoid sysmem spamming the log too much due to
+this message.</p>
+<p>This may be a NOP for some nodes due to intentional policy associated
+with the node, if we don't trust a node enough to let it turn on verbose
+logging.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionToken.SetVerboseLogging_Request}
+
+&lt;EMPTY&gt;
 
 
 ### Sync {#BufferCollectionToken.Sync}
@@ -1295,12 +1375,20 @@ be an arbitrary string, but the current process name (see
 fsl::GetCurrentProcessName()) is a good default. |id| can be an
 arbitrary id, but the current process ID (see
 fsl::GetCurrentProcessKoid()) is a good default.</p>
+<p>Also used when verbose logging is enabled (see SetVerboseLogging()) to
+indicate which client is closing their channel first, leading to
+sub-tree failure (which can be normal if the purpose of the sub-tree is
+over, but if happening earlier than expected, the
+client-channel-specific name can help diagnose where the failure is
+first coming from, from sysmem's point of view).</p>
 <p>By default (unless overriden by this message or using
 Allocator.SetDebugClientInfo()), a Node will copy info from its
 parent Node at the time the child Node is created.  While this can be
 better than nothing, it's often better for each participant to use
 Node.SetDebugClientInfo() or Allocator.SetDebugClientInfo() to keep the
-info directly relevant to the current client.</p>
+info directly relevant to the current client.  Also, SetVerboseLogging()
+can be used to help disambiguate if a Node is suspected of having info
+that was copied from its parent.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#Node.SetDebugClientInfo_Request}
 
@@ -1365,6 +1453,38 @@ then the larger priority value will win.</p>
             </td>
         </tr>
 </table>
+
+
+### SetVerboseLogging {#Node.SetVerboseLogging}
+
+<p>Verbose logging includes constraints set via SetConstraints() from each
+client along with info set via SetDebugClientInfo() and the structure of
+the tree of Node(s).</p>
+<p>Normally sysmem prints only a single line complaint when aggregation
+fails, with just the specific detailed reason that aggregation failed,
+with minimal context.  While this is often enough to diagnose a problem
+if only a small change was made and the system had been working before
+the small change, it's often not particularly helpful for getting a new
+buffer collection to work for the first time.  Especially with more
+complex trees of nodes, involving things like AttachToken(),
+SetDispensable(), BufferCollectionTokenGroup nodes, and associated
+sub-trees of nodes, verbose logging may help in diagnosing what the tree
+looks like and why it's failing a logical allocation, or why a tree or
+sub-tree is failing sooner than expected.</p>
+<p>The intent of the extra logging is to be acceptable from a performance
+point of view, if only enabled on a low number of buffer collections.
+If we're not tracking down a bug, we shouldn't send this message.</p>
+<p>If too many participants leave verbose logging enabled, we may end up
+needing to require that system-wide sysmem verbose logging be permitted
+via some other setting, to avoid sysmem spamming the log too much due to
+this message.</p>
+<p>This may be a NOP for some nodes due to intentional policy associated
+with the node, if we don't trust a node enough to let it turn on verbose
+logging.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#Node.SetVerboseLogging_Request}
+
+&lt;EMPTY&gt;
 
 
 ### Sync {#Node.Sync}
