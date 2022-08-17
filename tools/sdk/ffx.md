@@ -14572,7 +14572,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx starnix adb
+Usage: ffx starnix adb [-g <galaxy>]
 
 Bridge from host adb to adbd running inside starnix
 
@@ -14582,6 +14582,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -g, --galaxy      the galaxy in which to connect to adb
   --help            display usage information
 
 Examples:
