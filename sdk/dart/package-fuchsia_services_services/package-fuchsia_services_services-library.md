@@ -52,6 +52,17 @@ The <a href="../package-fuchsia_services_services/ServiceProviderImpl-class.md">
 
 
 
+## Functions
+
+##### [getVmServicePort](../package-fuchsia_services_services/getVmServicePort.md)() String?
+
+
+
+  
+
+
+
+
 
 
 
