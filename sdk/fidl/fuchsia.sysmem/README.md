@@ -108,10 +108,10 @@ with their own BufferCollection channel to the logical BufferCollection.</p>
 <p>Set information about the current client that can be used by sysmem to
 help debug leaking memory and hangs waiting for constraints. |name| can
 be an arbitrary string, but the current process name (see
-fsl::GetCurrentProcessName()) is a good default. |id| can be an arbitrary
-id, but the current process ID (see fsl::GetCurrentProcessKoid()) is a
-good default.
-This information is propagated to all BufferCollections created using
+fsl::GetCurrentProcessName()) is a good default. |id| can be an
+arbitrary id, but the current process ID (see
+fsl::GetCurrentProcessKoid()) is a good default.</p>
+<p>This information is propagated to all BufferCollections created using
 BindSharedCollection() or AllocateNonSharedCollection() from this
 allocator. It does not affect BufferCollectionTokens, since they are
 often passed cross-process and should have their names managed manually.</p>
@@ -199,7 +199,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
 </table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=225)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=367)*
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
 with other participants.  In other words, an instance of the BufferCollection
@@ -222,29 +222,6 @@ out) before allocating a new BufferCollection, to help control physical
 memory fragmentation and avoid overlap of buffer allocation lifetimes for
 the old and new collections. Collections can be large enough that it's worth
 avoiding allocation overlap (in time).</p>
-
-### AllocateSingleBuffer {#BufferCollection.AllocateSingleBuffer}
-
-<p>This allocates a new buffer that is consistent with the most recent call
-to SetConstraints(), if possible.  If not possible, this indicates the
-failure via OnNewBufferAllocated().</p>
-<p>Only a participant with write can do this.  Coordination among multiple
-participants with write is outside the scope of this interface.</p>
-<p>The participant is (intentionally) never informed of other participant's
-constraints.</p>
-
-#### Request {#BufferCollection.AllocateSingleBuffer_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>buffer_index</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
 
 ### AttachLifetimeTracking {#BufferCollection.AttachLifetimeTracking}
 
@@ -424,65 +401,73 @@ if WaitForBuffersAllocated would block.</p>
         </tr>
 </table>
 
-### CheckSingleBufferAllocated {#BufferCollection.CheckSingleBufferAllocated}
-
-<p>A participant can use this message to have sysmem verify that this
-buffer_index exists.  This message is intentionally ignored by the
-server if the buffer_index <em>does</em> exist.  In that case, the client will
-see OnAllocateSingleBufferDone() soon with status == <code>ZX_OK</code> (if the
-client hasn't already seen that message).  If on the other hand the
-buffer_index does not exist, this message causes the server to send
-OnAllocateSingleBufferDone() with status == <code>ZX_ERR_NOT_FOUND</code>.  A
-particpant will typically use this when the participant receives a new
-buffer_index that the participant doesn't yet know about, to ensure that
-the participant won't be waiting forever for the
-OnAllocateSingleBufferDone() message regarding this buffer_index.</p>
-
-#### Request {#BufferCollection.CheckSingleBufferAllocated_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>buffer_index</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
 ### Close {#BufferCollection.Close}
 
-<p>The server handles unexpected failure of a BufferCollection by failing
-the whole logical buffer collection.  Partly this is to expedite closing
-VMO handles.  If a participant would like to cleanly close a
-BufferCollection view without causing logical buffer collection failure,
-the participant can send Close() before closing the client end of the
-BufferCollection channel.  If this is the last BufferCollection view, the
-logical buffer collection will still go away.</p>
-
+<p>On a BufferCollectionToken channel:</p>
+<p>Normally a participant will convert a BufferCollectionToken into a
+BufferCollection view, but a particpant is also free to Close() the
+token (and then close the channel immediately or shortly later in
+response to server closing its end), which avoids causing logical buffer
+collection failure.  Normally an unexpected token channel close will
+cause logical buffer collection failure (the only exceptions being
+certain cases involving AttachToken() or SetDispensable()).</p>
+<p>On a BufferCollection channel:</p>
+<p>By default the server handles unexpected failure of a BufferCollection
+by failing the whole logical buffer collection.  Partly this is to
+expedite closing VMO handles to reclaim memory when any participant
+fails.  If a participant would like to cleanly close a BufferCollection
+view without causing logical buffer collection failure, the participant
+can send Close() before closing the client end of the BufferCollection
+channel.  If this is the last BufferCollection view, the logical buffer
+collection will still go away.  The Close() can occur before or after
+SetConstraints().  If before SetConstraints(), the buffer collection
+won't require constraints from this node in order to allocate.  If
+after SetConstraints(), the constraints are retained and aggregated
+along with any subsequent logical allocation(s), despite the lack of
+channel connection.</p>
+<p>On a BufferCollectionTokenGroup channel:</p>
+<p>By default, unexpected failure of a BufferCollectionTokenGroup will
+trigger failure of the logical BufferCollectionTokenGroup and will
+propagate failure to its parent.  To close a BufferCollectionTokenGroup
+channel without failing the logical group or propagating failure, send
+Close() before closing the channel client endpoint.</p>
+<p>If Close() occurs before AllChildrenPresent(), the logical buffer
+collection will still fail despite the Close() (because sysmem can't be
+sure whether all relevant children were created, so it's ambiguous
+whether all relevant constraints will be provided to sysmem).  If
+Close() occurs after AllChildrenPresent(), the children and all their
+constraints remain intact (just as they would if the
+BufferCollectionTokenGroup channel had remained open), and the close
+doesn't trigger or propagate failure.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#BufferCollection.Close_Request}
 
 &lt;EMPTY&gt;
 
 
-### CloseSingleBuffer {#BufferCollection.CloseSingleBuffer}
+### DeprecatedClose {#BufferCollection.DeprecatedClose}
 
-<p>The CloseBuffer() doesn't immediately force all VMO handles to that
-buffer to close, but it does close any handle held by sysmem, and does
-notify all participants of the desire to close the buffer at which point
-each participant that's listening may close their handle to the buffer.</p>
-<p>Only a particpant with write can do this.  Coordination among multiple
-participants with write is outside of the scope of this interface.</p>
-<p><code>buffer_index</code> indicates which buffer to close.  If the buffer is already
-closed this has no effect (idempotent).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollection.DeprecatedClose_Request}
 
-#### Request {#BufferCollection.CloseSingleBuffer_Request}
+&lt;EMPTY&gt;
+
+
+### DeprecatedSetDebugClientInfo {#BufferCollection.DeprecatedSetDebugClientInfo}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollection.DeprecatedSetDebugClientInfo_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>buffer_index</code></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>id</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -490,11 +475,47 @@ closed this has no effect (idempotent).</p>
 </table>
 
 
+### DeprecatedSetName {#BufferCollection.DeprecatedSetName}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollection.DeprecatedSetName_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>priority</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr>
+</table>
+
+
+### DeprecatedSync {#BufferCollection.DeprecatedSync}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollection.DeprecatedSync_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#BufferCollection.DeprecatedSync_Response}
+
+&lt;EMPTY&gt;
+
 ### GetAuxBuffers {#BufferCollection.GetAuxBuffers}
 
+<p>Deprecated</p>
 <p>Allows getting any aux buffers allocated after using
 SetConstraintsAuxBuffers().</p>
-<p>Sending this message is not permitted until WaitForBuffersAllocated() completes.</p>
+<p>Sending this message is not permitted until WaitForBuffersAllocated()
+completes.</p>
 <p>On failure, status will be a failing status and
 buffer_collection_info_aux_buffers won't be filled out, and won't have
 any handles.</p>
@@ -509,7 +530,7 @@ filled out to match the main buffer_count.</p>
 <p>It's legal for a participant that set
 &quot;allow_clear_aux_buffers_for_secure&quot; false to call GetAuxBuffers(), in
 which case buffer[0].vmo will not be set.</p>
-
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 #### Request {#BufferCollection.GetAuxBuffers_Request}
 
 &lt;EMPTY&gt;
@@ -538,9 +559,9 @@ which case buffer[0].vmo will not be set.</p>
 <p>Provide BufferCollectionConstraints to the logical BufferCollection.</p>
 <p>A participant may only call SetConstraints() once.</p>
 <p>Sometimes the initiator is a participant only in the sense of wanting to
-keep an eye on success/failure to populate with buffers, and zx.status on
-failure.  In that case, <code>has_constraints</code> can be false, and <code>constraints</code>
-will be ignored.</p>
+keep an eye on success/failure to populate with buffers, and zx.status
+on failure.  In that case, <code>has_constraints</code> can be false, and
+<code>constraints</code> will be ignored.</p>
 <p>VMO handles will not be provided to the client that sends null
 constraints - that can be intentional for an initiator that doesn't need
 VMO handles.  Not having VMO handles doesn't prevent the initator from
@@ -580,12 +601,13 @@ buffer_index.</p>
 
 ### SetConstraintsAuxBuffers {#BufferCollection.SetConstraintsAuxBuffers}
 
+<p>Deprecated</p>
 <p>Optionally sent before SetConstraints() to set constraints related to
 clear (not encrypted, not in protected/secure memory) aux buffers.  This
 is only valid when sent before SetConstraints().  Invalid settings may
 not result in channel closure until SetConstraints() is received by
 sysmem.</p>
-
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
 #### Request {#BufferCollection.SetConstraintsAuxBuffers_Request}
 
 <table>
@@ -601,8 +623,19 @@ sysmem.</p>
 
 ### SetDebugClientInfo {#BufferCollection.SetDebugClientInfo}
 
-<p>See BufferCollectionToken.SetClientDebugInfo.</p>
-
+<p>Set information about the current client that can be used by sysmem to
+help debug leaking memory and hangs waiting for constraints. |name| can
+be an arbitrary string, but the current process name (see
+fsl::GetCurrentProcessName()) is a good default. |id| can be an
+arbitrary id, but the current process ID (see
+fsl::GetCurrentProcessKoid()) is a good default.</p>
+<p>By default (unless overriden by this message or using
+Allocator.SetDebugClientInfo()), a Node will copy info from its
+parent Node at the time the child Node is created.  While this can be
+better than nothing, it's often better for each participant to use
+Node.SetDebugClientInfo() or Allocator.SetDebugClientInfo() to keep the
+info directly relevant to the current client.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#BufferCollection.SetDebugClientInfo_Request}
 
 <table>
@@ -622,12 +655,33 @@ sysmem.</p>
 </table>
 
 
+### SetDebugTimeoutLogDeadline {#BufferCollection.SetDebugTimeoutLogDeadline}
+
+<p>Sysmem logs a warning if not all clients have set constraints 5 seconds
+after creating a collection. Clients can call this method to change
+when the log is printed. If multiple client set the deadline, it's
+unspecified which deadline will take effect.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollection.SetDebugTimeoutLogDeadline_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>deadline</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### SetName {#BufferCollection.SetName}
 
-<p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
-only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
-multiple clients set different names then the larger priority value will win.</p>
-
+<p>Set a name for VMOs in this buffer collection. The name may be truncated
+shorter. The name only affects VMOs allocated after it's set - this call
+does not rename existing VMOs. If multiple clients set different names
+then the larger priority value will win.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#BufferCollection.SetName_Request}
 
 <table>
@@ -649,8 +703,36 @@ multiple clients set different names then the larger priority value will win.</p
 
 ### Sync {#BufferCollection.Sync}
 
-<p>See comments on BufferCollectionToken::Sync().</p>
-
+<p>Ensure that previous messages, including Duplicate() messages on a
+token, collection, or group, have been received server side.</p>
+<p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
+valid sysmem token risks the Sync() hanging forever.  See
+ValidateBufferCollectionToken() for one way to mitigate the possibility
+of a hostile/fake BufferCollectionToken at the cost of one round trip.
+Another way is to pass the token to BindSharedCollection(), which also
+validates the token as part of exchanging it for a BufferCollection
+channel, and BufferCollection Sync() can then be used.</p>
+<p>After a Sync(), it's then safe to send the client end of token_request
+to another participant knowing the server will recognize the token when
+it's sent into BindSharedCollection() by the other participant.</p>
+<p>Other options include waiting for each token.Duplicate() to complete
+individually (using separate call to token.Sync() after each), or
+calling Sync() on BufferCollection after the token has been turned in
+via BindSharedCollection().</p>
+<p>Another way to mitigate is to avoid calling Sync() on the token, and
+instead later deal with potential failure of BufferCollection.Sync() if
+the original token was invalid.  This option can be preferable from a
+performance point of view, but requires client code to delay sending
+tokens duplicated from this token until after client code has converted
+the duplicating token to a BufferCollection and received successful
+response from BufferCollection.Sync() (or received
+OnDuplicatedTokensKnownByServer()).</p>
+<p>Prefer using BufferCollection.Sync() instead, when feasible (see above).
+When BufferCollection.Sync() isn't feasible, the caller must already
+know that this token is/was valid, or BufferCollectionToken.Sync() may
+hang forever.  See ValidateBufferCollectionToken() to check token
+validity first if the token isn't already known to be (is/was) valid.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#BufferCollection.Sync_Request}
 
 &lt;EMPTY&gt;
@@ -668,8 +750,8 @@ some failure detail if allocation has been attempted but failed.</p>
 <ul>
 <li>All BufferCollectionToken(s) of the logical BufferCollectionToken
 must be turned in via BindSharedCollection().</li>
-<li>All BufferCollection(s) of the logical BufferCollection must have had
-SetConstraints() sent to them.</li>
+<li>All BufferCollection(s) of the logical BufferCollection must have
+had SetConstraints() sent to them.</li>
 </ul>
 <p>Returns <code>ZX_OK</code> if successful.
 Returns <code>ZX_ERR_NO_MEMORY</code> if the request is valid but cannot be
@@ -704,45 +786,8 @@ satisfied, perhaps due to hardware limitations.</p>
         </tr>
 </table>
 
-### WaitForSingleBufferAllocated {#BufferCollection.WaitForSingleBufferAllocated}
-
-<p>Completes when AllocateBuffer is done.  Callers who wish to avoid
-blocking a thread while waiting can use OnAllocateSingleBufferDone()
-instead.</p>
-
-#### Request {#BufferCollection.WaitForSingleBufferAllocated_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>buffer_index</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#BufferCollection.WaitForSingleBufferAllocated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>buffer_info</code></td>
-            <td>
-                <code><a class='link' href='#SingleBufferInfo'>SingleBufferInfo</a></code>
-            </td>
-        </tr>
-</table>
-
 ## BufferCollectionToken {#BufferCollectionToken}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=17)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=159)*
 <p>A BufferCollectionToken is not a BufferCollection, but rather a way to
 identify a potential shared BufferCollection prior to the BufferCollection
 being allocated.</p>
@@ -752,17 +797,127 @@ dying mid-create.</p>
 
 ### Close {#BufferCollectionToken.Close}
 
-<p>Normally a participant will convert the token into a BufferCollection
-view, but a particpant is also free to Close() the token (and then close
-the channel immediately or shortly later in response to server closing
-its end), which avoids causing logical buffer collection failure.
-Normally an unexpected token channel close will cause
-logical buffer collection failure.</p>
-
+<p>On a BufferCollectionToken channel:</p>
+<p>Normally a participant will convert a BufferCollectionToken into a
+BufferCollection view, but a particpant is also free to Close() the
+token (and then close the channel immediately or shortly later in
+response to server closing its end), which avoids causing logical buffer
+collection failure.  Normally an unexpected token channel close will
+cause logical buffer collection failure (the only exceptions being
+certain cases involving AttachToken() or SetDispensable()).</p>
+<p>On a BufferCollection channel:</p>
+<p>By default the server handles unexpected failure of a BufferCollection
+by failing the whole logical buffer collection.  Partly this is to
+expedite closing VMO handles to reclaim memory when any participant
+fails.  If a participant would like to cleanly close a BufferCollection
+view without causing logical buffer collection failure, the participant
+can send Close() before closing the client end of the BufferCollection
+channel.  If this is the last BufferCollection view, the logical buffer
+collection will still go away.  The Close() can occur before or after
+SetConstraints().  If before SetConstraints(), the buffer collection
+won't require constraints from this node in order to allocate.  If
+after SetConstraints(), the constraints are retained and aggregated
+along with any subsequent logical allocation(s), despite the lack of
+channel connection.</p>
+<p>On a BufferCollectionTokenGroup channel:</p>
+<p>By default, unexpected failure of a BufferCollectionTokenGroup will
+trigger failure of the logical BufferCollectionTokenGroup and will
+propagate failure to its parent.  To close a BufferCollectionTokenGroup
+channel without failing the logical group or propagating failure, send
+Close() before closing the channel client endpoint.</p>
+<p>If Close() occurs before AllChildrenPresent(), the logical buffer
+collection will still fail despite the Close() (because sysmem can't be
+sure whether all relevant children were created, so it's ambiguous
+whether all relevant constraints will be provided to sysmem).  If
+Close() occurs after AllChildrenPresent(), the children and all their
+constraints remain intact (just as they would if the
+BufferCollectionTokenGroup channel had remained open), and the close
+doesn't trigger or propagate failure.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#BufferCollectionToken.Close_Request}
 
 &lt;EMPTY&gt;
 
+
+### DeprecatedClose {#BufferCollectionToken.DeprecatedClose}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionToken.DeprecatedClose_Request}
+
+&lt;EMPTY&gt;
+
+
+### DeprecatedSetDebugClientInfo {#BufferCollectionToken.DeprecatedSetDebugClientInfo}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionToken.DeprecatedSetDebugClientInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+### DeprecatedSetDebugTimeoutLogDeadline {#BufferCollectionToken.DeprecatedSetDebugTimeoutLogDeadline}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionToken.DeprecatedSetDebugTimeoutLogDeadline_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>deadline</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### DeprecatedSetName {#BufferCollectionToken.DeprecatedSetName}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionToken.DeprecatedSetName_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>priority</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr>
+</table>
+
+
+### DeprecatedSync {#BufferCollectionToken.DeprecatedSync}
+
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionToken.DeprecatedSync_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#BufferCollectionToken.DeprecatedSync_Response}
+
+&lt;EMPTY&gt;
 
 ### Duplicate {#BufferCollectionToken.Duplicate}
 
@@ -829,8 +984,13 @@ shared BufferCollection.</p>
 shared BufferCollection. A new token will be returned for each entry in
 the <code>rights_attenuation_masks</code> array. The return value is the client
 ends of each new participant token.</p>
-<p>In contrast to Duplicate(), no Sync() is needed after calling this
-method.</p>
+<p>If the calling token may not actually be a valid token at all due to
+a potentially hostile/untrusted provider of the token, consider using
+ValidateBufferCollectionToken() first instead of potentially getting
+stuck indefinitely if DuplicateSync() never responds due to the calling
+token not being a real token.</p>
+<p>In contrast to Duplicate(), no Sync() (see &quot;protocol Node&quot;) is needed
+after calling this method.</p>
 <p>All tokens must be turned in via BindSharedCollection() or Close() for a
 BufferCollection to be successfully created.</p>
 <p>In each entry of <code>rights_attenuation_masks</code>, rights bits that are zero
@@ -871,10 +1031,16 @@ attenuation should be applied.</p>
 <p>Set information about the current client that can be used by sysmem to
 help debug leaking memory and hangs waiting for constraints. |name| can
 be an arbitrary string, but the current process name (see
-fsl::GetCurrentProcessName()) is a good default. |id| can be an arbitrary
-id, but the current process ID (see fsl::GetCurrentProcessKoid()) is a
-good default.</p>
-
+fsl::GetCurrentProcessName()) is a good default. |id| can be an
+arbitrary id, but the current process ID (see
+fsl::GetCurrentProcessKoid()) is a good default.</p>
+<p>By default (unless overriden by this message or using
+Allocator.SetDebugClientInfo()), a Node will copy info from its
+parent Node at the time the child Node is created.  While this can be
+better than nothing, it's often better for each participant to use
+Node.SetDebugClientInfo() or Allocator.SetDebugClientInfo() to keep the
+info directly relevant to the current client.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#BufferCollectionToken.SetDebugClientInfo_Request}
 
 <table>
@@ -900,7 +1066,7 @@ good default.</p>
 after creating a collection. Clients can call this method to change
 when the log is printed. If multiple client set the deadline, it's
 unspecified which deadline will take effect.</p>
-
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#BufferCollectionToken.SetDebugTimeoutLogDeadline_Request}
 
 <table>
@@ -957,10 +1123,11 @@ to notice failure of that other process via other means.</p>
 
 ### SetName {#BufferCollectionToken.SetName}
 
-<p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
-only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
-multiple clients set different names then the larger priority value will win.</p>
-
+<p>Set a name for VMOs in this buffer collection. The name may be truncated
+shorter. The name only affects VMOs allocated after it's set - this call
+does not rename existing VMOs. If multiple clients set different names
+then the larger priority value will win.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#BufferCollectionToken.SetName_Request}
 
 <table>
@@ -982,31 +1149,36 @@ multiple clients set different names then the larger priority value will win.</p
 
 ### Sync {#BufferCollectionToken.Sync}
 
-<p>Ensure that previous Duplicate() messages have been received server side,
-so that it's safe to send the client end of token_request to another
-participant knowing the server will recognize the token when it's sent
-into BindSharedCollection by the other participant.</p>
-<p>Other options include waiting for each Duplicate() to complete
-individually (using separate call to BufferCollectionToken.Sync() after
-each), or calling Sync() on BufferCollection after this token has
-been turned in via BindSharedCollection().</p>
+<p>Ensure that previous messages, including Duplicate() messages on a
+token, collection, or group, have been received server side.</p>
 <p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
 valid sysmem token risks the Sync() hanging forever.  See
 ValidateBufferCollectionToken() for one way to mitigate the possibility
-of a hostile/fake BufferCollectionToken at the cost of one round trip.</p>
+of a hostile/fake BufferCollectionToken at the cost of one round trip.
+Another way is to pass the token to BindSharedCollection(), which also
+validates the token as part of exchanging it for a BufferCollection
+channel, and BufferCollection Sync() can then be used.</p>
+<p>After a Sync(), it's then safe to send the client end of token_request
+to another participant knowing the server will recognize the token when
+it's sent into BindSharedCollection() by the other participant.</p>
+<p>Other options include waiting for each token.Duplicate() to complete
+individually (using separate call to token.Sync() after each), or
+calling Sync() on BufferCollection after the token has been turned in
+via BindSharedCollection().</p>
 <p>Another way to mitigate is to avoid calling Sync() on the token, and
 instead later deal with potential failure of BufferCollection.Sync() if
 the original token was invalid.  This option can be preferable from a
 performance point of view, but requires client code to delay sending
 tokens duplicated from this token until after client code has converted
-this token to a BufferCollection and received successful response from
-BufferCollection.Sync() (or received OnDuplicatedTokensKnownByServer()).</p>
+the duplicating token to a BufferCollection and received successful
+response from BufferCollection.Sync() (or received
+OnDuplicatedTokensKnownByServer()).</p>
 <p>Prefer using BufferCollection.Sync() instead, when feasible (see above).
 When BufferCollection.Sync() isn't feasible, the caller must already
 know that this token is/was valid, or BufferCollectionToken.Sync() may
 hang forever.  See ValidateBufferCollectionToken() to check token
 validity first if the token isn't already known to be (is/was) valid.</p>
-
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 #### Request {#BufferCollectionToken.Sync_Request}
 
 &lt;EMPTY&gt;
@@ -1067,6 +1239,174 @@ will close).</p>
         </tr>
 </table>
 
+
+## Node {#Node}
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=26)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+### Close {#Node.Close}
+
+<p>On a BufferCollectionToken channel:</p>
+<p>Normally a participant will convert a BufferCollectionToken into a
+BufferCollection view, but a particpant is also free to Close() the
+token (and then close the channel immediately or shortly later in
+response to server closing its end), which avoids causing logical buffer
+collection failure.  Normally an unexpected token channel close will
+cause logical buffer collection failure (the only exceptions being
+certain cases involving AttachToken() or SetDispensable()).</p>
+<p>On a BufferCollection channel:</p>
+<p>By default the server handles unexpected failure of a BufferCollection
+by failing the whole logical buffer collection.  Partly this is to
+expedite closing VMO handles to reclaim memory when any participant
+fails.  If a participant would like to cleanly close a BufferCollection
+view without causing logical buffer collection failure, the participant
+can send Close() before closing the client end of the BufferCollection
+channel.  If this is the last BufferCollection view, the logical buffer
+collection will still go away.  The Close() can occur before or after
+SetConstraints().  If before SetConstraints(), the buffer collection
+won't require constraints from this node in order to allocate.  If
+after SetConstraints(), the constraints are retained and aggregated
+along with any subsequent logical allocation(s), despite the lack of
+channel connection.</p>
+<p>On a BufferCollectionTokenGroup channel:</p>
+<p>By default, unexpected failure of a BufferCollectionTokenGroup will
+trigger failure of the logical BufferCollectionTokenGroup and will
+propagate failure to its parent.  To close a BufferCollectionTokenGroup
+channel without failing the logical group or propagating failure, send
+Close() before closing the channel client endpoint.</p>
+<p>If Close() occurs before AllChildrenPresent(), the logical buffer
+collection will still fail despite the Close() (because sysmem can't be
+sure whether all relevant children were created, so it's ambiguous
+whether all relevant constraints will be provided to sysmem).  If
+Close() occurs after AllChildrenPresent(), the children and all their
+constraints remain intact (just as they would if the
+BufferCollectionTokenGroup channel had remained open), and the close
+doesn't trigger or propagate failure.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#Node.Close_Request}
+
+&lt;EMPTY&gt;
+
+
+### SetDebugClientInfo {#Node.SetDebugClientInfo}
+
+<p>Set information about the current client that can be used by sysmem to
+help debug leaking memory and hangs waiting for constraints. |name| can
+be an arbitrary string, but the current process name (see
+fsl::GetCurrentProcessName()) is a good default. |id| can be an
+arbitrary id, but the current process ID (see
+fsl::GetCurrentProcessKoid()) is a good default.</p>
+<p>By default (unless overriden by this message or using
+Allocator.SetDebugClientInfo()), a Node will copy info from its
+parent Node at the time the child Node is created.  While this can be
+better than nothing, it's often better for each participant to use
+Node.SetDebugClientInfo() or Allocator.SetDebugClientInfo() to keep the
+info directly relevant to the current client.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#Node.SetDebugClientInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+### SetDebugTimeoutLogDeadline {#Node.SetDebugTimeoutLogDeadline}
+
+<p>Sysmem logs a warning if not all clients have set constraints 5 seconds
+after creating a collection. Clients can call this method to change
+when the log is printed. If multiple client set the deadline, it's
+unspecified which deadline will take effect.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#Node.SetDebugTimeoutLogDeadline_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>deadline</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### SetName {#Node.SetName}
+
+<p>Set a name for VMOs in this buffer collection. The name may be truncated
+shorter. The name only affects VMOs allocated after it's set - this call
+does not rename existing VMOs. If multiple clients set different names
+then the larger priority value will win.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#Node.SetName_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>priority</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr>
+</table>
+
+
+### Sync {#Node.Sync}
+
+<p>Ensure that previous messages, including Duplicate() messages on a
+token, collection, or group, have been received server side.</p>
+<p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
+valid sysmem token risks the Sync() hanging forever.  See
+ValidateBufferCollectionToken() for one way to mitigate the possibility
+of a hostile/fake BufferCollectionToken at the cost of one round trip.
+Another way is to pass the token to BindSharedCollection(), which also
+validates the token as part of exchanging it for a BufferCollection
+channel, and BufferCollection Sync() can then be used.</p>
+<p>After a Sync(), it's then safe to send the client end of token_request
+to another participant knowing the server will recognize the token when
+it's sent into BindSharedCollection() by the other participant.</p>
+<p>Other options include waiting for each token.Duplicate() to complete
+individually (using separate call to token.Sync() after each), or
+calling Sync() on BufferCollection after the token has been turned in
+via BindSharedCollection().</p>
+<p>Another way to mitigate is to avoid calling Sync() on the token, and
+instead later deal with potential failure of BufferCollection.Sync() if
+the original token was invalid.  This option can be preferable from a
+performance point of view, but requires client code to delay sending
+tokens duplicated from this token until after client code has converted
+the duplicating token to a BufferCollection and received successful
+response from BufferCollection.Sync() (or received
+OnDuplicatedTokensKnownByServer()).</p>
+<p>Prefer using BufferCollection.Sync() instead, when feasible (see above).
+When BufferCollection.Sync() isn't feasible, the caller must already
+know that this token is/was valid, or BufferCollectionToken.Sync() may
+hang forever.  See ValidateBufferCollectionToken() to check token
+validity first if the token isn't already known to be (is/was) valid.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#Node.Sync_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Node.Sync_Response}
+
+&lt;EMPTY&gt;
 
 ## SecureMem {#SecureMem}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=26)*
@@ -3635,6 +3975,22 @@ may ZX_PANIC().</p>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+        <tr id="MAX_COUNT_CREATE_CHILDREN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=19">MAX_COUNT_CREATE_CHILDREN</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>int32</code></td>
+            <td><p>Actually creating this many children isn't recommended in most typical
+scenarios, but isn't prevented, for testing reasons, and just in case an
+unusual scenario needs it.  Mitigation of potentially high time complexity
+in sysmem will limit the actual number of group child combinations
+considered in aggregation attempts to a separate maximum that is not
+settable via these protocols.  The maximum number of total nodes in a sysmem
+token tree is limited to a separate maximum that is not settable via these
+protocols.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="MAX_COUNT_DUPLICATES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=8">MAX_COUNT_DUPLICATES</a></td>
