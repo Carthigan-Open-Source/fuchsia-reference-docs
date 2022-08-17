@@ -9451,6 +9451,7 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
+  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -9502,6 +9503,7 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
+  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -9535,6 +9537,59 @@ __Options:__
                     interface before returning. This is helpful for tests that
                     want to ensure the autoconfigured IP address is assigned and
                     has completed duplicate address detection before proceeding.
+  --help            display usage information
+
+```
+
+#### dhcpv6-client
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
+
+DHCPv6 client commands.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start a DHCPv6 client.
+
+```
+
+##### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
+
+Start a DHCPv6 client.
+
+Positional Arguments:
+  interface_id      the interface to run the DHCPv6 client on
+  address           the link-local address the DHCPv6 client uses to communicate
+                    with servers
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --stateful        whether the DHCPv6 client should run in stateful or
+                    stateless mode
+  --request-dns-servers
+                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -9757,6 +9812,7 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
+  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -9790,6 +9846,59 @@ __Options:__
                     interface before returning. This is helpful for tests that
                     want to ensure the autoconfigured IP address is assigned and
                     has completed duplicate address detection before proceeding.
+  --help            display usage information
+
+```
+
+#### dhcpv6-client
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
+
+DHCPv6 client commands.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start a DHCPv6 client.
+
+```
+
+##### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
+
+Start a DHCPv6 client.
+
+Positional Arguments:
+  interface_id      the interface to run the DHCPv6 client on
+  address           the link-local address the DHCPv6 client uses to communicate
+                    with servers
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --stateful        whether the DHCPv6 client should run in stateful or
+                    stateless mode
+  --request-dns-servers
+                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -10012,6 +10121,7 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
+  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -10045,6 +10155,59 @@ __Options:__
                     interface before returning. This is helpful for tests that
                     want to ensure the autoconfigured IP address is assigned and
                     has completed duplicate address detection before proceeding.
+  --help            display usage information
+
+```
+
+#### dhcpv6-client
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
+
+DHCPv6 client commands.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start a DHCPv6 client.
+
+```
+
+##### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
+
+Start a DHCPv6 client.
+
+Positional Arguments:
+  interface_id      the interface to run the DHCPv6 client on
+  address           the link-local address the DHCPv6 client uses to communicate
+                    with servers
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --stateful        whether the DHCPv6 client should run in stateful or
+                    stateless mode
+  --request-dns-servers
+                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -10267,6 +10430,7 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
+  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -10300,6 +10464,59 @@ __Options:__
                     interface before returning. This is helpful for tests that
                     want to ensure the autoconfigured IP address is assigned and
                     has completed duplicate address detection before proceeding.
+  --help            display usage information
+
+```
+
+#### dhcpv6-client
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
+
+DHCPv6 client commands.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start a DHCPv6 client.
+
+```
+
+##### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
+
+Start a DHCPv6 client.
+
+Positional Arguments:
+  interface_id      the interface to run the DHCPv6 client on
+  address           the link-local address the DHCPv6 client uses to communicate
+                    with servers
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --stateful        whether the DHCPv6 client should run in stateful or
+                    stateless mode
+  --request-dns-servers
+                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -10551,6 +10768,7 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
+  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -10584,6 +10802,59 @@ __Options:__
                     interface before returning. This is helpful for tests that
                     want to ensure the autoconfigured IP address is assigned and
                     has completed duplicate address detection before proceeding.
+  --help            display usage information
+
+```
+
+#### dhcpv6-client
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
+
+DHCPv6 client commands.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start a DHCPv6 client.
+
+```
+
+##### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
+
+Start a DHCPv6 client.
+
+Positional Arguments:
+  interface_id      the interface to run the DHCPv6 client on
+  address           the link-local address the DHCPv6 client uses to communicate
+                    with servers
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --stateful        whether the DHCPv6 client should run in stateful or
+                    stateless mode
+  --request-dns-servers
+                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -10763,6 +11034,59 @@ __Options:__
 
 ```
 
+### dhcpv6-client
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
+
+DHCPv6 client commands.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start a DHCPv6 client.
+
+```
+
+#### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
+
+Start a DHCPv6 client.
+
+Positional Arguments:
+  interface_id      the interface to run the DHCPv6 client on
+  address           the link-local address the DHCPv6 client uses to communicate
+                    with servers
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --stateful        whether the DHCPv6 client should run in stateful or
+                    stateless mode
+  --request-dns-servers
+                    request DNS servers configuration from servers
+  --help            display usage information
+
+```
+
 ### from
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -10806,6 +11130,7 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
+  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -10839,6 +11164,59 @@ __Options:__
                     interface before returning. This is helpful for tests that
                     want to ensure the autoconfigured IP address is assigned and
                     has completed duplicate address detection before proceeding.
+  --help            display usage information
+
+```
+
+#### dhcpv6-client
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
+
+DHCPv6 client commands.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start a DHCPv6 client.
+
+```
+
+##### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
+
+Start a DHCPv6 client.
+
+Positional Arguments:
+  interface_id      the interface to run the DHCPv6 client on
+  address           the link-local address the DHCPv6 client uses to communicate
+                    with servers
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --stateful        whether the DHCPv6 client should run in stateful or
+                    stateless mode
+  --request-dns-servers
+                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -11158,6 +11536,7 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
+  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -11191,6 +11570,59 @@ __Options:__
                     interface before returning. This is helpful for tests that
                     want to ensure the autoconfigured IP address is assigned and
                     has completed duplicate address detection before proceeding.
+  --help            display usage information
+
+```
+
+#### dhcpv6-client
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
+
+DHCPv6 client commands.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start a DHCPv6 client.
+
+```
+
+##### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
+
+Start a DHCPv6 client.
+
+Positional Arguments:
+  interface_id      the interface to run the DHCPv6 client on
+  address           the link-local address the DHCPv6 client uses to communicate
+                    with servers
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --stateful        whether the DHCPv6 client should run in stateful or
+                    stateless mode
+  --request-dns-servers
+                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
