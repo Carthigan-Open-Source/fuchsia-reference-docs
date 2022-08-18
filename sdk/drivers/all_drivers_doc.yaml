@@ -1887,6 +1887,7 @@ drivers_documentation:
   - A311D
   - S905D2
   - T931
+  - A5
   name: aml-meson-power
   path: //src/devices/power/drivers/aml-meson-power
   short_description: AMLogic power driver
