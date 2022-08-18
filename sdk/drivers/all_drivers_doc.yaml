@@ -2672,6 +2672,26 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: root
+  path: //src/devices/tests/v2/compat-runtime
+  short_description: Driver Framework compat runtime integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: v1
+  path: //src/devices/tests/v2/compat-runtime
+  short_description: Driver Framework compat runtime integration test v1 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: leaf
   path: //src/devices/tests/v2/composite
   short_description: Driver Framework composite integration test leaf driver
