@@ -14848,12 +14848,13 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout step setup <block_device> <seed>
+Usage: ffx storage blackout step setup <device_label> <seed> [--device-path <device-path>]
 
 Run the setup step
 
 Positional Arguments:
-  block_device      block device to run the test on.
+  device_label      block device partition label the test is going to be run on.
+                    Setup will likely create this partition in fvm.
   seed              seed to use for any random operations.
 
 ```
@@ -14862,6 +14863,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --device-path     optional block device path to run the test on. If no path is
+                    given the test will find an appropriate device.
   --help            display usage information
 
 ```
@@ -14870,12 +14873,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout step test <block_device> <seed>
+Usage: ffx storage blackout step test <device_label> <seed> [--device-path <device-path>]
 
 Run the test step
 
 Positional Arguments:
-  block_device      block device to run the test on.
+  device_label      block device partition label the test is going to be run on.
   seed              seed to use for any random operations.
 
 ```
@@ -14884,6 +14887,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --device-path     optional block device path to run the test on. If no path is
+                    given the test will find an appropriate device.
   --help            display usage information
 
 ```
@@ -14892,12 +14897,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout step verify <block_device> <seed>
+Usage: ffx storage blackout step verify <device_label> <seed> [--device-path <device-path>]
 
 Run the verify step
 
 Positional Arguments:
-  block_device      block device to run the test on.
+  device_label      block device partition label the test is going to be run on.
   seed              seed to use for any random operations.
 
 ```
@@ -14906,6 +14911,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --device-path     optional block device path to run the test on. If no path is
+                    given the test will find an appropriate device.
   --help            display usage information
 
 ```
