@@ -2659,6 +2659,9 @@ toc:
       path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/hashCode.md
     - title: runtimeType
       path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/runtimeType.md
+  - heading: Functions
+  - title: getVmServicePort
+    path: /reference/dart/package-fuchsia_services_services/getVmServicePort.md
 - heading: fuchsia_vfs
 - title: vfs
   path: /reference/dart/package-fuchsia_vfs_vfs/package-fuchsia_vfs_vfs-library.md
