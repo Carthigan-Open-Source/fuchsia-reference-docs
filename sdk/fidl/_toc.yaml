@@ -235,6 +235,8 @@ toc:
     path: /reference/fidl/fuchsia.ui.input
   - title: fuchsia.ui.input3
     path: /reference/fidl/fuchsia.ui.input3
+  - title: fuchsia.ui.observation.geometry
+    path: /reference/fidl/fuchsia.ui.observation.geometry
   - title: fuchsia.ui.pointer
     path: /reference/fidl/fuchsia.ui.pointer
   - title: fuchsia.ui.pointer.augment
@@ -245,6 +247,10 @@ toc:
     path: /reference/fidl/fuchsia.ui.policy
   - title: fuchsia.ui.scenic
     path: /reference/fidl/fuchsia.ui.scenic
+  - title: fuchsia.ui.test.input
+    path: /reference/fidl/fuchsia.ui.test.input
+  - title: fuchsia.ui.test.scene
+    path: /reference/fidl/fuchsia.ui.test.scene
   - title: fuchsia.ui.types
     path: /reference/fidl/fuchsia.ui.types
   - title: fuchsia.ui.views

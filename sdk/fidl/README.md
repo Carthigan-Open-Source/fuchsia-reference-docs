@@ -488,6 +488,10 @@
     <td> # Physical keyboard events</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ui.observation.geometry/index">fuchsia.ui.observation.geometry</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.ui.pointer/index">fuchsia.ui.pointer</a></td>
     <td></td>
 </tr>
@@ -539,6 +543,14 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.scenic/index">fuchsia.ui.scenic</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.test.input/index">fuchsia.ui.test.input</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.test.scene/index">fuchsia.ui.test.scene</a></td>
     <td></td>
 </tr>
 <tr>
