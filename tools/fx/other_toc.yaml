@@ -73,6 +73,8 @@ toc:
   path: /reference/tools/fx/cmd/setup-go.md
 - title: "setup-usb-ethernet"
   path: /reference/tools/fx/cmd/setup-usb-ethernet.md
+- title: "size-check"
+  path: /reference/tools/fx/cmd/size-check.md
 - title: "smoke-test"
   path: /reference/tools/fx/cmd/smoke-test.md
 - title: "sniff.py"
