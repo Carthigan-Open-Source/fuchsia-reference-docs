@@ -1489,6 +1489,7 @@ drivers_documentation:
   - T931
   - S905D3
   - A311D
+  - A5
   name: aml-cpu
   path: //src/devices/cpu/drivers/aml-cpu
   short_description: AMLogic cpu frequency scaling driver
