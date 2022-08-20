@@ -144,7 +144,7 @@ resources are cleaned up.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -245,7 +245,7 @@ invalid.</p>
 <td><h3 id="ComponentStartInfo.outgoing_dir" class="add-link hide-from-toc">4</h3></td>
             <td><code>outgoing_dir</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
             <td><p>The directory this component serves.</p>
 </td>
@@ -254,7 +254,7 @@ invalid.</p>
 <td><h3 id="ComponentStartInfo.runtime_dir" class="add-link hide-from-toc">5</h3></td>
             <td><code>runtime_dir</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
             <td><p>The directory served by the runner to present runtime information about
 the component. The runner must either serve it, or drop it to avoid

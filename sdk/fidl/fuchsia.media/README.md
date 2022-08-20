@@ -71,7 +71,7 @@ device based on value passed for the loopback flag.</p>
         <tr>
             <td><code>audio_capturer_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
             </td>
         </tr>
         <tr>
@@ -93,7 +93,7 @@ device based on value passed for the loopback flag.</p>
         <tr>
             <td><code>audio_renderer_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AudioRenderer'>AudioRenderer</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#AudioRenderer'>AudioRenderer</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -378,7 +378,7 @@ invoked, otherwise the service will close the connection.</p>
         <tr>
             <td><code>gain_control_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -682,7 +682,7 @@ that may be used by the client if explicit synchronization is needed.</p>
         <tr>
             <td><code>volume_control_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -725,7 +725,7 @@ the second stream sink is used, and so on.</p>
         <tr>
             <td><code>stream_sink_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#StreamSink'>StreamSink</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#StreamSink'>StreamSink</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -860,7 +860,7 @@ and thereafter with respect to the previously-reported status value.</p>
         <tr>
             <td><code>volume_control</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -885,7 +885,7 @@ device based on value passed for the loopback flag.</p>
         <tr>
             <td><code>audio_in_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -922,7 +922,7 @@ can be created.</p>
         <tr>
             <td><code>audio_capturer_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -939,7 +939,7 @@ can be created.</p>
         <tr>
             <td><code>audio_out_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AudioRenderer'>AudioRenderer</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#AudioRenderer'>AudioRenderer</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1508,7 +1508,7 @@ invoked, otherwise the service will close the connection.</p>
         <tr>
             <td><code>gain_control_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -2194,7 +2194,7 @@ for which audio is to be rendered.</p>
         <tr>
             <td><code>audio_consumer_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AudioConsumer'>AudioConsumer</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#AudioConsumer'>AudioConsumer</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -3425,7 +3425,7 @@ Audio submitted to such a consumer is always rendered locally.</p>
         <tr>
             <td><code>audio_consumer_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AudioConsumer'>AudioConsumer</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#AudioConsumer'>AudioConsumer</a>&gt;</code>
             </td>
         </tr>
 </table>

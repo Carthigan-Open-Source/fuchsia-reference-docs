@@ -102,7 +102,7 @@ implementer should dispose of <code>listener</code>.</li>
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Listener'>Listener</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Listener'>Listener</a>&gt;</code>
             </td>
         </tr>
 </table>

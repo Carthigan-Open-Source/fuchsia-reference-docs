@@ -192,7 +192,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
         <tr>
             <td><code>child_realm</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Realm'>Realm</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Realm'>Realm</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -762,13 +762,13 @@ realm, after which point it can be launched in a collection.</p>
         <tr>
             <td><code>realm_server_end</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Realm'>Realm</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Realm'>Realm</a>&gt;</code>
             </td>
         </tr>
         <tr>
             <td><code>builder_server_end</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Builder'>Builder</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Builder'>Builder</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -811,13 +811,13 @@ within <code>pkg_dir_handle</code>.</p>
         <tr>
             <td><code>realm_server_end</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Realm'>Realm</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Realm'>Realm</a>&gt;</code>
             </td>
         </tr>
         <tr>
             <td><code>builder_server_end</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Builder'>Builder</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Builder'>Builder</a>&gt;</code>
             </td>
         </tr>
 </table>

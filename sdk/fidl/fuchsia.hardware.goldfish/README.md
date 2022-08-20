@@ -235,7 +235,7 @@ with a particular type of child driver, discussed next.</p>
         <tr>
             <td><code>req</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AddressSpaceChildDriver'>AddressSpaceChildDriver</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#AddressSpaceChildDriver'>AddressSpaceChildDriver</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -712,7 +712,7 @@ TODO(fxbug.dev/6547): Unify <code>device</code> and <code>pipe</code>.</p>
         <tr>
             <td><code>pipe_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Pipe'>Pipe</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Pipe'>Pipe</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -742,7 +742,7 @@ time.</p>
         <tr>
             <td><code>timeline_req</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#SyncTimeline'>SyncTimeline</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#SyncTimeline'>SyncTimeline</a>&gt;</code>
             </td>
         </tr>
 </table>

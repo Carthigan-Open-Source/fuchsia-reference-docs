@@ -25,7 +25,7 @@
         <tr>
             <td><code>device</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -78,7 +78,7 @@ exists.</p>
         <tr>
             <td><code>port</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Port'>Port</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Port'>Port</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -98,7 +98,7 @@ exists.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#PortWatcher'>PortWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#PortWatcher'>PortWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -175,7 +175,7 @@ device.</li>
         <tr>
             <td><code>device</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -354,7 +354,7 @@ mode more restrictive than the one requested.</li>
         <tr>
             <td><code>port</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Port'>Port</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Port'>Port</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -374,7 +374,7 @@ mode more restrictive than the one requested.</li>
         <tr>
             <td><code>device</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -419,7 +419,7 @@ port does not support mac addressing.</li>
         <tr>
             <td><code>mac</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#MacAddressing'>MacAddressing</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#MacAddressing'>MacAddressing</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -471,7 +471,7 @@ occur, the oldest samples will be dropped to make room for new ones.</li>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#StatusWatcher'>StatusWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#StatusWatcher'>StatusWatcher</a>&gt;</code>
             </td>
         </tr>
         <tr>

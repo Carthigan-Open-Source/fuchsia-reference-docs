@@ -222,7 +222,7 @@ channel, delete any associated data and rely on the client to re-register.</p>
         <tr>
             <td><code>semantic_tree_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#SemanticTree'>SemanticTree</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#SemanticTree'>SemanticTree</a>&gt;</code>
             </td>
         </tr>
 </table>

@@ -83,7 +83,7 @@ coordinate space, which spans [-1000, 1000] on both the x and y axes.</p>
 <td><h3 id="RegistryRegisterTouchScreenRequest.device" class="add-link hide-from-toc">1</h3></td>
             <td><code>device</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#TouchScreen'>TouchScreen</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#TouchScreen'>TouchScreen</a>&gt;</code>
             </td>
             <td></td>
         </tr>

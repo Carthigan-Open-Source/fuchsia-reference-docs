@@ -132,7 +132,7 @@ client to limit the number of pending PeerConnected requests.</p>
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#PeerHandler'>PeerHandler</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#PeerHandler'>PeerHandler</a>&gt;</code>
             </td>
         </tr>
 </table>

@@ -182,7 +182,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
         <tr>
             <td><code>iter</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ChildIterator'>ChildIterator</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ChildIterator'>ChildIterator</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -231,7 +231,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
         <tr>
             <td><code>exposed_dir</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>

@@ -296,7 +296,7 @@ set, error <code>PresentViewError.INVALID_ARGS</code> is thrown.</li>
         <tr>
             <td><code>view_controller_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ViewController'>ViewController</a>&gt;?</code>
+                <code>server_end&lt;<a class='link' href='#ViewController'>ViewController</a>&gt;?</code>
             </td>
         </tr>
 </table>
@@ -393,7 +393,7 @@ if <code>spec.arguments</code>:</li>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Controller'>Controller</a>&gt;?</code>
+                <code>server_end&lt;<a class='link' href='#Controller'>Controller</a>&gt;?</code>
             </td>
         </tr>
 </table>

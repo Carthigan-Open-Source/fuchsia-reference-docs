@@ -297,7 +297,7 @@ these parameters.</p>
         <tr>
             <td><code>logger</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#MetricEventLogger'>MetricEventLogger</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#MetricEventLogger'>MetricEventLogger</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -343,7 +343,7 @@ using this interface.</p>
         <tr>
             <td><code>logger</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#MetricEventLogger'>MetricEventLogger</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#MetricEventLogger'>MetricEventLogger</a>&gt;</code>
             </td>
         </tr>
 </table>

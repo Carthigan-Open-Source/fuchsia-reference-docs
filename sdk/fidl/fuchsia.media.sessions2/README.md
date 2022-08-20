@@ -59,7 +59,7 @@ given channel otherwise.</p>
         <tr>
             <td><code>session_control_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#SessionControl'>SessionControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#SessionControl'>SessionControl</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -111,7 +111,7 @@ given channel otherwise.</p>
         <tr>
             <td><code>session_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#SessionObserver'>SessionObserver</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#SessionObserver'>SessionObserver</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -160,7 +160,7 @@ by the service.</p>
         <tr>
             <td><code>volume_control_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -362,7 +362,7 @@ by the service.</p>
         <tr>
             <td><code>volume_control_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -576,7 +576,7 @@ controlled by clients who have permission to do so.</p>
         <tr>
             <td><code>volume_control_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
             </td>
         </tr>
 </table>

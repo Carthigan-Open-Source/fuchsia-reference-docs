@@ -140,7 +140,7 @@ will result in the new caller's provided channel being closed.</p>
         <tr>
             <td><code>requests</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AccessPointController'>AccessPointController</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#AccessPointController'>AccessPointController</a>&gt;</code>
             </td>
         </tr>
         <tr>
@@ -237,7 +237,7 @@ with scanning and connecting via network selection.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#NetworkConfigIterator'>NetworkConfigIterator</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#NetworkConfigIterator'>NetworkConfigIterator</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -323,7 +323,7 @@ to be performed.</p>
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ScanResultIterator'>ScanResultIterator</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ScanResultIterator'>ScanResultIterator</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -428,7 +428,7 @@ will result in the new caller's provided channel being closed.</p>
         <tr>
             <td><code>requests</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ClientController'>ClientController</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ClientController'>ClientController</a>&gt;</code>
             </td>
         </tr>
         <tr>

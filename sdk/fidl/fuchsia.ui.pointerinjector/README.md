@@ -110,7 +110,7 @@ call, and (2) the |Device| is connected.</p>
         <tr>
             <td><code>injector</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
         </tr>
 </table>

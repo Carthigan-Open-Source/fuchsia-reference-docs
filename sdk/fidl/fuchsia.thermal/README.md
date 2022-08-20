@@ -47,7 +47,7 @@ that will be connected to the thermal state of <code>client_type</code>.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ClientStateWatcher'>ClientStateWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ClientStateWatcher'>ClientStateWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>

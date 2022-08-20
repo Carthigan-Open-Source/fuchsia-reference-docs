@@ -68,7 +68,7 @@ in //sdk/fidl/fuchsia.ui.observation.geometry/watcher.fidl.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.observation.geometry/'>fuchsia.ui.observation.geometry</a>/<a class='link' href='../fuchsia.ui.observation.geometry/#ViewTreeWatcher'>ViewTreeWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.ui.observation.geometry/'>fuchsia.ui.observation.geometry</a>/<a class='link' href='../fuchsia.ui.observation.geometry/#ViewTreeWatcher'>ViewTreeWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>

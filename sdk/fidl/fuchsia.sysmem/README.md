@@ -37,7 +37,7 @@ using the BufferCollection ASAP.</p>
         <tr>
             <td><code>collection_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -58,7 +58,7 @@ determined via the BufferCollection interface.</p>
         <tr>
             <td><code>token_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -97,7 +97,7 @@ with their own BufferCollection channel to the logical BufferCollection.</p>
         <tr>
             <td><code>buffer_collection_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -372,7 +372,7 @@ to help diagnose the bug in client code):</p>
         <tr>
             <td><code>token_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1012,7 +1012,7 @@ shared BufferCollection.</p>
         <tr>
             <td><code>token_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1298,7 +1298,7 @@ will close).</p>
         <tr>
             <td><code>allocator_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Allocator'>Allocator</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Allocator'>Allocator</a>&gt;</code>
             </td>
         </tr>
 </table>

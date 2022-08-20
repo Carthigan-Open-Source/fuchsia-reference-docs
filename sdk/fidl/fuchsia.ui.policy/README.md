@@ -203,7 +203,7 @@ PresentView, PresentOrReplaceView or PresentOrReplaceView2.</p>
         <tr>
             <td><code>presentation_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Presentation'>Presentation</a>&gt;?</code>
+                <code>server_end&lt;<a class='link' href='#Presentation'>Presentation</a>&gt;?</code>
             </td>
         </tr>
 </table>
@@ -231,7 +231,7 @@ PresentView, PresentOrReplaceView or PresentOrReplaceView2.</p>
         <tr>
             <td><code>presentation_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Presentation'>Presentation</a>&gt;?</code>
+                <code>server_end&lt;<a class='link' href='#Presentation'>Presentation</a>&gt;?</code>
             </td>
         </tr>
 </table>
@@ -256,7 +256,7 @@ Each call to <code>PresentView</code> creates a new <code>Presentation</code>. H
         <tr>
             <td><code>presentation_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Presentation'>Presentation</a>&gt;?</code>
+                <code>server_end&lt;<a class='link' href='#Presentation'>Presentation</a>&gt;?</code>
             </td>
         </tr>
 </table>

@@ -146,7 +146,7 @@ discoverable mode session is active. NOTE: The system may remain discoverable un
         <tr>
             <td><code>token</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -321,7 +321,7 @@ discovery is in progress. NOTE: The radio will continue performing discovery unt
         <tr>
             <td><code>token</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
             </td>
         </tr>
 </table>

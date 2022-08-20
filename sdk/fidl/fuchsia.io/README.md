@@ -212,7 +212,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -288,7 +288,7 @@ absent, <code>iterator</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#DirectoryIterator'>DirectoryIterator</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#DirectoryIterator'>DirectoryIterator</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -596,7 +596,7 @@ implicitly), or otherwise a server chosen object type.</p>
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1066,7 +1066,7 @@ watcher request channel.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#DirectoryWatcher'>DirectoryWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#DirectoryWatcher'>DirectoryWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1120,7 +1120,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1358,7 +1358,7 @@ implicitly), or otherwise a server chosen object type.</p>
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1565,7 +1565,7 @@ watcher request channel.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#DirectoryWatcher'>DirectoryWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#DirectoryWatcher'>DirectoryWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1743,7 +1743,7 @@ absent, <code>iterator</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</
         <tr>
             <td><code>iterator</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#DirectoryIterator'>DirectoryIterator</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#DirectoryIterator'>DirectoryIterator</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -2238,7 +2238,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -3638,7 +3638,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -4112,7 +4112,7 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         <tr>
             <td><code>object</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr>
 </table>
