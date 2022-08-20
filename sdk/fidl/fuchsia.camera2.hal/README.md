@@ -51,7 +51,7 @@ the HAL will just be creating this new stream while the other stream still exist
         <tr>
             <td><code>stream</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.camera2/'>fuchsia.camera2</a>/<a class='link' href='../fuchsia.camera2/#Stream'>Stream</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.camera2/'>fuchsia.camera2</a>/<a class='link' href='../fuchsia.camera2/#Stream'>Stream</a>&gt;</code>
             </td>
         </tr>
 </table>

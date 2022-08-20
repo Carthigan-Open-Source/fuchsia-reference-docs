@@ -63,7 +63,7 @@ The connection is considered to be successful once a response has been given, un
         <tr>
             <td><code>stream</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
             </td>
         </tr>
 </table>

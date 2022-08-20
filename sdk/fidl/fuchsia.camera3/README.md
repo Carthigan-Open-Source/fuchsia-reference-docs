@@ -31,7 +31,7 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -118,7 +118,7 @@ operations to different coordinated clients.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -244,7 +244,7 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -391,7 +391,7 @@ frames produced by the stream.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
             </td>
         </tr>
 </table>

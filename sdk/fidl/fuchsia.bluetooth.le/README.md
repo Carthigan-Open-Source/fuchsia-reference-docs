@@ -109,7 +109,7 @@ connection.</li>
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Connection'>Connection</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Connection'>Connection</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -142,7 +142,7 @@ indicate an error.</p>
         <tr>
             <td><code>gatt_client</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.bluetooth.gatt/'>fuchsia.bluetooth.gatt</a>/<a class='link' href='../fuchsia.bluetooth.gatt/#Client'>Client</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth.gatt/'>fuchsia.bluetooth.gatt</a>/<a class='link' href='../fuchsia.bluetooth.gatt/#Client'>Client</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -350,7 +350,7 @@ started.</li>
         <tr>
             <td><code>result_watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ScanResultWatcher'>ScanResultWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ScanResultWatcher'>ScanResultWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -424,7 +424,7 @@ protocol. The existing Client should be used.</p>
         <tr>
             <td><code>client</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.bluetooth.gatt2/'>fuchsia.bluetooth.gatt2</a>/<a class='link' href='../fuchsia.bluetooth.gatt2/#Client'>Client</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.bluetooth.gatt2/'>fuchsia.bluetooth.gatt2</a>/<a class='link' href='../fuchsia.bluetooth.gatt2/#Client'>Client</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -566,7 +566,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AdvertisingHandle'>AdvertisingHandle</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#AdvertisingHandle'>AdvertisingHandle</a>&gt;</code>
             </td>
         </tr>
 </table>

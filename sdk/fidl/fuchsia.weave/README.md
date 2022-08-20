@@ -249,7 +249,7 @@ exposes.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#PairingStateWatcher'>PairingStateWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#PairingStateWatcher'>PairingStateWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -294,7 +294,7 @@ directory for a particular endpoint.</p>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#SvcDirectoryWatcher'>SvcDirectoryWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#SvcDirectoryWatcher'>SvcDirectoryWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>

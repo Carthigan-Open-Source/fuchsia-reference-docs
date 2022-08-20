@@ -127,7 +127,7 @@ inter-process scene graph.</p>
         <tr>
             <td><code>incoming_services</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceProvider'>ServiceProvider</a>&gt;?</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceProvider'>ServiceProvider</a>&gt;?</code>
             </td>
         </tr>
         <tr>

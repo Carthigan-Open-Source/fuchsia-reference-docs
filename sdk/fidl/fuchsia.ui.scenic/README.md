@@ -21,7 +21,7 @@
         <tr>
             <td><code>session</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Session'>Session</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Session'>Session</a>&gt;</code>
             </td>
         </tr>
         <tr>
@@ -48,7 +48,7 @@ for authority by <code>view_focuser</code> must come from <code>session</code>.<
         <tr>
             <td><code>session</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Session'>Session</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Session'>Session</a>&gt;</code>
             </td>
         </tr>
         <tr>
@@ -60,7 +60,7 @@ for authority by <code>view_focuser</code> must come from <code>session</code>.<
         <tr>
             <td><code>view_focuser</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a>&gt;?</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a>&gt;?</code>
             </td>
         </tr>
 </table>
@@ -648,7 +648,7 @@ least one future time.</p>
 <td><h3 id="SessionEndpoints.session" class="add-link hide-from-toc">1</h3></td>
             <td><code>session</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Session'>Session</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Session'>Session</a>&gt;</code>
             </td>
             <td><p>Enqueue commands and present content.
 Required.</p>
@@ -668,7 +668,7 @@ Optional.</p>
 <td><h3 id="SessionEndpoints.view_focuser" class="add-link hide-from-toc">3</h3></td>
             <td><code>view_focuser</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a>&gt;</code>
             </td>
             <td><p>Change view focus, within the session view's subtree.
 Optional.</p>
@@ -678,7 +678,7 @@ Optional.</p>
 <td><h3 id="SessionEndpoints.view_ref_focused" class="add-link hide-from-toc">4</h3></td>
             <td><code>view_ref_focused</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefFocused'>ViewRefFocused</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefFocused'>ViewRefFocused</a>&gt;</code>
             </td>
             <td><p>Learn when this session view receives or loses view focus.
 Optional.</p>
@@ -688,7 +688,7 @@ Optional.</p>
 <td><h3 id="SessionEndpoints.touch_source" class="add-link hide-from-toc">5</h3></td>
             <td><code>touch_source</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a>&gt;</code>
             </td>
             <td><p>Ask for touch events and negotiate for gesture ownership.
 Optional.</p>
@@ -698,7 +698,7 @@ Optional.</p>
 <td><h3 id="SessionEndpoints.mouse_source" class="add-link hide-from-toc">6</h3></td>
             <td><code>mouse_source</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a>&gt;</code>
             </td>
             <td><p>Ask for mouse events.
 Optional.</p>

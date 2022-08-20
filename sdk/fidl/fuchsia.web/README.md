@@ -27,7 +27,7 @@ component but cannot be shared across multiple components.</p>
         <tr>
             <td><code>frame</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Frame'>Frame</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Frame'>Frame</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -55,7 +55,7 @@ This method will fail with <code>ZX_ERR_INVALID_ARGS</code> if the table is not 
         <tr>
             <td><code>frame</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Frame'>Frame</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Frame'>Frame</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -72,7 +72,7 @@ This method will fail with <code>ZX_ERR_INVALID_ARGS</code> if the table is not 
         <tr>
             <td><code>manager</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#CookieManager'>CookieManager</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#CookieManager'>CookieManager</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -132,7 +132,7 @@ service.</li>
         <tr>
             <td><code>context</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Context'>Context</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Context'>Context</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -166,7 +166,7 @@ service.</li>
         <tr>
             <td><code>cookies</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#CookiesIterator'>CookiesIterator</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#CookiesIterator'>CookiesIterator</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -200,7 +200,7 @@ complete cookies, while deletions are expressed as cookies with no <code>value</
         <tr>
             <td><code>changes</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#CookiesIterator'>CookiesIterator</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#CookiesIterator'>CookiesIterator</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -280,7 +280,7 @@ be delivered. This channel will disconnect when the <a class='link' href='#Conte
         <tr>
             <td><code>listener</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#DevToolsPerContextListener'>DevToolsPerContextListener</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#DevToolsPerContextListener'>DevToolsPerContextListener</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -608,7 +608,7 @@ video/audio) playback in the frame may be observed, and/or controlled. Only one
         <tr>
             <td><code>player</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.sessions2/'>fuchsia.media.sessions2</a>/<a class='link' href='../fuchsia.media.sessions2/#Player'>Player</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.sessions2/'>fuchsia.media.sessions2</a>/<a class='link' href='../fuchsia.media.sessions2/#Player'>Player</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -630,7 +630,7 @@ reloaded, etc.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#NavigationController'>NavigationController</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#NavigationController'>NavigationController</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1096,7 +1096,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
         <tr>
             <td><code>frame</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Frame'>Frame</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Frame'>Frame</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -2962,7 +2962,7 @@ Requests are allowed by default.</p>
 <td><h3 id="OutgoingTransferable.message_port" class="add-link hide-from-toc">1</h3></td>
             <td><code>message_port</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#MessagePort'>MessagePort</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#MessagePort'>MessagePort</a>&gt;</code>
             </td>
             <td></td>
         </tr>

@@ -141,7 +141,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Dataset'>Dataset</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Dataset'>Dataset</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -224,7 +224,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Meshcop'>Meshcop</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Meshcop'>Meshcop</a>&gt;</code>
             </td>
         </tr>
 </table>

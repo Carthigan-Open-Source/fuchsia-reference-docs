@@ -25,7 +25,7 @@ interpretation of names, paths, and configurations.</p>
         <tr>
             <td><code>loader</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Loader'>Loader</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Loader'>Loader</a>&gt;</code>
             </td>
         </tr>
 </table>

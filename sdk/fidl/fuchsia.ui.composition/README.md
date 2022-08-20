@@ -296,7 +296,7 @@ channel is destroyed.</p>
         <tr>
             <td><code>parent_viewport_watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ParentViewportWatcher'>ParentViewportWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ParentViewportWatcher'>ParentViewportWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -332,7 +332,7 @@ view-bound protocols.</p>
         <tr>
             <td><code>parent_viewport_watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ParentViewportWatcher'>ParentViewportWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ParentViewportWatcher'>ParentViewportWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -380,7 +380,7 @@ destroyed.</p>
         <tr>
             <td><code>child_view_watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1113,7 +1113,7 @@ be attached underneath.  Only one FlatlandDisplay client connection is allowed a
         <tr>
             <td><code>child_view_watcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ChildViewWatcher'>ChildViewWatcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -2222,7 +2222,7 @@ View that ViewCreationToken created in the Flatland session.</p>
 <td><h3 id="ViewBoundProtocols.view_ref_focused" class="add-link hide-from-toc">1</h3></td>
             <td><code>view_ref_focused</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefFocused'>ViewRefFocused</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefFocused'>ViewRefFocused</a>&gt;</code>
             </td>
             <td><p>Learn when a View gains focus.</p>
 <p>Server-bound ViewRef. The <a class='link' href='#view_ref_focused'>view_ref_focused</a> client does not specify the ViewRef
@@ -2234,7 +2234,7 @@ reporting focus movement on/off this View.</p>
 <td><h3 id="ViewBoundProtocols.view_focuser" class="add-link hide-from-toc">2</h3></td>
             <td><code>view_focuser</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a>&gt;</code>
             </td>
             <td><p>Enable a View to request focus transfer to a child (target) View.</p>
 <p>Server-bound ViewRef. The <a class='link' href='#view_focuser'>view_focuser</a> client does not specify the &quot;requestor&quot; ViewRef
@@ -2246,7 +2246,7 @@ used in View creation as the &quot;requestor&quot; ViewRef.</p>
 <td><h3 id="ViewBoundProtocols.touch_source" class="add-link hide-from-toc">3</h3></td>
             <td><code>touch_source</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a>&gt;</code>
             </td>
             <td><p>Receive touch events that are associated with a View.</p>
 </td>
@@ -2255,7 +2255,7 @@ used in View creation as the &quot;requestor&quot; ViewRef.</p>
 <td><h3 id="ViewBoundProtocols.mouse_source" class="add-link hide-from-toc">4</h3></td>
             <td><code>mouse_source</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a>&gt;</code>
             </td>
             <td><p>Receive mouse events that are associated with a View.</p>
 </td>

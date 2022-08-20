@@ -111,7 +111,7 @@ target exists.</p>
         <tr>
             <td><code>target_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Target'>Target</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Target'>Target</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -401,7 +401,7 @@ of the target</p>
         <tr>
             <td><code>volume_control_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -420,7 +420,7 @@ for the lifetime of the target.</p>
         <tr>
             <td><code>volume_control_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -506,7 +506,7 @@ of the target</p>
         <tr>
             <td><code>volume_control_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -525,7 +525,7 @@ for the lifetime of the target.</p>
         <tr>
             <td><code>volume_control_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
             </td>
         </tr>
 </table>

@@ -55,7 +55,7 @@ specifies how to configure the stream.</p>
         <tr>
             <td><code>result_stream</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#BatchIterator'>BatchIterator</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#BatchIterator'>BatchIterator</a>&gt;</code>
             </td>
         </tr>
 </table>

@@ -70,7 +70,7 @@ reason.</p>
         <tr>
             <td><code>service</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#RemoteService'>RemoteService</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#RemoteService'>RemoteService</a>&gt;</code>
             </td>
         </tr>
 </table>

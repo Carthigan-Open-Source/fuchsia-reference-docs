@@ -103,7 +103,7 @@ their own reports.</p>
         <tr>
             <td><code>reader</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#InputReportsReader'>InputReportsReader</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#InputReportsReader'>InputReportsReader</a>&gt;</code>
             </td>
         </tr>
 </table>

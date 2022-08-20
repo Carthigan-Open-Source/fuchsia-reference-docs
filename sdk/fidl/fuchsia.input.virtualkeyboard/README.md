@@ -217,7 +217,7 @@ connection, without affecting their Controller(s).</p>
         <tr>
             <td><code>controller_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Controller'>Controller</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Controller'>Controller</a>&gt;</code>
             </td>
         </tr>
 </table>

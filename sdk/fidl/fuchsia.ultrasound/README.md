@@ -44,7 +44,7 @@ configurable, but instead returned from <code>CreateCapturer</code>.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioCapturer'>AudioCapturer</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioCapturer'>AudioCapturer</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -102,7 +102,7 @@ configurable, but instead returned from <code>CreateRenderer</code>.</p>
         <tr>
             <td><code>renderer</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderer'>AudioRenderer</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderer'>AudioRenderer</a>&gt;</code>
             </td>
         </tr>
 </table>

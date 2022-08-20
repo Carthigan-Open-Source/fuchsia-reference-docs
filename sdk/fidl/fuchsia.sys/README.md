@@ -111,13 +111,13 @@ details.</p>
         <tr>
             <td><code>environment</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Environment'>Environment</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Environment'>Environment</a>&gt;</code>
             </td>
         </tr>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#EnvironmentController'>EnvironmentController</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#EnvironmentController'>EnvironmentController</a>&gt;</code>
             </td>
         </tr>
         <tr>
@@ -172,7 +172,7 @@ environment services provided by this environment's <code>host_directory</code>.
         <tr>
             <td><code>launcher</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Launcher'>Launcher</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Launcher'>Launcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -190,7 +190,7 @@ environment services provided by this environment's <code>host_directory</code>.
         <tr>
             <td><code>services</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ServiceProvider'>ServiceProvider</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ServiceProvider'>ServiceProvider</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -296,7 +296,7 @@ requested, the component instance is killed when the interface is closed.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;?</code>
+                <code>server_end&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;?</code>
             </td>
         </tr>
 </table>
@@ -373,7 +373,7 @@ started.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;?</code>
+                <code>server_end&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;?</code>
             </td>
         </tr>
 </table>

@@ -59,7 +59,7 @@ ListChildNames and OpenChild.</p>
         <tr>
             <td><code>tree_iterator</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#TreeNameIterator'>TreeNameIterator</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#TreeNameIterator'>TreeNameIterator</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -83,7 +83,7 @@ ListChildNames and OpenChild.</p>
         <tr>
             <td><code>tree</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Tree'>Tree</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Tree'>Tree</a>&gt;</code>
             </td>
         </tr>
 </table>

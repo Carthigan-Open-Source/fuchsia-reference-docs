@@ -38,7 +38,7 @@ more than 2 outstanding requests.</p>
         <tr>
             <td><code>monitor</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Monitor'>Monitor</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#Monitor'>Monitor</a>&gt;</code>
             </td>
         </tr>
 </table>

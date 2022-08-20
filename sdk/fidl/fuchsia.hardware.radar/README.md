@@ -296,7 +296,7 @@ provided server channel.
         <tr>
             <td><code>server</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#RadarBurstReader'>RadarBurstReader</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#RadarBurstReader'>RadarBurstReader</a>&gt;</code>
             </td>
         </tr>
 </table>

@@ -45,7 +45,7 @@
         <tr>
             <td><code>editor</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#InputMethodEditor'>InputMethodEditor</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#InputMethodEditor'>InputMethodEditor</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -110,7 +110,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
         <tr>
             <td><code>input_device</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#InputDevice'>InputDevice</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#InputDevice'>InputDevice</a>&gt;</code>
             </td>
         </tr>
 </table>

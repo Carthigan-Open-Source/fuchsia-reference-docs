@@ -98,7 +98,7 @@ the server should close the <code>cdm</code>.</p>
         <tr>
             <td><code>cdm</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -196,7 +196,7 @@ the active sessions for this <a class='link' href='#ContentDecryptionModule'>Con
         <tr>
             <td><code>decryptor</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -234,7 +234,7 @@ session later (if persistent).</li>
         <tr>
             <td><code>license_session</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#LicenseSession'>LicenseSession</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#LicenseSession'>LicenseSession</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -347,7 +347,7 @@ loaded from storage.</li>
         <tr>
             <td><code>license_session</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#LicenseSession'>LicenseSession</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#LicenseSession'>LicenseSession</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -495,7 +495,7 @@ the server should close the <code>cdm</code>.</p>
         <tr>
             <td><code>cdm</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -591,7 +591,7 @@ keys maintained by this <a class='link' href='#LicenseSession'>LicenseSession</a
         <tr>
             <td><code>decryptor</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -852,7 +852,7 @@ the server should close the <code>cdm</code>.</p>
         <tr>
             <td><code>cdm</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1051,7 +1051,7 @@ the server should close the <code>cdm</code>.</p>
         <tr>
             <td><code>cdm</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+                <code>server_end&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
             </td>
         </tr>
 </table>
