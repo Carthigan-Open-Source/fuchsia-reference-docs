@@ -2000,6 +2000,7 @@ drivers_documentation:
   - S905D2
   - T931
   - S905D3
+  - A5
   name: aml-ram
   path: //src/devices/ram/drivers/aml-ram
   short_description: AMLogic RAM performance counters driver
