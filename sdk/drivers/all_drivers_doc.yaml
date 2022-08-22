@@ -2574,6 +2574,26 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: child
+  path: //src/devices/tests/fidl-service
+  short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: parent
+  path: //src/devices/tests/fidl-service
+  short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: isolateddevmgr-test-driver
   path: //src/devices/tests/isolateddevmgr
   short_description: Driver Framework isolated device manager test driver
