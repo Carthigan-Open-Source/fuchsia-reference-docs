@@ -13872,7 +13872,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx session add <url> [<args...>]
+Usage: ffx session add <url> [<args...>] [--interactive]
 
 Add an element to the current session
 
@@ -13886,6 +13886,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --interactive     pass to keep element alive until command exits
   --help            display usage information
 
 Examples:
