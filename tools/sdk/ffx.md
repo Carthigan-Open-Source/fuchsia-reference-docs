@@ -13872,7 +13872,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx session add <url> [<args...>]
+Usage: ffx session add <url> [<args...>] [--interactive]
 
 Add an element to the current session
 
@@ -13886,6 +13886,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --interactive     pass to keep element alive until command exits
   --help            display usage information
 
 Examples:
@@ -14707,14 +14708,9 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout blobfs-checkerboard <block_device> [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f] [--bootserver]
+Usage: ffx storage blackout blobfs-checkerboard [-l <device-label>] [-p <device-path>] [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f] [--bootserver]
 
 Run a power-failure test on blobfs with a checkerboard load pattern
-
-Positional Arguments:
-  block_device      the block device on the target device to use for testing.
-                    WARNING: the test can (and likely will!) format this device.
-                    Don't use a main system partition!
 
 ```
 
@@ -14722,6 +14718,13 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -l, --device-label
+                    the label of the partition the test should use. If one isn't
+                    provided a default is used.
+  -p, --device-path the path of the block device on the target device to use for
+                    testing. If one isn't provided the test will pick an
+                    appropriate one. WARNING: the test can (and likely will!)
+                    format this device. Don't use a main system partition!
   -s, --seed        a seed to use for all random operations. Tests are NOT
                     deterministic relative to the provided seed. The operations
                     will be identical, but because of the non-deterministic
