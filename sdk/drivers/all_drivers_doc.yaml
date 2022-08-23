@@ -2000,6 +2000,7 @@ drivers_documentation:
   - S905D2
   - T931
   - S905D3
+  - A5
   name: aml-ram
   path: //src/devices/ram/drivers/aml-ram
   short_description: AMLogic RAM performance counters driver
@@ -2566,6 +2567,26 @@ drivers_documentation:
   models: []
   name: parent
   path: //src/devices/tests/fidl-protocol
+  short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: child
+  path: //src/devices/tests/fidl-service
+  short_description: Driver Framework FIDL test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: parent
+  path: //src/devices/tests/fidl-service
   short_description: Driver Framework FIDL test driver
   supported_system_configurations: []
 - areas:
