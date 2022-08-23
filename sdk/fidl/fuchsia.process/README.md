@@ -172,6 +172,24 @@ state and is ready to launch another process.</p>
         </tr>
 </table>
 
+### SetOptions {#Launcher.SetOptions}
+
+<p>Sets the options with which the process is created.</p>
+<p>Calling this method multiple times will overwrite the current options.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#Launcher.SetOptions_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+</table>
+
+
 ## Resolver {#Resolver}
 *Defined in [fuchsia.process/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/resolver.fidl;l=31)*
 <p>An interface for resolving names to executables and library loaders.</p>
