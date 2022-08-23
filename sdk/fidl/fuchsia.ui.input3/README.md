@@ -267,7 +267,7 @@ Client should not handle this as a key release.</p>
 ### NonPrintableKey [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NonPrintableKey data-text="NonPrintableKey"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=59)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=71)*
 <p>NonPrintableKey represents the meaning of a non-symbolic key on a keyboard.</p>
 <p>The definition of each key is derived from <a href="https://www.w3.org/TR/uievents-key/#named-key-attribute-values">W3C named values of a key
 attribute</a>.</p>
@@ -288,6 +288,17 @@ subsections of Section 3 of the document Named Key Attribute Values.
 The choice for the section values is arbitrary, so long as blocks of
 values are allocated at once, and the keys with similar purpose are kept
 together.</p>
+<h2>Reserved ranges</h2>
+<p>The space of possible values for [NonPrintableKey] is subdivided into a
+number of ranges, with the intention that the enum values are placed in
+the appropriate range when added.</p>
+<ul>
+<li>Special keys: 0x00-0x10</li>
+<li>Modifier keys: 0x11-0x30</li>
+<li>Whitespace keys: 0x31-0x40</li>
+<li>Navigation keys: 0x61-0x80</li>
+<li>General-purpose function keys: 0x9000-0x9FFF</li>
+</ul>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -303,7 +314,7 @@ constraints.</p>
 <td><h3 id="NonPrintableKey.ALT" class="add-link hide-from-toc">ALT</h3></td>
             <td><code>17</code></td>
             <td><p>The Alt (Alternative) key.</p>
-<p>This key enables the alternate modifier function for interpreting concurrent 
+<p>This key enables the alternate modifier function for interpreting concurrent
 or subsequent keyboard input.
 This key value is also used for the Apple Option key.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
@@ -572,7 +583,7 @@ character to the left for LTR languages).</p>
 ### KeyEvent  {#KeyEvent data-text="KeyEvent"}
 
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=293)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=305)*
 <p>A Keyboard event generated to reflect key input. <code>timestamp</code> and <code>type</code> are required.
 At least one of <code>key</code> and <code>key_meaning</code>  must be set for a valid event.</p>
 
@@ -677,7 +688,7 @@ Caps Lock key is not currently actuated.</p>
 ## **UNIONS**
 
 ### KeyMeaning [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#KeyMeaning data-text="KeyMeaning"}
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=280)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=292)*
 <p>The meaning of the key press. This is typically the Unicode codepoint inserted
 by this event, or an enum representing a key that corresponds to whitespace or
 is otherwise unprintable.</p>
