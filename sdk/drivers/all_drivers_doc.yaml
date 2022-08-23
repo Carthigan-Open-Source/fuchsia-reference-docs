@@ -2941,6 +2941,15 @@ drivers_documentation:
 - areas:
   - USB
   families: []
+  manufacturer: Corigine
+  models: []
+  name: crg-udc
+  path: //src/devices/usb/drivers/crg-udc
+  short_description: Corigine USB DCI driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families: []
   manufacturer: Designware
   models: []
   name: dwc2
