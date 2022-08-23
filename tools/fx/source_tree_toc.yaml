@@ -1,4 +1,6 @@
 toc:
+- title: "check-goldens"
+  path: /reference/tools/fx/cmd/check-goldens.md
 - title: "cipd"
   path: /reference/tools/fx/cmd/cipd.md
 - title: "create"

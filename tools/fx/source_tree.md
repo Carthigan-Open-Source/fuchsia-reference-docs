@@ -2,6 +2,7 @@
 
 Command | Description
 ------- | -----------
+[check-goldens](cmd/check-goldens.md) | Checks all golden file comparisons in the GN build graph.
 [cipd](cmd/cipd.md) | run the cipd command line tool
 [create](cmd/create.md) | Scaffold new projects
 [jiri](cmd/jiri.md) | multi-purpose tool for multi-repo development.
