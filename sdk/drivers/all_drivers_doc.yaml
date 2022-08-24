@@ -96,6 +96,20 @@ drivers_documentation:
   - Connectivity
   - Wlan
   families:
+  - iwlwifi
+  manufacturer: Intel
+  models:
+  - '7265'
+  - '8265'
+  - '9260'
+  name: iwlwifi
+  path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
+  short_description: Intel WLAN SoftMAC driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
   - generic
   manufacturer: ''
   models:
@@ -117,20 +131,6 @@ drivers_documentation:
   short_description: WLAN PHY layer driver
   supported_system_configurations: []
 - areas:
-  - Connectivity
-  - Wlan
-  families:
-  - iwlwifi
-  manufacturer: Intel
-  models:
-  - '7265'
-  - '8265'
-  - '9260'
-  name: iwlwifi
-  path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
-  short_description: Intel WLAN SoftMAC driver
-  supported_system_configurations: []
-- areas:
   - ACPI
   families:
   - generic
@@ -140,17 +140,6 @@ drivers_documentation:
   name: acpi-battery
   path: //src/devices/acpi/drivers/acpi-battery
   short_description: ACPI battery driver
-  supported_system_configurations: []
-- areas:
-  - ACPI
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: acpi-lid
-  path: //src/devices/acpi/drivers/acpi-lid
-  short_description: ACPI lid driver
   supported_system_configurations: []
 - areas:
   - ACPI
@@ -243,19 +232,6 @@ drivers_documentation:
   name: imx227
   path: //src/camera/drivers/sensors/imx227
   short_description: Sony IMX227 image sensor driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Camera
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb_video
-  path: //src/camera/drivers/usb_video
-  short_description: USB UVC driver
   supported_system_configurations: []
 - areas:
   - Bluetooth
@@ -644,18 +620,6 @@ drivers_documentation:
   name: brcmfmac
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
   short_description: Broadcom BCM43xx FullMAC WLAN driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Wlan
-  families:
-  - nxpfmac
-  manufacturer: NXP
-  models:
-  - SD8897
-  name: nxpfmac_sdio
-  path: //src/connectivity/wlan/drivers/third_party/nxp/nxpfmac
-  short_description: NXP WLAN Fullmac driver
   supported_system_configurations: []
 - areas:
   - Connectivity
@@ -1578,15 +1542,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - I2C
-  families: []
-  manufacturer: Designware
-  models: []
-  name: dw-i2c
-  path: //src/devices/i2c/drivers/dw-i2c
-  short_description: Designware I2C driver
-  supported_system_configurations: []
-- areas:
-  - I2C
   families:
   - generic
   manufacturer: ''
@@ -1768,6 +1723,15 @@ drivers_documentation:
   name: virtio_rng
   path: //src/devices/misc/drivers/virtio-rng
   short_description: Virtio emulation entropy driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_socket
+  path: //src/devices/misc/drivers/virtio-socket
+  short_description: Virtio emulation socket driver
   supported_system_configurations: []
 - areas:
   - ML
@@ -2154,16 +2118,6 @@ drivers_documentation:
   short_description: Virtio emulation console driver
   supported_system_configurations: []
 - areas:
-  - Misc
-  families: []
-  manufacturer: Synaptics
-  models:
-  - AS370
-  name: syn-dma
-  path: //src/devices/shareddma/drivers/syn-dma
-  short_description: Synaptics AS370 DMA engine driver
-  supported_system_configurations: []
-- areas:
   - SPI
   families: []
   manufacturer: AMLogic
@@ -2482,16 +2436,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: parent_device
-  path: //src/devices/tests/driver-multiname-test
-  short_description: Test driver for DriverTestRealm
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: child
   path: //src/devices/tests/driver-runtime
   short_description: Driver Framework driver runtime test driver
@@ -2672,26 +2616,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: root
-  path: //src/devices/tests/v2/compat-runtime
-  short_description: Driver Framework compat runtime integration test root driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: v1
-  path: //src/devices/tests/v2/compat-runtime
-  short_description: Driver Framework compat runtime integration test v1 driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: leaf
   path: //src/devices/tests/v2/composite
   short_description: Driver Framework composite integration test leaf driver
@@ -2772,16 +2696,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: init-child-first
-  path: //src/devices/tests/v2/init-child-first
-  short_description: Driver to test child init
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: leaf
   path: //src/devices/tests/v2/interop
   short_description: Driver Framework interop integration test leaf driver
@@ -2844,7 +2758,6 @@ drivers_documentation:
   - A311D
   - S905D2G
   - T931
-  - A5
   name: aml-thermal-s905d2g
   path: //src/devices/thermal/drivers/aml-thermal-s905d2g
   short_description: AMLogic S905D2G thermal driver
@@ -2899,24 +2812,6 @@ drivers_documentation:
   name: tpm-driver
   path: //src/devices/tpm/drivers/tpm
   short_description: TPM core driver
-  supported_system_configurations: []
-- areas:
-  - Misc
-  families: []
-  manufacturer: ''
-  models: []
-  name: tpm-lpc
-  path: //src/devices/tpm/drivers/tpm-lpc
-  short_description: TPM LPC Driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  families: []
-  manufacturer: AMLogic
-  models: []
-  name: aml-usb-crg-phy-v2
-  path: //src/devices/usb/drivers/aml-usb-crg-phy-v2
-  short_description: AMLogic USB PHY driver
   supported_system_configurations: []
 - areas:
   - USB
@@ -3182,17 +3077,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Display
-  families:
-  - Tiger Lake
-  manufacturer: Intel
-  models: []
-  name: intel-i915-tgl
-  path: //src/graphics/display/drivers/intel-i915-tgl
-  short_description: PCI Intel display and GPU core driver (temporary fork for Tiger
-    Lake enablement
-  supported_system_configurations: []
-- areas:
-  - Display
   families: []
   manufacturer: AMD
   models:
@@ -3400,7 +3284,6 @@ drivers_documentation:
   - S905D2
   - T931
   - S905D3
-  - A5
   name: aml-g12-pdm
   path: //src/media/audio/drivers/aml-g12-pdm
   short_description: AMLogic g12 audio subsystem PDM driver
@@ -3433,28 +3316,6 @@ drivers_documentation:
   name: aml-g12-tdm-dai
   path: //src/media/audio/drivers/aml-g12-tdm
   short_description: AMLogic g12 audio subsystem DAI TDM driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families: []
-  manufacturer: Synaptics
-  models:
-  - AS370
-  name: as370-pdm-input
-  path: //src/media/audio/drivers/as370-pdm-input
-  short_description: Synaptics AS370 audio subsystem PDM input driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families: []
-  manufacturer: Synaptics
-  models:
-  - AS370
-  name: as370-tdm-output
-  path: //src/media/audio/drivers/as370-tdm-output
-  short_description: Synaptics AS370 audio subsystem TDM output driver
   supported_system_configurations: []
 - areas:
   - Media
@@ -3908,20 +3769,6 @@ drivers_documentation:
   name: gpio-light
   path: //src/ui/light/drivers/gpio-light
   short_description: GPIO lights core driver
-  supported_system_configurations: []
-- areas:
-  - Light
-  families:
-  - Lp
-  manufacturer: Texas Instruments
-  models:
-  - Lp5018
-  - Lp5024
-  - Lp5030
-  - Lp5036
-  name: lp50xx-light
-  path: //src/ui/light/drivers/lp50xx-light
-  short_description: Texas Instruments Lp LED driver
   supported_system_configurations: []
 - areas:
   - Connectivity
