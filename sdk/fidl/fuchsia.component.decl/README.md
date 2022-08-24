@@ -2414,16 +2414,6 @@ is likely to malfunction if this capability is not provided. If set to
 <code>optional</code>, the component can handle the capability's absence.</p>
 </td>
         </tr>
-        <tr id="UseEventStream.filter">
-<td><h3 id="UseEventStream.filter" class="add-link hide-from-toc">6</h3></td>
-            <td><code>filter</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
-            </td>
-            <td><p>Filter for the event stream. The structure of the filter depends on the event stream type.
-May be absent for some events.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
 </table>
 
 ### UseEventStreamDeprecated  {#UseEventStreamDeprecated data-text="UseEventStreamDeprecated"}

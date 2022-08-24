@@ -665,7 +665,7 @@ about higher level network reachability.</p>
 ### ConnectivityMode [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectivityMode data-text="ConnectivityMode"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=100)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=101)*
 <p>Connectivity operating mode for the access point.</p>
 
 <table>
@@ -802,7 +802,7 @@ Type: <code>uint32</code>
 ### OperatingState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OperatingState data-text="OperatingState"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=111)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=112)*
 <p>Current detailed operating state for an access point.</p>
 
 <table>
@@ -915,7 +915,7 @@ Type: <code>uint32</code>
 ### AccessPointState  {#AccessPointState data-text="AccessPointState"}
 
 
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=79)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=80)*
 <p>Information about the individual operating access points.  This includes limited
 information about any connected clients.</p>
 
@@ -1057,7 +1057,7 @@ connections and active connection attempts and their outcomes.</p>
 ### ConnectedClientInformation  {#ConnectedClientInformation data-text="ConnectedClientInformation"}
 
 
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=126)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=127)*
 <p>Connected client information.  This is initially limited to the number of
 connected clients.</p>
 

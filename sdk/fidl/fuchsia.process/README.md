@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=114)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=117)*
 <p>A low-level interface for launching processes.</p>
 <p>This interface is used for manually assembling a process. The caller supplies
 all the capabilities for the newly created process.</p>
@@ -173,7 +173,7 @@ state and is ready to launch another process.</p>
 </table>
 
 ## Resolver {#Resolver}
-*Defined in [fuchsia.process/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/resolver.fidl;l=31)*
+*Defined in [fuchsia.process/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/resolver.fidl;l=28)*
 <p>An interface for resolving names to executables and library loaders.</p>
 <p>An executable itself is often not sufficient to create a working process
 because many executables also load shared libraries. On Fuchsia, there is no
@@ -186,7 +186,7 @@ associated shared libraries.</p>
 <p>This interface is rarely used directly. Instead, <code>fdio_spawn</code> and
 <code>fdio_spawn_etc</code> use this interface internally when they try to run a file
 with a <code>#!resolve</code> directive.</p>
-<p><b>DEPRECATED </b></p>
+
 ### Resolve {#Resolver.Resolve}
 
 <p>Resolves the given <code>name</code> to an <code>executable</code> and an shared library
@@ -435,6 +435,14 @@ their intended use by the new process as namespace entries.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=101">MAX</a></td>
+                <td>
+                    <code>4294967295</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
         <tr id="MAX_RESOLVE_NAME_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/resolver.fidl;l=10">MAX_RESOLVE_NAME_SIZE</a></td>
                 <td>

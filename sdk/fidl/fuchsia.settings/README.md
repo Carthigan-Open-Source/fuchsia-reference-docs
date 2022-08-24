@@ -363,8 +363,8 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 not necessarily change the overall state of the device, depending on
 the hardware state. Will modify the software state of the existing
 device if a known device_name and device_type are passed. Otherwise
-it will add a new input device. Devices not included in input_states
-will not be modified.</p>
+it will add a new input device. Devices not included in the SetStates
+call will not be modified.</p>
 
 #### Request {#Input.Set_Request}
 
@@ -391,6 +391,40 @@ will not be modified.</p>
         </tr>
 </table>
 
+### SetStates {#Input.SetStates}
+
+<p>Requests software input devices to set their software state. May
+not necessarily change the overall state of the device, depending on
+the hardware state. Will modify the software state of the existing
+device if a known device_name and device_type are passed. Otherwise
+it will add a new input device. Devices not included in the SetStates
+call will not be modified.</p>
+
+#### Request {#Input.SetStates_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>input_states</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#InputState'>InputState</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Input.SetStates_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Input_SetStates_Result'>Input_SetStates_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### Watch {#Input.Watch}
 
 <p>Gets the current |InputSettings|. Returns immediately on first call;
@@ -413,6 +447,39 @@ will be closed.</p>
 
 
 #### Response {#Input.Watch_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#InputSettings'>InputSettings</a></code>
+            </td>
+        </tr>
+</table>
+
+### Watch2 {#Input.Watch2}
+
+<p>Gets the current |InputSettings|. Returns immediately on first call;
+subsequent calls return when the value changes.</p>
+<p>When any of the input devices' states change, this will return the
+full [InputSettings] object, containing the states for all the
+available input devices on the target device.</p>
+<p>To find the state of a specific input device, the devices vector
+contained in settings can be iterated through to find a specific
+[DeviceType]. If there are multiple devices of the same [DeviceType],
+the [InputDevice]'s device_name can be examined in conjunction with
+the [DeviceType] to find the desired input device. Together, the
+device_name and [DeviceType] uniquely identify an [InputDevice].</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request {#Input.Watch2_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Input.Watch2_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
@@ -653,8 +720,7 @@ call will still succeed, but the light's value may not change.</p>
 given name. Returns immediately on first call; subsequent calls return
 when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
-will be closed. If the failure is due to an invalid light group name,
-the channel will be closed with a NOT_FOUND epitaph.</p>
+will be closed.</p>
 
 #### Request {#Light.WatchLightGroup_Request}
 
@@ -958,8 +1024,13 @@ generated per second.</p>
 
 &lt;EMPTY&gt;
 
+### Input_SetStates_Response  {#Input_SetStates_Response data-text="Input_SetStates_Response"}
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=74)*
+
+&lt;EMPTY&gt;
+
 ### Input_Set_Response  {#Input_Set_Response data-text="Input_Set_Response"}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=40)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=42)*
 
 &lt;EMPTY&gt;
 
@@ -974,7 +1045,7 @@ generated per second.</p>
 &lt;EMPTY&gt;
 
 ### Light_SetLightGroupValues_Response  {#Light_SetLightGroupValues_Response data-text="Light_SetLightGroupValues_Response"}
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=118)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=117)*
 
 &lt;EMPTY&gt;
 
@@ -1115,7 +1186,7 @@ light.</p>
 ### DeviceStateSource [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceStateSource data-text="DeviceStateSource"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=72)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=96)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1134,7 +1205,7 @@ Type: <code>uint32</code>
 ### DeviceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DeviceType data-text="DeviceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=67)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=91)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1465,6 +1536,24 @@ that explains what is happening visually while there is no dialogue.</p>
         </tr>
 </table>
 
+### AudioInput  {#AudioInput data-text="AudioInput"}
+
+
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/audio.fidl;l=79)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="AudioInput.muted">
+<td><h3 id="AudioInput.muted" class="add-link hide-from-toc">1</h3></td>
+            <td><code>muted</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the audio input is muted. Takes into consideration the hardware state.</p>
+</td>
+        </tr>
+</table>
+
 ### AudioSettings  {#AudioSettings data-text="AudioSettings"}
 
 
@@ -1480,6 +1569,15 @@ that explains what is happening visually while there is no dialogue.</p>
             </td>
             <td><p>Contains the volume setting for all audio stream settings. There should only be
 one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
+</td>
+        </tr>
+        <tr id="AudioSettings.input">
+<td><h3 id="AudioSettings.input" class="add-link hide-from-toc">2</h3></td>
+            <td><code>input</code></td>
+            <td>
+                <code><a class='link' href='#AudioInput'>AudioInput</a></code>
+            </td>
+            <td><p>To be deprecated in favor of fuchsia.settings.InputDeviceSettings.</p>
 </td>
         </tr>
 </table>
@@ -1632,7 +1730,7 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 ### DeviceState  {#DeviceState data-text="DeviceState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=105)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=129)*
 <p>Holds the state for an |InputDevice|.</p>
 
 <table>
@@ -1792,7 +1890,7 @@ When false, that functionality is disabled.</p>
 ### InputDevice  {#InputDevice data-text="InputDevice"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=90)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=114)*
 <p>Contains the information for an input device. The device is uniquely identified
 by the combination of device_name and device_type.</p>
 
@@ -1849,7 +1947,7 @@ of the source states.</p>
 ### InputSettings  {#InputSettings data-text="InputSettings"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=84)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=108)*
 <p>Settings related to device input. New format for InputDeviceSettings.</p>
 <p>InputSettings contains a list of input devices, e.g. Microphone and Camera
 devices. There may be multiple devices of each type. If so, they will be
@@ -1872,7 +1970,7 @@ DeviceType::Microphone -&gt; &quot;microphone&quot;.</p>
 ### InputState  {#InputState data-text="InputState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=118)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=142)*
 <p>A subset of |DeviceState|'s properties that clients may pass to change the
 software state of an InputDevice.</p>
 
@@ -2132,7 +2230,7 @@ over during setup.</p>
 ### SourceState  {#SourceState data-text="SourceState"}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=111)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=135)*
 <p>Describes what the |source|'s |state| is.</p>
 
 <table>
@@ -2323,8 +2421,30 @@ regardless of <code>level</code>.</p>
         </tr>
 </table>
 
+### Input_SetStates_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Input_SetStates_Result data-text="Input_SetStates_Result"}
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=74)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Input_SetStates_Result.response">
+<td><h3 id="Input_SetStates_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Input_SetStates_Response'>Input_SetStates_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Input_SetStates_Result.err">
+<td><h3 id="Input_SetStates_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Input_Set_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Input_Set_Result data-text="Input_Set_Result"}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=40)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=42)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Input_Set_Result.response">
@@ -2431,7 +2551,7 @@ INVALID_VALUE.</p>
 </table>
 
 ### Light_SetLightGroupValues_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Light_SetLightGroupValues_Result data-text="Light_SetLightGroupValues_Result"}
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=118)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=117)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Light_SetLightGroupValues_Result.response">
@@ -2558,7 +2678,7 @@ Type: <code>uint32</code>
 ### ToggleStateFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ToggleStateFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=54)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=78)*
 <p>A series of flags determining the state of an input device mute toggle.</p>
 
 <table>

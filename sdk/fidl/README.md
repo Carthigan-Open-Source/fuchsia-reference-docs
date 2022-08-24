@@ -408,8 +408,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.recovery.ui/index">fuchsia.recovery.ui</a></td>
-    <td> This library defines the interfaces for communicating with Recovery UI components
-</td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.scenic.scheduling/index">fuchsia.scenic.scheduling</a></td>
@@ -485,7 +484,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.input3/index">fuchsia.ui.input3</a></td>
-    <td> # Physical keyboard events</td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.ui.pointer/index">fuchsia.ui.pointer</a></td>
@@ -551,10 +550,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ultrasound/index">fuchsia.ultrasound</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.unknown/index">fuchsia.unknown</a></td>
     <td></td>
 </tr>
 <tr>

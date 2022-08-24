@@ -8,29 +8,29 @@
 ## **PROTOCOLS**
 
 ## Focuser {#Focuser}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=19)*
-<p>A method of programmatically transferring View focus.</p>
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=16)*
+<p>A method of programmatically transferring view focus.</p>
 <p>The protocol client has implicit access to a requestor ViewRef, which is
 used as the basis for request authority.</p>
 
 ### RequestFocus {#Focuser.RequestFocus}
 
-<p>Asks the server to transfer focus to the View specified by <code>view_ref</code>,
+<p>Asks the server to transfer focus to the view specified by <code>view_ref</code>,
 with the authority of the requestor ViewRef. Such a request may be
 honored or denied.</p>
 <p>If the request was honored, and it triggers a focus change, a FocusEvent
-(with focused=true) is issued to the newly-focused View, and a
-FocusEvent (with focused=false) is issued to the previous View.</p>
+(with focused=true) is issued to the newly-focused view, and a
+FocusEvent (with focused=false) is issued to the previous view.</p>
 <p>The result callback indicates that the request was received and honored.
-It does not guarantee that the requested View actually received a
+It does not guarantee that the requested view actually received a
 FocusEvent in time.</p>
 <p>The request may be denied for many reasons, for example:</p>
 <ul>
 <li>if <code>view_ref</code> is invalid</li>
-<li>if there is no View backed by <code>view_ref</code></li>
+<li>if there is no view backed by <code>view_ref</code></li>
 <li>if there is no requestor ViewRef accessible to Focuser</li>
-<li>if the requestor ViewRef lacks authority over <code>view_ref</code>'s View</li>
-<li>if <code>view_ref</code>'s View is not hittable or may not receive focus
+<li>if the requestor ViewRef lacks authority over <code>view_ref</code>'s view</li>
+<li>if <code>view_ref</code>'s view is not hittable or may not receive focus
 etc. A denied request is indicated with a Error.</li>
 </ul>
 
@@ -55,34 +55,6 @@ etc. A denied request is indicated with a Error.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Focuser_RequestFocus_Result'>Focuser_RequestFocus_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetAutoFocus {#Focuser.SetAutoFocus}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-#### Request {#Focuser.SetAutoFocus_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#FocuserSetAutoFocusRequest'>FocuserSetAutoFocusRequest</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Focuser.SetAutoFocus_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Focuser_SetAutoFocus_Result'>Focuser_SetAutoFocus_Result</a></code>
             </td>
         </tr>
 </table>
@@ -231,12 +203,7 @@ the ViewRef is valid.</p>
 ## **STRUCTS**
 
 ### Focuser_RequestFocus_Response  {#Focuser_RequestFocus_Response data-text="Focuser_RequestFocus_Response"}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=41)*
-
-&lt;EMPTY&gt;
-
-### Focuser_SetAutoFocus_Response  {#Focuser_SetAutoFocus_Response data-text="Focuser_SetAutoFocus_Response"}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=75)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=38)*
 
 &lt;EMPTY&gt;
 
@@ -425,15 +392,6 @@ used as an unclonable object with peer.</p>
 
 ## **ENUMS**
 
-### AutoFocusError [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AutoFocusError data-text="AutoFocusError"}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=13)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-</table>
-
 ### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
 Type: <code>uint32</code>
 
@@ -489,23 +447,6 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-### FocuserSetAutoFocusRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FocuserSetAutoFocusRequest data-text="FocuserSetAutoFocusRequest"}
-
-
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=73)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="FocuserSetAutoFocusRequest.view_ref">
-<td><h3 id="FocuserSetAutoFocusRequest.view_ref" class="add-link hide-from-toc">1</h3></td>
-            <td><code>view_ref</code></td>
-            <td>
-                <code><a class='link' href='#ViewRef'>ViewRef</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 
 ## **UNIONS**
 
@@ -526,7 +467,7 @@ Type: <code>uint32</code>
 </table>
 
 ### Focuser_RequestFocus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Focuser_RequestFocus_Result data-text="Focuser_RequestFocus_Result"}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=41)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=38)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Focuser_RequestFocus_Result.response">
@@ -542,28 +483,6 @@ Type: <code>uint32</code>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### Focuser_SetAutoFocus_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Focuser_SetAutoFocus_Result data-text="Focuser_SetAutoFocus_Result"}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=75)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Focuser_SetAutoFocus_Result.response">
-<td><h3 id="Focuser_SetAutoFocus_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Focuser_SetAutoFocus_Response'>Focuser_SetAutoFocus_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Focuser_SetAutoFocus_Result.err">
-<td><h3 id="Focuser_SetAutoFocus_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#AutoFocusError'>AutoFocusError</a></code>
             </td>
             <td></td>
         </tr>
