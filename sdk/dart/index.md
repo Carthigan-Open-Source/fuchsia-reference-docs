@@ -43,6 +43,34 @@ for accessing inspect data.
 
 
 
+## fuchsia_modular
+
+##### [agent](package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md)
+A collection of utilities simplifying Agent interactions.
+
+
+##### [codecs](codecs/codecs-library.md)
+Common codecs used within the modular system.
+
+
+##### [lifecycle](package-fuchsia_modular_lifecycle/package-fuchsia_modular_lifecycle-library.md)
+The lifecycle interface defines a service which allows running components
+to be notified when lifecycle events happen in the system.
+
+
+##### [logger](package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md)
+The logger used within the modular system.
+
+
+##### [module](package-fuchsia_modular_module/package-fuchsia_modular_module-library.md)
+A collection of utilities simplifying module interactions
+
+
+##### [service_connection](package-fuchsia_modular_service_connection/package-fuchsia_modular_service_connection-library.md)
+A collection of utilities which allow for connecting to modular components
+
+
+
 ## fuchsia_scenic
 
 ##### [views](package-fuchsia_scenic_views/package-fuchsia_scenic_views-library.md)

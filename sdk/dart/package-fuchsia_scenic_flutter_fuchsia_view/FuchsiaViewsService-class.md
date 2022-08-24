@@ -79,15 +79,6 @@ Destroys the platform view associated with <code>viewId</code>.
 
 
 
-##### [dispatchPointerEvent](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/dispatchPointerEvent.md)({required int viewId, required dynamic pointer, int? viewRef}) Future&lt;void>
-
-
-
-Dispatch <code>PointerEvent</code> event to <code>viewId</code>.  
-
-
-
-
 ##### [noSuchMethod](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/noSuchMethod.md)(Invocation invocation) dynamic
 
 

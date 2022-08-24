@@ -43,6 +43,13 @@ int connect(OpenFlags flags, int mode, fidl.InterfaceRequest<Node> request,
 
   var connectFlags = filterForNodeReference(flags);
 
+  // Explicitly expand OpenFlags.posixDeprecated into new equivalent flags.
+  // TODO(fxbug.dev/81185): Remove entire branch when flag is removed from fuchsia.io.
+  if ((connectFlags & OpenFlags.posixDeprecated) != OpenFlags.$none) {
+    connectFlags |= OpenFlags.posixWritable | OpenFlags.posixExecutable;
+    connectFlags &= ~OpenFlags.posixDeprecated;
+  }
+
   parentFlags ??= Flags.fsRightsDefault();
   // Grant POSIX clients additional rights.
   if (Flags.isPosixWritable(connectFlags)) {

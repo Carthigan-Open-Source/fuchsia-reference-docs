@@ -10,7 +10,7 @@
 
 
 
-FuchsiaViewConnection.flatland(dynamic viewportCreationToken, {dynamic viewRef, [FuchsiaViewConnectionCallback](../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md)? onViewConnected, [FuchsiaViewConnectionCallback](../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md)? onViewDisconnected, [FuchsiaViewConnectionStateCallback](../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionStateCallback.md)? onViewStateChanged, bool usePointerInjection2 = false, bool useFlatland = true})
+FuchsiaViewConnection.flatland(dynamic viewportCreationToken, {dynamic viewRef, [FuchsiaViewConnectionCallback](../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md)? onViewConnected, [FuchsiaViewConnectionCallback](../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md)? onViewDisconnected, [FuchsiaViewConnectionStateCallback](../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionStateCallback.md)? onViewStateChanged, bool usePointerInjection = false, bool useFlatland = true})
 
 
 
@@ -25,11 +25,13 @@ FuchsiaViewConnection.flatland(
   FuchsiaViewConnectionCallback? onViewConnected,
   FuchsiaViewConnectionCallback? onViewDisconnected,
   FuchsiaViewConnectionStateCallback? onViewStateChanged,
-  this.usePointerInjection2 = false,
+  this.usePointerInjection = false,
   this.useFlatland = true,
-})  : usePointerInjection = false,
-      assert(viewportCreationToken!.value != null &&
+})  : assert(viewportCreationToken!.value != null &&
           viewportCreationToken.value.isValid),
+      assert(
+          viewRef?.reference == null || viewRef!.reference.handle!.isValid),
+      assert(!usePointerInjection || viewRef?.reference != null),
       viewHolderToken = null,
       _onViewConnected = onViewConnected,
       _onViewDisconnected = onViewDisconnected,
