@@ -181,6 +181,26 @@ device.</li>
 </table>
 
 
+## Diagnostics {#Diagnostics}
+*Defined in [fuchsia.hardware.network/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/diagnostics.fidl;l=10)*
+<p>Provides two way communications between device and upper layers to exchange
+device health information.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+### LogDebugInfoToSyslog {#Diagnostics.LogDebugInfoToSyslog}
+
+<p>Requests that the device produces debugging information in the system
+logs.</p>
+<p>The call returns once device debug information has been produced.</p>
+
+#### Request {#Diagnostics.LogDebugInfoToSyslog_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Diagnostics.LogDebugInfoToSyslog_Response}
+
+&lt;EMPTY&gt;
+
 ## MacAddressing {#MacAddressing}
 *Defined in [fuchsia.hardware.network/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/mac.fidl;l=21)*
 
@@ -360,6 +380,27 @@ mode more restrictive than the one requested.</li>
 </table>
 
 
+### GetCounters {#Port.GetCounters}
+
+<p>Retrieves a snapshot of traffic counters on this port.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+#### Request {#Port.GetCounters_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Port.GetCounters_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PortGetCountersResponse'>PortGetCountersResponse</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetDevice {#Port.GetDevice}
 
 <p>Connects to the <a class='link' href='#Device'>Device</a> this port belongs to.</p>
@@ -375,6 +416,26 @@ mode more restrictive than the one requested.</li>
             <td><code>device</code></td>
             <td>
                 <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+### GetDiagnostics {#Port.GetDiagnostics}
+
+<p>Grants access to <a class='link' href='#Diagnostics'>Diagnostics</a> for this port.</p>
+<ul>
+<li>request <code>diagnostics</code> grants access to diagnostics information.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+#### Request {#Port.GetDiagnostics_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>diagnostics</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Diagnostics'>Diagnostics</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1168,6 +1229,51 @@ semantic acceleration features described by <a class='link' href='#RxAcceleratio
 semantic acceleration features described by <a class='link' href='#TxAcceleration'>TxAcceleration</a>. Position
 <code>n</code> of <code>tx_accel</code> conveys the meaning of the <code>TX_ACCEL_n</code> flag.</p>
 <p>Interpreted as empty if not provided.</p>
+</td>
+        </tr>
+</table>
+
+### PortGetCountersResponse  {#PortGetCountersResponse data-text="PortGetCountersResponse"}
+
+
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=164)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="PortGetCountersResponse.rx_frames">
+<td><h3 id="PortGetCountersResponse.rx_frames" class="add-link hide-from-toc">1</h3></td>
+            <td><code>rx_frames</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The total number of ingress frames on this port.</p>
+</td>
+        </tr>
+        <tr id="PortGetCountersResponse.rx_bytes">
+<td><h3 id="PortGetCountersResponse.rx_bytes" class="add-link hide-from-toc">2</h3></td>
+            <td><code>rx_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The total number of ingress bytes on this port.</p>
+</td>
+        </tr>
+        <tr id="PortGetCountersResponse.tx_frames">
+<td><h3 id="PortGetCountersResponse.tx_frames" class="add-link hide-from-toc">3</h3></td>
+            <td><code>tx_frames</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The total number of egress frames on this port.</p>
+</td>
+        </tr>
+        <tr id="PortGetCountersResponse.tx_bytes">
+<td><h3 id="PortGetCountersResponse.tx_bytes" class="add-link hide-from-toc">4</h3></td>
+            <td><code>tx_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The total number of egress bytes on this port.</p>
 </td>
         </tr>
 </table>
