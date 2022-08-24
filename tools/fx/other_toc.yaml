@@ -1,4 +1,6 @@
 toc:
+- title: "build-metrics"
+  path: /reference/tools/fx/cmd/build-metrics.md
 - title: "emu-remote"
   path: /reference/tools/fx/cmd/emu-remote.md
 - title: "exec"

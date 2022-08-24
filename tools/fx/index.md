@@ -20,6 +20,7 @@ Command | Category | Description
 [args](cmd/args.md) | [Build](build.md) | manually edit args.gn for the current build directory
 [bootfs-size-report](cmd/bootfs-size-report.md) | [Run, inspect and debug](run_inspect_and_debug.md) | produce an uncompressed size report from a ZBI
 [build](cmd/build.md) | [Build](build.md) | Run Ninja to build Fuchsia
+[build-metrics](cmd/build-metrics.md) | [Other](other.md) | manage build metrics configuration
 [build-push](cmd/build-push.md) | [Software delivery](software_delivery.md) | DEPRECATED! build Fuchsia and push to device
 [check-goldens](cmd/check-goldens.md) | [Source tree](source_tree.md) | Checks all golden file comparisons in the GN build graph.
 [cipd](cmd/cipd.md) | [Source tree](source_tree.md) | run the cipd command line tool
