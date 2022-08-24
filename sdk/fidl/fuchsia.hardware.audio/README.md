@@ -123,7 +123,7 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 
 ### IsBridgeable {#Codec.IsBridgeable}
 
-<p>Retrieves bridgeable mode from a codec.</p>
+<p>Returns whether a codec is bridgeable.</p>
 
 #### Request {#Codec.IsBridgeable_Request}
 
@@ -178,9 +178,8 @@ by IsBridgeable's reply.</p>
 
 ### SetDaiFormat {#Codec.SetDaiFormat}
 
-<p>Sets the DAI format to be used in the interface between the controller and codec, if
-the codec is not able to support the DAI format anymore, e.g. for a removable component
-then the function may return an error status.</p>
+<p>Sets the DAI format to be used in the interface between the controller and codec.
+Returns an error if not supported at the time of the request (e.g. for removable hardware).</p>
 
 #### Request {#Codec.SetDaiFormat_Request}
 
@@ -1055,7 +1054,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=160)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=159)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1691,7 +1690,7 @@ actually stop playback/capture after a <code>Stop</code> command is issued.
 It may take some time for the hardware to get into fully stopped mode, for example due
 a power state change. This delay must be taken into account if playback/capture of samples
 after a 'Stop' command is not acceptable. Optional.
-If not included <code>turn_off_delay</code> is unknown.</p>
+If not included, the turn off delay is unknown.</p>
 </td>
         </tr>
 </table>
@@ -2245,7 +2244,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=160)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=159)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_SetDaiFormat_Result.response">
