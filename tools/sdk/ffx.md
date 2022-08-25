@@ -9564,6 +9564,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   start             Start a DHCPv6 client.
+  stop              Stops all DHCPv6 clients.
 
 ```
 
@@ -9590,6 +9591,24 @@ __Options:__
                     stateless mode
   --request-dns-servers
                     request DNS servers configuration from servers
+  --help            display usage information
+
+```
+
+##### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client stop
+
+Stops all DHCPv6 clients.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -9873,6 +9892,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   start             Start a DHCPv6 client.
+  stop              Stops all DHCPv6 clients.
 
 ```
 
@@ -9899,6 +9919,24 @@ __Options:__
                     stateless mode
   --request-dns-servers
                     request DNS servers configuration from servers
+  --help            display usage information
+
+```
+
+##### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client stop
+
+Stops all DHCPv6 clients.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -10182,6 +10220,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   start             Start a DHCPv6 client.
+  stop              Stops all DHCPv6 clients.
 
 ```
 
@@ -10208,6 +10247,24 @@ __Options:__
                     stateless mode
   --request-dns-servers
                     request DNS servers configuration from servers
+  --help            display usage information
+
+```
+
+##### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client stop
+
+Stops all DHCPv6 clients.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -10491,6 +10548,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   start             Start a DHCPv6 client.
+  stop              Stops all DHCPv6 clients.
 
 ```
 
@@ -10517,6 +10575,24 @@ __Options:__
                     stateless mode
   --request-dns-servers
                     request DNS servers configuration from servers
+  --help            display usage information
+
+```
+
+##### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client stop
+
+Stops all DHCPv6 clients.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -10829,6 +10905,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   start             Start a DHCPv6 client.
+  stop              Stops all DHCPv6 clients.
 
 ```
 
@@ -10855,6 +10932,24 @@ __Options:__
                     stateless mode
   --request-dns-servers
                     request DNS servers configuration from servers
+  --help            display usage information
+
+```
+
+##### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client stop
+
+Stops all DHCPv6 clients.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -11057,6 +11152,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   start             Start a DHCPv6 client.
+  stop              Stops all DHCPv6 clients.
 
 ```
 
@@ -11083,6 +11179,24 @@ __Options:__
                     stateless mode
   --request-dns-servers
                     request DNS servers configuration from servers
+  --help            display usage information
+
+```
+
+#### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client stop
+
+Stops all DHCPv6 clients.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -11191,6 +11305,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   start             Start a DHCPv6 client.
+  stop              Stops all DHCPv6 clients.
 
 ```
 
@@ -11217,6 +11332,24 @@ __Options:__
                     stateless mode
   --request-dns-servers
                     request DNS servers configuration from servers
+  --help            display usage information
+
+```
+
+##### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client stop
+
+Stops all DHCPv6 clients.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
@@ -11597,6 +11730,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   start             Start a DHCPv6 client.
+  stop              Stops all DHCPv6 clients.
 
 ```
 
@@ -11623,6 +11757,24 @@ __Options:__
                     stateless mode
   --request-dns-servers
                     request DNS servers configuration from servers
+  --help            display usage information
+
+```
+
+##### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx net-test-realm dhcpv6-client stop
+
+Stops all DHCPv6 clients.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
