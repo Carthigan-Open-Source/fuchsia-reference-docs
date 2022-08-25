@@ -128,36 +128,36 @@ uncompressed payload of the item and no ZBI headers.
 TYPE can be hexadecimal or a name string (case-insensitive).
 Extracted items use the file names shown below:
     --type               --extract-item             --extract-raw
-    CONTAINER            001.container.zbi          001.container.bin
-    KERNEL_X64           001.kernel_x64.zbi         001.kernel_x64.bin
-    KERNEL_ARM64         001.kernel_arm64.zbi       001.kernel_arm64.bin
-    DISCARD              001.discard.zbi            001.discard.bin
-    RAMDISK              001.ramdisk.zbi            001.ramdisk.bin
-    BOOTFS               001.bootfs.zbi             001.bootfs.bin
-    BOOTFS_FACTORY       001.bootfs_factory.zbi     001.bootfs_factory.bin
-    KERNEL               001.kernel.zbi             001.kernel.bin
-    CMDLINE              001.cmdline.zbi            001.cmdline.txt
-    CRASHLOG             001.crashlog.zbi           001.crashlog.bin
-    NVRAM                001.nvram.zbi              001.nvram.bin
-    PLATFORM_ID          001.platform_id.zbi        001.platform_id.bin
-    CPU_CONFIG           001.cpu_config.zbi         001.cpu_config.bin
-    CPU_TOPOLOGY         001.cpu_topology.zbi       001.cpu_topology.bin
-    MEM_CONFIG           001.mem_config.zbi         001.mem_config.bin
-    KERNEL_DRIVER        001.kernel_driver.zbi      001.kernel_driver.bin
-    ACPI_RSDP            001.acpi_rsdp.zbi          001.acpi_rsdp.bin
-    SMBIOS               001.smbios.zbi             001.smbios.bin
-    EFI_SYSTEM_TABLE     001.efi_system_table.zbi   001.efi_system_table.bin
-    FRAMEBUFFER          001.framebuffer.zbi        001.framebuffer.bin
-    DRV_MAC_ADDRESS      001.drv_mac_address.zbi    001.drv_mac_address.bin
-    DRV_PARTITION_MAP    001.drv_partition_map.zbi  001.drv_partition_map.bin
-    DRV_BOARD_PRIVATE    001.drv_board_private.zbi  001.drv_board_private.bin
-    DRV_BOARD_INFO       001.drv_board_info.zbi     001.drv_board_info.bin
-    IMAGE_ARGS           001.image_args.zbi         001.image_args.txt
-    BOOT_VERSION         001.boot_version.zbi       001.boot_version.bin
-    HW_REBOOT_REASON     001.hw_reboot_reason.zbi   001.hw_reboot_reason.bin
-    SERIAL_NUMBER        001.serial_number.zbi      001.serial_number.txt
-    BOOTLOADER_FILE      001.bootloader_file.zbi    001.bootloader_file.bin
-    DEVICETREE           001.devicetree.zbi         001.devicetree.dtb
-    ENTROPY              001.entropy.zbi            001.entropy.bin
+    CONTAINER            001.zbi                    001.bin
+    KERNEL_X64           001.zbi                    001.bin
+    KERNEL_ARM64         001.zbi                    001.bin
+    DISCARD              001.zbi                    001.bin
+    RAMDISK              001.zbi                    001.bin
+    BOOTFS               001.zbi                    001.bin
+    BOOTFS_FACTORY       001.zbi                    001.bin
+    KERNEL               001.zbi                    001.bin
+    CMDLINE              001.zbi                    001.txt
+    CRASHLOG             001.zbi                    001.bin
+    NVRAM                001.zbi                    001.bin
+    PLATFORM_ID          001.zbi                    001.bin
+    CPU_CONFIG           001.zbi                    001.bin
+    CPU_TOPOLOGY         001.zbi                    001.bin
+    MEM_CONFIG           001.zbi                    001.bin
+    KERNEL_DRIVER        001.zbi                    001.bin
+    ACPI_RSDP            001.zbi                    001.bin
+    SMBIOS               001.zbi                    001.bin
+    EFI_SYSTEM_TABLE     001.zbi                    001.bin
+    FRAMEBUFFER          001.zbi                    001.bin
+    DRV_MAC_ADDRESS      001.zbi                    001.bin
+    DRV_PARTITION_MAP    001.zbi                    001.bin
+    DRV_BOARD_PRIVATE    001.zbi                    001.bin
+    DRV_BOARD_INFO       001.zbi                    001.bin
+    IMAGE_ARGS           001.zbi                    001.txt
+    BOOT_VERSION         001.zbi                    001.bin
+    HW_REBOOT_REASON     001.zbi                    001.bin
+    SERIAL_NUMBER        001.zbi                    001.txt
+    BOOTLOADER_FILE      001.zbi                    001.bin
+    DEVICETREE           001.zbi                    001.dtb
+    ENTROPY              001.zbi                    001.bin
 ```
 

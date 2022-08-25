@@ -24,7 +24,7 @@ __Options:__
   -e, --env         override the path to the environment configuration file
                     (file path)
   --machine         produce output for a machine in the specified format;
-                    available formats: "json", "json-pretty"
+                    available formats: "json"
   --stamp           create a stamp file at the given path containing the exit
                     code
   -t, --target      apply operations across single or multiple targets
@@ -47,7 +47,6 @@ __Commands:__
   assembly          Assemble images
   component         Discover and manage components
   config            View and switch default and user configurations
-  coverage          Show coverage from test outputs
   cts               Build and run CTS tests.
   daemon            Interact with/control the ffx daemon
   debug             Start a debugging session.
@@ -56,14 +55,12 @@ __Commands:__
   efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators.
   flutter           Interact with Flutter components on the target.
-  fuzz              Start and manage fuzzers.
-  input             Config input feature
   inspect           Query component nodes exposed via the Inspect API
   log               Display logs from a target device
   overnet           Interact with the Overnet mesh
   package           Create and publish Fuchsia packages
+  pdk               PDK related tool.
   platform          Manage platform build prerequisites
-  product           Discover and access product bundle metadata and image data.
   product-bundle    Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
@@ -75,15 +72,14 @@ __Commands:__
                     https://fuchsia.dev/fuchsia-src/concepts/session/introduction
                     for details.
   setui             Modify and query settings.
-  sl4f              Manage the sl4f server
   starnix           Control starnix processes
   target            Interact with a target device or emulator
-  test              Run test suite
   trace             Interact with the tracing subsystem.
   triage            Analyze Logs and Inspect in snapshots to find problems.
   version           Print out ffx tool and daemon versions
   wlan              Developer tool for manipulating WLAN state.
   storage           Manage Fuchsia Filesystems
+  test              Run test suite
 
 ```
 
@@ -109,8 +105,27 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  register          register a process with AGIS for tracing
-  vtcs              list all vulkan traceable components
+  register          register command
+  unregister        unregister command
+  connections       connections command
+
+```
+
+### connections
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx agis connections
+
+connections command
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
@@ -118,13 +133,12 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx agis register <id> <process_koid> <process_name>
+Usage: ffx agis register <process_id> <process_name>
 
-register a process with AGIS for tracing
+register command
 
 Positional Arguments:
-  id                unique id for this registration
-  process_koid      process koid
+  process_id        process ID
   process_name      process name
 
 ```
@@ -137,13 +151,16 @@ __Options:__
 
 ```
 
-### vtcs
+### unregister
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx agis vtcs
+Usage: ffx agis unregister <process_id>
 
-list all vulkan traceable components
+unregister command
+
+Positional Arguments:
+  process_id        process ID
 
 ```
 
@@ -179,22 +196,27 @@ __Commands:__
 
   create-system     create the system images.
   create-update     construct an UpdatePackage using images and package.
-  create-flash-manifest
-                    construct a flash manifest.
+  config_data       Arguments for creating a new config data package based off
+                    an existing one.
   product           Arguments for performing a high-level product assembly
                     operation.
-  size-check        Perform size checks (on packages or product based on the
-                    sub-command).
+  size-check        measure package sizes and verify they fit in the specified
+                    budgets. Exit status is 2 when one or more budgets are
+                    exceeded, and 1 when a failure prevented the budget
+                    verification to happen.
 
 ```
 
-### create-flash-manifest
+### config_data
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly create-flash-manifest --partitions <partitions> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] --outdir <outdir>
+Usage: ffx assembly config_data [<changes...>] --out-path <out-path> --meta-far <meta-far>
 
-construct a flash manifest.
+Arguments for creating a new config data package based off an existing one.
+
+Positional Arguments:
+  changes           changes to the config data package, in JSON format.
 
 ```
 
@@ -202,15 +224,9 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --partitions      path to a partitions config, which specifies where in the
-                    partition table the images are put.
-  --system-a        path to an images manifest, which specifies images to put in
-                    slot A.
-  --system-b        path to an images manifest, which specifies images to put in
-                    slot B.
-  --system-r        path to an images manifest, which specifies images to put in
-                    slot R.
-  --outdir          directory to write the UpdatePackage.
+  --out-path        the filename to write the new config data meta.far to. if it
+                    is a directory, meta.far will be written to the directory.
+  --meta-far        the input config data package, in the form of a meta.far.
   --help            display usage information
 
 ```
@@ -286,7 +302,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly product --product <product> [--board-info <board-info>] --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir> --legacy-bundle-dir <legacy-bundle-dir> [--additional-packages-path <additional-packages-path>]
+Usage: ffx assembly product --product <product> --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir>
 
 Arguments for performing a high-level product assembly operation.
 
@@ -298,20 +314,11 @@ __Options:__
 
   --product         the configuration file that describes the product assembly
                     to perform.
-  --board-info      the file containing information about the board that the
-                    product is being assembled to run on.
   --outdir          the directory to write assembled outputs to.
   --gendir          the directory to write generated intermediate files to.
   --input-bundles-dir
                     the directory in which to find the platform assembly input
                     bundles
-  --legacy-bundle-dir
-                    the directory in which to find the legacy assembly input
-                    bundle
-  --additional-packages-path
-                    a file containing a ProductPackageConfig with additional
-                    packages to include which are not in the assembly input
-                    bundle
   --help            display usage information
 
 ```
@@ -320,40 +327,9 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly size-check <command> [<args>]
+Usage: ffx assembly size-check --budgets <budgets> [--blob-sizes <blob-sizes...>] [--blobfs-layout <blobfs-layout>] [--gerrit-output <gerrit-output>]
 
-Perform size checks (on packages or product based on the sub-command).
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  product           (Not implemented yet) Check that the set of all blobs
-                    included in the product fit in the blobfs capacity.
-  package           Measure package sizes and verify they fit in the specified
-                    budgets. Exit status is 2 when one or more budgets are
-                    exceeded, and 1 when a failure prevented the budget
-                    verification to happen.
-
-```
-
-#### package
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx assembly size-check package --budgets <budgets> [--blob-sizes <blob-sizes...>] [--blobfs-layout <blobfs-layout>] [--gerrit-output <gerrit-output>] [-v] [--verbose-json-output <verbose-json-output>]
-
-Measure package sizes and verify they fit in the specified budgets. Exit status is 2 when one or more budgets are exceeded, and 1 when a failure prevented the budget verification to happen.
+measure package sizes and verify they fit in the specified budgets. Exit status is 2 when one or more budgets are exceeded, and 1 when a failure prevented the budget verification to happen.
 
 ```
 
@@ -369,36 +345,6 @@ __Options:__
                     blob composing the package on device.
   --blobfs-layout   the layout of blobs in blobfs.
   --gerrit-output   path where to write the verification report, in JSON format.
-  -v, --verbose     show the storage consumption of each component broken down
-                    by package regardless of whether the component exceeded its
-                    budget.
-  --verbose-json-output
-                    path where to write the verbose JSON output.
-  --help            display usage information
-
-```
-
-#### product
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v]
-
-(Not implemented yet) Check that the set of all blobs included in the product fit in the blobfs capacity.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --assembly-manifest
-                    path to assembly_manifest.json.
-  --base-assembly-manifest
-                    path to the bast assembly_manifest.json which will be used
-                    to compare with the current assembly_manifest.json to
-                    produce a diff.
-  -v, --verbose     whether to show the verbose output.
   --help            display usage information
 
 ```
@@ -432,13 +378,9 @@ __Commands:__
   destroy           Destroys a dynamic component instance, removing it from the
                     collection designated by <moniker>
   doctor            Perform diagnostic checks on a component at runtime.
-  explore           Spawns a dash process scoped to a component instance.
   graph             Outputs a Graphviz dot graph for the component topology
   knock             Connects to a capability described by a given selector
   list              Lists all components in the component topology
-  reload            Recursively stops, unresolves, and starts a component
-                    instance, updating the code and topology while preserving
-                    resources
   resolve           Resolves a component instance
   run               Creates and starts a component instance
   run-legacy        Runs a legacy (CMX) component instance on the target
@@ -478,7 +420,7 @@ Examples:
       $ ffx component create /core/ffx-laboratory:foo fuchsia-pkg://fuchsia.com/hello-world#meta/hello-world-rust.cm
 
 Notes:
-  To learn more about running components, see https://fuchsia.dev/go/components/run
+  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
 
 ```
 
@@ -504,12 +446,13 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  copy              Copy files to/from a component's storage. If the file
-                    already exists at the destination it is overwritten.
-  delete            Delete files from a component's storage.
-  list              List the contents of a component's storage.
-  make-directory    Create a new directory in a component's storage. If the
-                    directory already exists, this operation is a no-op.
+  copy              Copy files to/from a component's persistent data storage. If
+                    the file already exists at the destination it is
+                    overwritten.
+  list              List the contents of a component's persistent data storage.
+  make-directory    Create a new directory in a component's persistent data
+                    storage. If the directory already exists, this operation is
+                    a no-op.
 
 ```
 
@@ -519,7 +462,7 @@ __Commands:__
 
 Usage: ffx component data copy <source_path> <destination_path>
 
-Copy files to/from a component's storage. If the file already exists at the destination it is overwritten.
+Copy files to/from a component's persistent data storage. If the file already exists at the destination it is overwritten.
 
 Positional Arguments:
   source_path       the source path of the file to be copied
@@ -534,7 +477,7 @@ __Options:__
   --help            display usage information
 
 Examples:
-  To copy `credentials.json` from the current working directory on the host to the `settings` directory of a component's storage:
+  To copy `credentials.json` from the current working directory on the host to the `settings` directory of a component's persistent data storage:
   
       $ ffx component storage copy ./credentials.json 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings/credentials.json
   
@@ -543,40 +486,9 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data copy ./credentials.json f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings/credentials.json
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
+  the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
-
-```
-
-#### delete
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component data delete <path>
-
-Delete files from a component's storage.
-
-Positional Arguments:
-  path              the path of the file to be deleted
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  To delete `credentials.json` from the root directory of a component's persistent storage:
-  
-      $ ffx component storage delete 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::credentials.json
-  
-  Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
-  
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
+  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
 
 ```
 
@@ -586,7 +498,7 @@ Examples:
 
 Usage: ffx component data list <path>
 
-List the contents of a component's storage.
+List the contents of a component's persistent data storage.
 
 Positional Arguments:
   path              a path to a remote directory
@@ -600,11 +512,11 @@ __Options:__
   --help            display usage information
 
 Examples:
-  To list the contents of the `settings` directory in a component's storage:
+  To list the contents of the `settings` directory in a component's persistent data storage:
   
       $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
   
-  To list the contents of the root directory of a component's storage:
+  To list the contents of the root directory of a component's persistent data storage:
   
       $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::/
   
@@ -613,9 +525,9 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data list f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::/
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
+  the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
+  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
 
 ```
 
@@ -625,7 +537,7 @@ Examples:
 
 Usage: ffx component data make-directory <path>
 
-Create a new directory in a component's storage. If the directory already exists, this operation is a no-op.
+Create a new directory in a component's persistent data storage. If the directory already exists, this operation is a no-op.
 
 Positional Arguments:
   path              a path to a non-existent remote directory
@@ -648,9 +560,9 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data make-directory f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
+  the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
+  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
 
 ```
 
@@ -681,7 +593,7 @@ Examples:
       $ ffx component destroy /core/ffx-laboratory:foo
 
 Notes:
-  To learn more about running components, see https://fuchsia.dev/go/components/run
+  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
 
 ```
 
@@ -689,7 +601,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component doctor <moniker> [-p]
+Usage: ffx component doctor [<moniker...>]
 
 Perform diagnostic checks on a component at runtime.
 
@@ -702,8 +614,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -p, --plain       whether or not to display the output without color and
-                    wrapping.
   --help            display usage information
 
 Examples:
@@ -711,62 +621,17 @@ Examples:
   
   $ ffx component doctor /core/appmgr
   
-  This will run checks on the capabilities configuration of the component, checking that all of the
-  `use` and `expose` capabilities can be routed successfully by the component manager.
-
-```
-
-### explore
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component explore <moniker> [--tools <tools>] [-c <command>]
-
-Spawns a dash process scoped to a component instance.
-
-Positional Arguments:
-  moniker           moniker of a component instance
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --tools           URL of a tools package to include
-  -c, --command     optional command to execute
-  --help            display usage information
-
-Examples:
-  To explore the Archivist instance interactively:
-  
-  > ffx component explore /bootstrap/archivist
-  $ ls
-  bin
-  exposed
-  ns
-  out
-  runtime
-  svc
-  $ exit
-  Connection to terminal closed
-  
-  To run a command directly from the command line:
-  > ffx component explore /bootstrap/archivist -c 'printenv'
-  PATH=/bin:/ns/pkg/bin
-  PWD=/
-  
+  This will run the following checks:
+      * Verify that the component's lists of outgoing and exposed capabilities match
 
 Notes:
-  The environment may contain the following directories of the explored instance:
-  * /ns       The namespace of the instance, if it is resolved
-  * /exposed  The capabilities exposed by the instance, if it is resolved
-  * /out      The outgoing directory of the instance, if it is running
-  * /runtime  The runtime directory of the instance, if it is running
+  When using the `doctor` subcommand, the following diagnostic checks are ran on a component:
   
-  The environment also contains the following directories, irrespective of the explored instance:
-  * /bin      Basic command-line tools like ls, cat and more
-  * /svc      Protocols required by dash
+      1- Check that the lists of `outgoing` and `exposed` capabilities match
+  
+  All the checks are ran consecutively. In the case of a check failing, the following checks WILL be
+  ran and the command will return an error code afterwards.
+      
 
 ```
 
@@ -925,35 +790,6 @@ Examples:
 
 ```
 
-### reload
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component reload <moniker>
-
-Recursively stops, unresolves, and starts a component instance, updating the code and topology while preserving resources
-
-Positional Arguments:
-  moniker           moniker of a component instance or realm
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  To reload a component instance designated by the moniker `/core/ffx-laboratory:foo`:
-  
-      $ ffx component reload /core/ffx-laboratory:foo
-
-Notes:
-  To learn more about running components, see https://fuchsia.dev/go/components/run
-
-```
-
 ### resolve
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -984,7 +820,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component run <url> [-n <name>] [-r] [-f]
+Usage: ffx component run <url> [-n <name>] [-r]
 
 Creates and starts a component instance
 
@@ -1002,8 +838,6 @@ __Options:__
                     URL.
   -r, --recreate    destroy and recreate the component instance if it already
                     exists
-  -f, --follow-logs start printing logs from the started component after it has
-                    started
   --help            display usage information
 
 Examples:
@@ -1017,7 +851,7 @@ Notes:
       $ ffx component create /core/ffx-laboratory:<instance-name> <component-url>
       $ ffx component start /core/ffx-laboratory:<instance-name>
   
-  To learn more about running components, see https://fuchsia.dev/go/components/run
+  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
 
 ```
 
@@ -1047,9 +881,14 @@ Examples:
   
       $ ffx component run-legacy \
       fuchsia-pkg://fuchsia.com/hello_world_rust#meta/hello_world_rust.cmx
+  
+  To run the Remote Control Service:
+  
+      $ ffx component run-legacy \
+      fuchsia-pkg://fuchsia.com/remote-control#meta/remote-control-runner.cmx
 
 Notes:
-  To learn more, see https://fuchsia.dev/go/components/url
+  To learn more about component URLs, visit https://fuchsia.dev/fuchsia-src/concepts/components/component_urls
 
 ```
 
@@ -1207,7 +1046,7 @@ Examples:
       $ ffx component start /core/brightness_manager
 
 Notes:
-  To learn more about running components, see https://fuchsia.dev/go/components/run
+  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
 
 ```
 
@@ -1237,7 +1076,7 @@ Examples:
       $ ffx component stop /core/brightness_manager
 
 Notes:
-  To learn more about running components, see https://fuchsia.dev/go/components/run
+  To learn more about running components, visit https://fuchsia.dev/fuchsia-src/development/components/run
 
 ```
 
@@ -1267,12 +1106,13 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  copy              Copy files to/from a component's storage. If the file
-                    already exists at the destination it is overwritten.
-  delete            Delete files from a component's storage.
-  list              List the contents of a component's storage.
-  make-directory    Create a new directory in a component's storage. If the
-                    directory already exists, this operation is a no-op.
+  copy              Copy files to/from a component's persistent data storage. If
+                    the file already exists at the destination it is
+                    overwritten.
+  list              List the contents of a component's persistent data storage.
+  make-directory    Create a new directory in a component's persistent data
+                    storage. If the directory already exists, this operation is
+                    a no-op.
 
 ```
 
@@ -1282,7 +1122,7 @@ __Commands:__
 
 Usage: ffx component storage copy <source_path> <destination_path>
 
-Copy files to/from a component's storage. If the file already exists at the destination it is overwritten.
+Copy files to/from a component's persistent data storage. If the file already exists at the destination it is overwritten.
 
 Positional Arguments:
   source_path       the source path of the file to be copied
@@ -1297,7 +1137,7 @@ __Options:__
   --help            display usage information
 
 Examples:
-  To copy `credentials.json` from the current working directory on the host to the `settings` directory of a component's storage:
+  To copy `credentials.json` from the current working directory on the host to the `settings` directory of a component's persistent data storage:
   
       $ ffx component storage copy ./credentials.json 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings/credentials.json
   
@@ -1306,40 +1146,9 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data copy ./credentials.json f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings/credentials.json
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
+  the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
-
-```
-
-#### delete
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component storage delete <path>
-
-Delete files from a component's storage.
-
-Positional Arguments:
-  path              the path of the file to be deleted
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  To delete `credentials.json` from the root directory of a component's persistent storage:
-  
-      $ ffx component storage delete 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::credentials.json
-  
-  Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
-  
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
+  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
 
 ```
 
@@ -1349,7 +1158,7 @@ Examples:
 
 Usage: ffx component storage list <path>
 
-List the contents of a component's storage.
+List the contents of a component's persistent data storage.
 
 Positional Arguments:
   path              a path to a remote directory
@@ -1363,11 +1172,11 @@ __Options:__
   --help            display usage information
 
 Examples:
-  To list the contents of the `settings` directory in a component's storage:
+  To list the contents of the `settings` directory in a component's persistent data storage:
   
       $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
   
-  To list the contents of the root directory of a component's storage:
+  To list the contents of the root directory of a component's persistent data storage:
   
       $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::/
   
@@ -1376,9 +1185,9 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data list f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::/
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
+  the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
+  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
 
 ```
 
@@ -1388,7 +1197,7 @@ Examples:
 
 Usage: ffx component storage make-directory <path>
 
-Create a new directory in a component's storage. If the directory already exists, this operation is a no-op.
+Create a new directory in a component's persistent data storage. If the directory already exists, this operation is a no-op.
 
 Positional Arguments:
   path              a path to a non-existent remote directory
@@ -1411,9 +1220,9 @@ Examples:
       $ ffx component storage --provider /core/test_manager --capability data make-directory f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings
   
   Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
+  the component whose persistent data storage is being accessed.
   
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
+  To learn about component instance IDs, visit https://fuchsia.dev/fuchsia-src/development/components/component_id_index
 
 ```
 
@@ -1469,8 +1278,7 @@ __Options:__
   -l, --level       config level. Possible values are "user", "build", "global".
                     Defaults to "user".
   -b, --build-dir   an optional build directory to associate the build config
-                    provided - used for "build" configs. If not provided, it may
-                    attempt to autodiscover your active build directory.
+                    provided - use used for "build" configs
   --help            display usage information
 
 Notes:
@@ -1617,7 +1425,7 @@ Usage: ffx config env set <file> [-l <level>] [-b <build-dir>]
 set environment settings
 
 Positional Arguments:
-  file              path to the config file for the configuration level provided
+  file              path to the config file for the configruation level provided
 
 ```
 
@@ -1628,8 +1436,7 @@ __Options:__
   -l, --level       config level. Possible values are "user", "build", "global".
                     Defaults to "user".
   -b, --build-dir   an optional build directory to associate the build config
-                    provided - used for "build" configs. If not provided, it may
-                    attempt to autodiscover your active build directory.
+                    provided - use used for "build" configs
   --help            display usage information
 
 ```
@@ -1651,9 +1458,9 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -p, --process     how to process results. Possible values are "r/raw",
-                    "s/sub/substitute", or "f/file". Defaults to "substitute".
-                    Currently only supported if a name is given.
+  -p, --process     how to process results. Possible values are "raw", "sub",
+                    and "sub_flat".  Defaults to "raw". Currently only supported
+                    if a name is given.
   -s, --select      how to collect results. Possible values are "first" and
                     "all".  Defaults to "first".  If the value is "first", the
                     first value found in terms of priority is returned. If the
@@ -1661,8 +1468,7 @@ __Options:__
                     are aggregrated and returned. Currently only supported if a
                     name is given.
   -b, --build-dir   an optional build directory to associate the build config
-                    provided - used for "build" configs. If not provided, it may
-                    attempt to autodiscover your active build directory.
+                    provided - use used for "build" configs
   --help            display usage information
 
 Error codes:
@@ -1690,8 +1496,7 @@ __Options:__
   -l, --level       config level. Possible values are "user", "build", "global".
                     Defaults to "user".
   -b, --build-dir   an optional build directory to associate the build config
-                    provided - used for "build" configs. If not provided, it may
-                    attempt to autodiscover your active build directory.
+                    provided - use used for "build" configs
   --help            display usage information
 
 Notes:
@@ -1720,35 +1525,7 @@ __Options:__
   -l, --level       config level. Possible values are "user", "build", "global".
                     Defaults to "user".
   -b, --build-dir   an optional build directory to associate the build config
-                    provided - used for "build" configs. If not provided, it may
-                    attempt to autodiscover your active build directory.
-  --help            display usage information
-
-```
-
-## coverage
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx coverage [<src_files...>] --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--symbol-index-json <symbol-index-json>] [--export-html <export-html>]
-
-Show coverage from test outputs
-
-Positional Arguments:
-  src_files         paths to source files to show coverage for
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --test-output-dir path to ffx test output directory
-  --clang-dir       path to clang directory, llvm-profdata and llvm-cov are
-                    expected in clang_dir/bin
-  --symbol-index-json
-                    path to symbol index json to load symbol index from
-  --export-html     path to export HTML reports to
+                    provided - use used for "build" configs
   --help            display usage information
 
 ```
@@ -1968,7 +1745,6 @@ __Commands:__
   connect           start the debugger and connect to the target
   core              start the debugger and open a minidump
   fidl              monitor FIDL traffic on the target
-  limbo             control the process limbo on the target
   symbol-index      manage symbol sources used by other debug commands
   symbolize         symbolize backtraces in markup format
 
@@ -1978,7 +1754,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug connect [<zxdb_args...>] [--debugger <debugger>] [--agent-only] [-n]
+Usage: ffx debug connect [<zxdb_args...>] [--debugger <debugger>]
 
 start the debugger and connect to the target
 
@@ -1994,13 +1770,6 @@ __Options:__
 
   --debugger        start zxdb in another debugger. Valid options are lldb
                     (preferred) and gdb.
-  --agent-only      only start the debug agent but not the zxdb. The path to the
-                    UNIX socket will be printed and can be connected via
-                    "connect -u" in zxdb shell.
-  -n, --no-auto-attach-limbo
-                    do not automatically attach to processes found in Process
-                    Limbo upon successful connection. convenience switch for the
-                    zxdb option of the same name.
   --help            display usage information
 
 ```
@@ -2150,132 +1919,6 @@ __Options:__
                     argfile; passing an argfile (starting with the '@'
                     character) adds all files listed in that argfile. This
                     option can be specified multiple times.
-  --help            display usage information
-
-```
-
-### limbo
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx debug limbo <command> [<args>]
-
-control the process limbo on the target
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  status            query the status of the process limbo.
-  enable            enable the process limbo. It will now begin to capture
-                    crashing processes.
-  disable           disable the process limbo. Will free any pending processes
-                    waiting in it.
-  list              lists the processes currently waiting on limbo. The limbo
-                    must be active.
-  release           release a process from limbo. The limbo must be active.
-
-```
-
-#### disable
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx debug limbo disable
-
-disable the process limbo. Will free any pending processes waiting in it.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-#### enable
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx debug limbo enable
-
-enable the process limbo. It will now begin to capture crashing processes.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-#### list
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx debug limbo list
-
-lists the processes currently waiting on limbo. The limbo must be active.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-#### release
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx debug limbo release <pid>
-
-release a process from limbo. The limbo must be active.
-
-Positional Arguments:
-  pid               the koid of the process to release.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-#### status
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx debug limbo status
-
-query the status of the process limbo.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
   --help            display usage information
 
 ```
@@ -2506,166 +2149,20 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  conformance       Download or run driver conformance tests.
   debug-bind        Allows you to debug bind decisions.
   device            Performs specified subcommand on device
   dump              Dump device tree
-  i2c               Perform reads and writes on an I2C device
   list              List drivers
   list-devices      List devices
   list-hosts        List driver hosts and drivers loaded within them
   lsblk             Prints out block device info
   lspci             Prints out pci device info
   lsusb             Print the device tree of the target to stdout
-  print-input-report
-                    Prints input reports and other information of input devices
   register          Informs the driver manager that a new driver package is
                     available. The driver manager will cache a copy of the
                     driver
   restart           Restart all driver hosts containing the driver specified by
                     driver_path.
-  run-tool          Runs a driver tool executable in the driver_playground.
-
-```
-
-### conformance
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver conformance <command> [<args>]
-
-Download or run driver conformance tests.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  test              Runs driver conformance tests.
-
-Examples:
-  To run all tests for a given device:
-  
-  $ ffx driver conformance device /dev/pci-00:05.0
-  
-  To run all tests of a given categor(ies) for a given device:
-  
-  $ ffx driver conformance category --device /dev/pci-00:05.0 functional,performance
-  
-  To run an arbitrary test(s) against a given device:
-  
-  $ ffx driver conformance test custom --device /dev/pci-00:05.0 fuchsia-pkg://fuchsia.com/my-test#meta/my-test.cm
-
-```
-
-#### test
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver conformance test <command> [<args>]
-
-Runs driver conformance tests.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  device            Run all relevant tests against a given device.
-  category          Run tests for a given category. e.g. functional
-  custom            Run the tests listed. comma-separated list of test component
-                    URLs.
-
-```
-
-##### category
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver conformance test category <category_name> [--cache <cache>] -d <device>
-
-Run tests for a given category. e.g. functional
-
-Positional Arguments:
-  category_name     category of tests to run against the driver. e.g.
-                    performance
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --cache           local directory storing the resources required for offline
-                    testing.
-  -d, --device      device ID, e.g. /dev/pci-00:0a.0
-  --help            display usage information
-
-```
-
-##### custom
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver conformance test custom <custom_list> [--cache <cache>] -d <device>
-
-Run the tests listed. comma-separated list of test component URLs.
-
-Positional Arguments:
-  custom_list       comma-separated list of test components. e.g.
-                    fuchsia-pkg://fuchsia.dev/sometest#meta/sometest.cm
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --cache           local directory storing the resources required for offline
-                    testing.
-  -d, --device      device ID, e.g. /dev/pci-00:0a.0
-  --help            display usage information
-
-```
-
-##### device
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver conformance test device <device> [--cache <cache>]
-
-Run all relevant tests against a given device.
-
-Positional Arguments:
-  device            device ID. e.g. /dev/pci-00:0a.0
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --cache           local directory storing the resources required for offline
-                    testing.
-  --help            display usage information
 
 ```
 
@@ -2734,8 +2231,6 @@ __Commands:__
 
   bind              Binds the driver specified to the specified device.
   unbind            Unbinds the driver bound to the specified device.
-  rebind            Unbinds the driver bound to a device and then attempts to
-                    bind a new driver.
   log-level         Sets or prints the log level for the specified device. If
                     log_level is not specified, will print current log level.
 
@@ -2746,31 +2241,6 @@ Examples:
 
 Error codes:
   1 Failed to open device
-
-```
-
-#### bind
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver device bind <driver_path> <device_path>
-
-Binds the driver specified to the specified device.
-
-Positional Arguments:
-  driver_path       the path of the driver to debug, e.g.
-                    "/system/driver/usb_video.so"
-  device_path       the path of the device to unbind, relative to the /dev
-                    directory. E.g. "sys/platform/pci/00:1f.6" or
-                    "class/usb-device/000"
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
 
 ```
 
@@ -2812,31 +2282,6 @@ Positional Arguments:
                     directory. E.g. "sys/platform/pci/00:1f.6" or
                     "class/usb-device/000"
   log_level         the log level to set
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-#### rebind
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver device rebind <driver_path> <device_path>
-
-Unbinds the driver bound to a device and then attempts to bind a new driver.
-
-Positional Arguments:
-  driver_path       the path of the driver to debug, e.g.
-                    "/system/driver/usb_video.so"
-  device_path       the path of the device to unbind, relative to the /dev
-                    directory. E.g. "sys/platform/pci/00:1f.6" or
-                    "class/usb-device/000"
 
 ```
 
@@ -2901,142 +2346,6 @@ Examples:
 
 Error codes:
   1 Failed to connect to the driver development service
-
-```
-
-### i2c
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver i2c <command> [<args>]
-
-Perform reads and writes on an I2C device
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  ping              Pings all I2C devices found in /dev/class/i2c/
-  read              Reads a single byte from the address of an I2C device
-  transact          Sends a sequence of I2C transactions to an I2C device in the
-                    order they are written
-  write             Writes data to an I2C device
-
-```
-
-#### ping
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver i2c ping
-
-Pings all I2C devices found in /dev/class/i2c/
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  Ping all I2C devices found in /dev/class/i2c/:
-  
-      $ driver i2cutil ping
-
-```
-
-#### read
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver i2c read <device_path> [<address...>]
-
-Reads a single byte from the address of an I2C device
-
-Positional Arguments:
-  device_path       path of the I2C device relative to devfs
-  address           space-separated bytes, in decimal format, that represent the
-                    address of the byte to read
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  Read a single byte from the address 0xff04 of the I2C device 000:
-  
-      $ driver i2cutil read class/i2c/000 255 4
-
-```
-
-#### transact
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver i2c transact <device_path> [<transactions...>]
-
-Sends a sequence of I2C transactions to an I2C device in the order they are written
-
-Positional Arguments:
-  device_path       path of the I2C device relative to devfs
-  transactions      transactions to send to I2C device
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  Send transactions to read 100 bytes, then write the bytes 0xab, 0x02, and 0xff; and then read 4 bytes to I2C device 004:
-  
-      $ driver i2cutil transact r 100 w 171 2 255 r 4
-
-```
-
-#### write
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver i2c write <device_path> [<data...>]
-
-Writes data to an I2C device
-
-Positional Arguments:
-  device_path       path of the I2C device relative to devfs
-  data              spaces-separated bytes, in decimal format, to be written to
-                    the I2C device
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  Write the bytes 0xab and 0x01 to I2C device 001:
-  
-      $ driver i2cutil write class/i2c/001 171 1
 
 ```
 
@@ -3237,179 +2546,6 @@ Error codes:
 
 ```
 
-### print-input-report
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver print-input-report <command> [<args>]
-
-Prints input reports and other information of input devices
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  descriptor        Prints the descriptors of all input devices
-  feature           Prints the features of a given input device
-  get               Gets and prints an input report from an input device
-  read              Prints the input reports of all input devices in real-time
-
-```
-
-#### descriptor
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver print-input-report descriptor [<device_path>]
-
-Prints the descriptors of all input devices
-
-Positional Arguments:
-  device_path       print the descriptor of only the input device specified by
-                    this device path which is relative to the /dev directory.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  Print the descriptors of all input devices:
-  
-      $ driver print-input-report descriptor
-  Print the descriptor of input device 001:
-  
-      $ driver print-input-report descriptor class/input-report/001
-
-```
-
-#### feature
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver print-input-report feature <device_path>
-
-Prints the features of a given input device
-
-Positional Arguments:
-  device_path       print the features of only the input device specified by
-                    this device path which is relative to the /dev directory.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  Print the features of input device 001:
-  
-      $ driver print-input-report feature class/input-report/001
-
-```
-
-#### get
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver print-input-report get <device_path> <device_type>
-
-Gets and prints an input report from an input device
-
-Positional Arguments:
-  device_path       get and print the input report of only the input device
-                    specified by this device path which is relative to the /dev
-                    directory.
-  device_type       mouse, sensor, touch, keyboard, or consumer_control.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  Get and print the touch input report of input device 001:
-  
-      $ driver print-input-report get class/input-report/001 touch
-
-```
-
-#### read
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver print-input-report read [<command>] [<args>]
-
-Prints the input reports of all input devices in real-time
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  devpath           Prints the input reports of only a specified input device
-
-Examples:
-  Print the input reports of all input devices in real-time:
-  
-      $ driver print-input-report read
-
-```
-
-##### devpath
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver print-input-report read devpath <device_path> [--num-reads <num-reads>]
-
-Prints the input reports of only a specified input device
-
-Positional Arguments:
-  device_path       device path of the device, relative to the /dev directory.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --num-reads       how many input reports to read.
-  --help            display usage information
-
-Examples:
-  Print the next 5 input reports of the input device 001:
-  
-      $ driver print-input-report read class/input-report/001 --num-reads 5
-
-```
-
 ### register
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -3469,36 +2605,6 @@ Examples:
 
 Error codes:
   1 Failed to connect to the driver manager service
-
-```
-
-### run-tool
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx driver run-tool <tool> [<args...>]
-
-Runs a driver tool executable in the driver_playground.
-
-Positional Arguments:
-  tool              path of the driver tool binary.
-  args              the arguments to pass to the tool.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  To run a tool:
-  
-      $ driver runtool fuchsia-pkg://fuchsiasamples.com/eductl#bin/eductl -- fact 5
-
-Error codes:
-  1 Failed to connect to the driver playground service
 
 ```
 
@@ -3575,8 +2681,6 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  console           [EXPERIMENTAL] Connect to a running Fuchsia emulator's
-                    console.
   list              List running Fuchsia emulators.
   show              Show Fuchsia emulator details.
   start             Start the Fuchsia emulator.
@@ -3594,42 +2698,6 @@ Notes:
   
   For more information on the Fuchsia emulator, see the Getting Started page at
   https://fuchsia.dev/fuchsia-src/get-started/set_up_femu.
-
-```
-
-### console
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx emu console [<name>] [--console-type <console-type>] [-c] [-m] [-s]
-
-[EXPERIMENTAL] Connect to a running Fuchsia emulator's console.
-
-Positional Arguments:
-  name              name of the emulator to connect to, as specified to the
-                    start command. See a list of available instances by running
-                    `ffx emu list`. If no name is specified, and only one
-                    emulator is running, it will be selected.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --console-type    selector for which console to attach to. Accepted values
-                    are:     command     machine     serial
-  -c, --command     attach to the user-interactive command console. Equivalent
-                    to "--console-type command".
-  -m, --machine     attach to the machine-readable command console. Equivalent
-                    to "--console-type machine".
-  -s, --serial      attach to the Fuchsia serial console. Equivalent to
-                    "--console-type serial".
-  --help            display usage information
-
-Examples:
-  ffx emu console -s
-  ffx emu console fuchsia-emulator --console-type serial
 
 ```
 
@@ -3679,7 +2747,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--edit] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--reuse] [-s <startup-timeout>] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--reuse] [-s <startup-timeout>] [-V]
 
 Start the Fuchsia emulator.
 
@@ -3714,13 +2782,10 @@ __Options:__
   --dry-run         sets up the emulation, but doesn't start the emulator. The
                     command line arguments that the current configuration
                     generates will be printed to stdout for review.
-  --edit            open the user's default editor to modify the command line
-                    flags for the emulator.
   --engine          emulation engine to use for this instance. Allowed values
                     are "femu" which is based on Android Emulator, and "qemu"
                     which uses the version of Qemu packaged with Fuchsia.
-                    Default is "femu". This can be overridden by running `ffx
-                    config set emu.engine <type>`.
+                    Default is "femu".
   --gpu             GPU acceleration mode. Allowed values are "host", "guest",
                     "swiftshader_indirect", or "auto". Default is "auto". Note:
                     this is unused when using the "qemu" engine type. See
@@ -3731,17 +2796,8 @@ __Options:__
                     be presented to the user.
   --hidpi-scaling   enable pixel scaling on HiDPI devices. Defaults to true for
                     MacOS, false otherwise.
-  -c, --kernel-args experimental(for https://fxbug.dev/95278). Passes the given
-                    string to the emulator executable, appended after all other
-                    arguments (since duplicated values favor the later value).
-                    This means command-line values will override
-                    configuration-provided values for any of these kernel
-                    arguments. Can be repeated arbitrarily many times for
-                    multiple additional kernel arguments.
   -l, --log         store the emulator log at the provided filesystem path. By
-                    default, all output goes to a log file in the emulator
-                    working directory. The path to this file is printed onscreen
-                    during start-up.
+                    default, all output goes to stdout/stderr.
   -m, --monitor     launch the emulator in Qemu monitor console mode. See
                     https://qemu-project.gitlab.io/qemu/system/monitor.html for
                     more information on the Qemu monitor console.
@@ -3776,17 +2832,17 @@ __Options:__
 
 Examples:
   ffx emu start
-  ffx emu start workstation_eng.qemu-x64 --name my-emulator --engine femu
+  ffx emu start workstation.qemu-x64 --name my-emulator --engine femu
 
 Notes:
   The `start` subcommand is the starting point for all emulator interactions.
   The name provided here will be used for all later interactions to indicate
   which emulator to target. Emulator names must be unique.
   
-  The start command will compile all of the necessary configuration for an
-  emulator, launch the emulator, and then store the configuration on disk for
-  future reference. The configuration comes from the Product Bundle, which
-  includes a virtual device specification and a start-up flag template. See
+  The start command will compile all of the necessary configuration for an 
+  emulator, launch the emulator, and then store the configuration on disk for 
+  future reference. The configuration comes from the Product Bundle, which 
+  includes a virtual device specification and a start-up flag template. See 
   https://fuchsia.dev/fuchsia-src/contribute/governance/rfcs/0100_product_metadata
   for more information.
 
@@ -3891,406 +2947,11 @@ Notes:
 
 ```
 
-## fuzz
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz <command> [<args>]
-
-Start and manage fuzzers.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  shell             Starts an interactive fuzzing session.
-  list              Lists available fuzzers.
-  get               Gets option(s) from a fuzzer.
-  set               Sets options on a fuzzer.
-  add               Adds an input to a fuzzer's corpus.
-  try               Tests a specific input with a fuzzer.
-  run               Generates inputs and fuzz the target.
-  cleanse           Clears extraneous bytes from an error input.
-  minimize          Reduce the size of an error input.
-  merge             Compacts the attached fuzzer's corpus.
-  status            Gets a fuzzer's execution status.
-  fetch             Retrieves the attached fuzzer's corpus.
-  stop              Stops the attached fuzzer.
-
-```
-
-### add
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz add <url> <input> [-o <output>] [-q] [-s]
-
-Adds an input to a fuzzer's corpus.
-
-Positional Arguments:
-  url               package URL for the fuzzer
-  input             input(s) to add; may be a filename, a directory path or a
-                    hex string
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
-  -q, --quiet       if present, suppress non-error output from the ffx tool
-                    itself
-  -s, --seed        add to the seed corpus; default is to add to live corpus
-  --help            display usage information
-
-```
-
-### cleanse
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz cleanse <url> <input> [-o <output>] [-q]
-
-Clears extraneous bytes from an error input.
-
-Positional Arguments:
-  url               package URL for the fuzzer
-  input             input to cleanse.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
-  -q, --quiet       if present, suppress non-error output from the ffx tool
-                    itself
-  --help            display usage information
-
-```
-
-### fetch
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz fetch <url> [-o <output>] [-q] [-c <corpus>] [-s]
-
-Retrieves the attached fuzzer's corpus.
-
-Positional Arguments:
-  url               package URL for the fuzzer
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
-  -q, --quiet       if present, suppress non-error output from the ffx tool
-                    itself
-  -c, --corpus      where to store a local copy of the corpus; defaults to
-                    './corpus'
-  -s, --seed        fetch the seed corpus; default is to fetch the live corpus
-  --help            display usage information
-
-```
-
-### get
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz get <url> [<name>] [-o <output>] [-q]
-
-Gets option(s) from a fuzzer.
-
-Positional Arguments:
-  url               package URL for the fuzzer
-  name              option name; default is to display all values
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
-  -q, --quiet       if present, suppress non-error output from the ffx tool
-                    itself
-  --help            display usage information
-
-```
-
-### list
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz list [-p <pattern>]
-
-Lists available fuzzers.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -p, --pattern     list all fuzzers matching shell-style glob pattern; default
-                    is to list all fuzzers
-  --help            display usage information
-
-```
-
-### merge
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz merge <url> [-o <output>] [-q] [-c <corpus>]
-
-Compacts the attached fuzzer's corpus.
-
-Positional Arguments:
-  url               package URL for the fuzzer
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
-  -q, --quiet       if present, suppress non-error output from the ffx tool
-                    itself
-  -c, --corpus      where to store a local copy of the merged live corpus;
-                    defaults to './corpus'
-  --help            display usage information
-
-```
-
-### minimize
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz minimize <url> <input> [-o <output>] [-q] [-r <runs>] [-t <time>]
-
-Reduce the size of an error input.
-
-Positional Arguments:
-  url               package URL for the fuzzer
-  input             input to minimize.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
-  -q, --quiet       if present, suppress non-error output from the ffx tool
-                    itself
-  -r, --runs        convenient shortcut for "set runs <n>"
-  -t, --time        convenient shortcut for "set max_total_time <n>"
-  --help            display usage information
-
-```
-
-### run
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz run <url> [-o <output>] [-q] [-r <runs>] [-t <time>]
-
-Generates inputs and fuzz the target.
-
-Positional Arguments:
-  url               package URL for the fuzzer
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
-  -q, --quiet       if present, suppress non-error output from the ffx tool
-                    itself
-  -r, --runs        convenient shortcut for "set runs <n>"
-  -t, --time        convenient shortcut for "set max_total_time <n>"
-  --help            display usage information
-
-```
-
-### set
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz set <url> <name> <value> [-o <output>] [-q]
-
-Sets options on a fuzzer.
-
-Positional Arguments:
-  url               package URL for the fuzzer
-  name              option name
-  value             option value
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
-  -q, --quiet       if present, suppress non-error output from the ffx tool
-                    itself
-  --help            display usage information
-
-```
-
-### shell
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz shell
-
-Starts an interactive fuzzing session.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-### status
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz status <url> [-o <output>] [-q]
-
-Gets a fuzzer's execution status.
-
-Positional Arguments:
-  url               package URL for the fuzzer
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
-  -q, --quiet       if present, suppress non-error output from the ffx tool
-                    itself
-  --help            display usage information
-
-```
-
-### stop
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz stop <url> [-o <output>] [-q]
-
-Stops the attached fuzzer.
-
-Positional Arguments:
-  url               package URL for the fuzzer
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
-  -q, --quiet       if present, suppress non-error output from the ffx tool
-                    itself
-  --help            display usage information
-
-```
-
-### try
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx fuzz try <url> <input> [-o <output>] [-q]
-
-Tests a specific input with a fuzzer.
-
-Positional Arguments:
-  url               package URL for the fuzzer
-  input             input to execute; may be a filename or hex string
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
-  -q, --quiet       if present, suppress non-error output from the ffx tool
-                    itself
-  --help            display usage information
-
-```
-
-## input
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx input [--enable <enable>] [--disable <disable>]
-
-Config input feature
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --enable          enable a feature.
-  --disable         disable a feature.
-  --help            display usage information
-
-Examples:
-  To enable / disable touchpad_mode:
-  
-      $ ffx component input --enable touchpad_mode
-      $ ffx component input --disable touchpad_mode
-
-```
-
 ## inspect
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx inspect <command> [<args>]
+Usage: ffx inspect [-f <format>] <command> [<args>]
 
 Query component nodes exposed via the Inspect API
 
@@ -4300,6 +2961,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -f, --format      the format to be used to display the results (json, text).
   --help            display usage information
 
 ```
@@ -4308,41 +2970,10 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  apply-selectors   Apply selectors from a file interactively.
   list              List components that expose inspect
   list-accessors    List ArchiveAccessor files.
   selectors         List available selectors
   show              Print inspect hierarchies
-
-```
-
-### apply-selectors
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx inspect apply-selectors <selector_file> [--snapshot-file <snapshot-file>] [--moniker <moniker>] [--accessor-path <accessor-path>]
-
-Apply selectors from a file interactively.
-
-Positional Arguments:
-  selector_file     path to the selector file to apply to the snapshot.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --snapshot-file   path to the inspect json file to read this file contains
-                    inspect.json data from snapshot.zip. If not provided,
-                    DiagnosticsProvider will be used to get inspect data.
-  --moniker         moniker of the component to apply the command.
-  --accessor-path   the path from where to get the ArchiveAccessor connection.
-                    If the given path is a directory, the command will look for
-                    a `fuchsia.diagnostics.ArchiveAccessor` service file. If the
-                    given path is a service file, the command will attempt to
-                    connect to it as an ArchiveAccessor.
-  --help            display usage information
 
 ```
 
@@ -4487,7 +3118,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--no-symbols] [--select <select...>] [--spam-list-path <spam-list-path>] [--disable-spam-filter] [<command>] [<args>]
+Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--no-color] [--show-metadata] [--clock <clock>] [--no-symbols] [--select <select...>] [<command>] [<args>]
 
 Display logs from a target device
 
@@ -4513,15 +3144,10 @@ __Options:__
                     timestamp: seconds since the target's boot time).
   --hide-tags       hide the tag field from output (does not exclude any log
                     messages)
-  --hide-file       hide the file and line number field from output (does not
-                    exclude any log messages)
   --no-color        disable coloring logs according to severity. Note that you
                     can permanently disable this with `ffx config set
                     log_cmd.color false`
   --show-metadata   shows process-id and thread-id in log output
-  --show-full-moniker
-                    shows the full moniker in log output. By default this is
-                    false and only the last segment of the moniker is printed.
   --clock           how to display log timestamps. Options are "utc", "local",
                     or "monotonic" (i.e. nanos since target boot). Default is
                     monotonic.
@@ -4532,11 +3158,6 @@ __Options:__
                     logging session. Specify using the format
                     <component-selector>#<log-level>, with level as one of
                     FATAL|ERROR|WARN|INFO|DEBUG|TRACE. May be repeated.
-  --spam-list-path  if provided, overrides the default log spam list path that's
-                    optionally specified in FFX config under the
-                    "log_cmd.spam_filepath" key.
-  --disable-spam-filter
-                    if set, disable log spam filtering
   --help            display usage information
 
 ```
@@ -4657,7 +3278,6 @@ __Commands:__
   route             commands for routing tables
   dhcp              commands for an interfaces dhcp client
   dhcpd             commands to control a dhcp server
-  dns               commands to control the dns resolver
 
 ```
 
@@ -8488,56 +7108,6 @@ __Options:__
 
 ```
 
-### dns
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net dns <command> [<args>]
-
-commands to control the dns resolver
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  lookup            performs dns resolution on the specified hostname
-
-```
-
-#### lookup
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net dns lookup <hostname> [--ipv4 <ipv4>] [--ipv6 <ipv6>] [--sort <sort>]
-
-performs dns resolution on the specified hostname
-
-Positional Arguments:
-  hostname
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --ipv4            include ipv4 results (defaults to true)
-  --ipv6            include ipv6 results (defaults to true)
-  --sort            sort addresses in order of preference (defaults to true)
-  --help            display usage information
-
-```
-
 ### filter
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -8775,7 +7345,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if addr add <nicid or name:ifname> <addr> <prefix> [--no-subnet-route]
+Usage: ffx net if addr add <nicid or name:ifname> <addr> [<prefix>] [--no-subnet-route]
 
 adds an address to the network interface
 
@@ -9347,7 +7917,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net route add --destination <destination> --netmask <netmask or prefix length> [--gateway <gateway>] [--nicid <nicid or name:ifname>] [--metric <metric>]
+Usage: ffx net route add --destination <destination> --netmask <netmask or prefix length> [--gateway <gateway>] [--nicid <nicid or name:ifname>] --metric <metric>
 
 adds a route to the route table
 
@@ -9370,7 +7940,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net route del --destination <destination> --netmask <netmask or prefix length> [--gateway <gateway>] [--nicid <nicid or name:ifname>] [--metric <metric>]
+Usage: ffx net route del --destination <destination> --netmask <netmask or prefix length> [--gateway <gateway>] [--nicid <nicid or name:ifname>] --metric <metric>
 
 deletes a route from the route table
 
@@ -9451,7 +8021,6 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
-  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -9503,7 +8072,6 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
-  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -9516,7 +8084,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
+Usage: ffx net-test-realm add-interface <mac_address> <name>
 
 Attaches an interface to the hermetic Netstack.
 
@@ -9532,64 +8100,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --wait-any-ip-address
-                    whether to wait for any IP address to be assigned to the
-                    interface before returning. This is helpful for tests that
-                    want to ensure the autoconfigured IP address is assigned and
-                    has completed duplicate address detection before proceeding.
-  --help            display usage information
-
-```
-
-#### dhcpv6-client
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
-
-DHCPv6 client commands.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  start             Start a DHCPv6 client.
-
-```
-
-##### start
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
-
-Start a DHCPv6 client.
-
-Positional Arguments:
-  interface_id      the interface to run the DHCPv6 client on
-  address           the link-local address the DHCPv6 client uses to communicate
-                    with servers
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --stateful        whether the DHCPv6 client should run in stateful or
-                    stateless mode
-  --request-dns-servers
-                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -9812,7 +8322,6 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
-  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -9825,7 +8334,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
+Usage: ffx net-test-realm add-interface <mac_address> <name>
 
 Attaches an interface to the hermetic Netstack.
 
@@ -9841,64 +8350,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --wait-any-ip-address
-                    whether to wait for any IP address to be assigned to the
-                    interface before returning. This is helpful for tests that
-                    want to ensure the autoconfigured IP address is assigned and
-                    has completed duplicate address detection before proceeding.
-  --help            display usage information
-
-```
-
-#### dhcpv6-client
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
-
-DHCPv6 client commands.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  start             Start a DHCPv6 client.
-
-```
-
-##### start
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
-
-Start a DHCPv6 client.
-
-Positional Arguments:
-  interface_id      the interface to run the DHCPv6 client on
-  address           the link-local address the DHCPv6 client uses to communicate
-                    with servers
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --stateful        whether the DHCPv6 client should run in stateful or
-                    stateless mode
-  --request-dns-servers
-                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -10121,7 +8572,6 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
-  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -10134,7 +8584,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
+Usage: ffx net-test-realm add-interface <mac_address> <name>
 
 Attaches an interface to the hermetic Netstack.
 
@@ -10150,64 +8600,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --wait-any-ip-address
-                    whether to wait for any IP address to be assigned to the
-                    interface before returning. This is helpful for tests that
-                    want to ensure the autoconfigured IP address is assigned and
-                    has completed duplicate address detection before proceeding.
-  --help            display usage information
-
-```
-
-#### dhcpv6-client
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
-
-DHCPv6 client commands.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  start             Start a DHCPv6 client.
-
-```
-
-##### start
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
-
-Start a DHCPv6 client.
-
-Positional Arguments:
-  interface_id      the interface to run the DHCPv6 client on
-  address           the link-local address the DHCPv6 client uses to communicate
-                    with servers
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --stateful        whether the DHCPv6 client should run in stateful or
-                    stateless mode
-  --request-dns-servers
-                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -10430,7 +8822,6 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
-  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -10443,7 +8834,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
+Usage: ffx net-test-realm add-interface <mac_address> <name>
 
 Attaches an interface to the hermetic Netstack.
 
@@ -10459,64 +8850,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --wait-any-ip-address
-                    whether to wait for any IP address to be assigned to the
-                    interface before returning. This is helpful for tests that
-                    want to ensure the autoconfigured IP address is assigned and
-                    has completed duplicate address detection before proceeding.
-  --help            display usage information
-
-```
-
-#### dhcpv6-client
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
-
-DHCPv6 client commands.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  start             Start a DHCPv6 client.
-
-```
-
-##### start
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
-
-Start a DHCPv6 client.
-
-Positional Arguments:
-  interface_id      the interface to run the DHCPv6 client on
-  address           the link-local address the DHCPv6 client uses to communicate
-                    with servers
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --stateful        whether the DHCPv6 client should run in stateful or
-                    stateless mode
-  --request-dns-servers
-                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -10700,7 +9033,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
+Usage: ffx net-test-realm add-interface <mac_address> <name>
 
 Attaches an interface to the hermetic Netstack.
 
@@ -10716,11 +9049,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --wait-any-ip-address
-                    whether to wait for any IP address to be assigned to the
-                    interface before returning. This is helpful for tests that
-                    want to ensure the autoconfigured IP address is assigned and
-                    has completed duplicate address detection before proceeding.
   --help            display usage information
 
 ```
@@ -10768,7 +9096,6 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
-  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -10781,7 +9108,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
+Usage: ffx net-test-realm add-interface <mac_address> <name>
 
 Attaches an interface to the hermetic Netstack.
 
@@ -10797,64 +9124,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --wait-any-ip-address
-                    whether to wait for any IP address to be assigned to the
-                    interface before returning. This is helpful for tests that
-                    want to ensure the autoconfigured IP address is assigned and
-                    has completed duplicate address detection before proceeding.
-  --help            display usage information
-
-```
-
-#### dhcpv6-client
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
-
-DHCPv6 client commands.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  start             Start a DHCPv6 client.
-
-```
-
-##### start
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
-
-Start a DHCPv6 client.
-
-Positional Arguments:
-  interface_id      the interface to run the DHCPv6 client on
-  address           the link-local address the DHCPv6 client uses to communicate
-                    with servers
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --stateful        whether the DHCPv6 client should run in stateful or
-                    stateless mode
-  --request-dns-servers
-                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -11034,59 +9303,6 @@ __Options:__
 
 ```
 
-### dhcpv6-client
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
-
-DHCPv6 client commands.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  start             Start a DHCPv6 client.
-
-```
-
-#### start
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
-
-Start a DHCPv6 client.
-
-Positional Arguments:
-  interface_id      the interface to run the DHCPv6 client on
-  address           the link-local address the DHCPv6 client uses to communicate
-                    with servers
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --stateful        whether the DHCPv6 client should run in stateful or
-                    stateless mode
-  --request-dns-servers
-                    request DNS servers configuration from servers
-  --help            display usage information
-
-```
-
 ### from
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -11130,7 +9346,6 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
-  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -11143,7 +9358,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
+Usage: ffx net-test-realm add-interface <mac_address> <name>
 
 Attaches an interface to the hermetic Netstack.
 
@@ -11159,64 +9374,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --wait-any-ip-address
-                    whether to wait for any IP address to be assigned to the
-                    interface before returning. This is helpful for tests that
-                    want to ensure the autoconfigured IP address is assigned and
-                    has completed duplicate address detection before proceeding.
-  --help            display usage information
-
-```
-
-#### dhcpv6-client
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
-
-DHCPv6 client commands.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  start             Start a DHCPv6 client.
-
-```
-
-##### start
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
-
-Start a DHCPv6 client.
-
-Positional Arguments:
-  interface_id      the interface to run the DHCPv6 client on
-  address           the link-local address the DHCPv6 client uses to communicate
-                    with servers
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --stateful        whether the DHCPv6 client should run in stateful or
-                    stateless mode
-  --request-dns-servers
-                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -11536,7 +9693,6 @@ __Commands:__
   stop-hermetic-network-realm
                     Stops a running hermetic network realm.
   stop-stub         Stops the currently running test stub.
-  dhcpv6-client     DHCPv6 client commands.
 
 Notes:
   This plugin acts as a thin wrapper around the Network Test Realm Controller protocol.
@@ -11549,7 +9705,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net-test-realm add-interface <mac_address> <name> [--wait-any-ip-address]
+Usage: ffx net-test-realm add-interface <mac_address> <name>
 
 Attaches an interface to the hermetic Netstack.
 
@@ -11565,64 +9721,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --wait-any-ip-address
-                    whether to wait for any IP address to be assigned to the
-                    interface before returning. This is helpful for tests that
-                    want to ensure the autoconfigured IP address is assigned and
-                    has completed duplicate address detection before proceeding.
-  --help            display usage information
-
-```
-
-#### dhcpv6-client
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client <command> [<args>]
-
-DHCPv6 client commands.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  start             Start a DHCPv6 client.
-
-```
-
-##### start
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx net-test-realm dhcpv6-client start <interface_id> <address> --stateful <stateful> [--request-dns-servers]
-
-Start a DHCPv6 client.
-
-Positional Arguments:
-  interface_id      the interface to run the DHCPv6 client on
-  address           the link-local address the DHCPv6 client uses to communicate
-                    with servers
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --stateful        whether the DHCPv6 client should run in stateful or
-                    stateless mode
-  --request-dns-servers
-                    request DNS servers configuration from servers
   --help            display usage information
 
 ```
@@ -12009,32 +10107,10 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  archive           archive a package_manifest.json into package archive
   build             Builds a package.
   download          download Package from TUF package server.
-
-```
-
-### archive
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx package archive <package_manifest> -o <output> [-r <root-dir>]
-
-archive a package_manifest.json into package archive
-
-Positional Arguments:
-  package_manifest  package_manifest.json to archive
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -o, --output      output package archive
-  -r, --root-dir    root directory for paths in package_manifest.json
-  --help            display usage information
+  export            export a package archive
+  import            import a package archive
 
 ```
 
@@ -12042,13 +10118,9 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx package build <creation_manifest_path> [-o <out>] [--api-level <api-level>] [--abi-revision <abi-revision>] [--published-name <published-name>] [--repository <repository>] [--depfile] [--meta-far-merkle] [--blobs-json] [--blobs-manifest] [--subpackages-manifest-path <subpackages-manifest-path>]
+Usage: ffx package build --build-manifest-path <build-manifest-path> [--package-manifest-path <package-manifest-path>] [-o <out>] --published-name <published-name>
 
 Builds a package.
-
-Positional Arguments:
-  creation_manifest_path
-                    path to the creation manifest file
 
 ```
 
@@ -12056,17 +10128,12 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --build-manifest-path
+                    path to the build manifest file
+  --package-manifest-path
+                    write package manifest to this path
   -o, --out         directory to save package artifacts
-  --api-level       package API level
-  --abi-revision    package ABI revision
   --published-name  name of the package
-  --repository      repository of the package
-  --depfile         produce a depfile file
-  --meta-far-merkle produce a meta.far.merkle file
-  --blobs-json      produce a blobs.json file
-  --blobs-manifest  produce a blobs.manifest file
-  --subpackages-manifest-path
-                    path to the subpackages manifest file (experimental)
   --help            display usage information
 
 ```
@@ -12091,6 +10158,124 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -o, --output-path directory to save package
+  --help            display usage information
+
+```
+
+### export
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx package export <package> -o <output>
+
+export a package archive
+
+Positional Arguments:
+  package           package to export
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -o, --output      output
+  --help            display usage information
+
+```
+
+### import
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx package import <archive>
+
+import a package archive
+
+Positional Arguments:
+  archive           archive to import
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+## pdk
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx pdk <command> [<args>]
+
+PDK related tool.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  fetch             Fetch the artifacts based on artifact_lock.json
+  update            Update the artifact_lock.json
+
+```
+
+### fetch
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx pdk fetch --lock-file <lock-file> [-o <out>] [-m <merkle>] [-a <artifact>] [--local-dir <local-dir>] [--show-progress]
+
+Fetch the artifacts based on artifact_lock.json
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --lock-file       path to the artifact_lock.json file
+  -o, --out         path to the output directory
+  -m, --merkle      merkle of the blob to download
+  -a, --artifact    name of the artifact to download
+  --local-dir       path to local artifact_store. This parameter is required
+                    only when a local artifact store is used.
+  --show-progress   fetch progress will be shown if this flag is set.
+  --help            display usage information
+
+```
+
+### update
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx pdk update --spec-file <spec-file> [-o <out>] [--artifact-root <artifact-root>]
+
+Update the artifact_lock.json
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --spec-file       path to the artifact_spec.json file.
+  -o, --out         path to the output artifact_lock.json file.
+  --artifact-root   path to root directory for local artifact_groups.json file.
+                    This parameter is required only when a local artifact store
+                    is used.
   --help            display usage information
 
 ```
@@ -12136,83 +10321,6 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --json            outputs json instead of human-readable text.
-  --help            display usage information
-
-```
-
-## product
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx product <command> [<args>]
-
-Discover and access product bundle metadata and image data.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  get               Retrieve image data.
-  verify            Verify that the contents of the product bundle are valid and
-                    ready for use.
-
-```
-
-### get
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx product get <product_bundle_url> [<out_dir>] [--force] [--repository <repository>]
-
-Retrieve image data.
-
-Positional Arguments:
-  product_bundle_url
-                    url to the product bundle to download.
-  out_dir           local directory to download the product bundle into.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --force           get the data again, even if it's already present locally.
-  --repository      repositories will be named `NAME`. Defaults to the product
-                    bundle name.
-  --help            display usage information
-
-```
-
-### verify
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx product verify [--product-bundle <product-bundle>] [--virtual-device <virtual-device>] [--physical-device <physical-device>] [--verified-file <verified-file>]
-
-Verify that the contents of the product bundle are valid and ready for use.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --product-bundle  local path to the product_bundle.json file.
-  --virtual-device  local path to the virtual_device.json file.
-  --physical-device local path to the physical_device.json file.
-  --verified-file   optional verified file to write after successfully
-                    verifying, so that build systems have an output to watch.
   --help            display usage information
 
 ```
@@ -12277,7 +10385,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundle get [<product_bundle_name>] [--cached] [--repository <repository>]
+Usage: ffx product-bundle get [<product_bundle_name>] [--cached] [--verbose]
 
 Retrieve image data.
 
@@ -12292,8 +10400,7 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --cached          do no network IO, use the locally cached version or fail.
-  --repository      repositories will be named `NAME`. Defaults to the product
-                    bundle name.
+  --verbose         display list of downloaded files and other details.
   --help            display usage information
 
 ```
@@ -12340,8 +10447,6 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   cpu               Query CPU-related information
-  memory            Query memory related information
-  power             Access power-related information
   temperature       Access temperature-related information
 
 ```
@@ -12409,178 +10514,6 @@ Notes:
   The valid range for each CPU load is [0-100]%. The "Total" value represents the summation
   of the load percentages of all CPU cores and is valid in the range [0-100*[NUM_CPU]]%
   
-
-```
-
-### memory
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx profile memory [--print-json-from-memory-monitor <print-json-from-memory-monitor>] [--process-koids <process-koids...>] [<command>] [<args>]
-
-Query memory related information
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --print-json-from-memory-monitor
-                    outputs the json returned by memory_monitor. For debug
-                    purposes only, no garantee is made on the stability of the
-                    output of this command.
-  --process-koids   filters by process koids. Repeatable flag.
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  signal            Signals userspace clients with specified memory pressure
-                    level. Clients can use this command to test their response
-                    to memory pressure. Does not affect the real memory pressure
-                    level on the system, or trigger any kernel reclamation
-                    tasks.
-
-```
-
-#### signal
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx profile memory signal <level>
-
-Signals userspace clients with specified memory pressure level. Clients can use this command to test their response to memory pressure. Does not affect the real memory pressure level on the system, or trigger any kernel reclamation tasks.
-
-Positional Arguments:
-  level             memory pressure level. Can be CRITICAL, WARNING or NORMAL.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-### power
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx profile power <command> [<args>]
-
-Access power-related information
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  logger            Controls the metrics-logger component to log power. Logged
-                    power samples will be available in syslog, via iquery under
-                    core/metrics-logger and via tracing in the power_logger
-                    category.
-
-```
-
-#### logger
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx profile power logger <command> [<args>]
-
-Controls the metrics-logger component to log power. Logged power samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the power_logger category.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  start             Start logging on the target
-  stop              Stop logging on the target
-
-Examples:
-  To poll power sensor every 500 ms indefinitely:
-  
-      $ ffx profile power logger start --sampling-interval 500ms
-  
-  To poll power sensor every 500 ms and summarize statistics every 1 second for 30 seconds with output-samples-to-syslog and output-stats-to-syslog enabled:
-  
-      $ ffx profile power logger start --sampling-interval 500ms --statistics-interval 1s --output-stats-to-syslog --output-samples-to-syslog
-
-Notes:
-  If the metrics-logger component is not available to the target, then this command will not work
-  properly. Add --with //src/testing/metrics-logger to fx set.
-
-```
-
-##### start
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx profile power logger start [-l <statistics-interval>] -s <sampling-interval> [--output-samples-to-syslog] [--output-stats-to-syslog] [-d <duration>]
-
-Start logging on the target
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -l, --statistics-interval
-                    interval for summarizing statistics; if omitted, statistics
-                    is disabled
-  -s, --sampling-interval
-                    interval for polling the sensor
-  --output-samples-to-syslog
-                    toggle for logging samples to syslog
-  --output-stats-to-syslog
-                    toggle for logging statistics to syslog
-  -d, --duration    duration for which to log; if omitted, logging will continue
-                    indefinitely
-  --help            display usage information
-
-```
-
-##### stop
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx profile power logger stop
-
-Stop logging on the target
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
 
 ```
 
@@ -13139,8 +11072,6 @@ __Commands:__
   blobfs            Extracts a Blobfs block file
   fvm               Extracts a FVM file
   package           Extracts a Fuchsia package from a Url
-  structured-config Extracts the structured configuration from Fuchsia build
-                    artifacts.
   zbi               Extracts the Zircon Boot Image
 
 ```
@@ -13228,38 +11159,10 @@ __Options:__
 Examples:
   To extract a Fuchsia package from a url:
   
-          $ ffx scrutiny extract package fuchsia-pkg://fuchsia.com/foo /tmp/foo
+          $ffx scrutiny extract package fuchsia-pkg://fuchsia.com/foo /tmp/foo
 
 Notes:
   Extracts a package to a specific directory.
-
-```
-
-#### structured-config
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx scrutiny extract structured-config --build-path <build-path> --update <update> [--blobfs <blobfs...>] --depfile <depfile> --output <output>
-
-Extracts the structured configuration from Fuchsia build artifacts.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --build-path      path to the build directory.
-  --update          relative path to the update package within the build
-                    directory.
-  --blobfs          build_path-relative paths to blobfs images.
-  --depfile         path to a depfile that should be written for build
-                    integration
-  --output          path to file to which to write the extracted configuration.
-  --help            display usage information
-
-Notes:
-  Extracts structured configuration
 
 ```
 
@@ -13369,7 +11272,7 @@ __Options:__
 Examples:
   To list all the files in a package:
   
-          $ ffx scrutiny list package fuchsia-pkg://fuchsia.com/foo
+          $ffx scrutiny list package fuchsia-pkg://fuchsia.com/foo
 
 Notes:
   Lists all the package contents in json format.
@@ -13452,7 +11355,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny verify [--depfile <depfile>] [--stamp <stamp>] [--tmp-dir <tmp-dir>] <command> [<args>]
+Usage: ffx scrutiny verify [--depfile <depfile>] [--stamp <stamp>] <command> [<args>]
 
 Verify the build
 
@@ -13465,7 +11368,6 @@ __Options:__
   --depfile         path to depfile that gathers dependencies during execution.
   --stamp           path to stamp file to write to if and only if verification
                     succeeds.
-  --tmp-dir         path to directory to use for temporary files.
   --help            display usage information
 
 ```
@@ -13479,7 +11381,8 @@ __Commands:__
   component-resolvers
                     Verifies that component configured to use custom component
                     resolvers are permitted by an allowlist.
-  kernel-cmdline    Verifies that kernel cmdline arguments match golden files.
+  kernel-cmdline    Verifies that kernel commandline arguments match golden
+                    files.
   route-sources     Verifies that routes to designated components are routed
                     from designated sources.
   routes            Verifies capability routes in the component tree
@@ -13492,7 +11395,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny verify bootfs --zbi <zbi> [--golden <golden...>] [--golden-packages <golden-packages...>]
+Usage: ffx scrutiny verify bootfs --zbi <zbi> [--golden <golden...>]
 
 Verifies list of files in bootfs embedded in ZBI image against a golden file
 
@@ -13502,21 +11405,14 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --zbi             absolute or working directory-relative path to ZBI image
-                    file that contains bootfs.
-  --golden          absolute or working directory-relative path(s) to golden
-                    file(s) for verifying bootfs paths.
-  --golden-packages absolute or working directory-relative path(s) to golden
-                    file(s) for verifying bootfs packages.
+  --zbi             path to ZBI image file that contains bootfs.
+  --golden          path(s) to golden file(s) for verifying bootfs paths.
   --help            display usage information
 
 Examples:
   To verify bootfs on your current build:
   
-      $ ffx scrutiny verify bootfs \
-          --zbi $(fx get-build-dir)/obj/build/images/fuchsia/fuchsia/fuchsia.zbi \
-          --golden /path/to/goldens/product.txt \
-          --golden /path/to/goldens/board.txt
+          $ ffx scrutiny verify bootfs --zbi path/to/image.zbi --golden path/to/bootfs_golden
 
 Notes:
   Verifies all file paths in bootfs.
@@ -13527,7 +11423,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny verify component-resolvers --build-path <build-path> --update <update> [--blobfs <blobfs...>] --allowlist <allowlist>
+Usage: ffx scrutiny verify component-resolvers --build-path <build-path> --repository-path <repository-path> --allowlist <allowlist>
 
 Verifies that component configured to use custom component resolvers are permitted by an allowlist.
 
@@ -13537,21 +11433,16 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --build-path      absolute or working directory-relative path to fuchsia build
-                    directory.
-  --update          absolute or build path-relative path to fuchsia update
-                    package.
-  --blobfs          absolute or build path-relative path to one or more blobfs
-                    archives that contain fuchsia packages and their packages.
-  --allowlist       absolute or build path-relative path to allowlist file that
-                    specifies which components may use particular custom
-                    component resolvers.
+  --build-path      path to fuchsia build directory.
+  --repository-path path to fuchsia packages TUF repository.
+  --allowlist       path to allowlist file that specifies which components may
+                    use particular custom component resolvers.
   --help            display usage information
 
 Examples:
   To verify component resolvers on your current eng build:
   
-      $ ffx scrutiny verify component-resolvers --build-path $(fx get-build-dir) --update obj/build/images/fuchsia/update/update.far --blobfs obj/build/images/fuchsia/fuchsia/blob.blk --blobfs obj/build/images/fuchsia/update/gen/update.blob.blk --allowlist ../../src/security/policy/component_resolvers_policy.json5
+          $ ffx scrutiny verify component-resolvers --build-path $(fx get-build-dir) --repository-path $(fx get-build-dir)/amber-files/repository --allowlist path/to/allowlist.json5
 
 Notes:
   Verifies all components that use a custom component resolver.
@@ -13564,7 +11455,7 @@ Notes:
 
 Usage: ffx scrutiny verify kernel-cmdline --zbi <zbi> [--golden <golden...>]
 
-Verifies that kernel cmdline arguments match golden files.
+Verifies that kernel commandline arguments match golden files.
 
 ```
 
@@ -13572,18 +11463,15 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --zbi             absolute or working directory-relative path to ZBI image
-                    file that contains bootfs.
-  --golden          absolute or working directory-relative path(s) to golden
-                    files to compare against during verification.
+  --zbi             path to ZBI image to be verified.
+  --golden          path(s) to golden files to compare against during
+                    verification.
   --help            display usage information
 
 Examples:
   To verify kernel cmdline arguments on your current build:
   
-      $ ffx scrutiny verify kernel-cmdline \
-          --zbi $(fx get-build-dir)/obj/build/images/fuchsia/fuchsia/fuchsia.zbi \
-          --golden path/to/golden
+          $ffx scrutiny verify kernel-cmdline --zbi path/to/image.zbi --golden path/to/golden
 
 ```
 
@@ -13591,7 +11479,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny verify route-sources --build-path <build-path> --update <update> [--blobfs <blobfs...>] --config <config>
+Usage: ffx scrutiny verify route-sources --build-path <build-path> --repository-path <repository-path> --zbi <zbi> --blobfs-manifest <blobfs-manifest> --config <config>
 
 Verifies that routes to designated components are routed from designated sources.
 
@@ -13601,25 +11489,19 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --build-path      absolute or working directory-relative path to root output
-                    directory of build.
-  --update          absolute or build path-relative path to fuchsia update
-                    package.
-  --blobfs          absolute or build path-relative path to one or more blobfs
-                    archives that contain fuchsia packages and their packages.
-  --config          absolute or build path-relative path to configuration file
-                    that specifies components and their expected route sources.
+  --build-path      path to root output directory of build.
+  --repository-path path to fuchsia packages TUF repository.
+  --zbi             path to ZBI image to be verified.
+  --blobfs-manifest path to blobfs manifest file generated by the build.
+  --config          path to configuration file that specifies components and
+                    their expected route sources.
   --help            display usage information
 
 Examples:
   To verify route sources according to a configuration file on your current build:
   
-      $ ffx scrutiny verify route-sources
-          --build-path $(fx get-build-dir) \
-          --update obj/build/images/fuchsia/update/update.far \
-          --blobfs obj/build/images/fuchsia/fuchsia/blob.blk \
-          --blobfs obj/build/images/fuchsia/update/gen/update.blob.blk \
-          --config path/to/verify_route_sources/product.board.json5
+          $ ffx scrutiny verify route-sources
+              --build-path $(fx get-build-dir) --zbi path/to/image.zbi --blobfs-manifest path/to/blob.manifest --config path/to/verify_route_sources_config.json
 
 ```
 
@@ -13627,7 +11509,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny verify routes [--capability-type <capability-type...>] [--response-level <response-level>] --build-path <build-path> --update <update> [--blobfs <blobfs...>] [--allowlist <allowlist...>] [--component-tree-config <component-tree-config>]
+Usage: ffx scrutiny verify routes [--capability-type <capability-type...>] [--response-level <response-level>] --build-path <build-path> --repository-path <repository-path> [--allowlist <allowlist...>] [--component-tree-config <component-tree-config>]
 
 Verifies capability routes in the component tree
 
@@ -13639,31 +11521,19 @@ __Options:__
 
   --capability-type capability types to verify.
   --response-level  response level to report from routes scrutiny plugin.
-  --build-path      absolute or working directory-relative path to root output
-                    directory of build.
-  --update          absolute or build path-relative path to fuchsia update
-                    package.
-  --blobfs          absolute or build path-relative path to one or more blobfs
-                    archives that contain fuchsia packages and their packages,
-                    typically repeated for a system blobfs archive and a blobfs
-                    archive of blobs in the update package.
-  --allowlist       absolute or build path-relative path(s) to allowlist(s) used
-                    to verify routes.
+  --build-path      path to root output directory of build.
+  --repository-path path to TUF repository that serves fuchsia packages as
+                    targets.
+  --allowlist       path(s) to allowlist(s) used to verify routes.
   --component-tree-config
-                    absolute or build path-relative path to component tree
-                    configuration file that affects how component tree data is
-                    gathered.
+                    path to component tree configuration file that affects how
+                    component tree data is gathered.
   --help            display usage information
 
 Examples:
   To verify routes on your current build:
   
-      $ ffx scrutiny verify routes \
-          --build-path $(fx get-build-dir) \
-          --update obj/build/images/fuchsia/update/update.far \
-          --blobfs obj/build/images/fuchsia/fuchsia/blob.blk \
-          --blobfs obj/build/images/fuchsia/update/gen/update.blob.blk \
-          --allowlist ../../src/security/policy/build/verify_routes_exceptions_allowlist.json5
+          $ ffx scrutiny verify routes --build-path $(fx get-build-dir) --repository-path $(fx get-build-dir)/amber-files/repository
 
 ```
 
@@ -13671,7 +11541,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny verify static-pkgs --build-path <build-path> --update <update> [--blobfs <blobfs...>] [--golden <golden...>]
+Usage: ffx scrutiny verify static-pkgs --build-path <build-path> --zbi <zbi> --blobfs-manifest <blobfs-manifest> [--golden <golden...>]
 
 Check the static packages extracted from the ZBI against golden files
 
@@ -13682,9 +11552,8 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --build-path      path to root output directory of build.
-  --update          path to fuchsia update package.
-  --blobfs          path to one or more blobfs archives that contain fuchsia
-                    packages and their packages.
+  --zbi             path to ZBI image generated from build.
+  --blobfs-manifest path to blobfs manifest file generated by the build.
   --golden          path(s) to golden file(s) used to verify routes.
   --help            display usage information
 
@@ -13719,6 +11588,51 @@ __Commands:__
 
   version           Retrieve the version of the current SDK
   set               Set sdk-related configuration options
+  list              List various metadata about the SDK
+
+```
+
+### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx sdk list <command> [<args>]
+
+List various metadata about the SDK
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  product-bundles   List product bundles located in the SDK
+
+```
+
+#### product-bundles
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx sdk list product-bundles
+
+List product bundles located in the SDK
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
@@ -13921,7 +11835,7 @@ __Options:__
 Examples:
   To use the tiling session manager:
   
-         $ fx set workstation_eng.x64 --with //src/session/examples/tiles-session:packages
+         $ fx set workstation.x64 --with //src/session/examples/tiles-session:packages
   
          $ ffx session launch fuchsia-pkg://fuchsia.com/tiles-session-routing#meta/tiles-session-routing.cm
   
@@ -13994,6 +11908,7 @@ __Commands:__
   do_not_disturb    get or set DnD settings
   factory_reset     get or set factory reset settings
   input             get or set input settings
+  input2            get or set input settings
   intl              get or set internationalization settings
   keyboard          get or set keyboard settings
   light             get or set light settings
@@ -14129,7 +12044,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx setui audio [-t <stream>] [-s <source>] [-l <level>] [-v <volume-muted>]
+Usage: ffx setui audio [-t <stream>] [-s <source>] [-l <level>] [-v <volume-muted>] [-m <input-muted>]
 
 get or set audio settings
 
@@ -14147,6 +12062,7 @@ __Options:__
   -l, --level       the volume level specified as a float in the range [0, 1]
   -v, --volume-muted
                     whether or not the volume is muted
+  -m, --input-muted whether or not the input, e.g. microphone, is muted
   --help            display usage information
 
 ```
@@ -14232,6 +12148,30 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage: ffx setui input [-t <device-type>] [-n <name>] [-s <state>]
+
+get or set input settings
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -t, --device-type the type of input device. Valid options are camera and
+                    microphone
+  -n, --name        the name of the device. Must be unique within a device type
+  -s, --state       the device state flags, pass a comma separated string of the
+                    values available, active, muted, disabled and error. E.g.
+                    "-s available,active"
+  --help            display usage information
+
+```
+
+### input2
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx setui input2 [-t <device-type>] [-n <name>] [-s <state>]
 
 get or set input settings
 
@@ -14496,50 +12436,6 @@ __Options:__
 
 ```
 
-## sl4f
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx sl4f <command> [<args>]
-
-Manage the sl4f server
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  start             start the host-side SL4FBridge HTTP server
-
-```
-
-### start
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx sl4f start
-
-start the host-side SL4FBridge HTTP server
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
 ## starnix
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -14562,31 +12458,8 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  adb               Bridge from host adb to adbd running inside starnix
   shell             Start a shell inside starnix
   start             Start a component inside starnix
-
-```
-
-### adb
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx starnix adb [-g <galaxy>]
-
-Bridge from host adb to adbd running inside starnix
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -g, --galaxy      the galaxy in which to connect to adb
-  --help            display usage information
-
-Examples:
-  ffx starnix adb
 
 ```
 
@@ -14594,7 +12467,7 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx starnix shell [-u <url>]
+Usage: ffx starnix shell
 
 Start a shell inside starnix
 
@@ -14604,7 +12477,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -u, --url         the URL of the shell component to connect to.
   --help            display usage information
 
 Examples:
@@ -14688,16 +12560,9 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  step              Execute a specific test step. This assumes that a blackout
-                    target component is already running, named blackout-target,
-                    in core/ffx-laboratory, and that it serves the
-                    fuchsia.blackout.test.Controller protocol.
-  integration       Run a blackout e2e integration test
   blobfs-checkerboard
                     Run a power-failure test on blobfs with a checkerboard load
                     pattern
-  minfs-tree        Run a power-failure test on minfs. Load pattern: generate,
-                    move, and delete random directory trees.
 
 ```
 
@@ -14705,7 +12570,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout blobfs-checkerboard <block_device> [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f] [--bootserver]
+Usage: ffx storage blackout blobfs-checkerboard <block_device> <target> [-s <seed>] [-r <relay>] [-i <iterations>] [-f] [-k <ssh-key>] [-a]
 
 Run a power-failure test on blobfs with a checkerboard load pattern
 
@@ -14713,6 +12578,9 @@ Positional Arguments:
   block_device      the block device on the target device to use for testing.
                     WARNING: the test can (and likely will!) format this device.
                     Don't use a main system partition!
+  target            the target device to ssh into and execute the test on. A
+                    good way to configure this locally is by using `$(fx
+                    get-device-addr)`.
 
 ```
 
@@ -14734,178 +12602,20 @@ __Options:__
                     try removing it and seeing what disappears from /dev. When a
                     relay is provided, the harness automatically switches to use
                     hardware reboots.
-  --dmc-reboot      use dmc to trigger reboots. Only works in infra.
   -i, --iterations  run the test N number of times, collecting statistics on the
                     number of failures.
   -f, --run-until-failure
                     run the test until a verification failure is detected, then
                     exit.
-  --bootserver      run a bootserver to serve netboot images to a device. This
-                    will only work in infra!
-  --help            display usage information
-
-```
-
-#### integration
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx storage blackout integration [-i <iterations>] [--reboot] [--dmc-reboot] [--bootserver]
-
-Run a blackout e2e integration test
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -i, --iterations  run the test N number of times, collecting statistics on the
-                    number of failures.
-  --reboot          configure the tests to add a reboot step between the load
-                    and verification steps.
-  --dmc-reboot      use dmc to trigger reboots. Only works in infra.
-  --bootserver      run a bootserver in the background for serving netboot
-                    images. This only works when the test is run by botanist, as
-                    the environment variables and bootserver arguments are
-                    specific to that environment.
-  --help            display usage information
-
-```
-
-#### minfs-tree
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx storage blackout minfs-tree <block_device> [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f]
-
-Run a power-failure test on minfs. Load pattern: generate, move, and delete random directory trees.
-
-Positional Arguments:
-  block_device      the block device on the target device to use for testing.
-                    WARNING: the test can (and likely will!) format this device.
-                    Don't use a main system partition!
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -s, --seed        a seed to use for all random operations. Tests are NOT
-                    deterministic relative to the provided seed. The operations
-                    will be identical, but because of the non-deterministic
-                    timing-dependent nature of the tests, the exact time the
-                    reboot is triggered in relation to the operations is not
-                    guaranteed. One will be randomly generated if not provided.
-                    When performing the same test multiple times in one run, a
-                    new seed will be generated for each run if one was not
-                    provided.
-  -r, --relay       path to a power relay for cutting the power to a device.
-                    Probably the highest-numbered /dev/ttyUSB[N]. If in doubt,
-                    try removing it and seeing what disappears from /dev. When a
-                    relay is provided, the harness automatically switches to use
-                    hardware reboots.
-  --dmc-reboot      use dmc to trigger reboots. Only works in infra.
-  -i, --iterations  run the test N number of times, collecting statistics on the
-                    number of failures.
-  -f, --run-until-failure
-                    run the test until a verification failure is detected, then
-                    exit.
-  --help            display usage information
-
-```
-
-#### step
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx storage blackout step <command> [<args>]
-
-Execute a specific test step. This assumes that a blackout target component is already running, named blackout-target, in core/ffx-laboratory, and that it serves the fuchsia.blackout.test.Controller protocol.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  setup             Run the setup step
-  test              Run the test step
-  verify            Run the verify step
-
-```
-
-##### setup
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx storage blackout step setup <block_device> <seed>
-
-Run the setup step
-
-Positional Arguments:
-  block_device      block device to run the test on.
-  seed              seed to use for any random operations.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-##### test
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx storage blackout step test <block_device> <seed>
-
-Run the test step
-
-Positional Arguments:
-  block_device      block device to run the test on.
-  seed              seed to use for any random operations.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-##### verify
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx storage blackout step verify <block_device> <seed>
-
-Run the verify step
-
-Positional Arguments:
-  block_device      block device to run the test on.
-  seed              seed to use for any random operations.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
+  -k, --ssh-key     path to the ssh private key to use when authenticating with
+                    the target device. If neither this flag or the --ssh-agent
+                    flag is set, the test will open `$FUCHSIA_DIR/.ssh/pkey` if
+                    `$FUCHSIA_DIR` exists, otherwise it will attempt to open
+                    `$CWD/.ssh/pkey`. If none of these attempts succeed the test
+                    will fail to run.
+  -a, --ssh-agent   use the ssh agent to authenticate with the target device. If
+                    both this option and --ssh-key are provided, --ssk-key will
+                    take precedence.
   --help            display usage information
 
 ```
@@ -14971,7 +12681,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target add <addr> [-n]
+Usage: ffx target add <addr>
 
 Make the daemon aware of a specific target
 
@@ -14984,8 +12694,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -n, --nowait      do not wait for a connection to be verified on the Fuchsia
-                    device.
   --help            display usage information
 
 Examples:
@@ -15004,16 +12712,6 @@ Notes:
   Typically, the daemon automatically discovers targets as they come online.
   However, manually adding a target allows for specifying a port number or
   address, often used for remote workflows.
-  
-  This command will attempt to connect to the target in order to verify that RCS can
-  be used, allowing for typical FFX related workflows. If you do not wish to use
-  this, then you can run use the `--nowait` flag to return immediately. This can be
-  useful for debugging connection issues.
-  
-  If you send SIGINT (Ctrl-C) to the command before the connection to the target is
-  verified, the target will be removed. If RCS cannot be connected to (e.g. some
-  connectivity error is encountered), the target will also be removed.
-  
 
 ```
 
@@ -15345,9 +13043,8 @@ __Options:__
   -b, --product-bundle
                     optional product bundle name
   --oem-stage       oem staged file - can be supplied multiple times
-  --authorized-keys path to authorized keys file - will default to the value
-                    configured for `ssh.pub` key in ffx config. If the file does
-                    not exist, it will be created.
+  --authorized-keys path to authorized keys file - will default to the `ssh.pub`
+                    key in ffx config
   --no-bootloader-reboot
                     the device should not reboot after bootloader images are
                     flashed
@@ -15600,12 +13297,12 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target remove <name_or_addr>
+Usage: ffx target remove <id>
 
 Make the daemon forget a specific target
 
 Positional Arguments:
-  name_or_addr      name or IP address of the target.
+  id                name or IP of the target.
 
 ```
 
@@ -16320,7 +14017,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx test run [<test_args...>] [-t <timeout>] [--test-file <test-file>] [--test-filter <test-filter...>] [--run-disabled] [--filter-ansi] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--parallel <parallel>] [--count <count>] [--min-severity-logs <min-severity-logs>] [--max-severity-logs <max-severity-logs>] [--output-directory <output-directory>] [--experimental-parallel-execution <experimental-parallel-execution>] [--disable-output-directory]
+Usage: ffx test run [<test_args...>] [-t <timeout>] [--test-file <test-file>] [--test-filter <test-filter...>] [--run-disabled] [--filter-ansi] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--parallel <parallel>] [--count <count>] [--min-severity-logs <min-severity-logs>] [--max-severity-logs <max-severity-logs>] [--output-directory <output-directory>] [--disable-output-directory]
 
 Entry point for executing tests
 
@@ -16342,9 +14039,7 @@ __Options:__
                     `test_args`, `--test-file`, `--test-filter`,
                     `--run-disabled`, `--parallel`, `--max-severity-logs` This
                     option is currently unstable and the format of the file is
-                    subject to change. For current details, see test-list.json
-                    format at
-                    https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/src/lib/testing/test_list/
+                    subject to change.
   --test-filter     test filter. Glob pattern for matching tests. Can be
                     specified multiple times to pass in multiple patterns. Tests
                     may be excluded by prepending a '-' to the glob pattern.
@@ -16374,11 +14069,6 @@ __Options:__
                     severity is emitted.
   --output-directory
                     when set, output test results to the specified directory.
-  --experimental-parallel-execution
-                    enables experimental parallel test scheduler. The provided
-                    number specifies the max number of test suites to run in
-                    parallel. If the value provided is 0, a default value will
-                    be chosen by the server implementation.
   --disable-output-directory
                     when set, disables structured output to a directory.
   --help            display usage information
@@ -17241,6 +14931,7 @@ __Commands:__
   iface             Create, destroy, and query the states of WLAN interfaces.
   client            Controls a WLAN client interface.
   ap                Controls a WLAN AP interface.
+  mesh              Controls a WLAN mesh interface.
 
 ```
 
@@ -17454,6 +15145,7 @@ __Commands:__
   del               Destroy a WLAN interface.
   list              Lists all interface IDs.
   query             Query the properties of a WLAN interface.
+  stats             Query WLAN interface stats.
   minstrel          Query interface minstrel stats.
   status            Query status of the target interface.
 
@@ -17610,6 +15302,28 @@ __Options:__
 
 ```
 
+##### stats
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev iface stats [<iface_id>]
+
+Query WLAN interface stats.
+
+Positional Arguments:
+  iface_id          interface ID to display stats from, if no ID is provided,
+                    all interfaces are queried.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
 ##### status
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -17625,6 +15339,93 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -i, --iface       iface ID to query status on.
+  --help            display usage information
+
+```
+
+#### mesh
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev mesh <command> [<args>]
+
+Controls a WLAN mesh interface.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  join              Joins a mesh
+  leave             Leaves a mesh
+  paths             Retrieves mesh paths
+
+```
+
+##### join
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev mesh join [-i <iface>] -m <mesh-id> -c <channel>
+
+Joins a mesh
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -i, --iface       interface ID to join mesh on
+  -m, --mesh-id     WLAN mesh ID to join
+  -c, --channel     channel to start AP on
+  --help            display usage information
+
+```
+
+##### leave
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev mesh leave [-i <iface>]
+
+Leaves a mesh
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -i, --iface       interface ID that should leave a mesh
+  --help            display usage information
+
+```
+
+##### paths
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx wlan dev mesh paths [-i <iface>]
+
+Retrieves mesh paths
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -i, --iface       interface ID for which mesh paths will be queried
   --help            display usage information
 
 ```
