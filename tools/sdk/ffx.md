@@ -13487,6 +13487,8 @@ __Commands:__
   routes            Verifies capability routes in the component tree
   static-pkgs       Check the static packages extracted from the ZBI against
                     golden files
+  structured-config Verifies component configuration according to configured
+                    assertions.
 
 ```
 
@@ -13694,6 +13696,29 @@ Examples:
   To verify static packages on your current build:
   
           $ ffx scrutiny verify static-pkgs --build-path $(fx get-build-dir) --blobfs-manifest path/to/blob.manifest --golden path/to/golden
+
+```
+
+#### structured-config
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx scrutiny verify structured-config --policy <policy> --build-path <build-path> --update <update> [--blobfs <blobfs...>]
+
+Verifies component configuration according to configured assertions.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --policy          absolute or working directory-relative path to a policy file
+                    for structured configuration
+  --build-path      path to the build directory
+  --update          build-directory-relative path to the update package manifest
+  --blobfs          build-directory-relative paths to blobfs block images
+  --help            display usage information
 
 ```
 
