@@ -5,8 +5,6 @@ toc:
   path: /reference/tools/fx/cmd/create.md
 - title: "jiri"
   path: /reference/tools/fx/cmd/jiri.md
-- title: "rfc"
-  path: /reference/tools/fx/cmd/rfc.md
 - title: "sync-to"
   path: /reference/tools/fx/cmd/sync-to.md
 - title: "clang-tidy"

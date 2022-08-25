@@ -83,7 +83,6 @@ Command | Category | Description
 [reboot](cmd/reboot.md) | [Device management](device_management.md) | reboot a target fuchsia system
 [report-bug](cmd/report-bug.md) | [Software delivery](software_delivery.md) | report a bug for an fx command
 [repro](cmd/repro.md) | [Build](build.md) | Locally replicate the result of infra builds and tests
-[rfc](cmd/rfc.md) | [Source tree](source_tree.md) | Scaffold new RFCs
 [run](cmd/run.md) | [Software delivery](software_delivery.md) | build Fuchsia and push to device
 [run-host-tests](cmd/run-host-tests.md) | [Test](test.md) | DEPRECATED! build and run tests on host
 [run-netboot](cmd/run-netboot.md) | [Run, inspect and debug](run_inspect_and_debug.md) | start fuchsia in qemu via netboot
@@ -137,20 +136,21 @@ Command | Category | Description
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree.md) | runs clang-tidy on specified files
 [clippy](cmd/clippy.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment
 [clippy](cmd/clippy.md) | [Diagnostic](diagnostic.md) | 
+[codesize](cmd/codesize.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Code size attribution on binaries from the system image
 [compdb](cmd/compdb.md) | [Build](build.md) | DEPRECATED
 [component-graph](cmd/component-graph.md) | [Run, inspect and debug](run_inspect_and_debug.md) | start component graph server to map component topology
 [component-surveyor](cmd/component-surveyor.md) | [Other](other.md) | produce a dump of v1 components in CSV form.
 [core-tests](cmd/core-tests.md) | [Test](test.md) | run zircon core-tests
 [cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug.md) | generate a report of CPU stats from a snapshot
 [dart-remote-test](cmd/dart-remote-test.md) | [Test](test.md) | runs a single remote test target through //scripts/run-dart-action.py
-[debug](cmd/debug.md) | [Run, inspect and debug](run_inspect_and_debug.md) | (deprecated) run the debug agent on target and connect to it with zxdb
+[debug](cmd/debug.md) | [Run, inspect and debug](run_inspect_and_debug.md) | run the debug agent on target and connect to it with zxdb
 [dis](cmd/dis.md) | [Diagnostic](diagnostic.md) | Dumps disassembly for binaries from the build.
 [disk-extract-serial-log](cmd/disk-extract-serial-log.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Extract disk image from serial logs.
 [exec-host-tests](cmd/exec-host-tests.md) | [Test](test.md) | 
 [extract-pprof](cmd/extract-pprof.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Extract pprof data from inspect.json
 [extract-zbi](cmd/extract-zbi.md) | [Other](other.md) | 
 [ffx](cmd/ffx.md) | [Other](other.md) | execute ffx - future fx
-[fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug.md) | (deprecated) run fidlcat on given target.
+[fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug.md) | run fidlcat on given target.
 [fidldoc](cmd/fidldoc.md) | [Documentation](documentation.md) | generate documentation for FIDL
 [fidltags](cmd/fidltags.md) | [Other](other.md) | generate tags for .fidl files
 [force-ota-from-devhost](cmd/force-ota-from-devhost.md) | [Software delivery](software_delivery.md) | force an Over The Air system update from devhost (reboots!)
@@ -189,6 +189,7 @@ Command | Category | Description
 [rustdoc](cmd/rustdoc.md) | [Documentation](documentation.md) | generate documentation for Rust code
 [rustfmt](cmd/rustfmt.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment
 [rustfmt](cmd/rustfmt.md) | [Source tree](source_tree.md) | format Rust code
+[screenshot](cmd/screenshot.md) | [Device management](device_management.md) | takes a screenshot and copies it to the host
 [scrutiny](cmd/scrutiny.md) | [Run, inspect and debug](run_inspect_and_debug.md) | An extensible security auditing framework and toolkit for Fuchsia.
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree.md) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
@@ -196,7 +197,6 @@ Command | Category | Description
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | [Other](other.md) | Setup udev rules for USB CDC ethernet
 [show-package](cmd/show-package.md) | [Software delivery](software_delivery.md) | lists package contents
 [shush](cmd/shush.md) | [Source tree](source_tree.md) | silence rust lints with allows or compiler suggested fixes
-[size-check](cmd/size-check.md) | [Other](other.md) | Convenience wrapper for running the product size checker.
 [smoke-test](cmd/smoke-test.md) | [Other](other.md) | Runs a Python helper script inside the fx environment
 [smoke-test](cmd/smoke-test.md) | [Test](test.md) | Finds and runs tests affected by the current change.
 [snapshot](cmd/snapshot.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Obtain and parse a snapshot from a connected target.

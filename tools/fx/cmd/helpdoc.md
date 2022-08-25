@@ -21,7 +21,6 @@ the same metadata that is used to create the output of `fx help`
     --archive                 creates a compressed archive at OUTPUT_PATH.
                                 If specified, output will be compressed
                                 and OUTPUT_PATH must end with .tgz or .tar.gz.
-    --depfile                 creates a depfile for helpdoc generation. Must be run with archive
 ```
 
 [helpdoc source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/helpdoc)

@@ -12,3 +12,4 @@ Command | Description
 [shell](cmd/shell.md) | start a remote interactive shell in the target device
 [ssh](cmd/ssh.md) | invoke ssh with the keys from $FUCHSIA\_BUILD\_DIR/ssh-keys
 [wait](cmd/wait.md) | wait for a shell to become available
+[screenshot](cmd/screenshot.md) | takes a screenshot and copies it to the host
