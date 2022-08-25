@@ -18,7 +18,8 @@ NullableInterfaceRequestType&lt;T>()
 ## Implementation
 
 ```dart
-const NullableInterfaceRequestType() : super(inlineSize: 4);
+const NullableInterfaceRequestType()
+    : super(inlineSizeV1: 4, inlineSizeV2: 4);
 ```
 
 

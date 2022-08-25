@@ -160,6 +160,13 @@ Listens for messages and dispatches them to an implementation of T.
 
 
 
+##### [Int8Type](../package-fidl_fidl/Int8Type-class.md)
+
+
+
+
+
+
 ##### [Int16Type](../package-fidl_fidl/Int16Type-class.md)
 
 
@@ -175,13 +182,6 @@ Listens for messages and dispatches them to an implementation of T.
 
 
 ##### [Int64Type](../package-fidl_fidl/Int64Type-class.md)
-
-
-
-
-
-
-##### [Int8Type](../package-fidl_fidl/Int8Type-class.md)
 
 
 
@@ -410,7 +410,7 @@ convey the value should be used instead of a default.
 
 
 
-##### [TransportErrType](../package-fidl_fidl/TransportErrType-class.md)
+##### [Uint8Type](../package-fidl_fidl/Uint8Type-class.md)
 
 
 
@@ -432,13 +432,6 @@ convey the value should be used instead of a default.
 
 
 ##### [Uint64Type](../package-fidl_fidl/Uint64Type-class.md)
-
-
-
-
-
-
-##### [Uint8Type](../package-fidl_fidl/Uint8Type-class.md)
 
 
 
@@ -821,13 +814,6 @@ portion of a message.
 The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md">AsyncBinding</a> or <a href="../package-fidl_fidl/AsyncProxy-class.md">AsyncProxy</a> can be in.
 
 
-##### [TransportErr](../package-fidl_fidl/TransportErr.md)
-
-
-
-FIDL internal transport error type, used for unknown interactions.
-
-
 ##### [WireFormat](../package-fidl_fidl/WireFormat.md)
 
 
@@ -941,6 +927,13 @@ FIDL internal transport error type, used for unknown interactions.
 
 An exception that's thrown if an <a href="../package-fidl_fidl/AsyncBinding-class.md">AsyncBinding</a> or <a href="../package-fidl_fidl/AsyncProxy-class.md">AsyncProxy</a> isn't in the required
 state for the requested operation.
+
+
+##### [FidlUnrecognizedTransportErrorError](../package-fidl_fidl/FidlUnrecognizedTransportErrorError-class.md)
+
+
+
+
 
 
 ##### [MethodException](../package-fidl_fidl/MethodException-class.md)&lt;T>

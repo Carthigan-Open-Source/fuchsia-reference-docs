@@ -44,7 +44,6 @@
 - [StringType](../package-fidl_fidl/StringType-class.md)
 - [StructType](../package-fidl_fidl/StructType-class.md)
 - [TableType](../package-fidl_fidl/TableType-class.md)
-- [TransportErrType](../package-fidl_fidl/TransportErrType-class.md)
 - [UnionType](../package-fidl_fidl/UnionType-class.md)
 - [UnknownRawDataType](../package-fidl_fidl/UnknownRawDataType-class.md)
 - [VectorType](../package-fidl_fidl/VectorType-class.md)
@@ -56,7 +55,7 @@
 
 ## Constructors
 
-[SimpleFidlType](../package-fidl_fidl/SimpleFidlType/SimpleFidlType.md) ({int inlineSize})
+[SimpleFidlType](../package-fidl_fidl/SimpleFidlType/SimpleFidlType.md) ({required int inlineSizeV1, required int inlineSizeV2})
 
   _const_ 
 
@@ -72,7 +71,16 @@ _read-only, inherited_
 
 
 
-##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md) &#8594; int
+##### [inlineSizeV1](../package-fidl_fidl/FidlType/inlineSizeV1.md) &#8594; int
+
+
+
+  
+_final, inherited_
+
+
+
+##### [inlineSizeV2](../package-fidl_fidl/FidlType/inlineSizeV2.md) &#8594; int
 
 
 
@@ -131,6 +139,15 @@ _inherited_
 
 
 ##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;T> value, int offset, int depth) void
+
+
+
+  
+_inherited_
+
+
+
+##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md)([WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat) int
 
 
 

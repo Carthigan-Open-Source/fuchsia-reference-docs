@@ -22,7 +22,9 @@ const EnumType({
   required this.type,
   required this.values,
   required this.ctor,
-}) : super(inlineSize: 0);
+}) : super(
+          inlineSizeV1: 0,
+          inlineSizeV2: 0);
 ```
 
 

@@ -17,7 +17,7 @@
 
 ## Constructors
 
-[MemberType](../package-fidl_fidl/MemberType/MemberType.md) ({dynamic type, dynamic offset})
+[MemberType](../package-fidl_fidl/MemberType/MemberType.md) ({dynamic type, dynamic offsetV1, dynamic offsetV2})
 
   _const_ 
 
@@ -33,7 +33,16 @@ _read-only, inherited_
 
 
 
-##### [offset](../package-fidl_fidl/MemberType/offset.md) &#8594; int
+##### [offsetV1](../package-fidl_fidl/MemberType/offsetV1.md) &#8594; int
+
+
+
+  
+_final_
+
+
+
+##### [offsetV2](../package-fidl_fidl/MemberType/offsetV2.md) &#8594; int
 
 
 

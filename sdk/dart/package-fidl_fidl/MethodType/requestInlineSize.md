@@ -26,8 +26,7 @@ int requestInlineSize
 int requestInlineSize(WireFormat wireFormat) {
   switch (wireFormat) {
     case WireFormat.v1:
-    // Old versions of the C-bindings are sending V2-compatible messages
-    // with the V1 header.
+      return requestInlineSizeV1;
     case WireFormat.v2:
       return requestInlineSizeV2;
     default:

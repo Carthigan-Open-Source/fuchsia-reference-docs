@@ -18,7 +18,8 @@ PointerType&lt;T>({dynamic element})
 ## Implementation
 
 ```dart
-const PointerType({required this.element}) : super(inlineSize: 8);
+const PointerType({required this.element})
+    : super(inlineSizeV1: 8, inlineSizeV2: 8);
 ```
 
 

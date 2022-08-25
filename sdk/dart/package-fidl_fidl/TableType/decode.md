@@ -26,7 +26,6 @@ _override_
 ```dart
 @override
 T decode(Decoder decoder, int offset, int depth) {
-  assert(decoder.wireFormat == WireFormat.v2);
   // Header.
   final int maxOrdinal = decoder.decodeUint64(offset);
   final int data = decoder.decodeUint64(offset + 8);

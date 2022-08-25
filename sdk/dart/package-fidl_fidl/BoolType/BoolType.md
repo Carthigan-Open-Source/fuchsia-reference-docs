@@ -18,7 +18,7 @@ BoolType()
 ## Implementation
 
 ```dart
-const BoolType() : super(inlineSize: 1);
+const BoolType() : super(inlineSizeV1: 1, inlineSizeV2: 1);
 ```
 
 

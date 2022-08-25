@@ -93,12 +93,12 @@ _override_
 
 
 
-##### [describe2](../package-fuchsia_vfs_vfs/PseudoFile/describe2.md)() dynamic
+##### [describe2](../package-fuchsia_vfs_vfs/VmoFile/describe2.md)(dynamic query) dynamic
 
 
 
   
-_inherited_
+_override_
 
 
 
@@ -109,24 +109,6 @@ _inherited_
 Filter flags when <code>OpenFlags.nodeReference</code> is passed.
 This will maintain compatibility with c++ layer.  
 _inherited_
-
-
-
-##### [getBackingMemory](../package-fuchsia_vfs_vfs/VmoFile/getBackingMemory.md)(dynamic flags) [Vmo](../zircon/Vmo-class.md)
-
-
-
-  
-_override_
-
-
-
-##### [getConnectionInfo](../package-fuchsia_vfs_vfs/VmoFile/getConnectionInfo.md)() dynamic
-
-
-
-  
-_override_
 
 
 

@@ -20,30 +20,27 @@ argument state will be one of:</p>
 <li>None() - The caller provided a <code>null</code> value</li>
 </ul>
 <p>A common usage is:</p>
-<pre class="language-dart"><code class="language-dart">class MyClass {
-  String? maybeStr;
-  List&lt;int&gt;? maybeList;
-  Map&lt;String, String&gt;? maybeMap;
-
-  MyClass({this.maybeStr, this.maybeList, this.maybeMap});
-
-  MyClass cloneWithOverrides({
-    OptionalNullable&lt;String&gt; maybeStr = const OptionalNullable.undefined(),
-    OptionalNullable&lt;List&lt;int&gt;&gt; maybeList = const OptionalNullable.undefined(),
-    OptionalNullable&lt;Map&lt;String, String&gt;&gt; maybeMap = const OptionalNullable.undefined(),
-  }) {
-    return MyClass(
-      maybeStr: maybeStr.or(this.maybeStr),
-      maybeList: maybeList.or(this.maybeList),
-      maybeMap: maybeMap.or(this.maybeMap),
-    );
-  }
+<p>class MyClass {
+String? maybeStr;
+List<int>? maybeList;
+Map&lt;String, String&gt;? maybeMap;</int></p>
+<p>MyClass({this.maybeStr, this.maybeList, this.maybeMap});</p>
+<p>MyClass cloneWithOverrides({
+OptionalNullable<string> maybeStr = const OptionalNullable.undefined(),
+OptionalNullable&lt;List<int>&gt; maybeList = const OptionalNullable.undefined(),
+OptionalNullable&lt;Map&lt;String, String&gt;&gt; maybeMap = const OptionalNullable.undefined(),
+}) {
+return MyClass(
+maybeStr: maybeStr.or(this.maybeStr),
+maybeList: maybeList.or(this.maybeList),
+maybeMap: maybeMap.or(this.maybeMap),
+);
 }
-
-main() {
-  final orig = MyClass(
-    maybeStr: null,
-    maybeList: [1, 2, 3],
+}</int></string></p>
+<p>main() {
+final orig = MyClass(
+maybeStr: null,
+maybeList: <code>1, 2, 3</code>,
     maybeMap: {'door': 'wood', 'window': 'glass'},
   );
   final mod = orig.cloneWithOverrides(
@@ -53,8 +50,7 @@ main() {
   assert(mod.maybeStr == 'a string');
   assert(mod.maybeList!.length == 3);
   assert(mod.maybeMap == null);
-}
-</code></pre>
+}</p>
 
 
 

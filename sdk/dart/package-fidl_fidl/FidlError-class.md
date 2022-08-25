@@ -21,7 +21,7 @@
 
 - [FidlRangeCheckError](../package-fidl_fidl/FidlRangeCheckError-class.md)
 - [FidlStateException](../package-fidl_fidl/FidlStateException-class.md)
-- [UnknownMethodException](../package-fidl_fidl/UnknownMethodException-class.md)
+- [FidlUnrecognizedTransportErrorError](../package-fidl_fidl/FidlUnrecognizedTransportErrorError-class.md)
 
 
 
@@ -32,10 +32,6 @@
 [FidlError](../package-fidl_fidl/FidlError/FidlError.md) (String message, [[FidlErrorCode](../package-fidl_fidl/FidlErrorCode.md) code = FidlErrorCode.unknown])
 
   _const_ 
-
-[FidlError.fromTransportErr](../package-fidl_fidl/FidlError/FidlError.fromTransportErr.md) ([TransportErr](../package-fidl_fidl/TransportErr.md) transportErr)
-
-   _factory_
 
 
 ## Properties

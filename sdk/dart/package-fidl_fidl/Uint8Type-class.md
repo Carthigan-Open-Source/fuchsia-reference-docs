@@ -45,7 +45,16 @@ _read-only, inherited_
 
 
 
-##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md) &#8594; int
+##### [inlineSizeV1](../package-fidl_fidl/FidlType/inlineSizeV1.md) &#8594; int
+
+
+
+  
+_final, inherited_
+
+
+
+##### [inlineSizeV2](../package-fidl_fidl/FidlType/inlineSizeV2.md) &#8594; int
 
 
 
@@ -109,6 +118,15 @@ _override_
 
   
 _override_
+
+
+
+##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md)([WireFormat](../package-fidl_fidl/WireFormat.md) wireFormat) int
+
+
+
+  
+_inherited_
 
 
 

@@ -23,7 +23,7 @@ const UnionType(
     required this.ctor,
     required this.flexible,
     required this.resource})
-    : super(inlineSize: 16);
+    : super(inlineSizeV1: 24, inlineSizeV2: 16);
 ```
 
 

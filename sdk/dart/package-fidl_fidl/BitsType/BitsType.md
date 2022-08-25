@@ -21,7 +21,9 @@ BitsType&lt;T extends Bits>({dynamic type, dynamic ctor})
 const BitsType({
   required this.type,
   required this.ctor,
-}) : super(inlineSize: 0);
+}) : super(
+          inlineSizeV1: 0,
+          inlineSizeV2: 0);
 ```
 
 

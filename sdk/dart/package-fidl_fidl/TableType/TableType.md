@@ -9,7 +9,7 @@
 
 
 const
-TableType&lt;T extends Table>({int inlineSize, dynamic members, dynamic ctor, dynamic resource})
+TableType&lt;T extends Table>({required int inlineSize, dynamic members, dynamic ctor, dynamic resource})
 
 
 
@@ -23,7 +23,7 @@ const TableType({
   required this.members,
   required this.ctor,
   required this.resource,
-}) : super(inlineSize: inlineSize);
+}) : super(inlineSizeV1: inlineSize, inlineSizeV2: inlineSize);
 ```
 
 

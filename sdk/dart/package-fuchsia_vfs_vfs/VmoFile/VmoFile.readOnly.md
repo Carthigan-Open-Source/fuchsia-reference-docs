@@ -21,10 +21,15 @@ VmoFile.readOnly([Vmo](../../zircon/Vmo-class.md) _vmo, [VmoSharingMode](../../p
 
 ```dart
 VmoFile.readOnly(this._vmo, this._sharingMode)
-    : super.readOnly(() {
+    : assert(_vmo != null),
+      super.readOnly(() {
         int size = _vmo.getSize().size;
         return _vmo.read(size).bytesAsUint8List();
-      });
+      }) {
+  if (_vmo == null) {
+    throw Exception('Vmo cannot be null');
+  }
+}
 ```
 
 

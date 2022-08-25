@@ -27,7 +27,9 @@ _override_
 @override
 List<T> decodeArray(Decoder decoder, int count, int offset, int depth) =>
     List<T>.unmodifiable(Iterable<T>.generate(
-        count, (int i) => decode(decoder, offset + i * inlineSize, depth)));
+        count,
+        (int i) => decode(
+            decoder, offset + i * inlineSize(decoder.wireFormat), depth)));
 ```
 
 

@@ -127,6 +127,15 @@ _read / write_
 
 
 
+##### [encodeInt8](../package-fidl_fidl/Encoder/encodeInt8.md)(int value, int offset) void
+
+
+
+  
+
+
+
+
 ##### [encodeInt16](../package-fidl_fidl/Encoder/encodeInt16.md)(int value, int offset) void
 
 
@@ -154,7 +163,7 @@ _read / write_
 
 
 
-##### [encodeInt8](../package-fidl_fidl/Encoder/encodeInt8.md)(int value, int offset) void
+##### [encodeMessageHeader](../package-fidl_fidl/Encoder/encodeMessageHeader.md)(int ordinal, int txid, [CallStrictness](../package-fidl_fidl/CallStrictness.md) strictness) void
 
 
 
@@ -163,7 +172,7 @@ _read / write_
 
 
 
-##### [encodeMessageHeader](../package-fidl_fidl/Encoder/encodeMessageHeader.md)(int ordinal, int txid, [CallStrictness](../package-fidl_fidl/CallStrictness.md) strictness) void
+##### [encodeUint8](../package-fidl_fidl/Encoder/encodeUint8.md)(int value, int offset) void
 
 
 
@@ -191,15 +200,6 @@ _read / write_
 
 
 ##### [encodeUint64](../package-fidl_fidl/Encoder/encodeUint64.md)(int value, int offset) void
-
-
-
-  
-
-
-
-
-##### [encodeUint8](../package-fidl_fidl/Encoder/encodeUint8.md)(int value, int offset) void
 
 
 

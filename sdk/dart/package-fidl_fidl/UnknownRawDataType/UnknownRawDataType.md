@@ -19,7 +19,7 @@ UnknownRawDataType({dynamic numBytes, dynamic numHandles})
 
 ```dart
 const UnknownRawDataType({required this.numBytes, required this.numHandles})
-    : super(inlineSize: numBytes);
+    : super(inlineSizeV1: numBytes, inlineSizeV2: numBytes);
 ```
 
 

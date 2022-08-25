@@ -21,7 +21,9 @@ ArrayType&lt;T, I extends Iterable&lt;T>>({dynamic element, dynamic elementCount
 const ArrayType({
   required this.element,
   required this.elementCount,
-}) : super(inlineSize: 0);
+}) : super(
+          inlineSizeV1: 0,
+          inlineSizeV2: 0);
 ```
 
 

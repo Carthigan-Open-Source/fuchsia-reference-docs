@@ -95,7 +95,7 @@ _override_
 
 ## Operators
 
-##### [operator ==](../package-fidl_fidl/Table/operator_equals.md)(Object other) bool
+##### [operator ==](../package-fidl_fidl/Table/operator_equals.md)(dynamic other) bool
 
 
 
