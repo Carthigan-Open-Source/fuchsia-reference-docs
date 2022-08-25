@@ -3,57 +3,8 @@
 [TOC]
 # fuchsia.component.config
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
-
-## **STRUCTS**
-
-### ResolvedConfig  {#ResolvedConfig data-text="ResolvedConfig"}
-*Defined in [fuchsia.component.config/resolved.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.config/resolved.fidl;l=10)*
-<p>A configuration that has been completely resolved by component manager.</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ResolvedConfig.fields">
-            <td><code>fields</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ResolvedConfigField'>ResolvedConfigField</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="ResolvedConfig.checksum">
-            <td><code>checksum</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component.decl/'>fuchsia.component.decl</a>/<a class='link' href='../fuchsia.component.decl/#ConfigChecksum'>ConfigChecksum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ResolvedConfigField  {#ResolvedConfigField data-text="ResolvedConfigField"}
-*Defined in [fuchsia.component.config/resolved.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.config/resolved.fidl;l=15)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="ResolvedConfigField.key">
-            <td><code>key</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-        <tr id="ResolvedConfigField.value">
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Value'>Value</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 
 

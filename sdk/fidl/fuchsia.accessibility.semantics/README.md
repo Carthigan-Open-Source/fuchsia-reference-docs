@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.accessibility.semantics
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
@@ -294,7 +294,7 @@ want to skip 30 seconds each step change.</p>
 ### CheckedState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CheckedState data-text="CheckedState"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=264)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=262)*
 <p>Represents the state of a UI checkbox.</p>
 
 <table>
@@ -559,7 +559,7 @@ the html tag <th>.</p>
 ### ToggledState [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ToggledState data-text="ToggledState"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=276)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=274)*
 <p>Represents the state of a UI toggle switch.</p>
 
 <table>
@@ -675,8 +675,8 @@ For example, radio buttons that are related are part of the same set.</p>
             <td>
                 <code><a class='link' href='#SetAttributes'>SetAttributes</a></code>
             </td>
-            <td><p>The list attributes should be filled if the node has the LIST role.
-Note that only <code>size</code> and <code>set_element_ids</code> should be filled.</p>
+            <td><p>The list attributes are filled iff the node is a list.
+Note that only the size and set_element_ids may be filled for a list node.</p>
 </td>
         </tr>
         <tr id="Attributes.list_element_attributes">
@@ -685,9 +685,7 @@ Note that only <code>size</code> and <code>set_element_ids</code> should be fill
             <td>
                 <code><a class='link' href='#SetAttributes'>SetAttributes</a></code>
             </td>
-            <td><p>The list element attributes should be filled if the node has a
-LIST_ELEMENT role and descends from a node with a LIST role.
-Note that only <code>index</code> should be filled.</p>
+            <td><p>The list element attributes are filled iff the node is a child of a list node.</p>
 </td>
         </tr>
         <tr id="Attributes.hierarchical_level">
@@ -782,7 +780,7 @@ node_id will not be filled when there is no hit.</p>
 ### Node  {#Node data-text="Node"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=336)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=334)*
 <p>The Node represents a semantic element on an interface. This may
 be a button, a text field, a checkbox or any element that has a relevant
 semantic meaning so that assistive technology can understand the current UI.</p>
@@ -989,7 +987,7 @@ name attribute are part of the same set.</p>
 ### States  {#States data-text="States"}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=288)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=286)*
 <p>A state is a dynamic property of an element that may change in response to
 user action or automated processes. Thus, they are different from attributes
 in an important point, which is frequency of change.</p>

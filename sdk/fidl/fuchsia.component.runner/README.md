@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.component.runner
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=183)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=171)*
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
 intended direct client of this protocol.</p>
@@ -114,7 +114,7 @@ Stopped and the component's namespace will be torn down.</p>
 
 
 ## ComponentRunner {#ComponentRunner}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=27)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=26)*
 <p>A protocol used for running components.</p>
 <p>This protocol is implemented by components which provide a runtime
 environment for other components.</p>
@@ -158,7 +158,7 @@ resources are cleaned up.</p>
 ### ComponentNamespaceEntry [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentNamespaceEntry data-text="ComponentNamespaceEntry"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=48)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=47)*
 <p>A single component namespace entry, which describes a namespace mount point
 (<code>path</code>) and the directory backing it (<code>directory</code>). This type is usually
 composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more details.</p>
@@ -189,7 +189,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 ### ComponentStartInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentStartInfo data-text="ComponentStartInfo"}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=58)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=57)*
 <p>Parameters for starting a new component instance.</p>
 
 <table>
@@ -257,8 +257,7 @@ invalid.</p>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
             <td><p>The directory served by the runner to present runtime information about
-the component. The runner must either serve it, or drop it to avoid
-blocking any consumers indefinitely.</p>
+the component.</p>
 </td>
         </tr>
         <tr id="ComponentStartInfo.numbered_handles">
@@ -288,21 +287,6 @@ fields match the configuration fields of the component's compiled manifest
 in the same order.</p>
 </td>
         </tr>
-        <tr id="ComponentStartInfo.break_on_start">
-<td><h3 id="ComponentStartInfo.break_on_start" class="add-link hide-from-toc">8</h3></td>
-            <td><code>break_on_start</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
-            </td>
-            <td><p>An eventpair that debuggers can use to defer the launch of the component.</p>
-<p>For example, ELF runners hold off from creating processes in the component
-until ZX_EVENTPAIR_PEER_CLOSED is signaled on this eventpair. They also
-ensure that runtime_dir is served before waiting on this eventpair.
-ELF debuggers can query the runtime_dir to decide whether to attach before
-they drop the other side of the eventpair, which is sent in the payload of
-the DebugStarted event in fuchsia.sys2.events.</p>
-</td>
-        </tr>
 </table>
 
 
@@ -313,7 +297,7 @@ the DebugStarted event in fuchsia.sys2.events.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_HANDLE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=17">MAX_HANDLE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=16">MAX_HANDLE_COUNT</a></td>
                 <td>
                     <code>128</code>
                 </td>
@@ -321,7 +305,7 @@ the DebugStarted event in fuchsia.sys2.events.</p>
             <td></td>
         </tr>
         <tr id="MAX_NAMESPACE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=16">MAX_NAMESPACE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=15">MAX_NAMESPACE_COUNT</a></td>
                 <td>
                     <code>32</code>
                 </td>

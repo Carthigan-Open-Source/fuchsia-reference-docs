@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.fonts
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
@@ -35,7 +35,7 @@
 &lt;EMPTY&gt;
 
 ## Provider {#Provider}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=113)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=107)*
 <p>Provider of digital font files and metadata.</p>
 <p>TODO(fxbug.dev/8903): Remove deprecated methods and move to provider.fidl.</p>
 
@@ -193,7 +193,7 @@ A client can register as many listeners as it wishes.</p>
 ## **STRUCTS**
 
 ### FamilyInfo  {#FamilyInfo data-text="FamilyInfo"}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=98)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=92)*
 <p>Deprecated. See <code>FontFamilyInfo</code>.</p>
 <p>Information about font family that can be requested using GetFamilyInfo().</p>
 
@@ -331,7 +331,7 @@ family.</p>
 </table>
 
 ### Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Response data-text="Response"}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=74)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=68)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -367,7 +367,7 @@ than one font per file, e.g. TTC (TrueType Collection).</p>
 </table>
 
 ### Style  {#Style data-text="Style"}
-*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=89)*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts/font_provider.fidl;l=83)*
 <p>Deprecated.
 See <code>Style2</code>.</p>
 

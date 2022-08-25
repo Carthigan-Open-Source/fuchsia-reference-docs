@@ -11,16 +11,6 @@
     vertical-align: middle;
   }
 
-.fidl-version {
-  float: right;
-  display: block;
-  }
-
-.fidl-version-div {
-  width: 100%;
-  padding-bottom: .3em;
-  }
-
   .fidl-attribute:not(:hover) {
     color: inherit;
   }

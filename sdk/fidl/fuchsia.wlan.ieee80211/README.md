@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.wlan.ieee80211
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 
 ## **STRUCTS**
@@ -31,60 +31,80 @@
         </tr>
 </table>
 
-### HtCapabilities  {#HtCapabilities data-text="HtCapabilities"}
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=36)*
+### HtCapabilitiesFields  {#HtCapabilitiesFields data-text="HtCapabilitiesFields"}
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=17)*
+<p>The HT capabilities element, as defined in 9.4.2.56.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="HtCapabilities.bytes">
-            <td><code>bytes</code></td>
+        <tr id="HtCapabilitiesFields.ht_capability_info">
+            <td><code>ht_capability_info</code></td>
             <td>
-                <code>uint8[26]</code>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="HtCapabilitiesFields.ampdu_params">
+            <td><code>ampdu_params</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="HtCapabilitiesFields.supported_mcs_set">
+            <td><code>supported_mcs_set</code></td>
+            <td>
+                <code>uint8[16]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="HtCapabilitiesFields.ht_ext_capabilities">
+            <td><code>ht_ext_capabilities</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="HtCapabilitiesFields.tx_beamforming_capabilities">
+            <td><code>tx_beamforming_capabilities</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+        <tr id="HtCapabilitiesFields.asel_capabilities">
+            <td><code>asel_capabilities</code></td>
+            <td>
+                <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### HtOperation  {#HtOperation data-text="HtOperation"}
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=41)*
+### VhtCapabilitiesFields  {#VhtCapabilitiesFields data-text="VhtCapabilitiesFields"}
+*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=28)*
+<p>The VHT capabilities element, as defined in 9.4.2.158.</p>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="HtOperation.bytes">
-            <td><code>bytes</code></td>
+        <tr id="VhtCapabilitiesFields.vht_capability_info">
+            <td><code>vht_capability_info</code></td>
             <td>
-                <code>uint8[22]</code>
+                <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
-</table>
-
-### VhtCapabilities  {#VhtCapabilities data-text="VhtCapabilities"}
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=46)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="VhtCapabilities.bytes">
-            <td><code>bytes</code></td>
+        <tr id="VhtCapabilitiesFields.supported_vht_mcs_and_nss_set">
+            <td><code>supported_vht_mcs_and_nss_set</code></td>
             <td>
-                <code>uint8[12]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### VhtOperation  {#VhtOperation data-text="VhtOperation"}
-*Defined in [fuchsia.wlan.ieee80211/fields.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/fields.fidl;l=51)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="VhtOperation.bytes">
-            <td><code>bytes</code></td>
-            <td>
-                <code>uint8[5]</code>
+                <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1056,7 +1076,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="CCMP_128_MIC_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=73">CCMP_128_MIC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=70">CCMP_128_MIC_LEN</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -1064,7 +1084,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td></td>
         </tr>
         <tr id="CCMP_256_MIC_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=75">CCMP_256_MIC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=72">CCMP_256_MIC_LEN</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -1072,7 +1092,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
             <td></td>
         </tr>
         <tr id="CCMP_HDR_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=69">CCMP_HDR_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=66">CCMP_HDR_LEN</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -1081,27 +1101,11 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 </td>
         </tr>
         <tr id="CCMP_PN_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=71">CCMP_PN_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=68">CCMP_PN_LEN</a></td>
                 <td>
                     <code>6</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-        <tr id="HT_CAP_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=80">HT_CAP_LEN</a></td>
-                <td>
-                    <code>26</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td></td>
-        </tr>
-        <tr id="HT_OP_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=84">HT_OP_LEN</a></td>
-                <td>
-                    <code>22</code>
-                </td>
-                <td><code>uint8</code></td>
             <td></td>
         </tr>
         <tr id="MAC_ADDR_LEN">
@@ -1201,7 +1205,7 @@ more than one SSID is valid but unnecessary since it is the wildcard SSID.)</p>
 </td>
         </tr>
         <tr id="TIDS_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=65">TIDS_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=62">TIDS_MAX</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -1209,40 +1213,15 @@ more than one SSID is valid but unnecessary since it is the wildcard SSID.)</p>
             <td><p>IEEE Std 802.11-2016, 9.2.4.5</p>
 </td>
         </tr>
-        <tr id="VHT_CAP_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=88">VHT_CAP_LEN</a></td>
-                <td>
-                    <code>12</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td></td>
-        </tr>
-        <tr id="VHT_OP_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=92">VHT_OP_LEN</a></td>
-                <td>
-                    <code>5</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td></td>
-        </tr>
         <tr id="WLAN_IE_BODY_MAX_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=61">WLAN_IE_BODY_MAX_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=58">WLAN_IE_BODY_MAX_LEN</a></td>
                 <td>
                     <code>255</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-        <tr id="WLAN_IE_MAX_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=59">WLAN_IE_MAX_LEN</a></td>
-                <td>
-                    <code>257</code>
-                </td>
-                <td><code>uint32</code></td>
             <td><p>IEEE Std 802.11-2016, 9.4.2.25.1
 IEEE mentions that an element body maximum length is 255 octets in the RSN element
-section, but not in a dedicated section.
-Since the IE header is two octets, the whole IE max length is 257 octets.</p>
+section, but not in a dedicated section.</p>
 </td>
         </tr>
         <tr id="WLAN_MSDU_MAX_LEN">

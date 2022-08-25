@@ -3,13 +3,13 @@
 [TOC]
 # fuchsia.input
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 
 
 ## **ENUMS**
 
-### Key [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Key data-text="Key"}
+### Key [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Key data-text="Key"}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.input/keys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input/keys.fidl;l=16)*
@@ -24,12 +24,6 @@ Actual behavior varies by layout.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="Key.UNKNOWN">
-<td><h3 id="Key.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
-            <td><code>0</code></td>
-            <td><p>Used when the value of Key is not known.</p>
-</td>
-        </tr>
         <tr id="Key.A">
 <td><h3 id="Key.A" class="add-link hide-from-toc">A</h3></td>
             <td><code>458756</code></td>
@@ -672,37 +666,10 @@ Actual behavior varies by layout.</p>
             <td><p>Keyboard Right GUI (Meta, Windows)</p>
 </td>
         </tr>
-        <tr id="Key.MUTE">
-<td><h3 id="Key.MUTE" class="add-link hide-from-toc">MUTE</h3></td>
-            <td><code>458879</code></td>
-            <td><p>Mute</p>
-<p>Silences played sounds.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
-        <tr id="Key.VOLUME_DOWN">
-<td><h3 id="Key.VOLUME_DOWN" class="add-link hide-from-toc">VOLUME_DOWN</h3></td>
-            <td><code>458881</code></td>
-            <td><p>Turn volume down</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
-        <tr id="Key.VOLUME_UP">
-<td><h3 id="Key.VOLUME_UP" class="add-link hide-from-toc">VOLUME_UP</h3></td>
-            <td><code>458880</code></td>
-            <td><p>Turn volume up</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
-        <tr id="Key.PLAY_PAUSE">
-<td><h3 id="Key.PLAY_PAUSE" class="add-link hide-from-toc">PLAY_PAUSE</h3></td>
-            <td><code>786637</code></td>
-            <td><p>Play media, or pause media if playing</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
         <tr id="Key.MEDIA_MUTE">
 <td><h3 id="Key.MEDIA_MUTE" class="add-link hide-from-toc">MEDIA_MUTE</h3></td>
             <td><code>786658</code></td>
-            <td><p>Media mute</p>
-<p>Silences media playback. Other sounds may still be heard, e.g. system
-notification sounds.</p>
+            <td><p>Mute</p>
 </td>
         </tr>
         <tr id="Key.MEDIA_VOLUME_INCREMENT">
@@ -716,61 +683,6 @@ notification sounds.</p>
             <td><code>786666</code></td>
             <td><p>Volume Decrement</p>
 </td>
-        </tr>
-        <tr id="Key.AC_BACK">
-<td><h3 id="Key.AC_BACK" class="add-link hide-from-toc">AC_BACK</h3></td>
-            <td><code>786980</code></td>
-            <td><p>Back</p>
-<p>Go back to the previous page in the browser.
-This, and other action keys are <a href="https://source.chromium.org/chromium/chromium/src/+/main:ui/events/keycodes/dom/dom_code_data.inc">defined in Chromium</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
-        <tr id="Key.AC_REFRESH">
-<td><h3 id="Key.AC_REFRESH" class="add-link hide-from-toc">AC_REFRESH</h3></td>
-            <td><code>786983</code></td>
-            <td><p>Refresh</p>
-<p>Refresh the current page in the browser.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
-        <tr id="Key.AC_FULL_SCREEN_VIEW">
-<td><h3 id="Key.AC_FULL_SCREEN_VIEW" class="add-link hide-from-toc">AC_FULL_SCREEN_VIEW</h3></td>
-            <td><code>786992</code></td>
-            <td><p>Full screen view</p>
-<p>Zooms the focused window to full screen.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
-        <tr id="Key.AC_SELECT_TASK_APPLICATION">
-<td><h3 id="Key.AC_SELECT_TASK_APPLICATION" class="add-link hide-from-toc">AC_SELECT_TASK_APPLICATION</h3></td>
-            <td><code>786850</code></td>
-            <td><p>Select task/application</p>
-<p>Shows the task selection window</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
-        <tr id="Key.BRIGHTNESS_DOWN">
-<td><h3 id="Key.BRIGHTNESS_DOWN" class="add-link hide-from-toc">BRIGHTNESS_DOWN</h3></td>
-            <td><code>786543</code></td>
-            <td><p>Reduce screen brightness</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
-        <tr id="Key.BRIGHTNESS_UP">
-<td><h3 id="Key.BRIGHTNESS_UP" class="add-link hide-from-toc">BRIGHTNESS_UP</h3></td>
-            <td><code>786544</code></td>
-            <td><p>Increase screen brightness</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
-        <tr id="Key.ASSISTANT">
-<td><h3 id="Key.ASSISTANT" class="add-link hide-from-toc">ASSISTANT</h3></td>
-            <td><code>4294901761</code></td>
-            <td><p>NOTE: the following are self-defined and do not have to follow the HID usage pages.
-We use HID-Vendor-Specific page 0xFFFF to represent Fuchsia defined keys.
-Assistant Key.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
-        </tr>
-        <tr id="Key.POWER">
-<td><h3 id="Key.POWER" class="add-link hide-from-toc">POWER</h3></td>
-            <td><code>4294901762</code></td>
-            <td><p>Power Button.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
 </table>
 

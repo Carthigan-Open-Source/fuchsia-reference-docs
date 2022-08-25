@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.net
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 
 ## **STRUCTS**
@@ -163,7 +163,7 @@ interface identifier.</p>
 </table>
 
 ### MacAddress  {#MacAddress data-text="MacAddress"}
-*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=80)*
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=95)*
 <p>A MAC address used to identify a network interface on the data link layer within the network.</p>
 
 <table>
@@ -233,6 +233,36 @@ Type: <code>uint32</code>
 
 
 ## **UNIONS**
+
+### InterfaceAddress [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InterfaceAddress data-text="InterfaceAddress"}
+*Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=80)*
+<p>An address that can be assigned to a network interface.</p>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="InterfaceAddress.ipv4">
+<td><h3 id="InterfaceAddress.ipv4" class="add-link hide-from-toc">1</h3></td>
+            <td><code>ipv4</code></td>
+            <td>
+                <code><a class='link' href='#Ipv4AddressWithPrefix'>Ipv4AddressWithPrefix</a></code>
+            </td>
+            <td><p>An IPv4 address with the prefix length.</p>
+<p>The prefix length is necessary to determine the subnet to which an
+IPv4 address belongs so that the broadcast address can be inferred.</p>
+</td>
+        </tr>
+        <tr id="InterfaceAddress.ipv6">
+<td><h3 id="InterfaceAddress.ipv6" class="add-link hide-from-toc">2</h3></td>
+            <td><code>ipv6</code></td>
+            <td>
+                <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
+            </td>
+            <td><p>An IPv6 address.</p>
+<p>Note that the prefix length is not included because on-link information
+for IPv6 should be configured statically via a a route or be discovered
+through NDP messages.</p>
+</td>
+        </tr>
+</table>
 
 ### IpAddress [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#IpAddress data-text="IpAddress"}
 *Defined in [fuchsia.net/net.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=42)*

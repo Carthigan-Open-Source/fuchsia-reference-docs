@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.bluetooth.a2dp
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

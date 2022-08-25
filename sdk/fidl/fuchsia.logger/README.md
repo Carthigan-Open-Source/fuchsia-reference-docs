@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.logger
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Log {#Log}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=91)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=99)*
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
 
 ### DumpLogsSafe {#Log.DumpLogsSafe}
@@ -90,8 +90,52 @@ A null <code>options</code> indicates no filtering is requested.</p>
 </table>
 
 
+## LogListener {#LogListener}
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=171)*
+<p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
+<p><b>DEPRECATED </b></p>
+### Done {#LogListener.Done}
+
+
+#### Request {#LogListener.Done_Request}
+
+&lt;EMPTY&gt;
+
+
+### Log {#LogListener.Log}
+
+
+#### Request {#LogListener.Log_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>log</code></td>
+            <td>
+                <code><a class='link' href='#LogMessage'>LogMessage</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### LogMany {#LogListener.LogMany}
+
+
+#### Request {#LogListener.LogMany_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>log</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LogMessage'>LogMessage</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=159)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=182)*
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
 ### Done {#LogListenerSafe.Done}
@@ -151,7 +195,7 @@ each batch in order to continue receiving future messages.</p>
 &lt;EMPTY&gt;
 
 ## LogSink {#LogSink}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=126)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=136)*
 <p>Drains a program's logs.</p>
 
 ### Connect {#LogSink.Connect}
@@ -223,7 +267,7 @@ result in an error being returned.</p>
 ## **STRUCTS**
 
 ### LogFilterOptions  {#LogFilterOptions data-text="LogFilterOptions"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=46)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=54)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -294,7 +338,7 @@ Listener would be discarded if the limit is not followed.</p>
 </table>
 
 ### LogMessage  {#LogMessage data-text="LogMessage"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=74)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=82)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -361,7 +405,7 @@ count.</p>
 </table>
 
 ### LogSink_WaitForInterestChange_Response  {#LogSink_WaitForInterestChange_Response data-text="LogSink_WaitForInterestChange_Response"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=142)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=152)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -381,7 +425,7 @@ count.</p>
 ### InterestChangeError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InterestChangeError data-text="InterestChangeError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=118)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=128)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -397,7 +441,7 @@ without waiting for the first call to return.</p>
 ### LogLevelFilter [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LogLevelFilter data-text="LogLevelFilter"}
 Type: <code>int8</code>
 
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=16)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=15)*
 <p>Log levels used with log related filtering.
 Filtering uses a heuristic based on a threshold of
 minimum severity level - with any log equal to or
@@ -406,6 +450,36 @@ printable logs.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="LogLevelFilter.DEPRECATED_NONE">
+<td><h3 id="LogLevelFilter.DEPRECATED_NONE" class="add-link hide-from-toc">DEPRECATED_NONE</h3></td>
+            <td><code>-1</code></td>
+            <td><p><b>DEPRECATED </b>- Use NONE instead</p></td>
+        </tr>
+        <tr id="LogLevelFilter.DEPRECATED_INFO">
+<td><h3 id="LogLevelFilter.DEPRECATED_INFO" class="add-link hide-from-toc">DEPRECATED_INFO</h3></td>
+            <td><code>0</code></td>
+            <td><p><b>DEPRECATED </b>- Use INFO instead</p></td>
+        </tr>
+        <tr id="LogLevelFilter.DEPRECATED_WARN">
+<td><h3 id="LogLevelFilter.DEPRECATED_WARN" class="add-link hide-from-toc">DEPRECATED_WARN</h3></td>
+            <td><code>1</code></td>
+            <td><p><b>DEPRECATED </b>- Use WARN instead</p></td>
+        </tr>
+        <tr id="LogLevelFilter.DEPRECATED_ERROR">
+<td><h3 id="LogLevelFilter.DEPRECATED_ERROR" class="add-link hide-from-toc">DEPRECATED_ERROR</h3></td>
+            <td><code>2</code></td>
+            <td><p><b>DEPRECATED </b>- Use ERROR instead</p></td>
+        </tr>
+        <tr id="LogLevelFilter.DEPRECATED_FATAL">
+<td><h3 id="LogLevelFilter.DEPRECATED_FATAL" class="add-link hide-from-toc">DEPRECATED_FATAL</h3></td>
+            <td><code>3</code></td>
+            <td><p><b>DEPRECATED </b>- Use FATAL instead</p></td>
+        </tr>
+        <tr id="LogLevelFilter.ALL">
+<td><h3 id="LogLevelFilter.ALL" class="add-link hide-from-toc">ALL</h3></td>
+            <td><code>-127</code></td>
+            <td></td>
+        </tr>
         <tr id="LogLevelFilter.TRACE">
 <td><h3 id="LogLevelFilter.TRACE" class="add-link hide-from-toc">TRACE</h3></td>
             <td><code>16</code></td>
@@ -448,7 +522,7 @@ printable logs.</p>
 ## **UNIONS**
 
 ### LogSink_WaitForInterestChange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LogSink_WaitForInterestChange_Result data-text="LogSink_WaitForInterestChange_Result"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=142)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=152)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LogSink_WaitForInterestChange_Result.response">
@@ -476,12 +550,16 @@ printable logs.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="LOG_LEVEL_DEFAULT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=38">LOG_LEVEL_DEFAULT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=46">LOG_LEVEL_DEFAULT</a></td>
+                <td>
+                    <code>48</code>
+                </td>
+                <td><code>uint8</code></td>
             <td><p>Default log level used to initialize loggers.</p>
 </td>
         </tr>
         <tr id="LOG_SEVERITY_MAX_STEP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=32">LOG_SEVERITY_MAX_STEP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=40">LOG_SEVERITY_MAX_STEP</a></td>
                 <td>
                     <code>6</code>
                 </td>
@@ -490,7 +568,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="LOG_SEVERITY_STEP_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=29">LOG_SEVERITY_STEP_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=37">LOG_SEVERITY_STEP_SIZE</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -499,7 +577,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="LOG_VERBOSITY_STEP_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=35">LOG_VERBOSITY_STEP_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=43">LOG_VERBOSITY_STEP_SIZE</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -508,7 +586,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="MAX_DATAGRAM_LEN_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=72">MAX_DATAGRAM_LEN_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=80">MAX_DATAGRAM_LEN_BYTES</a></td>
                 <td>
                     <code>32768</code>
                 </td>
@@ -517,7 +595,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=156">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=167">MAX_LOG_MANY_SIZE_BYTES</a></td>
                 <td>
                     <code>16384</code>
                 </td>
@@ -526,7 +604,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="MAX_TAGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=41">MAX_TAGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=49">MAX_TAGS</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -535,7 +613,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="MAX_TAGS_PER_LOG_MESSAGE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=69">MAX_TAGS_PER_LOG_MESSAGE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=77">MAX_TAGS_PER_LOG_MESSAGE</a></td>
                 <td>
                     <code>5</code>
                 </td>
@@ -544,7 +622,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="MAX_TAG_LEN_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=44">MAX_TAG_LEN_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=52">MAX_TAG_LEN_BYTES</a></td>
                 <td>
                     <code>63</code>
                 </td>

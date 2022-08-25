@@ -5,7 +5,7 @@
 
 <p>For internal Google use only.
 This API is not to be used within the Fuchsia tree.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 

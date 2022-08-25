@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.lowpan.thread
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
@@ -17,19 +17,17 @@ Thread operational dataset in raw TLV form.</p>
 ### AttachAllNodesTo {#Dataset.AttachAllNodesTo}
 
 <p>Requests that all nodes on the current network attach to the thread
-network described by given dataset. Returns the number of milliseconds
-until the change takes effect.</p>
-<p>Functionally equivalent to <code>ot-br-posix</code>'s <a class='link' href='#AttachAllNodesTo'>AttachAllNodesTo</a><a href="https://github.com/openthread/ot-br-posix/blob/f68c07702bef50f1cc4a153a59b5a3a8331ff43b/src/dbus/server/introspect.xml#L60-L72">4</a>.</p>
+network described by given dataset.</p>
+<p>Functionally equivalent to <code>ot-br-posix</code>'s <a class='link' href='#AttachAllNodesTo'>AttachAllNodesTo</a><a href="https://github.com/openthread/ot-br-posix/blob/0b5c6e1ecb8152ef6cea57c09b8a37a020fc4d6f/src/dbus/server/introspect.xml#L67-L73">4</a>.</p>
 <p>If this device is not currently provisioned, then calling this method
 is equivalent to calling <a class='link' href='#SetActiveTlvs()'>SetActiveTlvs()</a>.</p>
 <p>The transition of all nodes to the new network may take as long as
-five minutes. The exact amount of time until the network is
-transitioned is returned by this method.</p>
+five minutes.</p>
 <p>This method returns once the transition has been scheduled successfully.
 Any error that prevents the scheduling of this operation from
 completing successfully (such as being provided with an incomplete
 dataset) will result in the protocol being closed.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
+
 #### Request {#Dataset.AttachAllNodesTo_Request}
 
 <table>
@@ -45,15 +43,7 @@ dataset) will result in the protocol being closed.</p>
 
 #### Response {#Dataset.AttachAllNodesTo_Response}
 
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>delay_ms</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr>
-</table>
+&lt;EMPTY&gt;
 
 ### GetActiveTlvs {#Dataset.GetActiveTlvs}
 

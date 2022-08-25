@@ -107,6 +107,13 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.cobalt/index">fuchsia.cobalt</a></td>
+    <td> Cobalt is the Fuchsia service used to log, collect and analyze metrics.
+ The two main pillars of Cobalt are protecting user privacy and providing
+ high-quality, aggregate metrics to serve system and component software
+ developers' needs.</td>
+</tr>
+<tr>
     <td><a href="fuchsia.component/index">fuchsia.component</a></td>
     <td></td>
 </tr>
@@ -375,10 +382,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.net.reachability/index">fuchsia.net.reachability</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.net.routes/index">fuchsia.net.routes</a></td>
     <td></td>
 </tr>
@@ -408,8 +411,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.recovery.ui/index">fuchsia.recovery.ui</a></td>
-    <td> This library defines the interfaces for communicating with Recovery UI components
-</td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.scenic.scheduling/index">fuchsia.scenic.scheduling</a></td>
@@ -448,10 +450,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.tracing.perfetto/index">fuchsia.tracing.perfetto</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.tracing.provider/index">fuchsia.tracing.provider</a></td>
     <td></td>
 </tr>
@@ -485,7 +483,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.input3/index">fuchsia.ui.input3</a></td>
-    <td> # Physical keyboard events</td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.ui.pointer/index">fuchsia.ui.pointer</a></td>
@@ -551,10 +549,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ultrasound/index">fuchsia.ultrasound</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.unknown/index">fuchsia.unknown</a></td>
     <td></td>
 </tr>
 <tr>

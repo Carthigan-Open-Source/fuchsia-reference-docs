@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.ui.composition
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=100)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=75)*
 
 ### RegisterBufferCollection {#Allocator.RegisterBufferCollection}
 
@@ -720,9 +720,6 @@ type. When there are multiple hit regions that intersect with a hit test, the pr
 rules given below dictate which hit region has interacted with the hit test. Only Transforms
 that transitively connect to the root Transform have their hit regions interact with a hit
 test.</p>
-<p>To reset a Transform to &quot;no hit testing&quot;: send an empty vector.</p>
-<p>Note that root transforms get a default hit region installed by Flatland. For more details,
-see the <a class='link' href='#SetRootTransform'>SetRootTransform</a> documentation.</p>
 <p>Precedence rules
 Within a Transform, if multiple hit regions overlap, the hit test examines each
 intersecting hit region for a possible interaction. Thus, for a regular hit test R and an
@@ -739,6 +736,7 @@ Transform's hit regions take precedence over those behind. This follows the expe
 reverse &quot;render order&quot; of views, where a user expects to interact with the View that is
 visible, or front-most. For example, if a child View owns Content that is rendered over
 the parent View, the user expects to interact with the child's Content.</p>
+<p>To reset a Transform to &quot;no hit testing&quot;: send an empty vector.</p>
 
 #### Request {#Flatland.SetHitRegions_Request}
 
@@ -787,13 +785,9 @@ available, please refer to the BlendMode enum.</p>
 
 ### SetImageDestinationSize {#Flatland.SetImageDestinationSize}
 
-<p>The content size for an Image is the size of the rectangle in the parent's logical
-coordinate space that the image occupies. This combined with the global translation of the
-transform it is attached to determines the size and location of where the content is
-rendered on the display.</p>
-<p>If this method is not called, the default image destination size is the width and height set
-at ImageProperties from <a class='link' href='#CreateImage'>CreateImage</a>. The destination size will be affected by scaling if
-<a class='link' href='#SetScale'>SetScale</a> is used on the attached Transform or its parents.</p>
+<p>The content size for an Image is the size of the rectangle in the parent's space that the
+image occupies. This combined with the global translation of the transform it is attached
+to determines the size and location of where the content is rendered on the display.</p>
 
 #### Request {#Flatland.SetImageDestinationSize_Request}
 
@@ -848,8 +842,6 @@ on non-image content, or to sample a region outside of the texel space of the im
 other words, the region specifed by <a class='link' href='#rect'>rect</a> must not exceed the ranges (0, image_width) and
 (0, image_height). If (rect.x + rect.width &gt; image_width) or (rect.y + rect.height &gt;
 image_height) or if any of the values are negative, this will result in an error.</p>
-<p>If this method is not called, the default sample region is the rectangle with origin at
-(0, 0) and width and height set at ImageProperties from <a class='link' href='#CreateImage'>CreateImage</a>.</p>
 
 #### Request {#Flatland.SetImageSampleRegion_Request}
 
@@ -865,37 +857,6 @@ image_height) or if any of the values are negative, this will result in an error
             <td><code>rect</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a></code>
-            </td>
-        </tr>
-</table>
-
-
-### SetOpacity {#Flatland.SetOpacity}
-
-<p>Sets an opacity in linear space to be applied to a transform and its descendents,
-which include other transforms and content. Opacity values must be in the range
-of [0.0, 1.0], where 0.0 is completely transparent and 1.0 is completely opaque.
-Attempting to call this function with values outside that range will result in
-an error. A transform's opacity value is multiplied with that of its parent. This
-effect works differently from group opacity. Using group opacity, child nodes are
-rendered together first, and then have the parent's opacity applied as a post-effect.
-Here, opacity is applied to each child individually. This may result in a very
-different effect.</p>
-
-#### Request {#Flatland.SetOpacity_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>transform_id</code></td>
-            <td>
-                <code><a class='link' href='#TransformId'>TransformId</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>value</code></td>
-            <td>
-                <code>float32</code>
             </td>
         </tr>
 </table>
@@ -936,23 +897,6 @@ released (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for 
 <p>There is only ever one Root. Since 0 is not a valid transform id (see <a class='link' href='#CreateTransform'>CreateTransform</a>),
 calling SetRootTransform(0) clears the current Root, destroying any previously released
 objects that are not referenced by the new root.</p>
-<p>Setting the root transform installs a full screen hit region on the root transform. Clients
-may remove this hit region if they don't want users to be able to interact with the root
-transform's content. For additional details on hit regions, see the <a class='link' href='#SetHitRegions'>SetHitRegions</a>
-documentation.</p>
-<p>Default hit region rules</p>
-<p>A default hit region follows these rules:</p>
-<ul>
-<li>When <a class='link' href='#SetRootTransform'>SetRootTransform</a>(T) is called, T receives a maximal hit region, covering the
-entire view.</li>
-<li>If <a class='link' href='#SetHitRegions'>SetHitRegions</a> is called on T, either before or after <a class='link' href='#SetRootTransform'>SetRootTransform</a>(T),
-then no default hit region is active and the client specified hit regions are used.</li>
-<li>If a transform is no longer the root transform, i.e., <a class='link' href='#SetRootTransform'>SetRootTransform</a>(U) is
-called, then the original transform no longer has its default hit region.</li>
-<li>Clients can remove or modify the root transform's hit regions the same way they would
-reset any other transform's hit regions, by calling <a class='link' href='#SetHitRegions'>SetHitRegions</a> with the appropriate
-vector.</li>
-</ul>
 
 #### Request {#Flatland.SetRootTransform_Request}
 
@@ -967,39 +911,10 @@ vector.</li>
 </table>
 
 
-### SetScale {#Flatland.SetScale}
-
-<p>Sets the scale on a transform. The order of geometric attribute application is
-addressed above. The (x,y) values in the VecF |scale| refer to the scale factor in the
-x-axis (width) and y-axis (height) respectively. Scale values must be normal 32-bit
-floating point values: https://en.wikipedia.org/wiki/Normal_number_%28computing%29</p>
-
-#### Request {#Flatland.SetScale_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>transform_id</code></td>
-            <td>
-                <code><a class='link' href='#TransformId'>TransformId</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>scale</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#VecF'>VecF</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### SetSolidFill {#Flatland.SetSolidFill}
 
 <p>Defines the color and size of a filled rect. |rect_id| must refer to content that
-was created via a call to CreateFilledRect. The color is not premultiplied. Color values
-must be within the range [0,1] inclusive, and normal 32-bit
-floating point values: https://en.wikipedia.org/wiki/Normal_number_%28computing%29. Values
-that do not conform to these specifications will cause the channel to close.</p>
+was created via a call to CreateFilledRect. The color is not premultiplied.</p>
 
 #### Request {#Flatland.SetSolidFill_Request}
 
@@ -1031,19 +946,10 @@ that do not conform to these specifications will cause the channel to close.</p>
 <p>All Transform objects support all attributes.</p>
 <p>Geometric attributes are applied in the following order:</p>
 <ol>
-<li>Scale (relative to the parent transform's coordinate space)</li>
-<li>Orientation (relative to the parent transform's coordinate space)</li>
-<li>Translation (relative to the parent transforms's coordinate space,
-unaffected by scale applied to the current transform).</li>
-<li>Clipping (relative to the current transform's coordinate space)</li>
+<li>Translation (relative to the parent's coordinate space)</li>
+<li>Orientation (around the new origin as defined by the translation)</li>
+<li>Clipping (performed in pixel space to constrain the transform's render region)</li>
 </ol>
-<p>The effects of each of these attributes are cumulative. This means the transform's position
-in the view space, and its clip boundary, will be calculated based on that chain of
-geometric attributes going up to the root transform.</p>
-<p>For instance, in a nested hierarchy such as the following:
-[Root-Transform -&gt; Transform1 -&gt; Transform2 -&gt; CurrentTransform]
-If Transform1 is translated by [2,0] and Transform2 is translated by [0,1] then the
-view-space position of CurrentTransform will be [2,1].</p>
 <p>Sets the translation on a Transform. The order of geometric attribute application is
 addressed above.</p>
 
@@ -1093,7 +999,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=919)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=854)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
@@ -1315,51 +1221,11 @@ the VMO index of the buffer so that the server can reuse it in the future.</p>
         </tr>
 </table>
 
-## Screenshot {#Screenshot}
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=20)*
-<p>Collects the current graphical content of a display.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-### Take {#Screenshot.Take}
-
-<p>Collects the current graphical content of a display in a specified buffer <code>format</code> in the
-sRGB color space.</p>
-<p>Screenshot is taken immediately, populated with the display's content from the most recent
-VSYNC.</p>
-<p>If the client calls <a class='link' href='#Take'>Take</a> a second time before a first <a class='link' href='#Take'>Take</a> call returns, the server
-will close the Screenshot connection with a ZX_ERR_SHOULD_WAIT epitaph.</p>
-<p>If capture fails due to an internal error, the server will close the Screenshot connection
-with a ZX_ERR_INTERNAL epitaph.</p>
-
-#### Request {#Screenshot.Take_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#ScreenshotTakeRequest'>ScreenshotTakeRequest</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Screenshot.Take_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#ScreenshotTakeResponse'>ScreenshotTakeResponse</a></code>
-            </td>
-        </tr>
-</table>
-
 
 ## **STRUCTS**
 
 ### Allocator_RegisterBufferCollection_Response  {#Allocator_RegisterBufferCollection_Response data-text="Allocator_RegisterBufferCollection_Response"}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=108)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=83)*
 
 &lt;EMPTY&gt;
 
@@ -1773,22 +1639,6 @@ successful call to GetNextFrame can be made.</p>
         </tr>
 </table>
 
-### ScreenshotFormat [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ScreenshotFormat data-text="ScreenshotFormat"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=11)*
-<p>The different formats of Screenshot that can be requested.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ScreenshotFormat.BGRA_RAW">
-<td><h3 id="ScreenshotFormat.BGRA_RAW" class="add-link hide-from-toc">BGRA_RAW</h3></td>
-            <td><code>0</code></td>
-            <td><p>The default format, requesting a tightly packed pixel data with 32 bit BGRA pixels.</p>
-</td>
-        </tr>
-</table>
-
 
 ## **TABLES**
 
@@ -2028,7 +1878,7 @@ to the client about when it is safe to reuse shared buffers.</p>
 ### RegisterBufferCollectionArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegisterBufferCollectionArgs data-text="RegisterBufferCollectionArgs"}
 
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=52)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=40)*
 <p>The table of arguments for <a class='link' href='#RegisterBufferCollection'>RegisterBufferCollection</a>. Note that some
 fields below are REQUIRED.</p>
 
@@ -2076,21 +1926,7 @@ are released.</p>
 coming with their own unique constraints.</p>
 <p>This field is OPTIONAL. If <code>usage</code> is omitted it will be treated as if
 it has the DEFAULT option.</p>
-<h1>Deprecation</h1>
-<p>This arg is deprecated at API version 9 with addition of |usages|.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div></td>
-        </tr>
-        <tr id="RegisterBufferCollectionArgs.usages">
-<td><h3 id="RegisterBufferCollectionArgs.usages" class="add-link hide-from-toc">4</h3></td>
-            <td><code>usages</code></td>
-            <td>
-                <code><a class='link' href='#RegisterBufferCollectionUsages'>RegisterBufferCollectionUsages</a></code>
-            </td>
-            <td><p>The client can register a buffer collection for various uses and has the ability to
-combine usages if multiple are needed.</p>
-<p>This field is OPTIONAL. If <code>usages</code> is omitted it will be treated as if
-it has only the DEFAULT option.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
+</td>
         </tr>
 </table>
 
@@ -2138,58 +1974,6 @@ Allocator. Required.</p>
             </td>
             <td><p>The rotation to be applied to the stream of images. Optional; if absent no rotation is
 applied.</p>
-</td>
-        </tr>
-</table>
-
-### ScreenshotTakeRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotTakeRequest data-text="ScreenshotTakeRequest"}
-
-
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=32)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ScreenshotTakeRequest.format">
-<td><h3 id="ScreenshotTakeRequest.format" class="add-link hide-from-toc">1</h3></td>
-            <td><code>format</code></td>
-            <td>
-                <code><a class='link' href='#ScreenshotFormat'>ScreenshotFormat</a></code>
-            </td>
-            <td><p>Format of the requested screenshot.</p>
-</td>
-        </tr>
-</table>
-
-### ScreenshotTakeResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotTakeResponse data-text="ScreenshotTakeResponse"}
-
-
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=35)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="ScreenshotTakeResponse.vmo">
-<td><h3 id="ScreenshotTakeResponse.vmo" class="add-link hide-from-toc">1</h3></td>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-            <td><p>CPU mappable read-only VMO that contains screenshot data. The server owns the VMO and
-may reuse for the next <a class='link' href='#Take'>Take</a>. The VMO is guaranteed to be accessible after mapping.
-In some allocations, VMO::read() might not be available, i.e. on emulator.</p>
-<p>Basic usage: After the client receives a VMO handle, to ensure data stability, it should
-finish reading the VMO before calling <a class='link' href='#Take'>Take</a> again. When finished reading, the client
-should drop the VMO handle.</p>
-<p>Advanced usage: To edit the data, or to persist it beyond the next <a class='link' href='#Take'>Take</a> call, the
-client should copy the data to a private VMO.</p>
-</td>
-        </tr>
-        <tr id="ScreenshotTakeResponse.size">
-<td><h3 id="ScreenshotTakeResponse.size" class="add-link hide-from-toc">2</h3></td>
-            <td><code>size</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
-            </td>
-            <td><p>Size of the screenshot in pixels.</p>
 </td>
         </tr>
 </table>
@@ -2274,7 +2058,7 @@ LayoutInfo.</p>
 ## **UNIONS**
 
 ### Allocator_RegisterBufferCollection_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Allocator_RegisterBufferCollection_Result data-text="Allocator_RegisterBufferCollection_Result"}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=108)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=83)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Allocator_RegisterBufferCollection_Result.response">
@@ -2361,31 +2145,6 @@ LayoutInfo.</p>
         </tr>
 </table>
 
-
-## **BITS**
-
-### RegisterBufferCollectionUsages [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RegisterBufferCollectionUsages}
-Type: <code>uint16</code>
-
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=40)*
-<p>The possible usages for a registered buffer collection. Can be a combination of options.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="RegisterBufferCollectionUsages.DEFAULT">
-<td><h3 id="RegisterBufferCollectionUsages.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
-            <td>1</td>
-            <td><p>The specified buffer collection can be used for Flatland and GFX image creation.</p>
-<p>See <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.CreateImage'>Flatland.CreateImage</a> for more.</p>
-</td>
-        </tr>
-        <tr id="RegisterBufferCollectionUsages.SCREENSHOT">
-<td><h3 id="RegisterBufferCollectionUsages.SCREENSHOT" class="add-link hide-from-toc">SCREENSHOT</h3></td>
-            <td>2</td>
-            <td><p>The specified buffer collection can be used for screenshotting purposes.</p>
-</td>
-        </tr>
-</table>
 
 
 ## **CONSTANTS**

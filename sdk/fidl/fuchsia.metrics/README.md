@@ -14,12 +14,12 @@ logging the event.</p>
 project. Then you log Events as they occur, using the Log*() methods on it.</p>
 <p>The default implementation of this service in Fuchsia is Cobalt. For more
 details on how to use these interfaces with Cobalt, see README.md.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## MetricEventLogger {#MetricEventLogger}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=104)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=110)*
 <p>A logger for events that are associated with one project's metrics.</p>
 
 ### LogCustomEvent {#MetricEventLogger.LogCustomEvent}
@@ -54,9 +54,9 @@ be consistent with the dimensions declared in the metric definition.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#MetricEventLogger_LogCustomEvent_Result'>MetricEventLogger_LogCustomEvent_Result</a></code>
+                <code><a class='link' href='#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -100,9 +100,9 @@ based on these parameters.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#MetricEventLogger_LogInteger_Result'>MetricEventLogger_LogInteger_Result</a></code>
+                <code><a class='link' href='#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -146,9 +146,9 @@ based on these parameters.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#MetricEventLogger_LogIntegerHistogram_Result'>MetricEventLogger_LogIntegerHistogram_Result</a></code>
+                <code><a class='link' href='#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -176,9 +176,9 @@ at once.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#MetricEventLogger_LogMetricEvents_Result'>MetricEventLogger_LogMetricEvents_Result</a></code>
+                <code><a class='link' href='#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -223,9 +223,9 @@ based on these parameters.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#MetricEventLogger_LogOccurrence_Result'>MetricEventLogger_LogOccurrence_Result</a></code>
+                <code><a class='link' href='#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -269,15 +269,15 @@ these parameters.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#MetricEventLogger_LogString_Result'>MetricEventLogger_LogString_Result</a></code>
+                <code><a class='link' href='#Status'>Status</a></code>
             </td>
         </tr>
 </table>
 
 ## MetricEventLoggerFactory {#MetricEventLoggerFactory}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=72)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=74)*
 <p>A factory that is used to create a MetricEventLogger for a specific project.</p>
 
 ### CreateMetricEventLogger {#MetricEventLoggerFactory.CreateMetricEventLogger}
@@ -308,9 +308,9 @@ these parameters.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#MetricEventLoggerFactory_CreateMetricEventLogger_Result'>MetricEventLoggerFactory_CreateMetricEventLogger_Result</a></code>
+                <code><a class='link' href='#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -354,9 +354,9 @@ using this interface.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>result</code></td>
+            <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Result'>MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Result</a></code>
+                <code><a class='link' href='#Status'>Status</a></code>
             </td>
         </tr>
 </table>
@@ -365,7 +365,7 @@ using this interface.</p>
 ## **STRUCTS**
 
 ### CustomEventValue  {#CustomEventValue data-text="CustomEventValue"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=215)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=233)*
 <p>A value for a custom event. This is used by the method LogCustomEvent().</p>
 
 <table>
@@ -391,7 +391,7 @@ using this interface.</p>
 </table>
 
 ### HistogramBucket  {#HistogramBucket data-text="HistogramBucket"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=232)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=250)*
 <p>One bucket of a histogram, used by the method LogIntegerHistogram.</p>
 
 <table>
@@ -419,7 +419,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
 </table>
 
 ### MetricEvent  {#MetricEvent data-text="MetricEvent"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=186)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=204)*
 <p>A specification of an event that occurred to be passed to LogMetricEvents().</p>
 
 <table>
@@ -454,84 +454,49 @@ dimensions.</p>
         </tr>
 </table>
 
-### MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Response  {#MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Response data-text="MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Response"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=91)*
-
-&lt;EMPTY&gt;
-
-### MetricEventLoggerFactory_CreateMetricEventLogger_Response  {#MetricEventLoggerFactory_CreateMetricEventLogger_Response data-text="MetricEventLoggerFactory_CreateMetricEventLogger_Response"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=77)*
-
-&lt;EMPTY&gt;
-
-### MetricEventLogger_LogCustomEvent_Response  {#MetricEventLogger_LogCustomEvent_Response data-text="MetricEventLogger_LogCustomEvent_Response"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=182)*
-
-&lt;EMPTY&gt;
-
-### MetricEventLogger_LogIntegerHistogram_Response  {#MetricEventLogger_LogIntegerHistogram_Response data-text="MetricEventLogger_LogIntegerHistogram_Response"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=149)*
-
-&lt;EMPTY&gt;
-
-### MetricEventLogger_LogInteger_Response  {#MetricEventLogger_LogInteger_Response data-text="MetricEventLogger_LogInteger_Response"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=134)*
-
-&lt;EMPTY&gt;
-
-### MetricEventLogger_LogMetricEvents_Response  {#MetricEventLogger_LogMetricEvents_Response data-text="MetricEventLogger_LogMetricEvents_Response"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=170)*
-
-&lt;EMPTY&gt;
-
-### MetricEventLogger_LogOccurrence_Response  {#MetricEventLogger_LogOccurrence_Response data-text="MetricEventLogger_LogOccurrence_Response"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=119)*
-
-&lt;EMPTY&gt;
-
-### MetricEventLogger_LogString_Response  {#MetricEventLogger_LogString_Response data-text="MetricEventLogger_LogString_Response"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=164)*
-
-&lt;EMPTY&gt;
-
 
 ## **ENUMS**
 
-### Error [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Error data-text="Error"}
+### Status [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Status data-text="Status"}
 Type: <code>int32</code>
 
 *Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=40)*
-<p>Error codes for MetricEventLogger operations.</p>
+<p>Response codes for MetricEventLogger operations.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="Error.INVALID_ARGUMENTS">
-<td><h3 id="Error.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
+        <tr id="Status.OK">
+<td><h3 id="Status.OK" class="add-link hide-from-toc">OK</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="Status.INVALID_ARGUMENTS">
+<td><h3 id="Status.INVALID_ARGUMENTS" class="add-link hide-from-toc">INVALID_ARGUMENTS</h3></td>
             <td><code>1</code></td>
             <td><p>For example, the supplied metric id is invalid.</p>
 </td>
         </tr>
-        <tr id="Error.EVENT_TOO_BIG">
-<td><h3 id="Error.EVENT_TOO_BIG" class="add-link hide-from-toc">EVENT_TOO_BIG</h3></td>
+        <tr id="Status.EVENT_TOO_BIG">
+<td><h3 id="Status.EVENT_TOO_BIG" class="add-link hide-from-toc">EVENT_TOO_BIG</h3></td>
             <td><code>2</code></td>
             <td><p>An attempt was made to log an Event whose serialized size exceeds
 MAX_BYTES_PER_EVENT.</p>
 </td>
         </tr>
-        <tr id="Error.BUFFER_FULL">
-<td><h3 id="Error.BUFFER_FULL" class="add-link hide-from-toc">BUFFER_FULL</h3></td>
+        <tr id="Status.BUFFER_FULL">
+<td><h3 id="Status.BUFFER_FULL" class="add-link hide-from-toc">BUFFER_FULL</h3></td>
             <td><code>3</code></td>
             <td><p>The logger's local buffer is temporarily full and cannot handle any more
 Events at this time. Try again later. This condition should be rare.</p>
 </td>
         </tr>
-        <tr id="Error.SHUT_DOWN">
-<td><h3 id="Error.SHUT_DOWN" class="add-link hide-from-toc">SHUT_DOWN</h3></td>
+        <tr id="Status.SHUT_DOWN">
+<td><h3 id="Status.SHUT_DOWN" class="add-link hide-from-toc">SHUT_DOWN</h3></td>
             <td><code>4</code></td>
             <td></td>
         </tr>
-        <tr id="Error.INTERNAL_ERROR">
-<td><h3 id="Error.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
+        <tr id="Status.INTERNAL_ERROR">
+<td><h3 id="Status.INTERNAL_ERROR" class="add-link hide-from-toc">INTERNAL_ERROR</h3></td>
             <td><code>-1</code></td>
             <td><p>Catch-all for unexpected errors.</p>
 </td>
@@ -544,7 +509,7 @@ Events at this time. Try again later. This condition should be rare.</p>
 ### ProjectSpec  {#ProjectSpec data-text="ProjectSpec"}
 
 
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=61)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=63)*
 <p>A specification identifying a project to log events for.</p>
 
 <table>
@@ -573,184 +538,8 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
 
 ## **UNIONS**
 
-### MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Result data-text="MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Result"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=91)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Result.response">
-<td><h3 id="MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Response'>MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Result.err">
-<td><h3 id="MetricEventLoggerFactory_CreateMetricEventLoggerWithExperiments_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### MetricEventLoggerFactory_CreateMetricEventLogger_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventLoggerFactory_CreateMetricEventLogger_Result data-text="MetricEventLoggerFactory_CreateMetricEventLogger_Result"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=77)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MetricEventLoggerFactory_CreateMetricEventLogger_Result.response">
-<td><h3 id="MetricEventLoggerFactory_CreateMetricEventLogger_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MetricEventLoggerFactory_CreateMetricEventLogger_Response'>MetricEventLoggerFactory_CreateMetricEventLogger_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="MetricEventLoggerFactory_CreateMetricEventLogger_Result.err">
-<td><h3 id="MetricEventLoggerFactory_CreateMetricEventLogger_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### MetricEventLogger_LogCustomEvent_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventLogger_LogCustomEvent_Result data-text="MetricEventLogger_LogCustomEvent_Result"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=182)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MetricEventLogger_LogCustomEvent_Result.response">
-<td><h3 id="MetricEventLogger_LogCustomEvent_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MetricEventLogger_LogCustomEvent_Response'>MetricEventLogger_LogCustomEvent_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="MetricEventLogger_LogCustomEvent_Result.err">
-<td><h3 id="MetricEventLogger_LogCustomEvent_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### MetricEventLogger_LogIntegerHistogram_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventLogger_LogIntegerHistogram_Result data-text="MetricEventLogger_LogIntegerHistogram_Result"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=149)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MetricEventLogger_LogIntegerHistogram_Result.response">
-<td><h3 id="MetricEventLogger_LogIntegerHistogram_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MetricEventLogger_LogIntegerHistogram_Response'>MetricEventLogger_LogIntegerHistogram_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="MetricEventLogger_LogIntegerHistogram_Result.err">
-<td><h3 id="MetricEventLogger_LogIntegerHistogram_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### MetricEventLogger_LogInteger_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventLogger_LogInteger_Result data-text="MetricEventLogger_LogInteger_Result"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=134)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MetricEventLogger_LogInteger_Result.response">
-<td><h3 id="MetricEventLogger_LogInteger_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MetricEventLogger_LogInteger_Response'>MetricEventLogger_LogInteger_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="MetricEventLogger_LogInteger_Result.err">
-<td><h3 id="MetricEventLogger_LogInteger_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### MetricEventLogger_LogMetricEvents_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventLogger_LogMetricEvents_Result data-text="MetricEventLogger_LogMetricEvents_Result"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=170)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MetricEventLogger_LogMetricEvents_Result.response">
-<td><h3 id="MetricEventLogger_LogMetricEvents_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MetricEventLogger_LogMetricEvents_Response'>MetricEventLogger_LogMetricEvents_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="MetricEventLogger_LogMetricEvents_Result.err">
-<td><h3 id="MetricEventLogger_LogMetricEvents_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### MetricEventLogger_LogOccurrence_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventLogger_LogOccurrence_Result data-text="MetricEventLogger_LogOccurrence_Result"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=119)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MetricEventLogger_LogOccurrence_Result.response">
-<td><h3 id="MetricEventLogger_LogOccurrence_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MetricEventLogger_LogOccurrence_Response'>MetricEventLogger_LogOccurrence_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="MetricEventLogger_LogOccurrence_Result.err">
-<td><h3 id="MetricEventLogger_LogOccurrence_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### MetricEventLogger_LogString_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventLogger_LogString_Result data-text="MetricEventLogger_LogString_Result"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=164)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MetricEventLogger_LogString_Result.response">
-<td><h3 id="MetricEventLogger_LogString_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MetricEventLogger_LogString_Response'>MetricEventLogger_LogString_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="MetricEventLogger_LogString_Result.err">
-<td><h3 id="MetricEventLogger_LogString_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### MetricEventPayload [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventPayload data-text="MetricEventPayload"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=199)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=217)*
 <p>The variadic part of a MetricEvent.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -794,7 +583,7 @@ LogIntegerHistogram().</p>
 </table>
 
 ### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=224)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=242)*
 <p>A custom event value that may be a string, int, double, or index.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -900,7 +689,7 @@ event.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="event_vector">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=97">event_vector</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=103">event_vector</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_METRIC_DIMENSIONS'>MAX_METRIC_DIMENSIONS</a></code>]</td>
             <td><p>A vector of event codes. When used in one of the Log*() calls below,
@@ -909,7 +698,7 @@ metric_id is supplied, or else the call will return INVALID_ARGUMENTS.</p>
 </td>
         </tr>
         <tr id="integer_histogram">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=101">integer_histogram</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=107">integer_histogram</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_HISTOGRAM_BUCKETS'>MAX_HISTOGRAM_BUCKETS</a></code>]</td>
             <td><p>A histogram that assigns a count to each of several integer ranges.

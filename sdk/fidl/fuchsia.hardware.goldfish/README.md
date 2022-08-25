@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.hardware.goldfish
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## AddressSpaceChildDriver {#AddressSpaceChildDriver}
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=75)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=74)*
 
 ### AllocateBlock {#AddressSpaceChildDriver.AllocateBlock}
 
@@ -192,7 +192,7 @@ claimed region in the current connection. Otherwise,
 </table>
 
 ## AddressSpaceDevice {#AddressSpaceDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=36)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=35)*
 <p>State
 The driver consists of three main pieces of state:</p>
 <ol>
@@ -719,7 +719,7 @@ TODO(fxbug.dev/6547): Unify <code>device</code> and <code>pipe</code>.</p>
 
 
 ## SyncDevice {#SyncDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl;l=17)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl;l=16)*
 <p>Goldfish sync device provides a simple and lightweight path to let
 device (or &quot;host&quot;) run specific commands (mostly graphics-related, such as
 waiting on GPU command completion) triggered by Fuchsia (or &quot;guest&quot;) and
@@ -753,7 +753,7 @@ time.</p>
 &lt;EMPTY&gt;
 
 ## SyncTimeline {#SyncTimeline}
-*Defined in [fuchsia.hardware.goldfish/goldfish_sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl;l=33)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl;l=32)*
 <p>Timelines can run &quot;guest-&gt;host&quot; commands and notifies Fuchsia once a
 command finishes executing.</p>
 <p>The SyncTimeline should be kept alive until both the timeline connection
@@ -794,7 +794,7 @@ Once the command ends, <code>event</code> will signal its peer.</p>
 ## **STRUCTS**
 
 ### AddressSpaceChildDriverPingMessage  {#AddressSpaceChildDriverPingMessage data-text="AddressSpaceChildDriverPingMessage"}
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=65)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=64)*
 <p>Child driver protocol</p>
 <p>By default, creating connection to the driver does not associate any child
 driver with the connection.</p>

@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.wlan.common
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 
 ## **STRUCTS**
@@ -322,7 +322,7 @@ See IEEE 802.11-2016 4.5.5, 11.8, and 11.9.</p>
 </table>
 
 ### WlanTxStatus  {#WlanTxStatus data-text="WlanTxStatus"}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=175)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=191)*
 <p>TX status reports are used by the Minstrel rate selection algorithm
 Tests should use the default value in //src/connectivity/wlan/testing/hw-sim/src/lib.rs</p>
 
@@ -358,7 +358,7 @@ WLAN_TX_VECTOR_IDX_INVALID indicates no more entries.</p>
 </table>
 
 ### WlanTxStatusEntry  {#WlanTxStatusEntry data-text="WlanTxStatusEntry"}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=158)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=174)*
 <p>One entry in a WlanTxStatus report. Indicates a number of attempted transmissions on
 a particular tx vector, but does not imply successful transmission.</p>
 
@@ -446,10 +446,72 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
+### DriverFeature [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DriverFeature data-text="DriverFeature"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=130)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="DriverFeature.SCAN_OFFLOAD">
+<td><h3 id="DriverFeature.SCAN_OFFLOAD" class="add-link hide-from-toc">SCAN_OFFLOAD</h3></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr>
+        <tr id="DriverFeature.RATE_SELECTION">
+<td><h3 id="DriverFeature.RATE_SELECTION" class="add-link hide-from-toc">RATE_SELECTION</h3></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr>
+        <tr id="DriverFeature.SYNTH">
+<td><h3 id="DriverFeature.SYNTH" class="add-link hide-from-toc">SYNTH</h3></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr>
+        <tr id="DriverFeature.TX_STATUS_REPORT">
+<td><h3 id="DriverFeature.TX_STATUS_REPORT" class="add-link hide-from-toc">TX_STATUS_REPORT</h3></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr>
+        <tr id="DriverFeature.DFS">
+<td><h3 id="DriverFeature.DFS" class="add-link hide-from-toc">DFS</h3></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr>
+        <tr id="DriverFeature.PROBE_RESP_OFFLOAD">
+<td><h3 id="DriverFeature.PROBE_RESP_OFFLOAD" class="add-link hide-from-toc">PROBE_RESP_OFFLOAD</h3></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr>
+        <tr id="DriverFeature.SAE_SME_AUTH">
+<td><h3 id="DriverFeature.SAE_SME_AUTH" class="add-link hide-from-toc">SAE_SME_AUTH</h3></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr>
+        <tr id="DriverFeature.SAE_DRIVER_AUTH">
+<td><h3 id="DriverFeature.SAE_DRIVER_AUTH" class="add-link hide-from-toc">SAE_DRIVER_AUTH</h3></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr>
+        <tr id="DriverFeature.MFP">
+<td><h3 id="DriverFeature.MFP" class="add-link hide-from-toc">MFP</h3></td>
+            <td><code>8</code></td>
+            <td><p>Indicates support for management frame protection and IGTK.</p>
+</td>
+        </tr>
+        <tr id="DriverFeature.TEMP_SOFTMAC">
+<td><h3 id="DriverFeature.TEMP_SOFTMAC" class="add-link hide-from-toc">TEMP_SOFTMAC</h3></td>
+            <td><code>2718281828</code></td>
+            <td><p>Temporary feature flag for driver to indicate this iface a SoftMAC device.
+TODO(fxbug.dev/41640): Remove this flag once FullMAC drivers no longer use SME.</p>
+</td>
+        </tr>
+</table>
+
 ### GuardInterval [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GuardInterval data-text="GuardInterval"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=132)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=148)*
 <p>HT and VHT guard interval.
 See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
 
@@ -490,7 +552,7 @@ Type: <code>uint8</code>
 ### PowerSaveType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PowerSaveType data-text="PowerSaveType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=140)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=156)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -719,7 +781,7 @@ Supports rates of up to 9.6 Gbps (whew!)</p>
 ### WlanSoftmacHardwareCapabilityBit [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanSoftmacHardwareCapabilityBit data-text="WlanSoftmacHardwareCapabilityBit"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=184)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=200)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -762,7 +824,7 @@ Type: <code>uint32</code>
 ### WlanTxResult [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WlanTxResult data-text="WlanTxResult"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=166)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=182)*
 <p>Outcome of a packet transmission.</p>
 
 <table>
@@ -820,7 +882,7 @@ PHY entities.</p>
 </td>
         </tr>
         <tr id="WLAN_TX_STATUS_MAX_ENTRY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=154">WLAN_TX_STATUS_MAX_ENTRY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=170">WLAN_TX_STATUS_MAX_ENTRY</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -828,7 +890,7 @@ PHY entities.</p>
             <td></td>
         </tr>
         <tr id="WLAN_TX_VECTOR_IDX_INVALID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=152">WLAN_TX_VECTOR_IDX_INVALID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=168">WLAN_TX_VECTOR_IDX_INVALID</a></td>
                 <td>
                     <code>0</code>
                 </td>
@@ -842,7 +904,7 @@ PHY entities.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="WlanSoftmacHardwareCapability">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=208">WlanSoftmacHardwareCapability</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=224">WlanSoftmacHardwareCapability</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

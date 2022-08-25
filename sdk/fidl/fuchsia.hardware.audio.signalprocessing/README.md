@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.hardware.audio.signalprocessing
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
@@ -38,7 +38,7 @@ improved clarity.</p>
 
 
 ## Reader {#Reader}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=218)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=208)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
 
@@ -126,7 +126,7 @@ changes from what was most recently reported for that <code>processing_element_i
 </table>
 
 ## SignalProcessing {#SignalProcessing}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=167)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=157)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
 
@@ -311,7 +311,7 @@ changes from what was most recently reported for that <code>processing_element_i
 ## **STRUCTS**
 
 ### EdgePair  {#EdgePair data-text="EdgePair"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=146)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=136)*
 <p>Edge pairs between processing elements used to define ordering in processing elements
 arrangements.</p>
 
@@ -336,7 +336,7 @@ arrangements.</p>
 </table>
 
 ### Reader_GetElements_Response  {#Reader_GetElements_Response data-text="Reader_GetElements_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=221)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=211)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -351,7 +351,7 @@ arrangements.</p>
 </table>
 
 ### Reader_GetTopologies_Response  {#Reader_GetTopologies_Response data-text="Reader_GetTopologies_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=244)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=234)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -366,12 +366,12 @@ arrangements.</p>
 </table>
 
 ### SignalProcessing_SetElementState_Response  {#SignalProcessing_SetElementState_Response data-text="SignalProcessing_SetElementState_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=200)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=190)*
 
 &lt;EMPTY&gt;
 
 ### SignalProcessing_SetTopology_Response  {#SignalProcessing_SetTopology_Response data-text="SignalProcessing_SetTopology_Response"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=213)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=203)*
 
 &lt;EMPTY&gt;
 
@@ -381,7 +381,7 @@ arrangements.</p>
 ### ElementType [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ElementType data-text="ElementType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=17)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=15)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -424,10 +424,12 @@ Automatically maintains a signal level below a level specified.
 Input below the level is unaffected, and peaks above the level are attenuated.</p>
 </td>
         </tr>
-        <tr id="ElementType.DYNAMICS">
-<td><h3 id="ElementType.DYNAMICS" class="add-link hide-from-toc">DYNAMICS</h3></td>
+        <tr id="ElementType.DYNAMIC_RANGE_COMPRESSION">
+<td><h3 id="ElementType.DYNAMIC_RANGE_COMPRESSION" class="add-link hide-from-toc">DYNAMIC_RANGE_COMPRESSION</h3></td>
             <td><code>7</code></td>
-            <td><p>Alters the dynamic range of the signal, e.g. dynamic range compression.</p>
+            <td><p>Dynamic Range Compression.
+Reduces the dynamic range by lowering higher signal levels and increasing lower signal
+levels.</p>
 </td>
         </tr>
         <tr id="ElementType.MUTE">
@@ -552,307 +554,13 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
-### LevelType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LevelType data-text="LevelType"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=11)*
-<p>Level type.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="LevelType.PEAK">
-<td><h3 id="LevelType.PEAK" class="add-link hide-from-toc">PEAK</h3></td>
-            <td><code>1</code></td>
-            <td><p>Level Gain specified as peak.</p>
-</td>
-        </tr>
-        <tr id="LevelType.RMS">
-<td><h3 id="LevelType.RMS" class="add-link hide-from-toc">RMS</h3></td>
-            <td><code>2</code></td>
-            <td><p>Level specified as RMS.</p>
-</td>
-        </tr>
-</table>
-
-### ThresholdType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ThresholdType data-text="ThresholdType"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=20)*
-<p>Threshold type.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="ThresholdType.ABOVE">
-<td><h3 id="ThresholdType.ABOVE" class="add-link hide-from-toc">ABOVE</h3></td>
-            <td><code>1</code></td>
-            <td><p>Apply dynamics processing above the threshold.</p>
-</td>
-        </tr>
-        <tr id="ThresholdType.BELOW">
-<td><h3 id="ThresholdType.BELOW" class="add-link hide-from-toc">BELOW</h3></td>
-            <td><code>2</code></td>
-            <td><p>Apply dynamics processing below the threshold.</p>
-</td>
-        </tr>
-</table>
-
 
 ## **TABLES**
-
-### Dynamics  {#Dynamics data-text="Dynamics"}
-
-
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=69)*
-<p>Parameters for an <code>Element</code> with <code>type</code> equal to <code>DYNAMICS</code>.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="Dynamics.bands">
-<td><h3 id="Dynamics.bands" class="add-link hide-from-toc">1</h3></td>
-            <td><code>bands</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#DynamicsBand'>DynamicsBand</a>&gt;[64]</code>
-            </td>
-            <td><p><code>Dynamics</code> elements in this protocol may support multiple bands, each
-specifying a number of parameters in <code>DynamicsElementState</code> that can be changed
-with <code>SetElement</code>.
-The number of elements of the <code>bands</code> vector determines the number of bands supported by
-this processing element.</p>
-</td>
-        </tr>
-        <tr id="Dynamics.supported_controls">
-<td><h3 id="Dynamics.supported_controls" class="add-link hide-from-toc">2</h3></td>
-            <td><code>supported_controls</code></td>
-            <td>
-                <code><a class='link' href='#DynamicsSupportedControls'>DynamicsSupportedControls</a></code>
-            </td>
-            <td><p>The controls supported by this processing element.</p>
-</td>
-        </tr>
-</table>
-
-### DynamicsBand  {#DynamicsBand data-text="DynamicsBand"}
-
-
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=29)*
-<p>Parameters for a <code>Dynamics</code> element band.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="DynamicsBand.id">
-<td><h3 id="DynamicsBand.id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Unique ID for this band, only required to be unique within the corresponding
-<code>Element</code>, and valid until the channel associated with the <code>SignalProcessing</code>
-protocol is closed. Required.</p>
-</td>
-        </tr>
-</table>
-
-### DynamicsBandState  {#DynamicsBandState data-text="DynamicsBandState"}
-
-
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=84)*
-<p>State for a single band within an <code>Element</code> with <code>type</code> equal to <code>DYNAMICS</code>.
-Servers may include control band fields even if the values are not able to be changed by the
-client (i.e. the bits are not set in <code>supported_controls</code>).</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="DynamicsBandState.id">
-<td><h3 id="DynamicsBandState.id" class="add-link hide-from-toc">1</h3></td>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Unique ID for the band. Must match one of the <code>id</code>s specified in
-<code>Dynamics</code> <code>bands</code>. Required.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.min_frequency">
-<td><h3 id="DynamicsBandState.min_frequency" class="add-link hide-from-toc">2</h3></td>
-            <td><code>min_frequency</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Minimum frequency for the band in Hz. Required.
-This field could be 0, for instance for single band dynamics processing to specify
-(together with max_frequency) that the band is full range.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.max_frequency">
-<td><h3 id="DynamicsBandState.max_frequency" class="add-link hide-from-toc">3</h3></td>
-            <td><code>max_frequency</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Maximum frequency for the band in Hz. Required.
-This field could be the Nyquist frequency, for instance for single band dynamics
-processing to specify (together with min_frequency) that the band is full range.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.threshold_db">
-<td><h3 id="DynamicsBandState.threshold_db" class="add-link hide-from-toc">4</h3></td>
-            <td><code>threshold_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>The value beyond which the dynamics main processing starts (subject to the
-<code>knee_width_db</code>), in input dB. Required.
-Some signal processing like <code>input_gain</code> and <code>output_gain</code> are not affected by this value.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.threshold_type">
-<td><h3 id="DynamicsBandState.threshold_type" class="add-link hide-from-toc">5</h3></td>
-            <td><code>threshold_type</code></td>
-            <td>
-                <code><a class='link' href='#ThresholdType'>ThresholdType</a></code>
-            </td>
-            <td><p>Dynamics processing is applied <code>ABOVE</code> or <code>BELOW</code> the threshold. Required for a server.
-A client must not include this field in a <code>SetElement</code> if
-<code>DynamicsSupportedControls.THRESHOLD_TYPE</code> is not set in <code>supported_controls</code>.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.ratio">
-<td><h3 id="DynamicsBandState.ratio" class="add-link hide-from-toc">6</h3></td>
-            <td><code>ratio</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>The input-to-output dB ratio above or below (see <code>threshold_type</code>) the knee region.
-Required.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.knee_width_db">
-<td><h3 id="DynamicsBandState.knee_width_db" class="add-link hide-from-toc">7</h3></td>
-            <td><code>knee_width_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>The width of the knee region, in input dB. Optional.
-If not included, the width of the knee region is unspecified.
-A value of zero is a &quot;hard&quot; knee; larger values lead to &quot;softer&quot; knees.
-This knee is centered on <code>threshold_db</code>.
-A client must not include this field in a <code>SetElement</code> if
-<code>DynamicsSupportedControls.KNEE_WIDTH</code> is not set in <code>supported_controls</code>.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.attack">
-<td><h3 id="DynamicsBandState.attack" class="add-link hide-from-toc">8</h3></td>
-            <td><code>attack</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-            <td><p>Attack time. Optional.
-If not included, the attack time is unspecified.
-A client must not include this field in a <code>SetElement</code> if
-<code>DynamicsSupportedControls.ATTACK</code> is not set in <code>supported_controls</code>.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.release">
-<td><h3 id="DynamicsBandState.release" class="add-link hide-from-toc">9</h3></td>
-            <td><code>release</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-            <td><p>Release time. Optional.
-If not included, the release time is unspecified.
-A client must not include this field in a <code>SetElement</code> if
-<code>DynamicsSupportedControls.RELEASE</code> is not set in <code>supported_controls</code>.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.output_gain_db">
-<td><h3 id="DynamicsBandState.output_gain_db" class="add-link hide-from-toc">10</h3></td>
-            <td><code>output_gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Output (a.k.a. make up or post) gain value in dB. Optional.
-If not included, the output gain is unspecified.
-A client must not include this field in a <code>SetElement</code> if
-<code>DynamicsSupportedControls.OUTPUT_GAIN</code> is not set in <code>supported_controls</code>.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.input_gain_db">
-<td><h3 id="DynamicsBandState.input_gain_db" class="add-link hide-from-toc">11</h3></td>
-            <td><code>input_gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>input (a.k.a. pre) gain value in dB. Optional.
-If not included, the input gain is unspecified.
-A client must not include this field in a <code>SetElement</code> if
-<code>DynamicsSupportedControls.INPUT_GAIN</code> is not set in <code>supported_controls</code>.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.level_type">
-<td><h3 id="DynamicsBandState.level_type" class="add-link hide-from-toc">12</h3></td>
-            <td><code>level_type</code></td>
-            <td>
-                <code><a class='link' href='#LevelType'>LevelType</a></code>
-            </td>
-            <td><p>Level type (peak or RMS). Optional.
-If not included, the level type is unspecified.
-A client must not include this field in a <code>SetElement</code> if
-<code>DynamicsSupportedControls.LEVEL_TYPE</code> is not set in <code>supported_controls</code>.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.lookahead">
-<td><h3 id="DynamicsBandState.lookahead" class="add-link hide-from-toc">13</h3></td>
-            <td><code>lookahead</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-            <td><p>Look-ahead time. Optional.
-If not included, the look-ahead time is unspecified.
-A client must not include this field in a <code>SetElement</code> if
-<code>DynamicsSupportedControls.LOOKAHEAD</code> is not set in <code>supported_controls</code>.</p>
-</td>
-        </tr>
-        <tr id="DynamicsBandState.linked_channels">
-<td><h3 id="DynamicsBandState.linked_channels" class="add-link hide-from-toc">14</h3></td>
-            <td><code>linked_channels</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Linked channels (a.k.a. Stereo linked for 2-channel systems). Optional.
-If not included, the linked channels option is unspecified.
-If true, the dynamics response is applied to all channels.
-If false, each channel has its own dynamics response.
-A client must not include this field in a <code>SetElement</code> if
-<code>DynamicsSupportedControls.LINKED_CHANNELS</code> is not set in <code>supported_controls</code>.</p>
-</td>
-        </tr>
-</table>
-
-### DynamicsElementState  {#DynamicsElementState data-text="DynamicsElementState"}
-
-
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=167)*
-<p>State for an <code>Element</code> with <code>type</code> equal to <code>DYNAMICS</code>.</p>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="DynamicsElementState.band_states">
-<td><h3 id="DynamicsElementState.band_states" class="add-link hide-from-toc">1</h3></td>
-            <td><code>band_states</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#DynamicsBandState'>DynamicsBandState</a>&gt;[64]</code>
-            </td>
-            <td><p>Each id must match an id from <code>Dynamics.bands</code> and ids cannot be repeated.
-<code>bands_state</code> must have at least one element.
-The bands controlled by <code>bands_state</code> are determined by each <code>band.id</code>.</p>
-</td>
-        </tr>
-</table>
 
 ### Element  {#Element data-text="Element"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=78)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=75)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -910,7 +618,7 @@ If not included or false, the processing element is always enabled.</p>
 ### ElementState  {#ElementState data-text="ElementState"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=117)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=111)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -951,15 +659,6 @@ enabled. This field must not be present in a <code>SetElementState</code> <code>
 the latency can't be set by a client, it can only provided by the server in a
 <code>WatchElementState</code> reply.</p>
 </td>
-        </tr>
-        <tr id="ElementState.vendor_specific_data">
-<td><h3 id="ElementState.vendor_specific_data" class="add-link hide-from-toc">4</h3></td>
-            <td><code>vendor_specific_data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[4096]</code>
-            </td>
-            <td><p>If included, an opaque object of octets for exchanging vendor specific information.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
         </tr>
 </table>
 
@@ -1252,7 +951,7 @@ Required.</p>
 ### Topology  {#Topology data-text="Topology"}
 
 
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=152)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=142)*
 <p>A <code>Topology</code> specifies one way processing elements are arranged within the hardware.</p>
 
 <table>
@@ -1306,7 +1005,7 @@ Required.</p>
 ## **UNIONS**
 
 ### Latency [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Latency data-text="Latency"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=70)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=67)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Latency.latency_time">
@@ -1330,7 +1029,7 @@ Required.</p>
 </table>
 
 ### Reader_GetElements_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetElements_Result data-text="Reader_GetElements_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=221)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=211)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetElements_Result.response">
@@ -1352,7 +1051,7 @@ Required.</p>
 </table>
 
 ### Reader_GetTopologies_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Reader_GetTopologies_Result data-text="Reader_GetTopologies_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=244)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=234)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Reader_GetTopologies_Result.response">
@@ -1374,7 +1073,7 @@ Required.</p>
 </table>
 
 ### SignalProcessing_SetElementState_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetElementState_Result data-text="SignalProcessing_SetElementState_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=200)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=190)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SignalProcessing_SetElementState_Result.response">
@@ -1396,7 +1095,7 @@ Required.</p>
 </table>
 
 ### SignalProcessing_SetTopology_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SignalProcessing_SetTopology_Result data-text="SignalProcessing_SetTopology_Result"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=213)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=203)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SignalProcessing_SetTopology_Result.response">
@@ -1446,18 +1145,10 @@ Required.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="TypeSpecificElement.dynamics">
-<td><h3 id="TypeSpecificElement.dynamics" class="add-link hide-from-toc">4</h3></td>
-            <td><code>dynamics</code></td>
-            <td>
-                <code><a class='link' href='#Dynamics'>Dynamics</a></code>
-            </td>
-            <td></td>
-        </tr>
 </table>
 
 ### TypeSpecificElementState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#TypeSpecificElementState data-text="TypeSpecificElementState"}
-*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=103)*
+*Defined in [fuchsia.hardware.audio.signalprocessing/signal_processing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=100)*
 <p>Type specific processing element state.
 The type of processing element control is defined by the type of parameters provided in this
 union. Must match the type returned in the corresponding <code>ElementType</code> entry in the
@@ -1488,84 +1179,10 @@ corresponding <code>Element</code>.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="TypeSpecificElementState.dynamics">
-<td><h3 id="TypeSpecificElementState.dynamics" class="add-link hide-from-toc">4</h3></td>
-            <td><code>dynamics</code></td>
-            <td>
-                <code><a class='link' href='#DynamicsElementState'>DynamicsElementState</a></code>
-            </td>
-            <td></td>
-        </tr>
 </table>
 
 
 ## **BITS**
-
-### DynamicsSupportedControls [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DynamicsSupportedControls}
-Type: <code>uint64</code>
-
-*Defined in [fuchsia.hardware.audio.signalprocessing/dynamics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=39)*
-<p>Supported controls for <code>Dynamics</code>.
-If included, each bit representing a parameter of the dynamics processing bands can be changed
-with <code>SetElement</code>.</p>
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="DynamicsSupportedControls.KNEE_WIDTH">
-<td><h3 id="DynamicsSupportedControls.KNEE_WIDTH" class="add-link hide-from-toc">KNEE_WIDTH</h3></td>
-            <td>1</td>
-            <td><p>If included, the <code>knee_width_db</code> parameter can be changed.</p>
-</td>
-        </tr>
-        <tr id="DynamicsSupportedControls.ATTACK">
-<td><h3 id="DynamicsSupportedControls.ATTACK" class="add-link hide-from-toc">ATTACK</h3></td>
-            <td>2</td>
-            <td><p>If included, the <code>attack</code> parameter can be changed.</p>
-</td>
-        </tr>
-        <tr id="DynamicsSupportedControls.RELEASE">
-<td><h3 id="DynamicsSupportedControls.RELEASE" class="add-link hide-from-toc">RELEASE</h3></td>
-            <td>4</td>
-            <td><p>If included, the <code>release</code> parameter can be changed.</p>
-</td>
-        </tr>
-        <tr id="DynamicsSupportedControls.OUTPUT_GAIN">
-<td><h3 id="DynamicsSupportedControls.OUTPUT_GAIN" class="add-link hide-from-toc">OUTPUT_GAIN</h3></td>
-            <td>8</td>
-            <td><p>If included, the <code>output_gain_db</code> parameter can be changed.</p>
-</td>
-        </tr>
-        <tr id="DynamicsSupportedControls.INPUT_GAIN">
-<td><h3 id="DynamicsSupportedControls.INPUT_GAIN" class="add-link hide-from-toc">INPUT_GAIN</h3></td>
-            <td>16</td>
-            <td><p>If included, the <code>input_gain_db</code> parameter can be changed.</p>
-</td>
-        </tr>
-        <tr id="DynamicsSupportedControls.LOOKAHEAD">
-<td><h3 id="DynamicsSupportedControls.LOOKAHEAD" class="add-link hide-from-toc">LOOKAHEAD</h3></td>
-            <td>32</td>
-            <td><p>If included, the <code>lookahead</code> parameter can be changed.</p>
-</td>
-        </tr>
-        <tr id="DynamicsSupportedControls.LEVEL_TYPE">
-<td><h3 id="DynamicsSupportedControls.LEVEL_TYPE" class="add-link hide-from-toc">LEVEL_TYPE</h3></td>
-            <td>64</td>
-            <td><p>If included, the <code>level_type</code> parameter can be changed.</p>
-</td>
-        </tr>
-        <tr id="DynamicsSupportedControls.LINKED_CHANNELS">
-<td><h3 id="DynamicsSupportedControls.LINKED_CHANNELS" class="add-link hide-from-toc">LINKED_CHANNELS</h3></td>
-            <td>128</td>
-            <td><p>If included, the <code>linked_channels</code> parameter can be changed.</p>
-</td>
-        </tr>
-        <tr id="DynamicsSupportedControls.THREDSHOLD_TYPE">
-<td><h3 id="DynamicsSupportedControls.THREDSHOLD_TYPE" class="add-link hide-from-toc">THREDSHOLD_TYPE</h3></td>
-            <td>256</td>
-            <td><p>If included, the <code>threshold_type</code> parameter can be changed.</p>
-</td>
-        </tr>
-</table>
 
 ### EqualizerSupportedControls [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EqualizerSupportedControls}
 Type: <code>uint64</code>
@@ -1637,22 +1254,6 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
-        <tr id="MAX_BYTES_ELEMENT_VENDOR_SPECIFIC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/signal_processing.fidl;l=15">MAX_BYTES_ELEMENT_VENDOR_SPECIFIC</a></td>
-                <td>
-                    <code>4096</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
-        </tr>
-        <tr id="MAX_COUNT_DYNAMICS_BANDS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=8">MAX_COUNT_DYNAMICS_BANDS</a></td>
-                <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
         <tr id="MAX_COUNT_EQUALIZER_BANDS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/equalizer.fidl;l=6">MAX_COUNT_EQUALIZER_BANDS</a></td>
                 <td>

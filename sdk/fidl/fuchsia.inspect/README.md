@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.inspect
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Tree {#Tree}
-*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=56)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=45)*
 <p>The Tree protocol represents a hierarchy of Inspect VMOs.</p>
 <p>Link values stored in an Inspect file contain references to new
 named files that contain a continuation of the data for the overall
@@ -90,7 +90,7 @@ ListChildNames and OpenChild.</p>
 
 
 ## TreeNameIterator {#TreeNameIterator}
-*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=24)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=23)*
 <p>Iterator protocol for listing the names of children of a particular Tree.</p>
 
 ### GetNext {#TreeNameIterator.GetNext}
@@ -98,7 +98,7 @@ ListChildNames and OpenChild.</p>
 <p>Get the next batch of names.</p>
 <p>Returns an empty vector and closes the channel when no more names are present.
 Implementors may eagerly close the channel after sending the last batch.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 #### Request {#TreeNameIterator.GetNext_Request}
 
 &lt;EMPTY&gt;
@@ -111,7 +111,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
         <tr>
             <td><code>name</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string&gt;[64]</code>
             </td>
         </tr>
 </table>
@@ -124,7 +124,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 ### TreeContent [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#TreeContent data-text="TreeContent"}
 
 
-*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=18)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=17)*
 <p>The content of a specific Inspect Tree.</p>
 
 <table>
@@ -156,6 +156,15 @@ Implementors may eagerly close the channel after sending the last batch.</p>
             <td><p>Maximum length of an Inspect Tree, specified by the format.</p>
 </td>
         </tr>
+        <tr id="MAX_TREE_NAME_LIST_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=12">MAX_TREE_NAME_LIST_SIZE</a></td>
+                <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Maximum number of children returned by a single read of the tree name iterator.</p>
+</td>
+        </tr>
 </table>
 
 ## **TYPE ALIASES**
@@ -163,7 +172,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="TreeName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=15">TreeName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=14">TreeName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_TREE_NAME_LENGTH'>MAX_TREE_NAME_LENGTH</a></code>]</td>
             <td></td>

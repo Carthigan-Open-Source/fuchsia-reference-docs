@@ -3,12 +3,12 @@
 [TOC]
 # fuchsia.hardware.audio
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=94)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=80)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_codec">[Audio Codec Interface]</a>.</p>
 
@@ -39,7 +39,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
 ### GetGainFormat {#Codec.GetGainFormat}
 
 <p>Retrieves gain format.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
 #### Request {#Codec.GetGainFormat_Request}
 
 &lt;EMPTY&gt;
@@ -210,7 +210,7 @@ then the function may return an error status.</p>
 ### SetGainState {#Codec.SetGainState}
 
 <p>Client update of the gain state.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
 #### Request {#Codec.SetGainState_Request}
 
 <table>
@@ -311,7 +311,7 @@ protocol channel, in this case the client may obtain a new codec protocol channe
 sent by the client and this reply must include a <code>gain_db</code> set to 0dB or lower. The driver
 will not respond to subsequent client <code>WatchGainState</code> calls until the gain state changes
 from what was most recently reported.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
 #### Request {#Codec.WatchGainState_Request}
 
 &lt;EMPTY&gt;
@@ -785,7 +785,7 @@ Must be delivered with timestamps that are monotonically increasing.</p>
 </table>
 
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=218)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=201)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
 
@@ -1040,7 +1040,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=151)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=137)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1055,7 +1055,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=160)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=146)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1500,9 +1500,9 @@ Type: <code>uint8</code>
 ### GainType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GainType data-text="GainType"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=29)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=22)*
 <p>Gain type of representation.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="GainType.DECIBELS">
@@ -1543,7 +1543,7 @@ Type: <code>uint32</code>
 ### PlugDetectCapabilities [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PlugDetectCapabilities data-text="PlugDetectCapabilities"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=146)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=143)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1649,7 +1649,7 @@ Each element of the vector defines attributes of a single channel.</p>
 ### CodecFormatInfo  {#CodecFormatInfo data-text="CodecFormatInfo"}
 
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=68)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=54)*
 <p>Codec format information.</p>
 
 <table>
@@ -1755,9 +1755,9 @@ unspecified.</p>
 ### GainFormat  {#GainFormat data-text="GainFormat"}
 
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=45)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=31)*
 <p>Gain format/parameters.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="GainFormat.type">
@@ -1947,11 +1947,8 @@ additional bits will be ignored. Required.</p>
 ### PlugState  {#PlugState data-text="PlugState"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=138)*
-<p>Plug state as returned by the driver.
-If the driver reports a <code>plug_detect_capabilities</code> equal to HARDWIRED, then the driver should
-respond to <code>WatchPlugState</code> only the first time it is called, with <code>plugged</code> set to true and
-<code>plug_state_time</code> set to time '0'.</p>
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=135)*
+<p>Plug state as returned by the driver.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2068,7 +2065,7 @@ If not included <code>turn_on_delay</code> is unknown.</li>
 ### StreamProperties  {#StreamProperties data-text="StreamProperties"}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=154)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=151)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2078,13 +2075,7 @@ If not included <code>turn_on_delay</code> is unknown.</li>
             <td>
                 <code>uint8[16]</code>
             </td>
-            <td><p>A unique identifier. If not included, there is no unique id for the StreamConfig.
-<code>unique_id</code> arrays starting with 0x42, 0x54, ... (or <code>BT</code> in ASCII) are
-reserved for drivers implementing Bluetooth technologies.
-<code>unique_id</code> arrays starting with 0x55, 0x53, 0x42, ... (or <code>USB</code> in ASCII) are
-reserved for drivers implementing USB technologies.
-Note that even though the above values map to readable ASCII characters, array
-values can span the entire uint8 range (0-255).</p>
+            <td><p>A unique identifier. If not included, there is no unique id for the StreamConfig.</p>
 </td>
         </tr>
         <tr id="StreamProperties.is_input">
@@ -2176,27 +2167,17 @@ Required.</p>
             <td>
                 <code><a class='link' href='#clock_domain'>clock_domain</a></code>
             </td>
-            <td><p>An identifier for the clock domain in which this hardware operates. If
-two hardware devices have the same clock domain, their clock rates are
-identical and perfectly synchronized. Although these two clocks have the
-same rate, the clock positions may be offset from each other by an
-arbitrary (but fixed) amount. The clock_domain typically comes from a
-system wide entity, such as a platform bus or global clock tree.</p>
-<p>There are two special values:</p>
-<ul>
-<li>
-<p>CLOCK_DOMAIN_MONOTONIC means the hardware is operating at the same
-rate as the system montonic clock.</p>
-</li>
-<li>
-<p>CLOCK_DOMAIN_EXTERNAL means the hardware is operating at an unknown
-rate and is not synchronized with any known clock, not even with
-other clocks in domain CLOCK_DOMAIN_EXTERNAL.</p>
-</li>
-</ul>
-<p>If the domain is not CLOCK_DOMAIN_MONOTONIC, client must use position
-notification updates to recover the hardware's clock.</p>
-<p>Required.</p>
+            <td><p>An identifier for the clock domain in which this hardware operates. If the hardware is
+operating in CLOCK_DOMAIN_MONOTONIC, its nominal rate is locked to that of the
+ZX_CLOCK_MONOTONIC time reference. Given the start time, and a nominal rate, the position
+of the playback/capture pointer may always be calculated using a clock monotonic timestamp
+as the pointer's movement is locked to that of ZX_CLOCK_MONOTONIC.</p>
+<p>Other values indicate that playback/capture is not locked to ZX_CLOCK_MONOTONIC, and moves
+at its own rate depending on a number of factors. Client will need to make use of the
+timing information present in the position notification updates in order to recover the
+clock of the audio stream. The clock_domain comes from an system wide entity (or instance a
+platform bus or clock tree/global driver). Audio drivers retrieve clock_domain from such
+system wide entity. Required.</p>
 </td>
         </tr>
 </table>
@@ -2223,7 +2204,7 @@ notification updates to recover the hardware's clock.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=151)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=137)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_GetDaiFormats_Result.response">
@@ -2245,7 +2226,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=160)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=146)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_SetDaiFormat_Result.response">

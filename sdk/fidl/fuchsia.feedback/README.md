@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.feedback
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
@@ -459,21 +459,14 @@ returned in other encodings if need arises.</p>
         </tr>
 </table>
 
-### RebootReason [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason data-text="RebootReason"}
+### RebootReason [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#RebootReason data-text="RebootReason"}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=108)*
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=39)*
 <p>Reasons why a device last rebooted.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="RebootReason.UNKNOWN">
-<td><h3 id="RebootReason.UNKNOWN" class="add-link hide-from-toc">UNKNOWN</h3></td>
-            <td><code>0</code></td>
-            <td><p>The client will get this value if the server is sending a new enum value that the client
-was not compiled with.</p>
-</td>
-        </tr>
         <tr id="RebootReason.COLD">
 <td><h3 id="RebootReason.COLD" class="add-link hide-from-toc">COLD</h3></td>
             <td><code>2</code></td>

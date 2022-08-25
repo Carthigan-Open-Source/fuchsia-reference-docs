@@ -51,6 +51,8 @@ toc:
     path: /reference/fidl/fuchsia.castsysteminfo
   - title: fuchsia.castwindow
     path: /reference/fidl/fuchsia.castwindow
+  - title: fuchsia.cobalt
+    path: /reference/fidl/fuchsia.cobalt
   - title: fuchsia.component
     path: /reference/fidl/fuchsia.component
   - title: fuchsia.component.config
@@ -179,8 +181,6 @@ toc:
     path: /reference/fidl/fuchsia.net.interfaces
   - title: fuchsia.net.mdns
     path: /reference/fidl/fuchsia.net.mdns
-  - title: fuchsia.net.reachability
-    path: /reference/fidl/fuchsia.net.reachability
   - title: fuchsia.net.routes
     path: /reference/fidl/fuchsia.net.routes
   - title: fuchsia.power.clientlevel
@@ -215,8 +215,6 @@ toc:
     path: /reference/fidl/fuchsia.sysmem
   - title: fuchsia.thermal
     path: /reference/fidl/fuchsia.thermal
-  - title: fuchsia.tracing.perfetto
-    path: /reference/fidl/fuchsia.tracing.perfetto
   - title: fuchsia.tracing.provider
     path: /reference/fidl/fuchsia.tracing.provider
   - title: fuchsia.ui.activity
@@ -251,8 +249,6 @@ toc:
     path: /reference/fidl/fuchsia.ui.views
   - title: fuchsia.ultrasound
     path: /reference/fidl/fuchsia.ultrasound
-  - title: fuchsia.unknown
-    path: /reference/fidl/fuchsia.unknown
   - title: fuchsia.update
     path: /reference/fidl/fuchsia.update
   - title: fuchsia.update.channel

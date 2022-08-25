@@ -3,7 +3,7 @@
 [TOC]
 # fuchsia.intl
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
+<p><b>Added:7</b></p>
 
 ## **PROTOCOLS**
 
@@ -742,16 +742,6 @@ used.</p>
             <td><p>The total offset (including Daylight Savings, if the time zone is in Daylight Savings Time)
 from UTC at the queried time (<code>at_time</code>). If the time zone is ahead of UTC, this will be a
 positive value; if behind UTC, a negative value.</p>
-</td>
-        </tr>
-        <tr id="TimeZoneInfo.in_dst_at_time">
-<td><h3 id="TimeZoneInfo.in_dst_at_time" class="add-link hide-from-toc">3</h3></td>
-            <td><code>in_dst_at_time</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Indicates whether the time zone is in Daylight Savings Time at the queried time
-(<code>at_time</code>).</p>
 </td>
         </tr>
 </table>
