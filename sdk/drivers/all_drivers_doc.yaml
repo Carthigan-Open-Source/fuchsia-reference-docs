@@ -652,7 +652,7 @@ drivers_documentation:
   - nxpfmac
   manufacturer: NXP
   models:
-  - SD8897
+  - SD8987
   name: nxpfmac_sdio
   path: //src/connectivity/wlan/drivers/third_party/nxp/nxpfmac
   short_description: NXP WLAN Fullmac driver
