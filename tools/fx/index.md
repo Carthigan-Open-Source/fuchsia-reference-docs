@@ -145,14 +145,12 @@ Command | Category | Description
 [core-tests](cmd/core-tests.md) | [Test](test.md) | run zircon core-tests
 [cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug.md) | generate a report of CPU stats from a snapshot
 [dart-remote-test](cmd/dart-remote-test.md) | [Test](test.md) | runs a single remote test target through //scripts/run-dart-action.py
-[debug](cmd/debug.md) | [Run, inspect and debug](run_inspect_and_debug.md) | (deprecated) run the debug agent on target and connect to it with zxdb
 [dis](cmd/dis.md) | [Diagnostic](diagnostic.md) | Dumps disassembly for binaries from the build.
 [disk-extract-serial-log](cmd/disk-extract-serial-log.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Extract disk image from serial logs.
 [exec-host-tests](cmd/exec-host-tests.md) | [Test](test.md) | 
 [extract-pprof](cmd/extract-pprof.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Extract pprof data from inspect.json
 [extract-zbi](cmd/extract-zbi.md) | [Other](other.md) | 
 [ffx](cmd/ffx.md) | [Other](other.md) | execute ffx - future fx
-[fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug.md) | (deprecated) run fidlcat on given target.
 [fidldoc](cmd/fidldoc.md) | [Documentation](documentation.md) | generate documentation for FIDL
 [fidltags](cmd/fidltags.md) | [Other](other.md) | generate tags for .fidl files
 [force-ota-from-devhost](cmd/force-ota-from-devhost.md) | [Software delivery](software_delivery.md) | force an Over The Air system update from devhost (reboots!)

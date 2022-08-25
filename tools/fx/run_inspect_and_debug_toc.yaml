@@ -29,14 +29,10 @@ toc:
   path: /reference/tools/fx/cmd/component-graph.md
 - title: "cpu-stats"
   path: /reference/tools/fx/cmd/cpu-stats.md
-- title: "debug"
-  path: /reference/tools/fx/cmd/debug.md
 - title: "disk-extract-serial-log"
   path: /reference/tools/fx/cmd/disk-extract-serial-log.md
 - title: "extract-pprof"
   path: /reference/tools/fx/cmd/extract-pprof.md
-- title: "fidlcat"
-  path: /reference/tools/fx/cmd/fidlcat.md
 - title: "fuzz"
   path: /reference/tools/fx/cmd/fuzz.md
 - title: "gdb"
