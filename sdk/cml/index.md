@@ -28,7 +28,6 @@ A reference string takes the form of `#<name>`, where `<name>` refers to the nam
 [doc-resolvers]: /docs/concepts/components/v2/capabilities/resolvers.md
 [doc-runners]: /docs/concepts/components/v2/capabilities/runners.md
 [doc-event]: /docs/concepts/components/v2/capabilities/event.md
-[doc-service]: /docs/concepts/components/v2/capabilities/service.md
 [doc-directory-rights]: /docs/concepts/components/v2/capabilities/directory#directory-capability-rights
 
 ## Top-level keys
@@ -168,8 +167,8 @@ children: [
 ```
 
 [component-url]: /docs/concepts/components/component_urls.md
-[doc-eager]: /docs/development/components/connect.md#eager
-[doc-reboot-on-terminate]: /docs/development/components/connect.md#reboot-on-terminate
+[doc-eager]: /docs/concepts/components/v2/lifecycle.md#eager_binding
+[doc-reboot-on-terminate]: /docs/concepts/components/v2/termination_policies.md#reboot-on-terminate
 
 
 
@@ -188,10 +187,6 @@ The `collections` section declares collections as described in
       explicitly destroyed.
   -   `single_run`: The instance is started when it is created, and destroyed
       when it is stopped.
-- `environment`: (_optional `string`_) If present, the environment that will be
-  assigned to instances in this collection, one of
-  [`environments`](#environments). If omitted, instances in this collection
-  will inherit the same environment assigned to this component.
 - `allowed_offers`: (_optional `string`_) Constraints on the dynamic offers that target the components in this collection.
   Dynamic offers are specified when calling `fuchsia.component.Realm/CreateChild`.
   -   `static_only`: Only those specified in this `.cml` file. No dynamic offers.
@@ -200,9 +195,10 @@ The `collections` section declares collections as described in
       with `CreateChild` are allowed.
 - `allow_long_names`: (_optional `bool`_) Allow child names up to 1024 characters long instead of the usual 100 character limit.
   Default is false.
-- `persistent_storage`: (_optional `bool`_) If set to `true`, the data in isolated storage used by dynamic child instances and
-  their descendants will persist after the instances are destroyed. A new child instance
-  created with the same name will share the same storage path as the previous instance.
+- `environment`: (_optional `string`_) If present, the environment that will be
+  assigned to instances in this collection, one of
+  [`environments`](#environments). If omitted, instances in this collection
+  will inherit the same environment assigned to this component.
 
 Example:
 
@@ -284,7 +280,7 @@ environments: [
         ],
         resolvers: [
             {
-                resolver: "full-resolver",
+                resolver: "universe-resolver",
                 from: "parent",
                 scheme: "fuchsia-pkg",
             },
@@ -406,13 +402,6 @@ this component and the capability's source.
       handle these dependencies becoming unavailable. This type exists to keep
       track of weak dependencies that resulted from migrations into v2
       components.
-- `availability`: (_optional `string`_) `availability` _(optional)_: The expectations around this capability's availability. One
-  of:
-  -   `required` (default): a required dependency, the component is unable to perform its
-      work without this capability.
-  -   `optional`: an optional dependency, the component will be able to function without this
-      capability (although if the capability is unavailable some functionality may be
-      disabled).
 
 Example:
 
@@ -502,8 +491,8 @@ expose: [
         as: "web",
     },
     {
-        resolver: "full-resolver",
-        from: "#full-resolver",
+        resolver: "universe-resolver",
+        from: "#universe_resolver",
     },
 ],
 ```
@@ -533,8 +522,6 @@ instance or a [child collection][doc-collections].
   -   `#<child-name>`: A [reference](#references) to a child component
       instance. This source can only be used when offering protocol,
       directory, or runner capabilities.
-  -   `void`: The source is intentionally omitted. Only valid when `availability` is not
-      `required`.
 - `to`: (_`string or array of strings`_) A capability target or array of targets, each of which is a [reference](#references) to the
   child or collection to which the capability is being offered, of the form `#<target-name>`.
 - `as`: (_optional `string`_) An explicit [name](#name) for the capability as it will be known by the target. If omitted,
@@ -558,19 +545,6 @@ instance or a [child collection][doc-collections].
 - `filter`: (_optional `object`_) TODO(fxb/96705): Complete.
 - `event_stream`: (_optional `string or array of strings`_) TODO(fxb/96705): Complete.
 - `scope`: (_optional `string or array of strings`_) TODO(fxb/96705): Complete.
-- `availability`: (_optional `string`_) `availability` _(optional)_: The expectations around this capability's availability. One
-  of:
-  -   `required` (default): a required dependency, the target of this offer must receive this
-      capability.
-  -   `optional`: an optional dependency, the target of this offer may or may not receive
-      this capability, and the target must consume this capability as `optional`.
-  -   `same_as_target`: the availability expectations of this capability will match whatever
-      the target's. If the target requires the capability, then this field is set to
-      `required`. If the target has an optional dependency on the capability, then the field
-      is set to `optional`.
-- `source_availability`: (_optional `string`_) Whether or not the source of this offer must exist. If set to `unknown`, the source of this
-  offer will be rewritten to `void` if the source does not exist (i.e. is not defined in this
-  manifest). Defaults to `required`.
 
 Example:
 
@@ -613,7 +587,7 @@ offer: [
         to: [ "#user-shell" ],
     },
     {
-        resolver: "full-resolver",
+        resolver: "universe-resolver",
         from: "parent",
         to: [ "#user-shell" ],
     },
