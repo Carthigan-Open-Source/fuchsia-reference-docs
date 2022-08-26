@@ -45,6 +45,7 @@ __Commands:__
   net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
   assembly          Assemble images
+  audio             Interact with the audio subsystem.
   component         Discover and manage components
   config            View and switch default and user configurations
   coverage          Show coverage from test outputs
@@ -400,6 +401,57 @@ __Options:__
                     produce a diff.
   -v, --verbose     whether to show the verbose output.
   --help            display usage information
+
+```
+
+## audio
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx audio <command> [<args>]
+
+Interact with the audio subsystem.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  gen               Generate an audio signal.
+
+Examples:
+  Generate a 5s long audio signal with 440Hz frequency:
+          $ffx audio gen sine --frequency=440 --duration=5s > /tmp/sine.wav
+
+```
+
+### gen
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx audio gen
+
+Generate an audio signal.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  
 
 ```
 
