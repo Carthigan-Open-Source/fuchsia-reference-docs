@@ -383,7 +383,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v]
+Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>]
 
 (Not implemented yet) Check that the set of all blobs included in the product fit in the blobfs capacity.
 
@@ -400,6 +400,9 @@ __Options:__
                     to compare with the current assembly_manifest.json to
                     produce a diff.
   -v, --verbose     whether to show the verbose output.
+  --visualization-dir
+                    path to the directory where HTML visualization should be
+                    stored.
   --help            display usage information
 
 ```
