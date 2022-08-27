@@ -383,7 +383,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v]
+Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>]
 
 (Not implemented yet) Check that the set of all blobs included in the product fit in the blobfs capacity.
 
@@ -400,6 +400,9 @@ __Options:__
                     to compare with the current assembly_manifest.json to
                     produce a diff.
   -v, --verbose     whether to show the verbose output.
+  --visualization-dir
+                    path to the directory where HTML visualization should be
+                    stored.
   --help            display usage information
 
 ```
@@ -14153,9 +14156,9 @@ __Options:__
 Examples:
   To use the tiling session manager:
   
-         $ fx set workstation_eng.x64 --with //src/session/examples/tiles-session:packages
+         $ fx set workstation_eng.x64 --with //src/session/examples/tiles-session
   
-         $ ffx session launch fuchsia-pkg://fuchsia.com/tiles-session-routing#meta/tiles-session-routing.cm
+         $ ffx session launch fuchsia-pkg://fuchsia.com/tiles-session#meta/tiles-session.cm
   
   This will launch the tiling session manager if a session is not already active. For a detailed explanation of sessions, see https://fuchsia.dev/fuchsia-src/concepts/session/introduction
   
@@ -16627,7 +16630,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx test run [<test_args...>] [-t <timeout>] [--test-file <test-file>] [--test-filter <test-filter...>] [--run-disabled] [--filter-ansi] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--parallel <parallel>] [--count <count>] [--min-severity-logs <min-severity-logs>] [--max-severity-logs <max-severity-logs>] [--output-directory <output-directory>] [--experimental-parallel-execution <experimental-parallel-execution>] [--disable-output-directory]
+Usage: ffx test run [<test_args...>] [-t <timeout>] [--test-file <test-file>] [--test-filter <test-filter...>] [--run-disabled] [--filter-ansi] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--parallel <parallel>] [--count <count>] [--min-severity-logs <min-severity-logs>] [--max-severity-logs <max-severity-logs>] [--show-full-moniker-in-logs] [--output-directory <output-directory>] [--experimental-parallel-execution <experimental-parallel-execution>] [--disable-output-directory]
 
 Entry point for executing tests
 
@@ -16679,6 +16682,8 @@ __Options:__
   --max-severity-logs
                     when set, the test will fail if any log with a higher
                     severity is emitted.
+  --show-full-moniker-in-logs
+                    when set, shows the full moniker in unstructured log output.
   --output-directory
                     when set, output test results to the specified directory.
   --experimental-parallel-execution
