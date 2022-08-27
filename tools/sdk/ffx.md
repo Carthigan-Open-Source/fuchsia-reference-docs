@@ -16630,7 +16630,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx test run [<test_args...>] [-t <timeout>] [--test-file <test-file>] [--test-filter <test-filter...>] [--run-disabled] [--filter-ansi] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--parallel <parallel>] [--count <count>] [--min-severity-logs <min-severity-logs>] [--max-severity-logs <max-severity-logs>] [--output-directory <output-directory>] [--experimental-parallel-execution <experimental-parallel-execution>] [--disable-output-directory]
+Usage: ffx test run [<test_args...>] [-t <timeout>] [--test-file <test-file>] [--test-filter <test-filter...>] [--run-disabled] [--filter-ansi] [--continue-on-timeout] [--stop-after-failures <stop-after-failures>] [--parallel <parallel>] [--count <count>] [--min-severity-logs <min-severity-logs>] [--max-severity-logs <max-severity-logs>] [--show-full-moniker-in-logs] [--output-directory <output-directory>] [--experimental-parallel-execution <experimental-parallel-execution>] [--disable-output-directory]
 
 Entry point for executing tests
 
@@ -16682,6 +16682,8 @@ __Options:__
   --max-severity-logs
                     when set, the test will fail if any log with a higher
                     severity is emitted.
+  --show-full-moniker-in-logs
+                    when set, shows the full moniker in unstructured log output.
   --output-directory
                     when set, output test results to the specified directory.
   --experimental-parallel-execution
