@@ -41,16 +41,19 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  config            View and switch default and user configurations
+  daemon            Interact with/control the ffx daemon
+  schema            Print out ffx schema
+  target            Interact with a target device or emulator
+  version           Print out ffx tool and daemon versions
   net               View and manage target network configuration
   net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
   assembly          Assemble images
   audio             Interact with the audio subsystem.
   component         Discover and manage components
-  config            View and switch default and user configurations
   coverage          Show coverage from test outputs
   cts               Build and run CTS tests.
-  daemon            Interact with/control the ffx daemon
   debug             Start a debugging session.
   doctor            Run common checks for the ffx tool and host environment
   driver            Support driver development workflows
@@ -68,7 +71,6 @@ __Commands:__
   product-bundle    Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
-  schema            Print out ffx schema
   scrutiny          Audit the security of Fuchsia
   sdk               Modify or query the installed SDKs
   self-test         Execute the ffx self-test (e2e) suite
@@ -78,11 +80,9 @@ __Commands:__
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
   starnix           Control starnix processes
-  target            Interact with a target device or emulator
   test              Run test suite
   trace             Interact with the tracing subsystem.
   triage            Analyze Logs and Inspect in snapshots to find problems.
-  version           Print out ffx tool and daemon versions
   wlan              Developer tool for manipulating WLAN state.
   storage           Manage Fuchsia Filesystems
 
