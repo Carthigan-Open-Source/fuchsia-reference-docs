@@ -28,7 +28,6 @@ void close() {
     return;
   }
   _waiter!.cancel();
-  _waiter = null;
   _channel!.close();
   _channel = null;
 }

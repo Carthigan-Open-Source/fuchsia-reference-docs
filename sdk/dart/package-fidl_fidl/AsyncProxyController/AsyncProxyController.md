@@ -34,12 +34,6 @@ AsyncProxyController({this.$serviceName, this.$interfaceName}) {
       }
     }
     _completerMap.clear();
-
-    // Clean up to prevent object leaks.
-    _reader.onReadable = null;
-    _reader.onError = null;
-    onEpitaphReceived = null;
-    onResponse = null;
   }, onError: (_) {
     // Ignore errors.
   });
