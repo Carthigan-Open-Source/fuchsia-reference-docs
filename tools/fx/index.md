@@ -18,6 +18,7 @@ Command | Category | Description
 ------- | -------- | -----------
 [add-update-source](cmd/add-update-source.md) | [Software delivery](software_delivery.md) | register dev host as target's update source
 [args](cmd/args.md) | [Build](build.md) | manually edit args.gn for the current build directory
+[bazel](cmd/bazel.md) | [Build](build.md) | Run experimental Bazel build for Fuchsia platform tree
 [bootfs-size-report](cmd/bootfs-size-report.md) | [Run, inspect and debug](run_inspect_and_debug.md) | produce an uncompressed size report from a ZBI
 [build](cmd/build.md) | [Build](build.md) | Run Ninja to build Fuchsia
 [build-metrics](cmd/build-metrics.md) | [Other](other.md) | manage build metrics configuration

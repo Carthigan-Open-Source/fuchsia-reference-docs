@@ -3,6 +3,7 @@
 Command | Description
 ------- | -----------
 [args](cmd/args.md) | manually edit args.gn for the current build directory
+[bazel](cmd/bazel.md) | Run experimental Bazel build for Fuchsia platform tree
 [build](cmd/build.md) | Run Ninja to build Fuchsia
 [clean](cmd/clean.md) | clean the current Fuchsia build artifacts
 [clean-build](cmd/clean-build.md) | Clean the build directory and then perform a full build
