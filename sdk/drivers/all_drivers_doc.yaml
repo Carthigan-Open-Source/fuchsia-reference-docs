@@ -2705,6 +2705,26 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: leaf
+  path: //src/devices/tests/v2/compat-runtime-v1/leaf
+  short_description: Leaf driver for Compat Runtime v1 test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat-runtime-v1/root
+  short_description: Root driver for Compat Runtime v1 test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
   path: //src/devices/tests/v2/composite
   short_description: Driver Framework composite integration test leaf driver
   supported_system_configurations: []
