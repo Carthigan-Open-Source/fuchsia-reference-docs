@@ -429,7 +429,8 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  gen               Generate an audio signal.
+  gen               Generate an audio signal. Outputs a WAV file written to
+                    stdout.
 
 Examples:
   Generate a 5s long audio signal with 440Hz frequency:
@@ -441,9 +442,9 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx audio gen
+Usage: ffx audio gen <command> [<args>]
 
-Generate an audio signal.
+Generate an audio signal. Outputs a WAV file written to stdout.
 
 ```
 
@@ -453,8 +454,47 @@ __Options:__
 
   --help            display usage information
 
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  sine              Generate a sine wave signal.
+
 Examples:
-  
+  ffx audio gen sine --duration 5ms --frequency 440 --amplitude 0.5 --format 48000,int16,2ch
+
+```
+
+#### sine
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx audio gen sine --duration <duration> --frequency <frequency> [--amplitude <amplitude>] --format <format>
+
+Generate a sine wave signal.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --duration        duration of output signal. Examples: 5ms or 3s.
+  --frequency       frequency of output wave in Hz.
+  --amplitude       signal amplitude in range (0, 1.0]. Default: 1.0.
+  --format          output format parameters:
+                    <SampleRate>,<SampleType>,<Channels>
+            SampleRate:
+                    Integer 
+            SampleType options: uint8, int16,
+                    int32, float32
+            Channels: <uint>ch
+
+           
+                    example: --format=48000,float32,2ch
+  --help            display usage information
 
 ```
 
