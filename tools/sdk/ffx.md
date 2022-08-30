@@ -495,7 +495,9 @@ __Commands:__
                     instance, updating the code and topology while preserving
                     resources
   resolve           Resolves a component instance
-  run               Creates and starts a component instance
+  run               Creates and starts a component instance in an existing
+                    collection
+within the component topology.
   run-legacy        Runs a legacy (CMX) component instance on the target
   select            Lists component instances matching a selector
   show              Shows detailed information about a component instance
@@ -1039,12 +1041,15 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component run <url> [-n <name>] [-r] [-f]
+Usage: ffx component run <moniker> [<url>] [-n <name>] [-r] [-f]
 
-Creates and starts a component instance
+Creates and starts a component instance in an existing collection
+within the component topology.
 
 Positional Arguments:
-  url               url of the component to run.
+  moniker           moniker of a component instance in an existing collection.
+                    The component instance will be added to the collection.
+  url               url of the component to create and then start.
 
 ```
 
@@ -1052,9 +1057,9 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -n, --name        specify a name for the component instance. if this flag is
-                    not set, the instance name is derived from the component
-                    URL.
+  -n, --name        deprecated. specify a name for the component instance. if
+                    this flag is not set, the instance name is derived from the
+                    component URL.
   -r, --recreate    destroy and recreate the component instance if it already
                     exists
   -f, --follow-logs start printing logs from the started component after it has
@@ -1064,13 +1069,13 @@ __Options:__
 Examples:
   To create a component instance from the `hello-world-rust` component URL:
   
-      $ ffx component run fuchsia-pkg://fuchsia.com/hello-world#meta/hello-world-rust.cm
+      $ ffx component run /core/ffx-laboratory:hello-world fuchsia-pkg://fuchsia.com/hello-world#meta/hello-world-rust.cm
 
 Notes:
   This command is a shorthand for the following:
   
-      $ ffx component create /core/ffx-laboratory:<instance-name> <component-url>
-      $ ffx component start /core/ffx-laboratory:<instance-name>
+      $ ffx component create <moniker> <component-url>
+      $ ffx component start <moniker>
   
   To learn more about running components, see https://fuchsia.dev/go/components/run
 
