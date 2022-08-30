@@ -82,13 +82,21 @@ __Options:__
       To display all the syscalls but the zx_handle syscalls, use:
         --syscalls=".*" --exclude-syscalls="zx_handle_.*"
 
-  --extra-name=<regexp>
-      Like --remote-name, it monitors some processes. However, for these
-      processes, monitoring starts only when one of of the "--remote-name"
-      process is launched. Also, fidlcat stops when the last "--remote-name"
-      process stops (even if some "--extra-name" processes are still
-      monitored). You must specify at least one filter with --remote-name if
-      you use this option (without --remote-name, nothing would be displayed).
+  --extra-component=<url|moniker>
+      Like "--remote-component" but for these components, monitoring starts only
+      when one of the "--remote-name" or "--remote-component" is launched. Also,
+      fidlcat stops when the last "--remote-name" or "--remote-component" stops,
+      even if some "--extra-component" are still running. You must specify at
+      least one filter with "--remote-name" or "--remote-component" if you use
+      this option.
+
+  --extra-name=<name>
+      Like "--remote-name" but for these processes, monitoring starts only when
+      one of the "--remote-name" or "--remote-component" is launched. Also,
+      fidlcat stops when the last "--remote-name" or "--remote-component" stops,
+      even if some "--extra-name" processes are still running. You must specify
+      at least one filter with "--remote-name" or "--remote-component" if you
+      use this option.
 
   --fidl-ir-path=<path>|@argfile
       Adds the given path as a repository for FIDL IR, in the form of .fidl.json
@@ -96,7 +104,7 @@ __Options:__
       of the .fidl.json files in that directory and any directory transitively
       reachable from there. An argfile contains a newline-separated list of
       .fidl.json files relative to the directory containing the argfile; passing
-      an argfile (starting with the '@' character) adds all files listed in that
+      an argfile (starting with the "@" character) adds all files listed in that
       argfile.  This switch can be passed multiple times to add multiple
       locations.
 
@@ -107,25 +115,27 @@ __Options:__
                          This is the default output is --with is not used.
       --format=json      The session is printed using a json format.
       --format=textproto The session is printed using a text protobuf format.
-      --format=none      Nothing is displayed on the standard output (this option only makes sense
-                         when used with --to=<path> or with --with).
-                         When there is no output, fidlcat is much faster (this is better when you
-                         want to monitor real time components).
-                         This is the default output is --with is used.
+      --format=none      Nothing is displayed on the standard output (this
+                         option only makes sense when used with --to=<path> or
+                         with --with). When there is no output, fidlcat is much
+                         faster (this is better when you want to monitor real
+                         time components). This is the default output is
+                         --with is used.
 
   --from=<source>
       This option must be used at most once.
       Source can be:
-      --from=device This is the default input. The input comes from the live monitoring of one or
-                    several processes.
-                    At least one of '--remote-pid', '--remote-name', '--remote-job-id',
-                    '--remote-job-name, 'run' must be specified.
-      --from=dump   The input comes from stdin which is the log output of one or several programs.
-                    The lines in the log which dump syscalls are decoded and replaced by the
-                    decoded version.
-                    All other lines are unchanged.
-      --from=<path> The input comes from a previously recorded session (protobuf format). Path gives
-                    the name of the file to read. If path is '-' then the standard input is used.
+      --from=device This is the default input. The input comes from the live
+                    monitoring of one or several processes. At least one of
+                    "--remote-pid", "--remote-name", "--component-url",
+                    "--component-moniker", or "run" must be specified.
+      --from=dump   The input comes from stdin which is the log output of one or
+                    several programs. The lines in the log which dump syscalls
+                    are decoded and replaced by the decoded version. All other
+                    lines are unchanged.
+      --from=<path> The input comes from a previously recorded session (protobuf
+                    format). Path gives the name of the file to read. If path is
+                    "-" then the standard input is used.
 
   --help
   -h
@@ -150,24 +160,22 @@ __Options:__
       The log verbosity.  Legal values are "info", "warning", "error", "fatal",
       or a number, starting from 0. Extra verbosity comes with lower levels.
 
-  --remote-job-id
-      The koid of a remote job for which we want to monitor all the processes.
-      Can be provided multiple times for multiple jobs.
-      Only jobs created before fidlcat is launched are monitored.
+  --remote-component=<url|moniker>
+  -c <url|moniker>
+      The URL or the moniker of a component for which we want to monitor.
+      All processes running in the component will be monitered.
+      Can be provided multiple times for multiple components.
 
   --remote-name=<name>
   -f <name>
       The name of a process. Fidlcat will monitor all existing and future
       processes whose names includes <name> (<name> is a substring of the
-      process name).
-      Can be provided multiple times for multiple names.
-      When used with --remote-job-id or --remote-job-name, only the processes
-      from the selected jobs are taken into account.
+      process name). Can be provided multiple times for multiple names.
       For example:
-          --remote-name echo_client.*.cmx
+          --remote-name echo_server
           --remote-name echo_client
 
-  --remote-pid
+  --remote-pid=<koid>
       The koid of the remote process. Can be passed multiple times.
 
   --stack=<value>
@@ -177,9 +185,10 @@ __Options:__
       - 2: full stack frame (adds some overhead)
 
   --stay-alive
-      Don't quit fidlcat when all the monitored processes have ended. This allows to keep monitoring
-      upcoming process. At the end you have to use control-c to quit fidlcat. This is useful when
-      you monitor a process and restart this process.
+      Don't quit fidlcat when all the monitored processes have ended. This
+      allows to keep monitoring upcoming process. At the end you have to use
+      control-c to quit fidlcat. This is useful when you monitor a process and
+      restart this process.
 
   --symbol-cache=<path>
       Directory where we can keep a symbol cache. If a symbol server has been
@@ -240,27 +249,25 @@ __Options:__
   --with-process-info
       Display the process name, process id and thread id on each line.
 
-  The name of a remote job for which
-      we want to monitor all the processes. All the jobs which contain <name> in
-      their name are used.
-      Can be provided multiple times for multiple jobs.
-      Only jobs created before fidlcat is launched are monitored.
-
 These options can be used several times.
   --with=summary
-      At the end of the session, a summary of the session is displayed on the standard output.
+      At the end of the session, a summary of the session is displayed on the
+      standard output.
   --with=summary=<path>
-      Like --with=summary but the result is stored into the file specified by <path>.
+      Like --with=summary but the result is stored into the file specified by
+      <path>.
   --with=top
-      At the end of the session, generate a view that groups the output by process, protocol, and
-      method. The groups are sorted by number of events, so groups with more associated events are
-      listed earlier.
+      At the end of the session, generate a view that groups the output by
+      process, protocol, and method. The groups are sorted by number of events,
+      so groups with more associated events are listed earlier.
   --with=top=<path>
-      Like --with=top but the result is stored into the file specified by <path>.
+      Like --with=top but the result is stored into the file specified by
+      <path>.
   --with=group-by-thread
       Like For each thread, display a short version of all the events.
   --with=group-by-thread=<path>
-      Like --with=group-by-thread but the result is stored into the file specified by <path>.
+      Like --with=group-by-thread but the result is stored into the file
+      specified by <path>.
 
 
 ```

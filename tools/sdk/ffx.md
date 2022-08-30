@@ -41,16 +41,19 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  config            View and switch default and user configurations
+  daemon            Interact with/control the ffx daemon
+  schema            Print out ffx schema
+  target            Interact with a target device or emulator
+  version           Print out ffx tool and daemon versions
   net               View and manage target network configuration
   net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
   assembly          Assemble images
   audio             Interact with the audio subsystem.
   component         Discover and manage components
-  config            View and switch default and user configurations
   coverage          Show coverage from test outputs
   cts               Build and run CTS tests.
-  daemon            Interact with/control the ffx daemon
   debug             Start a debugging session.
   doctor            Run common checks for the ffx tool and host environment
   driver            Support driver development workflows
@@ -68,7 +71,6 @@ __Commands:__
   product-bundle    Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
-  schema            Print out ffx schema
   scrutiny          Audit the security of Fuchsia
   sdk               Modify or query the installed SDKs
   self-test         Execute the ffx self-test (e2e) suite
@@ -78,11 +80,9 @@ __Commands:__
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
   starnix           Control starnix processes
-  target            Interact with a target device or emulator
   test              Run test suite
   trace             Interact with the tracing subsystem.
   triage            Analyze Logs and Inspect in snapshots to find problems.
-  version           Print out ffx tool and daemon versions
   wlan              Developer tool for manipulating WLAN state.
   storage           Manage Fuchsia Filesystems
 
@@ -495,7 +495,9 @@ __Commands:__
                     instance, updating the code and topology while preserving
                     resources
   resolve           Resolves a component instance
-  run               Creates and starts a component instance
+  run               Creates and starts a component instance in an existing
+                    collection
+within the component topology.
   run-legacy        Runs a legacy (CMX) component instance on the target
   select            Lists component instances matching a selector
   show              Shows detailed information about a component instance
@@ -1039,12 +1041,15 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component run <url> [-n <name>] [-r] [-f]
+Usage: ffx component run <moniker> [<url>] [-n <name>] [-r] [-f]
 
-Creates and starts a component instance
+Creates and starts a component instance in an existing collection
+within the component topology.
 
 Positional Arguments:
-  url               url of the component to run.
+  moniker           moniker of a component instance in an existing collection.
+                    The component instance will be added to the collection.
+  url               url of the component to create and then start.
 
 ```
 
@@ -1052,9 +1057,9 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -n, --name        specify a name for the component instance. if this flag is
-                    not set, the instance name is derived from the component
-                    URL.
+  -n, --name        deprecated. specify a name for the component instance. if
+                    this flag is not set, the instance name is derived from the
+                    component URL.
   -r, --recreate    destroy and recreate the component instance if it already
                     exists
   -f, --follow-logs start printing logs from the started component after it has
@@ -1064,13 +1069,13 @@ __Options:__
 Examples:
   To create a component instance from the `hello-world-rust` component URL:
   
-      $ ffx component run fuchsia-pkg://fuchsia.com/hello-world#meta/hello-world-rust.cm
+      $ ffx component run /core/ffx-laboratory:hello-world fuchsia-pkg://fuchsia.com/hello-world#meta/hello-world-rust.cm
 
 Notes:
   This command is a shorthand for the following:
   
-      $ ffx component create /core/ffx-laboratory:<instance-name> <component-url>
-      $ ffx component start /core/ffx-laboratory:<instance-name>
+      $ ffx component create <moniker> <component-url>
+      $ ffx component start <moniker>
   
   To learn more about running components, see https://fuchsia.dev/go/components/run
 
@@ -2088,7 +2093,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx debug fidl [<extra_args...>] [--from <from>] [--to <to>] [--format <format>] [--with <with...>] [--with-process-info] [--stack <stack>] [--syscalls <syscalls...>] [--exclude-syscalls <exclude-syscalls...>] [--messages <messages...>] [--exclude-messages <exclude-messages...>] [--trigger <trigger...>] [--thread <thread...>] [--dump-messages] [--remote-pid <remote-pid...>] [-f <remote-name...>] [--extra-name <extra-name...>] [--remote-job-id <remote-job-id...>] [--remote-job-name <remote-job-name...>] [--fidl-ir-path <fidl-ir-path...>]
+Usage: ffx debug fidl [<extra_args...>] [--from <from>] [--to <to>] [--format <format>] [--with <with...>] [--with-process-info] [--stack <stack>] [--syscalls <syscalls...>] [--exclude-syscalls <exclude-syscalls...>] [--messages <messages...>] [--exclude-messages <exclude-messages...>] [--trigger <trigger...>] [--thread <thread...>] [--dump-messages] [--remote-pid <remote-pid...>] [-f <remote-name...>] [--extra-name <extra-name...>] [-c <remote-component...>] [--extra-component <extra-component...>] [--fidl-ir-path <fidl-ir-path...>]
 
 monitor FIDL traffic on the target
 
@@ -2183,19 +2188,26 @@ __Options:__
                     specified multiple times. When used with --remote-job-id or
                     --remote-job-name, only the processes from the selected jobs
                     are taken into account.
-  --extra-name      like --remote-name, it monitors some processes. However, for
-                    these processes, monitoring starts only when one of of the
-                    "--remote-name" process is launched. Also, fidlcat stops
-                    when the last "--remote-name" process stops (even if some
-                    "--extra-name"  processes are still monitored). This option
-                    can be specified multiple times.
-  --remote-job-id   the koid of a remote job for which we want to monitor all
-                    the processes. Only jobs created before fidlcat is launched
-                    are monitored. This option can be specified multiple times.
-  --remote-job-name the name of a remote job for which we want to monitor all
-                    the processes. All the jobs which contain <name> in their
-                    name are used. Only jobs created before fidlcat is launched
-                    are monitored. This option can be specified multiple times.
+  --extra-name      like "--remote-name" but for these processes, monitoring
+                    starts only when one of the "--remote-name" or
+                    "--remote-component" is launched. Also, fidlcat stops when
+                    the last "--remote-name" or "--remote-component" stops, even
+                    if some "--extra-name" processes are still running. You must
+                    specify at least one filter with "--remote-name" or
+                    "--remote-component" if you use this option. This option can
+                    be specified multiple times.
+  -c, --remote-component
+                    the URL or the moniker of a component for which we want to
+                    monitor. All processes running in the component will be
+                    monitered. This option can be specified multiple times.
+  --extra-component like "--remote-component" but for these components,
+                    monitoring starts only when one of the "--remote-name" or
+                    "--remote-component" is launched. Also, fidlcat stops when
+                    the last "--remote-name" or "--remote-component" stops, even
+                    if some "--extra-component" are still running. You must
+                    specify at least one filter with "--remote-name" or
+                    "--remote-component" if you use this option. This option can
+                    be specified multiple times.
   --fidl-ir-path    add the given path as a repository for FIDL IR, in the form
                     of .fidl.json files.  Passing a file adds the given file. 
                     Passing a directory adds all of the .fidl.json files in that
