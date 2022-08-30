@@ -27,8 +27,7 @@ Socket? unbind() {
   if (!isBound) {
     throw ZirconApiError('SocketReader is not bound');
   }
-  _waiter?.cancel();
-  _waiter = null;
+  _waiter.cancel();
   final Socket? result = _socket;
   _socket = null;
   return result;
