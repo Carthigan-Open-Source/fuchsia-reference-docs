@@ -2705,6 +2705,26 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: leaf
+  path: //src/devices/tests/v2/compat-runtime-v1/leaf
+  short_description: Leaf driver for Compat Runtime v1 test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat-runtime-v1/root
+  short_description: Root driver for Compat Runtime v1 test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
   path: //src/devices/tests/v2/composite
   short_description: Driver Framework composite integration test leaf driver
   supported_system_configurations: []
@@ -3390,26 +3410,6 @@ drivers_documentation:
   name: virtio_gpu
   path: //src/graphics/drivers/virtio
   short_description: Virtio emulation GPU driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: crash-device
-  path: //src/lib/isolated_devmgr
-  short_description: Driver Framework isolated-devmgr crash test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: test-device
-  path: //src/lib/isolated_devmgr
-  short_description: Driver Framework isolated-devmgr test driver
   supported_system_configurations: []
 - areas:
   - Media
