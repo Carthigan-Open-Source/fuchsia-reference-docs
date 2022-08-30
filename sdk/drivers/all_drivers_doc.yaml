@@ -405,6 +405,17 @@ drivers_documentation:
   short_description: Ethernet TAP test driver
   supported_system_configurations: []
 - areas:
+  - Ethernet
+  - Networking
+  - PCI
+  families: []
+  manufacturer: Google
+  models: []
+  name: gvnic
+  path: //src/connectivity/ethernet/drivers/gvnic
+  short_description: Driver for the gvnic virtual network card.
+  supported_system_configurations: []
+- areas:
   - Connectivity
   - Ethernet
   - Networking
@@ -610,17 +621,6 @@ drivers_documentation:
   name: wlanphy-testdev
   path: //src/connectivity/wlan/drivers/testing
   short_description: WLAN PHY layer testing driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Wlan
-  families: []
-  manufacturer: Qualcomm
-  models:
-  - ath10k
-  name: ath10k
-  path: //src/connectivity/wlan/drivers/third_party/atheros/ath10k
-  short_description: Qualcomm Atheros ath10k WLAN driver
   supported_system_configurations: []
 - areas:
   - Connectivity
