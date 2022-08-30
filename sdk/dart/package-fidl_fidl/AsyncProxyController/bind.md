@@ -40,7 +40,9 @@ void bind(InterfaceHandle<T> interfaceHandle) {
     throw FidlError(
         "AsyncProxyController<${$interfaceName}> can't bind to null InterfaceHandle channel");
   }
-
+  _reader
+    ..onReadable = _handleReadable
+    ..onError = _handleError;
   _reader.bind(channel);
   state = InterfaceState.bound;
 }
