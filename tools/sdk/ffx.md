@@ -383,7 +383,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>]
+Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>] [--gerrit-output <gerrit-output>]
 
 (Not implemented yet) Check that the set of all blobs included in the product fit in the blobfs capacity.
 
@@ -403,6 +403,7 @@ __Options:__
   --visualization-dir
                     path to the directory where HTML visualization should be
                     stored.
+  --gerrit-output   path where to write the gerrit size report.
   --help            display usage information
 
 ```
