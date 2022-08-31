@@ -112,6 +112,29 @@ __Commands:__
 
   register          register a process with AGIS for tracing
   vtcs              list all vulkan traceable components
+  listen            initiate listening on |global_id|
+  shutdown          shutdown all listeners
+
+```
+
+### listen
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx agis listen <global_id>
+
+initiate listening on |global_id|
+
+Positional Arguments:
+  global_id         global id on which to listen
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
@@ -127,6 +150,24 @@ Positional Arguments:
   id                unique id for this registration
   process_koid      process koid
   process_name      process name
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### shutdown
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx agis shutdown
+
+shutdown all listeners
 
 ```
 
@@ -383,7 +424,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>]
+Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>] [--gerrit-output <gerrit-output>]
 
 (Not implemented yet) Check that the set of all blobs included in the product fit in the blobfs capacity.
 
@@ -403,6 +444,7 @@ __Options:__
   --visualization-dir
                     path to the directory where HTML visualization should be
                     stored.
+  --gerrit-output   path where to write the gerrit size report.
   --help            display usage information
 
 ```
@@ -2982,7 +3024,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver dump [-v] [-g] [-s]
+Usage: ffx driver dump [-g] [-s]
 
 Dump device tree
 
@@ -2992,7 +3034,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -v, --verbose     list all device properties.
   -g, --graph       output device graph in dot language so that it may be viewed
   -s, --select      if this exists, the user will be prompted for a component to
                     select.
