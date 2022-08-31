@@ -39,6 +39,9 @@ InterfaceHandle<T> unbind() {
 
   state = InterfaceState.closed;
 
+  _reader
+    ..onReadable = null
+    ..onError = null;
   return InterfaceHandle<T>(_reader.unbind());
 }
 ```
