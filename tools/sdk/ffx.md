@@ -3024,7 +3024,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx driver dump [-v] [-g] [-s]
+Usage: ffx driver dump [-g] [-s]
 
 Dump device tree
 
@@ -3034,7 +3034,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -v, --verbose     list all device properties.
   -g, --graph       output device graph in dot language so that it may be viewed
   -s, --select      if this exists, the user will be prompted for a component to
                     select.
