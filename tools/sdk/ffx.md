@@ -112,6 +112,29 @@ __Commands:__
 
   register          register a process with AGIS for tracing
   vtcs              list all vulkan traceable components
+  listen            initiate listening on |global_id|
+  shutdown          shutdown all listeners
+
+```
+
+### listen
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx agis listen <global_id>
+
+initiate listening on |global_id|
+
+Positional Arguments:
+  global_id         global id on which to listen
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
@@ -127,6 +150,24 @@ Positional Arguments:
   id                unique id for this registration
   process_koid      process koid
   process_name      process name
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### shutdown
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx agis shutdown
+
+shutdown all listeners
 
 ```
 
