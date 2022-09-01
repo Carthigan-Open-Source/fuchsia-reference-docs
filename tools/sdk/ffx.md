@@ -2676,6 +2676,7 @@ __Commands:__
   restart           Restart all driver hosts containing the driver specified by
                     driver_path.
   run-tool          Runs a driver tool executable in the driver_playground.
+  test-node         Commands to interact with test nodes.
 
 ```
 
@@ -3649,6 +3650,94 @@ Examples:
 
 Error codes:
   1 Failed to connect to the driver playground service
+
+```
+
+### test-node
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver test-node [-s] <command> [<args>]
+
+Commands to interact with test nodes.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -s, --select      if this exists, the user will be prompted for a component to
+                    select.
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  add               Add a test node with a given bind property
+  remove            Remove a test node.
+
+```
+
+#### add
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver test-node add <name> <property>
+
+Add a test node with a given bind property
+
+Positional Arguments:
+  name              the name of the test node.
+  property          the test node's property. Should be in the format key=value.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To add a test node to the driver framework:
+  
+      $ driver test-node add my-node my-key-string=my-value-string
+
+Error codes:
+  1 Failed to connect to the driver development service
+
+```
+
+#### remove
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver test-node remove <name>
+
+Remove a test node.
+
+Positional Arguments:
+  name              the name of the test node.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To remove a test node to the driver framework:
+  
+      $ driver test-node remove my-node
+
+Error codes:
+  1 Failed to connect to the driver development service
 
 ```
 
