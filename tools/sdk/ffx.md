@@ -15874,7 +15874,7 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target list [<nodename>] [-f <format>]
+Usage: ffx target list [<nodename>] [-f <format>] [--no-ipv4] [--no-ipv6]
 
 List all targets
 
@@ -15888,6 +15888,8 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -f, --format      determines the output format for the list operation
+  --no-ipv4         do not return IPv4 addresses
+  --no-ipv6         do not return IPv6 addresses
   --help            display usage information
 
 Examples:
