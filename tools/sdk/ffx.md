@@ -3894,7 +3894,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu show [<name>]
+Usage: ffx emu show [<name>] [--all] [--cmd] [--net]
 
 Show Fuchsia emulator details.
 
@@ -3910,6 +3910,10 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --all             switch to show the entire config output. This is the default
+                    output if no other switches are invoked.
+  --cmd             switch to show the command line used to launch the emulator.
+  --net             switch to show network details.
   --help            display usage information
 
 ```
