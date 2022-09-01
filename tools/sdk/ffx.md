@@ -2055,7 +2055,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx daemon start
+Usage: ffx daemon start [--path <path>]
 
 run as daemon
 
@@ -2065,6 +2065,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --path            override the path the socket will be bound to
   --help            display usage information
 
 ```
