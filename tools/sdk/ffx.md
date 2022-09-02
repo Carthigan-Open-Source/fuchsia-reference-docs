@@ -424,7 +424,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>] [--gerrit-output <gerrit-output>]
+Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>] [--gerrit-output <gerrit-output>] [--size-breakdown-output <size-breakdown-output>]
 
 (Not implemented yet) Check that the set of all blobs included in the product fit in the blobfs capacity.
 
@@ -445,6 +445,8 @@ __Options:__
                     path to the directory where HTML visualization should be
                     stored.
   --gerrit-output   path where to write the gerrit size report.
+  --size-breakdown-output
+                    path where to write the size breakdown.
   --help            display usage information
 
 ```
@@ -2674,6 +2676,7 @@ __Commands:__
   restart           Restart all driver hosts containing the driver specified by
                     driver_path.
   run-tool          Runs a driver tool executable in the driver_playground.
+  test-node         Commands to interact with test nodes.
 
 ```
 
@@ -3650,6 +3653,94 @@ Error codes:
 
 ```
 
+### test-node
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver test-node [-s] <command> [<args>]
+
+Commands to interact with test nodes.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -s, --select      if this exists, the user will be prompted for a component to
+                    select.
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  add               Add a test node with a given bind property
+  remove            Remove a test node.
+
+```
+
+#### add
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver test-node add <name> <property>
+
+Add a test node with a given bind property
+
+Positional Arguments:
+  name              the name of the test node.
+  property          the test node's property. Should be in the format key=value.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To add a test node to the driver framework:
+  
+      $ driver test-node add my-node my-key-string=my-value-string
+
+Error codes:
+  1 Failed to connect to the driver development service
+
+```
+
+#### remove
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx driver test-node remove <name>
+
+Remove a test node.
+
+Positional Arguments:
+  name              the name of the test node.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To remove a test node to the driver framework:
+  
+      $ driver test-node remove my-node
+
+Error codes:
+  1 Failed to connect to the driver development service
+
+```
+
 ## efi
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -3803,7 +3894,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu show [<name>]
+Usage: ffx emu show [<name>] [--all] [--cmd] [--net]
 
 Show Fuchsia emulator details.
 
@@ -3819,6 +3910,10 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --all             switch to show the entire config output. This is the default
+                    output if no other switches are invoked.
+  --cmd             switch to show the command line used to launch the emulator.
+  --net             switch to show network details.
   --help            display usage information
 
 ```
@@ -4635,7 +4730,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--no-symbols] [--select <select...>] [--spam-list-path <spam-list-path>] [--disable-spam-filter] [<command>] [<args>]
+Usage: ffx log [--filter <filter...>] [--exclude <exclude...>] [--tags <tags...>] [--exclude-tags <exclude-tags...>] [--severity <severity>] [--kernel] [--since <since>] [--since-monotonic <since-monotonic>] [--until <until>] [--until-monotonic <until-monotonic>] [--hide-tags] [--hide-file] [--no-color] [--show-metadata] [--show-full-moniker] [--clock <clock>] [--no-symbols] [--select <select...>] [--spam-list-path <spam-list-path>] [--disable-spam-filter] [--enable-spam-highlight] [<command>] [<args>]
 
 Display logs from a target device
 
@@ -4685,6 +4780,9 @@ __Options:__
                     "log_cmd.spam_filepath" key.
   --disable-spam-filter
                     if set, disable log spam filtering
+  --enable-spam-highlight
+                    if set and spam filter is enabled, spams will be displayed
+                    and highlighted
   --help            display usage information
 
 ```
@@ -15872,7 +15970,7 @@ Error codes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target list [<nodename>] [-f <format>]
+Usage: ffx target list [<nodename>] [-f <format>] [--no-ipv4] [--no-ipv6]
 
 List all targets
 
@@ -15886,6 +15984,8 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -f, --format      determines the output format for the list operation
+  --no-ipv4         do not return IPv4 addresses
+  --no-ipv6         do not return IPv6 addresses
   --help            display usage information
 
 Examples:
