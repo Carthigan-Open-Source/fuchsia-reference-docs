@@ -182,8 +182,30 @@ if the <code>Registry</code> connection closes.</p>
 
 &lt;EMPTY&gt;
 
+## TouchInputListener {#TouchInputListener}
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=25)*
+<p>A tool for applications to report touch input to interested parties (e.g. a test
+fixture).</p>
+
+### ReportTouchInput {#TouchInputListener.ReportTouchInput}
+
+<p>Report that component under test has received expected input.</p>
+
+#### Request {#TouchInputListener.ReportTouchInput_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#TouchInputListenerReportTouchInputRequest'>TouchInputListenerReportTouchInputRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ## TouchScreen {#TouchScreen}
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=12)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=13)*
 <p>A tool to inject touch events into Input Pipeline.</p>
 <p>Please extend as necessary.</p>
 
@@ -318,10 +340,68 @@ coordinate space, which spans [-1000, 1000] on both the x and y axes.</p>
         </tr>
 </table>
 
+### TouchInputListenerReportTouchInputRequest  {#TouchInputListenerReportTouchInputRequest data-text="TouchInputListenerReportTouchInputRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=27)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="TouchInputListenerReportTouchInputRequest.local_x">
+<td><h3 id="TouchInputListenerReportTouchInputRequest.local_x" class="add-link hide-from-toc">1</h3></td>
+            <td><code>local_x</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The horizontal coordinate, in the reporter's coordinate system.</p>
+</td>
+        </tr>
+        <tr id="TouchInputListenerReportTouchInputRequest.local_y">
+<td><h3 id="TouchInputListenerReportTouchInputRequest.local_y" class="add-link hide-from-toc">2</h3></td>
+            <td><code>local_y</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The vertical coordinate, in the reporter's coordinate system.</p>
+</td>
+        </tr>
+        <tr id="TouchInputListenerReportTouchInputRequest.time_received">
+<td><h3 id="TouchInputListenerReportTouchInputRequest.time_received" class="add-link hide-from-toc">3</h3></td>
+            <td><code>time_received</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The monotonic time (ns) the pointer data was received by the reporter.
+Note that this value should be used with caution. Some reporters may not be
+capable of ns-level precision, but still report in ns-level units.</p>
+</td>
+        </tr>
+        <tr id="TouchInputListenerReportTouchInputRequest.device_pixel_ratio">
+<td><h3 id="TouchInputListenerReportTouchInputRequest.device_pixel_ratio" class="add-link hide-from-toc">4</h3></td>
+            <td><code>device_pixel_ratio</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The number of physical pixels, per logical pixel, as reported by the reporter.</p>
+</td>
+        </tr>
+        <tr id="TouchInputListenerReportTouchInputRequest.component_name">
+<td><h3 id="TouchInputListenerReportTouchInputRequest.component_name" class="add-link hide-from-toc">5</h3></td>
+            <td><code>component_name</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>Name of the component to help distinguish responses from multiple components.</p>
+<p>NOTE: This name is <em>independent</em> of component framework, so the reporter and
+listener are free to agree on an arbitrary value.</p>
+</td>
+        </tr>
+</table>
+
 ### TouchScreenSimulateTapRequest  {#TouchScreenSimulateTapRequest data-text="TouchScreenSimulateTapRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=15)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=16)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
