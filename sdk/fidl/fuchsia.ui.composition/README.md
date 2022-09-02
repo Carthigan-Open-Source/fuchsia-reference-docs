@@ -1119,6 +1119,26 @@ be attached underneath.  Only one FlatlandDisplay client connection is allowed a
 </table>
 
 
+### SetDevicePixelRatio {#FlatlandDisplay.SetDevicePixelRatio}
+
+<p>Sets the ratio of display's physical pixels to device independent pixels that should be used
+for the tree of Flatland content that are attached to this display. See
+<a class='link' href='#LayoutInfo.device_pixel_ratio'>LayoutInfo.device_pixel_ratio</a> for details.</p>
+<p>The default value is (1.0, 1.0). The valid values are 1.0 and above.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#FlatlandDisplay.SetDevicePixelRatio_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>device_pixel_ratio</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#VecF'>VecF</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ## ParentViewportWatcher {#ParentViewportWatcher}
 *Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=93)*
 <p>A protocol that provides information about the parent Viewport attached to a Flatland instance's
