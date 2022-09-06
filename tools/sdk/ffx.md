@@ -572,7 +572,7 @@ __Commands:__
   destroy           Destroys a dynamic component instance, removing it from the
                     collection designated by <moniker>
   doctor            Perform diagnostic checks on a component at runtime.
-  explore           Spawns a dash process scoped to a component instance.
+  explore           Spawns a shell scoped to a component instance.
   graph             Outputs a Graphviz dot graph for the component topology
   knock             Connects to a capability described by a given selector
   list              Lists all components in the component topology
@@ -862,12 +862,12 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component explore <moniker> [--tools <tools>] [-c <command>]
+Usage: ffx component explore <moniker> [--tools <tools>] [-c <command>] [-l <layout>]
 
-Spawns a dash process scoped to a component instance.
+Spawns a shell scoped to a component instance.
 
 Positional Arguments:
-  moniker           moniker of a component instance
+  moniker           moniker of the component instance to explore.
 
 ```
 
@@ -875,8 +875,15 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --tools           URL of a tools package to include
-  -c, --command     optional command to execute
+  --tools           URL of a tools package to include in the shell environment.
+                    the PATH variable will be updated to include binaries from
+                    this tools package.
+  -c, --command     execute a command instead of reading from stdin. the exit
+                    code of the command will be forwarded to the host.
+  -l, --layout      changes the namespace layout that is created for the shell.
+                    nested: nests all instance directories under subdirs
+                    (default) namespace: sets the instance namespace as the root
+                    (works better for tools)
   --help            display usage information
 
 Examples:
@@ -884,7 +891,6 @@ Examples:
   
   > ffx component explore /bootstrap/archivist
   $ ls
-  bin
   exposed
   ns
   out
@@ -895,20 +901,20 @@ Examples:
   
   To run a command directly from the command line:
   > ffx component explore /bootstrap/archivist -c 'printenv'
-  PATH=/bin:/ns/pkg/bin
+  PATH=/.dash/bin:/ns/pkg/bin
   PWD=/
   
 
 Notes:
-  The environment may contain the following directories of the explored instance:
-  * /ns       The namespace of the instance, if it is resolved
-  * /exposed  The capabilities exposed by the instance, if it is resolved
+  The environment contains the following directories of the explored instance:
+  * /ns       The namespace of the instance
+  * /exposed  The capabilities exposed by the instance
   * /out      The outgoing directory of the instance, if it is running
   * /runtime  The runtime directory of the instance, if it is running
   
   The environment also contains the following directories, irrespective of the explored instance:
-  * /bin      Basic command-line tools like ls, cat and more
-  * /svc      Protocols required by dash
+  * /.dash/bin  Basic command-line tools like ls, cat and more
+  * /svc        Protocols required by the dash shell
 
 ```
 
