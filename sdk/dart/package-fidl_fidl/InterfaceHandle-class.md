@@ -58,7 +58,7 @@ Creates an interface handle that wraps the given channel.
 
 The underlying channel messages will be sent over when the interface
 handle is bound to a <a href="../package-fidl_fidl/Proxy-class.md">Proxy</a>.  
-_read-only_
+_<span class="feature read-only">read-only</span>_
 
 
 
@@ -67,7 +67,7 @@ _read-only_
 
 
 The hash code for this object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -76,7 +76,7 @@ _read-only, inherited_
 
 
 A representation of the runtime type of the object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -98,7 +98,7 @@ Closes the underlying channel.
 
 
 Invoked when a non-existent method or property is accessed.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -116,7 +116,7 @@ Returns <a href="../package-fidl_fidl/InterfaceHandle/channel.md">channel</a> an
 
 
 A string representation of this object.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -129,7 +129,7 @@ _inherited_
 
 
 The equality operator.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

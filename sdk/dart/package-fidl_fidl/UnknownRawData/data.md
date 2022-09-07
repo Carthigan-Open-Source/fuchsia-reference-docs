@@ -10,7 +10,7 @@
 
 Uint8List data
   
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -21,8 +21,6 @@ _read / write_
 
 ```dart
 Uint8List data;
-
-
 ```
 
 

@@ -21,8 +21,6 @@ int const STREAM
 
 ```dart
 static const int STREAM = ZX.SOCKET_STREAM;
-
-
 ```
 
 

@@ -21,8 +21,6 @@ int const PEER_WRITE_DISABLED
 
 ```dart
 static const int PEER_WRITE_DISABLED = ZX.SOCKET_PEER_WRITE_DISABLED;
-
-
 ```
 
 

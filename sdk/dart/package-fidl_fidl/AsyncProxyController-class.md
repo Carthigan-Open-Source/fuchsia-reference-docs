@@ -30,7 +30,7 @@ Creates proxy controller.
 
 
 The name of the interface of <code>T</code>.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -39,7 +39,7 @@ _final_
 
 
 The service name associated with <code>T</code>, if any.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -48,7 +48,7 @@ _final_
 
 
 The hash code for this object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -57,7 +57,7 @@ _read-only, inherited_
 
 
 Is this interface bound?  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -66,7 +66,7 @@ _read-only, inherited_
 
 
 Is this interface closed?  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -75,7 +75,7 @@ _read-only, inherited_
 
 
 Is this interface unbound?  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -84,7 +84,7 @@ _read-only, inherited_
 
 
 Called when an epitaph is received (from channel closure).  
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -93,7 +93,7 @@ _read / write_
 
 
 Called whenever this object receives a response on a bound channel.  
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -102,7 +102,7 @@ _read / write_
 
 
 A representation of the runtime type of the object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -111,7 +111,7 @@ _read-only, inherited_
 
 
 Gets the current state.  
-_read / write, inherited_
+_<span class="feature read / write">read / write</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -120,7 +120,7 @@ _read / write, inherited_
 
 
 A stream of state changes.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -129,7 +129,7 @@ _read-only, inherited_
 
 
 A future that completes when the interface becomes bound.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -138,7 +138,7 @@ _read-only, inherited_
 
 
 A future that completes when the interface is closed.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -178,7 +178,7 @@ Returns the completer associated with the given response message.
 
 
 Invoked when a non-existent method or property is accessed.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -224,7 +224,7 @@ to handle the response.
 
 
 A string representation of this object.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -246,7 +246,7 @@ Unbinds the proxy and returns the unbound channel as an interface handle.
 
 
 The equality operator.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

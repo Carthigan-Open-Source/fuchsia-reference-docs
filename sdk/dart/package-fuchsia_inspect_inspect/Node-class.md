@@ -32,7 +32,7 @@ Creates a Node that never does anything.
 
 
 The hash code for this object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -41,7 +41,7 @@ _read-only, inherited_
 
 
 A representation of the runtime type of the object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -50,7 +50,7 @@ _read-only, inherited_
 
 
 Returns true only if this node is present in underlying storage.  
-_read-only_
+_<span class="feature read-only">read-only</span>_
 
 
 
@@ -117,7 +117,7 @@ Returns an <a href="../package-fuchsia_inspect_inspect/IntProperty-class.md">Int
 
 
 Invoked when a non-existent method or property is accessed.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -135,7 +135,7 @@ Returns a <a href="../package-fuchsia_inspect_inspect/StringProperty-class.md">S
 
 
 A string representation of this object.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -148,7 +148,7 @@ _inherited_
 
 
 The equality operator.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

@@ -14,7 +14,7 @@
 [TransportErr](../../package-fidl_fidl/TransportErr.md) decode
 ([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
 
-_override_
+_<span class="feature override">override</span>_
 
 
 

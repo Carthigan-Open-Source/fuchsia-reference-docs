@@ -10,7 +10,7 @@
 
 ByteData data
   
-_final, inherited_
+_<span class="feature final">final</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -21,8 +21,6 @@ _final, inherited_
 
 ```dart
 final ByteData data;
-
-
 ```
 
 

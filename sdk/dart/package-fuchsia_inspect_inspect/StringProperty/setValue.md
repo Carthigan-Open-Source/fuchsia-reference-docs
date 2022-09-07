@@ -15,7 +15,7 @@
 void setValue
 (String value)
 
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

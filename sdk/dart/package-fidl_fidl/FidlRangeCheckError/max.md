@@ -10,7 +10,7 @@
 
 int max
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -21,8 +21,6 @@ _final_
 
 ```dart
 final int max;
-
-
 ```
 
 

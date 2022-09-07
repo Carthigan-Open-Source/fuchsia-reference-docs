@@ -10,7 +10,7 @@
 
 [BitsFactory](../../package-fidl_fidl/BitsFactory.md)&lt;T> ctor
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -21,8 +21,6 @@ _final_
 
 ```dart
 final BitsFactory<T> ctor;
-
-
 ```
 
 

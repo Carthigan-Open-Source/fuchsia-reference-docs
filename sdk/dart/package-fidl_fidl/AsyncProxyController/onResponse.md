@@ -10,7 +10,7 @@
 
 [IncomingMessageSink](../../package-fidl_fidl/IncomingMessageSink.md) onResponse
   
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -23,8 +23,6 @@ _read / write_
 
 ```dart
 IncomingMessageSink? onResponse;
-
-
 ```
 
 
