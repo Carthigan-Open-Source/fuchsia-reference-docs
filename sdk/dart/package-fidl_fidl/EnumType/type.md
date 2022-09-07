@@ -10,7 +10,7 @@
 
 [FidlType](../../package-fidl_fidl/FidlType-class.md)&lt;int, Iterable&lt;int>> type
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -21,8 +21,6 @@ _final_
 
 ```dart
 final FidlType<int, Iterable<int>> type;
-
-
 ```
 
 

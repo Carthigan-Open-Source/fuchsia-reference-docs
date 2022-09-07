@@ -21,8 +21,6 @@ int const WRITE_DISABLED
 
 ```dart
 static const int WRITE_DISABLED = ZX.SOCKET_WRITE_DISABLED;
-
-
 ```
 
 

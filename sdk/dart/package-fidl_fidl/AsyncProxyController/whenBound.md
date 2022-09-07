@@ -12,7 +12,7 @@
 
 Future&lt;void> whenBound
   
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

@@ -12,7 +12,7 @@
 
 [CallStrictness](../../package-fidl_fidl/CallStrictness.md) strictness
   
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

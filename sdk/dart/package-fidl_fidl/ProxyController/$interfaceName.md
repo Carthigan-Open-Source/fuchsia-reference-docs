@@ -10,7 +10,7 @@
 
 String $interfaceName
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -24,8 +24,6 @@ This should only be used for debugging and logging purposes.</p>
 
 ```dart
 final String? $interfaceName;
-
-
 ```
 
 

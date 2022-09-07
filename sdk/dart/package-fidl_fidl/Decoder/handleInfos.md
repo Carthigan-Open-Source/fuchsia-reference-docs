@@ -10,7 +10,7 @@
 
 List&lt;[HandleInfo](../../zircon/HandleInfo-class.md)> handleInfos
   
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -21,8 +21,6 @@ _read / write_
 
 ```dart
 List<HandleInfo> handleInfos;
-
-
 ```
 
 

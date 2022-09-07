@@ -10,7 +10,7 @@
 
 String $serviceName
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -26,8 +26,6 @@ request an implementation of <code>T</code>.</p>
 
 ```dart
 final String? $serviceName;
-
-
 ```
 
 

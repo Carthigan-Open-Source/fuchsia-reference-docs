@@ -11,7 +11,7 @@
 
 int viewId
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -25,8 +25,6 @@ this view is attached.</p>
 ```dart
 @override
 final int viewId;
-
-
 ```
 
 

@@ -21,8 +21,6 @@ int const SIGNALED
 
 ```dart
 static const int SIGNALED = ZX.EVENTPAIR_SIGNALED;
-
-
 ```
 
 

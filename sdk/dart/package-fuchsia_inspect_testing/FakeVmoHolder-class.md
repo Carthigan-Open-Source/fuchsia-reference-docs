@@ -39,7 +39,7 @@ Wraps a <a href="../package-fuchsia_inspect_testing/FakeVmoHolder-class.md">Fake
 
 
 The memory contents of this "VMO".  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -48,7 +48,7 @@ _final_
 
 
 The hash code for this object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -57,7 +57,7 @@ _read-only, inherited_
 
 
 A representation of the runtime type of the object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -66,7 +66,7 @@ _read-only, inherited_
 
 
 Size of the "VMO".  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -75,7 +75,7 @@ _final_
 
 
 The raw VMO  
-_read-only_
+_<span class="feature read-only">read-only</span>_
 
 
 
@@ -106,7 +106,7 @@ Starts an update.
 
 
 Invoked when a non-existent method or property is accessed.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -133,7 +133,7 @@ Reads int64 from VMO.
 
 
 A string representation of this object.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -173,7 +173,7 @@ Writes int64 directly to VMO for immediate visibility.
 
 
 The equality operator.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

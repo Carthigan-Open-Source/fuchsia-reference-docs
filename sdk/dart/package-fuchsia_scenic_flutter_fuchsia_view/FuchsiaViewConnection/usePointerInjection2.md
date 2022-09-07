@@ -11,7 +11,7 @@
 
 bool usePointerInjection2
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -24,8 +24,6 @@ platform messages.</p>
 
 ```dart
 final bool usePointerInjection2;
-
-
 ```
 
 

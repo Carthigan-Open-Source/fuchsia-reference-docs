@@ -14,7 +14,7 @@
 void encode
 ([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, [TransportErr](../../package-fidl_fidl/TransportErr.md) value, int offset, int depth)
 
-_override_
+_<span class="feature override">override</span>_
 
 
 

@@ -14,7 +14,7 @@
 [EventPair](../../zircon/EventPair-class.md) decode
 ([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
 
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

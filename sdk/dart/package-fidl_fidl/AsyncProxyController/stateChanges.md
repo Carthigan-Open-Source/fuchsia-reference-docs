@@ -12,7 +12,7 @@
 
 Stream&lt;[InterfaceState](../../package-fidl_fidl/InterfaceState.md)> stateChanges
   
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

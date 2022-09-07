@@ -31,7 +31,7 @@ Creates a widget that is replaced by content from another process.
 
 
 The <code>PlatformViewController</code> used to control this <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md">FuchsiaView</a>.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -40,7 +40,7 @@ _final_
 
 
 Whether this child and its children should be allowed to receive focus.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -49,7 +49,7 @@ _final_
 
 
 The hash code for this object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -58,7 +58,7 @@ _read-only, inherited_
 
 
 Whether this child should be included during hit testing.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -67,7 +67,7 @@ _final_
 
 
 A representation of the runtime type of the object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -76,7 +76,7 @@ _read-only, inherited_
 
 
 View occlusion hint passed to the child view.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -98,7 +98,7 @@ _final_
 
 
 Invoked when a non-existent method or property is accessed.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -107,7 +107,7 @@ _inherited_
 
 
 A string representation of this object.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -120,7 +120,7 @@ _inherited_
 
 
 The equality operator.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

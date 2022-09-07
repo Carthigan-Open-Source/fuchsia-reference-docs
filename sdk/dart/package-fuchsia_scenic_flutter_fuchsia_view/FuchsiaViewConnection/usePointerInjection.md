@@ -11,7 +11,7 @@
 
 bool usePointerInjection
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -24,8 +24,6 @@ This requires the view's <code>ViewRef</code> to be set during construction.</p>
 
 ```dart
 final bool usePointerInjection;
-
-
 ```
 
 

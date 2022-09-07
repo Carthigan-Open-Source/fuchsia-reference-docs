@@ -10,7 +10,7 @@
 
 [InterfaceHandle](../../package-fidl_fidl/InterfaceHandle-class.md)&lt;T> handle
   
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -21,8 +21,6 @@ _read / write_
 
 ```dart
 InterfaceHandle<T>? handle;
-
-
 ```
 
 

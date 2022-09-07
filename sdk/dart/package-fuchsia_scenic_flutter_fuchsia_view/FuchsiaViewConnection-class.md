@@ -51,7 +51,7 @@ Constructor.
 
 
 Returns true when platform view is connected.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -60,7 +60,7 @@ _read-only, inherited_
 
 
 The hash code for this object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -69,7 +69,7 @@ _read-only, inherited_
 
 
   
-_read-only_
+_<span class="feature read-only">read-only</span>_
 
 
 
@@ -78,7 +78,7 @@ _read-only_
 
 
 Callback when pointer events are dispatched on top of child view.  
-_final, inherited_
+_<span class="feature final">final</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -87,7 +87,7 @@ _final, inherited_
 
 
 Callback when the connection to child's view is connected to view tree.  
-_final, inherited_
+_<span class="feature final">final</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -96,7 +96,7 @@ _final, inherited_
 
 
 Callback when the child's view is disconnected from view tree.  
-_final, inherited_
+_<span class="feature final">final</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -105,7 +105,7 @@ _final, inherited_
 
 
 Callback when the child view's state changes.  
-_final, inherited_
+_<span class="feature final">final</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -114,7 +114,7 @@ _final, inherited_
 
 
 Returns the <code>PointerInjector</code> instance used by this connection.  
-_read-only_
+_<span class="feature read-only">read-only</span>_
 
 
 
@@ -123,7 +123,7 @@ _read-only_
 
 
 A representation of the runtime type of the object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -132,7 +132,7 @@ _read-only, inherited_
 
 
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -142,7 +142,7 @@ _final_
 
 Set to true if pointer injection into child views should be enabled.
 This requires the view's <code>ViewRef</code> to be set during construction.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -152,7 +152,7 @@ _final_
 
 Set to true if pointer injection into child views should be enabled using
 platform messages.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -161,7 +161,7 @@ _final_
 
 
 The Gfx view tree token when the view is attached.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -171,7 +171,7 @@ _final_
 
 The raw value of the <code>ViewHolderToken</code> or <code>ViewportCreationToken</code> where
 this view is attached.  
-_final, inherited_
+_<span class="feature final">final</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -180,7 +180,7 @@ _final, inherited_
 
 
 Returns the viewport rect of the child view in parent's coordinates.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -189,7 +189,7 @@ _read-only, inherited_
 
 
 The Flatland token when the view is attached.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -198,7 +198,7 @@ _final_
 
 
 The handle to the view used for <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/requestFocus.md">requestFocus</a> calls.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -207,7 +207,7 @@ _final_
 
 
 The future that completes when the platform view is connected.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -220,7 +220,7 @@ _read-only, inherited_
 
 
   
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -229,7 +229,7 @@ _inherited_
 
 
 Connects to the platform view given it's <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -239,7 +239,7 @@ _inherited_
 
 Dispatch pointer events for the child view. This MUST NOT be called
 directly.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -248,7 +248,7 @@ _inherited_
 
 
 Dispose relevant resources when the view is take <code>OffStage</code> by Flutter.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -257,7 +257,7 @@ _inherited_
 
 
 Invoked when a non-existent method or property is accessed.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -279,7 +279,7 @@ this connection. This method is the point at which focus handling for
 flatland diverges. In Flatland, the Flutter engine holds the ViewRef
 and does not provide it to dart code, so we must refer to the child
 view by viewId instead  
-_override_
+_<span class="feature override">override</span>_
 
 
 
@@ -289,7 +289,7 @@ _override_
 
 Requests that focus be transferred to the child view referred to by
 viewId. Note that this method should only be used with the Flatland API  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -298,7 +298,7 @@ _inherited_
 
 
 A string representation of this object.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -307,7 +307,7 @@ _inherited_
 
 
 Updates properties on the platform view given it's <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -320,7 +320,7 @@ _inherited_
 
 
 The equality operator.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

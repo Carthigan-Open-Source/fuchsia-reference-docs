@@ -11,7 +11,7 @@
 
 [FuchsiaViewConnectionCallback](../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md)? onViewConnected
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -23,8 +23,6 @@ _final_
 
 ```dart
 final FuchsiaViewConnectionCallback? onViewConnected;
-
-
 ```
 
 

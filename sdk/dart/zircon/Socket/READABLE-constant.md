@@ -21,8 +21,6 @@ int const READABLE
 
 ```dart
 static const int READABLE = ZX.SOCKET_READABLE;
-
-
 ```
 
 

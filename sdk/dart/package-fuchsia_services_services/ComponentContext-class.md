@@ -48,7 +48,7 @@ setup.   _factory_
 
 
 The hash code for this object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -57,7 +57,7 @@ _read-only, inherited_
 
 
 Services and data exposed to other components.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -66,7 +66,7 @@ _final_
 
 
 A representation of the runtime type of the object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -75,7 +75,7 @@ _read-only, inherited_
 
 
 Services that are available to this component.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -88,7 +88,7 @@ _final_
 
 
 Invoked when a non-existent method or property is accessed.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -97,7 +97,7 @@ _inherited_
 
 
 A string representation of this object.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -110,7 +110,7 @@ _inherited_
 
 
 The equality operator.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

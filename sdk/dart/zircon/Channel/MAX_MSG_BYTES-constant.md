@@ -21,8 +21,6 @@ int const MAX_MSG_BYTES
 
 ```dart
 static const int MAX_MSG_BYTES = ZX.CHANNEL_MAX_MSG_BYTES;
-
-
 ```
 
 

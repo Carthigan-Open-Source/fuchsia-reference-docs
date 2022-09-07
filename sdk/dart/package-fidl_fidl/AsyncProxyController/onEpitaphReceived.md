@@ -10,7 +10,7 @@
 
 [EpitaphHandler](../../package-fidl_fidl/EpitaphHandler.md) onEpitaphReceived
   
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -22,8 +22,6 @@ _read / write_
 
 ```dart
 EpitaphHandler? onEpitaphReceived;
-
-
 ```
 
 

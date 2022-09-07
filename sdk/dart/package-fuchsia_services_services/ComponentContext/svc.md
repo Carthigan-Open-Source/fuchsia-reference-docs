@@ -11,7 +11,7 @@
 
 [Incoming](../../package-fuchsia_services_services/Incoming-class.md) svc
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -25,8 +25,6 @@ ambiently offered by the Component Framework.</p>
 
 ```dart
 final Incoming svc;
-
-
 ```
 
 

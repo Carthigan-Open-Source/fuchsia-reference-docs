@@ -14,7 +14,7 @@
 void encode
 ([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, W value, int offset, int depth)
 
-_override_
+_<span class="feature override">override</span>_
 
 
 

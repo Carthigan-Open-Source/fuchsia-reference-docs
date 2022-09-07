@@ -10,7 +10,7 @@
 
 [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T> request
   
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -21,8 +21,6 @@ _read / write_
 
 ```dart
 InterfaceRequest<T>? request;
-
-
 ```
 
 
