@@ -4238,7 +4238,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz fetch <url> [-o <output>] [-q] [-c <corpus>] [-s]
+Usage: ffx fuzz fetch <url> [-o <output>] [-q] [-s]
 
 Retrieves the attached fuzzer's corpus.
 
@@ -4255,8 +4255,6 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
-  -c, --corpus      where to store a local copy of the corpus; defaults to
-                    './corpus'
   -s, --seed        fetch the seed corpus; default is to fetch the live corpus
   --help            display usage information
 
@@ -4312,7 +4310,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz merge <url> [-o <output>] [-q] [-c <corpus>]
+Usage: ffx fuzz merge <url> [-o <output>] [-q]
 
 Compacts the attached fuzzer's corpus.
 
@@ -4329,8 +4327,6 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
-  -c, --corpus      where to store a local copy of the merged live corpus;
-                    defaults to './corpus'
   --help            display usage information
 
 ```
