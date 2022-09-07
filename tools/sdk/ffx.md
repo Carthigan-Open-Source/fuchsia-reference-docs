@@ -572,7 +572,7 @@ __Commands:__
   destroy           Destroys a dynamic component instance, removing it from the
                     collection designated by <moniker>
   doctor            Perform diagnostic checks on a component at runtime.
-  explore           Spawns a dash process scoped to a component instance.
+  explore           Spawns a shell scoped to a component instance.
   graph             Outputs a Graphviz dot graph for the component topology
   knock             Connects to a capability described by a given selector
   list              Lists all components in the component topology
@@ -862,12 +862,12 @@ Examples:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx component explore <moniker> [--tools <tools>] [-c <command>]
+Usage: ffx component explore <moniker> [--tools <tools>] [-c <command>] [-l <layout>]
 
-Spawns a dash process scoped to a component instance.
+Spawns a shell scoped to a component instance.
 
 Positional Arguments:
-  moniker           moniker of a component instance
+  moniker           moniker of the component instance to explore.
 
 ```
 
@@ -875,8 +875,15 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --tools           URL of a tools package to include
-  -c, --command     optional command to execute
+  --tools           URL of a tools package to include in the shell environment.
+                    the PATH variable will be updated to include binaries from
+                    this tools package.
+  -c, --command     execute a command instead of reading from stdin. the exit
+                    code of the command will be forwarded to the host.
+  -l, --layout      changes the namespace layout that is created for the shell.
+                    nested: nests all instance directories under subdirs
+                    (default) namespace: sets the instance namespace as the root
+                    (works better for tools)
   --help            display usage information
 
 Examples:
@@ -884,7 +891,6 @@ Examples:
   
   > ffx component explore /bootstrap/archivist
   $ ls
-  bin
   exposed
   ns
   out
@@ -895,20 +901,20 @@ Examples:
   
   To run a command directly from the command line:
   > ffx component explore /bootstrap/archivist -c 'printenv'
-  PATH=/bin:/ns/pkg/bin
+  PATH=/.dash/bin:/ns/pkg/bin
   PWD=/
   
 
 Notes:
-  The environment may contain the following directories of the explored instance:
-  * /ns       The namespace of the instance, if it is resolved
-  * /exposed  The capabilities exposed by the instance, if it is resolved
+  The environment contains the following directories of the explored instance:
+  * /ns       The namespace of the instance
+  * /exposed  The capabilities exposed by the instance
   * /out      The outgoing directory of the instance, if it is running
   * /runtime  The runtime directory of the instance, if it is running
   
   The environment also contains the following directories, irrespective of the explored instance:
-  * /bin      Basic command-line tools like ls, cat and more
-  * /svc      Protocols required by dash
+  * /.dash/bin  Basic command-line tools like ls, cat and more
+  * /svc        Protocols required by the dash shell
 
 ```
 
@@ -15208,8 +15214,9 @@ __Commands:__
   blobfs-checkerboard
                     Run a power-failure test on blobfs with a checkerboard load
                     pattern
-  minfs-tree        Run a power-failure test on minfs. Load pattern: generate,
-                    move, and delete random directory trees.
+  fs-tree           Run a power-failure test on a mutable fs (e.g.  Fxfs or
+                    minfs). Load pattern: generate, move, and delete random
+                    directory trees.
 
 ```
 
@@ -15260,6 +15267,51 @@ __Options:__
 
 ```
 
+#### fs-tree
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx storage blackout fs-tree [-p <device-path>] -f <format> [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f] [--bootserver]
+
+Run a power-failure test on a mutable fs (e.g.  Fxfs or minfs). Load pattern: generate, move, and delete random directory trees.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -p, --device-path the path of the block device on the target device to use for
+                    testing. If one isn't provided the test will pick an
+                    appropriate one. WARNING: the test can (and likely will!)
+                    format this device. Don't use a main system partition!
+  -f, --format      which filesystem format to target.
+  -s, --seed        a seed to use for all random operations. Tests are NOT
+                    deterministic relative to the provided seed. The operations
+                    will be identical, but because of the non-deterministic
+                    timing-dependent nature of the tests, the exact time the
+                    reboot is triggered in relation to the operations is not
+                    guaranteed. One will be randomly generated if not provided.
+                    When performing the same test multiple times in one run, a
+                    new seed will be generated for each run if one was not
+                    provided.
+  -r, --relay       path to a power relay for cutting the power to a device.
+                    Probably the highest-numbered /dev/ttyUSB[N]. If in doubt,
+                    try removing it and seeing what disappears from /dev. When a
+                    relay is provided, the harness automatically switches to use
+                    hardware reboots.
+  --dmc-reboot      use dmc to trigger reboots. Only works in infra.
+  -i, --iterations  run the test N number of times, collecting statistics on the
+                    number of failures.
+  -f, --run-until-failure
+                    run the test until a verification failure is detected, then
+                    exit.
+  --bootserver      run a bootserver to serve netboot images to a device. This
+                    will only work in infra!
+  --help            display usage information
+
+```
+
 #### integration
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -15283,49 +15335,6 @@ __Options:__
                     images. This only works when the test is run by botanist, as
                     the environment variables and bootserver arguments are
                     specific to that environment.
-  --help            display usage information
-
-```
-
-#### minfs-tree
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx storage blackout minfs-tree <block_device> [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f]
-
-Run a power-failure test on minfs. Load pattern: generate, move, and delete random directory trees.
-
-Positional Arguments:
-  block_device      the block device on the target device to use for testing.
-                    WARNING: the test can (and likely will!) format this device.
-                    Don't use a main system partition!
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -s, --seed        a seed to use for all random operations. Tests are NOT
-                    deterministic relative to the provided seed. The operations
-                    will be identical, but because of the non-deterministic
-                    timing-dependent nature of the tests, the exact time the
-                    reboot is triggered in relation to the operations is not
-                    guaranteed. One will be randomly generated if not provided.
-                    When performing the same test multiple times in one run, a
-                    new seed will be generated for each run if one was not
-                    provided.
-  -r, --relay       path to a power relay for cutting the power to a device.
-                    Probably the highest-numbered /dev/ttyUSB[N]. If in doubt,
-                    try removing it and seeing what disappears from /dev. When a
-                    relay is provided, the harness automatically switches to use
-                    hardware reboots.
-  --dmc-reboot      use dmc to trigger reboots. Only works in infra.
-  -i, --iterations  run the test N number of times, collecting statistics on the
-                    number of failures.
-  -f, --run-until-failure
-                    run the test until a verification failure is detected, then
-                    exit.
   --help            display usage information
 
 ```
