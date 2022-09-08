@@ -1069,7 +1069,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### DaiFormat  {#DaiFormat data-text="DaiFormat"}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=74)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=84)*
 <p>DAI format. Frames are made up of <code>number_of_channels</code> samples which have <code>bits_per_sample</code> bits
 of data within <code>bits_per_slot</code> arranged in <code>frame_format</code>. For more detailed information see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_dai">Digital Audio Interface</a>.</p>
@@ -1144,7 +1144,7 @@ fit.</p>
 </table>
 
 ### DaiFrameFormatCustom  {#DaiFrameFormatCustom data-text="DaiFrameFormatCustom"}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=58)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=68)*
 <p>Custom Frame format.</p>
 
 <table>
@@ -1190,7 +1190,7 @@ For example, for I2S with 32 bits slots set to 32, for TDM usually set to 1.</p>
 </table>
 
 ### DaiSupportedFormats  {#DaiSupportedFormats data-text="DaiSupportedFormats"}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=100)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=110)*
 <p>Formats supported by the DAI. Frames are made up of <code>number_of_channels</code> samples which have
 <code>bits_per_sample</code> bits of data within <code>bits_per_slot</code> bits arranged in <code>frame_formats</code>.
 All values listed in each vector are supported. When not all combinations supported by the driver
@@ -1460,6 +1460,22 @@ first channel and low for bits_per_channel bits for the second channel.</p>
 high clocked out at the rising edge of sclk. The frame sync must stay high for exactly 1
 clock cycle.</p>
 </td>
+        </tr>
+        <tr id="DaiFrameFormatStandard.TDM2">
+<td><h3 id="DaiFrameFormatStandard.TDM2" class="add-link hide-from-toc">TDM2</h3></td>
+            <td><code>6</code></td>
+            <td><p>Left justified, variable number of channels, data starts one clock cycle after the frame
+sync changes from low to high clocked out at the rising edge of sclk. The frame sync must
+stay high for exactly 1 clock cycle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="DaiFrameFormatStandard.TDM3">
+<td><h3 id="DaiFrameFormatStandard.TDM3" class="add-link hide-from-toc">TDM3</h3></td>
+            <td><code>7</code></td>
+            <td><p>Left justified, variable number of channels, data starts two clock cycles after the frame
+sync changes from low to high clocked out at the rising edge of sclk. The frame sync must
+stay high for exactly 1 clock cycle.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
         </tr>
 </table>
 
