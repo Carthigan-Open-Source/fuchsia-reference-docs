@@ -1,7 +1,7 @@
 
 
 
-# describe method
+# describeDeprecated method
 
 
 
@@ -12,7 +12,7 @@
 
 - @override
 
-dynamic describe
+dynamic describeDeprecated
 ()
 
 _<span class="feature override">override</span>_
@@ -26,8 +26,8 @@ _<span class="feature override">override</span>_
 
 ```dart
 @override
-NodeInfo describe() {
-  return NodeInfo.withFile(FileObject(event: null));
+NodeInfoDeprecated describeDeprecated() {
+  return NodeInfoDeprecated.withFile(FileObject(event: null));
 }
 ```
 

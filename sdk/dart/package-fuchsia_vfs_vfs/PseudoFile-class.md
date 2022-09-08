@@ -112,7 +112,7 @@ _<span class="feature override">override</span>_
 
 
 
-##### [describe](../package-fuchsia_vfs_vfs/PseudoFile/describe.md)() dynamic
+##### [describe2](../package-fuchsia_vfs_vfs/PseudoFile/describe2.md)() dynamic
 
 
 
@@ -121,7 +121,7 @@ _<span class="feature override">override</span>_
 
 
 
-##### [describe2](../package-fuchsia_vfs_vfs/PseudoFile/describe2.md)() dynamic
+##### [describeDeprecated](../package-fuchsia_vfs_vfs/PseudoFile/describeDeprecated.md)() dynamic
 
 
 

@@ -84,21 +84,21 @@ _<span class="feature inherited">inherited</span>_
 
 
 
-##### [describe](../package-fuchsia_vfs_vfs/PseudoVmoFile/describe.md)() dynamic
-
-
-
-  
-_<span class="feature override">override</span>_
-
-
-
 ##### [describe2](../package-fuchsia_vfs_vfs/PseudoFile/describe2.md)() dynamic
 
 
 
   
 _<span class="feature inherited">inherited</span>_
+
+
+
+##### [describeDeprecated](../package-fuchsia_vfs_vfs/PseudoVmoFile/describeDeprecated.md)() dynamic
+
+
+
+  
+_<span class="feature override">override</span>_
 
 
 
