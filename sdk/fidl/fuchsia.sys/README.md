@@ -268,7 +268,7 @@ to explicitly identify the realm below.</p>
 </table>
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=80)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=87)*
 <p>An interface for creating component instances.</p>
 <p>Typically obtained via <code>Environment.GetLauncher</code>.</p>
 
@@ -466,7 +466,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### FileDescriptor [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileDescriptor data-text="FileDescriptor"}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=10)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=11)*
 <p>An FDIO file descriptor.</p>
 
 <table>
@@ -550,7 +550,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### LaunchInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LaunchInfo data-text="LaunchInfo"}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=24)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=25)*
 <p>Information used to create an instance of a component and obtain
 services from it.</p>
 
@@ -600,13 +600,9 @@ ease the transition from the previous component interfaces.</p>
         <tr id="LaunchInfo.directory_request">
             <td><code>directory_request</code></td>
             <td>
-                <code>handle&lt;channel&gt;?</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;?</code>
             </td>
-            <td><p>The interface request for a Directory that points at the &quot;svc/&quot; subdirectory
-of the component's outgoing directory channel. The channel CANNOT be used
-to connect to other directories (such as &quot;debug/&quot; or &quot;diagnostics/&quot;) the component
-publishes in their outgoing directory.</p>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
         <tr id="LaunchInfo.flat_namespace">
@@ -701,7 +697,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
 </table>
 
 ### ServiceList [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ServiceList data-text="ServiceList"}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=63)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=67)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -726,10 +722,9 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
         <tr id="ServiceList.host_directory">
             <td><code>host_directory</code></td>
             <td>
-                <code>handle&lt;channel&gt;?</code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
             </td>
-            <td><p>A channel to the directory hosting the services in <code>names</code>.</p>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
 </table>
