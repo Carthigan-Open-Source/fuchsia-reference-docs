@@ -13888,7 +13888,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny list components
+Usage: ffx scrutiny list components --build-path <build-path>
 
 Lists all the components in the build
 
@@ -13898,6 +13898,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --build-path      path to the build directory.
   --help            display usage information
 
 Examples:
@@ -13914,12 +13915,9 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny list package <url>
+Usage: ffx scrutiny list package --build-path <build-path> --url <url>
 
 Lists all the files in a package
-
-Positional Arguments:
-  url
 
 ```
 
@@ -13927,6 +13925,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --build-path      path to the build directory.
+  --url             fuchsia url to the package.
   --help            display usage information
 
 Examples:
@@ -13943,7 +13943,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny list packages
+Usage: ffx scrutiny list packages --build-path <build-path>
 
 Lists all the packages in the build
 
@@ -13953,6 +13953,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --build-path      path to the build directory.
   --help            display usage information
 
 Examples:
