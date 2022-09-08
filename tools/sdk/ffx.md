@@ -12602,7 +12602,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product create [--system-a <system-a>] --out-dir <out-dir>
+Usage: ffx product create --partitions <partitions> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] --out-dir <out-dir>
 
 Create a Product Bundle using the outputs of Product Assembly.
 
@@ -12612,8 +12612,14 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --partitions      path to a partitions config, which lists the physical
+                    partitions of the target.
   --system-a        path to an assembly manifest, which specifies images to put
                     in slot A.
+  --system-b        path to an assembly manifest, which specifies images to put
+                    in slot B.
+  --system-r        path to an assembly manifest, which specifies images to put
+                    in slot R.
   --out-dir         directory to write the product bundle.
   --help            display usage information
 
