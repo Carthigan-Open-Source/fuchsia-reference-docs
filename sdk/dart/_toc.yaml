@@ -2726,10 +2726,10 @@ toc:
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/close.md
     - title: connect
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/connect.md
-    - title: describe
-      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describe.md
     - title: describe2
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describe2.md
+    - title: describeDeprecated
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describeDeprecated.md
     - title: getBackingMemory
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/getBackingMemory.md
     - title: getConnectionInfo
@@ -2745,8 +2745,8 @@ toc:
     - title: PseudoVmoFile.readOnly
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/PseudoVmoFile.readOnly.md
     - heading: Methods
-    - title: describe
-      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe.md
+    - title: describeDeprecated
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describeDeprecated.md
     - title: getBackingMemory
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/getBackingMemory.md
     - title: getConnectionInfo
@@ -2790,8 +2790,8 @@ toc:
     - title: VmoFile.readOnly
       path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/VmoFile.readOnly.md
     - heading: Methods
-    - title: describe
-      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describe.md
+    - title: describeDeprecated
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describeDeprecated.md
     - title: getBackingMemory
       path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/getBackingMemory.md
     - title: getConnectionInfo
