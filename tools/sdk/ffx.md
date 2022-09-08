@@ -10,7 +10,7 @@
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--stamp <stamp>] [-t <target>] [-T <timeout>] [-l <log-level>] [-v] [<command>] [<args>]
+Usage: ffx [-c <config...>] [-e <env>] [--machine <machine>] [--stamp <stamp>] [-t <target>] [-T <timeout>] [-l <log-level>] [--isolate-dir <isolate-dir>] [-v] [<command>] [<args>]
 
 Fuchsia's developer tool
 
@@ -32,6 +32,10 @@ __Options:__
   -l, --log-level   sets the log level for ffx output (default = Debug). Other
                     possible values are Info, Error, Warn, and Trace. Can be
                     persisted via log.level config setting.
+  --isolate-dir     turn on isolation mode using the given directory to isolate
+                    all config and socket files into the specified directory.
+                    This overrides the FFX_ISOLATE_DIR env variable, which can
+                    also put ffx into this mode.
   -v, --verbose     logs ffx output to stdio according to log level
   --help            display usage information
 
