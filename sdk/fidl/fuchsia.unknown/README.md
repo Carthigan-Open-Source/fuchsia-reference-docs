@@ -79,7 +79,7 @@ status.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>uint64</code>
+                <code>vector&lt;uint8&gt;</code>
             </td>
         </tr>
 </table>
