@@ -3902,7 +3902,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu show [<name>] [--all] [--cmd] [--net]
+Usage: ffx emu show [<name>] [--all] [--cmd] [--config] [--net] [--raw]
 
 Show Fuchsia emulator details.
 
@@ -3918,10 +3918,14 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --all             switch to show the entire config output. This is the default
-                    output if no other switches are invoked.
-  --cmd             switch to show the command line used to launch the emulator.
+  --all             show all of the available details, excluding the raw
+                    internal format.
+  --cmd             show the command line used to launch the emulator.
+  --config          show the configuration in a format consistent with the
+                    'start' command's --config flag.
   --net             switch to show network details.
+  --raw             show the entire config output. This is the default output if
+                    no other switches are invoked.
   --help            display usage information
 
 ```
@@ -12760,6 +12764,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   cpu               Query CPU-related information
+  gpu               Access GPU usage information
   memory            Query memory related information
   power             Access power-related information
   temperature       Access temperature-related information
@@ -12829,6 +12834,115 @@ Notes:
   The valid range for each CPU load is [0-100]%. The "Total" value represents the summation
   of the load percentages of all CPU cores and is valid in the range [0-100*[NUM_CPU]]%
   
+
+```
+
+### gpu
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile gpu <command> [<args>]
+
+Access GPU usage information
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  usage             Controls the metrics-logger component to log gpu usage.
+                    Logged samples will be available in syslog, via iquery under
+                    core/metrics-logger and via tracing in the gpu category.
+
+```
+
+#### usage
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile gpu usage <command> [<args>]
+
+Controls the metrics-logger component to log gpu usage. Logged samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the gpu category.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start logging on the target
+  stop              Stop logging on the target
+
+Examples:
+  To poll gpu usage every 500 ms indefinitely:
+  
+      $ ffx profile gpu usage start --interval 500ms
+  
+  To poll gpu driver every 1 second for 30 seconds with output-to-syslog enabled:
+  
+      $ ffx profile gpu usage start --interval 1s -d 30s --output-to-syslog
+
+Notes:
+  If the metrics-logger component is not available to the target, then this command will not work
+  properly. Add --with //src/testing/metrics-logger to fx set.
+
+```
+
+##### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile gpu usage start -s <interval> [--output-to-syslog] [-d <duration>]
+
+Start logging on the target
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -s, --interval    interval for polling the GPU driver
+  --output-to-syslog
+                    toggle for logging samples to syslog
+  -d, --duration    duration for which to log; if omitted, logging will continue
+                    indefinitely
+  --help            display usage information
+
+```
+
+##### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile gpu usage stop
+
+Stop logging on the target
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
 
 ```
 
