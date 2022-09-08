@@ -338,7 +338,7 @@ have both the <code>READABLE</code> and <code>EXECUTABLE</code> rights.</p>
 </table>
 
 ## Runner {#Runner}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=64)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=68)*
 <p>An interface for running components.</p>
 <p>Typically exposed by components that provide execution environments for
 particular classes of programs. For example, the Dart virtual machine
@@ -635,7 +635,7 @@ services are in addition to those coming from Environment.</p>
 </table>
 
 ### Package [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Package data-text="Package"}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=42)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=43)*
 <p>A binary representation of a component.</p>
 <p>Typically provided to <code>Runner.StartComponent</code> when starting a component.</p>
 
@@ -655,12 +655,9 @@ might contain a dartx package.</p>
         <tr id="Package.directory">
             <td><code>directory</code></td>
             <td>
-                <code>handle&lt;channel&gt;?</code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
             </td>
-            <td><p>A directory containing the contents of the package. For example, if the
-component is stored in pkgfs, this directory will be the pkgfs
-directory containing the package.</p>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
         <tr id="Package.resolved_url">
@@ -676,7 +673,7 @@ directory containing the package.</p>
 </table>
 
 ### ProgramMetadata  {#ProgramMetadata data-text="ProgramMetadata"}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=29)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=30)*
 <p>Program information about a component.</p>
 
 <table>
@@ -738,7 +735,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
 </table>
 
 ### StartupInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StartupInfo data-text="StartupInfo"}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=13)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=14)*
 <p>Information given to components at startup.</p>
 <p>For ELF binaries, this information is provided in the initialization
 message given to <code>libc</code> by <code>fuchsia.process.Launcher</code>.</p>
