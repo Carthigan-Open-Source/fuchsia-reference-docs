@@ -12590,9 +12590,32 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  create            Create a Product Bundle using the outputs of Product
+                    Assembly.
   get               Retrieve image data.
   verify            Verify that the contents of the product bundle are valid and
                     ready for use.
+
+```
+
+### create
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product create [--system-a <system-a>] --out-dir <out-dir>
+
+Create a Product Bundle using the outputs of Product Assembly.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --system-a        path to an assembly manifest, which specifies images to put
+                    in slot A.
+  --out-dir         directory to write the product bundle.
+  --help            display usage information
 
 ```
 
