@@ -183,7 +183,7 @@ if the <code>Registry</code> connection closes.</p>
 &lt;EMPTY&gt;
 
 ## TouchInputListener {#TouchInputListener}
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=25)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=48)*
 <p>A tool for applications to report touch input to interested parties (e.g. a test
 fixture).</p>
 
@@ -205,14 +205,42 @@ fixture).</p>
 
 
 ## TouchScreen {#TouchScreen}
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=13)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=16)*
 <p>A tool to inject touch events into Input Pipeline.</p>
+<p>NOTE: The fake touch screen's logical coordinate space spans [-1000, 1000] on
+both the x and y axes.</p>
 <p>Please extend as necessary.</p>
+
+### SimulateSwipe {#TouchScreen.SimulateSwipe}
+
+<p>Simulates a swipe that starts at <code>start_location</code> and ends at <code>end_location</code>,
+with a total number of move events equal to <code>move_event_count</code>.</p>
+<p>The generated pointer event stream will be:</p>
+<p>DOWN + CHANGE_1 + ... + CHANGE_n + UP, where n == <code>move_event_count</code></p>
+<p>Events are injected with no explicit delay in between; in other words, the
+observed delay between successive events will be approximately equal to the
+time required to inject a single event.</p>
+
+#### Request {#TouchScreen.SimulateSwipe_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#TouchScreenSimulateSwipeRequest'>TouchScreenSimulateSwipeRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#TouchScreen.SimulateSwipe_Response}
+
+&lt;EMPTY&gt;
 
 ### SimulateTap {#TouchScreen.SimulateTap}
 
-<p>Simulates a tap at the requested location in the input device's logical
-coordinate space, which spans [-1000, 1000] on both the x and y axes.</p>
+<p>Simulates a tap at the requested location.</p>
 
 #### Request {#TouchScreen.SimulateTap_Request}
 
@@ -343,7 +371,7 @@ coordinate space, which spans [-1000, 1000] on both the x and y axes.</p>
 ### TouchInputListenerReportTouchInputRequest  {#TouchInputListenerReportTouchInputRequest data-text="TouchInputListenerReportTouchInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=27)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=50)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -398,10 +426,46 @@ listener are free to agree on an arbitrary value.</p>
         </tr>
 </table>
 
+### TouchScreenSimulateSwipeRequest  {#TouchScreenSimulateSwipeRequest data-text="TouchScreenSimulateSwipeRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=33)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="TouchScreenSimulateSwipeRequest.start_location">
+<td><h3 id="TouchScreenSimulateSwipeRequest.start_location" class="add-link hide-from-toc">1</h3></td>
+            <td><code>start_location</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Vec'>Vec</a></code>
+            </td>
+            <td><p>Starting location of the swipe, in the input device's logical coordinate space.</p>
+</td>
+        </tr>
+        <tr id="TouchScreenSimulateSwipeRequest.end_location">
+<td><h3 id="TouchScreenSimulateSwipeRequest.end_location" class="add-link hide-from-toc">2</h3></td>
+            <td><code>end_location</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Vec'>Vec</a></code>
+            </td>
+            <td><p>End location of the swipe, in the input device's logical coordinate space.</p>
+</td>
+        </tr>
+        <tr id="TouchScreenSimulateSwipeRequest.move_event_count">
+<td><h3 id="TouchScreenSimulateSwipeRequest.move_event_count" class="add-link hide-from-toc">3</h3></td>
+            <td><code>move_event_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of move events in the swipe.</p>
+</td>
+        </tr>
+</table>
+
 ### TouchScreenSimulateTapRequest  {#TouchScreenSimulateTapRequest data-text="TouchScreenSimulateTapRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=16)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=18)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
