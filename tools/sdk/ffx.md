@@ -12590,9 +12590,32 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  create            Create a Product Bundle using the outputs of Product
+                    Assembly.
   get               Retrieve image data.
   verify            Verify that the contents of the product bundle are valid and
                     ready for use.
+
+```
+
+### create
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product create [--system-a <system-a>] --out-dir <out-dir>
+
+Create a Product Bundle using the outputs of Product Assembly.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --system-a        path to an assembly manifest, which specifies images to put
+                    in slot A.
+  --out-dir         directory to write the product bundle.
+  --help            display usage information
 
 ```
 
@@ -13865,7 +13888,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny list components
+Usage: ffx scrutiny list components --build-path <build-path>
 
 Lists all the components in the build
 
@@ -13875,6 +13898,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --build-path      path to the build directory.
   --help            display usage information
 
 Examples:
@@ -13891,12 +13915,9 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny list package <url>
+Usage: ffx scrutiny list package --build-path <build-path> --url <url>
 
 Lists all the files in a package
-
-Positional Arguments:
-  url
 
 ```
 
@@ -13904,6 +13925,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --build-path      path to the build directory.
+  --url             fuchsia url to the package.
   --help            display usage information
 
 Examples:
@@ -13920,7 +13943,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx scrutiny list packages
+Usage: ffx scrutiny list packages --build-path <build-path>
 
 Lists all the packages in the build
 
@@ -13930,6 +13953,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --build-path      path to the build directory.
   --help            display usage information
 
 Examples:
