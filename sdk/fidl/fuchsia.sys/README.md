@@ -524,7 +524,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### FlatNamespace [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FlatNamespace data-text="FlatNamespace"}
-*Defined in [fuchsia.sys/flat_namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/flat_namespace.fidl;l=8)*
+*Defined in [fuchsia.sys/flat_namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/flat_namespace.fidl;l=9)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -541,10 +541,9 @@ be persistent, and instead be deleted when this environment is killed.</p>
         <tr id="FlatNamespace.directories">
             <td><code>directories</code></td>
             <td>
-                <code>vector&lt;channel&gt;</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
-            <td><p>The directories mounted at each path in the namespace.</p>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
 </table>
