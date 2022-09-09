@@ -10,7 +10,7 @@
 
 [TableFactory](../../package-fidl_fidl/TableFactory.md)&lt;T> ctor
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -21,8 +21,6 @@ _final_
 
 ```dart
 final TableFactory<T> ctor;
-
-
 ```
 
 

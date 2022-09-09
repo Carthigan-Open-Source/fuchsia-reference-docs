@@ -10,7 +10,7 @@
 
 List&lt;[MemberType](../../package-fidl_fidl/MemberType-class.md)> response
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -21,8 +21,6 @@ _final_
 
 ```dart
 final List<MemberType>? response;
-
-
 ```
 
 

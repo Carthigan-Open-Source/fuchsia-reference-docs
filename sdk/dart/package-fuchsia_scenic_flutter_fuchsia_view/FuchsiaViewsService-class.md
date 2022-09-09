@@ -26,7 +26,7 @@ Fuchsia specific platform views.</p>
 
 
 The hash code for this object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -35,7 +35,7 @@ _read-only, inherited_
 
 
 The <code>MethodChannel</code> used to communicate with Flutter Embedder.  
-_read-only_
+_<span class="feature read-only">read-only</span>_
 
 
 
@@ -44,7 +44,7 @@ _read-only_
 
 
 A representation of the runtime type of the object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -84,7 +84,7 @@ Destroys the platform view associated with <code>viewId</code>.
 
 
 Invoked when a non-existent method or property is accessed.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -102,7 +102,7 @@ Register a <code>MethodCall</code> handler for a given <code>viewId</code>.
 
 
 A string representation of this object.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -124,7 +124,7 @@ Updates view properties of the platform view associated with <code>viewId</code>
 
 
 The equality operator.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -137,7 +137,7 @@ _inherited_
 
 
   
-_final_
+_<span class="feature final">final</span>_
 
 
 

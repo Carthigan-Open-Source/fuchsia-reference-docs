@@ -26,7 +26,7 @@
 
 
 The logger instance in which logs will be written.  
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 

@@ -21,8 +21,6 @@ int const WRITABLE
 
 ```dart
 static const int WRITABLE = ZX.SOCKET_WRITABLE;
-
-
 ```
 
 

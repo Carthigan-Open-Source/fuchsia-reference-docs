@@ -11,7 +11,7 @@
 
 Map&lt;String, int> nameToInstanceCount
   
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -25,8 +25,6 @@ similarly named inspectors.</p>
 
 ```dart
 static Map<String, int> nameToInstanceCount = <String, int>{};
-
-
 ```
 
 

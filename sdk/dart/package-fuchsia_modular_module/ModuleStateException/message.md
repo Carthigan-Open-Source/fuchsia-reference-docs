@@ -11,7 +11,7 @@
 
 String message
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -25,8 +25,6 @@ this exception should not be caught and will lead to a crash.</p>
 
 ```dart
 final String message;
-
-
 ```
 
 

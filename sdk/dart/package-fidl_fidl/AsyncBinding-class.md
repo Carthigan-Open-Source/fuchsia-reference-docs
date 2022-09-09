@@ -30,7 +30,7 @@ Creates a binding object in an unbound state.
 
 
 The name of the interface <code>T</code> as a string.  
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -39,7 +39,7 @@ _final_
 
 
 The hash code for this object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -48,7 +48,7 @@ _read-only, inherited_
 
 
 The implementation of <code>T</code> bound using this object.  
-_read-only_
+_<span class="feature read-only">read-only</span>_
 
 
 
@@ -57,7 +57,7 @@ _read-only_
 
 
 Is this interface bound?  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -66,7 +66,7 @@ _read-only, inherited_
 
 
 Is this interface closed?  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -75,7 +75,7 @@ _read-only, inherited_
 
 
 Is this interface unbound?  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -84,7 +84,7 @@ _read-only, inherited_
 
 
 A representation of the runtime type of the object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -93,7 +93,7 @@ _read-only, inherited_
 
 
 Gets the current state.  
-_read / write, inherited_
+_<span class="feature read / write">read / write</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -102,7 +102,7 @@ _read / write, inherited_
 
 
 A stream of state changes.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -111,7 +111,7 @@ _read-only, inherited_
 
 
 A future that completes when the interface becomes bound.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -120,7 +120,7 @@ _read-only, inherited_
 
 
 A future that completes when the interface is closed.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -160,7 +160,7 @@ Decodes the given message and dispatches the decoded message to <a href="../pack
 
 
 Invoked when a non-existent method or property is accessed.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -178,7 +178,7 @@ Sends the given message over the bound channel.
 
 
 A string representation of this object.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -209,7 +209,7 @@ Returns an interface handle whose peer is bound to the given object.
 
 
 The equality operator.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

@@ -10,7 +10,7 @@
 
 [FidlType](../../package-fidl_fidl/FidlType-class.md)&lt;int, dynamic> type
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -21,8 +21,6 @@ _final_
 
 ```dart
 final FidlType<int, dynamic> type;
-
-
 ```
 
 

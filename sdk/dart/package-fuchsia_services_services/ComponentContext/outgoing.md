@@ -11,7 +11,7 @@
 
 [Outgoing](../../package-fuchsia_services_services/Outgoing-class.md) outgoing
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -25,8 +25,6 @@ other components.</p>
 
 ```dart
 final Outgoing outgoing;
-
-
 ```
 
 

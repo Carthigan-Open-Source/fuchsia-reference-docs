@@ -11,7 +11,7 @@
 
 [FuchsiaViewsService](../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService-class.md) instance
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -22,8 +22,6 @@ _final_
 
 ```dart
 static final FuchsiaViewsService instance = FuchsiaViewsService._();
-
-
 ```
 
 

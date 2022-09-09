@@ -21,8 +21,6 @@ int const PEER_CLOSED
 
 ```dart
 static const int PEER_CLOSED = ZX.CHANNEL_PEER_CLOSED;
-
-
 ```
 
 

@@ -21,8 +21,6 @@ int const READ_MAY_DISCARD
 
 ```dart
 static const int READ_MAY_DISCARD = ZX.CHANNEL_READ_MAY_DISCARD;
-
-
 ```
 
 

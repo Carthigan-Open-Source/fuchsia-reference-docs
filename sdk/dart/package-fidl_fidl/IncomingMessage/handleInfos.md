@@ -10,7 +10,7 @@
 
 List&lt;[HandleInfo](../../zircon/HandleInfo-class.md)> handleInfos
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -21,8 +21,6 @@ _final_
 
 ```dart
 final List<HandleInfo> handleInfos;
-
-
 ```
 
 

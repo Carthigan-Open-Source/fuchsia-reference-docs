@@ -10,7 +10,7 @@
 
 [WireFormat](../../package-fidl_fidl/WireFormat.md) wireFormat
   
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -21,8 +21,6 @@ _read / write_
 
 ```dart
 WireFormat wireFormat;
-
-
 ```
 
 

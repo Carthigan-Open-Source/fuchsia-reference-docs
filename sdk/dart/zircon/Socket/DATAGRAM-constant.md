@@ -21,8 +21,6 @@ int const DATAGRAM
 
 ```dart
 static const int DATAGRAM = ZX.SOCKET_DATAGRAM;
-
-
 ```
 
 

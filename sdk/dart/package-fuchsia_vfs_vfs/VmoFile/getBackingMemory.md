@@ -15,7 +15,7 @@
 [Vmo](../../zircon/Vmo-class.md) getBackingMemory
 (dynamic flags)
 
-_override_
+_<span class="feature override">override</span>_
 
 
 

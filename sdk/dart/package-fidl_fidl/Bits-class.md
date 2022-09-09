@@ -29,7 +29,7 @@
 
 
   
-_read-only_
+_<span class="feature read-only">read-only</span>_
 
 
 
@@ -38,7 +38,7 @@ _read-only_
 
 
 The hash code for this object.  
-_read-only, override_
+_<span class="feature read-only">read-only</span><span class="feature override">override</span>_
 
 
 
@@ -47,7 +47,7 @@ _read-only, override_
 
 
 A representation of the runtime type of the object.  
-_read-only, inherited_
+_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
 
 
 
@@ -78,7 +78,7 @@ _read-only, inherited_
 
 
 Invoked when a non-existent method or property is accessed.  
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 
@@ -87,7 +87,7 @@ _inherited_
 
 
 A string representation of this object.  
-_override_
+_<span class="feature override">override</span>_
 
 
 
@@ -100,7 +100,7 @@ _override_
 
 
 The equality operator.  
-_override_
+_<span class="feature override">override</span>_
 
 
 

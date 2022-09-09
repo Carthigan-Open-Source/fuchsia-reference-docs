@@ -10,7 +10,7 @@
 
 [AsyncProxyController](../../package-fidl_fidl/AsyncProxyController-class.md)&lt;T> ctrl
   
-_final_
+_<span class="feature final">final</span>_
 
 
 
@@ -25,8 +25,6 @@ avoid naming conflicts with the methods of <code>T</code>.</p>
 
 ```dart
 final AsyncProxyController<T> ctrl;
-
-
 ```
 
 

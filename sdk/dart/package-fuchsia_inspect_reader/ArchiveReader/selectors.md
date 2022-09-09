@@ -11,7 +11,7 @@
 
 List&lt;[Selector](../../package-fuchsia_inspect_reader/Selector-class.md)>? selectors
   
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -22,8 +22,6 @@ _read / write_
 
 ```dart
 List<Selector>? selectors;
-
-
 ```
 
 

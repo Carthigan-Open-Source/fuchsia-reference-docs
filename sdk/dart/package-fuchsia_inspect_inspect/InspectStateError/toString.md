@@ -14,7 +14,7 @@
 String toString
 ()
 
-_inherited_
+_<span class="feature inherited">inherited</span>_
 
 
 

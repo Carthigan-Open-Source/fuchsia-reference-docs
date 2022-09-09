@@ -10,7 +10,7 @@
 
 _VoidCallback onClose
   
-_read / write_
+_<span class="feature read / write">read / write</span>_
 
 
 
@@ -22,8 +22,6 @@ _read / write_
 
 ```dart
 _VoidCallback? onClose;
-
-
 ```
 
 
