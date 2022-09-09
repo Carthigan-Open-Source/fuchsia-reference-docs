@@ -36,27 +36,6 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
         </tr>
 </table>
 
-### GetGainFormat {#Codec.GetGainFormat}
-
-<p>Retrieves gain format.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-#### Request {#Codec.GetGainFormat_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Codec.GetGainFormat_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>gain_format</code></td>
-            <td>
-                <code><a class='link' href='#GainFormat'>GainFormat</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetHealthState {#Codec.GetHealthState}
 
 <p>Retrieves top level health state.
@@ -206,23 +185,6 @@ Returns an error if not supported at the time of the request (e.g. for removable
         </tr>
 </table>
 
-### SetGainState {#Codec.SetGainState}
-
-<p>Client update of the gain state.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-#### Request {#Codec.SetGainState_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>target_state</code></td>
-            <td>
-                <code><a class='link' href='#GainState'>GainState</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### SignalProcessingConnect {#Codec.SignalProcessingConnect}
 
 <p>Connect to a <code>SignalProcessing</code> protocol.
@@ -300,30 +262,6 @@ protocol channel, in this case the client may obtain a new codec protocol channe
             <td><code>start_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-        </tr>
-</table>
-
-### WatchGainState {#Codec.WatchGainState}
-
-<p>Get the gain state via a hanging get. The driver will reply to the first <code>WatchGainState</code>
-sent by the client and this reply must include a <code>gain_db</code> set to 0dB or lower. The driver
-will not respond to subsequent client <code>WatchGainState</code> calls until the gain state changes
-from what was most recently reported.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-#### Request {#Codec.WatchGainState_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Codec.WatchGainState_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>gain_state</code></td>
-            <td>
-                <code><a class='link' href='#GainState'>GainState</a></code>
             </td>
         </tr>
 </table>
@@ -1515,28 +1453,6 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
-### GainType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GainType data-text="GainType"}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=29)*
-<p>Gain type of representation.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="GainType.DECIBELS">
-<td><h3 id="GainType.DECIBELS" class="add-link hide-from-toc">DECIBELS</h3></td>
-            <td><code>1</code></td>
-            <td><p>Gain specified in dB, for example -103.0dB or +3.2dB.</p>
-</td>
-        </tr>
-        <tr id="GainType.PERCENT">
-<td><h3 id="GainType.PERCENT" class="add-link hide-from-toc">PERCENT</h3></td>
-            <td><code>2</code></td>
-            <td><p>Gain specified as a percentage, for example 10.0% or 80.5%.</p>
-</td>
-        </tr>
-</table>
-
 ### GetVmoError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GetVmoError data-text="GetVmoError"}
 Type: <code>uint32</code>
 
@@ -1766,72 +1682,6 @@ unspecified.</p>
                 <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
             </td>
             <td><p>Format supporting non-compressed PCM samples. Required.</p>
-</td>
-        </tr>
-</table>
-
-### GainFormat  {#GainFormat data-text="GainFormat"}
-
-
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=45)*
-<p>Gain format/parameters.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="GainFormat.type">
-<td><h3 id="GainFormat.type" class="add-link hide-from-toc">1</h3></td>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#GainType'>GainType</a></code>
-            </td>
-            <td><p>Specifies what the numbers for gain represent, e.g. a percentage. Required.</p>
-</td>
-        </tr>
-        <tr id="GainFormat.min_gain">
-<td><h3 id="GainFormat.min_gain" class="add-link hide-from-toc">2</h3></td>
-            <td><code>min_gain</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Minimum gain. Required.</p>
-</td>
-        </tr>
-        <tr id="GainFormat.max_gain">
-<td><h3 id="GainFormat.max_gain" class="add-link hide-from-toc">3</h3></td>
-            <td><code>max_gain</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Maximum gain. Required.</p>
-</td>
-        </tr>
-        <tr id="GainFormat.gain_step">
-<td><h3 id="GainFormat.gain_step" class="add-link hide-from-toc">4</h3></td>
-            <td><code>gain_step</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Gain step in decibels, this value must not be negative, but may be zero to convey an
-effectively continuous range of values. Must not exceed <code>max_gain_db</code> - <code>min_gain_db</code>.
-Required.</p>
-</td>
-        </tr>
-        <tr id="GainFormat.can_mute">
-<td><h3 id="GainFormat.can_mute" class="add-link hide-from-toc">5</h3></td>
-            <td><code>can_mute</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Gain mute capability. If not included, mute is not supported.</p>
-</td>
-        </tr>
-        <tr id="GainFormat.can_agc">
-<td><h3 id="GainFormat.can_agc" class="add-link hide-from-toc">6</h3></td>
-            <td><code>can_agc</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Automatic Gain Control (AGC) capability. If not included, AGC is not supported.</p>
 </td>
         </tr>
 </table>
