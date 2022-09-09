@@ -96,7 +96,7 @@ does not support this protocol.</li>
 
 
 ## Device {#Device}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=293)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=294)*
 <p>LoWPAN Device Protocol.</p>
 <p>This protocol provides clients with a way to control and
 monitor the device.</p>
@@ -255,7 +255,7 @@ had happened in-between calls.</p>
 </table>
 
 ## DeviceConnector {#DeviceConnector}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=263)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=264)*
 <p>Protocol for connecting to <a class='link' href='#Device'>Device</a> on a LoWPAN
 interface.</p>
 
@@ -297,7 +297,7 @@ does not support this protocol.</li>
 
 
 ## DeviceExtra {#DeviceExtra}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=413)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=414)*
 <p>LoWPAN Device &quot;Extra&quot; Protocol.</p>
 <p>This protocol provides clients with a way to control and
 monitor aspects of the LoWPAN device that can, either
@@ -393,7 +393,7 @@ following calls:</p>
 </table>
 
 ## DeviceExtraConnector {#DeviceExtraConnector}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=385)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=386)*
 <p>Protocol for connecting to <a class='link' href='#DeviceExtra'>DeviceExtra</a> on a LoWPAN
 interface.</p>
 
@@ -578,7 +578,7 @@ the network.</p>
 ### ConnectivityState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectivityState data-text="ConnectivityState"}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=123)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=124)*
 <p>LoWPAN Connectivity State</p>
 <p>This enum describes the level of connectivity being provided
 by a device.</p>
@@ -693,7 +693,7 @@ except that the device remains unprovisioned.</p>
 ### Role [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Role data-text="Role"}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=59)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=60)*
 <p>LoWPAN Role Type.</p>
 <p>This type describes the role a device can assume on a network.</p>
 
@@ -946,7 +946,7 @@ deactivated</p>
 ### DeviceState  {#DeviceState data-text="DeviceState"}
 
 
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=246)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=247)*
 <p>Combined State for LoWPAN Devices</p>
 <p>Contains the various properties of a LoWPAN device
 that define its current operational state.</p>
@@ -1433,7 +1433,7 @@ TX only.</p>
 ## **UNIONS**
 
 ### Credential [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Credential data-text="Credential"}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=227)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=228)*
 <p>Describes a LoWPAN credential.</p>
 <p>Currently only supports a symmetric network key,
 but may be extended in the future to support other
