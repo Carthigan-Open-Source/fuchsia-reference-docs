@@ -76,7 +76,7 @@ return code is guaranteed not to be 0.</p>
 </table>
 
 ## Environment {#Environment}
-*Defined in [fuchsia.sys/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=33)*
+*Defined in [fuchsia.sys/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=34)*
 <p>An interface for managing a set of applications.</p>
 <p>Applications run inside environments, which provide ambient services and
 support for their lifecycle.</p>
@@ -153,7 +153,7 @@ details.</p>
         <tr>
             <td><code>directory_request</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -268,7 +268,7 @@ to explicitly identify the realm below.</p>
 </table>
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=80)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=87)*
 <p>An interface for creating component instances.</p>
 <p>Typically obtained via <code>Environment.GetLauncher</code>.</p>
 
@@ -338,7 +338,7 @@ have both the <code>READABLE</code> and <code>EXECUTABLE</code> rights.</p>
 </table>
 
 ## Runner {#Runner}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=64)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=68)*
 <p>An interface for running components.</p>
 <p>Typically exposed by components that provide execution environments for
 particular classes of programs. For example, the Dart virtual machine
@@ -417,7 +417,7 @@ or able to provide the requested service, it should close the <code>channel</cod
 ## **STRUCTS**
 
 ### EnvironmentOptions  {#EnvironmentOptions data-text="EnvironmentOptions"}
-*Defined in [fuchsia.sys/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=11)*
+*Defined in [fuchsia.sys/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=12)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -466,7 +466,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### FileDescriptor [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileDescriptor data-text="FileDescriptor"}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=10)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=11)*
 <p>An FDIO file descriptor.</p>
 
 <table>
@@ -524,7 +524,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### FlatNamespace [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FlatNamespace data-text="FlatNamespace"}
-*Defined in [fuchsia.sys/flat_namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/flat_namespace.fidl;l=8)*
+*Defined in [fuchsia.sys/flat_namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/flat_namespace.fidl;l=9)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -541,16 +541,15 @@ be persistent, and instead be deleted when this environment is killed.</p>
         <tr id="FlatNamespace.directories">
             <td><code>directories</code></td>
             <td>
-                <code>vector&lt;channel&gt;</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
-            <td><p>The directories mounted at each path in the namespace.</p>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
 </table>
 
 ### LaunchInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LaunchInfo data-text="LaunchInfo"}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=24)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=25)*
 <p>Information used to create an instance of a component and obtain
 services from it.</p>
 
@@ -600,13 +599,9 @@ ease the transition from the previous component interfaces.</p>
         <tr id="LaunchInfo.directory_request">
             <td><code>directory_request</code></td>
             <td>
-                <code>handle&lt;channel&gt;?</code>
+                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;?</code>
             </td>
-            <td><p>The interface request for a Directory that points at the &quot;svc/&quot; subdirectory
-of the component's outgoing directory channel. The channel CANNOT be used
-to connect to other directories (such as &quot;debug/&quot; or &quot;diagnostics/&quot;) the component
-publishes in their outgoing directory.</p>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
         <tr id="LaunchInfo.flat_namespace">
@@ -635,7 +630,7 @@ services are in addition to those coming from Environment.</p>
 </table>
 
 ### Package [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Package data-text="Package"}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=42)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=43)*
 <p>A binary representation of a component.</p>
 <p>Typically provided to <code>Runner.StartComponent</code> when starting a component.</p>
 
@@ -655,12 +650,9 @@ might contain a dartx package.</p>
         <tr id="Package.directory">
             <td><code>directory</code></td>
             <td>
-                <code>handle&lt;channel&gt;?</code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
             </td>
-            <td><p>A directory containing the contents of the package. For example, if the
-component is stored in pkgfs, this directory will be the pkgfs
-directory containing the package.</p>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
         <tr id="Package.resolved_url">
@@ -676,7 +668,7 @@ directory containing the package.</p>
 </table>
 
 ### ProgramMetadata  {#ProgramMetadata data-text="ProgramMetadata"}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=29)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=30)*
 <p>Program information about a component.</p>
 
 <table>
@@ -704,7 +696,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
 </table>
 
 ### ServiceList [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ServiceList data-text="ServiceList"}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=63)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=67)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -729,16 +721,15 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
         <tr id="ServiceList.host_directory">
             <td><code>host_directory</code></td>
             <td>
-                <code>handle&lt;channel&gt;?</code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
             </td>
-            <td><p>A channel to the directory hosting the services in <code>names</code>.</p>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
 </table>
 
 ### StartupInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StartupInfo data-text="StartupInfo"}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=13)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=14)*
 <p>Information given to components at startup.</p>
 <p>For ELF binaries, this information is provided in the initialization
 message given to <code>libc</code> by <code>fuchsia.process.Launcher</code>.</p>
@@ -870,7 +861,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="kLabelMaxLength">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=9">kLabelMaxLength</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=10">kLabelMaxLength</a></td>
                 <td>
                     <code>32</code>
                 </td>
