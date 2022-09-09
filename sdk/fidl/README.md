@@ -175,6 +175,11 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.gpu.agis/index">fuchsia.gpu.agis</a></td>
+    <td> AGIS - Android GPU Inspector Service
+</td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.adc/index">fuchsia.hardware.adc</a></td>
     <td></td>
 </tr>

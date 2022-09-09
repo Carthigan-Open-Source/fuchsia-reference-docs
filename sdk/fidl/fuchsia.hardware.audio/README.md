@@ -1069,7 +1069,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### DaiFormat  {#DaiFormat data-text="DaiFormat"}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=84)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=87)*
 <p>DAI format. Frames are made up of <code>number_of_channels</code> samples which have <code>bits_per_sample</code> bits
 of data within <code>bits_per_slot</code> arranged in <code>frame_format</code>. For more detailed information see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_dai">Digital Audio Interface</a>.</p>
@@ -1163,7 +1163,10 @@ fit.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Clocking of data samples and frame sync output on either raising or falling sclk.</p>
+            <td><p>Clocking of data samples and frame sync output on either raising or falling sclk.
+If true then the sclk raises on the raising edge of the data and frame sync, i.e.
+the data will be sampled on the falling edge of sclk (the middle of the sclk cycle).
+Hence, if false then data will be sampled on the raising edge of sclk.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1190,7 +1193,7 @@ For example, for I2S with 32 bits slots set to 32, for TDM usually set to 1.</p>
 </table>
 
 ### DaiSupportedFormats  {#DaiSupportedFormats data-text="DaiSupportedFormats"}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=110)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=113)*
 <p>Formats supported by the DAI. Frames are made up of <code>number_of_channels</code> samples which have
 <code>bits_per_sample</code> bits of data within <code>bits_per_slot</code> bits arranged in <code>frame_formats</code>.
 All values listed in each vector are supported. When not all combinations supported by the driver
