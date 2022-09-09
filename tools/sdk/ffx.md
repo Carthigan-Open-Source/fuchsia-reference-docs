@@ -12602,7 +12602,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product create [--system-a <system-a>] --out-dir <out-dir>
+Usage: ffx product create --partitions <partitions> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] --out-dir <out-dir>
 
 Create a Product Bundle using the outputs of Product Assembly.
 
@@ -12612,8 +12612,14 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --partitions      path to a partitions config, which lists the physical
+                    partitions of the target.
   --system-a        path to an assembly manifest, which specifies images to put
                     in slot A.
+  --system-b        path to an assembly manifest, which specifies images to put
+                    in slot B.
+  --system-r        path to an assembly manifest, which specifies images to put
+                    in slot R.
   --out-dir         directory to write the product bundle.
   --help            display usage information
 
@@ -15534,7 +15540,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout step test <device_label> <seed> [--device-path <device-path>]
+Usage: ffx storage blackout step test <device_label> <seed> [--device-path <device-path>] [--duration <duration>]
 
 Run the test step
 
@@ -15550,6 +15556,17 @@ __Options:__
 
   --device-path     optional block device path to run the test on. If no path is
                     given the test will find an appropriate device.
+  --duration        optional duration for which the test should execute. If the
+                    duration is zero, this step will return when it's complete,
+                    which might be never. If a non-zero duration is provided the
+                    test command will exit after that amount of time. Note that
+                    the test itself executes asynchronously and may continue to
+                    run even after the test command returns. If no duration
+                    duration is provided the default is zero. In all cases,
+                    errors returned from the test during the duration (or at any
+                    time, if the duration is zero) cause the command to exit
+                    with a non-zero exit code. Information about the failure
+                    will be present in the syslog of the target device.
   --help            display usage information
 
 ```
