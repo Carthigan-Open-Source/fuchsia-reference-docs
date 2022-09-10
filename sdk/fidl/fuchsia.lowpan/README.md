@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## DeviceWatcher {#DeviceWatcher}
-*Defined in [fuchsia.lowpan/lowpan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/lowpan.fidl;l=42)*
+*Defined in [fuchsia.lowpan/lowpan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/lowpan.fidl;l=44)*
 <p>Protocol for discovering and resolving LoWPAN interfaces and their
 associated control protocol instances.</p>
 
@@ -57,6 +57,25 @@ on the server will always have this behavior.</p>
 </table>
 
 
+## **STRUCTS**
+
+### MacAddress  {#MacAddress data-text="MacAddress"}
+*Defined in [fuchsia.lowpan/lowpan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/lowpan.fidl;l=25)*
+<p>LoWPAN MAC address.</p>
+<p>On 802.15.4 networks, this is an EUI64.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="MacAddress.octets">
+            <td><code>octets</code></td>
+            <td>
+                <code>uint8[8]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 
@@ -67,7 +86,7 @@ on the server will always have this behavior.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MAX_LOWPAN_DEVICES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/lowpan.fidl;l=37">MAX_LOWPAN_DEVICES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/lowpan.fidl;l=39">MAX_LOWPAN_DEVICES</a></td>
                 <td>
                     <code>8</code>
                 </td>
@@ -88,7 +107,7 @@ on the server will always have this behavior.</p>
 </td>
         </tr>
         <tr id="InterfaceName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/lowpan.fidl;l=33">InterfaceName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/lowpan.fidl;l=35">InterfaceName</a></td>
             <td>
                 <code>string</code>[<code>32</code>]</td>
             <td><p>Type describing the name of the network interface.</p>
@@ -96,14 +115,6 @@ on the server will always have this behavior.</p>
 <pre><code> ^[a-z_][-_.+0-9a-z]{1,31}$
 </code></pre>
 </td>
-        </tr>
-        <tr id="MacAddress">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/lowpan.fidl;l=25">MacAddress</a></td>
-            <td>
-                <code>vector</code>[<code>8</code>]</td>
-            <td><p>LoWPAN MAC address.</p>
-<p>On 802.15.4 networks, this is an EUI64.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="PowerDbm">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/lowpan.fidl;l=19">PowerDbm</a></td>

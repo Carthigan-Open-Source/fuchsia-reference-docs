@@ -95,6 +95,34 @@ device.</p>
 
 &lt;EMPTY&gt;
 
+## Mouse {#Mouse}
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=26)*
+<p>A tool to inject mouse events into Input Pipeline.</p>
+<p>Please extend as necessary.</p>
+
+### SimulateMouseEvent {#Mouse.SimulateMouseEvent}
+
+<p>Injects an input report corresponding to the event specified.</p>
+<p>NOTE: the <code>movement</code> parameters have a range of [-1000, 1000],
+and the <code>scroll</code> parameters have a range of [-100, 100].</p>
+
+#### Request {#Mouse.SimulateMouseEvent_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#MouseSimulateMouseEventRequest'>MouseSimulateMouseEventRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Mouse.SimulateMouseEvent_Response}
+
+&lt;EMPTY&gt;
+
 ## Registry {#Registry}
 *Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=12)*
 <p>*** This protocol must not be used in production. ***</p>
@@ -152,6 +180,33 @@ even if the <code>Registry</code> connection closes.</p>
 
 
 #### Response {#Registry.RegisterMediaButtonsDevice_Response}
+
+&lt;EMPTY&gt;
+
+### RegisterMouse {#Registry.RegisterMouse}
+
+<p>Enables the client to inject mouse events using the corresponding
+client end to <code>device</code>.</p>
+<p>Clients are allowed at most one in-flight call at a time. Subsequent
+calls must wait until the acknowledgment returns. Non-compliance
+results in channel closure.</p>
+<p>The <code>fuchsia.ui.test.input.Mouse</code> channel will remain open even
+if the <code>Registry</code> connection closes.</p>
+
+#### Request {#Registry.RegisterMouse_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#RegistryRegisterMouseRequest'>RegistryRegisterMouseRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Registry.RegisterMouse_Response}
 
 &lt;EMPTY&gt;
 
@@ -261,6 +316,36 @@ time required to inject a single event.</p>
 
 
 
+## **ENUMS**
+
+### MouseButton [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MouseButton data-text="MouseButton"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=12)*
+<p>Identifies various buttons on a standard mouse.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="MouseButton.FIRST">
+<td><h3 id="MouseButton.FIRST" class="add-link hide-from-toc">FIRST</h3></td>
+            <td><code>0</code></td>
+            <td><p>&quot;Left&quot; mouse button.</p>
+</td>
+        </tr>
+        <tr id="MouseButton.SECOND">
+<td><h3 id="MouseButton.SECOND" class="add-link hide-from-toc">SECOND</h3></td>
+            <td><code>1</code></td>
+            <td><p>&quot;Right&quot; mouse button.</p>
+</td>
+        </tr>
+        <tr id="MouseButton.THIRD">
+<td><h3 id="MouseButton.THIRD" class="add-link hide-from-toc">THIRD</h3></td>
+            <td><code>2</code></td>
+            <td><p>&quot;Third&quot; mouse button.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **TABLES**
 
@@ -317,6 +402,81 @@ time required to inject a single event.</p>
         </tr>
 </table>
 
+### MouseSimulateMouseEventRequest  {#MouseSimulateMouseEventRequest data-text="MouseSimulateMouseEventRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=31)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="MouseSimulateMouseEventRequest.pressed_buttons">
+<td><h3 id="MouseSimulateMouseEventRequest.pressed_buttons" class="add-link hide-from-toc">1</h3></td>
+            <td><code>pressed_buttons</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#MouseButton'>MouseButton</a>&gt;[32]</code>
+            </td>
+            <td><p>Set of buttons that are currently pressed.
+Must NOT contain duplicates.</p>
+</td>
+        </tr>
+        <tr id="MouseSimulateMouseEventRequest.movement_x">
+<td><h3 id="MouseSimulateMouseEventRequest.movement_x" class="add-link hide-from-toc">2</h3></td>
+            <td><code>movement_x</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>Relative X positional displacement.</p>
+</td>
+        </tr>
+        <tr id="MouseSimulateMouseEventRequest.movement_y">
+<td><h3 id="MouseSimulateMouseEventRequest.movement_y" class="add-link hide-from-toc">3</h3></td>
+            <td><code>movement_y</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>Relative Y positional displacement.</p>
+</td>
+        </tr>
+        <tr id="MouseSimulateMouseEventRequest.scroll_v_detent">
+<td><h3 id="MouseSimulateMouseEventRequest.scroll_v_detent" class="add-link hide-from-toc">4</h3></td>
+            <td><code>scroll_v_detent</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>Relative vertical scrolling displacement by detent.</p>
+</td>
+        </tr>
+        <tr id="MouseSimulateMouseEventRequest.scroll_h_detent">
+<td><h3 id="MouseSimulateMouseEventRequest.scroll_h_detent" class="add-link hide-from-toc">5</h3></td>
+            <td><code>scroll_h_detent</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>Relative horizontal scrolling displacement by detent.</p>
+</td>
+        </tr>
+        <tr id="MouseSimulateMouseEventRequest.scroll_v_physical_pixel">
+<td><h3 id="MouseSimulateMouseEventRequest.scroll_v_physical_pixel" class="add-link hide-from-toc">6</h3></td>
+            <td><code>scroll_v_physical_pixel</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>Recommended vertical scrolling displacement by physical pixel, it is
+computed with accelerator, detent / mm to pixel ratio, etc.</p>
+</td>
+        </tr>
+        <tr id="MouseSimulateMouseEventRequest.scroll_h_physical_pixel">
+<td><h3 id="MouseSimulateMouseEventRequest.scroll_h_physical_pixel" class="add-link hide-from-toc">7</h3></td>
+            <td><code>scroll_h_physical_pixel</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>Recommended horizontal scrolling displacement by physical pixel, it
+is computed with accelerator, detent / mm to pixel ratio, etc.</p>
+</td>
+        </tr>
+</table>
+
 ### RegistryRegisterKeyboardRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterKeyboardRequest data-text="RegistryRegisterKeyboardRequest"}
 
 
@@ -346,6 +506,23 @@ time required to inject a single event.</p>
             <td><code>device</code></td>
             <td>
                 <code>server_end&lt;<a class='link' href='#MediaButtonsDevice'>MediaButtonsDevice</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
+### RegistryRegisterMouseRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMouseRequest data-text="RegistryRegisterMouseRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=62)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="RegistryRegisterMouseRequest.device">
+<td><h3 id="RegistryRegisterMouseRequest.device" class="add-link hide-from-toc">1</h3></td>
+            <td><code>device</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Mouse'>Mouse</a>&gt;</code>
             </td>
             <td></td>
         </tr>
@@ -483,3 +660,18 @@ listener are free to agree on an arbitrary value.</p>
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MOUSE_MAX_NUM_BUTTONS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=9">MOUSE_MAX_NUM_BUTTONS</a></td>
+                <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>A hardcoded number of max mouse buttons. This should be increased in the future
+if we ever see mice with more buttons.</p>
+</td>
+        </tr>
+</table>
