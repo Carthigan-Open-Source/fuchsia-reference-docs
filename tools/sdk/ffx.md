@@ -12422,6 +12422,7 @@ __Commands:__
   archive           archive a package_manifest.json into package archive
   build             Builds a package.
   download          download Package from TUF package server.
+  far               list and extract contents of a Fuchsia ARchive file
 
 ```
 
@@ -12501,6 +12502,107 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -o, --output-path directory to save package
+  --help            display usage information
+
+```
+
+### far
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx package far <command> [<args>]
+
+list and extract contents of a Fuchsia ARchive file
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  list              List the contents of Fuchia package archive file
+  cat               write the contents of <far_path> inside the Fuchia package
+                    archive file to stdout
+  extract           extract  the contents of <far_path> inside the Fuchia
+                    package archive file to the output directory
+
+```
+
+#### cat
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx package far cat <archive> <far_path> [--as-hash]
+
+write the contents of <far_path> inside the Fuchia package archive file to stdout
+
+Positional Arguments:
+  archive           package archive
+  far_path          path of the file within the archive to write
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --as-hash         treat filename as a blob hash
+  --help            display usage information
+
+```
+
+#### extract
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx package far extract <archive> [<far_paths...>] [-v] [-o <output-dir>] [--as-hash]
+
+extract  the contents of <far_path> inside the Fuchia package archive file to the output directory
+
+Positional Arguments:
+  archive           package archive
+  far_paths         files to extract
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -v, --verbose     verbose output. Print file names as they are extracted
+  -o, --output-dir  output directory for writing the extracted files. Defaults
+                    to the current directory.
+  --as-hash         treat filenames as blob hashes
+  --help            display usage information
+
+```
+
+#### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx package far list <archive> [-l]
+
+List the contents of Fuchia package archive file
+
+Positional Arguments:
+  archive           package archive
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -l, --long-format show long information for each entry
   --help            display usage information
 
 ```
