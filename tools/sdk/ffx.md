@@ -3938,7 +3938,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--edit] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--reuse] [-s <startup-timeout>] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--edit] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--device <device>] [--reuse] [-s <startup-timeout>] [-V]
 
 Start the Fuchsia emulator.
 
@@ -4018,6 +4018,10 @@ __Options:__
                     <portname>:<port>". The <portname> must be one of those
                     specified in the virtual device specification. This flag may
                     be repeated for multiple port mappings.
+  --device          specify the virtual device specification to use from the
+                    product bundle. If no device is specified then the first
+                    device listed in the PBM is used. To see a list of the
+                    available specifications, use `--device list`.
   --reuse           reuse a persistent emulator's state when starting up. If an
                     emulator with the same name as this instance has been
                     previously started and then stopped without cleanup, this
