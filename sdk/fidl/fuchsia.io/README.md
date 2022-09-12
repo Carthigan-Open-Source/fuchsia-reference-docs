@@ -69,7 +69,7 @@ to acquire the given type of lock.</li>
 </table>
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=183)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=188)*
 
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
 
@@ -1085,7 +1085,7 @@ watcher request channel.</p>
 </table>
 
 ## Directory1 {#Directory1}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=189)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=194)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 ### Clone {#Directory1.Clone}
@@ -2139,7 +2139,7 @@ in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.
 </table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=155)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=158)*
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
@@ -2151,7 +2151,10 @@ filter which events they want to receive notifications for.</p>
   char name[];
 };
 </code></pre>
-<p>Where names are NOT null-terminated.</p>
+<p>Where names are NOT null-terminated. The name is the relative
+path to the entry the event is refering to. It will be empty if
+the event isn't referencing a particular entry (e.g. for the
+<code>IDLE</code> event).</p>
 
 ## File {#File}
 *Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=48)*
@@ -5467,14 +5470,15 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 ### WatchEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchEvent data-text="WatchEvent"}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=157)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=160)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="WatchEvent.DELETED">
 <td><h3 id="WatchEvent.DELETED" class="add-link hide-from-toc">DELETED</h3></td>
             <td><code>0</code></td>
-            <td><p>Indicates the directory being watched has been deleted.</p>
+            <td><p>Indicates the directory being watched has been deleted. The name returned for this event
+will be <code>.</code> (dot), as it is refering to the directory itself.</p>
 </td>
         </tr>
         <tr id="WatchEvent.ADDED">
@@ -5498,7 +5502,8 @@ Type: <code>uint8</code>
         <tr id="WatchEvent.IDLE">
 <td><h3 id="WatchEvent.IDLE" class="add-link hide-from-toc">IDLE</h3></td>
             <td><code>4</code></td>
-            <td><p>Identifies that no more <code>EXISTING</code> events will be sent.</p>
+            <td><p>Identifies that no more <code>EXISTING</code> events will be sent. The name returned for this event
+will be empty, as it is not refering to a specific entry.</p>
 </td>
         </tr>
 </table>
@@ -7036,7 +7041,7 @@ returned. May not be supplied with <code>PRIVATE_CLONE</code>.</p>
 ### WatchMask [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#WatchMask}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=170)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=175)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
