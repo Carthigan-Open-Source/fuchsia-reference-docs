@@ -47,6 +47,8 @@ toc:
   path: /reference/tools/fx/cmd/ninjatrace2json.md
 - title: "repro"
   path: /reference/tools/fx/cmd/repro.md
+- title: "run-in-build-dir"
+  path: /reference/tools/fx/cmd/run-in-build-dir.md
 - title: "self-build"
   path: /reference/tools/fx/cmd/self-build.md
 - title: "set"
