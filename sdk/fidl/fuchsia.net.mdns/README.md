@@ -720,6 +720,33 @@ instance have changed.</p>
 *Defined in [fuchsia.net.mdns/service_subscriber.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_subscriber.fidl;l=11)*
 <p>Discoverable protocol for finding service instances.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+### SubscribeToAllServices {#ServiceSubscriber2.SubscribeToAllServices}
+
+<p>Subscribes to all services. The subscription lasts until <code>subscriber</code> is unbound.</p>
+<ul>
+<li>request <code>options</code> options to be applied to the subscription.</li>
+<li>request <code>listener</code> client end of the <code>ServiceSubscriptionListener</code> channel.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#ServiceSubscriber2.SubscribeToAllServices_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ServiceSubscriptionOptions'>ServiceSubscriptionOptions</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>listener</code></td>
+            <td>
+                <code><a class='link' href='#ServiceSubscriptionListener'>ServiceSubscriptionListener</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### SubscribeToService {#ServiceSubscriber2.SubscribeToService}
 
 <p>Subscribes to a service. The subscription lasts until <code>subscriber</code> is unbound.</p>
@@ -757,7 +784,7 @@ closed immediately and an error message is logged.</li>
 
 
 ## ServiceSubscriptionListener {#ServiceSubscriptionListener}
-*Defined in [fuchsia.net.mdns/service_subscriber.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_subscriber.fidl;l=49)*
+*Defined in [fuchsia.net.mdns/service_subscriber.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_subscriber.fidl;l=59)*
 <p>Client-implemented interface for subscribers. Method replies are used to
 throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
@@ -1166,7 +1193,7 @@ This result occurs when an initial probe discovers a conflicting service instanc
 ### ResourceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ResourceType data-text="ResourceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdns/service_subscriber.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_subscriber.fidl;l=74)*
+*Defined in [fuchsia.net.mdns/service_subscriber.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_subscriber.fidl;l=84)*
 <p>DNS resource types.</p>
 
 <table>
@@ -1634,7 +1661,7 @@ value is both IPv4 and IPv6.</p>
 ### ServiceSubscriptionOptions  {#ServiceSubscriptionOptions data-text="ServiceSubscriptionOptions"}
 
 
-*Defined in [fuchsia.net.mdns/service_subscriber.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_subscriber.fidl;l=28)*
+*Defined in [fuchsia.net.mdns/service_subscriber.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_subscriber.fidl;l=38)*
 <p>Options for <code>ServiceSubscriber.SubscribeToService</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 <table>
