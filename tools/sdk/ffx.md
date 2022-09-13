@@ -3938,7 +3938,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--edit] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--device <device>] [--reuse] [-s <startup-timeout>] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--edit] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--device <device>] [--device-list] [--reuse] [-s <startup-timeout>] [-V]
 
 Start the Fuchsia emulator.
 
@@ -4020,8 +4020,8 @@ __Options:__
                     be repeated for multiple port mappings.
   --device          specify the virtual device specification to use from the
                     product bundle. If no device is specified then the first
-                    device listed in the PBM is used. To see a list of the
-                    available specifications, use `--device list`.
+                    device listed in the PBM is used.
+  --device-list     print the list of available virtual devices.
   --reuse           reuse a persistent emulator's state when starting up. If an
                     emulator with the same name as this instance has been
                     previously started and then stopped without cleanup, this
@@ -13089,7 +13089,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx profile memory [--print-json-from-memory-monitor <print-json-from-memory-monitor>] [--process-koids <process-koids...>] [--interval <interval>] [<command>] [<args>]
+Usage: ffx profile memory [--debug-json] [--process-koids <process-koids...>] [--interval <interval>] [<command>] [<args>]
 
 Query memory related information
 
@@ -13099,8 +13099,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --print-json-from-memory-monitor
-                    outputs the json returned by memory_monitor. For debug
+  --debug-json      outputs the json returned by memory_monitor. For debug
                     purposes only, no garantee is made on the stability of the
                     output of this command.
   --process-koids   filters by process koids. Repeatable flag.
