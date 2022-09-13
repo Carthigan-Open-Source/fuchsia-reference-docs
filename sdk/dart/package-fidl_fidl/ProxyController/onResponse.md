@@ -10,7 +10,7 @@
 
 [IncomingMessageSink](../../package-fidl_fidl/IncomingMessageSink.md) onResponse
   
-_<span class="feature read / write">read / write</span>_
+_<span class="feature">read / write</span>_
 
 
 

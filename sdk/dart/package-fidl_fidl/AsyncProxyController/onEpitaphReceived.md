@@ -10,7 +10,7 @@
 
 [EpitaphHandler](../../package-fidl_fidl/EpitaphHandler.md) onEpitaphReceived
   
-_<span class="feature read / write">read / write</span>_
+_<span class="feature">read / write</span>_
 
 
 

@@ -12,7 +12,7 @@
 
 [FidlErrorCode](../../package-fidl_fidl/FidlErrorCode.md) code
   
-_<span class="feature override">override</span>_
+_<span class="feature">override</span>_
 
 
 

@@ -33,7 +33,7 @@ Initializes the shared <a href="../package-fuchsia_modular_agent/Agent-class.md"
 
 
 The hash code for this object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -42,7 +42,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 A representation of the runtime type of the object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -80,7 +80,7 @@ implementation at run time.
 
 
 Invoked when a non-existent method or property is accessed.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -100,7 +100,7 @@ via <a href="../package-fuchsia_services_services/Outgoing-class.md">Outgoing</a
 
 
 A string representation of this object.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -113,7 +113,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 The equality operator.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

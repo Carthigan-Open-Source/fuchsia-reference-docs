@@ -10,7 +10,7 @@
 
 List&lt;[MemberType](../../package-fidl_fidl/MemberType-class.md)> request
   
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 

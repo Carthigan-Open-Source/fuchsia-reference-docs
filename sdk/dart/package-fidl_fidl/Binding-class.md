@@ -30,7 +30,7 @@ Creates a binding object in an unbound state.
 
 
 The hash code for this object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -39,7 +39,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 The implementation of <code>T</code> bound using this object.  
-_<span class="feature read-only">read-only</span>_
+_<span class="feature">read-only</span>_
 
 
 
@@ -48,7 +48,7 @@ _<span class="feature read-only">read-only</span>_
 
 
 Whether this object is bound to a channel.  
-_<span class="feature read-only">read-only</span>_
+_<span class="feature">read-only</span>_
 
 
 
@@ -57,7 +57,7 @@ _<span class="feature read-only">read-only</span>_
 
 
 Event for binding.  
-_<span class="feature read / write">read / write</span>_
+_<span class="feature">read / write</span>_
 
 
 
@@ -66,7 +66,7 @@ _<span class="feature read / write">read / write</span>_
 
 
 Event for when the binding is closed.  
-_<span class="feature read / write">read / write</span>_
+_<span class="feature">read / write</span>_
 
 
 
@@ -75,7 +75,7 @@ _<span class="feature read / write">read / write</span>_
 
 
 Called when the channel underneath closes.  
-_<span class="feature read / write">read / write</span>_
+_<span class="feature">read / write</span>_
 
 
 
@@ -84,7 +84,7 @@ _<span class="feature read / write">read / write</span>_
 
 
 Event for unbinding.  
-_<span class="feature read / write">read / write</span>_
+_<span class="feature">read / write</span>_
 
 
 
@@ -93,7 +93,7 @@ _<span class="feature read / write">read / write</span>_
 
 
 A representation of the runtime type of the object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -133,7 +133,7 @@ Decodes the given message and dispatches the decoded message to <a href="../pack
 
 
 Invoked when a non-existent method or property is accessed.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -151,7 +151,7 @@ Sends the given message over the bound channel.
 
 
 A string representation of this object.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -182,7 +182,7 @@ Returns an interface handle whose peer is bound to the given object.
 
 
 The equality operator.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

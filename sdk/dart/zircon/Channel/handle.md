@@ -12,7 +12,7 @@
 
 [Handle](../../zircon/Handle-class.md) handle
   
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

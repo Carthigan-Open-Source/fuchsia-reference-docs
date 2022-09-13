@@ -40,7 +40,7 @@ host tests.   _factory_
 
 
 The hash code for this object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -49,7 +49,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 The health <a href="../package-fuchsia_inspect_inspect/Node-class.md">Node</a> of this Inspect tree.  
-_<span class="feature read-only">read-only</span>_
+_<span class="feature">read-only</span>_
 
 
 
@@ -58,7 +58,7 @@ _<span class="feature read-only">read-only</span>_
 
 
 The root <a href="../package-fuchsia_inspect_inspect/Node-class.md">Node</a> of this Inspect tree.  
-_<span class="feature read-only">read-only</span>_
+_<span class="feature">read-only</span>_
 
 
 
@@ -67,7 +67,7 @@ _<span class="feature read-only">read-only</span>_
 
 
 A representation of the runtime type of the object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -80,7 +80,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 Invoked when a non-existent method or property is accessed.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -108,7 +108,7 @@ Attaches the inspect to the outgoing diagnostics/debug dir.
 
 
 A string representation of this object.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -121,7 +121,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 The equality operator.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -136,7 +136,7 @@ _<span class="feature inherited">inherited</span>_
 Maps an inspect instance name to the number of instantiations
 of that inspector. Used to deduplicate requests for
 similarly named inspectors.  
-_<span class="feature read / write">read / write</span>_
+_<span class="feature">read / write</span>_
 
 
 

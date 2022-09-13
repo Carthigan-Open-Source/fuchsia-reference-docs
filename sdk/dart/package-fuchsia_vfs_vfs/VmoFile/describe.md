@@ -15,7 +15,7 @@
 dynamic describe
 ()
 
-_<span class="feature override">override</span>_
+_<span class="feature">override</span>_
 
 
 

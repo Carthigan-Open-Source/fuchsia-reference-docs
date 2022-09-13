@@ -30,7 +30,7 @@
 
 
 The hash code for this object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -39,7 +39,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 Ordinal of the event.  
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 
@@ -48,7 +48,7 @@ _<span class="feature final">final</span>_
 
 
 A representation of the runtime type of the object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -61,7 +61,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 Invoked when a non-existent method or property is accessed.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -70,7 +70,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 A string representation of this object.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -83,7 +83,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 The equality operator.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

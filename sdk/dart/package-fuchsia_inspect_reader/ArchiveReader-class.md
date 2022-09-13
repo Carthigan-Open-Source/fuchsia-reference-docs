@@ -32,7 +32,7 @@ final snapshot = reader.snapshot;
 
 
   
-_<span class="feature read / write">read / write</span>_
+_<span class="feature">read / write</span>_
 
 
 
@@ -41,7 +41,7 @@ _<span class="feature read / write">read / write</span>_
 
 
 The hash code for this object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -50,7 +50,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 A representation of the runtime type of the object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -59,7 +59,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
   
-_<span class="feature read / write">read / write</span>_
+_<span class="feature">read / write</span>_
 
 
 
@@ -72,7 +72,7 @@ _<span class="feature read / write">read / write</span>_
 
 
 Invoked when a non-existent method or property is accessed.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -91,7 +91,7 @@ Obtain a snapshot of the current inspect data as constrained by
 
 
 A string representation of this object.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -104,7 +104,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 The equality operator.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

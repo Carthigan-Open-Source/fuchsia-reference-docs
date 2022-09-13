@@ -10,7 +10,7 @@
 
 [BitsFactory](../../package-fidl_fidl/BitsFactory.md)&lt;T> ctor
   
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 

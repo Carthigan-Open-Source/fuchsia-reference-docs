@@ -12,7 +12,7 @@
 
 [WireFormat](../../package-fidl_fidl/WireFormat.md) wireFormat
   
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

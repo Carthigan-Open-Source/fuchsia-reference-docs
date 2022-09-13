@@ -15,7 +15,7 @@
 int connect
 (dynamic flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [dynamic parentFlags])
 
-_<span class="feature override">override</span>_
+_<span class="feature">override</span>_
 
 
 

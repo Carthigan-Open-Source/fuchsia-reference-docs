@@ -31,7 +31,7 @@ Creates a widget that is replaced by content from another process.
 
 
 The <code>PlatformViewController</code> used to control this <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md">FuchsiaView</a>.  
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 
@@ -40,7 +40,7 @@ _<span class="feature final">final</span>_
 
 
 Whether this child and its children should be allowed to receive focus.  
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 
@@ -49,7 +49,7 @@ _<span class="feature final">final</span>_
 
 
 The hash code for this object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -58,7 +58,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 Whether this child should be included during hit testing.  
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 
@@ -67,7 +67,7 @@ _<span class="feature final">final</span>_
 
 
 A representation of the runtime type of the object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -76,7 +76,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 View occlusion hint passed to the child view.  
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 
@@ -98,7 +98,7 @@ _<span class="feature final">final</span>_
 
 
 Invoked when a non-existent method or property is accessed.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -107,7 +107,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 A string representation of this object.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -120,7 +120,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 The equality operator.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

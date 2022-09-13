@@ -10,7 +10,7 @@
 
 List&lt;[Handle](../../zircon/Handle-class.md)> handles
   
-_<span class="feature read / write">read / write</span>_
+_<span class="feature">read / write</span>_
 
 
 

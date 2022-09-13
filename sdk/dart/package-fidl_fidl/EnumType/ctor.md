@@ -10,7 +10,7 @@
 
 [EnumFactory](../../package-fidl_fidl/EnumFactory.md)&lt;T> ctor
   
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 

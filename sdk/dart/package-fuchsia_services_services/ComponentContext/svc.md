@@ -11,7 +11,7 @@
 
 [Incoming](../../package-fuchsia_services_services/Incoming-class.md) svc
   
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 

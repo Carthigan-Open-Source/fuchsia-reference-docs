@@ -77,7 +77,7 @@ In every other aspect behaves just like <code>#readWrite()</code>.
 
 
 The hash code for this object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -86,7 +86,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 A representation of the runtime type of the object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -99,7 +99,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 Close this node and all of its bindings and children.  
-_<span class="feature override">override</span>_
+_<span class="feature">override</span>_
 
 
 
@@ -108,7 +108,7 @@ _<span class="feature override">override</span>_
 
 
 Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fidl_fuchsia_io.File</code> over fidl.  
-_<span class="feature override">override</span>_
+_<span class="feature">override</span>_
 
 
 
@@ -136,7 +136,7 @@ _<span class="feature override">override</span>_
 
 Filter flags when <code>OpenFlags.nodeReference</code> is passed.
 This will maintain compatibility with c++ layer.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -154,7 +154,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 Inode number as defined in fuchsia.io.  
-_<span class="feature override">override</span>_
+_<span class="feature">override</span>_
 
 
 
@@ -163,7 +163,7 @@ _<span class="feature override">override</span>_
 
 
 Invoked when a non-existent method or property is accessed.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -173,7 +173,7 @@ _<span class="feature inherited">inherited</span>_
 
 This function is called from <code>fidl_fuchsia_io.Directory#open</code>.
 This function parses path and opens correct node.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -182,7 +182,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 Create a error node to send onOpen event with failure status.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -191,7 +191,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 A string representation of this object.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -200,7 +200,7 @@ _<span class="feature inherited">inherited</span>_
 
 
   
-_<span class="feature override">override</span>_
+_<span class="feature">override</span>_
 
 
 
@@ -213,7 +213,7 @@ _<span class="feature override">override</span>_
 
 
 The equality operator.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

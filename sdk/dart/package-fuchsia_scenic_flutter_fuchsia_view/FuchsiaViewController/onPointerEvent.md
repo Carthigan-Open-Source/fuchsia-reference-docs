@@ -11,7 +11,7 @@
 
 [FuchsiaPointerEventsCallback](../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaPointerEventsCallback.md)? onPointerEvent
   
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 
