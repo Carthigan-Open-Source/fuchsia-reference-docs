@@ -1494,6 +1494,16 @@ drivers_documentation:
   short_description: AMLogic cpu frequency scaling driver for Sherlock
   supported_system_configurations: []
 - areas:
+  - Misc
+  families: []
+  manufacturer: AMLogic
+  models:
+  - A5
+  name: aml-dsp
+  path: //src/devices/dsp/drivers/aml-dsp
+  short_description: AMLogic Dsp driver
+  supported_system_configurations: []
+- areas:
   - GPIO
   families:
   - axg
@@ -1631,6 +1641,16 @@ drivers_documentation:
   name: ams-light
   path: //src/devices/light-sensor/drivers/ams-light
   short_description: AMS TCS3400 ambient light sensor driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: AMLogic
+  models:
+  - A5
+  name: aml-mailbox
+  path: //src/devices/mailbox/drivers/aml-mailbox
+  short_description: AMLogic MailBox driver
   supported_system_configurations: []
 - areas:
   - Misc
