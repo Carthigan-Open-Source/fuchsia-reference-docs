@@ -13089,7 +13089,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx profile memory [--debug-json] [--process-koids <process-koids...>] [--interval <interval>] [<command>] [<args>]
+Usage: ffx profile memory [--debug-json] [--process-koids <process-koids...>] [--interval <interval>] [--csv] [<command>] [<args>]
 
 Query memory related information
 
@@ -13105,6 +13105,10 @@ __Options:__
   --process-koids   filters by process koids. Repeatable flag.
   --interval        repeats the command at the given interval (in seconds) until
                     terminated.
+  --csv             outputs csv that for every process shows the device uptime
+                    in nano seconds, the process koid, the process name, and the
+                    private, scale, and total memory usage. This option is not
+                    supported with other output options like --machine.
   --help            display usage information
 
 ```
