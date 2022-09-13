@@ -153,6 +153,7 @@ Command | Category | Description
 [extract-pprof](cmd/extract-pprof.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Extract pprof data from inspect.json
 [extract-zbi](cmd/extract-zbi.md) | [Other](other.md) | 
 [ffx](cmd/ffx.md) | [Other](other.md) | execute ffx - future fx
+[fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Deprecated, please use "ffx debug fidl"
 [fidldoc](cmd/fidldoc.md) | [Documentation](documentation.md) | generate documentation for FIDL
 [fidltags](cmd/fidltags.md) | [Other](other.md) | generate tags for .fidl files
 [force-ota-from-devhost](cmd/force-ota-from-devhost.md) | [Software delivery](software_delivery.md) | force an Over The Air system update from devhost (reboots!)

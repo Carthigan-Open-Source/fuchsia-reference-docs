@@ -33,6 +33,8 @@ toc:
   path: /reference/tools/fx/cmd/disk-extract-serial-log.md
 - title: "extract-pprof"
   path: /reference/tools/fx/cmd/extract-pprof.md
+- title: "fidlcat"
+  path: /reference/tools/fx/cmd/fidlcat.md
 - title: "fuzz"
   path: /reference/tools/fx/cmd/fuzz.md
 - title: "gdb"
