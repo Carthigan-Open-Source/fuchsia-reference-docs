@@ -34,3 +34,4 @@ Command | Description
 [compdb](cmd/compdb.md) | DEPRECATED
 [goma](cmd/goma.md) | manage Goma distributed compilation client
 [symbol-index](cmd/symbol-index.md) | manipulate the symbol-index file
+[validate-sdk](cmd/validate-sdk.md) | Attempt to build a few known SDK-based OOT repos based on a core SDK

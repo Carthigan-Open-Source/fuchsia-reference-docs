@@ -63,3 +63,5 @@ toc:
   path: /reference/tools/fx/cmd/goma.md
 - title: "symbol-index"
   path: /reference/tools/fx/cmd/symbol-index.md
+- title: "validate-sdk"
+  path: /reference/tools/fx/cmd/validate-sdk.md
