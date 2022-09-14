@@ -96,7 +96,7 @@ device.</p>
 &lt;EMPTY&gt;
 
 ## Mouse {#Mouse}
-*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=26)*
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=50)*
 <p>A tool to inject mouse events into Input Pipeline.</p>
 <p>Please extend as necessary.</p>
 
@@ -122,6 +122,28 @@ and the <code>scroll</code> parameters have a range of [-100, 100].</p>
 #### Response {#Mouse.SimulateMouseEvent_Response}
 
 &lt;EMPTY&gt;
+
+## MouseInputListener {#MouseInputListener}
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=85)*
+<p>A tool for applications to report touch input to interested parties (e.g. a test
+fixture).</p>
+
+### ReportMouseInput {#MouseInputListener.ReportMouseInput}
+
+<p>Report that component under test has received expected input.</p>
+
+#### Request {#MouseInputListener.ReportMouseInput_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#MouseInputListenerReportMouseInputRequest'>MouseInputListenerReportMouseInputRequest</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## Registry {#Registry}
 *Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=12)*
@@ -321,7 +343,7 @@ time required to inject a single event.</p>
 ### MouseButton [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MouseButton data-text="MouseButton"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=12)*
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=14)*
 <p>Identifies various buttons on a standard mouse.</p>
 
 <table>
@@ -342,6 +364,53 @@ Type: <code>uint32</code>
 <td><h3 id="MouseButton.THIRD" class="add-link hide-from-toc">THIRD</h3></td>
             <td><code>2</code></td>
             <td><p>&quot;Third&quot; mouse button.</p>
+</td>
+        </tr>
+</table>
+
+### MouseEventPhase [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MouseEventPhase data-text="MouseEventPhase"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=26)*
+<p>Identifies the phase of a mouse event.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="MouseEventPhase.ADD">
+<td><h3 id="MouseEventPhase.ADD" class="add-link hide-from-toc">ADD</h3></td>
+            <td><code>0</code></td>
+            <td><p>The observer has started tracking the mouse.</p>
+</td>
+        </tr>
+        <tr id="MouseEventPhase.HOVER">
+<td><h3 id="MouseEventPhase.HOVER" class="add-link hide-from-toc">HOVER</h3></td>
+            <td><code>1</code></td>
+            <td><p>The mouse has moved since the last ADD event, without an interceding DOWN
+event.</p>
+</td>
+        </tr>
+        <tr id="MouseEventPhase.DOWN">
+<td><h3 id="MouseEventPhase.DOWN" class="add-link hide-from-toc">DOWN</h3></td>
+            <td><code>2</code></td>
+            <td><p>One or more mouse buttons have been pressed.</p>
+</td>
+        </tr>
+        <tr id="MouseEventPhase.MOVE">
+<td><h3 id="MouseEventPhase.MOVE" class="add-link hide-from-toc">MOVE</h3></td>
+            <td><code>3</code></td>
+            <td><p>The mouse has moved since the last DOWN event.</p>
+</td>
+        </tr>
+        <tr id="MouseEventPhase.UP">
+<td><h3 id="MouseEventPhase.UP" class="add-link hide-from-toc">UP</h3></td>
+            <td><code>4</code></td>
+            <td><p>All pressed buttons have been released.</p>
+</td>
+        </tr>
+        <tr id="MouseEventPhase.WHEEL">
+<td><h3 id="MouseEventPhase.WHEEL" class="add-link hide-from-toc">WHEEL</h3></td>
+            <td><code>5</code></td>
+            <td><p>The mouse wheel was manipulated.</p>
 </td>
         </tr>
 </table>
@@ -402,10 +471,106 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
+### MouseInputListenerReportMouseInputRequest  {#MouseInputListenerReportMouseInputRequest data-text="MouseInputListenerReportMouseInputRequest"}
+
+
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=87)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="MouseInputListenerReportMouseInputRequest.local_x">
+<td><h3 id="MouseInputListenerReportMouseInputRequest.local_x" class="add-link hide-from-toc">1</h3></td>
+            <td><code>local_x</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The horizontal coordinate in the reporter's coordinate system.</p>
+</td>
+        </tr>
+        <tr id="MouseInputListenerReportMouseInputRequest.local_y">
+<td><h3 id="MouseInputListenerReportMouseInputRequest.local_y" class="add-link hide-from-toc">2</h3></td>
+            <td><code>local_y</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The vertical coordinate in the reporter's coordinate system.</p>
+</td>
+        </tr>
+        <tr id="MouseInputListenerReportMouseInputRequest.time_received">
+<td><h3 id="MouseInputListenerReportMouseInputRequest.time_received" class="add-link hide-from-toc">3</h3></td>
+            <td><code>time_received</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The monotonic time (ns) the mouse event was received by the client.
+Note that this value should be used with caution. Some reporters may not be
+capable of ns-level precision, but still report in ns-level units.</p>
+</td>
+        </tr>
+        <tr id="MouseInputListenerReportMouseInputRequest.component_name">
+<td><h3 id="MouseInputListenerReportMouseInputRequest.component_name" class="add-link hide-from-toc">4</h3></td>
+            <td><code>component_name</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>Name of the component to help distinguish responses from multiple components.</p>
+<p>NOTE: This name is <em>independent</em> of component framework, so the reporter and
+listener are free to agree on an arbitrary value.</p>
+</td>
+        </tr>
+        <tr id="MouseInputListenerReportMouseInputRequest.buttons">
+<td><h3 id="MouseInputListenerReportMouseInputRequest.buttons" class="add-link hide-from-toc">5</h3></td>
+            <td><code>buttons</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#MouseButton'>MouseButton</a>&gt;[32]</code>
+            </td>
+            <td><p>The pressed buttons that the reporter received.</p>
+</td>
+        </tr>
+        <tr id="MouseInputListenerReportMouseInputRequest.phase">
+<td><h3 id="MouseInputListenerReportMouseInputRequest.phase" class="add-link hide-from-toc">6</h3></td>
+            <td><code>phase</code></td>
+            <td>
+                <code><a class='link' href='#MouseEventPhase'>MouseEventPhase</a></code>
+            </td>
+            <td><p>The phase of the mouse event that the reporter received.</p>
+</td>
+        </tr>
+        <tr id="MouseInputListenerReportMouseInputRequest.device_pixel_ratio">
+<td><h3 id="MouseInputListenerReportMouseInputRequest.device_pixel_ratio" class="add-link hide-from-toc">7</h3></td>
+            <td><code>device_pixel_ratio</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The device pixel ratio of which the reporter is aware.</p>
+<p>Some reporters may account for this scale factor when converting to local
+coordinates.</p>
+</td>
+        </tr>
+        <tr id="MouseInputListenerReportMouseInputRequest.wheel_x_physical_pixel">
+<td><h3 id="MouseInputListenerReportMouseInputRequest.wheel_x_physical_pixel" class="add-link hide-from-toc">8</h3></td>
+            <td><code>wheel_x_physical_pixel</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The horizontal wheel scroll delta in physical pixels.</p>
+</td>
+        </tr>
+        <tr id="MouseInputListenerReportMouseInputRequest.wheel_y_physical_pixel">
+<td><h3 id="MouseInputListenerReportMouseInputRequest.wheel_y_physical_pixel" class="add-link hide-from-toc">9</h3></td>
+            <td><code>wheel_y_physical_pixel</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The vertical wheel scroll delta in physical pixels.</p>
+</td>
+        </tr>
+</table>
+
 ### MouseSimulateMouseEventRequest  {#MouseSimulateMouseEventRequest data-text="MouseSimulateMouseEventRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=31)*
+*Defined in [fuchsia.ui.test.input/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=55)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -665,7 +830,7 @@ listener are free to agree on an arbitrary value.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="MOUSE_MAX_NUM_BUTTONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=9">MOUSE_MAX_NUM_BUTTONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/mouse.fidl;l=11">MOUSE_MAX_NUM_BUTTONS</a></td>
                 <td>
                     <code>32</code>
                 </td>
