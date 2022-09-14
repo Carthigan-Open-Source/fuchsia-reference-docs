@@ -237,29 +237,67 @@ Type: <code>uint32</code>
         <tr id="KeyEventType.PRESSED">
 <td><h3 id="KeyEventType.PRESSED" class="add-link hide-from-toc">PRESSED</h3></td>
             <td><code>1</code></td>
-            <td><p>Key is pressed down.</p>
+            <td><p>Key is actuated.</p>
+<p>Receiving this event type means that a key has been actuated
+at the timestamp when the event is received, and while the event
+recipient is focused.</p>
+<p>For example, if the key is a keyboard key, then it was just
+pressed.</p>
 </td>
         </tr>
         <tr id="KeyEventType.RELEASED">
 <td><h3 id="KeyEventType.RELEASED" class="add-link hide-from-toc">RELEASED</h3></td>
             <td><code>2</code></td>
-            <td><p>Key is released.</p>
+            <td><p>Key is no longer actuated.</p>
+<p>Receiving this event type means that a key has been de-actuated
+at the timestamp when the event is received, and while the event
+recipient is focused.</p>
+<p>For example, if the key is a keyboard key, then it was just
+released.</p>
 </td>
         </tr>
         <tr id="KeyEventType.SYNC">
 <td><h3 id="KeyEventType.SYNC" class="add-link hide-from-toc">SYNC</h3></td>
             <td><code>3</code></td>
-            <td><p>Key was pressed while the client wasn't able to receive it, e.g new device connected
-with a key held down or before system was started.
-Client should not handle this as a key press.</p>
+            <td><p>Key was actuated while the client wasn't able to receive it,
+and is still actuated now that the client is able to receive
+key events.</p>
+<p>This may happen in a few ways:</p>
+<pre><code>- A new device was connected while its key was actuated.
+- The key was actuated while the event recipient did not
+  have focus.
+</code></pre>
+<p>Therefore, this is not a &quot;regular&quot; key actuation. It reports
+now that the key has been actuated in the unknown past. Some
+event recipients may therefore decide that this is not an
+actionable key event, while some others may decide that it is.</p>
+<p>For example, recipients that trigger some user action may
+decide to ignore <code>SYNC</code> events, to avoid spurious actions. In
+contrast, recipients that keep track of the keyboard
+state may want to consider a <code>SYNC</code> event as a signal
+to update the key's state to actuated.</p>
 </td>
         </tr>
         <tr id="KeyEventType.CANCEL">
 <td><h3 id="KeyEventType.CANCEL" class="add-link hide-from-toc">CANCEL</h3></td>
             <td><code>4</code></td>
-            <td><p>Key was released while the client wasn't able to receive it, e.g device was disconnected
-or focus lost.
-Client should not handle this as a key release.</p>
+            <td><p>Key may have been actuated, but its actuation has
+become invalid due to an event other than a key
+de-actuation.</p>
+<p>This may happen in a few ways:</p>
+<pre><code>- A device was disconnected while its key was actuated.
+- The event recipient just lost focus.
+</code></pre>
+<p>Therefore, this is not a &quot;regular&quot; key de-actuation. It reports
+the key is no longer validly actuated due to an event other than
+a key release. Some event recipients may therefore decide that
+this is not an actionable key event, while some others may
+decide that it is.</p>
+<p>For example, recipients which trigger some user action may
+decide to ignore <code>CANCEL</code> events, to avoid spurious actions. In
+contrast, recipients that keep track of the keyboard
+state may want to consider a <code>CANCEL</code> event as a signal to update
+the key's state to being de-actuated.</p>
 </td>
         </tr>
 </table>
@@ -267,7 +305,7 @@ Client should not handle this as a key release.</p>
 ### NonPrintableKey [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NonPrintableKey data-text="NonPrintableKey"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=71)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=119)*
 <p>NonPrintableKey represents the meaning of a non-symbolic key on a keyboard.</p>
 <p>The definition of each key is derived from <a href="https://www.w3.org/TR/uievents-key/#named-key-attribute-values">W3C named values of a key
 attribute</a>.</p>
@@ -583,7 +621,7 @@ character to the left for LTR languages).</p>
 ### KeyEvent  {#KeyEvent data-text="KeyEvent"}
 
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=305)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=353)*
 <p>A Keyboard event generated to reflect key input. <code>timestamp</code> and <code>type</code> are required.
 At least one of <code>key</code> and <code>key_meaning</code>  must be set for a valid event.</p>
 
@@ -688,7 +726,7 @@ Caps Lock key is not currently actuated.</p>
 ## **UNIONS**
 
 ### KeyMeaning [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#KeyMeaning data-text="KeyMeaning"}
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=292)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=340)*
 <p>The meaning of the key press. This is typically the Unicode codepoint inserted
 by this event, or an enum representing a key that corresponds to whitespace or
 is otherwise unprintable.</p>
