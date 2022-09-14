@@ -11,6 +11,7 @@
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
  
+Tool for assembly, compilation, and validation of component manifests.
 
 USAGE:
     cmc [OPTIONS] <SUBCOMMAND>
