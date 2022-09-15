@@ -1980,6 +1980,8 @@ __Commands:__
   echo              run echo test against the daemon
   hang              hang the daemon
   log               Dumps the daemon log
+  socket            query information about the daemon socket without connecting
+                    to it
   start             run as daemon
   stop              stops a running daemon
 
@@ -2058,6 +2060,24 @@ __Options:__
 
   -f, --follow      print appended logs as they happen
   -l, --line-count  display most recent log lines.
+  --help            display usage information
+
+```
+
+### socket
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx daemon socket
+
+query information about the daemon socket without connecting to it
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
   --help            display usage information
 
 ```
