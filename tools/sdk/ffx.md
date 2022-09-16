@@ -4208,7 +4208,7 @@ __Commands:__
   merge             Compacts the attached fuzzer's corpus.
   status            Gets a fuzzer's execution status.
   fetch             Retrieves the attached fuzzer's corpus.
-  stop              Stops the attached fuzzer.
+  stop              Stops a fuzzer.
 
 ```
 
@@ -4492,12 +4492,13 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz stop <url> [-o <output>] [-q]
+Usage: ffx fuzz stop [<url>] [-q]
 
-Stops the attached fuzzer.
+Stops a fuzzer.
 
 Positional Arguments:
-  url               package URL for the fuzzer
+  url               package URL for the fuzzer. The attached fuzzer is stopped
+                    by default.
 
 ```
 
@@ -4505,8 +4506,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -o, --output      where to send fuzzer logs and artifacts; default is stdout
-                    and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
   --help            display usage information
