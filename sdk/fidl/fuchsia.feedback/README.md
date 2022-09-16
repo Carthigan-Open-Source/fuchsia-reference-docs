@@ -111,7 +111,7 @@ crash report to a remote crash server depending on the FIDL server's configurati
 </table>
 
 ## CrashReportingProductRegister {#CrashReportingProductRegister}
-*Defined in [fuchsia.feedback/crash_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_register.fidl;l=15)*
+*Defined in [fuchsia.feedback/crash_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_register.fidl;l=13)*
 <p>Allows a component to choose a different crash reporting product to file crashes for that
 component under.</p>
 <p>By default, all crashes detected by the platform are filed under a single product on the crash
@@ -133,7 +133,7 @@ conditions and mis-attribution.</p>
         <tr>
             <td><code>component_url</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
+                <code>string[2083]</code>
             </td>
         </tr>
         <tr>
@@ -159,7 +159,7 @@ attributed to the wrong product, leading to potentially incorrect crash data.</p
         <tr>
             <td><code>component_url</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
+                <code>string[2083]</code>
             </td>
         </tr>
         <tr>
