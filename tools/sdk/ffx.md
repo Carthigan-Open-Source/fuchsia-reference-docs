@@ -1885,7 +1885,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx coverage [<src_files...>] --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--symbol-index-json <symbol-index-json>] [--export-html <export-html>] [--export-lcov <export-lcov>]
+Usage: ffx coverage [<src_files...>] --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--symbol-index-json <symbol-index-json>] [--export-html <export-html>] [--export-lcov <export-lcov>] [--path-remappings <path-remappings...>] [--compilation-dir <compilation-dir>]
 
 Show coverage from test outputs
 
@@ -1905,6 +1905,10 @@ __Options:__
                     path to symbol index json to load symbol index from
   --export-html     directory to export HTML reports to
   --export-lcov     path to export LCOV file to
+  --path-remappings "<from>,<to>" remapping of source file paths passed through
+                    to llvm-cov
+  --compilation-dir path to the directory used as a base for relative coverage
+                    mapping paths, passed through to llvm-cov
   --help            display usage information
 
 ```
