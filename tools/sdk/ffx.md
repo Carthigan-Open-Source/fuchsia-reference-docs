@@ -1885,7 +1885,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx coverage [<src_files...>] --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--symbol-index-json <symbol-index-json>] [--export-html <export-html>]
+Usage: ffx coverage [<src_files...>] --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--symbol-index-json <symbol-index-json>] [--export-html <export-html>] [--export-lcov <export-lcov>]
 
 Show coverage from test outputs
 
@@ -1903,7 +1903,8 @@ __Options:__
                     expected in clang_dir/bin
   --symbol-index-json
                     path to symbol index json to load symbol index from
-  --export-html     path to export HTML reports to
+  --export-html     directory to export HTML reports to
+  --export-lcov     path to export LCOV file to
   --help            display usage information
 
 ```
