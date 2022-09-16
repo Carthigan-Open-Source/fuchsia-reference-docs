@@ -71,6 +71,7 @@ __Commands:__
   overnet           Interact with the Overnet mesh
   package           Create and publish Fuchsia packages
   platform          Manage platform build prerequisites
+  power             Control system power features
   process_explorer  Query processes related information
   product           Discover and access product bundle metadata and image data.
   product-bundle    Discover and access product bundle metadata and image data.
@@ -12679,6 +12680,53 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --json            outputs json instead of human-readable text.
+  --help            display usage information
+
+```
+
+## power
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx power <command> [<args>]
+
+Control system power features
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  debugcmd          Send a debug command to the Power Manager
+
+```
+
+### debugcmd
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx power debugcmd --node-name <node-name> --command <command> [--args <args...>]
+
+Send a debug command to the Power Manager
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --node-name       name of target node
+  --command         debug command to send
+  --args            arguments for the debug command
   --help            display usage information
 
 ```
