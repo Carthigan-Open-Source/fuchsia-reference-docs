@@ -429,7 +429,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>] [--gerrit-output <gerrit-output>] [--size-breakdown-output <size-breakdown-output>]
+Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>] [--gerrit-output <gerrit-output>] [--size-breakdown-output <size-breakdown-output>] [--blobfs-creep-budget <blobfs-creep-budget>]
 
 (Not implemented yet) Check that the set of all blobs included in the product fit in the blobfs capacity.
 
@@ -452,6 +452,9 @@ __Options:__
   --gerrit-output   path where to write the gerrit size report.
   --size-breakdown-output
                     path where to write the size breakdown.
+  --blobfs-creep-budget
+                    maximum amount that the size of blobfs can increase in one
+                    CL. This value is propagated to the gerrit size report.
   --help            display usage information
 
 ```
