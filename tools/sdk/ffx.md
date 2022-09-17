@@ -71,6 +71,7 @@ __Commands:__
   overnet           Interact with the Overnet mesh
   package           Create and publish Fuchsia packages
   platform          Manage platform build prerequisites
+  power             Control system power features
   process_explorer  Query processes related information
   product           Discover and access product bundle metadata and image data.
   product-bundle    Discover and access product bundle metadata and image data.
@@ -429,7 +430,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>] [--gerrit-output <gerrit-output>] [--size-breakdown-output <size-breakdown-output>]
+Usage: ffx assembly size-check product --assembly-manifest <assembly-manifest> [--base-assembly-manifest <base-assembly-manifest>] [-v] [--visualization-dir <visualization-dir>] [--gerrit-output <gerrit-output>] [--size-breakdown-output <size-breakdown-output>] [--blobfs-creep-budget <blobfs-creep-budget>]
 
 (Not implemented yet) Check that the set of all blobs included in the product fit in the blobfs capacity.
 
@@ -452,6 +453,9 @@ __Options:__
   --gerrit-output   path where to write the gerrit size report.
   --size-breakdown-output
                     path where to write the size breakdown.
+  --blobfs-creep-budget
+                    maximum amount that the size of blobfs can increase in one
+                    CL. This value is propagated to the gerrit size report.
   --help            display usage information
 
 ```
@@ -1885,7 +1889,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx coverage [<src_files...>] --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--symbol-index-json <symbol-index-json>] [--export-html <export-html>] [--export-lcov <export-lcov>]
+Usage: ffx coverage [<src_files...>] --test-output-dir <test-output-dir> --clang-dir <clang-dir> [--symbol-index-json <symbol-index-json>] [--export-html <export-html>] [--export-lcov <export-lcov>] [--path-remappings <path-remappings...>] [--compilation-dir <compilation-dir>]
 
 Show coverage from test outputs
 
@@ -1905,6 +1909,10 @@ __Options:__
                     path to symbol index json to load symbol index from
   --export-html     directory to export HTML reports to
   --export-lcov     path to export LCOV file to
+  --path-remappings "<from>,<to>" remapping of source file paths passed through
+                    to llvm-cov
+  --compilation-dir path to the directory used as a base for relative coverage
+                    mapping paths, passed through to llvm-cov
   --help            display usage information
 
 ```
@@ -12672,6 +12680,53 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --json            outputs json instead of human-readable text.
+  --help            display usage information
+
+```
+
+## power
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx power <command> [<args>]
+
+Control system power features
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  debugcmd          Send a debug command to the Power Manager
+
+```
+
+### debugcmd
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx power debugcmd --node-name <node-name> --command <command> [--args <args...>]
+
+Send a debug command to the Power Manager
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --node-name       name of target node
+  --command         debug command to send
+  --args            arguments for the debug command
   --help            display usage information
 
 ```
