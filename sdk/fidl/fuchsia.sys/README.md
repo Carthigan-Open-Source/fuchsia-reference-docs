@@ -268,7 +268,7 @@ to explicitly identify the realm below.</p>
 </table>
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=87)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=85)*
 <p>An interface for creating component instances.</p>
 <p>Typically obtained via <code>Environment.GetLauncher</code>.</p>
 
@@ -380,7 +380,7 @@ started.</p>
 
 
 ## ServiceProvider {#ServiceProvider}
-*Defined in [fuchsia.sys/service_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/service_provider.fidl;l=16)*
+*Defined in [fuchsia.sys/service_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/service_provider.fidl;l=15)*
 <p>An interface through which a client may request services from a host.
 Instances of this interface are created within the context of an
 already-identified client and host pair, so there is no need to explicitly
