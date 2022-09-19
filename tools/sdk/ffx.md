@@ -582,7 +582,6 @@ __Commands:__
   doctor            Perform diagnostic checks on a component at runtime.
   explore           Spawns a shell scoped to a component instance.
   graph             Outputs a Graphviz dot graph for the component topology
-  knock             Connects to a capability described by a given selector
   list              Lists all components in the component topology
   reload            Recursively stops, unresolves, and starts a component
                     instance, updating the code and topology while preserving
@@ -591,8 +590,7 @@ __Commands:__
   run               Creates and starts a component instance in an existing
                     collection
 within the component topology.
-  run-legacy        Runs a legacy (CMX) component instance on the target
-  select            Lists component instances matching a selector
+  select            Lists component instances that expose/use a capability
   show              Shows detailed information about a component instance
   start             Starts a component
   stop              Stops a component instance
@@ -985,47 +983,6 @@ Examples:
 
 ```
 
-### knock
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component knock <moniker> <service> [--node <node>] [--timeout <timeout>]
-
-Connects to a capability described by a given selector
-
-Positional Arguments:
-  moniker           the component's moniker. Example: `/core/appmgr`.
-  service           the service to knock. Example: `fuchsia.hwinfo.Product`. Can
-                    be a wildcard `*` if it matches exactly one service.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --node            the namespace, also called node selector. Correspond to the
-                    routing terminology used in the component manifest. One of
-                    ['in', 'out', 'expose']. Defaults to 'out'
-  --timeout         the time in seconds to wait when status is SHOULD_WAIT
-                    before assuming success. Defaults to 5 second.
-  --help            display usage information
-
-Examples:
-  To connect to a service:
-  
-      $ ffx component knock /core/appmgr fuchsia.hwinfo.Product --node out
-
-Notes:
-  Knock verifies the existence of a capability by attempting to connect to it.
-  
-  Note that wildcards can be used for the service parameter but must match exactly one service.
-  
-  `ffx component select` can be used to explore the component
-  topology and find the correct selector for use in this command.
-
-```
-
 ### list
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
@@ -1180,45 +1137,13 @@ Notes:
 
 ```
 
-### run-legacy
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component run-legacy <url> [<args...>] [-b]
-
-Runs a legacy (CMX) component instance on the target
-
-Positional Arguments:
-  url               url of component to run
-  args              args for the component
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -b, --background  switch to turn on background info
-  --help            display usage information
-
-Examples:
-  To run the 'hello_world_rust' component:
-  
-      $ ffx component run-legacy \
-      fuchsia-pkg://fuchsia.com/hello_world_rust#meta/hello_world_rust.cmx
-
-Notes:
-  To learn more, see https://fuchsia.dev/go/components/url
-
-```
-
 ### select
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
 Usage: ffx component select <command> [<args>]
 
-Lists component instances matching a selector
+Lists component instances that expose/use a capability
 
 ```
 
@@ -1234,34 +1159,12 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  moniker           subcommand moniker
   capability        subcommand capability
 
 Examples:
-  To show services exposed by remote-control:
-  
-      $ ffx component select moniker remote-control:expose:*'
-  
-  Or to show all services offered by v1 components:
-  
-      $ ffx component select moniker core/appmgr:out:*
-  
-  Or to show all components that expose a capability:
+  To show all components that expose/use a capability:
   
       $ ffx component select capability fuchsia.sys.Loader
-
-Notes:
-  Component select allows for 
-  1). looking up various services exposed by the
-  component. The command expects a <selector> with the following format:
-  
-  `<component moniker>:(in|out|exposed)[:<service name>]`
-  
-  Wildcards may be used anywhere in the selector.
-  
-  2). looking up components that expose a capability. The command takes in 
-  a capability name consists of a string containing the characters a to z, 
-  A to Z, 0 to 9, underscore (_), hyphen (-), or the full stop character (.).
 
 ```
 
@@ -1274,28 +1177,7 @@ Usage: ffx component select capability <capability>
 subcommand capability
 
 Positional Arguments:
-  capability        output all components that expose the capability
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-#### moniker
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component select moniker <moniker>
-
-subcommand moniker
-
-Positional Arguments:
-  moniker           output services exposed/used/offered by the moniker
+  capability        output all components that expose/use the capability
 
 ```
 
