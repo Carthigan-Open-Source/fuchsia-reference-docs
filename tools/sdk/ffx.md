@@ -12333,7 +12333,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  archive           archive a package_manifest.json into package archive
+  archive           Archive Fuchsia packages
   build             Builds a package.
   download          download Package from TUF package server.
   far               list and extract contents of a Fuchsia ARchive file
@@ -12344,9 +12344,35 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx package archive <package_manifest> -o <output> [-r <root-dir>]
+Usage: ffx package archive <command> [<args>]
 
-archive a package_manifest.json into package archive
+Archive Fuchsia packages
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  create            create a package archive from a package_manifest.json
+
+```
+
+#### create
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx package archive create <package_manifest> -o <output> [-r <root-dir>]
+
+create a package archive from a package_manifest.json
 
 Positional Arguments:
   package_manifest  package_manifest.json to archive
