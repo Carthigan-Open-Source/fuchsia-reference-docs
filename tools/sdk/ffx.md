@@ -12363,6 +12363,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   create            create a package archive from a package_manifest.json
+  list              List the contents of Fuchia package archive file
 
 ```
 
@@ -12385,6 +12386,28 @@ __Options:__
 
   -o, --output      output package archive
   -r, --root-dir    root directory for paths in package_manifest.json
+  --help            display usage information
+
+```
+
+#### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx package archive list <archive> [-l]
+
+List the contents of Fuchia package archive file
+
+Positional Arguments:
+  archive           package archive
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -l, --long-format show long information for each entry
   --help            display usage information
 
 ```
@@ -12468,7 +12491,6 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  list              List the contents of Fuchia package archive file
   cat               write the contents of <far_path> inside the Fuchia package
                     archive file to stdout
   extract           extract  the contents of <far_path> inside the Fuchia
@@ -12521,28 +12543,6 @@ __Options:__
   -o, --output-dir  output directory for writing the extracted files. Defaults
                     to the current directory.
   --as-hash         treat filenames as blob hashes
-  --help            display usage information
-
-```
-
-#### list
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx package far list <archive> [-l]
-
-List the contents of Fuchia package archive file
-
-Positional Arguments:
-  archive           package archive
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -l, --long-format show long information for each entry
   --help            display usage information
 
 ```
