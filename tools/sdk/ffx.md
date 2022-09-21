@@ -12617,7 +12617,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx process_explorer
+Usage: ffx process_explorer <command> [<args>]
 
 Query processes related information
 
@@ -12627,6 +12627,57 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  list              outputs a list containing the name and koid of all processes
+  filter            outputs information about the processes that correspond to
+                    the koids input
+
+```
+
+### filter
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx process_explorer filter [<process_koids...>]
+
+outputs information about the processes that correspond to the koids input
+
+Positional Arguments:
+  process_koids     process koids
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx process_explorer list [--verbose]
+
+outputs a list containing the name and koid of all processes
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --verbose         outputs all processes and the kernel objects owned by each
+                    of them
   --help            display usage information
 
 ```
