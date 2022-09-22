@@ -1,0 +1,28 @@
+# fx update-3p-owners
+
+updates OWNERS files for third\_party dependencies
+
+```none
+usage: fx update-3p-owners [--skip-rustc-3p-update] [--num-threads N]
+
+Updates OWNERS files for projects, based on gn target references. For any
+given project, the tool adds as owners the owners of the projects that depend
+on that project.
+
+By default, the tool updates OWNERS for:
+  - third_party/rust_crates/vendor/*, for Rust crates specified in
+    third_party/rust_crates/Cargo.toml
+  - integration third party projects specified in
+    integration/third_party/flower.
+
+Arguments:
+--num-threads N:           run on N threads.
+
+--skip-rustc-3p-update:    skip updating rustc_library and rustc_binary
+                           third_party dependencies.
+
+See https://fuchsia.dev/fuchsia-src/development/languages/rust/third_party.md
+for more details.
+```
+
+[update-3p-owners source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/update-3p-owners)
