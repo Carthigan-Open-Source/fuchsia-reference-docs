@@ -89,7 +89,7 @@ based on these parameters.</p>
         <tr>
             <td><code>event_codes</code></td>
             <td>
-                <code><a class='link' href='#event_vector'>event_vector</a></code>
+                <code><a class='link' href='#EventVector'>EventVector</a></code>
             </td>
         </tr>
 </table>
@@ -129,13 +129,13 @@ based on these parameters.</p>
         <tr>
             <td><code>histogram</code></td>
             <td>
-                <code><a class='link' href='#integer_histogram'>integer_histogram</a></code>
+                <code><a class='link' href='#IntegerHistogram'>IntegerHistogram</a></code>
             </td>
         </tr>
         <tr>
             <td><code>event_codes</code></td>
             <td>
-                <code><a class='link' href='#event_vector'>event_vector</a></code>
+                <code><a class='link' href='#EventVector'>EventVector</a></code>
             </td>
         </tr>
 </table>
@@ -212,7 +212,7 @@ based on these parameters.</p>
         <tr>
             <td><code>event_codes</code></td>
             <td>
-                <code><a class='link' href='#event_vector'>event_vector</a></code>
+                <code><a class='link' href='#EventVector'>EventVector</a></code>
             </td>
         </tr>
 </table>
@@ -258,7 +258,7 @@ these parameters.</p>
         <tr>
             <td><code>event_codes</code></td>
             <td>
-                <code><a class='link' href='#event_vector'>event_vector</a></code>
+                <code><a class='link' href='#EventVector'>EventVector</a></code>
             </td>
         </tr>
 </table>
@@ -436,7 +436,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
         <tr id="MetricEvent.event_codes">
             <td><code>event_codes</code></td>
             <td>
-                <code><a class='link' href='#event_vector'>event_vector</a></code>
+                <code><a class='link' href='#EventVector'>EventVector</a></code>
             </td>
             <td><p><code>event_codes</code> Ordered list of parameters, one for each of the metric's
 dimensions.</p>
@@ -776,7 +776,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
 <td><h3 id="MetricEventPayload.histogram" class="add-link hide-from-toc">3</h3></td>
             <td><code>histogram</code></td>
             <td>
-                <code><a class='link' href='#integer_histogram'>integer_histogram</a></code>
+                <code><a class='link' href='#IntegerHistogram'>IntegerHistogram</a></code>
             </td>
             <td><p>The collection of approximate integer measurements, see
 LogIntegerHistogram().</p>
@@ -899,8 +899,8 @@ event.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="event_vector">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=97">event_vector</a></td>
+        <tr id="EventVector">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=97">EventVector</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_METRIC_DIMENSIONS'>MAX_METRIC_DIMENSIONS</a></code>]</td>
             <td><p>A vector of event codes. When used in one of the Log*() calls below,
@@ -908,8 +908,8 @@ there must be one event code for each dimension of the metric whose
 metric_id is supplied, or else the call will return INVALID_ARGUMENTS.</p>
 </td>
         </tr>
-        <tr id="integer_histogram">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=101">integer_histogram</a></td>
+        <tr id="IntegerHistogram">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=101">IntegerHistogram</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_HISTOGRAM_BUCKETS'>MAX_HISTOGRAM_BUCKETS</a></code>]</td>
             <td><p>A histogram that assigns a count to each of several integer ranges.
