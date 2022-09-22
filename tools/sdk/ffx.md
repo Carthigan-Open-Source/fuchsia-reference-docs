@@ -573,6 +573,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  capability        Lists component instances that expose/use a capability
   create            Creates a dynamic component instance, adding it to the
                     collection designated by <moniker>
   destroy           Destroys a dynamic component instance, removing it from the
@@ -588,11 +589,36 @@ __Commands:__
   run               Creates and starts a component instance in an existing
                     collection
 within the component topology.
-  select            Lists component instances that expose/use a capability
   show              Shows detailed information about a component instance
   start             Starts a component
   stop              Stops a component instance
   storage           Manages storage capabilities of components
+
+```
+
+### capability
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component capability <capability>
+
+Lists component instances that expose/use a capability
+
+Positional Arguments:
+  capability        output all components that expose/use the capability
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To show all components that expose/use a capability:
+  
+      $ ffx component capability fuchsia.sys.Loader
 
 ```
 
@@ -960,58 +986,6 @@ Notes:
       $ ffx component start <moniker>
   
   To learn more about running components, see https://fuchsia.dev/go/components/run
-
-```
-
-### select
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component select <command> [<args>]
-
-Lists component instances that expose/use a capability
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  capability        subcommand capability
-
-Examples:
-  To show all components that expose/use a capability:
-  
-      $ ffx component select capability fuchsia.sys.Loader
-
-```
-
-#### capability
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component select capability <capability>
-
-subcommand capability
-
-Positional Arguments:
-  capability        output all components that expose/use the capability
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
 
 ```
 
