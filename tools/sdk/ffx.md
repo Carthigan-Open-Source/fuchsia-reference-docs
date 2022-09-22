@@ -4213,7 +4213,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz list [-p <pattern>]
+Usage: ffx fuzz list [-j <json-file>] [-p <pattern>]
 
 Lists available fuzzers.
 
@@ -4223,6 +4223,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -j, --json-file   path to JSON file describing fuzzers; looks for tests.json
+                    under $FUCHSIA_DIR by default
   -p, --pattern     list all fuzzers matching shell-style glob pattern; default
                     is to list all fuzzers
   --help            display usage information
@@ -4340,7 +4342,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz shell
+Usage: ffx fuzz shell [-j <json-file>]
 
 Starts an interactive fuzzing session.
 
@@ -4350,6 +4352,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -j, --json-file   path to JSON file describing fuzzers; looks for tests.json
+                    under $FUCHSIA_DIR by default
   --help            display usage information
 
 ```
