@@ -3,7 +3,9 @@
 updates OWNERS files for third\_party dependencies
 
 ```none
-usage: fx update-3p-owners [--skip-rustc-3p-update] [--num-threads N]
+usage: fx update-3p-owners  [--num-threads N]
+                            [--rust-only | --integration-only]
+                            [--skip-rustc-3p-update]
 
 Updates OWNERS files for projects, based on gn target references. For any
 given project, the tool adds as owners the owners of the projects that depend
@@ -17,6 +19,12 @@ By default, the tool updates OWNERS for:
 
 Arguments:
 --num-threads N:           run on N threads.
+
+--rust-only:               update OWNERS files only for Rust crates,
+                           specified in third_party/rust_crates/Cargo.toml.
+
+--integration-only:        update OWNERS files only for projects specified
+                           in integration/third_party/flower.
 
 --skip-rustc-3p-update:    skip updating rustc_library and rustc_binary
                            third_party dependencies.
