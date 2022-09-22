@@ -573,10 +573,9 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  capability        Lists component instances that expose/use a capability
   create            Creates a dynamic component instance, adding it to the
                     collection designated by <moniker>
-  data              Manages persistent data storage of components. DEPRECATED:
-                    Will be replaced by `ffx component storage`
   destroy           Destroys a dynamic component instance, removing it from the
                     collection designated by <moniker>
   doctor            Perform diagnostic checks on a component at runtime.
@@ -590,11 +589,36 @@ __Commands:__
   run               Creates and starts a component instance in an existing
                     collection
 within the component topology.
-  select            Lists component instances that expose/use a capability
   show              Shows detailed information about a component instance
   start             Starts a component
   stop              Stops a component instance
   storage           Manages storage capabilities of components
+
+```
+
+### capability
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component capability <capability>
+
+Lists component instances that expose/use a capability
+
+Positional Arguments:
+  capability        output all components that expose/use the capability
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  To show all components that expose/use a capability:
+  
+      $ ffx component capability fuchsia.sys.Loader
 
 ```
 
@@ -627,178 +651,6 @@ Examples:
 
 Notes:
   To learn more about running components, see https://fuchsia.dev/go/components/run
-
-```
-
-### data
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component data <command> [<args>]
-
-Manages persistent data storage of components. DEPRECATED: Will be replaced by `ffx component storage`
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  copy              Copy files to/from a component's storage. If the file
-                    already exists at the destination it is overwritten.
-  delete            Delete files from a component's storage.
-  list              List the contents of a component's storage.
-  make-directory    Create a new directory in a component's storage. If the
-                    directory already exists, this operation is a no-op.
-
-```
-
-#### copy
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component data copy <source_path> <destination_path>
-
-Copy files to/from a component's storage. If the file already exists at the destination it is overwritten.
-
-Positional Arguments:
-  source_path       the source path of the file to be copied
-  destination_path  the destination path of the file to be copied
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  To copy `credentials.json` from the current working directory on the host to the `settings` directory of a component's storage:
-  
-      $ ffx component storage copy ./credentials.json 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings/credentials.json
-  
-  To copy `credentials.json` from the current working directory on the host to the `settings` directory from a different provider and capability:
-  
-      $ ffx component storage --provider /core/test_manager --capability data copy ./credentials.json f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings/credentials.json
-  
-  Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
-  
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
-
-```
-
-#### delete
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component data delete <path>
-
-Delete files from a component's storage.
-
-Positional Arguments:
-  path              the path of the file to be deleted
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  To delete `credentials.json` from the root directory of a component's persistent storage:
-  
-      $ ffx component storage delete 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::credentials.json
-  
-  Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
-  
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
-
-```
-
-#### list
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component data list <path>
-
-List the contents of a component's storage.
-
-Positional Arguments:
-  path              a path to a remote directory
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  To list the contents of the `settings` directory in a component's storage:
-  
-      $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
-  
-  To list the contents of the root directory of a component's storage:
-  
-      $ ffx component storage list 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::/
-  
-  To list the contents of a directory using a different provider and capability:
-  
-      $ ffx component storage --provider /core/test_manager --capability data list f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::/
-  
-  Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
-  
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
-
-```
-
-#### make-directory
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component data make-directory <path>
-
-Create a new directory in a component's storage. If the directory already exists, this operation is a no-op.
-
-Positional Arguments:
-  path              a path to a non-existent remote directory
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-Examples:
-  To make a `settings` directory in a storage:
-  
-      $ ffx component storage make-directory 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520::settings
-  
-  To make a `settings` directory in a storage from a different provider and capability:
-  
-      $ ffx component storage --provider /core/test_manager --capability data make-directory f1a52f7b4d7081060a3295fd36df7b68fb0518f80aae0eae8a3fc1d55231375f::settings
-  
-  Note: 2042425d4b16ac396ebdb70e40845dc51516dd25754741a209d1972f126a7520 is the instance ID of
-  the component whose storage is being accessed.
-  
-  To learn about component instance IDs, see https://fuchsia.dev/go/components/instance-id
 
 ```
 
@@ -1134,58 +986,6 @@ Notes:
       $ ffx component start <moniker>
   
   To learn more about running components, see https://fuchsia.dev/go/components/run
-
-```
-
-### select
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component select <command> [<args>]
-
-Lists component instances that expose/use a capability
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
-
-```
-
-__Commands:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  capability        subcommand capability
-
-Examples:
-  To show all components that expose/use a capability:
-  
-      $ ffx component select capability fuchsia.sys.Loader
-
-```
-
-#### capability
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component select capability <capability>
-
-subcommand capability
-
-Positional Arguments:
-  capability        output all components that expose/use the capability
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --help            display usage information
 
 ```
 
@@ -4213,7 +4013,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz list [-p <pattern>]
+Usage: ffx fuzz list [-j <json-file>] [-p <pattern>]
 
 Lists available fuzzers.
 
@@ -4223,6 +4023,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -j, --json-file   path to JSON file describing fuzzers; looks for tests.json
+                    under $FUCHSIA_DIR by default
   -p, --pattern     list all fuzzers matching shell-style glob pattern; default
                     is to list all fuzzers
   --help            display usage information
@@ -4340,7 +4142,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz shell
+Usage: ffx fuzz shell [-j <json-file>]
 
 Starts an interactive fuzzing session.
 
@@ -4350,6 +4152,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -j, --json-file   path to JSON file describing fuzzers; looks for tests.json
+                    under $FUCHSIA_DIR by default
   --help            display usage information
 
 ```
@@ -12617,7 +12421,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx process_explorer
+Usage: ffx process_explorer <command> [<args>]
 
 Query processes related information
 
@@ -12627,6 +12431,57 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  list              outputs a list containing the name and koid of all processes
+  filter            outputs information about the processes that correspond to
+                    the koids input
+
+```
+
+### filter
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx process_explorer filter [<process_koids...>]
+
+outputs information about the processes that correspond to the koids input
+
+Positional Arguments:
+  process_koids     process koids
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### list
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx process_explorer list [--verbose]
+
+outputs a list containing the name and koid of all processes
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --verbose         outputs all processes and the kernel objects owned by each
+                    of them
   --help            display usage information
 
 ```
