@@ -589,6 +589,7 @@ __Commands:__
   run               Creates and starts a component instance in an existing
                     collection
 within the component topology.
+  run-legacy        Runs a legacy (CMX) component instance on the target
   show              Shows detailed information about a component instance
   start             Starts a component
   stop              Stops a component instance
@@ -986,6 +987,38 @@ Notes:
       $ ffx component start <moniker>
   
   To learn more about running components, see https://fuchsia.dev/go/components/run
+
+```
+
+### run-legacy
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component run-legacy <url> [<args...>] [-b]
+
+Runs a legacy (CMX) component instance on the target
+
+Positional Arguments:
+  url               url of component to run
+  args              args for the component
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -b, --background  switch to turn on background info
+  --help            display usage information
+
+Examples:
+  To run the 'hello_world_rust' component:
+  
+      $ ffx component run-legacy \
+      fuchsia-pkg://fuchsia.com/hello_world_rust#meta/hello_world_rust.cmx
+
+Notes:
+  To learn more, see https://fuchsia.dev/go/components/url
 
 ```
 
