@@ -33,9 +33,9 @@ toc:
   path: /reference/tools/fx/cmd/shush.md
 - title: "sync-from-stem"
   path: /reference/tools/fx/cmd/sync-from-stem.md
+- title: "update-3p-owners"
+  path: /reference/tools/fx/cmd/update-3p-owners.md
 - title: "update-rust-3p-outdated"
   path: /reference/tools/fx/cmd/update-rust-3p-outdated.md
-- title: "update-rust-3p-owners"
-  path: /reference/tools/fx/cmd/update-rust-3p-owners.md
 - title: "update-rustc-third-party"
   path: /reference/tools/fx/cmd/update-rustc-third-party.md
