@@ -158,7 +158,7 @@ was generated and no meaning across host restarts.</p>
 <td><h3 id="Properties.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceId'>InterfaceId</a></code>
             </td>
             <td><p>An opaque identifier for the interface. Its value will not be reused
 even if the device is removed and subsequently re-added. Immutable.</p>
@@ -215,7 +215,7 @@ have the same <code>Address.addr</code> value.</p>
 <td><h3 id="Properties.name" class="add-link hide-from-toc">7</h3></td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#name'>name</a></code>
+                <code><a class='link' href='#Name'>Name</a></code>
             </td>
             <td><p>The name of the interface. Immutable.</p>
 </td>
@@ -286,7 +286,7 @@ have the same <code>Address.addr</code> value.</p>
 <td><h3 id="Event.removed" class="add-link hide-from-toc">3</h3></td>
             <td><code>removed</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceId'>InterfaceId</a></code>
             </td>
             <td><p>ID of an interface that was removed while watching.</p>
 </td>
@@ -379,8 +379,8 @@ extended.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="name">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=17">name</a></td>
+        <tr id="Name">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=17">Name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#INTERFACE_NAME_LENGTH'>INTERFACE_NAME_LENGTH</a></code>]</td>
             <td><p>An interface name as a sequence of bytes.</p>

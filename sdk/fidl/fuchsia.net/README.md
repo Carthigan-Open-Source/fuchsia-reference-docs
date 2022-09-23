@@ -149,7 +149,7 @@
         <tr id="Ipv6SocketAddress.zone_index">
             <td><code>zone_index</code></td>
             <td>
-                <code><a class='link' href='#interface_id'>interface_id</a></code>
+                <code><a class='link' href='#InterfaceId'>InterfaceId</a></code>
             </td>
             <td><p>Provides a means to identify to which zone a non-global address belongs.</p>
 <p>A node may have interfaces attached to different zones of the same scope, for example
@@ -314,8 +314,8 @@ A label in a host name is the alphanumeric characters or hyphens, seperated
 by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
 </td>
         </tr>
-        <tr id="interface_id">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=21">interface_id</a></td>
+        <tr id="InterfaceId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/net.fidl;l=21">InterfaceId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>A unique non-zero interface identifier.</p>

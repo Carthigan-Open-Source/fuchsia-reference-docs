@@ -933,7 +933,7 @@ non-link-local address.</p>
         <tr id="HostAddress.interface">
             <td><code>interface</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceId'>InterfaceId</a></code>
             </td>
             <td><p>Interface through which the address was received. In the case of the local host, this will
 be the interface id of the interface whose address is given by <code>address</code>. In the case of
