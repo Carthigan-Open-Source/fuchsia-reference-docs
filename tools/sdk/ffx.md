@@ -15390,7 +15390,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout fs-tree [-p <device-path>] -f <format> [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f] [--bootserver]
+Usage: ffx storage blackout fs-tree [-p <device-path>] --format <format> [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f] [--bootserver]
 
 Run a power-failure test on a mutable fs (e.g.  Fxfs or minfs). Load pattern: generate, move, and delete random directory trees.
 
@@ -15404,7 +15404,7 @@ __Options:__
                     testing. If one isn't provided the test will pick an
                     appropriate one. WARNING: the test can (and likely will!)
                     format this device. Don't use a main system partition!
-  -f, --format      which filesystem format to target.
+  --format          which filesystem format to target.
   -s, --seed        a seed to use for all random operations. Tests are NOT
                     deterministic relative to the provided seed. The operations
                     will be identical, but because of the non-deterministic
