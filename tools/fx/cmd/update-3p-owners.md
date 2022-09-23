@@ -6,6 +6,7 @@ updates OWNERS files for third\_party dependencies
 usage: fx update-3p-owners  [--num-threads N]
                             [--rust-only | --integration-only]
                             [--skip-rustc-3p-update]
+                            [--skip-existing]
 
 Updates OWNERS files for projects, based on gn target references. For any
 given project, the tool adds as owners the owners of the projects that depend
@@ -25,6 +26,9 @@ Arguments:
 
 --integration-only:        update OWNERS files only for projects specified
                            in integration/third_party/flower.
+
+--skip-existing:           only generate OWNERS files for projects missing
+                           owners; does not update exiting OWNERS files.
 
 --skip-rustc-3p-update:    skip updating rustc_library and rustc_binary
                            third_party dependencies.
