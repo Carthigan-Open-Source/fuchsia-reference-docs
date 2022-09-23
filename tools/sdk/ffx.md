@@ -12442,6 +12442,9 @@ __Commands:__
   list              outputs a list containing the name and koid of all processes
   filter            outputs information about the processes that correspond to
                     the koids input
+  generate-fuchsia-map
+                    outputs the json required to generate a map of all processes
+                    and channels
 
 ```
 
@@ -12455,6 +12458,24 @@ outputs information about the processes that correspond to the koids input
 
 Positional Arguments:
   process_koids     process koids
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### generate-fuchsia-map
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx process_explorer generate-fuchsia-map
+
+outputs the json required to generate a map of all processes and channels
 
 ```
 
