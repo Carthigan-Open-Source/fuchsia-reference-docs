@@ -110,7 +110,7 @@ link that requires a MAC address.</p>
 <td><h3 id="Destination.interface_id" class="add-link hide-from-toc">3</h3></td>
             <td><code>interface_id</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceId'>InterfaceId</a></code>
             </td>
             <td><p>The interface identifier over which the destination can be reached.</p>
 </td>

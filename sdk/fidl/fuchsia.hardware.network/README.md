@@ -855,7 +855,7 @@ allowed.</p>
         <tr id="PortId.base">
             <td><code>base</code></td>
             <td>
-                <code><a class='link' href='#base_port_id'>base_port_id</a></code>
+                <code><a class='link' href='#BasePortId'>BasePortId</a></code>
             </td>
             <td><p>The base identifier for the port.</p>
 <p>Generally identifies a port instance in hardware.</p>
@@ -2005,19 +2005,19 @@ respective acceleration flags bitfield.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="BasePortId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=15">BasePortId</a></td>
+            <td>
+                <code>uint8</code></td>
+            <td><p>The base identifier of a port within a device. Always less than
+<a class='link' href='#MAX_PORTS'>MAX_PORTS</a>.</p>
+</td>
+        </tr>
         <tr id="PortClass">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=51">PortClass</a></td>
             <td>
                 <code>fuchsia.hardware.network/DeviceClass</code></td>
             <td><p>Network port class.</p>
-</td>
-        </tr>
-        <tr id="base_port_id">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=15">base_port_id</a></td>
-            <td>
-                <code>uint8</code></td>
-            <td><p>The base identifier of a port within a device. Always less than
-<a class='link' href='#MAX_PORTS'>MAX_PORTS</a>.</p>
 </td>
         </tr>
 </table>
