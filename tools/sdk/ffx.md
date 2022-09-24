@@ -589,7 +589,6 @@ __Commands:__
   run               Creates and starts a component instance in an existing
                     collection
 within the component topology.
-  run-legacy        Runs a legacy (CMX) component instance on the target
   show              Shows detailed information about a component instance
   start             Starts a component
   stop              Stops a component instance
@@ -987,38 +986,6 @@ Notes:
       $ ffx component start <moniker>
   
   To learn more about running components, see https://fuchsia.dev/go/components/run
-
-```
-
-### run-legacy
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx component run-legacy <url> [<args...>] [-b]
-
-Runs a legacy (CMX) component instance on the target
-
-Positional Arguments:
-  url               url of component to run
-  args              args for the component
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  -b, --background  switch to turn on background info
-  --help            display usage information
-
-Examples:
-  To run the 'hello_world_rust' component:
-  
-      $ ffx component run-legacy \
-      fuchsia-pkg://fuchsia.com/hello_world_rust#meta/hello_world_rust.cmx
-
-Notes:
-  To learn more, see https://fuchsia.dev/go/components/url
 
 ```
 
@@ -15390,7 +15357,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx storage blackout fs-tree [-p <device-path>] -f <format> [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f] [--bootserver]
+Usage: ffx storage blackout fs-tree [-p <device-path>] --format <format> [-s <seed>] [-r <relay>] [--dmc-reboot] [-i <iterations>] [-f] [--bootserver]
 
 Run a power-failure test on a mutable fs (e.g.  Fxfs or minfs). Load pattern: generate, move, and delete random directory trees.
 
@@ -15404,7 +15371,7 @@ __Options:__
                     testing. If one isn't provided the test will pick an
                     appropriate one. WARNING: the test can (and likely will!)
                     format this device. Don't use a main system partition!
-  -f, --format      which filesystem format to target.
+  --format          which filesystem format to target.
   -s, --seed        a seed to use for all random operations. Tests are NOT
                     deterministic relative to the provided seed. The operations
                     will be identical, but because of the non-deterministic
