@@ -3907,7 +3907,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz add <url> <input> [-o <output>] [-q] [-s]
+Usage: ffx fuzz add <url> <input> [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] [-s]
 
 Adds an input to a fuzzer's corpus.
 
@@ -3926,6 +3926,9 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
+  --no-stdout       disables forwarding standard output from the fuzzer
+  --no-stderr       disables forwarding standard error from the fuzzer
+  --no-syslog       disables forwarding system logs from the fuzzer
   -s, --seed        add to the seed corpus; default is to add to live corpus
   --help            display usage information
 
@@ -3935,7 +3938,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz cleanse <url> <input> [-o <output>] [-q]
+Usage: ffx fuzz cleanse <url> <input> [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog]
 
 Clears extraneous bytes from an error input.
 
@@ -3953,6 +3956,9 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
+  --no-stdout       disables forwarding standard output from the fuzzer
+  --no-stderr       disables forwarding standard error from the fuzzer
+  --no-syslog       disables forwarding system logs from the fuzzer
   --help            display usage information
 
 ```
@@ -3961,7 +3967,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz fetch <url> [-o <output>] [-q] [-s]
+Usage: ffx fuzz fetch <url> [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] [-s]
 
 Retrieves the attached fuzzer's corpus.
 
@@ -3978,6 +3984,9 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
+  --no-stdout       disables forwarding standard output from the fuzzer
+  --no-stderr       disables forwarding standard error from the fuzzer
+  --no-syslog       disables forwarding system logs from the fuzzer
   -s, --seed        fetch the seed corpus; default is to fetch the live corpus
   --help            display usage information
 
@@ -3987,7 +3996,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz get <url> [<name>] [-o <output>] [-q]
+Usage: ffx fuzz get <url> [<name>] [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog]
 
 Gets option(s) from a fuzzer.
 
@@ -4005,6 +4014,9 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
+  --no-stdout       disables forwarding standard output from the fuzzer
+  --no-stderr       disables forwarding standard error from the fuzzer
+  --no-syslog       disables forwarding system logs from the fuzzer
   --help            display usage information
 
 ```
@@ -4035,7 +4047,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz merge <url> [-o <output>] [-q]
+Usage: ffx fuzz merge <url> [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog]
 
 Compacts the attached fuzzer's corpus.
 
@@ -4052,6 +4064,9 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
+  --no-stdout       disables forwarding standard output from the fuzzer
+  --no-stderr       disables forwarding standard error from the fuzzer
+  --no-syslog       disables forwarding system logs from the fuzzer
   --help            display usage information
 
 ```
@@ -4060,7 +4075,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz minimize <url> <input> [-o <output>] [-q] [-r <runs>] [-t <time>]
+Usage: ffx fuzz minimize <url> <input> [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] [-r <runs>] [-t <time>]
 
 Reduce the size of an error input.
 
@@ -4078,6 +4093,9 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
+  --no-stdout       disables forwarding standard output from the fuzzer
+  --no-stderr       disables forwarding standard error from the fuzzer
+  --no-syslog       disables forwarding system logs from the fuzzer
   -r, --runs        convenient shortcut for "set runs <n>"
   -t, --time        convenient shortcut for "set max_total_time <n>"
   --help            display usage information
@@ -4088,7 +4106,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz run <url> [-o <output>] [-q] [-r <runs>] [-t <time>]
+Usage: ffx fuzz run <url> [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog] [-r <runs>] [-t <time>]
 
 Generates inputs and fuzz the target.
 
@@ -4105,6 +4123,9 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
+  --no-stdout       disables forwarding standard output from the fuzzer
+  --no-stderr       disables forwarding standard error from the fuzzer
+  --no-syslog       disables forwarding system logs from the fuzzer
   -r, --runs        convenient shortcut for "set runs <n>"
   -t, --time        convenient shortcut for "set max_total_time <n>"
   --help            display usage information
@@ -4115,7 +4136,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz set <url> <name> <value> [-o <output>] [-q]
+Usage: ffx fuzz set <url> <name> <value> [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog]
 
 Sets options on a fuzzer.
 
@@ -4134,6 +4155,9 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
+  --no-stdout       disables forwarding standard output from the fuzzer
+  --no-stderr       disables forwarding standard error from the fuzzer
+  --no-syslog       disables forwarding system logs from the fuzzer
   --help            display usage information
 
 ```
@@ -4162,7 +4186,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz status <url> [-o <output>] [-q]
+Usage: ffx fuzz status <url> [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog]
 
 Gets a fuzzer's execution status.
 
@@ -4179,6 +4203,9 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
+  --no-stdout       disables forwarding standard output from the fuzzer
+  --no-stderr       disables forwarding standard error from the fuzzer
+  --no-syslog       disables forwarding system logs from the fuzzer
   --help            display usage information
 
 ```
@@ -4211,7 +4238,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx fuzz try <url> <input> [-o <output>] [-q]
+Usage: ffx fuzz try <url> <input> [-o <output>] [-q] [--no-stdout] [--no-stderr] [--no-syslog]
 
 Tests a specific input with a fuzzer.
 
@@ -4229,6 +4256,9 @@ __Options:__
                     and the current directory
   -q, --quiet       if present, suppress non-error output from the ffx tool
                     itself
+  --no-stdout       disables forwarding standard output from the fuzzer
+  --no-stderr       disables forwarding standard error from the fuzzer
+  --no-syslog       disables forwarding system logs from the fuzzer
   --help            display usage information
 
 ```
