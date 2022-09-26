@@ -13180,7 +13180,10 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  logger            Controls the temperature-logger component
+  logger            Controls the metrics-logger component to log temperature.
+                    Logged temperature samples will be available in syslog, via
+                    iquery under core/metrics-logger and via tracing in the
+                    metrics_logger category.
 
 ```
 
@@ -13190,7 +13193,7 @@ __Commands:__
 
 Usage: ffx profile temperature logger <command> [<args>]
 
-Controls the temperature-logger component
+Controls the metrics-logger component to log temperature. Logged temperature samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the metrics_logger category.
 
 ```
 
@@ -13210,20 +13213,17 @@ __Commands:__
   stop              Stop logging on the target
 
 Examples:
-  To log temperatures every 100ms for 30 seconds:
+  To poll temperature sensor every 500 ms indefinitely:
   
-      $ ffx profile temperature logger start --interval 100ms --duration 30s
+      $ ffx profile temperature logger start --sampling-interval 500ms
   
-  To log temperatures every 1s indefinitely:
+  To poll temperature sensor every 500 ms and summarize statistics every 1 second for 30 seconds with output-samples-to-syslog and output-stats-to-syslog enabled:
   
-      $ ffx profile temperature logger start --interval 1s
+      $ ffx profile temperature logger start --sampling-interval 500ms --statistics-interval 1s --output-stats-to-syslog --output-samples-to-syslog -d 30s
 
 Notes:
-  Logged temperatures are not output by this command directly; rather, they will be available via
-  iquery under core/temperature-logger and via tracing in the temperature_logger category.
-  
-  If the temperature-logger component is not available to the target, then this command will not work
-  properly.
+  If the metrics-logger component is not available to the target, then this command will not work
+  properly. Add --with //src/testing/metrics-logger to fx set.
 
 ```
 
@@ -13231,7 +13231,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx profile temperature logger start -i <interval> [-d <duration>]
+Usage: ffx profile temperature logger start [-l <statistics-interval>] -s <sampling-interval> [--output-samples-to-syslog] [--output-stats-to-syslog] [-d <duration>]
 
 Start logging on the target
 
@@ -13241,7 +13241,15 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -i, --interval    interval between temperature samples
+  -l, --statistics-interval
+                    interval for summarizing statistics; if omitted, statistics
+                    is disabled
+  -s, --sampling-interval
+                    interval for polling the sensor
+  --output-samples-to-syslog
+                    toggle for logging samples to syslog
+  --output-stats-to-syslog
+                    toggle for logging statistics to syslog
   -d, --duration    duration for which to log; if omitted, logging will continue
                     indefinitely
   --help            display usage information
