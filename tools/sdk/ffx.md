@@ -12699,6 +12699,7 @@ __Commands:__
   list              Display a list of product bundle names.
   get               Retrieve image data.
   create            Create product bundle manifest file.
+  remove            Remove a product bundle from the product bundle cache.
 
 ```
 
@@ -12770,6 +12771,30 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --cached          do no network IO, use the locally cached version or fail.
+  --help            display usage information
+
+```
+
+### remove
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx product-bundle remove [<product_bundle_name>] [-a] [-f]
+
+Remove a product bundle from the product bundle cache.
+
+Positional Arguments:
+  product_bundle_name
+                    the name of the product bundle to remove.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -a, --all         remove all product bundles instead of just one.
+  -f, --force       remove product bundle(s) without interactive confirmation.
   --help            display usage information
 
 ```
