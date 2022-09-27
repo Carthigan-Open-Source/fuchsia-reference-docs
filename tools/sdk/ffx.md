@@ -334,7 +334,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx assembly product --product <product> [--board-info <board-info>] --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir> --legacy-bundle-dir <legacy-bundle-dir> [--additional-packages-path <additional-packages-path>]
+Usage: ffx assembly product --product <product> [--board-info <board-info>] --outdir <outdir> [--gendir <gendir>] --input-bundles-dir <input-bundles-dir> --legacy-bundle <legacy-bundle> [--additional-packages-path <additional-packages-path>]
 
 Arguments for performing a high-level product assembly operation.
 
@@ -353,9 +353,7 @@ __Options:__
   --input-bundles-dir
                     the directory in which to find the platform assembly input
                     bundles
-  --legacy-bundle-dir
-                    the directory in which to find the legacy assembly input
-                    bundle
+  --legacy-bundle   the path to the legacy assembly input bundle directory
   --additional-packages-path
                     a file containing a ProductPackageConfig with additional
                     packages to include which are not in the assembly input
