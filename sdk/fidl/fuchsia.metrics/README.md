@@ -22,45 +22,6 @@ details on how to use these interfaces with Cobalt, see README.md.</p>
 *Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=104)*
 <p>A logger for events that are associated with one project's metrics.</p>
 
-### LogCustomEvent {#MetricEventLogger.LogCustomEvent}
-
-<p>Logs a custom Event.</p>
-<p><code>metric_id</code> ID of the metric being logged.</p>
-<p><code>event_values</code> The values for the custom Event. There must be one value
-for each dimension of the metric and the types of the values must
-be consistent with the dimensions declared in the metric definition.</p>
-
-#### Request {#MetricEventLogger.LogCustomEvent_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>metric_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>event_values</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#CustomEventValue'>CustomEventValue</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#MetricEventLogger.LogCustomEvent_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#MetricEventLogger_LogCustomEvent_Result'>MetricEventLogger_LogCustomEvent_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### LogInteger {#MetricEventLogger.LogInteger}
 
 <p>Logs an integer measurement.</p>
@@ -364,34 +325,8 @@ using this interface.</p>
 
 ## **STRUCTS**
 
-### CustomEventValue  {#CustomEventValue data-text="CustomEventValue"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=215)*
-<p>A value for a custom event. This is used by the method LogCustomEvent().</p>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="CustomEventValue.dimension_name">
-            <td><code>dimension_name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The name of the metric's dimension this value is for.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="CustomEventValue.value">
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Value'>Value</a></code>
-            </td>
-            <td><p>The value for that dimension.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### HistogramBucket  {#HistogramBucket data-text="HistogramBucket"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=232)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=235)*
 <p>One bucket of a histogram, used by the method LogIntegerHistogram.</p>
 
 <table>
@@ -419,7 +354,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
 </table>
 
 ### MetricEvent  {#MetricEvent data-text="MetricEvent"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=186)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=187)*
 <p>A specification of an event that occurred to be passed to LogMetricEvents().</p>
 
 <table>
@@ -461,11 +396,6 @@ dimensions.</p>
 
 ### MetricEventLoggerFactory_CreateMetricEventLogger_Response  {#MetricEventLoggerFactory_CreateMetricEventLogger_Response data-text="MetricEventLoggerFactory_CreateMetricEventLogger_Response"}
 *Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=77)*
-
-&lt;EMPTY&gt;
-
-### MetricEventLogger_LogCustomEvent_Response  {#MetricEventLogger_LogCustomEvent_Response data-text="MetricEventLogger_LogCustomEvent_Response"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=182)*
 
 &lt;EMPTY&gt;
 
@@ -617,28 +547,6 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
         </tr>
 </table>
 
-### MetricEventLogger_LogCustomEvent_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventLogger_LogCustomEvent_Result data-text="MetricEventLogger_LogCustomEvent_Result"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=182)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="MetricEventLogger_LogCustomEvent_Result.response">
-<td><h3 id="MetricEventLogger_LogCustomEvent_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MetricEventLogger_LogCustomEvent_Response'>MetricEventLogger_LogCustomEvent_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="MetricEventLogger_LogCustomEvent_Result.err">
-<td><h3 id="MetricEventLogger_LogCustomEvent_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### MetricEventLogger_LogIntegerHistogram_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventLogger_LogIntegerHistogram_Result data-text="MetricEventLogger_LogIntegerHistogram_Result"}
 *Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=149)*
 <table>
@@ -750,7 +658,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
 </table>
 
 ### MetricEventPayload [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MetricEventPayload data-text="MetricEventPayload"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=199)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=200)*
 <p>The variadic part of a MetricEvent.</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
@@ -790,45 +698,6 @@ LogIntegerHistogram().</p>
             </td>
             <td><p>The string to log, see LogString().</p>
 </td>
-        </tr>
-</table>
-
-### Value [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Value data-text="Value"}
-*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=224)*
-<p>A custom event value that may be a string, int, double, or index.</p>
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Value.string_value">
-<td><h3 id="Value.string_value" class="add-link hide-from-toc">1</h3></td>
-            <td><code>string_value</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Value.int_value">
-<td><h3 id="Value.int_value" class="add-link hide-from-toc">2</h3></td>
-            <td><code>int_value</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Value.double_value">
-<td><h3 id="Value.double_value" class="add-link hide-from-toc">3</h3></td>
-            <td><code>double_value</code></td>
-            <td>
-                <code>float64</code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Value.index_value">
-<td><h3 id="Value.index_value" class="add-link hide-from-toc">4</h3></td>
-            <td><code>index_value</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
         </tr>
 </table>
 
