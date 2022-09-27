@@ -4384,7 +4384,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx inspect list [--manifest <manifest>] [--with-url] [--accessor-path <accessor-path>]
+Usage: ffx inspect list [--manifest <manifest>] [--with-url] [--accessor <accessor>]
 
 List components that expose inspect
 
@@ -4398,7 +4398,7 @@ __Options:__
                     this is provided, the output will only contain monikers for
                     components whose url contains the provided name.
   --with-url        also print the URL of the component.
-  --accessor-path   the path from where to get the ArchiveAccessor connection.
+  --accessor        the path from where to get the ArchiveAccessor connection.
                     If the given path is a directory, the command will look for
                     a `fuchsia.diagnostics.ArchiveAccessor` service file. If the
                     given path is a service file, the command will attempt to
@@ -4447,7 +4447,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx inspect selectors [<selectors...>] [--manifest <manifest>] [--accessor-path <accessor-path>]
+Usage: ffx inspect selectors [<selectors...>] [--manifest <manifest>] [--accessor <accessor>]
 
 List available selectors
 
@@ -4467,7 +4467,7 @@ __Options:__
   --manifest        the name of the manifest file that we are interested in. If
                     this is provided, the output will only contain monikers for
                     components whose url contains the provided name.
-  --accessor-path   the path from where to get the ArchiveAccessor connection.
+  --accessor        the path from where to get the ArchiveAccessor connection.
                     If the given path is a directory, the command will look for
                     a `fuchsia.diagnostics.ArchiveAccessor` service file. If the
                     given path is a service file, the command will attempt to
@@ -4485,7 +4485,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx inspect show [<selectors...>] [--manifest <manifest>] [--accessor-path <accessor-path>]
+Usage: ffx inspect show [<selectors...>] [--manifest <manifest>] [--accessor <accessor>]
 
 Print inspect hierarchies
 
@@ -4505,7 +4505,7 @@ __Options:__
   --manifest        the name of the manifest file that we are interested in. If
                     this is provided, the output will only contain monikers for
                     components whose url contains the provided name.
-  --accessor-path   the path from where to get the ArchiveAccessor connection.
+  --accessor        the path from where to get the ArchiveAccessor connection.
                     If the given path is a directory, the command will look for
                     a `fuchsia.diagnostics.ArchiveAccessor` service file. If the
                     given path is a service file, the command will attempt to
