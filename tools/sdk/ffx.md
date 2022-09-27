@@ -15899,7 +15899,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx target default get
+Usage: ffx target default get [-l <level>] [-b <build-dir>]
 
 Get the default configured target
 
@@ -15909,6 +15909,9 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
+  -l, --level       config level, such as 'user', 'build', or 'global' -
+                    defaults to searching all levels
+  -b, --build-dir   optional directory to associate the provided build config
   --help            display usage information
 
 Notes:
