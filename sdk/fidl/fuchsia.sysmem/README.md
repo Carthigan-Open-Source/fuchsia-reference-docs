@@ -199,7 +199,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
 </table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=409)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=446)*
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
 with other participants.  In other words, an instance of the BufferCollection
@@ -879,6 +879,37 @@ doesn't trigger or propagate failure.</p>
 &lt;EMPTY&gt;
 
 
+### CreateBufferCollectionTokenGroup {#BufferCollectionToken.CreateBufferCollectionTokenGroup}
+
+<p>Most sysmem clients and many participants don't need to care about this
+message or about BufferCollectionTokenGroup(s) in general.</p>
+<p>A BufferCollectionTokenGroup is used to create a 1 of N OR among N child
+tokens.  The child tokens which are not selected during aggregation will
+fail (close), which a potential participant should notice when their
+BufferCollection channel client endpoint sees PEER_CLOSED, allowing the
+participant to clean up the speculative usage that didn't end up
+happening (similarly to a normal BufferCollection server end closing
+on failure of a logical buffer collection).</p>
+<p>See comments on protocol BufferCollectionTokenGroup.</p>
+<p>Any rights_attenuation_mask or AttachToken()/SetDispensable() to be
+applied to the whole group can be achieved with a token for this purpose
+as a direct parent of the group.</p>
+<p>group_request - the server end of a BufferCollectionTokenGroup channel
+to be served by sysmem.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionToken.CreateBufferCollectionTokenGroup_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>group_request</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
 ### DeprecatedClose {#BufferCollectionToken.DeprecatedClose}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
@@ -1162,6 +1193,16 @@ from the server end due to abrupt failure of any BufferCollectionToken
 or BufferCollection that the client has SetDispensable() and given out
 to another process.  For this reason, the client should take extra care
 to notice failure of that other process via other means.</p>
+<p>While it is possible (and potentially useful) to SetDispensable() on a
+direct child of a BufferCollectionTokenGroup, it isn't possible to later
+replace a failed dispensable token that was a direct child of a group
+with a new token using AttachToken() (since there's no AttachToken() on
+a group).  Instead, to enable AttachToken() replacement in this case,
+create an additional non-dispensable token (node) that's a direct child
+of the group and make the existing dispensable token a child of the
+additional token (node).  This way, the additional token (node) that is
+a direct child of the group has BufferCollection.AttachToken() which can
+be used to replace the failed dispensable token.</p>
 <p>SetDispensable() on an already-dispensable token is idempotent.</p>
 
 #### Request {#BufferCollectionToken.SetDispensable_Request}
@@ -1265,6 +1306,363 @@ validity first if the token isn't already known to be (is/was) valid.</p>
 
 
 #### Response {#BufferCollectionToken.Sync_Response}
+
+&lt;EMPTY&gt;
+
+## BufferCollectionTokenGroup {#BufferCollectionTokenGroup}
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=842)*
+<p>The sysmem implementation is guaranteed to be consistent with a logical /
+conceptual model as follows:</p>
+<p>As usual, a logical allocation considers either the root and all nodes with
+connectivity to the root that don't transit an AttachToken(), or a sub-tree
+rooted at an AttachToken() token and all nodes with connectivity to that
+subtree that don't transit another AttachToken().  This is called the
+logical allocation pruned sub-tree, or pruned sub-tree for short.</p>
+<p>During constraints aggregation, each BufferCollectionTokenGroup will select
+a single child token among its children.  The rest of the children will
+appear to fail the logical allocation, while the selected child may succeed.</p>
+<p>When more than one BufferCollectionTokenGroup exists in the overall logical
+allocation pruned sub-tree, the relative priority between two groups is
+equivalent to their ordering in a DFS pre-order iteration of the tree, with
+parents higher priority than children, and left children higher priority
+than right children.</p>
+<p>When a particular child of a group is selected (whether provisionally during
+a constraints aggregation attempt, or as a final selection), the
+non-selection of other children of the group can potentially &quot;hide&quot; other
+groups under those non-selected children.</p>
+<p>Within a logical allocation, aggregation is attempted first by provisionally
+selecting the child 0 of the highest-priority group, and child 0 of the next
+highest-priority group that isn't hidden by the provisional selections so
+far, etc.</p>
+<p>If that aggregation attempt fails, aggregation will be attempted with the
+ordinal 0 child of all the same groups except the lowest priority non-hidden
+group which will provisionally select its ordinal 1 child (and then child 2
+and so on).  If a new lowest-priority group is un-hidden as provisional
+selections are updated, that newly un-hidden lowest-priority group has all
+its children considered in order, before changing the provisional selection
+in the former lowest-priority group.  In terms of result, this is equivalent
+to systematic enumeration of all possible combinations of choices in a
+counting-like order updating the lowest-priority group the most often and
+the highest-priority group the least often.  Rather than actually attempting
+aggregation with all the combinations, we can skip over combinations which
+are redundant/equivalent due to hiding without any change to the result.</p>
+<p>Attempted aggregations of enumerated non-equivalent combinations of choices
+continue in this manner until either (a) all aggregation attempts fail in
+which case the overall logical allocation fails, or (b) until an attempted
+aggregation succeeds, in which case buffer allocation (if needed) is
+attempted once.  If buffer allocation based on the first successful
+aggregation fails, the overall logical allocation fails (there is no buffer
+allocation retry / re-attempt).  If buffer allocation succeeds (or is not
+needed), the logical allocation succeeds.</p>
+<p>If this prioritization scheme cannot reasonably work for your usage of
+sysmem, please contact sysmem folks to discuss potentially adding a way to
+achieve what you need.</p>
+<p>Please avoid creating a large number of BufferCollectionTokenGroup(s) per
+logical allocation, especially with large number of children overall, and
+especially in cases where aggregation may reasonably be expected to often
+fail using ordinal 0 children and possibly with later children as well.  We
+anticipate mitigating potentially high time complexity of evaluating too
+many child combinations/selections across too many groups by simply failing
+logical allocation beyond a certain (fairly high, but not huge) max number
+of considered group child combinations/selections.  More advanced (and more
+complicated) mitigation is not anticipated to be practically necessary or
+worth the added complexity.  Please contact sysmem folks if the max limit
+is getting hit or if you anticipate it getting hit, to discuss potential
+options.</p>
+<p>Prefer to use multiple ImageFormatConstraints in a single
+BufferCollectionConstraints when feasible (when a participant just needs to
+express the ability to work with more than a single PixelFormat, with
+sysmem choosing which PixelFormat to use among those supported by all
+participants).</p>
+<p>Similar to BufferCollectionToken and BufferCollection, closure of the
+BufferCollectionTokenGroup channel without sending Close() first will cause
+logical buffer collection failure (or sub-tree failure if using
+SetDispensable() or AttachToken() and the BufferCollectionTokenGroup is part
+of a sub-tree under such a node that doesn't propagate failure to its
+parent).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+### AllChildrenPresent {#BufferCollectionTokenGroup.AllChildrenPresent}
+
+<p>AllChildrenPresent()</p>
+<p>After creating all children, the client must call AllChildrenPresent()
+to inform sysmem that no more children will be created, so that sysmem
+can know when it's ok to start aggregating constraints.</p>
+<p>If Close() is to be sent, it should be sent <em>after</em>
+AllChildrenPresent(), else failure of the group and propagation of the
+failure to the group's parent will still be triggered.</p>
+
+#### Request {#BufferCollectionTokenGroup.AllChildrenPresent_Request}
+
+&lt;EMPTY&gt;
+
+
+### Close {#BufferCollectionTokenGroup.Close}
+
+<p>On a BufferCollectionToken channel:</p>
+<p>Normally a participant will convert a BufferCollectionToken into a
+BufferCollection view, but a particpant is also free to Close() the
+token (and then close the channel immediately or shortly later in
+response to server closing its end), which avoids causing logical buffer
+collection failure.  Normally an unexpected token channel close will
+cause logical buffer collection failure (the only exceptions being
+certain cases involving AttachToken() or SetDispensable()).</p>
+<p>On a BufferCollection channel:</p>
+<p>By default the server handles unexpected failure of a BufferCollection
+by failing the whole logical buffer collection.  Partly this is to
+expedite closing VMO handles to reclaim memory when any participant
+fails.  If a participant would like to cleanly close a BufferCollection
+view without causing logical buffer collection failure, the participant
+can send Close() before closing the client end of the BufferCollection
+channel.  If this is the last BufferCollection view, the logical buffer
+collection will still go away.  The Close() can occur before or after
+SetConstraints().  If before SetConstraints(), the buffer collection
+won't require constraints from this node in order to allocate.  If
+after SetConstraints(), the constraints are retained and aggregated
+along with any subsequent logical allocation(s), despite the lack of
+channel connection.</p>
+<p>On a BufferCollectionTokenGroup channel:</p>
+<p>By default, unexpected failure of a BufferCollectionTokenGroup will
+trigger failure of the logical BufferCollectionTokenGroup and will
+propagate failure to its parent.  To close a BufferCollectionTokenGroup
+channel without failing the logical group or propagating failure, send
+Close() before closing the channel client endpoint.</p>
+<p>If Close() occurs before AllChildrenPresent(), the logical buffer
+collection will still fail despite the Close() (because sysmem can't be
+sure whether all relevant children were created, so it's ambiguous
+whether all relevant constraints will be provided to sysmem).  If
+Close() occurs after AllChildrenPresent(), the children and all their
+constraints remain intact (just as they would if the
+BufferCollectionTokenGroup channel had remained open), and the close
+doesn't trigger or propagate failure.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionTokenGroup.Close_Request}
+
+&lt;EMPTY&gt;
+
+
+### CreateChild {#BufferCollectionTokenGroup.CreateChild}
+
+<p>Create a child token.  Before passing the client end of this token to
+BindSharedCollection(), completion of Sync() after CreateChild() is
+required.  Or the client can use CreateChildrenSync() which essentially
+includes the Sync().</p>
+<p>token_request - the server end of the new token channel.</p>
+<p>rights_attenuation_mask - If ZX_RIGHT_SAME_RIGHTS, the created token
+allows the holder to get the same rights to buffers as the parent token
+(of the group) had.</p>
+
+#### Request {#BufferCollectionTokenGroup.CreateChild_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionTokenGroupCreateChildRequest'>BufferCollectionTokenGroupCreateChildRequest</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### CreateChildrenSync {#BufferCollectionTokenGroup.CreateChildrenSync}
+
+<p>Create 1 or more child tokens at once, synchronously.  In contrast to
+CreateChild(), no Sync() completion is required before passing the
+client end of a returned token to BindSharedCollection().</p>
+<p>The size of the rights_attentuation_mask determines the number of
+created child tokens.</p>
+<p>The lower-index child tokens are higher priority (attempted sooner) than
+higher-index child tokens.</p>
+<p>As per all child tokens, successful aggregation will choose exactly one
+child among all created children (across all children created across
+potentially multiple calls to CreateChild() and CreateChildrenSync()).</p>
+<p>The maximum permissible total number of children per group, and total
+number of nodes in an overall tree (from the root) are capped to limits
+which are not configurable via these protocols.</p>
+
+#### Request {#BufferCollectionTokenGroup.CreateChildrenSync_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>rights_attenuation_masks</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#rights'>rights</a>&gt;[64]</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#BufferCollectionTokenGroup.CreateChildrenSync_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>tokens</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;[64]</code>
+            </td>
+        </tr>
+</table>
+
+### SetDebugClientInfo {#BufferCollectionTokenGroup.SetDebugClientInfo}
+
+<p>Set information about the current client that can be used by sysmem to
+help debug leaking memory and hangs waiting for constraints. |name| can
+be an arbitrary string, but the current process name (see
+fsl::GetCurrentProcessName()) is a good default. |id| can be an
+arbitrary id, but the current process ID (see
+fsl::GetCurrentProcessKoid()) is a good default.</p>
+<p>Also used when verbose logging is enabled (see SetVerboseLogging()) to
+indicate which client is closing their channel first, leading to
+sub-tree failure (which can be normal if the purpose of the sub-tree is
+over, but if happening earlier than expected, the
+client-channel-specific name can help diagnose where the failure is
+first coming from, from sysmem's point of view).</p>
+<p>By default (unless overriden by this message or using
+Allocator.SetDebugClientInfo()), a Node will copy info from its
+parent Node at the time the child Node is created.  While this can be
+better than nothing, it's often better for each participant to use
+Node.SetDebugClientInfo() or Allocator.SetDebugClientInfo() to keep the
+info directly relevant to the current client.  Also, SetVerboseLogging()
+can be used to help disambiguate if a Node is suspected of having info
+that was copied from its parent.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionTokenGroup.SetDebugClientInfo_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+### SetDebugTimeoutLogDeadline {#BufferCollectionTokenGroup.SetDebugTimeoutLogDeadline}
+
+<p>Sysmem logs a warning if not all clients have set constraints 5 seconds
+after creating a collection. Clients can call this method to change
+when the log is printed. If multiple client set the deadline, it's
+unspecified which deadline will take effect.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionTokenGroup.SetDebugTimeoutLogDeadline_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>deadline</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr>
+</table>
+
+
+### SetName {#BufferCollectionTokenGroup.SetName}
+
+<p>Set a name for VMOs in this buffer collection. The name may be truncated
+shorter. The name only affects VMOs allocated after it's set - this call
+does not rename existing VMOs. If multiple clients set different names
+then the larger priority value will win.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionTokenGroup.SetName_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>priority</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr>
+</table>
+
+
+### SetVerboseLogging {#BufferCollectionTokenGroup.SetVerboseLogging}
+
+<p>Verbose logging includes constraints set via SetConstraints() from each
+client along with info set via SetDebugClientInfo() and the structure of
+the tree of Node(s).</p>
+<p>Normally sysmem prints only a single line complaint when aggregation
+fails, with just the specific detailed reason that aggregation failed,
+with minimal context.  While this is often enough to diagnose a problem
+if only a small change was made and the system had been working before
+the small change, it's often not particularly helpful for getting a new
+buffer collection to work for the first time.  Especially with more
+complex trees of nodes, involving things like AttachToken(),
+SetDispensable(), BufferCollectionTokenGroup nodes, and associated
+sub-trees of nodes, verbose logging may help in diagnosing what the tree
+looks like and why it's failing a logical allocation, or why a tree or
+sub-tree is failing sooner than expected.</p>
+<p>The intent of the extra logging is to be acceptable from a performance
+point of view, if only enabled on a low number of buffer collections.
+If we're not tracking down a bug, we shouldn't send this message.</p>
+<p>If too many participants leave verbose logging enabled, we may end up
+needing to require that system-wide sysmem verbose logging be permitted
+via some other setting, to avoid sysmem spamming the log too much due to
+this message.</p>
+<p>This may be a NOP for some nodes due to intentional policy associated
+with the node, if we don't trust a node enough to let it turn on verbose
+logging.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionTokenGroup.SetVerboseLogging_Request}
+
+&lt;EMPTY&gt;
+
+
+### Sync {#BufferCollectionTokenGroup.Sync}
+
+<p>Ensure that previous messages, including Duplicate() messages on a
+token, collection, or group, have been received server side.</p>
+<p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
+valid sysmem token risks the Sync() hanging forever.  See
+ValidateBufferCollectionToken() for one way to mitigate the possibility
+of a hostile/fake BufferCollectionToken at the cost of one round trip.
+Another way is to pass the token to BindSharedCollection(), which also
+validates the token as part of exchanging it for a BufferCollection
+channel, and BufferCollection Sync() can then be used.</p>
+<p>After a Sync(), it's then safe to send the client end of token_request
+to another participant knowing the server will recognize the token when
+it's sent into BindSharedCollection() by the other participant.</p>
+<p>Other options include waiting for each token.Duplicate() to complete
+individually (using separate call to token.Sync() after each), or
+calling Sync() on BufferCollection after the token has been turned in
+via BindSharedCollection().</p>
+<p>Another way to mitigate is to avoid calling Sync() on the token, and
+instead later deal with potential failure of BufferCollection.Sync() if
+the original token was invalid.  This option can be preferable from a
+performance point of view, but requires client code to delay sending
+tokens duplicated from this token until after client code has converted
+the duplicating token to a BufferCollection and received successful
+response from BufferCollection.Sync() (or received
+OnDuplicatedTokensKnownByServer()).</p>
+<p>Prefer using BufferCollection.Sync() instead, when feasible (see above).
+When BufferCollection.Sync() isn't feasible, the caller must already
+know that this token is/was valid, or BufferCollectionToken.Sync() may
+hang forever.  See ValidateBufferCollectionToken() to check token
+validity first if the token isn't already known to be (is/was) valid.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionTokenGroup.Sync_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#BufferCollectionTokenGroup.Sync_Response}
 
 &lt;EMPTY&gt;
 
@@ -3422,6 +3820,33 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 
 
 ## **TABLES**
+
+### BufferCollectionTokenGroupCreateChildRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroupCreateChildRequest data-text="BufferCollectionTokenGroupCreateChildRequest"}
+
+
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=855)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="BufferCollectionTokenGroupCreateChildRequest.token_request">
+<td><h3 id="BufferCollectionTokenGroupCreateChildRequest.token_request" class="add-link hide-from-toc">1</h3></td>
+            <td><code>token_request</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+            </td>
+            <td><p>Must be set.</p>
+</td>
+        </tr>
+        <tr id="BufferCollectionTokenGroupCreateChildRequest.rights_attenuation_mask">
+<td><h3 id="BufferCollectionTokenGroupCreateChildRequest.rights_attenuation_mask" class="add-link hide-from-toc">2</h3></td>
+            <td><code>rights_attenuation_mask</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>If not set, the default is ZX_RIGHT_SAME_RIGHTS.</p>
+</td>
+        </tr>
+</table>
 
 ### SecureHeapAndRange  {#SecureHeapAndRange data-text="SecureHeapAndRange"}
 
