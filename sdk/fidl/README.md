@@ -180,6 +180,10 @@
 </td>
 </tr>
 <tr>
+    <td><a href="fuchsia.gpu.magma/index">fuchsia.gpu.magma</a></td>
+    <td> Magma is the driver model for GPUs/NPUs on Fuchsia.</td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.adc/index">fuchsia.hardware.adc</a></td>
     <td></td>
 </tr>
