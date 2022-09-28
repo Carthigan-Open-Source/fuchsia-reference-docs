@@ -87,6 +87,8 @@ toc:
     path: /reference/fidl/fuchsia.fonts
   - title: fuchsia.gpu.agis
     path: /reference/fidl/fuchsia.gpu.agis
+  - title: fuchsia.gpu.magma
+    path: /reference/fidl/fuchsia.gpu.magma
   - title: fuchsia.hardware.adc
     path: /reference/fidl/fuchsia.hardware.adc
   - title: fuchsia.hardware.audio
