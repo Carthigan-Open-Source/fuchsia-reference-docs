@@ -572,6 +572,7 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   capability        Lists component instances that expose/use a capability
+  copy              allows copying files to/from a component's namespace
   create            Creates a dynamic component instance, adding it to the
                     collection designated by <moniker>
   destroy           Destroys a dynamic component instance, removing it from the
@@ -618,6 +619,38 @@ Examples:
   To show all components that expose/use a capability:
   
       $ ffx component capability fuchsia.sys.Loader
+
+```
+
+### copy
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx component copy <source_path> <destination_path>
+
+allows copying files to/from a component's namespace
+
+Positional Arguments:
+  source_path       source path of either a host filepath or a component
+                    namespace entry
+  destination_path  destination path to a host filepath or a component namespace
+                    entry
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+Examples:
+  TODO:
+  
+      $ ffx component run /core/ffx-laboratory:copy
+
+Notes:
+  TODO: To learn more about running components, see https://fuchsia.dev/go/components/run
 
 ```
 
