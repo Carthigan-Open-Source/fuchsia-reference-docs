@@ -1794,6 +1794,16 @@ drivers_documentation:
 - areas:
   - ML
   families: []
+  manufacturer: Verisilicon
+  models:
+  - AS370
+  name: as370-nna
+  path: //src/devices/ml/drivers/as370-nna
+  short_description: Verisilicon NNA driver
+  supported_system_configurations: []
+- areas:
+  - ML
+  families: []
   manufacturer: Harriet
   models: []
   name: usb-harriet
