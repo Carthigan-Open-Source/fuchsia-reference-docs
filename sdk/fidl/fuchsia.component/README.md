@@ -22,7 +22,7 @@ zx.status epitaph.</p>
 by the framework.</p>
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=149)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=147)*
 <p>A protocol to iterate over the list of children in a realm.</p>
 
 ### Next {#ChildIterator.Next}
@@ -413,7 +413,6 @@ offer itself is destroyed simultaneously.</p>
 <p>In order to set this field to a non-empty value, the collection in which
 the child component is being created must specify
 <code>ComponentDecl.allowed_offers = STATIC_AND_DYNAMIC</code>.</p>
-<p>TODO(fxbug.dev/81109): Implementation is in progress.</p>
 </td>
         </tr>
 </table>
