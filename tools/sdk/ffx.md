@@ -13353,9 +13353,11 @@ __Commands:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   add-from-pm       Make the daemon aware of a specific pm-built repository
+  create            Create a repository.
   default           Manage the default repository
   list              List all repositories
   package           List the packages inside a repository
+  publish           Publish packages.
   remove
   server            Inspect and manage the repository server
 
@@ -13379,6 +13381,30 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   -r, --repository  repositories will be named `NAME`. Defaults to `devhost`.
+  --help            display usage information
+
+```
+
+### create
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx repository create <repo_path> [--time-versioning] --keys <keys>
+
+Create a repository.
+
+Positional Arguments:
+  repo_path         path to the repository directory
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --time-versioning set repository version based on the current time rather than
+                    monotonically increasing version
+  --keys            path to the repository keys directory
   --help            display usage information
 
 ```
@@ -13617,6 +13643,32 @@ __Options:__
   -r, --repository  list package contents from this repository.
   --full-hash       if true, package hashes will be displayed in full (i.e. not
                     truncated).
+  --help            display usage information
+
+```
+
+### publish
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx repository publish <repo_path> [--keys <keys>] [--package <package...>] [--package-list <package-list...>] [--time-versioning]
+
+Publish packages.
+
+Positional Arguments:
+  repo_path         path to the repository directory
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --keys            path to the repository keys directory
+  --package         path to a package manifest
+  --package-list    path to a packages list manifest
+  --time-versioning set repository version based on time rather than
+                    monotonically increasing version
   --help            display usage information
 
 ```
