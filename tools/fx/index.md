@@ -206,7 +206,7 @@ Command | Category | Description
 [snapshot](cmd/snapshot.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Obtain and parse a snapshot from a connected target.
 [sniff](cmd/sniff.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Fuchsia packet capture and display tool
 [sniff.py](cmd/sniff.py.md) | [Other](other.md) | 
-[symbol-index](cmd/symbol-index.md) | [Build](build.md) | manipulate the symbol-index file
+[symbol-index](cmd/symbol-index.md) | [Build](build.md) | (deprecated) manipulate the symbol-index file
 [sync-from-stem](cmd/sync-from-stem.md) | [Source tree](source_tree.md) | sync integration and deps to a state matching fuchsia.git state
 [test-stats](cmd/test-stats.md) | [Test](test.md) | Query and calculate test stats.
 [test-stats.py](cmd/test-stats.py.md) | [Test](test.md) | Query and calculate test stats.
