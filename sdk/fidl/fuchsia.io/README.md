@@ -1085,7 +1085,7 @@ watcher request channel.</p>
 </table>
 
 ## Directory1 {#Directory1}
-*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=194)*
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=230)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
 ### Clone {#Directory1.Clone}
@@ -4327,6 +4327,63 @@ the intent to update the corresponding attribute.</li>
             </td>
         </tr>
 </table>
+
+## Openable {#Openable}
+*Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=194)*
+
+### Open {#Openable.Open}
+
+<p>Opens a new object relative to this directory object.</p>
+<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters, and should never be
+empty; i.e. &quot;&quot; is an invalid path. A trailing slash implies OpenFlags.DIRECTORY. Components
+must not be empty (i.e. &quot;foo//bar&quot; is invalid). &quot;..&quot; is disallowed anywhere in the path. &quot;.&quot;
+is only allowed if the path is exactly &quot;.&quot;, but not otherwise. A leading '/' is allowed (and
+is treated the same way as if not present, i.e. &quot;/foo/bar' and &quot;foo/bar&quot; are the same).</p>
+<p>If an unknown value is sent for flags the connection should be closed.</p>
+<p><code>OpenFlags.RIGHT_*</code> flags provided in <code>flags</code> will restrict access rights on
+the <code>object</code> channel which will be connected to the opened entity.</p>
+<p>Rights are never increased. When you open a nested entity within a directory, you may only
+request the same rights as what the directory connection already has, or a subset of those.
+Exceeding those rights causes an access denied error to be transmitted in the
+<code>OnOpen</code> event if applicable, and the <code>object</code> connection closed.</p>
+<p><code>mode</code> is only used if an object is created and indicates the type of object to be
+created. An unsupported mode will cause the connection to be closed.
+The mode type, if set, must always be consistent with the OpenFlags.DIRECTORY and
+OpenFlags.NOT_DIRECTORY flags, even if an object is not being created. If an object is not
+being created, <code>mode</code> is otherwise ignored. If an object is being created and the mode
+type is not set, a directory will be created if OpenFlags.DIRECTORY is set (explicitly or
+implicitly), or otherwise a server chosen object type.</p>
+
+#### Request {#Openable.Open_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#OpenFlags'>OpenFlags</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>object</code></td>
+            <td>
+                <code>server_end&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
 
 
 ## **STRUCTS**
