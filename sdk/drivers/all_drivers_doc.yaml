@@ -695,6 +695,17 @@ drivers_documentation:
   short_description: Broadcom BCM43xx FullMAC WLAN testing driver
   supported_system_configurations: []
 - areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-adb-function
+  path: //src/developer/adb/drivers/usb-adb-function
+  short_description: USB ADB function driver
+  supported_system_configurations: []
+- areas:
   - DriverFramework
   - Test
   families: []
