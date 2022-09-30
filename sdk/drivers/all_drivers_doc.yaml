@@ -1505,16 +1505,6 @@ drivers_documentation:
   short_description: AMLogic cpu frequency scaling driver for Sherlock
   supported_system_configurations: []
 - areas:
-  - Misc
-  families: []
-  manufacturer: AMLogic
-  models:
-  - A5
-  name: aml-dsp
-  path: //src/devices/dsp/drivers/aml-dsp
-  short_description: AMLogic Dsp driver
-  supported_system_configurations: []
-- areas:
   - GPIO
   families:
   - axg
@@ -3481,6 +3471,16 @@ drivers_documentation:
   name: virtio_gpu
   path: //src/graphics/drivers/virtio
   short_description: Virtio emulation GPU driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: AMLogic
+  models:
+  - A5
+  name: aml-dsp
+  path: //src/media/audio/drivers/aml-dsp
+  short_description: AMLogic Dsp driver
   supported_system_configurations: []
 - areas:
   - Media
