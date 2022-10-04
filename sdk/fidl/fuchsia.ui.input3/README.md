@@ -60,7 +60,7 @@ match listener_stream.next().await {
 ## **PROTOCOLS**
 
 ## KeyEventInjector {#KeyEventInjector}
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=65)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=69)*
 <p>Provides the ability to inject <code>KeyEvent</code>s into the keyboard subsystem.</p>
 <h1>Roles</h1>
 <p>This protocol will typically be:</p>
@@ -163,15 +163,15 @@ connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardLi
 
 ### OnKeyEvent {#KeyboardListener.OnKeyEvent}
 
-<p>Called when a key event takes place, such as key press or release.
-Protocol implementers must respond to acknowledge the event by returning Status
+<p>Called when a key event takes place, such as key press or release.</p>
+<p>Protocol implementers must respond to acknowledge the event by returning Status
 in a timely manner, i.e. not introducing significant delays to the
-input pipeline (typically 10s of milliseconds).
-Returning <code>NOT_HANDLED</code> means the event will propagate to another client or listener.
-Clients that do not acknowledge their events will eventually be disconnected.
-Notification is only dispatched when the View is focused (ViewRef is on FocusChain).
-Parent Views receive the notification first, child Views last.
-Returning <code>HANDLED</code> will stop event propagation to other clients and listeners.</p>
+input pipeline (typically 10s of milliseconds).</p>
+<p>Returning <code>NOT_HANDLED</code> means the event may be offered to other
+clients of other related APIs.</p>
+<p>Clients that do not acknowledge their events will eventually be disconnected.</p>
+<p>Notification is only dispatched to a view that has focus. No other views,
+including parents or children, will get notified specifically via <code>OnKeyEvent</code>.</p>
 
 #### Request {#KeyboardListener.OnKeyEvent_Request}
 
@@ -205,7 +205,7 @@ Returning <code>HANDLED</code> will stop event propagation to other clients and 
 ### KeyEventStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyEventStatus data-text="KeyEventStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=83)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=87)*
 <p>Return type for clients key events listener.</p>
 <p>We do not expect new values to be added to this enum.</p>
 
