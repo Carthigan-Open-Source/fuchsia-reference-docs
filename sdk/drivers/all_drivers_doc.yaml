@@ -695,17 +695,6 @@ drivers_documentation:
   short_description: Broadcom BCM43xx FullMAC WLAN testing driver
   supported_system_configurations: []
 - areas:
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-adb-function
-  path: //src/developer/adb/drivers/usb-adb-function
-  short_description: USB ADB function driver
-  supported_system_configurations: []
-- areas:
   - DriverFramework
   - Test
   families: []
@@ -1503,16 +1492,6 @@ drivers_documentation:
   name: aml-cpu-legacy
   path: //src/devices/cpu/drivers/aml-cpu-legacy
   short_description: AMLogic cpu frequency scaling driver for Sherlock
-  supported_system_configurations: []
-- areas:
-  - Misc
-  families: []
-  manufacturer: AMLogic
-  models:
-  - A5
-  name: aml-dsp
-  path: //src/devices/dsp/drivers/aml-dsp
-  short_description: AMLogic Dsp driver
   supported_system_configurations: []
 - areas:
   - GPIO
@@ -2816,6 +2795,26 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: leaf
+  path: //src/devices/tests/v2/device_group
+  short_description: Driver Framework devicegroup integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/device_group
+  short_description: Driver Framework devicegroup integration test root driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
   path: //src/devices/tests/v2/dynamic_offers
   short_description: Driver Framework dynamic offers integration test leaf driver
   supported_system_configurations: []
@@ -3481,6 +3480,16 @@ drivers_documentation:
   name: virtio_gpu
   path: //src/graphics/drivers/virtio
   short_description: Virtio emulation GPU driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: AMLogic
+  models:
+  - A5
+  name: aml-dsp
+  path: //src/media/audio/drivers/aml-dsp
+  short_description: AMLogic Dsp driver
   supported_system_configurations: []
 - areas:
   - Media
