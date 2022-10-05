@@ -278,6 +278,32 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr>
 </table>
 
+## MexecResource {#MexecResource}
+*Defined in [fuchsia.kernel/mexec-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/mexec-resource.fidl;l=13)*
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_MEXEC_BASE</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+### Get {#MexecResource.Get}
+
+<p>Get an MEXEC resource handle as <code>resource</code>.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+#### Request {#MexecResource.Get_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#MexecResource.Get_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr>
+</table>
+
 ## MmioResource {#MmioResource}
 *Defined in [fuchsia.kernel/mmio-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/mmio-resource.fidl;l=10)*
 <p>Protocol for providing an MMIO resource with access to all valid ranges.</p>
