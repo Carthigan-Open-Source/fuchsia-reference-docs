@@ -23,7 +23,6 @@ Command | Description
 [arm-esr](cmd/arm-esr.md) | decode ARM Exception Syndrome Register values
 [bisect-rustc](cmd/bisect-rustc.md) | 
 [clippy](cmd/clippy.md) | Runs a Rust helper script inside the fx environment
-[component-surveyor](cmd/component-surveyor.md) | produce a dump of v1 components in CSV form.
 [extract-zbi](cmd/extract-zbi.md) | 
 [ffx](cmd/ffx.md) | execute ffx - future fx
 [fidltags](cmd/fidltags.md) | generate tags for .fidl files
