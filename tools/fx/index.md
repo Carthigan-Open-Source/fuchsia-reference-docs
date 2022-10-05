@@ -87,7 +87,6 @@ Command | Category | Description
 [report-bug](cmd/report-bug.md) | [Software delivery](software_delivery.md) | report a bug for an fx command
 [repro](cmd/repro.md) | [Build](build.md) | Locally replicate the result of infra builds and tests
 [rfc](cmd/rfc.md) | [Source tree](source_tree.md) | Scaffold new RFCs
-[run](cmd/run.md) | [Software delivery](software_delivery.md) | build Fuchsia and push to device
 [run-host-tests](cmd/run-host-tests.md) | [Test](test.md) | DEPRECATED! build and run tests on host
 [run-in-build-dir](cmd/run-in-build-dir.md) | [Build](build.md) | Run the given command at the root of the current build directory
 [run-netboot](cmd/run-netboot.md) | [Run, inspect and debug](run_inspect_and_debug.md) | start fuchsia in qemu via netboot
