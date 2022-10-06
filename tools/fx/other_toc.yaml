@@ -41,8 +41,6 @@ toc:
   path: /reference/tools/fx/cmd/bisect-rustc.md
 - title: "clippy"
   path: /reference/tools/fx/cmd/clippy.md
-- title: "component-surveyor"
-  path: /reference/tools/fx/cmd/component-surveyor.md
 - title: "extract-zbi"
   path: /reference/tools/fx/cmd/extract-zbi.md
 - title: "ffx"

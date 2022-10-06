@@ -15,7 +15,6 @@ Command | Description
 [binutils](cmd/binutils.md) | Provides a shortcut to the prebuilt LLVM binutils tools
 [blobstats](cmd/blobstats.md) | compute some blobfs statistics from the build
 [bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | extract a snoop log from a snapshot as pcap formatted data
-[component-graph](cmd/component-graph.md) | start component graph server to map component topology
 [cpu-stats](cmd/cpu-stats.md) | generate a report of CPU stats from a snapshot
 [disk-extract-serial-log](cmd/disk-extract-serial-log.md) | Extract disk image from serial logs.
 [extract-pprof](cmd/extract-pprof.md) | Extract pprof data from inspect.json

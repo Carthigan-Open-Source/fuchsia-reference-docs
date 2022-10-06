@@ -141,8 +141,6 @@ Command | Category | Description
 [clippy](cmd/clippy.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment
 [clippy](cmd/clippy.md) | [Diagnostic](diagnostic.md) | 
 [compdb](cmd/compdb.md) | [Build](build.md) | DEPRECATED
-[component-graph](cmd/component-graph.md) | [Run, inspect and debug](run_inspect_and_debug.md) | start component graph server to map component topology
-[component-surveyor](cmd/component-surveyor.md) | [Other](other.md) | produce a dump of v1 components in CSV form.
 [core-tests](cmd/core-tests.md) | [Test](test.md) | run zircon core-tests
 [coverage](cmd/coverage.md) | [Test](test.md) | Runs test and exports coverage data.
 [cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug.md) | generate a report of CPU stats from a snapshot
