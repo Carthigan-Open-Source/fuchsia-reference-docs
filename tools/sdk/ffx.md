@@ -13655,7 +13655,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx repository publish <repo_path> [--keys <keys>] [--package <package...>] [--package-list <package-list...>] [--time-versioning] [--clean] [--depfile <depfile>]
+Usage: ffx repository publish <repo_path> [--keys <keys>] [--package <package...>] [--package-list <package-list...>] [--time-versioning] [--clean] [--depfile <depfile>] [--copy-mode <copy-mode>]
 
 Publish packages.
 
@@ -13675,6 +13675,8 @@ __Options:__
                     monotonically increasing version
   --clean           clean the repository so only new publications remain
   --depfile         produce a depfile file
+  --copy-mode       mode used to copy blobs to repository. Either 'copy' or
+                    'hard-link' (default 'copy')
   --help            display usage information
 
 ```
