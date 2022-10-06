@@ -12861,6 +12861,7 @@ __Commands:__
   cpu               Query CPU-related information
   gpu               Access GPU usage information
   memory            Query memory related information
+  network           Access network activity information
   power             Access power-related information
   temperature       Access temperature-related information
 
@@ -13091,6 +13092,116 @@ Signals userspace clients with specified memory pressure level. Clients can use 
 
 Positional Arguments:
   level             memory pressure level. Can be CRITICAL, WARNING or NORMAL.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+### network
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile network <command> [<args>]
+
+Access network activity information
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  activity          Controls the metrics-logger component to log network
+                    activity. Logged samples will be available in syslog, via
+                    iquery under core/metrics-logger and via tracing in the
+                    network category.
+
+```
+
+#### activity
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile network activity <command> [<args>]
+
+Controls the metrics-logger component to log network activity. Logged samples will be available in syslog, via iquery under core/metrics-logger and via tracing in the network category.
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  --help            display usage information
+
+```
+
+__Commands:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  start             Start logging on the target
+  stop              Stop logging on the target
+
+Examples:
+  To poll network activity every 500 ms indefinitely:
+  
+      $ ffx profile network activity start --interval 500ms
+  
+  To poll network activity every 1 second for 30 seconds with output-to-syslog enabled:
+  
+      $ ffx profile network activity start --interval 1s -d 30s --output-to-syslog
+
+Notes:
+  If the metrics-logger component is not available to the target, then this command will not work
+  properly. Add --with //src/testing/metrics-logger to fx set.
+
+```
+
+##### start
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile network activity start -s <interval> [--output-to-syslog] [-d <duration>]
+
+Start logging on the target
+
+```
+
+__Options:__
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+  -s, --interval    interval for polling the network activity
+  --output-to-syslog
+                    toggle for logging samples to syslog
+  -d, --duration    duration for which to log; if omitted, logging will continue
+                    indefinitely
+  --help            display usage information
+
+```
+
+##### stop
+
+```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
+
+Usage: ffx profile network activity stop
+
+Stop logging on the target
 
 ```
 
