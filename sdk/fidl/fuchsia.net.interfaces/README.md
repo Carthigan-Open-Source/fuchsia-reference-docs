@@ -8,7 +8,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=112)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=113)*
 <p>Network interface state inspection and observation.</p>
 
 ### GetWatcher {#State.GetWatcher}
@@ -43,7 +43,7 @@ to enqueue an event.</li>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=134)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=148)*
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
 
@@ -64,11 +64,7 @@ multiple independent property changes occur. As a result, clients cannot
 assume that the order in which they observe the interface changes is the
 order in which the changes occurred.</p>
 <ul>
-<li>response <code>event</code> the interface change event. Properties of an added or
-existing interface will have all fields present. Property change
-events will always have the interface ID field present (the ID never
-changes); while other fields will only be present with the new value
-if the property has changed.</li>
+<li>response <code>event</code> the interface change event.</li>
 </ul>
 
 #### Request {#Watcher.Watch_Request}
@@ -131,7 +127,7 @@ derived from the monotonic clock.</p>
 <a href="https://fuchsia.dev/fuchsia-src/concepts/time/monotonic">monotonic clock semantics</a>,
 which implies that it has no meaning outside of the host on which it
 was generated and no meaning across host restarts.</p>
-<p>Required.</p>
+<p>Optional; may be omitted due to disinterest.</p>
 </td>
         </tr>
         <tr id="Address.preferred_lifetime_info">
@@ -141,7 +137,7 @@ was generated and no meaning across host restarts.</p>
                 <code><a class='link' href='#PreferredLifetimeInfo'>PreferredLifetimeInfo</a></code>
             </td>
             <td><p>Preferred lifetime information.</p>
-<p>Required.</p>
+<p>Optional; may be omitted due to disinterest.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
 </table>
@@ -225,17 +221,27 @@ have the same <code>Address.addr</code> value.</p>
 ### WatcherOptions  {#WatcherOptions data-text="WatcherOptions"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=127)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=125)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="WatcherOptions.address_properties_interest">
+<td><h3 id="WatcherOptions.address_properties_interest" class="add-link hide-from-toc">1</h3></td>
+            <td><code>address_properties_interest</code></td>
+            <td>
+                <code><a class='link' href='#AddressPropertiesInterest'>AddressPropertiesInterest</a></code>
+            </td>
+            <td><p>Bitfield for registering interest in address properties.</p>
+<p>Optional; interpreted as all bits set to 0 if not present.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
+        </tr>
 </table>
 
 
 ## **UNIONS**
 
 ### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceClass data-text="DeviceClass"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=95)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=96)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceClass.loopback">
@@ -259,7 +265,7 @@ have the same <code>Address.addr</code> value.</p>
 </table>
 
 ### Event [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=159)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=169)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Event.existing">
@@ -269,7 +275,7 @@ have the same <code>Address.addr</code> value.</p>
                 <code><a class='link' href='#Properties'>Properties</a></code>
             </td>
             <td><p>Properties of an interface that existed when watching started.</p>
-<p>All fields are set.</p>
+<p>All interested fields and <a class='link' href='#Properties.id'>Properties.id</a> are set.</p>
 </td>
         </tr>
         <tr id="Event.added">
@@ -279,7 +285,7 @@ have the same <code>Address.addr</code> value.</p>
                 <code><a class='link' href='#Properties'>Properties</a></code>
             </td>
             <td><p>Properties of an interface that was added while watching.</p>
-<p>All fields are set.</p>
+<p>All interested fields and <a class='link' href='#Properties.id'>Properties.id</a> are set.</p>
 </td>
         </tr>
         <tr id="Event.removed">
@@ -298,7 +304,8 @@ have the same <code>Address.addr</code> value.</p>
                 <code><a class='link' href='#Properties'>Properties</a></code>
             </td>
             <td><p>Properties of an interface that changed while watching.</p>
-<p>Only <a class='link' href='#Properties.id'>Properties.id</a> and changed fields are set.</p>
+<p>Only <a class='link' href='#Properties.id'>Properties.id</a> and interested fields which have changed
+are set with the new values.</p>
 </td>
         </tr>
         <tr id="Event.idle">
@@ -358,6 +365,27 @@ extended.</p>
         </tr>
 </table>
 
+
+## **BITS**
+
+### AddressPropertiesInterest [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddressPropertiesInterest}
+Type: <code>uint64</code>
+
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=135)*
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="AddressPropertiesInterest.VALID_UNTIL">
+<td><h3 id="AddressPropertiesInterest.VALID_UNTIL" class="add-link hide-from-toc">VALID_UNTIL</h3></td>
+            <td>1</td>
+            <td></td>
+        </tr>
+        <tr id="AddressPropertiesInterest.PREFERRED_LIFETIME_INFO">
+<td><h3 id="AddressPropertiesInterest.PREFERRED_LIFETIME_INFO" class="add-link hide-from-toc">PREFERRED_LIFETIME_INFO</h3></td>
+            <td>2</td>
+            <td></td>
+        </tr>
+</table>
 
 
 ## **CONSTANTS**
