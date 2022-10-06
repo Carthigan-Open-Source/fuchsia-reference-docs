@@ -367,8 +367,8 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-    -c, --component-manifest <Component Manifest>    
-    -l, --gn-label <GN Label>                        
-    -p, --package-manifest <Package Manifest>        
+    -c, --component-manifest <Component Manifest>                                  
+    -e, --context <Free text label, for instance as context for errors printed>    
+    -p, --package-manifest <Package Manifest>                                      
 ```
 
