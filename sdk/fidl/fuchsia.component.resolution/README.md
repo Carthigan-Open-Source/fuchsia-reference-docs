@@ -101,6 +101,25 @@ path to its containing subpackage (for example,
 
 ## **STRUCTS**
 
+### Context  {#Context data-text="Context"}
+*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=77)*
+<p>A component resolution context, used when resolving component URLs relative
+to another component. The context is stored in a byte array that persists a
+value used by the target <code>Resolver</code> to locate and resolve a component by
+relative path (for example, by a subpackage name).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Context.bytes">
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8192]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Resolver_ResolveWithContext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Resolver_ResolveWithContext_Response data-text="Resolver_ResolveWithContext_Response"}
 *Defined in [fuchsia.component.resolution/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/resolver.fidl;l=50)*
 
@@ -379,28 +398,13 @@ resolution <code>Context</code>.</p>
             <td><p>Max length of component URL.</p>
 </td>
         </tr>
-        <tr id="MAX_RESOLUTION_CONTEXT_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=70">MAX_RESOLUTION_CONTEXT_LENGTH</a></td>
+        <tr id="MAX_RESOLUTION_CONTEXT_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=68">MAX_RESOLUTION_CONTEXT_SIZE</a></td>
                 <td>
                     <code>8192</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of bytes for a <code>Context</code>.</p>
-</td>
-        </tr>
-</table>
-
-## **TYPE ALIASES**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="Context">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=75">Context</a></td>
-            <td>
-                <code>vector</code>[<code><a class='link' href='#MAX_RESOLUTION_CONTEXT_LENGTH'>MAX_RESOLUTION_CONTEXT_LENGTH</a></code>]</td>
-            <td><p>A byte array that persists a value used by the target <code>Resolver</code> to locate
-and resolve a component by relative path (for example, by a subpackage
-name).</p>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
 </table>
