@@ -42,13 +42,15 @@ keys respectively.</p>
 &lt;EMPTY&gt;
 
 ## KeyboardInputListener {#KeyboardInputListener}
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=36)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=39)*
 <p>A tool for client applications to report text input to interested parties
 (e.g. a test fixture).</p>
 <p>NOTE: The reporter is the <em>client</em> of this service.</p>
 <p>Canonical usage is for a test to inject text via fuchsia.ui.test.input.Keyboad,
 and wait for the client under test to report back that it received the injected
 text via fuchsia.ui.test.input.KeyboardInputListener.</p>
+<p>NOTE: This protocol is implemented by OOT code. When adding new methods here
+the methods MUST be annotated with <code>@transitional</code> at introduction time.</p>
 
 ### ReportReady {#KeyboardInputListener.ReportReady}
 
@@ -56,7 +58,7 @@ text via fuchsia.ui.test.input.KeyboardInputListener.</p>
 to complete their setup to be able to continue with testing should call
 this method, so that the listener can wait until they are ready to
 proceed with testing.</p>
-
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 #### Request {#KeyboardInputListener.ReportReady_Request}
 
 &lt;EMPTY&gt;
@@ -437,7 +439,7 @@ event.</p>
 ### KeyboardInputListenerReportTextInputRequest  {#KeyboardInputListenerReportTextInputRequest data-text="KeyboardInputListenerReportTextInputRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=46)*
+*Defined in [fuchsia.ui.test.input/text.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/text.fidl;l=58)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
