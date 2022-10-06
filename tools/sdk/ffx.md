@@ -13655,7 +13655,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx repository publish <repo_path> [--keys <keys>] [--package <package...>] [--package-list <package-list...>] [--time-versioning]
+Usage: ffx repository publish <repo_path> [--keys <keys>] [--package <package...>] [--package-list <package-list...>] [--time-versioning] [--depfile <depfile>]
 
 Publish packages.
 
@@ -13673,6 +13673,7 @@ __Options:__
   --package-list    path to a packages list manifest
   --time-versioning set repository version based on time rather than
                     monotonically increasing version
+  --depfile         produce a depfile file
   --help            display usage information
 
 ```
