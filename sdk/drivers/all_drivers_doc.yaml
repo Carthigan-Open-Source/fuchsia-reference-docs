@@ -294,17 +294,6 @@ drivers_documentation:
   short_description: Broadcom Bluetooth HCI driver
   supported_system_configurations: []
 - areas:
-  - Bluetooth
-  - Connectivity
-  families: []
-  manufacturer: Mediatek
-  models:
-  - MT7668
-  name: bt-hci-mediatek
-  path: //src/connectivity/bluetooth/hci/vendor/mediatek
-  short_description: Mediatek Bluetooth HCI driver
-  supported_system_configurations: []
-- areas:
   - Connectivity
   - Ethernet
   - Networking
