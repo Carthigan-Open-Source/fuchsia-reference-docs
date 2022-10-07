@@ -199,7 +199,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
 </table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=445)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=549)*
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
 with other participants.  In other words, an instance of the BufferCollection
@@ -554,6 +554,133 @@ which case buffer[0].vmo will not be set.</p>
         </tr>
 </table>
 
+### GetNodeRef {#BufferCollection.GetNodeRef}
+
+<p>This gets an event handle that can be used as a parameter to
+IsAlternateFor() called on any Node.  The client will not be granted the
+right to signal this event, as this handle should only be used as proof
+that the client obtained this handle from this Node.</p>
+<p>Because this is a get not a set, no Sync() is needed between the
+GetNodeRef() and the call to IsAlternateFor(), despite the two calls
+potentially being on different channels.</p>
+<p>See also IsAlternateFor().</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollection.GetNodeRef_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#BufferCollection.GetNodeRef_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>node_ref</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr>
+</table>
+
+### IsAlternateFor {#BufferCollection.IsAlternateFor}
+
+<p>This checks whether the calling node is in a subtree rooted at a
+different child token of a common parent BufferCollectionTokenGroup, in
+relation to the passed-in node_ref.</p>
+<p>This call is for assisting with admission control de-duplication, and
+with debugging.</p>
+<p>The node_ref must be obtained using GetNodeRef() of a
+BufferCollectionToken, BufferCollection, or BufferCollectionTokenGroup.</p>
+<p>The node_ref can be a duplicated handle; it's not necessary to call
+GetNodeRef() for every call to IsAlternateFor().</p>
+<p>If a calling token may not actually be a valid token at all due to
+a potentially hostile/untrusted provider of the token, call
+ValidateBufferCollectionToken() first instead of potentially getting
+stuck indefinitely if IsAlternateFor() never responds due to a calling
+token not being a real token (not really talking to sysmem).  Another
+option is to call BindSharedCollection with this token first which also
+validates the token along with converting it to a BufferCollection, then
+call BufferCollection IsAlternateFor().</p>
+<p>error values:</p>
+<p>ZX_ERR_NOT_FOUND means the node_ref wasn't found within the same logical
+buffer collection as the calling Node.  Before logical allocation and
+within the same logical allocation sub-tree, this essentially means that
+the node_ref was never part of this logical buffer collection, since
+before logical allocation all node_refs that come into existence remain
+in existence at least until logical allocation (including Node(s) that
+have done a Close() and closed their channel), and for ZX_ERR_NOT_FOUND
+to be returned, this Node's channel needs to still be connected server
+side, which won't be the case if the whole logical allocation has
+failed.  After logical allocation or in a different logical allocation
+sub-tree there are additional potential reasons for this error.  For
+example a different logical allocation (separated from this Node(s)
+logical allocation by an AttachToken() or SetDispensable()) can fail its
+sub-tree deleting those Node(s), or a BufferCollectionTokenGroup may
+exist and may select a different child sub-tree than the sub-tree the
+node_ref is in causing deletion of the node_ref Node.  The only time
+sysmem keeps a Node around after that Node has no corresponding channel
+is when Close() is used and the Node's sub-tree has not yet failed.
+Another reason for this error is if the node_ref is an eventpair handle
+with sufficient rights, but isn't actually a real node_ref obtained from
+GetNodeRef().</p>
+<p>ZX_ERR_INVALID_ARGS means the caller passed a node_ref that isn't an
+eventpair handle, or doesn't have the needed rights expected on a real
+node_ref.</p>
+<p>No other failing status codes are returned by this call.  However,
+sysmem may add additional codes in future, so the client should have
+sensible default handling for any failing status code.</p>
+<p>On success, is_alternate has the following meaning:</p>
+<ul>
+<li>true - The first parent node in common between the calling node and
+the node_ref Node is a BufferCollectionTokenGroup.  This means that
+the calling Node and the node_ref Node will <em>not</em> have both their
+constraints apply - rather sysmem will choose one or the other of
+the constraints - never both.  This is because only one child of
+a BufferCollectionTokenGroup is selected during logical allocation,
+with only that one child's sub-tree contributing to constraints
+aggregation.</li>
+<li>false - The first parent node in common between the calling Node and
+the node_ref Node is not a BufferCollectionTokenGroup.  Currently,
+this means the first parent node in common is a
+BufferCollectionToken or BufferCollection (regardless of not
+Close()ed or Close()ed).  This means that the calling Node and the
+node_ref Node <em>may</em> have both their constraints apply during
+constraints aggregation of the logical allocation, if both Node(s)
+are selected by any parent BufferCollectionTokenGroup(s) involved.
+In this case, there is no BufferCollectionTokenGroup that will
+directly prevent the two Node(s) from both being selected and their
+constraints both aggregated, but even when false, one or both
+Node(s) may still be eliminated from consideration if one or both
+Node(s) has a direct or indirect parent BufferCollectionTokenGroup
+which selects a child sub-tree other than the sub-tree containing
+the calling Node or node_ref Node.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollection.IsAlternateFor_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>node_ref</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#BufferCollection.IsAlternateFor_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Node_IsAlternateFor_Result'>Node_IsAlternateFor_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### SetConstraints {#BufferCollection.SetConstraints}
 
 <p>Provide BufferCollectionConstraints to the logical BufferCollection.</p>
@@ -827,7 +954,7 @@ satisfied, perhaps due to hardware limitations.</p>
 </table>
 
 ## BufferCollectionToken {#BufferCollectionToken}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=201)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=305)*
 <p>A BufferCollectionToken is not a BufferCollection, but rather a way to
 identify a potential shared BufferCollection prior to the BufferCollection
 being allocated.</p>
@@ -1097,6 +1224,133 @@ attenuation should be applied.</p>
         </tr>
 </table>
 
+### GetNodeRef {#BufferCollectionToken.GetNodeRef}
+
+<p>This gets an event handle that can be used as a parameter to
+IsAlternateFor() called on any Node.  The client will not be granted the
+right to signal this event, as this handle should only be used as proof
+that the client obtained this handle from this Node.</p>
+<p>Because this is a get not a set, no Sync() is needed between the
+GetNodeRef() and the call to IsAlternateFor(), despite the two calls
+potentially being on different channels.</p>
+<p>See also IsAlternateFor().</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionToken.GetNodeRef_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#BufferCollectionToken.GetNodeRef_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>node_ref</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr>
+</table>
+
+### IsAlternateFor {#BufferCollectionToken.IsAlternateFor}
+
+<p>This checks whether the calling node is in a subtree rooted at a
+different child token of a common parent BufferCollectionTokenGroup, in
+relation to the passed-in node_ref.</p>
+<p>This call is for assisting with admission control de-duplication, and
+with debugging.</p>
+<p>The node_ref must be obtained using GetNodeRef() of a
+BufferCollectionToken, BufferCollection, or BufferCollectionTokenGroup.</p>
+<p>The node_ref can be a duplicated handle; it's not necessary to call
+GetNodeRef() for every call to IsAlternateFor().</p>
+<p>If a calling token may not actually be a valid token at all due to
+a potentially hostile/untrusted provider of the token, call
+ValidateBufferCollectionToken() first instead of potentially getting
+stuck indefinitely if IsAlternateFor() never responds due to a calling
+token not being a real token (not really talking to sysmem).  Another
+option is to call BindSharedCollection with this token first which also
+validates the token along with converting it to a BufferCollection, then
+call BufferCollection IsAlternateFor().</p>
+<p>error values:</p>
+<p>ZX_ERR_NOT_FOUND means the node_ref wasn't found within the same logical
+buffer collection as the calling Node.  Before logical allocation and
+within the same logical allocation sub-tree, this essentially means that
+the node_ref was never part of this logical buffer collection, since
+before logical allocation all node_refs that come into existence remain
+in existence at least until logical allocation (including Node(s) that
+have done a Close() and closed their channel), and for ZX_ERR_NOT_FOUND
+to be returned, this Node's channel needs to still be connected server
+side, which won't be the case if the whole logical allocation has
+failed.  After logical allocation or in a different logical allocation
+sub-tree there are additional potential reasons for this error.  For
+example a different logical allocation (separated from this Node(s)
+logical allocation by an AttachToken() or SetDispensable()) can fail its
+sub-tree deleting those Node(s), or a BufferCollectionTokenGroup may
+exist and may select a different child sub-tree than the sub-tree the
+node_ref is in causing deletion of the node_ref Node.  The only time
+sysmem keeps a Node around after that Node has no corresponding channel
+is when Close() is used and the Node's sub-tree has not yet failed.
+Another reason for this error is if the node_ref is an eventpair handle
+with sufficient rights, but isn't actually a real node_ref obtained from
+GetNodeRef().</p>
+<p>ZX_ERR_INVALID_ARGS means the caller passed a node_ref that isn't an
+eventpair handle, or doesn't have the needed rights expected on a real
+node_ref.</p>
+<p>No other failing status codes are returned by this call.  However,
+sysmem may add additional codes in future, so the client should have
+sensible default handling for any failing status code.</p>
+<p>On success, is_alternate has the following meaning:</p>
+<ul>
+<li>true - The first parent node in common between the calling node and
+the node_ref Node is a BufferCollectionTokenGroup.  This means that
+the calling Node and the node_ref Node will <em>not</em> have both their
+constraints apply - rather sysmem will choose one or the other of
+the constraints - never both.  This is because only one child of
+a BufferCollectionTokenGroup is selected during logical allocation,
+with only that one child's sub-tree contributing to constraints
+aggregation.</li>
+<li>false - The first parent node in common between the calling Node and
+the node_ref Node is not a BufferCollectionTokenGroup.  Currently,
+this means the first parent node in common is a
+BufferCollectionToken or BufferCollection (regardless of not
+Close()ed or Close()ed).  This means that the calling Node and the
+node_ref Node <em>may</em> have both their constraints apply during
+constraints aggregation of the logical allocation, if both Node(s)
+are selected by any parent BufferCollectionTokenGroup(s) involved.
+In this case, there is no BufferCollectionTokenGroup that will
+directly prevent the two Node(s) from both being selected and their
+constraints both aggregated, but even when false, one or both
+Node(s) may still be eliminated from consideration if one or both
+Node(s) has a direct or indirect parent BufferCollectionTokenGroup
+which selects a child sub-tree other than the sub-tree containing
+the calling Node or node_ref Node.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionToken.IsAlternateFor_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>node_ref</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#BufferCollectionToken.IsAlternateFor_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Node_IsAlternateFor_Result'>Node_IsAlternateFor_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 ### SetDebugClientInfo {#BufferCollectionToken.SetDebugClientInfo}
 
 <p>Set information about the current client that can be used by sysmem to
@@ -1310,7 +1564,7 @@ validity first if the token isn't already known to be (is/was) valid.</p>
 &lt;EMPTY&gt;
 
 ## BufferCollectionTokenGroup {#BufferCollectionTokenGroup}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=841)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=945)*
 <p>The sysmem implementation is guaranteed to be consistent with a logical /
 conceptual model as follows:</p>
 <p>As usual, a logical allocation considers either the root and all nodes with
@@ -1501,6 +1755,133 @@ which are not configurable via these protocols.</p>
             <td><code>tokens</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;[64]</code>
+            </td>
+        </tr>
+</table>
+
+### GetNodeRef {#BufferCollectionTokenGroup.GetNodeRef}
+
+<p>This gets an event handle that can be used as a parameter to
+IsAlternateFor() called on any Node.  The client will not be granted the
+right to signal this event, as this handle should only be used as proof
+that the client obtained this handle from this Node.</p>
+<p>Because this is a get not a set, no Sync() is needed between the
+GetNodeRef() and the call to IsAlternateFor(), despite the two calls
+potentially being on different channels.</p>
+<p>See also IsAlternateFor().</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionTokenGroup.GetNodeRef_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#BufferCollectionTokenGroup.GetNodeRef_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>node_ref</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr>
+</table>
+
+### IsAlternateFor {#BufferCollectionTokenGroup.IsAlternateFor}
+
+<p>This checks whether the calling node is in a subtree rooted at a
+different child token of a common parent BufferCollectionTokenGroup, in
+relation to the passed-in node_ref.</p>
+<p>This call is for assisting with admission control de-duplication, and
+with debugging.</p>
+<p>The node_ref must be obtained using GetNodeRef() of a
+BufferCollectionToken, BufferCollection, or BufferCollectionTokenGroup.</p>
+<p>The node_ref can be a duplicated handle; it's not necessary to call
+GetNodeRef() for every call to IsAlternateFor().</p>
+<p>If a calling token may not actually be a valid token at all due to
+a potentially hostile/untrusted provider of the token, call
+ValidateBufferCollectionToken() first instead of potentially getting
+stuck indefinitely if IsAlternateFor() never responds due to a calling
+token not being a real token (not really talking to sysmem).  Another
+option is to call BindSharedCollection with this token first which also
+validates the token along with converting it to a BufferCollection, then
+call BufferCollection IsAlternateFor().</p>
+<p>error values:</p>
+<p>ZX_ERR_NOT_FOUND means the node_ref wasn't found within the same logical
+buffer collection as the calling Node.  Before logical allocation and
+within the same logical allocation sub-tree, this essentially means that
+the node_ref was never part of this logical buffer collection, since
+before logical allocation all node_refs that come into existence remain
+in existence at least until logical allocation (including Node(s) that
+have done a Close() and closed their channel), and for ZX_ERR_NOT_FOUND
+to be returned, this Node's channel needs to still be connected server
+side, which won't be the case if the whole logical allocation has
+failed.  After logical allocation or in a different logical allocation
+sub-tree there are additional potential reasons for this error.  For
+example a different logical allocation (separated from this Node(s)
+logical allocation by an AttachToken() or SetDispensable()) can fail its
+sub-tree deleting those Node(s), or a BufferCollectionTokenGroup may
+exist and may select a different child sub-tree than the sub-tree the
+node_ref is in causing deletion of the node_ref Node.  The only time
+sysmem keeps a Node around after that Node has no corresponding channel
+is when Close() is used and the Node's sub-tree has not yet failed.
+Another reason for this error is if the node_ref is an eventpair handle
+with sufficient rights, but isn't actually a real node_ref obtained from
+GetNodeRef().</p>
+<p>ZX_ERR_INVALID_ARGS means the caller passed a node_ref that isn't an
+eventpair handle, or doesn't have the needed rights expected on a real
+node_ref.</p>
+<p>No other failing status codes are returned by this call.  However,
+sysmem may add additional codes in future, so the client should have
+sensible default handling for any failing status code.</p>
+<p>On success, is_alternate has the following meaning:</p>
+<ul>
+<li>true - The first parent node in common between the calling node and
+the node_ref Node is a BufferCollectionTokenGroup.  This means that
+the calling Node and the node_ref Node will <em>not</em> have both their
+constraints apply - rather sysmem will choose one or the other of
+the constraints - never both.  This is because only one child of
+a BufferCollectionTokenGroup is selected during logical allocation,
+with only that one child's sub-tree contributing to constraints
+aggregation.</li>
+<li>false - The first parent node in common between the calling Node and
+the node_ref Node is not a BufferCollectionTokenGroup.  Currently,
+this means the first parent node in common is a
+BufferCollectionToken or BufferCollection (regardless of not
+Close()ed or Close()ed).  This means that the calling Node and the
+node_ref Node <em>may</em> have both their constraints apply during
+constraints aggregation of the logical allocation, if both Node(s)
+are selected by any parent BufferCollectionTokenGroup(s) involved.
+In this case, there is no BufferCollectionTokenGroup that will
+directly prevent the two Node(s) from both being selected and their
+constraints both aggregated, but even when false, one or both
+Node(s) may still be eliminated from consideration if one or both
+Node(s) has a direct or indirect parent BufferCollectionTokenGroup
+which selects a child sub-tree other than the sub-tree containing
+the calling Node or node_ref Node.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#BufferCollectionTokenGroup.IsAlternateFor_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>node_ref</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#BufferCollectionTokenGroup.IsAlternateFor_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Node_IsAlternateFor_Result'>Node_IsAlternateFor_Result</a></code>
             </td>
         </tr>
 </table>
@@ -1764,6 +2145,133 @@ doesn't trigger or propagate failure.</p>
 
 &lt;EMPTY&gt;
 
+
+### GetNodeRef {#Node.GetNodeRef}
+
+<p>This gets an event handle that can be used as a parameter to
+IsAlternateFor() called on any Node.  The client will not be granted the
+right to signal this event, as this handle should only be used as proof
+that the client obtained this handle from this Node.</p>
+<p>Because this is a get not a set, no Sync() is needed between the
+GetNodeRef() and the call to IsAlternateFor(), despite the two calls
+potentially being on different channels.</p>
+<p>See also IsAlternateFor().</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#Node.GetNodeRef_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Node.GetNodeRef_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>node_ref</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr>
+</table>
+
+### IsAlternateFor {#Node.IsAlternateFor}
+
+<p>This checks whether the calling node is in a subtree rooted at a
+different child token of a common parent BufferCollectionTokenGroup, in
+relation to the passed-in node_ref.</p>
+<p>This call is for assisting with admission control de-duplication, and
+with debugging.</p>
+<p>The node_ref must be obtained using GetNodeRef() of a
+BufferCollectionToken, BufferCollection, or BufferCollectionTokenGroup.</p>
+<p>The node_ref can be a duplicated handle; it's not necessary to call
+GetNodeRef() for every call to IsAlternateFor().</p>
+<p>If a calling token may not actually be a valid token at all due to
+a potentially hostile/untrusted provider of the token, call
+ValidateBufferCollectionToken() first instead of potentially getting
+stuck indefinitely if IsAlternateFor() never responds due to a calling
+token not being a real token (not really talking to sysmem).  Another
+option is to call BindSharedCollection with this token first which also
+validates the token along with converting it to a BufferCollection, then
+call BufferCollection IsAlternateFor().</p>
+<p>error values:</p>
+<p>ZX_ERR_NOT_FOUND means the node_ref wasn't found within the same logical
+buffer collection as the calling Node.  Before logical allocation and
+within the same logical allocation sub-tree, this essentially means that
+the node_ref was never part of this logical buffer collection, since
+before logical allocation all node_refs that come into existence remain
+in existence at least until logical allocation (including Node(s) that
+have done a Close() and closed their channel), and for ZX_ERR_NOT_FOUND
+to be returned, this Node's channel needs to still be connected server
+side, which won't be the case if the whole logical allocation has
+failed.  After logical allocation or in a different logical allocation
+sub-tree there are additional potential reasons for this error.  For
+example a different logical allocation (separated from this Node(s)
+logical allocation by an AttachToken() or SetDispensable()) can fail its
+sub-tree deleting those Node(s), or a BufferCollectionTokenGroup may
+exist and may select a different child sub-tree than the sub-tree the
+node_ref is in causing deletion of the node_ref Node.  The only time
+sysmem keeps a Node around after that Node has no corresponding channel
+is when Close() is used and the Node's sub-tree has not yet failed.
+Another reason for this error is if the node_ref is an eventpair handle
+with sufficient rights, but isn't actually a real node_ref obtained from
+GetNodeRef().</p>
+<p>ZX_ERR_INVALID_ARGS means the caller passed a node_ref that isn't an
+eventpair handle, or doesn't have the needed rights expected on a real
+node_ref.</p>
+<p>No other failing status codes are returned by this call.  However,
+sysmem may add additional codes in future, so the client should have
+sensible default handling for any failing status code.</p>
+<p>On success, is_alternate has the following meaning:</p>
+<ul>
+<li>true - The first parent node in common between the calling node and
+the node_ref Node is a BufferCollectionTokenGroup.  This means that
+the calling Node and the node_ref Node will <em>not</em> have both their
+constraints apply - rather sysmem will choose one or the other of
+the constraints - never both.  This is because only one child of
+a BufferCollectionTokenGroup is selected during logical allocation,
+with only that one child's sub-tree contributing to constraints
+aggregation.</li>
+<li>false - The first parent node in common between the calling Node and
+the node_ref Node is not a BufferCollectionTokenGroup.  Currently,
+this means the first parent node in common is a
+BufferCollectionToken or BufferCollection (regardless of not
+Close()ed or Close()ed).  This means that the calling Node and the
+node_ref Node <em>may</em> have both their constraints apply during
+constraints aggregation of the logical allocation, if both Node(s)
+are selected by any parent BufferCollectionTokenGroup(s) involved.
+In this case, there is no BufferCollectionTokenGroup that will
+directly prevent the two Node(s) from both being selected and their
+constraints both aggregated, but even when false, one or both
+Node(s) may still be eliminated from consideration if one or both
+Node(s) has a direct or indirect parent BufferCollectionTokenGroup
+which selects a child sub-tree other than the sub-tree containing
+the calling Node or node_ref Node.</li>
+</ul>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+#### Request {#Node.IsAlternateFor_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>node_ref</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Node.IsAlternateFor_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Node_IsAlternateFor_Result'>Node_IsAlternateFor_Result</a></code>
+            </td>
+        </tr>
+</table>
 
 ### SetDebugClientInfo {#Node.SetDebugClientInfo}
 
@@ -3315,6 +3823,21 @@ Defaults to 1 if not specified.</p>
         </tr>
 </table>
 
+### Node_IsAlternateFor_Response  {#Node_IsAlternateFor_Response data-text="Node_IsAlternateFor_Response"}
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=293)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Node_IsAlternateFor_Response.is_alternate">
+            <td><code>is_alternate</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### PixelFormat  {#PixelFormat data-text="PixelFormat"}
 *Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=11)*
 <p>Describes how the pixels within an image are represented.
@@ -3824,7 +4347,7 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 ### BufferCollectionTokenGroupCreateChildRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroupCreateChildRequest data-text="BufferCollectionTokenGroupCreateChildRequest"}
 
 
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=854)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=958)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4062,6 +4585,28 @@ may ZX_PANIC().</p>
 
 
 ## **UNIONS**
+
+### Node_IsAlternateFor_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_IsAlternateFor_Result data-text="Node_IsAlternateFor_Result"}
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=293)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Node_IsAlternateFor_Result.response">
+<td><h3 id="Node_IsAlternateFor_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Node_IsAlternateFor_Response'>Node_IsAlternateFor_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Node_IsAlternateFor_Result.err">
+<td><h3 id="Node_IsAlternateFor_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
 
 ### SecureMem_AddSecureHeapPhysicalRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_AddSecureHeapPhysicalRange_Result data-text="SecureMem_AddSecureHeapPhysicalRange_Result"}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=112)*
