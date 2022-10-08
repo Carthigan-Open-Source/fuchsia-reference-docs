@@ -3713,7 +3713,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--dry-run] [--edit] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--device <device>] [--device-list] [--reuse] [-s <startup-timeout>] [-V]
+Usage: ffx emu start [<product_bundle>] [--accel <accel>] [--config <config>] [--console] [--debugger] [--device <device>] [--device-list] [--dry-run] [--edit] [--engine <engine>] [--gpu <gpu>] [-H] [--hidpi-scaling <hidpi-scaling>] [-c <kernel-args...>] [-l <log>] [-m] [--name <name>] [--net <net>] [--port-map <port-map...>] [--reuse] [-s <startup-timeout>] [-V]
 
 Start the Fuchsia emulator.
 
@@ -3745,6 +3745,11 @@ __Options:__
                     before resuming. The guest operating system will not begin
                     execution until a debugger, such as gdb or lldb, attaches to
                     the emulator process and signals the emulator to continue.
+  --device          specify the virtual device specification to use from the
+                    product bundle. If no device is specified then the first
+                    device listed in the PBM is used. A default can be set by
+                    running `ffx config set emu.device <type>`.
+  --device-list     print the list of available virtual devices.
   --dry-run         sets up the emulation, but doesn't start the emulator. The
                     command line arguments that the current configuration
                     generates will be printed to stdout for review.
@@ -3759,7 +3764,8 @@ __Options:__
                     "swiftshader_indirect", or "auto". Default is "auto". Note:
                     this is unused when using the "qemu" engine type. See
                     https://developer.android.com/studio/run/emulator-acceleration#command-gpu
-                    for details on the available options.
+                    for details on the available options. This can be overridden
+                    by running `ffx config set emu.gpu <type>`.
   -H, --headless    run the emulator without a GUI. The guest system may still
                     initialize graphics drivers, but no graphics interface will
                     be presented to the user.
@@ -3793,10 +3799,6 @@ __Options:__
                     <portname>:<port>". The <portname> must be one of those
                     specified in the virtual device specification. This flag may
                     be repeated for multiple port mappings.
-  --device          specify the virtual device specification to use from the
-                    product bundle. If no device is specified then the first
-                    device listed in the PBM is used.
-  --device-list     print the list of available virtual devices.
   --reuse           reuse a persistent emulator's state when starting up. If an
                     emulator with the same name as this instance has been
                     previously started and then stopped without cleanup, this
