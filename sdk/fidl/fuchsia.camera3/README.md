@@ -965,7 +965,7 @@ reflecting the native resolution specified by |image_format|.</p>
         </tr>
 </table>
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

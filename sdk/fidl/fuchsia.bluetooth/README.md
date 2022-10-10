@@ -723,7 +723,7 @@ specifications (v5.2, Vol 4, Part E, 7.3.11 and Vol 3, Part C, 12.1).</p>
         </tr>
 </table>
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

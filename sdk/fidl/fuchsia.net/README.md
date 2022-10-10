@@ -298,7 +298,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

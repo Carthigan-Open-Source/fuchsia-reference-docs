@@ -225,7 +225,7 @@ Default: driver-integration-test</p>
 
 
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

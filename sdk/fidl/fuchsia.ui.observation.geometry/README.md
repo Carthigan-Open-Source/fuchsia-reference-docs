@@ -439,7 +439,7 @@ included in a <code>ViewTreeSnapshot</code> when the <code>BUFFER_SIZE</code> is
         </tr>
 </table>
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

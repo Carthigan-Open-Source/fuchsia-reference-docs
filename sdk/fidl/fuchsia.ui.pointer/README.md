@@ -1018,7 +1018,7 @@ component boundaries or abstraction layers.</p>
         </tr>
 </table>
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

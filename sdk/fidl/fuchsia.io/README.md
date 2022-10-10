@@ -7125,7 +7125,7 @@ for a node type is to take 'mode', bitwise AND it with the
         </tr>
 </table>
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
