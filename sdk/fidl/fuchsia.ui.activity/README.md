@@ -264,7 +264,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 
 
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

@@ -158,7 +158,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 
 
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

@@ -1812,7 +1812,7 @@ to create a <a class='link' href='#ContentDecryptionModule'>ContentDecryptionMod
         </tr>
 </table>
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

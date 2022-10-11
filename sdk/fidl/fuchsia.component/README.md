@@ -605,7 +605,7 @@ to a component. This is merely a limit for a single invocation of the
         </tr>
 </table>
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

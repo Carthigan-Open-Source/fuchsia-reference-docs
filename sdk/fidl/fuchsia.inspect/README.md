@@ -158,7 +158,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
         </tr>
 </table>
 
-## **TYPE ALIASES**
+## **ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
