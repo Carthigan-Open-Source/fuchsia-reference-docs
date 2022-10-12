@@ -138,7 +138,7 @@ Command | Category | Description
 [check-deps](cmd/check-deps.md) | [Build](build.md) | checks dependency graph in areas
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation.md) | analyze the license state of a given package or directory
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree.md) | runs clang-tidy on specified files
-[clippy](cmd/clippy.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment under the lock
+[clippy](cmd/clippy.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment
 [clippy](cmd/clippy.md) | [Diagnostic](diagnostic.md) | 
 [compdb](cmd/compdb.md) | [Build](build.md) | DEPRECATED
 [core-tests](cmd/core-tests.md) | [Test](test.md) | run zircon core-tests
