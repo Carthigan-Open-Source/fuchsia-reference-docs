@@ -1096,6 +1096,15 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: pinecrest
+  path: //src/devices/board/drivers/pinecrest
+  short_description: Pinecrest board driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
   name: qemu-arm64
   path: //src/devices/board/drivers/qemu-arm64
   short_description: QEMU ARM64 board driver
