@@ -979,7 +979,7 @@ place. See HFP v1.8 Section 4.16.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

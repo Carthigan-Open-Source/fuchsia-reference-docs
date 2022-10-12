@@ -1272,7 +1272,7 @@ Since the IE header is two octets, the whole IE max length is 257 octets.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

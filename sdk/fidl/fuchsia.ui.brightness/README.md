@@ -329,7 +329,7 @@ This field may be omitted to disable color adjustment.</p>
 
 
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

@@ -402,7 +402,7 @@ the volume level to clamp the audio stream to.</p>
 
 
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

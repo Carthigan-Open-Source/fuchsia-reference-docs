@@ -1410,7 +1410,7 @@ the hardware being in protected mode for part of the time.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

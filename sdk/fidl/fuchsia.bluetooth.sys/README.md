@@ -2025,7 +2025,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
