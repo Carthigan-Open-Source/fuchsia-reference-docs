@@ -473,7 +473,7 @@ settings are applied.</li>
 </table>
 
 ## HostWatcher {#HostWatcher}
-*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=44)*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=56)*
 <p>Protocol used to observe and manage the Bluetooth controllers on the system.</p>
 
 ### SetActive {#HostWatcher.SetActive}
@@ -799,7 +799,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 &lt;EMPTY&gt;
 
 ### HostWatcher_SetActive_Response  {#HostWatcher_SetActive_Response data-text="HostWatcher_SetActive_Response"}
-*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=58)*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=70)*
 
 &lt;EMPTY&gt;
 
@@ -1434,9 +1434,11 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
             </td>
-            <td><p>The identity address.</p>
+            <td><p>The identity address - this is always the Public address of the host.</p>
+<h1>Deprecation</h1>
+<p>The <code>addresses</code> field provides more information about the host.</p>
 <p>This field is always present.</p>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div></td>
         </tr>
         <tr id="HostInfo.active">
 <td><h3 id="HostInfo.active" class="add-link hide-from-toc">4</h3></td>
@@ -1476,6 +1478,17 @@ LE physical channels.</p>
             </td>
             <td><p>Whether or not device discovery is currently being performed.</p>
 </td>
+        </tr>
+        <tr id="HostInfo.addresses">
+<td><h3 id="HostInfo.addresses" class="add-link hide-from-toc">8</h3></td>
+            <td><code>addresses</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a>&gt;</code>
+            </td>
+            <td><p>The addresses (LE and/or BR/EDR) associated with the host.</p>
+<p>The Public address is always reported first.</p>
+<p>This field is always present.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
         </tr>
 </table>
 
@@ -1986,7 +1999,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </table>
 
 ### HostWatcher_SetActive_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#HostWatcher_SetActive_Result data-text="HostWatcher_SetActive_Result"}
-*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=58)*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=70)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="HostWatcher_SetActive_Result.response">
