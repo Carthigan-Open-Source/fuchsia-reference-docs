@@ -12628,8 +12628,6 @@ __Commands:__
   create            Create a Product Bundle using the outputs of Product
                     Assembly.
   get               Retrieve image data.
-  verify            Verify that the contents of the product bundle are valid and
-                    ready for use.
 
 ```
 
@@ -12686,29 +12684,6 @@ __Options:__
   --force           get the data again, even if it's already present locally.
   --repository      repositories will be named `NAME`. Defaults to the product
                     bundle name.
-  --help            display usage information
-
-```
-
-### verify
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-Usage: ffx product verify [--product-bundle <product-bundle>] [--virtual-device <virtual-device>] [--physical-device <physical-device>] [--verified-file <verified-file>]
-
-Verify that the contents of the product bundle are valid and ready for use.
-
-```
-
-__Options:__
-
-```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
-
-  --product-bundle  local path to the product_bundle.json file.
-  --virtual-device  local path to the virtual_device.json file.
-  --physical-device local path to the physical_device.json file.
-  --verified-file   optional verified file to write after successfully
-                    verifying, so that build systems have an output to watch.
   --help            display usage information
 
 ```
