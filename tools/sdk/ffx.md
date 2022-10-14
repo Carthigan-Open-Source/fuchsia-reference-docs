@@ -12635,7 +12635,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product create --partitions <partitions> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--include-upload-manifest] --out-dir <out-dir>
+Usage: ffx product create --partitions <partitions> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] --out-dir <out-dir>
 
 Create a Product Bundle using the outputs of Product Assembly.
 
@@ -12653,10 +12653,6 @@ __Options:__
                     in slot B.
   --system-r        path to an assembly manifest, which specifies images to put
                     in slot R.
-  --include-upload-manifest
-                    construct an upload manifest in the `out_dir` that lists all
-                    the files in the product bundle that should be uploaded to a
-                    storage bucket.
   --out-dir         directory to write the product bundle.
   --help            display usage information
 
