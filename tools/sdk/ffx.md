@@ -13741,7 +13741,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx repository publish <repo_path> [--signing-keys <signing-keys>] [--trusted-keys <trusted-keys>] [--trusted-root <trusted-root>] [--package <package...>] [--package-list <package-list...>] [--time-versioning] [--clean] [--depfile <depfile>] [--copy-mode <copy-mode>]
+Usage: ffx repository publish <repo_path> [--signing-keys <signing-keys>] [--trusted-keys <trusted-keys>] [--trusted-root <trusted-root>] [--package <package...>] [--package-list <package-list...>] [--time-versioning] [--metadata-current-time <metadata-current-time>] [--clean] [--depfile <depfile>] [--copy-mode <copy-mode>]
 
 Publish packages.
 
@@ -13764,6 +13764,10 @@ __Options:__
   --package-list    path to a packages list manifest
   --time-versioning set repository version based on time rather than
                     monotonically increasing version
+  --metadata-current-time
+                    the RFC 3339 time used to see if metadata has expired, and
+                    when new metadata should expire (default uses the current
+                    time)
   --clean           clean the repository so only new publications remain
   --depfile         produce a depfile file
   --copy-mode       mode used to copy blobs to repository. Either 'copy' or
