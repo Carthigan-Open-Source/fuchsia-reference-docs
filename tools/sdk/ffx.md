@@ -13741,7 +13741,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx repository publish <repo_path> [--signing-keys <signing-keys>] [--trusted-keys <trusted-keys>] [--trusted-root <trusted-root>] [--package <package...>] [--package-list <package-list...>] [--time-versioning] [--metadata-current-time <metadata-current-time>] [--clean] [--depfile <depfile>] [--copy-mode <copy-mode>]
+Usage: ffx repository publish <repo_path> [--signing-keys <signing-keys>] [--trusted-keys <trusted-keys>] [--trusted-root <trusted-root>] [--package <package...>] [--package-list <package-list...>] [--time-versioning] [--metadata-current-time <metadata-current-time>] [--refresh-root] [--clean] [--depfile <depfile>] [--copy-mode <copy-mode>]
 
 Publish packages.
 
@@ -13768,6 +13768,8 @@ __Options:__
                     the RFC 3339 time used to see if metadata has expired, and
                     when new metadata should expire (default uses the current
                     time)
+  --refresh-root    generate a new root metadata along side all the other
+                    metadata
   --clean           clean the repository so only new publications remain
   --depfile         produce a depfile file
   --copy-mode       mode used to copy blobs to repository. Either 'copy' or
@@ -15183,8 +15185,8 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  -k, --keymap      keymap selection for the keyboard. Valid options are
-                    UsQwerty, FrAzerty, and UsDvorak.
+  -k, --keymap      keymap selection for the keyboard. Valid options are   -
+                    UsQwerty   - FrAzerty   - UsDvorak   - UsColemak
   -d, --autorepeat-delay
                     delay value of autorepeat values for the keyboard. Values
                     should be a positive integer plus an SI time unit. Valid
