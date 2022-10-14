@@ -803,6 +803,12 @@ ever applied.</p>
             <td><p>The US Dvorak keymap.</p>
 </td>
         </tr>
+        <tr id="KeymapId.US_COLEMAK">
+<td><h3 id="KeymapId.US_COLEMAK" class="add-link hide-from-toc">US_COLEMAK</h3></td>
+            <td><code>3</code></td>
+            <td><p>The US Colemak keymap.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
 </table>
 
 
