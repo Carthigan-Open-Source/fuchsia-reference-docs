@@ -12635,7 +12635,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product create --partitions <partitions> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--include-upload-manifest] --out-dir <out-dir>
+Usage: ffx product create --partitions <partitions> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] --out-dir <out-dir>
 
 Create a Product Bundle using the outputs of Product Assembly.
 
@@ -12653,10 +12653,6 @@ __Options:__
                     in slot B.
   --system-r        path to an assembly manifest, which specifies images to put
                     in slot R.
-  --include-upload-manifest
-                    construct an upload manifest in the `out_dir` that lists all
-                    the files in the product bundle that should be uploaded to a
-                    storage bucket.
   --out-dir         directory to write the product bundle.
   --help            display usage information
 
@@ -13745,7 +13741,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx repository publish <repo_path> [--signing-keys <signing-keys>] [--trusted-keys <trusted-keys>] [--package <package...>] [--package-list <package-list...>] [--time-versioning] [--clean] [--depfile <depfile>] [--copy-mode <copy-mode>]
+Usage: ffx repository publish <repo_path> [--signing-keys <signing-keys>] [--trusted-keys <trusted-keys>] [--trusted-root <trusted-root>] [--package <package...>] [--package-list <package-list...>] [--time-versioning] [--clean] [--depfile <depfile>] [--copy-mode <copy-mode>]
 
 Publish packages.
 
@@ -13762,6 +13758,8 @@ __Options:__
                     key rotation
   --trusted-keys    path to the keys used to sign and trust metadata (default
                     repository `keys/` directory)
+  --trusted-root    path to the initial trusted root metadata (default is to use
+                    1.root.json from the repository)
   --package         path to a package manifest
   --package-list    path to a packages list manifest
   --time-versioning set repository version based on time rather than
