@@ -13745,7 +13745,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx repository publish <repo_path> [--signing-keys <signing-keys>] [--trusted-keys <trusted-keys>] [--package <package...>] [--package-list <package-list...>] [--time-versioning] [--clean] [--depfile <depfile>] [--copy-mode <copy-mode>]
+Usage: ffx repository publish <repo_path> [--signing-keys <signing-keys>] [--trusted-keys <trusted-keys>] [--trusted-root <trusted-root>] [--package <package...>] [--package-list <package-list...>] [--time-versioning] [--clean] [--depfile <depfile>] [--copy-mode <copy-mode>]
 
 Publish packages.
 
@@ -13762,6 +13762,8 @@ __Options:__
                     key rotation
   --trusted-keys    path to the keys used to sign and trust metadata (default
                     repository `keys/` directory)
+  --trusted-root    path to the initial trusted root metadata (default is to use
+                    1.root.json from the repository)
   --package         path to a package manifest
   --package-list    path to a packages list manifest
   --time-versioning set repository version based on time rather than
