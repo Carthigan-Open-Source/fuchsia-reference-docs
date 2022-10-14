@@ -13,6 +13,9 @@ usage:
  fx build-metrics disable
       Disable build metrics collection in fx build.
 
+ fx build-metrics login
+      Authenticate to be able to write data to BQ.
+
  fx build-metrics upload
       Upload any logs/metrics that may have accumulated.
 
