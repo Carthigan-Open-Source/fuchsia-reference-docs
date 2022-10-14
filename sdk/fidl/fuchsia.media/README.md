@@ -2086,14 +2086,27 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 <p>Register a thread as a media thread. This notifies the media subsystem that this thread
 should have an elevated scheduling profile applied to it in order to meet audio or video
 deadlines.</p>
-<p><code>name</code> is the name of the component requesting the profile. <code>period</code> is the suggested
-interval to be scheduled at. If <code>period</code> is 0, then the server will select an appropriate
-interval in an implemenation dependent way. <code>capacity</code> is the suggested CPU capacity to
-reserve for <code>thread_handle</code>. For example, with a 0.1 capacity, 10% of a core will be
-reserved for the thread. For heterogeneous systems, this capacity should be planned against
-the highest performance processor(s) in the system.</p>
-<p>Returns the period and capacity that was applied, if a deadline profile was selected.
-Returns 0 if no deadline profile was selected.</p>
+<p><code>name</code> is the name of a system scheduling role to apply to the thread given by
+<code>thread_handle</code> -- different products may customize the underlying scheduling strategy based
+on the requested role. <code>period</code> is the suggested interval to be scheduled at. <code>period</code> may
+be zero if the thread has no preferred scheduling interval. <code>capacity</code> is the proportion of
+the scheduling interval the thread needs to be running to achieve good performance or to
+meet the scheduling deadline defined by <code>period</code>. <code>capacity</code> may be zero if the workload has
+no firm runtime requirements. Note that <code>capacity</code> should be a good faith estimate based on
+the worst case runtime the thread requires each period.  Excessive capacity requests may
+be rejected or result in scaling back the performance of other threads to fit resource
+limits.</p>
+<p>Capacity, max runtime, and period have the following relationship:</p>
+<p>capacity = max runtime / period</p>
+<p>Where:</p>
+<p>0 &lt;= max runtime &lt;= period    and    0 &lt;= capacity &lt;= 1</p>
+<p>For heterogeneous systems, the capacity should be planned / measured against the highest
+performance processor(s) in the system. The system will automatically adjust the effective
+capacity to account for slower processors and operating points and will avoid processors and
+operating points that are too slow to meet the requested scheduling parameters (provided
+they are reasonable).</p>
+<p>Returns the period and capacity (actually maximum runtime) that was applied, either of which
+may be zero to indicate not applicable.</p>
 
 #### Request {#ProfileProvider.RegisterHandlerWithCapacity_Request}
 
