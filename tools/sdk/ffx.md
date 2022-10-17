@@ -4520,7 +4520,7 @@ Notes:
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx inspect show [<selectors...>] [--manifest <manifest>] [--accessor <accessor>]
+Usage: ffx inspect show [<selectors...>] [--manifest <manifest>] [--file <file>] [--accessor <accessor>]
 
 Print inspect hierarchies
 
@@ -4540,6 +4540,10 @@ __Options:__
   --manifest        the name of the manifest file that we are interested in. If
                     this is provided, the output will only contain monikers for
                     components whose url contains the provided name.
+  --file            the filename we are interested in. If this is provided, the
+                    output will only contain data from components which expose
+                    Inspect under the given file under their out/diagnostics
+                    directory.
   --accessor        the path from where to get the ArchiveAccessor connection.
                     If the given path is a directory, the command will look for
                     a `fuchsia.diagnostics.ArchiveAccessor` service file. If the
