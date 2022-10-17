@@ -176,8 +176,8 @@ received over the socket.</p>
 ### ConnectStructured {#LogSink.ConnectStructured}
 
 <p>Send this socket to be drained, using the structured logs format.</p>
-<p>See //docs/reference/diagnostics/logs/encoding.md for what is expected to be received over
-the socket.</p>
+<p>See //docs/reference/platform-spec/diagnostics/logs-encoding.md for what is expected to be
+received over the socket.</p>
 
 #### Request {#LogSink.ConnectStructured_Request}
 
