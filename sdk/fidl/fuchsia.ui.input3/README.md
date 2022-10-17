@@ -517,6 +517,30 @@ character to the left for LTR languages).</p>
             <td><p>The &quot;Page Up&quot; key.</p>
 </td>
         </tr>
+        <tr id="NonPrintableKey.ESCAPE">
+<td><h3 id="NonPrintableKey.ESCAPE" class="add-link hide-from-toc">ESCAPE</h3></td>
+            <td><code>24581</code></td>
+            <td><p>The <code>Escape</code> or <code>Esc</code> key.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.SELECT">
+<td><h3 id="NonPrintableKey.SELECT" class="add-link hide-from-toc">SELECT</h3></td>
+            <td><code>24588</code></td>
+            <td><p>The Select key. Used to select the window of a task to focus on.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.BRIGHTNESS_DOWN">
+<td><h3 id="NonPrintableKey.BRIGHTNESS_DOWN" class="add-link hide-from-toc">BRIGHTNESS_DOWN</h3></td>
+            <td><code>28672</code></td>
+            <td><p>The Brightness Down key. Typically controls the display brightness.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.BRIGHTNESS_UP">
+<td><h3 id="NonPrintableKey.BRIGHTNESS_UP" class="add-link hide-from-toc">BRIGHTNESS_UP</h3></td>
+            <td><code>28673</code></td>
+            <td><p>The Brightness Up key. Typically controls the display brightness.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
         <tr id="NonPrintableKey.F1">
 <td><h3 id="NonPrintableKey.F1" class="add-link hide-from-toc">F1</h3></td>
             <td><code>36865</code></td>
@@ -613,6 +637,79 @@ character to the left for LTR languages).</p>
             <td><p>General purpose virtual function key, as index 4.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
+        <tr id="NonPrintableKey.MEDIA_PLAY_PAUSE">
+<td><h3 id="NonPrintableKey.MEDIA_PLAY_PAUSE" class="add-link hide-from-toc">MEDIA_PLAY_PAUSE</h3></td>
+            <td><code>40968</code></td>
+            <td><p>Pause the currently playing media.</p>
+<p>NOTE: Media controller devices should use this value rather than
+<code>PAUSE</code> for their pause keys.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.AUDIO_VOLUME_DOWN">
+<td><h3 id="NonPrintableKey.AUDIO_VOLUME_DOWN" class="add-link hide-from-toc">AUDIO_VOLUME_DOWN</h3></td>
+            <td><code>49162</code></td>
+            <td><p>Decrease audio volume.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.AUDIO_VOLUME_UP">
+<td><h3 id="NonPrintableKey.AUDIO_VOLUME_UP" class="add-link hide-from-toc">AUDIO_VOLUME_UP</h3></td>
+            <td><code>49163</code></td>
+            <td><p>Increase audio volume.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.AUDIO_VOLUME_MUTE">
+<td><h3 id="NonPrintableKey.AUDIO_VOLUME_MUTE" class="add-link hide-from-toc">AUDIO_VOLUME_MUTE</h3></td>
+            <td><code>49164</code></td>
+            <td><p>Toggle between muted state and prior volume level.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.BROWSER_BACK">
+<td><h3 id="NonPrintableKey.BROWSER_BACK" class="add-link hide-from-toc">BROWSER_BACK</h3></td>
+            <td><code>61440</code></td>
+            <td><p>Navigate to previous content or page in current history.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.BROWSER_FAVORITES">
+<td><h3 id="NonPrintableKey.BROWSER_FAVORITES" class="add-link hide-from-toc">BROWSER_FAVORITES</h3></td>
+            <td><code>61441</code></td>
+            <td><p>Open the list of browser favorites.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.BROWSER_FORWARD">
+<td><h3 id="NonPrintableKey.BROWSER_FORWARD" class="add-link hide-from-toc">BROWSER_FORWARD</h3></td>
+            <td><code>61442</code></td>
+            <td><p>Navigate to next content or page in current history.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.BROWSER_HOME">
+<td><h3 id="NonPrintableKey.BROWSER_HOME" class="add-link hide-from-toc">BROWSER_HOME</h3></td>
+            <td><code>61443</code></td>
+            <td><p>Go to the user’s preferred home page.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.BROWSER_REFRESH">
+<td><h3 id="NonPrintableKey.BROWSER_REFRESH" class="add-link hide-from-toc">BROWSER_REFRESH</h3></td>
+            <td><code>61444</code></td>
+            <td><p>Refresh the current page or content.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.BROWSER_SEARCH">
+<td><h3 id="NonPrintableKey.BROWSER_SEARCH" class="add-link hide-from-toc">BROWSER_SEARCH</h3></td>
+            <td><code>61445</code></td>
+            <td><p>Call up the user’s preferred search page.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.BROWSER_STOP">
+<td><h3 id="NonPrintableKey.BROWSER_STOP" class="add-link hide-from-toc">BROWSER_STOP</h3></td>
+            <td><code>61446</code></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
+        <tr id="NonPrintableKey.ZOOM_TOGGLE">
+<td><h3 id="NonPrintableKey.ZOOM_TOGGLE" class="add-link hide-from-toc">ZOOM_TOGGLE</h3></td>
+            <td><code>73799</code></td>
+            <td><p>Toggle between full-screen and scaled content, or alter magnification level.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+        </tr>
 </table>
 
 
@@ -621,7 +718,7 @@ character to the left for LTR languages).</p>
 ### KeyEvent  {#KeyEvent data-text="KeyEvent"}
 
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=353)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=443)*
 <p>A Keyboard event generated to reflect key input. <code>timestamp</code> and <code>type</code> are required.
 At least one of <code>key</code> and <code>key_meaning</code>  must be set for a valid event.</p>
 
@@ -726,7 +823,7 @@ Caps Lock key is not currently actuated.</p>
 ## **UNIONS**
 
 ### KeyMeaning [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#KeyMeaning data-text="KeyMeaning"}
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=340)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=430)*
 <p>The meaning of the key press. This is typically the Unicode codepoint inserted
 by this event, or an enum representing a key that corresponds to whitespace or
 is otherwise unprintable.</p>
