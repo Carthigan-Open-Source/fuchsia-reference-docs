@@ -684,6 +684,17 @@ drivers_documentation:
   short_description: Broadcom BCM43xx FullMAC WLAN testing driver
   supported_system_configurations: []
 - areas:
+  - Connectivity
+  - Ethernet
+  families: []
+  manufacturer: Intel
+  models:
+  - I225-LM
+  name: igc
+  path: //src/connectivity/ethernet/drivers/third_party/igc
+  short_description: FreeBSD Intel ethernet driver(NUC 11 and later)
+  supported_system_configurations: []
+- areas:
   - USB
   families:
   - generic
