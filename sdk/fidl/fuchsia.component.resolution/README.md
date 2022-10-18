@@ -102,7 +102,7 @@ path to its containing subpackage (for example,
 ## **STRUCTS**
 
 ### Context  {#Context data-text="Context"}
-*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=77)*
+*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=82)*
 <p>A component resolution context, used when resolving component URLs relative
 to another component. The context is stored in a byte array that persists a
 value used by the target <code>Resolver</code> to locate and resolve a component by
@@ -229,7 +229,7 @@ Type: <code>uint32</code>
 ### Component [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Component data-text="Component"}
 
 
-*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=12)*
+*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=13)*
 <p>A component is a unit of executable software.</p>
 <p>This object provides the component's declaration, access to its package's
 content, and relevant metadata as resolved <code>fuchsia.component.resolution.Resolver</code>.</p>
@@ -304,6 +304,15 @@ with a parent <code>Component</code>.</p>
 only be resolved via <code>ResolveWithContext</code>, which requires a valid
 resolution <code>Context</code>.</p>
 </td>
+        </tr>
+        <tr id="Component.abi_revision">
+<td><h3 id="Component.abi_revision" class="add-link hide-from-toc">6</h3></td>
+            <td><code>abi_revision</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.version/'>fuchsia.version</a>/<a class='link' href='../fuchsia.version/#AbiRevision'>AbiRevision</a></code>
+            </td>
+            <td><p>The target ABI revision of the resolved component.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
         </tr>
 </table>
 
@@ -399,7 +408,7 @@ resolution <code>Context</code>.</p>
 </td>
         </tr>
         <tr id="MAX_RESOLUTION_CONTEXT_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=68">MAX_RESOLUTION_CONTEXT_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=73">MAX_RESOLUTION_CONTEXT_SIZE</a></td>
                 <td>
                     <code>8192</code>
                 </td>
