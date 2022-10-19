@@ -8795,7 +8795,7 @@ __Commands:__
   enable            enables a network interface
   get               queries a network interface
   ip-forward        get or set IP forwarding for an interface
-  list              lists network interfaces
+  list              lists network interfaces (supports ffx machine output)
 
 ```
 
@@ -9078,7 +9078,7 @@ __Options:__
 
 Usage: ffx net if list [<name_pattern>] [--json]
 
-lists network interfaces
+lists network interfaces (supports ffx machine output)
 
 Positional Arguments:
   name_pattern
@@ -9167,8 +9167,9 @@ __Commands:__
   clear             removes all entries associated with a network interface from
                     the neighbor table
   del               removes an entry from the neighbor table
-  list              lists neighbor table entries
-  watch             watches neighbor table entries for state changes
+  list              lists neighbor table entries (supports ffx machine output)
+  watch             watches neighbor table entries for state changes (supports
+                    ffx machine output)
   config            commands for the Neighbor Unreachability Detection
                     configuration
 
@@ -9359,7 +9360,7 @@ __Options:__
 
 Usage: ffx net neigh list [--json]
 
-lists neighbor table entries
+lists neighbor table entries (supports ffx machine output)
 
 ```
 
@@ -9378,7 +9379,7 @@ __Options:__
 
 Usage: ffx net neigh watch [--json-lines]
 
-watches neighbor table entries for state changes
+watches neighbor table entries for state changes (supports ffx machine output)
 
 ```
 
@@ -9413,7 +9414,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  list              lists devices
+  list              lists devices (supports ffx machine output)
   add               adds a route to the route table
   del               deletes a route from the route table
 
@@ -9471,7 +9472,7 @@ __Options:__
 
 Usage: ffx net route list [--json]
 
-lists devices
+lists devices (supports ffx machine output)
 
 ```
 
