@@ -989,7 +989,7 @@ always have a value this field is provided.</p>
 ### RuntimeCrashReport [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RuntimeCrashReport data-text="RuntimeCrashReport"}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=135)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=138)*
 <p>Represents a crash report for a runtime exception, applicable to most languages.</p>
 
 <table>
@@ -1007,7 +1007,7 @@ always have a value this field is provided.</p>
 <td><h3 id="RuntimeCrashReport.exception_message" class="add-link hide-from-toc">2</h3></td>
             <td><code>exception_message</code></td>
             <td>
-                <code>string[2048]</code>
+                <code>string[4096]</code>
             </td>
             <td><p>The exception message, e.g., &quot;cannot open file&quot;.</p>
 </td>
@@ -1142,12 +1142,12 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
         <tr id="MAX_EXCEPTION_MESSAGE_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=132">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=135">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
                 <td>
-                    <code>2048</code>
+                    <code>4096</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
         </tr>
         <tr id="MAX_EXCEPTION_TYPE_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=131">MAX_EXCEPTION_TYPE_LENGTH</a></td>
