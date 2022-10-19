@@ -3260,7 +3260,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### ColorSpace  {#ColorSpace data-text="ColorSpace"}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=118)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=124)*
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
 Parametric color spaces may require additional properties.</p>
@@ -4055,7 +4055,7 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### ColorSpaceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpaceType data-text="ColorSpaceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=148)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=154)*
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
 example, we'd add a separate entry to this list for that variant.  Similarly
@@ -4142,6 +4142,13 @@ insufficiently-defined combos).</p>
 application-specific colorspace that isn't describable by another entry
 in this enum.</p>
 </td>
+        </tr>
+        <tr id="ColorSpaceType.DO_NOT_CARE">
+<td><h3 id="ColorSpaceType.DO_NOT_CARE" class="add-link hide-from-toc">DO_NOT_CARE</h3></td>
+            <td><code>4294967294</code></td>
+            <td><p>The sysmem client is explicitly indicating that the sysmem client does
+not care which color space is chosen / used.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
         </tr>
 </table>
 
@@ -4338,6 +4345,14 @@ Compatible with ZX_PIXEL_FORMAT_ARGB_2_10_10_10.</p>
 Compatible with VK_FORMAT_A2B10G10R10_UNORM_PACK32.
 Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 </td>
+        </tr>
+        <tr id="PixelFormatType.DO_NOT_CARE">
+<td><h3 id="PixelFormatType.DO_NOT_CARE" class="add-link hide-from-toc">DO_NOT_CARE</h3></td>
+            <td><code>4294967294</code></td>
+            <td><p>The sysmem client is explicitly indicating that the sysmem client does
+not care which pixel format is chosen / used.  When setting this value,
+the sysmem client must not set format_modifier_value.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
         </tr>
 </table>
 
