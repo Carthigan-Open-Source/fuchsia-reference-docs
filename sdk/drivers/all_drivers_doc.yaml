@@ -1076,6 +1076,15 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: buckeye
+  path: //src/devices/board/drivers/buckeye
+  short_description: BUCKEYE board driver
+  supported_system_configurations: []
+- areas:
+  - Board
   - Test
   families: []
   manufacturer: ''
