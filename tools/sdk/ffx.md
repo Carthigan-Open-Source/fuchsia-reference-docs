@@ -12667,7 +12667,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product get <product_bundle_url> [<out_dir>] [--force] [--repository <repository>]
+Usage: ffx product get <product_bundle_url> [<out_dir>] [--force] [--oob-auth] [--repository <repository>]
 
 Retrieve image data.
 
@@ -12683,6 +12683,7 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --force           get the data again, even if it's already present locally.
+  --oob-auth        use an insecure oauth2 token flow.
   --repository      repositories will be named `NAME`. Defaults to the product
                     bundle name.
   --help            display usage information
@@ -12750,7 +12751,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundle get [<product_bundle_name>] [--cached] [--force] [--repository <repository>]
+Usage: ffx product-bundle get [<product_bundle_name>] [--cached] [--force] [--oob-auth] [--repository <repository>]
 
 Retrieve image data.
 
@@ -12767,6 +12768,7 @@ __Options:__
   --cached          do no network IO, use the locally cached version or fail.
   --force           force a download even if the bundle is already stored
                     locally.
+  --oob-auth        use an insecure oauth2 token flow.
   --repository      repositories will be named `NAME`. Defaults to the product
                     bundle name.
   --help            display usage information
@@ -12777,7 +12779,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product-bundle list [--cached]
+Usage: ffx product-bundle list [--cached] [--oob-auth]
 
 Display a list of product bundle names.
 
@@ -12788,6 +12790,7 @@ __Options:__
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
   --cached          do no network IO, use the locally cached version or fail.
+  --oob-auth        use an insecure oauth2 token flow.
   --help            display usage information
 
 ```
