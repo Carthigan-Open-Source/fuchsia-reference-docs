@@ -1806,6 +1806,7 @@ drivers_documentation:
   - T931
   - S905D3
   - A311D
+  - A5
   name: aml-nna
   path: //src/devices/ml/drivers/aml-nna
   short_description: AMLogic NNA driver
