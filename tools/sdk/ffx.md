@@ -9076,7 +9076,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net if list [<name_pattern>] [--json]
+Usage: ffx net if list [<name_pattern>]
 
 lists network interfaces (supports ffx machine output)
 
@@ -9089,7 +9089,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --json            format output as JSON
   --help            display usage information
 
 ```
@@ -9358,7 +9357,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net neigh list [--json]
+Usage: ffx net neigh list
 
 lists neighbor table entries (supports ffx machine output)
 
@@ -9368,7 +9367,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --json            format output as JSON
   --help            display usage information
 
 ```
@@ -9377,7 +9375,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net neigh watch [--json-lines]
+Usage: ffx net neigh watch
 
 watches neighbor table entries for state changes (supports ffx machine output)
 
@@ -9387,7 +9385,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --json-lines      format output as newline-delimited JSON
   --help            display usage information
 
 ```
@@ -9470,7 +9467,7 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx net route list [--json]
+Usage: ffx net route list
 
 lists devices (supports ffx machine output)
 
@@ -9480,7 +9477,6 @@ __Options:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-  --json            format output as JSON
   --help            display usage information
 
 ```
