@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## ImeService {#ImeService}
@@ -123,6 +124,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### DispatchKey3 {#InputMethodEditor.DispatchKey3}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 8</span></div>
+
 #### Request {#InputMethodEditor.DispatchKey3_Request}
 
 <table>
@@ -159,6 +161,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### InjectInput {#InputMethodEditor.InjectInput}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 8</span></div>
+
 #### Request {#InputMethodEditor.InjectInput_Request}
 
 <table>
@@ -1488,7 +1491,8 @@ message.</p>
             <td><p>Pressing the action key inserts a new line into the text field. In
 contrast to other values, which all stop editing and invoke a specific
 action.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
+</td>
         </tr>
 </table>
 
@@ -1568,7 +1572,8 @@ calendar widget on the side, to aid in date time entry.</p>
 <td><h3 id="KeyboardType.MULTILINE" class="add-link hide-from-toc">MULTILINE</h3></td>
             <td><code>4</code></td>
             <td><p>Multi-line text.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
+</td>
         </tr>
 </table>
 

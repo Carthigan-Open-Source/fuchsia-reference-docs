@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
@@ -19,6 +20,7 @@ expected to implement this protocol and subscribe via Provider.WatchState.</p>
 The Listener is expected to acknowledge each call explicitly and will
 not receive new state until this acknowledgement is done.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
 #### Request {#Listener.OnStateChanged_Request}
 
 <table>
@@ -54,6 +56,7 @@ The server will always invoke listener.OnStateChanged at least once with
 the initial state, and after that invoke listener.OnStateChanged
 whenever the system's state changes.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
 #### Request {#Provider.WatchState_Request}
 
 <table>
@@ -78,6 +81,7 @@ evidence to set the system's activity state.</p>
 <code>activity_id</code> is the nonce which was passed into StartOngoingActivity.
 <code>end_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
 #### Request {#Tracker.EndOngoingActivity_Request}
 
 <table>
@@ -106,6 +110,7 @@ evidence to set the system's activity state.</p>
 <p>Reports a discrete activity such as a keystroke.
 <code>event_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
 #### Request {#Tracker.ReportDiscreteActivity_Request}
 
 <table>
@@ -136,6 +141,7 @@ evidence to set the system's activity state.</p>
 passed to EndOngoingActivity.
 <code>start_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
 #### Request {#Tracker.StartOngoingActivity_Request}
 
 <table>

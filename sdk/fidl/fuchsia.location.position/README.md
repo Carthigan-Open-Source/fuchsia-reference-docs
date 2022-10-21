@@ -6,6 +6,7 @@
 <p>Protocols and types related to positions.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## EmergencyProvider {#EmergencyProvider}

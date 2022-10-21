@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -186,6 +187,7 @@ device.</li>
 <p>Provides two way communications between device and upper layers to exchange
 device health information.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 ### LogDebugInfoToSyslog {#Diagnostics.LogDebugInfoToSyslog}
 
 <p>Requests that the device produces debugging information in the system
@@ -384,6 +386,7 @@ mode more restrictive than the one requested.</li>
 
 <p>Retrieves a snapshot of traffic counters on this port.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+
 #### Request {#Port.GetCounters_Request}
 
 &lt;EMPTY&gt;
@@ -428,6 +431,7 @@ mode more restrictive than the one requested.</li>
 <li>request <code>diagnostics</code> grants access to diagnostics information.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 #### Request {#Port.GetDiagnostics_Request}
 
 <table>

@@ -7,6 +7,7 @@
 tracing service.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
 
+
 ## **PROTOCOLS**
 
 ## BufferReceiver {#BufferReceiver}
@@ -19,6 +20,7 @@ system tracing service.</p>
 <p>Sends a file to be used as a trace buffer.
 The file must support writable mmap() access.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 #### Request {#BufferReceiver.ProvideBuffer_Request}
 
 <table>

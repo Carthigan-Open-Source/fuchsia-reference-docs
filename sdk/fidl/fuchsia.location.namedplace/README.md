@@ -8,6 +8,7 @@ countries, regions, etc. This specifically excludes protocols and types
 related to latitude and longitude.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## RegulatoryRegionConfigurator {#RegulatoryRegionConfigurator}

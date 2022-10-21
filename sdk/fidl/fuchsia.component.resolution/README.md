@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Resolver {#Resolver}
@@ -108,6 +109,7 @@ to another component. The context is stored in a byte array that persists a
 value used by the target <code>Resolver</code> to locate and resolve a component by
 relative path (for example, by a subpackage name).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="Context.bytes">
@@ -312,7 +314,8 @@ resolution <code>Context</code>.</p>
                 <code><a class='link' href='../fuchsia.version/'>fuchsia.version</a>/<a class='link' href='../fuchsia.version/#AbiRevision'>AbiRevision</a></code>
             </td>
             <td><p>The target ABI revision of the resolved component.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+</td>
         </tr>
 </table>
 
@@ -414,6 +417,7 @@ resolution <code>Context</code>.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of bytes for a <code>Context</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+</td>
         </tr>
 </table>

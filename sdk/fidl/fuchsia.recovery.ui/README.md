@@ -6,6 +6,7 @@
 <p>This library defines the interfaces for communicating with Recovery UI components</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## FactoryResetCountdown {#FactoryResetCountdown}
@@ -46,6 +47,7 @@ call per connection and then on change after that.</p>
 <p>The return value is used for flow control, and implementers should acknowledge receipt of
 each message in order to continue receiving future messages.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
 #### Request {#ProgressRenderer.Render_Request}
 
 <table>
@@ -77,6 +79,7 @@ slowly to percent_complete</p>
 <p>The return value is used for flow control, and implementers should acknowledge receipt of
 each message in order to continue receiving future messages.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 #### Request {#ProgressRenderer.Render2_Request}
 
 <table>

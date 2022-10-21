@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Admin {#Admin}
@@ -240,6 +241,7 @@ Register channel will be used at most once to notify the watcher of an
 impending reboot and allow it the chance to respond.</p>
 <p>Watchers can unregister by closing the underlying channel.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
+
 #### Request {#RebootMethodsWatcherRegister.Register_Request}
 
 <table>
@@ -267,6 +269,7 @@ the request.</p>
 watcher of an impending reboot and allow it the chance to respond.</p>
 <p>Watchers can unregister by closing their <code>RebootMethodsWatcher</code> channel.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 #### Request {#RebootMethodsWatcherRegister.RegisterWithAck_Request}
 
 <table>

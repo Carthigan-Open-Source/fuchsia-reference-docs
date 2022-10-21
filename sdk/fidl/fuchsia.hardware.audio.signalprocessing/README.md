@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
@@ -959,7 +960,8 @@ the latency can't be set by a client, it can only provided by the server in a
                 <code>vector&lt;uint8&gt;[4096]</code>
             </td>
             <td><p>If included, an opaque object of octets for exchanging vendor specific information.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
 
@@ -1643,7 +1645,8 @@ to <code>EqualizerBandType</code> <code>HIGH_SHELF</code>.</p>
                     <code>4096</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
         <tr id="MAX_COUNT_DYNAMICS_BANDS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio.signalprocessing/dynamics.fidl;l=8">MAX_COUNT_DYNAMICS_BANDS</a></td>

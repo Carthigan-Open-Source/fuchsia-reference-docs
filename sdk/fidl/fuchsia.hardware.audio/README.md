@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Codec {#Codec}
@@ -727,6 +728,7 @@ Must be delivered with timestamps that are monotonically increasing.</p>
 first <code>WatchDelayInfo</code> sent by the client. The driver will not respond to subsequent client
 <code>WatchDelayInfo</code> calls until the delay info changes from what was most recently reported.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 #### Request {#RingBuffer.WatchDelayInfo_Request}
 
 &lt;EMPTY&gt;
@@ -1431,7 +1433,8 @@ clock cycle.</p>
             <td><p>Left justified, variable number of channels, data starts one clock cycle after the frame
 sync changes from low to high clocked out at the rising edge of sclk. The frame sync must
 stay high for exactly 1 clock cycle.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+</td>
         </tr>
         <tr id="DaiFrameFormatStandard.TDM3">
 <td><h3 id="DaiFrameFormatStandard.TDM3" class="add-link hide-from-toc">TDM3</h3></td>
@@ -1439,7 +1442,8 @@ stay high for exactly 1 clock cycle.</p>
             <td><p>Left justified, variable number of channels, data starts two clock cycles after the frame
 sync changes from low to high clocked out at the rising edge of sclk. The frame sync must
 stay high for exactly 1 clock cycle.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+</td>
         </tr>
 </table>
 
@@ -1697,6 +1701,7 @@ unspecified.</p>
 *Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=10)*
 <p>Delay information as returned by the driver.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="DelayInfo.internal_delay">
@@ -1936,7 +1941,8 @@ respond to <code>WatchPlugState</code> only the first time it is called, with <c
 the chosen format. When precisely synchronizing presentation across multiple entities
 (e.g. devices), the external delay should be taken into account.
 If not included <code>external_delay</code> is unknown.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+</td>
         </tr>
         <tr id="RingBufferProperties.fifo_depth">
 <td><h3 id="RingBufferProperties.fifo_depth" class="add-link hide-from-toc">2</h3></td>
@@ -1970,7 +1976,8 @@ undetected underruns when generating the data as determined by the <code>CreateR
 delays added by any software interfacing with the audio hardware do not occur under most
 scenarios, and must detect and report underruns. How an underrun is reported is not defined
 in this API.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+</td>
         </tr>
         <tr id="RingBufferProperties.needs_cache_flush_or_invalidate">
 <td><h3 id="RingBufferProperties.needs_cache_flush_or_invalidate" class="add-link hide-from-toc">3</h3></td>

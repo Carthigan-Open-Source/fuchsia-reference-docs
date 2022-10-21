@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
@@ -283,10 +284,12 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_RSRC_SYSTEM_MEXEC_BASE</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 ### Get {#MexecResource.Get}
 
 <p>Get an MEXEC resource handle as <code>resource</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 #### Request {#MexecResource.Get_Request}
 
 &lt;EMPTY&gt;

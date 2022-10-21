@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## DeviceWatcher {#DeviceWatcher}
@@ -64,6 +65,7 @@ on the server will always have this behavior.</p>
 <p>LoWPAN MAC address.</p>
 <p>On 802.15.4 networks, this is an EUI64.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="MacAddress.octets">

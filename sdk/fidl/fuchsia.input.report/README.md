@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## InputDevice {#InputDevice}
@@ -1056,7 +1057,8 @@ and they should be in the same units as <code>position_x</code> and <code>positi
 contact was an intended, valid contact. The device should report 0 if the
 contact is not a valid touch. The device should report 1 if the contact is
 intended and valid (e.g. a pointing touch)</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+</td>
         </tr>
 </table>
 

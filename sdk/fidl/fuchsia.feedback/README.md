@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## ComponentDataRegister {#ComponentDataRegister}
@@ -465,6 +466,7 @@ Type: <code>uint16</code>
 *Defined in [fuchsia.feedback/last_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=108)*
 <p>Reasons why a device last rebooted.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="RebootReason.UNKNOWN">
@@ -1147,7 +1149,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                     <code>4096</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+</td>
         </tr>
         <tr id="MAX_EXCEPTION_TYPE_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=131">MAX_EXCEPTION_TYPE_LENGTH</a></td>

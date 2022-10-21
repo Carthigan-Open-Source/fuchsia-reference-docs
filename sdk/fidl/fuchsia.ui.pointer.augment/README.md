@@ -41,6 +41,7 @@ would be reasonable to mint a new augmentation.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## GlobalMouse {#GlobalMouse}

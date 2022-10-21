@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Tree {#Tree}
@@ -99,6 +100,7 @@ ListChildNames and OpenChild.</p>
 <p>Returns an empty vector and closes the channel when no more names are present.
 Implementors may eagerly close the channel after sending the last batch.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 #### Request {#TreeNameIterator.GetNext_Request}
 
 &lt;EMPTY&gt;

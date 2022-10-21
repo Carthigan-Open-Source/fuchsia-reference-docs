@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Counters {#Counters}
@@ -336,6 +337,7 @@ which may differ from the static factory-assigned MAC address.</p>
 device is re-associated to a different network or a factory
 reset is performed.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 #### Request {#DeviceExtra.GetCurrentMacAddress_Request}
 
 &lt;EMPTY&gt;
@@ -835,7 +837,8 @@ considered as a synonym to Role::ROUTER.</p>
                 <code><a class='link' href='#IpCounters'>IpCounters</a></code>
             </td>
             <td><p>IP Counters for TX.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
+</td>
         </tr>
         <tr id="AllCounters.ip_rx">
 <td><h3 id="AllCounters.ip_rx" class="add-link hide-from-toc">7</h3></td>
@@ -844,7 +847,8 @@ considered as a synonym to Role::ROUTER.</p>
                 <code><a class='link' href='#IpCounters'>IpCounters</a></code>
             </td>
             <td><p>IP Counters for RX.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
+</td>
         </tr>
 </table>
 
@@ -1148,6 +1152,7 @@ must be ignored when read and zero when set.</p>
 *Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=214)*
 <p>Counters associated with the IP layer.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
+
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="IpCounters.success">
