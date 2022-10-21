@@ -12636,7 +12636,7 @@ __Commands:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-Usage: ffx product create --partitions <partitions> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] --out-dir <out-dir>
+Usage: ffx product create --partitions <partitions> [--system-a <system-a>] [--system-b <system-b>] [--system-r <system-r>] [--tuf-keys <tuf-keys>] --out-dir <out-dir>
 
 Create a Product Bundle using the outputs of Product Assembly.
 
@@ -12654,6 +12654,10 @@ __Options:__
                     in slot B.
   --system-r        path to an assembly manifest, which specifies images to put
                     in slot R.
+  --tuf-keys        path to the directory of TUF keys, which should include
+                    root.json, snapshot.json, targets.json, and timestamp.json.
+                    If provided, then a TUF repository will be created inside
+                    the product bundle and filled with the product blobs.
   --out-dir         directory to write the product bundle.
   --help            display usage information
 
