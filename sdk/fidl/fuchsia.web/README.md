@@ -814,9 +814,10 @@ in Incognito and other private browsing modes.</p>
 <p>Log lines are written to the <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogsSink'>LogsSink</a> configured
 for this <a class='link' href='../fuchsia.web/'>fuchsia.web</a>/<a class='link' href='../fuchsia.web/#Frame'>Frame</a>, with severities mapped as follows:</p>
 <ul>
-<li><code>debug()</code>, <code>log()</code> and <code>info()</code> are logged at <code>INFO</code> severity.</li>
-<li><code>warn()</code> is logged at <code>WARN</code> severity.</li>
-<li><code>error()</code> is logged at <code>ERROR</code> severity.</li>
+<li><code>debug()</code>, <code>log()</code> and <code>info()</code> are logged at <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogLevelFilter.INFO'>LogLevelFilter.INFO</a>
+severity.</li>
+<li><code>warn()</code> is logged at <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogLevelFilter.WARN'>LogLevelFilter.WARN</a> severity.</li>
+<li><code>error()</code> is logged at <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogLevelFilter.ERROR'>LogLevelFilter.ERROR</a> severity.</li>
 </ul>
 
 #### Request {#Frame.SetJavaScriptLogLevel_Request}
@@ -1051,6 +1052,7 @@ will disconnect with <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>Supplies a set of <a class='link' href='#UrlRequestRewriteRule'>UrlRequestRewriteRule</a> to apply on every subsequent URL request.</p>
 <ul>
 <li><code>rules</code> are cumulative and applied in order.</li>
+<li><code>rules</code> are only applied on the first URL request in a redirect chain.</li>
 <li><code>rules</code> will be validated before being applied. If <code>rules</code> are invalid, the <a class='link' href='#Frame'>Frame</a>
 will be closed with <code>ERR_INVALID_ARGS</code>.</li>
 <li><a class='link' href='#Frame.SetUrlRequestRewriteRules'>Frame.SetUrlRequestRewriteRules</a> must not be called again until its acknowledgement
@@ -1103,7 +1105,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=505)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=507)*
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
 the MessagePort channel is torn down.</p>
@@ -1350,7 +1352,7 @@ received. The returned <a class='link' href='#NavigationDecision'>NavigationDeci
 </table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=535)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=537)*
 
 ### OnPopupFrameCreated {#PopupFrameCreationListener.OnPopupFrameCreated}
 
@@ -1430,7 +1432,7 @@ the acknowledgement callback is invoked.</p>
 &lt;EMPTY&gt;
 
 ### MessagePort_PostMessage_Response  {#MessagePort_PostMessage_Response data-text="MessagePort_PostMessage_Response"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=515)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=517)*
 
 &lt;EMPTY&gt;
 
@@ -2140,7 +2142,7 @@ Popup Frames created by the Frame will have a name derived from the parent Frame
 <code>REQUIRE_USER_ACTIVATION</code>.
 <a class='link' href='#CreateFrame'>CreateFrame</a> will fail with <code>ZX_ERR_NOT_SUPPORTED</code> if the value specified is not
 supported by the <a class='link' href='#Context'>Context</a>.</p>
-<p><b>DEPRECATED </b>- use fuchsia.web.SetContentAreaSettings instead</p></td>
+<p><b>DEPRECATED </b>- use fuchsia.web/Frame.SetContentAreaSettings instead</p></td>
         </tr>
         <tr id="CreateFrameParams.explicit_sites_filter_error_page">
 <td><h3 id="CreateFrameParams.explicit_sites_filter_error_page" class="add-link hide-from-toc">4</h3></td>
@@ -2163,7 +2165,7 @@ If set and such filtering is not supported, the <a class='link' href='#Frame'>Fr
 ### CreateView2Args [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateView2Args data-text="CreateView2Args"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=553)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=555)*
 <p>Args for Frame.CreateView2(), see above.</p>
 
 <table>
@@ -2423,7 +2425,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 ### PopupFrameCreationInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#PopupFrameCreationInfo data-text="PopupFrameCreationInfo"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=526)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=528)*
 <p>Specifies additional information about a newly created popup frame.</p>
 
 <table>
@@ -2559,7 +2561,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 
 
 *Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=92)*
-<p>Appends <code>query</code> to the URL query. If the URL request already has a query, <code>query</code> will be
+<p>Appends <code>query</code> to the URL's query. If the URL request already has a query, <code>query</code> will be
 appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will be set to <code>query</code>.</p>
 <ul>
 <li><code>query</code> must be set.</li>
@@ -2582,7 +2584,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 
 
 *Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=64)*
-<p>If <code>query_pattern</code> in the URL query, removes <code>header_name</code> from the list of headers. If
+<p>If <code>query_pattern</code> is in the URL's query, removes <code>header_name</code> from the list of headers. If
 <code>query_pattern</code> is not set, removes <code>header_name</code> from the list of headers unconditionally.</p>
 <ul>
 <li><code>header_name</code> must be set.</li>
@@ -2694,7 +2696,7 @@ Requests are allowed by default.</p>
 
 
 *Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl;l=73)*
-<p>If <code>pattern</code> is found in the URL request query, replaces it with <code>substitution</code>.</p>
+<p>If <code>pattern</code> is found in the URL's query, replaces it with <code>substitution</code>.</p>
 <ul>
 <li><code>pattern</code> and <code>substitution</code> must be set.</li>
 <li><code>substitution</code> must be a valid
@@ -2724,7 +2726,7 @@ Requests are allowed by default.</p>
 ### WebMessage [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#WebMessage data-text="WebMessage"}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=483)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=485)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2871,7 +2873,7 @@ Requests are allowed by default.</p>
 </table>
 
 ### IncomingTransferable [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#IncomingTransferable data-text="IncomingTransferable"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=498)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=500)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="IncomingTransferable.message_port">
@@ -2885,7 +2887,7 @@ Requests are allowed by default.</p>
 </table>
 
 ### MessagePort_PostMessage_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#MessagePort_PostMessage_Result data-text="MessagePort_PostMessage_Result"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=515)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=517)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="MessagePort_PostMessage_Result.response">
@@ -2955,7 +2957,7 @@ Requests are allowed by default.</p>
 </table>
 
 ### OutgoingTransferable [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#OutgoingTransferable data-text="OutgoingTransferable"}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=494)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=496)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="OutgoingTransferable.message_port">
@@ -2987,7 +2989,7 @@ Requests are allowed by default.</p>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteRemoveHeader'>UrlRequestRewriteRemoveHeader</a></code>
             </td>
-            <td><p>Removes a header based on the presence of a pattern in the URL query.</p>
+            <td><p>Removes a header based on the presence of a pattern in the URL's query.</p>
 </td>
         </tr>
         <tr id="UrlRequestRewrite.substitute_query_pattern">
@@ -2996,7 +2998,7 @@ Requests are allowed by default.</p>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteSubstituteQueryPattern'>UrlRequestRewriteSubstituteQueryPattern</a></code>
             </td>
-            <td><p>Substitutes a pattern in the URL query.</p>
+            <td><p>Substitutes a pattern in the URL's query.</p>
 </td>
         </tr>
         <tr id="UrlRequestRewrite.replace_url">
@@ -3014,7 +3016,7 @@ Requests are allowed by default.</p>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteAppendToQuery'>UrlRequestRewriteAppendToQuery</a></code>
             </td>
-            <td><p>Appends to the URL query.</p>
+            <td><p>Appends to the URL's query.</p>
 </td>
         </tr>
 </table>
@@ -3182,7 +3184,7 @@ Type: <code>uint64</code>
 ### NavigationEventListenerFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NavigationEventListenerFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=547)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=549)*
 <p>Flags clients can set when connecting a <a class='link' href='#NavigationEventListener'>NavigationEventListener</a> to indicates interest in
 optional features.</p>
 

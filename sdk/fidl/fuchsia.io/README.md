@@ -2157,7 +2157,7 @@ the event isn't referencing a particular entry (e.g. for the
 <code>IDLE</code> event).</p>
 
 ## File {#File}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=51)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=54)*
 <p>A <a class='link' href='#Node'>Node</a> which contains a sequence of bytes of definite length.</p>
 <p>NOTE: cloned connections do not share their seek offset with their source
 connection.</p>
@@ -2434,7 +2434,7 @@ implementation is free to choose the semantics of the returned VMO.</p>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#File2_GetBackingMemory_Result'>File2_GetBackingMemory_Result</a></code>
+                <code><a class='link' href='#File_GetBackingMemory_Result'>File_GetBackingMemory_Result</a></code>
             </td>
         </tr>
 </table>
@@ -2631,7 +2631,7 @@ read access without actually read anything, and return an empty
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#File2_Read_Result'>File2_Read_Result</a></code>
+                <code><a class='link' href='#Readable_Read_Result'>Readable_Read_Result</a></code>
             </td>
         </tr>
 </table>
@@ -2680,7 +2680,7 @@ read access without actually reading anything, and return an empty
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#File2_ReadAt_Result'>File2_ReadAt_Result</a></code>
+                <code><a class='link' href='#File_ReadAt_Result'>File_ReadAt_Result</a></code>
             </td>
         </tr>
 </table>
@@ -2742,7 +2742,7 @@ as if it was zeroed.</p>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#File2_Resize_Result'>File2_Resize_Result</a></code>
+                <code><a class='link' href='#File_Resize_Result'>File_Resize_Result</a></code>
             </td>
         </tr>
 </table>
@@ -2787,7 +2787,7 @@ of the file.</li>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#File2_Seek_Result'>File2_Seek_Result</a></code>
+                <code><a class='link' href='#File_Seek_Result'>File_Seek_Result</a></code>
             </td>
         </tr>
 </table>
@@ -2971,7 +2971,7 @@ in append mode.</li>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#File2_Write_Result'>File2_Write_Result</a></code>
+                <code><a class='link' href='#Writable_Write_Result'>Writable_Write_Result</a></code>
             </td>
         </tr>
 </table>
@@ -3027,342 +3027,7 @@ successful write of zero bytes.</li>
         <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#File2_WriteAt_Result'>File2_WriteAt_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-## File2 {#File2}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=64)*
-<p>The non-<a class='link' href='#Node'>Node</a> portion of <a class='link' href='#File'>File</a>, for composition by other protocols.</p>
-
-### GetBackingMemory {#File2.GetBackingMemory}
-
-<p>Acquires a <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a> representing this file, if there is one,
-with the requested access rights.</p>
-<p>Implementations are not required to implement files backed by VMOs so
-this request may fail. Additionally, implementations may only support
-a certain subset of the flags. Clients should be prepared with fallback
-behavior if this request fails.</p>
-<p>If a client specifies neither <code>PRIVATE_CLONE</code> nor <code>SHARED_BUFFER</code>, the
-implementation is free to choose the semantics of the returned VMO.</p>
-<ul>
-<li>request <code>flags</code> a <a class='link' href='#VmoFlags'>VmoFlags</a> indicating the desired mode of access.</li>
-</ul>
-<ul>
-<li>response <code>vmo</code> the requested <a class='link' href='#zx.handle:VMO'>zx.handle:VMO</a>.</li>
-</ul>
-<ul>
-<li>error a <a class='link' href='#zx.status'>zx.status</a> value indicating the failure.</li>
-</ul>
-<p>This method requires the following rights:</p>
-<ul>
-<li><a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.READ'>VmoFlags.READ</a>.</li>
-<li><a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.WRITE'>VmoFlags.WRITE</a>.</li>
-<li><a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.EXECUTE'>VmoFlags.EXECUTE</a>.</li>
-</ul>
-
-#### Request {#File2.GetBackingMemory_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#VmoFlags'>VmoFlags</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File2.GetBackingMemory_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#File2_GetBackingMemory_Result'>File2_GetBackingMemory_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### Read {#File2.Read}
-
-<p>Reads up to 'count' bytes at the seek offset.
-The seek offset is moved forward by the number of bytes read.</p>
-<h2>Invariants</h2>
-<ul>
-<li>The returned <code>data.length</code> will never be greater than <code>count</code>.</li>
-<li>If <code>data.length</code> is less than <code>count</code>, it means that the seek offset
-has reached the end of file as part of this operation.</li>
-<li>If <code>data.length</code> is zero while <code>count</code> is not, it means that the
-seek offset is already at or beyond the end of file, and no data could
-be read.</li>
-<li>If <code>count</code> is zero, the server should perform all the checks ensuring
-read access without actually read anything, and return an empty
-<code>data</code> vector.</li>
-</ul>
-<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
-<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_TRANSFER_SIZE</code>.</p>
-
-#### Request {#File2.Read_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File2.Read_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#File2_Read_Result'>File2_Read_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### ReadAt {#File2.ReadAt}
-
-<p>Reads up to 'count' bytes at the provided offset.
-Does not affect the seek offset.</p>
-<h2>Invariants</h2>
-<ul>
-<li>The returned <code>data.length</code> will never be greater than <code>count</code>.</li>
-<li>If <code>data.length</code> is less than <code>count</code>, it means that <code>ReadAt</code> has hit
-the end of file as part of this operation.</li>
-<li>If <code>data.length</code> is zero while <code>count</code> is not, it means that <code>offset</code>
-is at or past the end of file, and no data can be read.</li>
-<li>If <code>count</code> is zero, the server should perform all the checks ensuring
-read access without actually reading anything, and return an empty
-<code>data</code> vector.</li>
-</ul>
-<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
-<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_TRANSFER_SIZE</code>.</p>
-
-#### Request {#File2.ReadAt_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File2.ReadAt_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#File2_ReadAt_Result'>File2_ReadAt_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### Resize {#File2.Resize}
-
-<p>Shrinks or grows the file size to 'length' bytes.</p>
-<p>If file size is reduced by this operation, the extra trailing data'
-is discarded.
-If file size is increased by this operation, the extended area appears
-as if it was zeroed.</p>
-<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
-
-#### Request {#File2.Resize_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>length</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File2.Resize_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#File2_Resize_Result'>File2_Resize_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### Seek {#File2.Seek}
-
-<p>Moves the offset at which the next invocation of <a class='link' href='#Read'>Read</a> or <a class='link' href='#Write'>Write</a>
-will occur. The seek offset is specific to each file connection.</p>
-<ul>
-<li>request <code>origin</code> the reference point where <code>offset</code> will be based on.</li>
-<li>request <code>offset</code> the number of bytes to seek.</li>
-</ul>
-<ul>
-<li>response <code>offset_from_start</code> the adjusted seek offset, from the start
-of the file.</li>
-</ul>
-<p>This method does not require any rights.</p>
-
-#### Request {#File2.Seek_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>origin</code></td>
-            <td>
-                <code><a class='link' href='#SeekOrigin'>SeekOrigin</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File2.Seek_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#File2_Seek_Result'>File2_Seek_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### Write {#File2.Write}
-
-<p>Writes data at the seek offset.
-The seek offset is moved forward by the number of bytes written.
-If the file is in append mode, the seek offset is first set to the end
-of the file, followed by the write, in one atomic step.</p>
-<p>The file size may grow if the seek offset plus <code>data.length</code> is beyond
-the current end of file.</p>
-<ul>
-<li>request <code>data</code> the byte buffer to write to the file.</li>
-</ul>
-<ul>
-<li>response <code>actual_count</code> the number of bytes written.</li>
-</ul>
-<h2>Invariants</h2>
-<ul>
-<li>The returned <code>actual_count</code> will never be greater than <code>data.length</code>.</li>
-<li>If the server is unable to write all the data due to e.g. not enough
-space, <code>actual_count</code> may be less than <code>data.length</code>.  If no bytes
-could be written, an error is returned.</li>
-<li>If <code>data.length</code> is zero, the server should perform all the checks
-ensuring write access without mutating the file and return a
-successful write of zero bytes.  The seek offset is still updated if
-in append mode.</li>
-</ul>
-<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
-
-#### Request {#File2.Write_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Transfer'>Transfer</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File2.Write_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#File2_Write_Result'>File2_Write_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### WriteAt {#File2.WriteAt}
-
-<p>Writes data at the provided offset.
-Does not affect the seek offset.</p>
-<p>The file size may grow if <code>offset</code> plus <code>data.length</code> is past the
-current end of file.</p>
-<ul>
-<li>request <code>data</code> the byte buffer to write to the file.</li>
-<li>request <code>offset</code> the offset from start of the file to begin writing.</li>
-</ul>
-<ul>
-<li>response <code>actual_count</code> the number of bytes written.</li>
-</ul>
-<h2>Invariants</h2>
-<ul>
-<li>The returned <code>actual_count</code> will never be greater than <code>data.length</code>.</li>
-<li>If the server is unable to write all the data due to e.g. not enough
-space, <code>actual_count</code> may be less than <code>data.length</code>.  If no bytes
-could be written, an error is returned.</li>
-<li>If <code>data.length</code> is zero, the server should perform all the checks
-ensuring write access without mutating the file, and will return a
-successful write of zero bytes.</li>
-</ul>
-<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
-
-#### Request {#File2.WriteAt_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Transfer'>Transfer</a></code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#File2.WriteAt_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#File2_WriteAt_Result'>File2_WriteAt_Result</a></code>
+                <code><a class='link' href='#File_WriteAt_Result'>File_WriteAt_Result</a></code>
             </td>
         </tr>
 </table>
@@ -4385,6 +4050,108 @@ implicitly), or otherwise a server chosen object type.</p>
 </table>
 
 
+## Readable {#Readable}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=216)*
+
+### Read {#Readable.Read}
+
+<p>Reads up to 'count' bytes at the seek offset.
+The seek offset is moved forward by the number of bytes read.</p>
+<h2>Invariants</h2>
+<ul>
+<li>The returned <code>data.length</code> will never be greater than <code>count</code>.</li>
+<li>If <code>data.length</code> is less than <code>count</code>, it means that the seek offset
+has reached the end of file as part of this operation.</li>
+<li>If <code>data.length</code> is zero while <code>count</code> is not, it means that the
+seek offset is already at or beyond the end of file, and no data could
+be read.</li>
+<li>If <code>count</code> is zero, the server should perform all the checks ensuring
+read access without actually read anything, and return an empty
+<code>data</code> vector.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
+<p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_TRANSFER_SIZE</code>.</p>
+
+#### Request {#Readable.Read_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Readable.Read_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Readable_Read_Result'>Readable_Read_Result</a></code>
+            </td>
+        </tr>
+</table>
+
+## Writable {#Writable}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=243)*
+
+### Write {#Writable.Write}
+
+<p>Writes data at the seek offset.
+The seek offset is moved forward by the number of bytes written.
+If the file is in append mode, the seek offset is first set to the end
+of the file, followed by the write, in one atomic step.</p>
+<p>The file size may grow if the seek offset plus <code>data.length</code> is beyond
+the current end of file.</p>
+<ul>
+<li>request <code>data</code> the byte buffer to write to the file.</li>
+</ul>
+<ul>
+<li>response <code>actual_count</code> the number of bytes written.</li>
+</ul>
+<h2>Invariants</h2>
+<ul>
+<li>The returned <code>actual_count</code> will never be greater than <code>data.length</code>.</li>
+<li>If the server is unable to write all the data due to e.g. not enough
+space, <code>actual_count</code> may be less than <code>data.length</code>.  If no bytes
+could be written, an error is returned.</li>
+<li>If <code>data.length</code> is zero, the server should perform all the checks
+ensuring write access without mutating the file and return a
+successful write of zero bytes.  The seek offset is still updated if
+in append mode.</li>
+</ul>
+<p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
+
+#### Request {#Writable.Write_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#Transfer'>Transfer</a></code>
+            </td>
+        </tr>
+</table>
+
+
+#### Response {#Writable.Write_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Writable_Write_Result'>Writable_Write_Result</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ## **STRUCTS**
 
@@ -4515,101 +4282,6 @@ implementations should leave the corresponding field absent.</p>
 
 &lt;EMPTY&gt;
 
-### File2_GetBackingMemory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Response data-text="File2_GetBackingMemory_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=268)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="File2_GetBackingMemory_Response.vmo">
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### File2_ReadAt_Response  {#File2_ReadAt_Response data-text="File2_ReadAt_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=158)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="File2_ReadAt_Response.data">
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Transfer'>Transfer</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### File2_Read_Response  {#File2_Read_Response data-text="File2_Read_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=103)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="File2_Read_Response.data">
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Transfer'>Transfer</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### File2_Resize_Response  {#File2_Resize_Response data-text="File2_Resize_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=202)*
-
-&lt;EMPTY&gt;
-
-### File2_Seek_Response  {#File2_Seek_Response data-text="File2_Seek_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=78)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="File2_Seek_Response.offset_from_start">
-            <td><code>offset_from_start</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### File2_WriteAt_Response  {#File2_WriteAt_Response data-text="File2_WriteAt_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=187)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="File2_WriteAt_Response.actual_count">
-            <td><code>actual_count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### File2_Write_Response  {#File2_Write_Response data-text="File2_Write_Response"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=133)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="File2_Write_Response.actual_count">
-            <td><code>actual_count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### FileObject [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileObject data-text="FileObject"}
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=23)*
 
@@ -4636,6 +4308,71 @@ connection that does not have the capability to read.</p>
             <td><p>A placeholder for future stream support.</p>
 <p>Currently, servers are required not to send a handle in this field.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### File_GetBackingMemory_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBackingMemory_Response data-text="File_GetBackingMemory_Response"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=211)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="File_GetBackingMemory_Response.vmo">
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### File_ReadAt_Response  {#File_ReadAt_Response data-text="File_ReadAt_Response"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=101)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="File_ReadAt_Response.data">
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#Transfer'>Transfer</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### File_Resize_Response  {#File_Resize_Response data-text="File_Resize_Response"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=145)*
+
+&lt;EMPTY&gt;
+
+### File_Seek_Response  {#File_Seek_Response data-text="File_Seek_Response"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=76)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="File_Seek_Response.offset_from_start">
+            <td><code>offset_from_start</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### File_WriteAt_Response  {#File_WriteAt_Response data-text="File_WriteAt_Response"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=130)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="File_WriteAt_Response.actual_count">
+            <td><code>actual_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -4934,6 +4671,21 @@ the filesystem ID. This koid guarantees uniqueness in the system.</p>
         </tr>
 </table>
 
+### Readable_Read_Response  {#Readable_Read_Response data-text="Readable_Read_Response"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=238)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Readable_Read_Response.data">
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#Transfer'>Transfer</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### RightsRequest  {#RightsRequest data-text="RightsRequest"}
 *Defined in [fuchsia.io/rights-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/rights-request.fidl;l=71)*
 <p>Options for requesting rights on the new connection.</p>
@@ -5098,6 +4850,21 @@ assign rights on the new connection based on one of these modes.</p>
         </tr>
 </table>
 
+### Writable_Write_Response  {#Writable_Write_Response data-text="Writable_Write_Response"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=270)*
+
+<table>
+    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
+        <tr id="Writable_Write_Response.actual_count">
+            <td><code>actual_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 ## **ENUMS**
 
@@ -5240,7 +5007,7 @@ connections to never exceed that of its containing directory connection.</p>
 ### SeekOrigin [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#SeekOrigin data-text="SeekOrigin"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=276)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=278)*
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
 <p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
 
@@ -5850,20 +5617,20 @@ connection.</p>
         </tr>
 </table>
 
-### File2_GetBackingMemory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File2_GetBackingMemory_Result data-text="File2_GetBackingMemory_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=268)*
+### File_GetBackingMemory_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#File_GetBackingMemory_Result data-text="File_GetBackingMemory_Result"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=211)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="File2_GetBackingMemory_Result.response">
-<td><h3 id="File2_GetBackingMemory_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="File_GetBackingMemory_Result.response">
+<td><h3 id="File_GetBackingMemory_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#File2_GetBackingMemory_Response'>File2_GetBackingMemory_Response</a></code>
+                <code><a class='link' href='#File_GetBackingMemory_Response'>File_GetBackingMemory_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="File2_GetBackingMemory_Result.err">
-<td><h3 id="File2_GetBackingMemory_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="File_GetBackingMemory_Result.err">
+<td><h3 id="File_GetBackingMemory_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -5872,20 +5639,20 @@ connection.</p>
         </tr>
 </table>
 
-### File2_ReadAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_ReadAt_Result data-text="File2_ReadAt_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=158)*
+### File_ReadAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_ReadAt_Result data-text="File_ReadAt_Result"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=101)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="File2_ReadAt_Result.response">
-<td><h3 id="File2_ReadAt_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="File_ReadAt_Result.response">
+<td><h3 id="File_ReadAt_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#File2_ReadAt_Response'>File2_ReadAt_Response</a></code>
+                <code><a class='link' href='#File_ReadAt_Response'>File_ReadAt_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="File2_ReadAt_Result.err">
-<td><h3 id="File2_ReadAt_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="File_ReadAt_Result.err">
+<td><h3 id="File_ReadAt_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -5894,20 +5661,20 @@ connection.</p>
         </tr>
 </table>
 
-### File2_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Read_Result data-text="File2_Read_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=103)*
+### File_Resize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_Resize_Result data-text="File_Resize_Result"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=145)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="File2_Read_Result.response">
-<td><h3 id="File2_Read_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="File_Resize_Result.response">
+<td><h3 id="File_Resize_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#File2_Read_Response'>File2_Read_Response</a></code>
+                <code><a class='link' href='#File_Resize_Response'>File_Resize_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="File2_Read_Result.err">
-<td><h3 id="File2_Read_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="File_Resize_Result.err">
+<td><h3 id="File_Resize_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -5916,20 +5683,20 @@ connection.</p>
         </tr>
 </table>
 
-### File2_Resize_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Resize_Result data-text="File2_Resize_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=202)*
+### File_Seek_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_Seek_Result data-text="File_Seek_Result"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=76)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="File2_Resize_Result.response">
-<td><h3 id="File2_Resize_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="File_Seek_Result.response">
+<td><h3 id="File_Seek_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#File2_Resize_Response'>File2_Resize_Response</a></code>
+                <code><a class='link' href='#File_Seek_Response'>File_Seek_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="File2_Resize_Result.err">
-<td><h3 id="File2_Resize_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="File_Seek_Result.err">
+<td><h3 id="File_Seek_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -5938,64 +5705,20 @@ connection.</p>
         </tr>
 </table>
 
-### File2_Seek_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Seek_Result data-text="File2_Seek_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=78)*
+### File_WriteAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File_WriteAt_Result data-text="File_WriteAt_Result"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=130)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="File2_Seek_Result.response">
-<td><h3 id="File2_Seek_Result.response" class="add-link hide-from-toc">1</h3></td>
+        <tr id="File_WriteAt_Result.response">
+<td><h3 id="File_WriteAt_Result.response" class="add-link hide-from-toc">1</h3></td>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#File2_Seek_Response'>File2_Seek_Response</a></code>
+                <code><a class='link' href='#File_WriteAt_Response'>File_WriteAt_Response</a></code>
             </td>
             <td></td>
         </tr>
-        <tr id="File2_Seek_Result.err">
-<td><h3 id="File2_Seek_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### File2_WriteAt_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_WriteAt_Result data-text="File2_WriteAt_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=187)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="File2_WriteAt_Result.response">
-<td><h3 id="File2_WriteAt_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#File2_WriteAt_Response'>File2_WriteAt_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="File2_WriteAt_Result.err">
-<td><h3 id="File2_WriteAt_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
-### File2_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#File2_Write_Result data-text="File2_Write_Result"}
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=133)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="File2_Write_Result.response">
-<td><h3 id="File2_Write_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#File2_Write_Response'>File2_Write_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="File2_Write_Result.err">
-<td><h3 id="File2_Write_Result.err" class="add-link hide-from-toc">2</h3></td>
+        <tr id="File_WriteAt_Result.err">
+<td><h3 id="File_WriteAt_Result.err" class="add-link hide-from-toc">2</h3></td>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -6191,6 +5914,28 @@ connection.</p>
         </tr>
 </table>
 
+### Readable_Read_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Readable_Read_Result data-text="Readable_Read_Result"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=238)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Readable_Read_Result.response">
+<td><h3 id="Readable_Read_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Readable_Read_Response'>Readable_Read_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Readable_Read_Result.err">
+<td><h3 id="Readable_Read_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr>
+</table>
+
 ### Representation [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Representation data-text="Representation"}
 *Defined in [fuchsia.io/node2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node2.fidl;l=91)*
 <table>
@@ -6232,6 +5977,28 @@ selection of this variant in <a class='link' href='#Representation'>Representati
 connection speaks the <a class='link' href='#File'>File</a> protocol.</p>
 <p>See <a class='link' href='#NodeProtocolKinds.FILE'>NodeProtocolKinds.FILE</a>.</p>
 </td>
+        </tr>
+</table>
+
+### Writable_Write_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Writable_Write_Result data-text="Writable_Write_Result"}
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=270)*
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="Writable_Write_Result.response">
+<td><h3 id="Writable_Write_Result.response" class="add-link hide-from-toc">1</h3></td>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Writable_Write_Response'>Writable_Write_Response</a></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="Writable_Write_Result.err">
+<td><h3 id="Writable_Write_Result.err" class="add-link hide-from-toc">2</h3></td>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
         </tr>
 </table>
 
@@ -6281,7 +6048,7 @@ result in a <code>ZX_ERR_NOT_SUPPORTED</code> epitaph.</p>
 ### FileSignal [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#FileSignal}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=291)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=293)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6795,7 +6562,7 @@ object is not a directory.</p>
 ### VmoFlags [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#VmoFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=226)*
+*Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=169)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -6909,7 +6676,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="FILE_PROTOCOL_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=61">FILE_PROTOCOL_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=48">FILE_PROTOCOL_NAME</a></td>
                     <td><code>fuchsia.io/File</code></td>
                     <td><code>String</code></td>
             <td></td>
