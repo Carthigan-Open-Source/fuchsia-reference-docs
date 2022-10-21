@@ -16,6 +16,7 @@ project. Then you log Events as they occur, using the Log*() methods on it.</p>
 details on how to use these interfaces with Cobalt, see README.md.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## MetricEventLogger {#MetricEventLogger}

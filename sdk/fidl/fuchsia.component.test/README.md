@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Builder {#Builder}
@@ -450,6 +451,7 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 the builder.</p>
 <p>Allows calling <code>SetConfigValue</code> to override packaged configuration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 #### Request {#Realm.InitMutableConfigFromPackage_Request}
 
 <table>
@@ -480,6 +482,7 @@ the builder.</p>
 <p>Use only values provided to the builder for <code>name</code>'s configuration.</p>
 <p>Allows calling <code>SetConfigValue</code> to provide configuration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 #### Request {#Realm.InitMutableConfigToEmpty_Request}
 
 <table>
@@ -699,6 +702,7 @@ The value must conform to all constraints as defined by the schema.</p>
 <li><code>CONFIG_VALUE_INVALID</code>: <code>value</code> does not meet config schema constraints</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 #### Request {#Realm.SetConfigValue_Request}
 
 <table>
@@ -1160,7 +1164,8 @@ with constraints like string/vector length.</p>
             <td><code>21</code></td>
             <td><p>A config value cannot be set because the realm has not chosen its override
 policy.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+</td>
         </tr>
 </table>
 
@@ -1326,6 +1331,7 @@ component. This field is optional.</p>
 *Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=276)*
 <p>An event_stream capability</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="EventStream.name">
@@ -1594,7 +1600,8 @@ earlier in this file is removed.</p>
             <td>
                 <code><a class='link' href='#EventStream'>EventStream</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+</td>
         </tr>
 </table>
 

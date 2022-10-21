@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## State {#State}
@@ -138,7 +139,8 @@ was generated and no meaning across host restarts.</p>
             </td>
             <td><p>Preferred lifetime information.</p>
 <p>Optional; may be omitted due to disinterest.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+</td>
         </tr>
 </table>
 
@@ -233,7 +235,8 @@ have the same <code>Address.addr</code> value.</p>
             </td>
             <td><p>Bitfield for registering interest in address properties.</p>
 <p>Optional; interpreted as all bits set to 0 if not present.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
 
@@ -324,7 +327,8 @@ sent.</p>
 *Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=25)*
 <p>Information about the preferred lifetime of an IP address or delegated
 prefix.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div><table>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+<table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="PreferredLifetimeInfo.preferred_until">
 <td><h3 id="PreferredLifetimeInfo.preferred_until" class="add-link hide-from-toc">1</h3></td>

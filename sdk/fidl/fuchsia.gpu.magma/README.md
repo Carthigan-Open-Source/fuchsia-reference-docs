@@ -12,6 +12,7 @@ The communication protocols between the two driver pieces are defined here.</p>
 protocols have evolved, and can be ignored.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
+
 ## **PROTOCOLS**
 
 ## CombinedDevice {#CombinedDevice}

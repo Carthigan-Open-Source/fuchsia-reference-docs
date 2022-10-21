@@ -6,6 +6,7 @@
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
+
 ## **STRUCTS**
 
 ### DataPlaneExtension  {#DataPlaneExtension data-text="DataPlaneExtension"}
@@ -251,7 +252,8 @@ This is a discovery extension, expected to be used for softmac only.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+</td>
             <td>No default</td>
         </tr>
 </table>

@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## ActivityReporter {#ActivityReporter}
@@ -5126,6 +5127,7 @@ Type: <code>uint32</code>
 using the parameter values recommended by Bluetooth Core Spec v5.3
 section 9.2.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
 </table>
@@ -5196,6 +5198,7 @@ packet can be. Values outside this range will be clipped.</p>
 using the parameter values recommended by Bluetooth Core Spec v5.3
 section 9.2.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
 </table>
@@ -6452,7 +6455,8 @@ mute the volume of all streams with this usage.</p>
             <td>
                 <code><a class='link' href='#AudioCompressedFormatCvsd'>AudioCompressedFormatCvsd</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
 
@@ -6608,7 +6612,8 @@ formats.</p>
             <td>
                 <code><a class='link' href='#CvsdEncoderSettings'>CvsdEncoderSettings</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
 

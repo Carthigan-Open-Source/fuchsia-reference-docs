@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
@@ -1137,6 +1138,7 @@ for the tree of Flatland content that are attached to this display. See
 <a class='link' href='#LayoutInfo.device_pixel_ratio'>LayoutInfo.device_pixel_ratio</a> for details.</p>
 <p>The default value is (1.0, 1.0). The valid values are 1.0 and above.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 #### Request {#FlatlandDisplay.SetDevicePixelRatio_Request}
 
 <table>
@@ -1350,6 +1352,7 @@ the VMO index of the buffer so that the server can reuse it in the future.</p>
 *Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=20)*
 <p>Collects the current graphical content of a display.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 ### Take {#Screenshot.Take}
 
 <p>Collects the current graphical content of a display in a specified buffer <code>format</code> in the
@@ -1815,6 +1818,7 @@ Type: <code>uint8</code>
 *Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=11)*
 <p>The different formats of Screenshot that can be requested.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="ScreenshotFormat.BGRA_RAW">
@@ -1917,7 +1921,8 @@ space of (0, 0) to (logical_size.width, logical_size.height).</p>
             <td>
                 <code></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
         </tr>
         <tr id="LayoutInfo.device_pixel_ratio">
 <td><h3 id="LayoutInfo.device_pixel_ratio" class="add-link hide-from-toc">3</h3></td>
@@ -1930,7 +1935,8 @@ View is displayed on-screen by one or more physical pixels, as determined by thi
 Clients should not necessarily re-layout their content when this value changes, but
 accommodate by reallocating their Image buffers to avoid sampling artifacts. The HiDPI-aware
 client should allocate buffers that are sized (<code>logical_size</code>*<code>device_pixel_ratio</code>).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+</td>
         </tr>
         <tr id="LayoutInfo.inset">
 <td><h3 id="LayoutInfo.inset" class="add-link hide-from-toc">4</h3></td>
@@ -1942,7 +1948,8 @@ client should allocate buffers that are sized (<code>logical_size</code>*<code>d
 that the boundary region between the inset and the View edge is occluded, and should adjust
 content layout to avoid this region. This inset is described in the view's logical
 coordinate system. The HiDPI-aware clients should scale this by <code>device_pixel_ratio</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+</td>
         </tr>
 </table>
 
@@ -2139,7 +2146,8 @@ coming with their own unique constraints.</p>
 it has the DEFAULT option.</p>
 <h1>Deprecation</h1>
 <p>This arg is deprecated at API version 9 with addition of |usages|.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+</td>
         </tr>
         <tr id="RegisterBufferCollectionArgs.usages">
 <td><h3 id="RegisterBufferCollectionArgs.usages" class="add-link hide-from-toc">4</h3></td>
@@ -2151,7 +2159,8 @@ it has the DEFAULT option.</p>
 combine usages if multiple are needed.</p>
 <p>This field is OPTIONAL. If <code>usages</code> is omitted it will be treated as if
 it has only the DEFAULT option.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+</td>
         </tr>
 </table>
 
@@ -2338,7 +2347,8 @@ LayoutInfo. The valid logical_size must have positive X and Y components.</p>
             <td><p>The offsets between the edges and the visible rectangle of the Viewport. This maps directly
 to the <code>inset</code> field in LayoutInfo. The valid inset must have all components greater than or
 equal to 0.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+</td>
         </tr>
 </table>
 
@@ -2442,6 +2452,7 @@ Type: <code>uint16</code>
 *Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=40)*
 <p>The possible usages for a registered buffer collection. Can be a combination of options.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="RegisterBufferCollectionUsages.DEFAULT">

@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## AdvisoryLocking {#AdvisoryLocking}
@@ -4239,7 +4240,8 @@ not extend beyond the beginning of the file.</p>
             </td>
             <td><p>Identifies the version of the protocol used to encode and decode
 metadata sent alongside payloads over the socket.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -5042,6 +5044,7 @@ Type: <code>uint16</code>
 
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=10)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="UdpMetadataEncodingProtocolVersion.ZERO">

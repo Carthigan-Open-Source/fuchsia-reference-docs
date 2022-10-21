@@ -7,6 +7,7 @@
 
 
 
+
 ## **ENUMS**
 
 ### obj_type [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#obj_type data-text="obj_type"}

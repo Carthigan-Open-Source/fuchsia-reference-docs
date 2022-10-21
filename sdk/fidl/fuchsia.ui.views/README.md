@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Focuser {#Focuser}
@@ -86,6 +87,7 @@ remain with the caller's View.</p>
 <p>AutoFocusError is currently never returned, and is reserved for possible
 future use.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 #### Request {#Focuser.SetAutoFocus_Request}
 
 <table>
@@ -454,6 +456,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=13)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
 </table>

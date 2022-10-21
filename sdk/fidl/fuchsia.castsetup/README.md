@@ -7,6 +7,7 @@
 This API is not to be used within the Fuchsia tree.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## ApiRegistry {#ApiRegistry}

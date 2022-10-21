@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Keyboard {#Keyboard}
@@ -59,6 +60,7 @@ to complete their setup to be able to continue with testing should call
 this method, so that the listener can wait until they are ready to
 proceed with testing.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+
 #### Request {#KeyboardInputListener.ReportReady_Request}
 
 &lt;EMPTY&gt;

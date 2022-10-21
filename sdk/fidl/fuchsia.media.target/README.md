@@ -11,6 +11,7 @@ session details.</p>
 are available on the network, and select them to render media sessions.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Discovery {#Discovery}

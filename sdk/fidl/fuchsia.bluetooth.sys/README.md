@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Access {#Access}
@@ -275,6 +276,7 @@ previously assigned for this Access instance.</p>
 <h1>Deprecation - This method is folded into the fuchsia.bluetooth.sys/Pairing protocol. See</h1>
 <p>fxbug.dev/98413 for more details on the migration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+
 #### Request {#Access.SetPairingDelegate_Request}
 
 <table>
@@ -536,6 +538,7 @@ only if this list has changed since the last time the client has sent this messa
 *Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=11)*
 <p>Allows system clients to enable Bluetooth pairing.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 ### SetPairingDelegate {#Pairing.SetPairingDelegate}
 
 <p>Assign a PairingDelegate to respond to pairing procedures. The provided I/O capabilities
@@ -1438,7 +1441,8 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 <h1>Deprecation</h1>
 <p>The <code>addresses</code> field provides more information about the host.</p>
 <p>This field is always present.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
+</td>
         </tr>
         <tr id="HostInfo.active">
 <td><h3 id="HostInfo.active" class="add-link hide-from-toc">4</h3></td>
@@ -1488,7 +1492,8 @@ LE physical channels.</p>
             <td><p>The addresses (LE and/or BR/EDR) associated with the host.</p>
 <p>The Public address is always reported first.</p>
 <p>This field is always present.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+</td>
         </tr>
 </table>
 

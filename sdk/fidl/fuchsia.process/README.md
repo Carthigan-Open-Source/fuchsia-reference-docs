@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
@@ -177,6 +178,7 @@ state and is ready to launch another process.</p>
 <p>Sets the options with which the process is created.</p>
 <p>Calling this method multiple times will overwrite the current options.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 #### Request {#Launcher.SetOptions_Request}
 
 <table>

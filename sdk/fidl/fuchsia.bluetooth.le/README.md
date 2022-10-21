@@ -5,6 +5,7 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
+
 ## **PROTOCOLS**
 
 ## AdvertisedPeripheral {#AdvertisedPeripheral}
@@ -90,6 +91,7 @@ Connection should be used.
 connection.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 #### Request {#Central.Connect_Request}
 
 <table>
@@ -417,6 +419,7 @@ channel results in a disconnection if no other clients hold a Connection to the 
 + <code>ZX_ERR_ALREADY_BOUND</code>: A Client server has already been bound in this Connection
 protocol. The existing Client should be used.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
 #### Request {#Connection.RequestGattClient_Request}
 
 <table>
