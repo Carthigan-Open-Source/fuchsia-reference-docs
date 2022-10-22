@@ -1085,6 +1085,15 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: clover
+  path: //src/devices/board/drivers/clover
+  short_description: clover board driver
+  supported_system_configurations: []
+- areas:
+  - Board
   - Test
   families: []
   manufacturer: ''
