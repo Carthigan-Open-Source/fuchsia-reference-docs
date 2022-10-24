@@ -2277,15 +2277,15 @@ status.</p>
         </tr>
 </table>
 
-### Describe2 {#File.Describe2}
+### Describe {#File.Describe}
 
 
-#### Request {#File.Describe2_Request}
+#### Request {#File.Describe_Request}
 
 &lt;EMPTY&gt;
 
 
-#### Response {#File.Describe2_Response}
+#### Response {#File.Describe_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
