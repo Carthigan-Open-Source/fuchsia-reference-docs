@@ -2745,6 +2745,26 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: device_group
+  path: //src/devices/tests/v2/compat-device-group/device-group
+  short_description: Driver Framework device group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat-device-group/root
+  short_description: Root driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: leaf
   path: //src/devices/tests/v2/compat-globals/leaf
   short_description: Leaf driver for Compat test
