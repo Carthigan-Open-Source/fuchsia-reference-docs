@@ -1480,6 +1480,7 @@ drivers_documentation:
   - g12b
   - sm1
   - a5
+  - a1
   manufacturer: AMLogic
   models: []
   name: amlogic-clk
@@ -2736,6 +2737,26 @@ drivers_documentation:
   models: []
   name: root
   path: //src/devices/tests/v2/compat/root
+  short_description: Root driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: device_group
+  path: //src/devices/tests/v2/compat-device-group/device-group
+  short_description: Driver Framework device group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat-device-group/root
   short_description: Root driver for Compat test
   supported_system_configurations: []
 - areas:
