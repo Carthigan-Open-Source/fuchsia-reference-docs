@@ -14,10 +14,13 @@
 includes whether the device will act as an access point and provide a wlan
 network for other co-located devices.</p>
 
+
 ### StartAccessPoint {#AccessPointController.StartAccessPoint}
 
 <p>Enables wlan to initiate AccessPoint operation using the provided network
 configuration, connectivity mode and band.</p>
+
+
 
 #### Request {#AccessPointController.StartAccessPoint_Request}
 
@@ -60,6 +63,8 @@ configuration, connectivity mode and band.</p>
 
 <p>Deactivate AccessPoint operation for a specified network configuration.</p>
 
+
+
 #### Request {#AccessPointController.StopAccessPoint_Request}
 
 <table>
@@ -89,6 +94,8 @@ configuration, connectivity mode and band.</p>
 
 <p>Deactivates all AccessPoints currently operating on the device.</p>
 
+
+
 #### Request {#AccessPointController.StopAllAccessPoints_Request}
 
 &lt;EMPTY&gt;
@@ -99,9 +106,12 @@ configuration, connectivity mode and band.</p>
 <p>The AccessPointListener API provides a mechanism for callers to receive state change
 updates about wlan access point operation.</p>
 
+
 ### GetListener {#AccessPointListener.GetListener}
 
 <p>Registration for callers to receive wlan access point (ap) mode state updates.</p>
+
+
 
 #### Request {#AccessPointListener.GetListener_Request}
 
@@ -126,6 +136,7 @@ applications to change wlan state without explicit user control.</p>
 paradigm by limiting the number of controlling applications.  A single caller
 at a time is permitted to make API calls that impact wlan state.</p>
 
+
 ### GetController {#AccessPointProvider.GetController}
 
 <p>Control channel used by a single caller to trigger wlan access point (ap) mode
@@ -133,6 +144,8 @@ state changes.  The caller also provides a channel to receive wlan ap updates.
 Only one caller can have the control channel open at a time.  Attempts to
 register as a controller while there is an active control registration
 will result in the new caller's provided channel being closed.</p>
+
+
 
 #### Request {#AccessPointProvider.GetController_Request}
 
@@ -157,6 +170,7 @@ will result in the new caller's provided channel being closed.</p>
 *Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl;l=65)*
 <p>AccessPoint operation status changes along with associated connection status.</p>
 
+
 ### OnAccessPointStateUpdate {#AccessPointStateUpdates.OnAccessPointStateUpdate}
 
 <p>Updates registered listeners with the current summary of wlan access point
@@ -165,6 +179,8 @@ access point networks - both the number of access points and their
 individual activity.  Registered listeners are responsible for deciding
 what information has changed (this is dependent on when they last
 acknowledged the update).</p>
+
+
 
 #### Request {#AccessPointStateUpdates.OnAccessPointStateUpdate_Request}
 
@@ -191,6 +207,7 @@ configuration changes.</p>
 <p>Individual calls provided by the API are triggered after registering with
 the wlan ClientProvider via the OpenControlChannel call.</p>
 
+
 ### Connect {#ClientController.Connect}
 
 <p>Request to attempt a connection to the specified network.  The target of the
@@ -201,6 +218,8 @@ request will be attempted, an acknowledgment status will be returned.  Updates
 to the connection status are disseminated via the ClientStateUpdates protocol.
 If the connect attempt fails, the service will fall back to default behavior
 with scanning and connecting via network selection.</p>
+
+
 
 #### Request {#ClientController.Connect_Request}
 
@@ -231,6 +250,8 @@ with scanning and connecting via network selection.</p>
 
 <p>Retrieve the currently saved networks using the provided iterator.</p>
 
+
+
 #### Request {#ClientController.GetSavedNetworks_Request}
 
 <table>
@@ -249,6 +270,8 @@ with scanning and connecting via network selection.</p>
 <p>Removes a saved network configuration, if one exists.  This method will
 automatically trigger a disconnection if the NetworkConfig was used to
 establish the connection.</p>
+
+
 
 #### Request {#ClientController.RemoveNetwork_Request}
 
@@ -282,6 +305,8 @@ entries for the same NetworkIdentifier can exist if the credentials are
 different.  If a caller attempts to save a NetworkConfig with the same
 NetworkIdentifier and same Credentials as a previously saved network
 the method will effectively be a no-op.</p>
+
+
 
 #### Request {#ClientController.SaveNetwork_Request}
 
@@ -317,6 +342,8 @@ notified via a status update in the ScanResultIterator.
 In the current implementation, client connections must be started for a scan
 to be performed.</p>
 
+
+
 #### Request {#ClientController.ScanForNetworks_Request}
 
 <table>
@@ -339,6 +366,8 @@ other device operation (for example, acting as an access point).
 The returned status represents acknowledgement of the request.  The
 ClientListener protocol should be monitored to learn when client functionality
 has been enabled.</p>
+
+
 
 #### Request {#ClientController.StartClientConnections_Request}
 
@@ -365,6 +394,8 @@ The returned status represents acknowledgements of the request.  The
 ClientListener protocol should be monitored to learn when client functionality
 has been disabled.</p>
 
+
+
 #### Request {#ClientController.StopClientConnections_Request}
 
 &lt;EMPTY&gt;
@@ -387,9 +418,12 @@ has been disabled.</p>
 <p>The ClientListener API provides a mechanism for callers to receive state change
 updates about wlan operation.</p>
 
+
 ### GetListener {#ClientListener.GetListener}
 
 <p>Registration for callers to receive wlan client mode state updates.</p>
+
+
 
 #### Request {#ClientListener.GetListener_Request}
 
@@ -414,6 +448,7 @@ state without explicit user control.</p>
 paradigm by limiting the number of controlling applications.  A single caller
 at a time is permitted to make API calls that impact wlan state.</p>
 
+
 ### GetController {#ClientProvider.GetController}
 
 <p>Control channel used by a single caller to trigger wlan client mode state
@@ -421,6 +456,8 @@ changes.  The caller also provides a channel to receive wlan updates.
 Only one caller can have the control channel open at a time.  Attempts to
 register as a controller while there is an active control registration
 will result in the new caller's provided channel being closed.</p>
+
+
 
 #### Request {#ClientProvider.GetController_Request}
 
@@ -451,12 +488,15 @@ attempt information.  The connection and network related calls are based on
 NetworkIdentifier to allow multiple simultaneous connections on supporting
 devices.</p>
 
+
 ### OnClientStateUpdate {#ClientStateUpdates.OnClientStateUpdate}
 
 <p>Updates registered listeners with the current summary of wlan client state.
 This will be called when there is any change to the state and the
 registered listeners are responsible for deciding what information has
 changed (since this is dependent on when they last acknowledged the update).</p>
+
+
 
 #### Request {#ClientStateUpdates.OnClientStateUpdate_Request}
 
@@ -479,9 +519,12 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 *Defined in [fuchsia.wlan.policy/client_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.policy/client_provider.fidl;l=169)*
 <p>Iterator used by callers to retrieve saved network information.</p>
 
+
 ### GetNext {#NetworkConfigIterator.GetNext}
 
 <p>Method allowing the next block of saved networks to be handled.</p>
+
+
 
 #### Request {#NetworkConfigIterator.GetNext_Request}
 
@@ -506,6 +549,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 will be closed after the scan is complete and results are returned or fails due
 to an error.</p>
 
+
 ### GetNext {#ScanResultIterator.GetNext}
 
 <p>Allows caller to request the next set of scan results.
@@ -513,6 +557,8 @@ After all scan results have been sent, the next call to GetNext will return
 an empty vector and the channel will be closed.
 If an error is encountered during the scan, the error will be returned and
 the channel will be closed. No scan results will be provided.</p>
+
+
 
 #### Request {#ScanResultIterator.GetNext_Request}
 

@@ -18,6 +18,7 @@ are available on the network, and select them to render media sessions.</p>
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=28)*
 <p>A protocol for discovering media targets.</p>
 
+
 ### BindGroupTarget {#Discovery.BindGroupTarget}
 
 <p>Renders the media session specified by <code>session_id</code> on the set of
@@ -26,6 +27,8 @@ targets specified by <code>target_ids</code>.</p>
 targets as members, if one does not exist. The group target may be
 temporary, only existing for the lifetime of playback, and not
 discoverable through <code>Discovery</code>.</p>
+
+
 
 #### Request {#Discovery.BindGroupTarget_Request}
 
@@ -63,6 +66,8 @@ discoverable through <code>Discovery</code>.</p>
 <p>Renders the media session specified by <code>session_id</code> on the target
 specified by <code>target_id</code>.</p>
 
+
+
 #### Request {#Discovery.BindTarget_Request}
 
 <table>
@@ -99,6 +104,8 @@ specified by <code>target_id</code>.</p>
 <p>Connects to a target by id. Drops the given channel if no such
 target exists.</p>
 
+
+
 #### Request {#Discovery.ConnectToTarget_Request}
 
 <table>
@@ -125,6 +132,8 @@ target exists.</p>
 <p>Bindings are returned as deltas between the watch calls, leave a
 request hanging to get the latest updates.</p>
 
+
+
 #### Request {#Discovery.WatchSessionBindings_Request}
 
 &lt;EMPTY&gt;
@@ -149,6 +158,8 @@ hanging to get replies when changes occur. New clients will be caught
 up with the state of the world.</p>
 <p>Targets are returned as deltas between the watch calls.</p>
 
+
+
 #### Request {#Discovery.WatchTargets_Request}
 
 &lt;EMPTY&gt;
@@ -170,12 +181,15 @@ up with the state of the world.</p>
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=104)*
 <p>A protocol for watching the members of a group.</p>
 
+
 ### WatchTargets {#Group.WatchTargets}
 
 <p>Watches for changes to the set of registered targets. Leave a request
 hanging to get replies when changes occur. New clients will be caught
 up with the state of the world.</p>
 <p>Targets are returned as deltas between the watch calls.</p>
+
+
 
 #### Request {#Group.WatchTargets_Request}
 
@@ -198,6 +212,7 @@ up with the state of the world.</p>
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=80)*
 <p>A protocol for adding and removing members of a group target.</p>
 
+
 ### AddTarget {#GroupEditor.AddTarget}
 
 <p>Adds a target to this group target.</p>
@@ -205,6 +220,8 @@ up with the state of the world.</p>
 are added to this group. A group itself cannot be a member of a group.</p>
 <p>Returns the id of the new target if a new group was created to fulfill this
 request.</p>
+
+
 
 #### Request {#GroupEditor.AddTarget_Request}
 
@@ -236,6 +253,8 @@ request.</p>
 <p>Removes a target from this group. Returns the id of the new target
 if a new group was created to fulfill this request.</p>
 
+
+
 #### Request {#GroupEditor.RemoveTarget_Request}
 
 <table>
@@ -266,6 +285,7 @@ if a new group was created to fulfill this request.</p>
 <p>A protocol for selecting a media target. Commands on this protocol can
 change the target on which a media session is rendered.</p>
 
+
 ### BindGroupTarget {#Selector.BindGroupTarget}
 
 <p>Renders the media session specified by <code>session_id</code> on the set of
@@ -274,6 +294,8 @@ targets specified by <code>target_ids</code>.</p>
 targets as members, if one does not exist. The group target may be
 temporary, only existing for the lifetime of playback, and not
 discoverable through <code>Discovery</code>.</p>
+
+
 
 #### Request {#Selector.BindGroupTarget_Request}
 
@@ -311,6 +333,8 @@ discoverable through <code>Discovery</code>.</p>
 <p>Renders the media session specified by <code>session_id</code> on the target
 specified by <code>target_id</code>.</p>
 
+
+
 #### Request {#Selector.BindTarget_Request}
 
 <table>
@@ -347,6 +371,7 @@ specified by <code>target_id</code>.</p>
 <p>A target is a device or group of devices on which media can be rendered,
 such as a speaker which renders audio.</p>
 
+
 ### AddTarget {#Target.AddTarget}
 
 <p>Adds a target to this group target.</p>
@@ -354,6 +379,8 @@ such as a speaker which renders audio.</p>
 are added to this group. A group itself cannot be a member of a group.</p>
 <p>Returns the id of the new target if a new group was created to fulfill this
 request.</p>
+
+
 
 #### Request {#Target.AddTarget_Request}
 
@@ -389,6 +416,8 @@ participating as a member of the group. This is used to adjust the balance
 of volume among members of a group. These settings persist for the lifetime
 of the target</p>
 
+
+
 #### Request {#Target.BindMemberVolumeControl_Request}
 
 <table>
@@ -414,6 +443,8 @@ of the target</p>
 all member volumes are influenced. These settings persist
 for the lifetime of the target.</p>
 
+
+
 #### Request {#Target.BindVolumeControl_Request}
 
 <table>
@@ -431,6 +462,8 @@ for the lifetime of the target.</p>
 
 <p>Removes a target from this group. Returns the id of the new target
 if a new group was created to fulfill this request.</p>
+
+
 
 #### Request {#Target.RemoveTarget_Request}
 
@@ -464,6 +497,8 @@ hanging to get replies when changes occur. New clients will be caught
 up with the state of the world.</p>
 <p>Targets are returned as deltas between the watch calls.</p>
 
+
+
 #### Request {#Target.WatchTargets_Request}
 
 &lt;EMPTY&gt;
@@ -485,6 +520,7 @@ up with the state of the world.</p>
 *Defined in [fuchsia.media.target/target_discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.target/target_discovery.fidl;l=124)*
 <p>A protocol to control the volume of target.</p>
 
+
 ### BindMemberVolumeControl {#VolumeControl.BindMemberVolumeControl}
 
 <p>Binds to the target's volume control as a member of the given group.
@@ -493,6 +529,8 @@ The request channel is dropped if the target is not a member of the group.</p>
 participating as a member of the group. This is used to adjust the balance
 of volume among members of a group. These settings persist for the lifetime
 of the target</p>
+
+
 
 #### Request {#VolumeControl.BindMemberVolumeControl_Request}
 
@@ -518,6 +556,8 @@ of the target</p>
 <p>Binds to the target's volume control. If this target is a group,
 all member volumes are influenced. These settings persist
 for the lifetime of the target.</p>
+
+
 
 #### Request {#VolumeControl.BindVolumeControl_Request}
 

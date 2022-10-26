@@ -12,6 +12,7 @@
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=11)*
 <p>A protocol used to launch sessions.</p>
 
+
 ### Launch {#Launcher.Launch}
 
 <p>Launches the session detailed in <code>configuration</code>.</p>
@@ -29,6 +30,8 @@ could not be destroyed. The existing session remains running at this point.</li>
 <li>error <code>LaunchError.CREATE_COMPONENT_FAILED</code> if the session component
 could not be started. No session will be running at this point.</li>
 </ul>
+
+
 
 #### Request {#Launcher.Launch_Request}
 
@@ -59,6 +62,7 @@ could not be started. No session will be running at this point.</li>
 *Defined in [fuchsia.session/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session/launcher.fidl;l=47)*
 <p>A protocol used to restart the currently running session.</p>
 
+
 ### Restart {#Restarter.Restart}
 
 <p>Restarts the session.</p>
@@ -70,6 +74,8 @@ could not be destroyed. The existing session remains running at this point.</li>
 <li>error <code>RestartError.CREATE_COMPONENT_FAILED</code> if the session component
 could not be started. No session will be running at this point.</li>
 </ul>
+
+
 
 #### Request {#Restarter.Restart_Request}
 

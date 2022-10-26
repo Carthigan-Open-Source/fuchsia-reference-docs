@@ -23,6 +23,7 @@ mouse movement will be observed at a constant scale, even under effects such
 as magnification or panning. However, other effects, such as enlargening the
 view's clip bounds, may trigger a change in the viewport extents.</p>
 
+
 ### Watch {#MouseSource.Watch}
 
 <p>A method for a client to receive mouse pointer events.</p>
@@ -44,6 +45,8 @@ expected to have monotonically increasing timestamps.</p>
 notifying the client. If a |MouseEvent| carries |ViewParameters|, these
 parameters apply to successive |MousePointerSample|s until the next
 |ViewParameters|.</p>
+
+
 
 #### Request {#MouseSource.Watch_Request}
 
@@ -78,6 +81,7 @@ swipe will be observed at a constant scale, even under effects such as
 magnification or panning. However, other effects, such as enlargening the
 view's clip bounds, may trigger a change in the viewport extents.</p>
 
+
 ### UpdateResponse {#TouchSource.UpdateResponse}
 
 <p>The gesture protocol allows a client to enact a &quot;hold&quot; on an open
@@ -93,6 +97,8 @@ error to call |UpdateResponse| when a normal response is possible with
 the |Watch| call.</p>
 <p>Validity. This TouchResponse must not be another &quot;hold&quot; response, and
 the overwritten response is expected to be a &quot;hold&quot; response.</p>
+
+
 
 #### Request {#TouchSource.UpdateResponse_Request}
 
@@ -151,6 +157,8 @@ parameters apply to successive |TouchPointerSample|s until the next
 |ViewParameters|.</p>
 <p>[1] The hanging get pattern enables straightforward API evolution, but
 unfortunately does not admit an idiomatic matching of response to event.</p>
+
+
 
 #### Request {#TouchSource.Watch_Request}
 

@@ -17,9 +17,12 @@ may choose to pass along the service that it received from its parent to its own
 override it and apply additional customizations.</p>
 <p>See also <code>fuchsia.ui.views.View</code>.</p>
 
+
 ### GetProfile {#PropertyProvider.GetProfile}
 
 <p>Gets the user's internationalization profile.</p>
+
+
 
 #### Request {#PropertyProvider.GetProfile_Request}
 
@@ -43,6 +46,8 @@ override it and apply additional customizations.</p>
 <p>Indicates that the properties may have changed and the client should query them again.</p>
 
 
+
+
 #### Response {#PropertyProvider.OnChange_Response}
 
 &lt;EMPTY&gt;
@@ -52,10 +57,13 @@ override it and apply additional customizations.</p>
 <p>Provides information about time zones and offers date-time conversion methods.</p>
 <p>TODO(fxbug.dev/81902): Add time zone info methods, including offsets from UTC.</p>
 
+
 ### AbsoluteToCivilTime {#TimeZones.AbsoluteToCivilTime}
 
 <p>Converts the given absolute time to a civil date and time in the given time zone, using the
 Gregorian calendar.</p>
+
+
 
 #### Request {#TimeZones.AbsoluteToCivilTime_Request}
 
@@ -93,6 +101,8 @@ Gregorian calendar.</p>
 <p>Converts the given civil date and time in the given time zone to nanoseconds since the Unix
 epoch.</p>
 
+
+
 #### Request {#TimeZones.CivilToAbsoluteTime_Request}
 
 <table>
@@ -127,6 +137,8 @@ epoch.</p>
 ### GetTimeZoneInfo {#TimeZones.GetTimeZoneInfo}
 
 <p>Retrieves details about a time zone at a specified one.</p>
+
+
 
 #### Request {#TimeZones.GetTimeZoneInfo_Request}
 

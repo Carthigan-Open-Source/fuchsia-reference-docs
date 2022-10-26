@@ -11,9 +11,12 @@
 ## SysInfo {#SysInfo}
 *Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=25)*
 
+
 ### GetBoardName {#SysInfo.GetBoardName}
 
 <p>Return the board name for the platform we are running on.</p>
+
+
 
 #### Request {#SysInfo.GetBoardName_Request}
 
@@ -42,6 +45,8 @@
 
 <p>Return the board revision for the board we are running on.</p>
 
+
+
 #### Request {#SysInfo.GetBoardRevision_Request}
 
 &lt;EMPTY&gt;
@@ -69,6 +74,8 @@
 
 <p>Return the bootloader vendor for the platform we are running on.</p>
 
+
+
 #### Request {#SysInfo.GetBootloaderVendor_Request}
 
 &lt;EMPTY&gt;
@@ -95,6 +102,8 @@
 ### GetInterruptControllerInfo {#SysInfo.GetInterruptControllerInfo}
 
 <p>Return interrupt controller information.</p>
+
+
 
 #### Request {#SysInfo.GetInterruptControllerInfo_Request}
 

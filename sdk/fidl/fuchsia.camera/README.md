@@ -13,6 +13,7 @@
 <p>These are the original interfaces, which are being used for compatibility.
 The names are preserved from the ones in camera.h for porting ease.</p>
 
+
 ### CreateStream {#Control.CreateStream}
 
 <p>Sent by the client to indicate desired stream characteristics.
@@ -22,6 +23,8 @@ Camera Manager.  The driver provides the guarantee that:
 1) If the stream token receives the <code>PEER_CLOSED</code> event, the driver will close
 the stream.
 2) If the Stream interface is closed, the driver will close the eventpair.</p>
+
+
 
 #### Request {#Control.CreateStream_Request}
 
@@ -57,6 +60,8 @@ the stream.
 ### GetDeviceInfo {#Control.GetDeviceInfo}
 
 
+
+
 #### Request {#Control.GetDeviceInfo_Request}
 
 &lt;EMPTY&gt;
@@ -79,6 +84,8 @@ the stream.
 <p>Get the available format types for this device
 NOTE: The formats are paginated to <code>MAX_FORMATS_PER_RESPONSE</code>, multiple
 GetFormats need to be issued until total_format_count are received</p>
+
+
 
 #### Request {#Control.GetFormats_Request}
 
@@ -127,12 +134,15 @@ wish to connect.</li>
 <li>You request a Stream interface using CreateStream.</li>
 </ol>
 
+
 ### CreateStream {#Manager.CreateStream}
 
 <p>Create a Stream with the specified access rights.  This may not succeed.
 If it does succeed, the Stream will have the rights indicated.
 <code>buffer_info</code> contains a set of buffers to be used with the Stream.
 This is being deprecated - please use CreateStreamV2.</p>
+
+
 
 #### Request {#Manager.CreateStream_Request}
 
@@ -171,6 +181,8 @@ This is being deprecated - please use CreateStreamV2.</p>
 If it does succeed, the Stream will have the rights indicated.
 <code>buffer_info</code> contains a set of buffers to be used with the Stream.</p>
 
+
+
 #### Request {#Manager.CreateStreamV2_Request}
 
 <table>
@@ -208,6 +220,8 @@ If it does succeed, the Stream will have the rights indicated.
 and enumerated.  The camera_id field of the DeviceInfo is used to specify
 a device in GetFormats, GetStream and GetStreamAndBufferCollection.</p>
 
+
+
 #### Request {#Manager.GetDevices_Request}
 
 &lt;EMPTY&gt;
@@ -229,6 +243,8 @@ a device in GetFormats, GetStream and GetStreamAndBufferCollection.</p>
 
 <p>Get all the available formats for a camera.
 <code>camera_id</code> is obtained from a DeviceInfo returned by GetDevices.</p>
+
+
 
 #### Request {#Manager.GetFormats_Request}
 
@@ -270,10 +286,13 @@ a device in GetFormats, GetStream and GetStreamAndBufferCollection.</p>
 ## Stream {#Stream}
 *Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=112)*
 
+
 ### OnFrameAvailable {#Stream.OnFrameAvailable}
 
 <p>Sent by the driver to the client when a frame is available for processing,
 or an error occurred.</p>
+
+
 
 
 #### Response {#Stream.OnFrameAvailable_Response}
@@ -292,6 +311,8 @@ or an error occurred.</p>
 
 <p>Unlocks the specified frame, allowing the driver to reuse the memory.</p>
 
+
+
 #### Request {#Stream.ReleaseFrame_Request}
 
 <table>
@@ -309,6 +330,8 @@ or an error occurred.</p>
 
 <p>Starts the streaming of frames.</p>
 
+
+
 #### Request {#Stream.Start_Request}
 
 &lt;EMPTY&gt;
@@ -317,6 +340,8 @@ or an error occurred.</p>
 ### Stop {#Stream.Stop}
 
 <p>Stops the streaming of frames.</p>
+
+
 
 #### Request {#Stream.Stop_Request}
 

@@ -13,10 +13,13 @@
 <p><code>Sensor</code> will return calibrated readings from a product-configured light
 sensor.</p>
 
+
 ### Watch {#Sensor.Watch}
 
 <p>Gets the current [LightSensorData]. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
+
+
 
 #### Request {#Sensor.Watch_Request}
 

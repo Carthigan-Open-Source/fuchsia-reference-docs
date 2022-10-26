@@ -20,6 +20,7 @@ in your realm's manifest.</p>
 <p>Note: The component manager is the only intended direct client of this
 interface.</p>
 
+
 ### Resolve {#Resolver.Resolve}
 
 <p>Resolves a component with the given absolute URL.</p>
@@ -27,6 +28,8 @@ interface.</p>
 <p>If successful, returns information about the component
 that was resolved.</p>
 <p>On failure, returns a <code>ResolverError</code> error.</p>
+
+
 
 #### Request {#Resolver.Resolve_Request}
 
@@ -67,6 +70,8 @@ path to its containing subpackage (for example,
 </ul>
 <p><code>context</code> is the <code>resolution_context</code> of a previously-resolved
 <code>Component</code>, providing the context for resoving a relative URL.</p>
+
+
 
 #### Request {#Resolver.ResolveWithContext_Request}
 

@@ -11,6 +11,7 @@
 ## RadarBurstReader {#RadarBurstReader}
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=63)*
 
+
 ### GetBurstSize {#RadarBurstReader.GetBurstSize}
 
 <p>Returns the size in bytes of each burst reported by this driver. Clients
@@ -18,6 +19,8 @@ should use this size to create VMOs to be registered by the driver.</p>
 <ul>
 <li>response <code>burst_size</code> the size of each radar burst in bytes.</li>
 </ul>
+
+
 
 #### Request {#RadarBurstReader.GetBurstSize_Request}
 
@@ -84,6 +87,8 @@ time the burst was received.</li>
 </ul>
 
 
+
+
 #### Response {#RadarBurstReader.OnBurst_Response}
 
 <table>
@@ -140,6 +145,8 @@ assumed to be at least the burst size, and the sizes of <code>vmo_ids</code> and
 </li>
 </ul>
 
+
+
 #### Request {#RadarBurstReader.RegisterVmos_Request}
 
 <table>
@@ -175,6 +182,8 @@ assumed to be at least the burst size, and the sizes of <code>vmo_ids</code> and
 
 <p>Tells the driver to start sending bursts via <code>OnBurst()</code>.</p>
 
+
+
 #### Request {#RadarBurstReader.StartBursts_Request}
 
 &lt;EMPTY&gt;
@@ -188,6 +197,8 @@ The driver may wait for a single burst read to complete, but will not
 access any of the client’s VMOs or call its observer after replying.</p>
 <p>Note that already inflight <code>OnBurst()</code> bursts may still be received by
 the client.</p>
+
+
 
 #### Request {#RadarBurstReader.StopBursts_Request}
 
@@ -205,6 +216,8 @@ client must not access the VMO after calling this.</p>
 <ul>
 <li>request <code>vmo_id</code> the ID of the VMO to return to the driver.</li>
 </ul>
+
+
 
 #### Request {#RadarBurstReader.UnlockVmo_Request}
 
@@ -246,6 +259,8 @@ requested VMOs.</p>
 </li>
 </ul>
 
+
+
 #### Request {#RadarBurstReader.UnregisterVmos_Request}
 
 <table>
@@ -276,6 +291,7 @@ requested VMOs.</p>
 <p>The main protocol implemented by radar drivers. Clients use this protocol to
 establish a <code>RadarBurstReader</code> connection with the driver.</p>
 
+
 ### Connect {#RadarBurstReaderProvider.Connect}
 
 <ul>
@@ -289,6 +305,8 @@ provided server channel.
 <code>ALREADY_BOUND</code>: Another client has already established a
 <code>RadarBurstReader</code> connection with the driver.</li>
 </ul>
+
+
 
 #### Request {#RadarBurstReaderProvider.Connect_Request}
 

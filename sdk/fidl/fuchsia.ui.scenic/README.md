@@ -11,9 +11,12 @@
 ## Scenic {#Scenic}
 *Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=49)*
 
+
 ### CreateSession {#Scenic.CreateSession}
 
 <p>Create a new Session, which is the primary way to interact with Scenic.</p>
+
+
 
 #### Request {#Scenic.CreateSession_Request}
 
@@ -41,6 +44,8 @@
 The <code>view_focuser</code>'s client is coupled to the requested <code>session</code>, and
 this coupling acts as a security boundary: the ViewRef used as the basis
 for authority by <code>view_focuser</code> must come from <code>session</code>.</p>
+
+
 
 #### Request {#Scenic.CreateSession2_Request}
 
@@ -78,6 +83,8 @@ with existing (pre-compiled) clients.</p>
 <p>The response acknowledges the request to create a Session, but actual
 creation may happen later.</p>
 
+
+
 #### Request {#Scenic.CreateSessionT_Request}
 
 <table>
@@ -98,6 +105,8 @@ creation may happen later.</p>
 ### GetDisplayInfo {#Scenic.GetDisplayInfo}
 
 <p>Get information about the Scenic's primary display.</p>
+
+
 
 #### Request {#Scenic.GetDisplayInfo_Request}
 
@@ -121,6 +130,8 @@ creation may happen later.</p>
 <p>Gets an event signaled with displayOwnedSignal or displayNotOwnedSignal
 when display ownership changes.</p>
 
+
+
 #### Request {#Scenic.GetDisplayOwnershipEvent_Request}
 
 &lt;EMPTY&gt;
@@ -142,6 +153,8 @@ when display ownership changes.</p>
 
 <p>Take a screenshot and return the data in <code>img_data</code>. <code>img_data</code> will
 not contain BGRA data if <code>success</code> is false.</p>
+
+
 
 #### Request {#Scenic.TakeScreenshot_Request}
 
@@ -171,6 +184,8 @@ not contain BGRA data if <code>success</code> is false.</p>
 <p>Returns whether the clients should use <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland'>Flatland</a> protocol to
 interact with Scenic instead.</p>
 
+
+
 #### Request {#Scenic.UsesFlatland_Request}
 
 &lt;EMPTY&gt;
@@ -193,11 +208,14 @@ interact with Scenic instead.</p>
 <p>Client use Sessions to interact with a Scenic instance by enqueuing commands
 that create or modify resources.</p>
 
+
 ### DeregisterBufferCollection {#Session.DeregisterBufferCollection}
 
 <p>Deregisters the BufferCollection previously registered with the <code>buffer_id</code> and sets it
 to be garbage collected as soon as it is no longer referenced by any resources.</p>
 <p>Only <code>buffer_id</code> that have been previously registered and not yet deregistered are valid.</p>
+
+
 
 #### Request {#Session.DeregisterBufferCollection_Request}
 
@@ -213,6 +231,8 @@ to be garbage collected as soon as it is no longer referenced by any resources.<
 
 
 ### Enqueue {#Session.Enqueue}
+
+
 
 
 #### Request {#Session.Enqueue_Request}
@@ -232,6 +252,8 @@ to be garbage collected as soon as it is no longer referenced by any resources.<
 
 <p>This event is fired whenever a set of one or more Present2s are
 presented simultaenously, and are therefore no longer in flight.</p>
+
+
 
 
 #### Response {#Session.OnFramePresented_Response}
@@ -330,6 +352,8 @@ acquire-fence.</p>
 access to memory (and other external resources).  Any modification to
 resources made via the Session API are automatically synchronized.</p>
 
+
+
 #### Request {#Session.Present_Request}
 
 <table>
@@ -387,6 +411,8 @@ closed.</p>
 <p>See <code>Present2Args</code> documentation above for more detailed information on
 what arguments are passed in and their role.</p>
 
+
+
 #### Request {#Session.Present2_Request}
 
 <table>
@@ -420,6 +446,8 @@ collection's VMOs is created, e.g. an Image2.</p>
 <p>A value of 0 for the <code>buffer_id</code> is invalid. All other values are valid as long as they
 are not currently in use.</p>
 
+
+
 #### Request {#Session.RegisterBufferCollection_Request}
 
 <table>
@@ -449,6 +477,8 @@ displayed at a given <code>presentation_time</code>, they should aim to have all
 <p>Scenic will attempt to return predictions that span a duration equal to
 <code>requested_prediction_span</code>, up to a limit.</p>
 <p>A value of 0 is guaranteed to give at least one future presentation info.</p>
+
+
 
 #### Request {#Session.RequestPresentationTimes_Request}
 
@@ -480,6 +510,8 @@ displayed at a given <code>presentation_time</code>, they should aim to have all
 <p>Set an optional debug name for the session. The debug name will be
 output in things such as logging and trace events.</p>
 
+
+
 #### Request {#Session.SetDebugName_Request}
 
 <table>
@@ -497,9 +529,12 @@ output in things such as logging and trace events.</p>
 *Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=252)*
 <p>Listens for events which occur within the session.</p>
 
+
 ### OnScenicError {#SessionListener.OnScenicError}
 
 <p>Called when an error has occurred and the session will be torn down.</p>
+
+
 
 #### Request {#SessionListener.OnScenicError_Request}
 
@@ -519,6 +554,8 @@ output in things such as logging and trace events.</p>
 <p>Called to deliver a batch of one or more events to the listener.
 Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
+
+
 #### Request {#SessionListener.OnScenicEvent_Request}
 
 <table>
@@ -535,6 +572,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 ## Snapshot {#Snapshot}
 *Defined in [fuchsia.ui.scenic/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/snapshot.fidl;l=8)*
 <p>Defines an interface to take view snapshots.</p>
+
 
 
 ## **STRUCTS**

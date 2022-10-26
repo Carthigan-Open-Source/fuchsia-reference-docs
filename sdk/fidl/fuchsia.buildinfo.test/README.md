@@ -14,7 +14,10 @@
 SetBuildInfo() must be called first, else GetBuildInfo() will return
 an empty table.</p>
 
+
 ### SetBuildInfo {#BuildInfoTestController.SetBuildInfo}
+
+
 
 
 #### Request {#BuildInfoTestController.SetBuildInfo_Request}

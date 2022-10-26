@@ -38,6 +38,7 @@ frames are issued on behalf of the context view, and a Watch() call will
 sit quietly.</p>
 <p>Lifecycle: The server endpoint is closed when the context view dies.</p>
 
+
 ### Watch {#ViewTreeWatcher.Watch}
 
 <p>A method of obtaining view tree snapshots for a particular view.</p>
@@ -53,6 +54,8 @@ Non-compliance results in channel closure.</p>
 <p>Client pacing. The server will dispatch snapshots to the caller on a
 lossless, best-effort basis, but the caller must allocate enough time to
 keep up with new snapshots.</p>
+
+
 
 #### Request {#ViewTreeWatcher.Watch_Request}
 

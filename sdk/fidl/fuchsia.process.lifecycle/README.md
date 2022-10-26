@@ -15,6 +15,7 @@ events. The ELF Runner uses this protocol to communicate lifecycle changes
 to the component, for more details on how it uses this protocol see:
 https://fuchsia.dev/fuchsia-src/concepts/components/v2/elf_runner#lifecycle</p>
 
+
 ### Stop {#Lifecycle.Stop}
 
 <p>The process must clean up its state in preparation for termination, and
@@ -22,6 +23,8 @@ must close the channel hosting the <code>Lifecycle</code> protocol when it is
 ready to be terminated. The process should exit after it completes its
 cleanup. At the discretion of the system the process may be terminated
 before it closes the <code>Lifecycle</code> channel.</p>
+
+
 
 #### Request {#Lifecycle.Stop_Request}
 

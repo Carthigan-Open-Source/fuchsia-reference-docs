@@ -13,10 +13,13 @@
 <p>Protocol for listening to possible events that may occur in the <code>Provider</code>'s set of fonts.</p>
 <p>Register a listener using <a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Provider.RegisterFontSetEventListener'>Provider.RegisterFontSetEventListener</a>.</p>
 
+
 ### OnFontSetUpdated {#FontSetEventListener.OnFontSetUpdated}
 
 <p>The set of fonts available in the <code>Provider</code> has changed. See
 <a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#FontSetUpdatedEvent'>FontSetUpdatedEvent</a>.</p>
+
+
 
 #### Request {#FontSetEventListener.OnFontSetUpdated_Request}
 
@@ -40,6 +43,7 @@
 <p>Provider of digital font files and metadata.</p>
 <p>TODO(fxbug.dev/8903): Remove deprecated methods and move to provider.fidl.</p>
 
+
 ### GetFamilyInfo {#Provider.GetFamilyInfo}
 
 <p>Deprecated. See <code>GetFontFamilyInfo</code>.</p>
@@ -47,6 +51,8 @@
 no family with the specified name. This function respects family name
 aliases and ignores case, so request for &quot;robotoSLAB&quot; will return
 FamilyInfo for &quot;Roboto Slab&quot;.</p>
+
+
 
 #### Request {#Provider.GetFamilyInfo_Request}
 
@@ -77,6 +83,8 @@ FamilyInfo for &quot;Roboto Slab&quot;.</p>
 
 <p>Deprecated. See <code>GetTypeface</code>.</p>
 <p>Returns font that matches specified <code>request</code>.</p>
+
+
 
 #### Request {#Provider.GetFont_Request}
 
@@ -111,6 +119,8 @@ with the specified name.</p>
 alias for the canonical name &quot;Roboto Slab&quot;. A request for &quot;robotoSLAB&quot; would return the
 <code>FontFamilyInfo</code> for &quot;Roboto Slab&quot; due to the case-insensitivity and alias resolution.</p>
 
+
+
 #### Request {#Provider.GetFontFamilyInfo_Request}
 
 <table>
@@ -142,6 +152,8 @@ alias for the canonical name &quot;Roboto Slab&quot;. A request for &quot;roboto
 face is found. (The latter is more likely to happen if <code>TypefaceRequestFlags.EXACT_FAMILY</code>
 is used to disable fallbacks.)</p>
 
+
+
 #### Request {#Provider.GetTypeface_Request}
 
 <table>
@@ -172,6 +184,8 @@ is used to disable fallbacks.)</p>
 <p>Register a listener to be notified when the set of available fonts or mappings has changed.
 A client can register as many listeners as it wishes.</p>
 <p>To unregister, close the channel.</p>
+
+
 
 #### Request {#Provider.RegisterFontSetEventListener_Request}
 

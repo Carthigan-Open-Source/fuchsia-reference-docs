@@ -23,6 +23,7 @@ details on how to use these interfaces with Cobalt, see README.md.</p>
 *Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=106)*
 <p>A logger for events that are associated with one project's metrics.</p>
 
+
 ### LogInteger {#MetricEventLogger.LogInteger}
 
 <p>Logs an integer measurement.</p>
@@ -31,6 +32,8 @@ details on how to use these interfaces with Cobalt, see README.md.</p>
 <p><code>event_codes</code> Ordered list of parameters, one for each of the metric's
 dimensions. Integer values with the same event codes are aggregated
 based on these parameters.</p>
+
+
 
 #### Request {#MetricEventLogger.LogInteger_Request}
 
@@ -79,6 +82,8 @@ that have no measurement (empty buckets) should not be sent.</p>
 dimensions. Histograms with the same event codes are aggregated together
 based on these parameters.</p>
 
+
+
 #### Request {#MetricEventLogger.LogIntegerHistogram_Request}
 
 <table>
@@ -121,6 +126,8 @@ based on these parameters.</p>
 <p>Bulk logging method, equivalent to making many of the above Log*() calls
 at once.</p>
 
+
+
 #### Request {#MetricEventLogger.LogMetricEvents_Request}
 
 <table>
@@ -155,6 +162,8 @@ be positive as a value of 0 is ignored.</p>
 <p><code>event_codes</code> Ordered list of parameters, one for each of the metric's
 dimensions. Occurrence counts with the same event codes are aggregated
 based on these parameters.</p>
+
+
 
 #### Request {#MetricEventLogger.LogOccurrence_Request}
 
@@ -202,6 +211,8 @@ based on these parameters.</p>
 dimensions. Counts of logged strings are aggregated separately based on
 these parameters.</p>
 
+
+
 #### Request {#MetricEventLogger.LogString_Request}
 
 <table>
@@ -243,9 +254,12 @@ these parameters.</p>
 *Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=72)*
 <p>A factory that is used to create a MetricEventLogger for a specific project.</p>
 
+
 ### CreateMetricEventLogger {#MetricEventLoggerFactory.CreateMetricEventLogger}
 
 <p>Create a MetricEventLogger for the project specified by <code>project_spec</code>.</p>
+
+
 
 #### Request {#MetricEventLoggerFactory.CreateMetricEventLogger_Request}
 
@@ -286,6 +300,8 @@ components. In the future, experiment state will be managed by the
 system and passed directly to Cobalt. Contact the Cobalt team before
 using this interface.</p>
 <p>To update experiment state create a new logger.</p>
+
+
 
 #### Request {#MetricEventLoggerFactory.CreateMetricEventLoggerWithExperiments_Request}
 

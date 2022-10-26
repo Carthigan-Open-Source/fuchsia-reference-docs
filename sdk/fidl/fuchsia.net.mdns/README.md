@@ -13,6 +13,7 @@
 <p>Discoverable protocol for resolving host names to IP addresses.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
+
 ### ResolveHostName {#HostNameResolver.ResolveHostName}
 
 <p>Gets the addresses for the specified host.</p>
@@ -27,6 +28,8 @@ seconds is recommended.</li>
 <li>response <code>addresses</code> the addresses of the specified host, if it was found, an empty vector
 if not.</li>
 </ul>
+
+
 
 #### Request {#HostNameResolver.ResolveHostName_Request}
 
@@ -70,6 +73,7 @@ if not.</li>
 <p>Discoverable protocol for subscribing to address changes for given host names.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
+
 ### SubscribeToHostName {#HostNameSubscriber.SubscribeToHostName}
 
 <p>Gets the addresses for the specified host.</p>
@@ -78,6 +82,8 @@ if not.</li>
 <li>request <code>options</code> options to be applied to the subscription.</li>
 <li>request <code>listener</code> client end of the <code>HostNameSubscriptionListener</code> channel.</li>
 </ul>
+
+
 
 #### Request {#HostNameSubscriber.SubscribeToHostName_Request}
 
@@ -111,9 +117,12 @@ throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
+
 ### OnAddressesChanged {#HostNameSubscriptionListener.OnAddressesChanged}
 
 <p>Notifies the subscriber that the addresses associated with a host name have changed.</p>
+
+
 
 #### Request {#HostNameSubscriptionListener.OnAddressesChanged_Request}
 
@@ -137,6 +146,7 @@ calling another method.</p>
 <p>Discoverable protocol for publishing on behalf of another host.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
+
 ### PublishProxyHost {#ProxyHostPublisher.PublishProxyHost}
 
 <p>Publishes a host name on behalf of a remote host and provides a <code>ServiceInstancePublisher</code>
@@ -154,6 +164,8 @@ the <code>perform_probe</code> option is true or not supplied (true by default),
 to verify that the host name isn't otherwise published.</p>
 <p>The proxy host created by this method persists until the <code>ServiceInstancePublisher</code>
 channel is closed.</p>
+
+
 
 #### Request {#ProxyHostPublisher.PublishProxyHost_Request}
 
@@ -203,6 +215,7 @@ channel is closed.</p>
 <p>Client-supplied publication responder interface.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
+
 ### OnPublication {#PublicationResponder.OnPublication}
 
 <p>Provides instance information for initial announcements and query
@@ -211,6 +224,8 @@ responses relating to the service instance specified in
 subtype of the service, <code>subtype</code> contains the subtype, otherwise
 it is null. If <code>publication</code> is null, no announcement or response is
 transmitted. Strings in <code>text</code> are transmitted in the TXT record.</p>
+
+
 
 #### Request {#PublicationResponder.OnPublication_Request}
 
@@ -257,6 +272,8 @@ through <code>OnPublication</code>, which replies with the new port and text
 values.</p>
 
 
+
+
 #### Response {#PublicationResponder.Reannounce_Response}
 
 &lt;EMPTY&gt;
@@ -266,6 +283,8 @@ values.</p>
 <p>Sets the subtypes for the service instance. The specified subtypes will
 be announced subject to filtering through the responder. The initial
 subtype collection is empty.</p>
+
+
 
 
 #### Response {#PublicationResponder.SetSubtypes_Response}
@@ -286,6 +305,7 @@ subtype collection is empty.</p>
 Deprecated: use ServiceInstancePublisher.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
+
 ### PublishServiceInstance {#Publisher.PublishServiceInstance}
 
 <p>Publishes a service instance. <code>publication_responder</code> is consulted via its
@@ -299,6 +319,8 @@ be <code>true</code> unless the instance name is known to be unique.</p>
 <p>If a service with the same service and instance names is already published, the
 old publication will be terminated, and the responder channel for the old
 publication will be closed.</p>
+
+
 
 #### Request {#Publisher.PublishServiceInstance_Request}
 
@@ -355,6 +377,7 @@ publication will be closed.</p>
 Deprecated: use HostNameResolver.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
+
 ### ResolveHostName {#Resolver.ResolveHostName}
 
 <p>Gets the addresses for the specified host. <code>timeout</code> specifies how long
@@ -363,6 +386,8 @@ a resolution query. In typical use, a timeout of two or three seconds
 is recommended.</p>
 <p>A successful resolution may return one or both addresses. An
 unsuccessful resolution is indicated when both addresses are null.</p>
+
+
 
 #### Request {#Resolver.ResolveHostName_Request}
 
@@ -406,6 +431,7 @@ unsuccessful resolution is indicated when both addresses are null.</p>
 <p>Client-supplied publication responder interface.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
+
 ### OnPublication {#ServiceInstancePublicationResponder.OnPublication}
 
 <p>Provides instance information for initial announcements and query
@@ -425,6 +451,8 @@ in the TXT resource.</li>
 <li>error indicates the publication should not be sent.</li>
 </ul>
 <p>If no publication should be sent, this method should return a <code>DO_NOT_RESPOND</code> error.</p>
+
+
 
 #### Request {#ServiceInstancePublicationResponder.OnPublication_Request}
 
@@ -471,6 +499,8 @@ through <code>OnPublication</code>, which replies with the new port and text
 values.</p>
 
 
+
+
 #### Response {#ServiceInstancePublicationResponder.Reannounce_Response}
 
 &lt;EMPTY&gt;
@@ -480,6 +510,8 @@ values.</p>
 <p>Sets the subtypes for the service instance. The specified subtypes will
 be announced subject to filtering through the responder. The initial
 subtype collection is empty.</p>
+
+
 
 
 #### Response {#ServiceInstancePublicationResponder.SetSubtypes_Response}
@@ -498,6 +530,7 @@ subtype collection is empty.</p>
 *Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=13)*
 <p>Discoverable protocol for publishing service instances.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
 
 ### PublishServiceInstance {#ServiceInstancePublisher.PublishServiceInstance}
 
@@ -521,6 +554,8 @@ channel consulted when formulating service instance announcements and query resp
 <p>If a service with the same service and instance names is already published, the
 old publication will be terminated, and the responder channel for the old
 publication will be closed.</p>
+
+
 
 #### Request {#ServiceInstancePublisher.PublishServiceInstance_Request}
 
@@ -569,6 +604,7 @@ publication will be closed.</p>
 *Defined in [fuchsia.net.mdns/service_instance_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_resolver.fidl;l=11)*
 <p>Discoverable protocol for resolving service instances.</p>
 
+
 ### ResolveServiceInstance {#ServiceInstanceResolver.ResolveServiceInstance}
 
 <p>Resolves a specific service instance by sending an SRV query and returns
@@ -585,6 +621,8 @@ waiting for a response to a resolution query.</li>
 <p>A successful resolution will return target and at least one endpoint.
 Unsuccessful resolution occurs when either the service instance doesn't respond or
 there is no endpoint (IP &amp; port).</p>
+
+
 
 #### Request {#ServiceInstanceResolver.ResolveServiceInstance_Request}
 
@@ -636,10 +674,13 @@ throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
+
 ### OnInstanceChanged {#ServiceSubscriber.OnInstanceChanged}
 
 <p>Notifies the subscriber that addresses or text for a known service
 instance have changed.</p>
+
+
 
 #### Request {#ServiceSubscriber.OnInstanceChanged_Request}
 
@@ -662,6 +703,8 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a service instance has been discovered.</p>
 
+
+
 #### Request {#ServiceSubscriber.OnInstanceDiscovered_Request}
 
 <table>
@@ -682,6 +725,8 @@ instance have changed.</p>
 ### OnInstanceLost {#ServiceSubscriber.OnInstanceLost}
 
 <p>Notifies the subscriber that a known service instance has been lost.</p>
+
+
 
 #### Request {#ServiceSubscriber.OnInstanceLost_Request}
 
@@ -710,6 +755,8 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a PTR query has been sent.</p>
 
+
+
 #### Request {#ServiceSubscriber.OnQuery_Request}
 
 <table>
@@ -732,6 +779,7 @@ instance have changed.</p>
 <p>Discoverable protocol for finding service instances.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
+
 ### SubscribeToAllServices {#ServiceSubscriber2.SubscribeToAllServices}
 
 <p>Subscribes to all services. The subscription lasts until <code>subscriber</code> is unbound.</p>
@@ -740,6 +788,8 @@ instance have changed.</p>
 <li>request <code>listener</code> client end of the <code>ServiceSubscriptionListener</code> channel.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
+
 
 #### Request {#ServiceSubscriber2.SubscribeToAllServices_Request}
 
@@ -770,6 +820,8 @@ closed immediately and an error message is logged.</li>
 <li>request <code>options</code> options to be applied to the subscription.</li>
 <li>request <code>listener</code> client end of the <code>ServiceSubscriptionListener</code> channel.</li>
 </ul>
+
+
 
 #### Request {#ServiceSubscriber2.SubscribeToService_Request}
 
@@ -803,10 +855,13 @@ throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
+
 ### OnInstanceChanged {#ServiceSubscriptionListener.OnInstanceChanged}
 
 <p>Notifies the subscriber that addresses or text for a known service
 instance have changed.</p>
+
+
 
 #### Request {#ServiceSubscriptionListener.OnInstanceChanged_Request}
 
@@ -829,6 +884,8 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a service instance has been discovered.</p>
 
+
+
 #### Request {#ServiceSubscriptionListener.OnInstanceDiscovered_Request}
 
 <table>
@@ -849,6 +906,8 @@ instance have changed.</p>
 ### OnInstanceLost {#ServiceSubscriptionListener.OnInstanceLost}
 
 <p>Notifies the subscriber that a known service instance has been lost.</p>
+
+
 
 #### Request {#ServiceSubscriptionListener.OnInstanceLost_Request}
 
@@ -877,6 +936,8 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a PTR query has been sent.</p>
 
+
+
 #### Request {#ServiceSubscriptionListener.OnQuery_Request}
 
 <table>
@@ -900,10 +961,13 @@ instance have changed.</p>
 Deprecated: use ServiceInstanceSubscriber.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 
+
 ### SubscribeToService {#Subscriber.SubscribeToService}
 
 <p>Subscribes to a service. The subscription lasts until <code>subscriber</code> is
 unbound.</p>
+
+
 
 #### Request {#Subscriber.SubscribeToService_Request}
 

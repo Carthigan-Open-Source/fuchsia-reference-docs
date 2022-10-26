@@ -12,12 +12,15 @@
 *Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=19)*
 <p>Interface that provides cast config data.</p>
 
+
 ### Notify {#Provider.Notify}
 
 <p>Notifies the config provider of the config status.</p>
 <p><code>processed</code>: <code>true</code> if successfully received and processed
 <code>retry</code>: If <code>processed</code> is <code>false</code> config provider determines if a retry
 is appropriate.</p>
+
+
 
 #### Request {#Provider.Notify_Request}
 
@@ -50,6 +53,8 @@ is appropriate.</p>
 This call implements the Hanging Get protocol as detailed in
 https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get</p>
 <p>All error cases are terminal, clients should not retry on error.</p>
+
+
 
 #### Request {#Provider.Watch_Request}
 

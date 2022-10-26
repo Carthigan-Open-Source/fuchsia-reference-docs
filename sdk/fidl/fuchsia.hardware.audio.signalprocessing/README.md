@@ -13,6 +13,7 @@
 <p>For an overview of the signal processing protocols see
 <a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing.md">Audio Signal Processing</a></p>
 
+
 ### SignalProcessingConnect {#Connector.SignalProcessingConnect}
 
 <p>Connect to a <code>SignalProcessing</code> protocol.
@@ -24,6 +25,8 @@ ZX_ERR_NOT_SUPPORTED epitaph.
 This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
+
+
 
 #### Request {#Connector.SignalProcessingConnect_Request}
 
@@ -43,10 +46,13 @@ improved clarity.</p>
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
 
+
 ### GetElements {#Reader.GetElements}
 
 <p>Returns a vector of supported processing elements.
 Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
+
+
 
 #### Request {#Reader.GetElements_Request}
 
@@ -76,6 +82,8 @@ the one and only topology used can't be changed with <code>SetTopology</code>.
 If <code>GetElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
 more topologies.</p>
 
+
+
 #### Request {#Reader.GetTopologies_Request}
 
 &lt;EMPTY&gt;
@@ -100,6 +108,8 @@ the driver will reply to the first <code>WatchElement</code> sent by the client.
 The driver will not respond to subsequent client <code>WatchElement</code> calls for a
 given <code>processing_element_id</code> until any field of the <code>Element</code> table
 changes from what was most recently reported for that <code>processing_element_id</code>.</p>
+
+
 
 #### Request {#Reader.WatchElementState_Request}
 
@@ -131,10 +141,13 @@ changes from what was most recently reported for that <code>processing_element_i
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_signal_processing">[Signal Processing Interface]</a>.</p>
 
+
 ### GetElements {#SignalProcessing.GetElements}
 
 <p>Returns a vector of supported processing elements.
 Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
+
+
 
 #### Request {#SignalProcessing.GetElements_Request}
 
@@ -163,6 +176,8 @@ If only one topology is returned, then the topology definition is informational 
 the one and only topology used can't be changed with <code>SetTopology</code>.
 If <code>GetElements</code> returns one or more elements, <code>GetTopologies</code> must return one or
 more topologies.</p>
+
+
 
 #### Request {#SignalProcessing.GetTopologies_Request}
 
@@ -208,6 +223,8 @@ close the protocol channel such that the protocol negotiations are started over.
 The client then must make the <code>SetElementState</code> call that returned
 ZX_ERR_BAD_STATE before any non-<code>SignalProcessing</code> protocol calls.</p>
 
+
+
 #### Request {#SignalProcessing.SetElementState_Request}
 
 <table>
@@ -250,6 +267,8 @@ If called after non-<code>SignalProcessing</code> protocol calls, then <code>Set
 ZX_ERR_BAD_STATE to indicate that the operation can not proceed without renegotiation of the
 driver state. See <code>SetElementState</code> for further discussion.</p>
 
+
+
 #### Request {#SignalProcessing.SetTopology_Request}
 
 <table>
@@ -282,6 +301,8 @@ the driver will reply to the first <code>WatchElement</code> sent by the client.
 The driver will not respond to subsequent client <code>WatchElement</code> calls for a
 given <code>processing_element_id</code> until any field of the <code>Element</code> table
 changes from what was most recently reported for that <code>processing_element_id</code>.</p>
+
+
 
 #### Request {#SignalProcessing.WatchElementState_Request}
 

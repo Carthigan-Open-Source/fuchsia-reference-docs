@@ -15,11 +15,14 @@ tracing service.</p>
 <p>An interface for exchanging trace data buffers between Providers and the
 system tracing service.</p>
 
+
 ### ProvideBuffer {#BufferReceiver.ProvideBuffer}
 
 <p>Sends a file to be used as a trace buffer.
 The file must support writable mmap() access.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
+
 
 #### Request {#BufferReceiver.ProvideBuffer_Request}
 
@@ -53,6 +56,7 @@ a shared Perfetto service.
 To learn more about Perfetto, see: https://www.perfetto.dev/docs/
 and https://perfetto.dev/docs/concepts/service-model .</p>
 
+
 ### ConnectConsumer {#ConsumerConnector.ConnectConsumer}
 
 <p>Connects a Perfetto Consumer to the Perfetto backend. Both sides
@@ -61,6 +65,8 @@ format.
 The lifetime of <code>consumer_socket</code> may outlive the connection lifetime
 of ConsumerConnector.
 Multiple producers may be connected simultaneously.</p>
+
+
 
 #### Request {#ConsumerConnector.ConnectConsumer_Request}
 
@@ -94,6 +100,7 @@ a shared Perfetto service.
 To learn more about Perfetto, see: https://www.perfetto.dev/docs/
 and https://perfetto.dev/docs/concepts/service-model .</p>
 
+
 ### ConnectProducer {#ProducerConnector.ConnectProducer}
 
 <p>Connects a Perfetto Producer to the Perfetto backend. Both sides
@@ -106,6 +113,8 @@ server, depending on the client's needs.</p>
 <p>The lifetime of <code>producer_socket</code> may outlive the connection lifetime
 of ProducerConnector.
 Multiple Producers may be connected simultaneously.</p>
+
+
 
 #### Request {#ProducerConnector.ConnectProducer_Request}
 

@@ -12,7 +12,10 @@
 *Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=8)*
 <p>The service provided by an IME</p>
 
+
 ### GetInputMethodEditor {#ImeService.GetInputMethodEditor}
+
+
 
 
 #### Request {#ImeService.GetInputMethodEditor_Request}
@@ -55,12 +58,16 @@
 ### HideKeyboard {#ImeService.HideKeyboard}
 
 
+
+
 #### Request {#ImeService.HideKeyboard_Request}
 
 &lt;EMPTY&gt;
 
 
 ### ShowKeyboard {#ImeService.ShowKeyboard}
+
+
 
 
 #### Request {#ImeService.ShowKeyboard_Request}
@@ -71,9 +78,12 @@
 ## InputDevice {#InputDevice}
 *Defined in [fuchsia.ui.input/input_device_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_device_registry.fidl;l=19)*
 
+
 ### DispatchReport {#InputDevice.DispatchReport}
 
 <p>Dispatch an <code>InputReport</code> from the device <code>token</code></p>
+
+
 
 #### Request {#InputDevice.DispatchReport_Request}
 
@@ -94,9 +104,12 @@
 <p>Input devices can describe their capabilities using <code>DeviceDescriptor</code>
 and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
+
 ### RegisterDevice {#InputDeviceRegistry.RegisterDevice}
 
 <p>Register a device with the capabilities described by <code>DeviceDescriptor</code></p>
+
+
 
 #### Request {#InputDeviceRegistry.RegisterDevice_Request}
 
@@ -121,9 +134,12 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 *Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=78)*
 <p>A interface for interacting with a text input control.</p>
 
+
 ### DispatchKey3 {#InputMethodEditor.DispatchKey3}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 8</span></div>
+
+
 
 #### Request {#InputMethodEditor.DispatchKey3_Request}
 
@@ -153,6 +169,8 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### Hide {#InputMethodEditor.Hide}
 
 
+
+
 #### Request {#InputMethodEditor.Hide_Request}
 
 &lt;EMPTY&gt;
@@ -161,6 +179,8 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### InjectInput {#InputMethodEditor.InjectInput}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 8</span></div>
+
+
 
 #### Request {#InputMethodEditor.InjectInput_Request}
 
@@ -176,6 +196,8 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ### SetKeyboardType {#InputMethodEditor.SetKeyboardType}
+
+
 
 
 #### Request {#InputMethodEditor.SetKeyboardType_Request}
@@ -194,6 +216,8 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### SetState {#InputMethodEditor.SetState}
 
 
+
+
 #### Request {#InputMethodEditor.SetState_Request}
 
 <table>
@@ -210,6 +234,8 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### Show {#InputMethodEditor.Show}
 
 
+
+
 #### Request {#InputMethodEditor.Show_Request}
 
 &lt;EMPTY&gt;
@@ -219,7 +245,10 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 *Defined in [fuchsia.ui.input/text_input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/text_input.fidl;l=108)*
 <p>An interface to receive information from <code>TextInputService</code>.</p>
 
+
 ### DidUpdateState {#InputMethodEditorClient.DidUpdateState}
+
+
 
 
 #### Request {#InputMethodEditorClient.DidUpdateState_Request}
@@ -242,6 +271,8 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ### OnAction {#InputMethodEditorClient.OnAction}
+
+
 
 
 #### Request {#InputMethodEditorClient.OnAction_Request}

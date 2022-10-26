@@ -14,11 +14,14 @@
 <p>Protocol to watch for changes when a factory reset countdown is started or
 cancelled. An immediate factory reset does not start a countdown.</p>
 
+
 ### Watch {#FactoryResetCountdown.Watch}
 
 <p>Hanging get that returns when a factory reset is scheduled or a
 scheduled factory reset is cancelled. Will return immediately on first
 call per connection and then on change after that.</p>
+
+
 
 #### Request {#FactoryResetCountdown.Watch_Request}
 
@@ -41,12 +44,15 @@ call per connection and then on change after that.</p>
 *Defined in [fuchsia.recovery.ui/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.ui/progress.fidl;l=18)*
 <p>Protocol to receive progress updates to display a carnelian based progress bar UI.</p>
 
+
 ### Render {#ProgressRenderer.Render}
 
 <p>Called to send progress updates to the renderer.</p>
 <p>The return value is used for flow control, and implementers should acknowledge receipt of
 each message in order to continue receiving future messages.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
+
+
 
 #### Request {#ProgressRenderer.Render_Request}
 
@@ -79,6 +85,8 @@ slowly to percent_complete</p>
 <p>The return value is used for flow control, and implementers should acknowledge receipt of
 each message in order to continue receiving future messages.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
+
 
 #### Request {#ProgressRenderer.Render2_Request}
 

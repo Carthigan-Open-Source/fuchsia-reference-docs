@@ -12,6 +12,7 @@
 *Defined in [fuchsia.bluetooth.a2dp/audio_mode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.a2dp/audio_mode.fidl;l=18)*
 <p>A protocol for specifying which A2DP role this device should operate.</p>
 
+
 ### SetRole {#AudioMode.SetRole}
 
 <p>Switch the device to act as the specified A2DP Role. If the device is already
@@ -25,6 +26,8 @@ the previous profile have initiated or completed the process of closing.</li>
 </ol>
 <p>If the role cannot be set due to an internal error, the server will close
 the channel.</p>
+
+
 
 #### Request {#AudioMode.SetRole_Request}
 

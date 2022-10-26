@@ -13,12 +13,15 @@
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_codec">[Audio Codec Interface]</a>.</p>
 
+
 ### GetDaiFormats {#Codec.GetDaiFormats}
 
 <p>Retrieves the DAI formats supported by the codec, if not available at the time the codec
 may reply with an error status and the controller may retry at a later time.
 Retrieving multiple DaiSupportedFormats allows for cases where exclusive
 combinations of the parameters in DaiSupportedFormats may be supported.</p>
+
+
 
 #### Request {#Codec.GetDaiFormats_Request}
 
@@ -42,6 +45,8 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
 <p>Retrieves top level health state.
 A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
 
+
+
 #### Request {#Codec.GetHealthState_Request}
 
 &lt;EMPTY&gt;
@@ -62,6 +67,8 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 ### GetInfo {#Codec.GetInfo}
 
 <p>Retrieves textual information about the codec.</p>
+
+
 
 #### Request {#Codec.GetInfo_Request}
 
@@ -84,6 +91,8 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 
 <p>Retrieves Plug Detect Capabilities.</p>
 
+
+
 #### Request {#Codec.GetPlugDetectCapabilities_Request}
 
 &lt;EMPTY&gt;
@@ -104,6 +113,8 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 ### IsBridgeable {#Codec.IsBridgeable}
 
 <p>Returns whether a codec is bridgeable.</p>
+
+
 
 #### Request {#Codec.IsBridgeable_Request}
 
@@ -129,6 +140,8 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 codec it will close the codec protocol channel, in this case the client may obtain a new
 codec protocol channel and retry.</p>
 
+
+
 #### Request {#Codec.Reset_Request}
 
 &lt;EMPTY&gt;
@@ -142,6 +155,8 @@ codec protocol channel and retry.</p>
 
 <p>Sets a codec's bridged mode.  Only required if the codec supports bridged mode as specified
 by IsBridgeable's reply.</p>
+
+
 
 #### Request {#Codec.SetBridgedMode_Request}
 
@@ -160,6 +175,8 @@ by IsBridgeable's reply.</p>
 
 <p>Sets the DAI format to be used in the interface between the controller and codec.
 Returns an error if not supported at the time of the request (e.g. for removable hardware).</p>
+
+
 
 #### Request {#Codec.SetDaiFormat_Request}
 
@@ -198,6 +215,8 @@ This method is named <code>SignalProcessingConnect</code> instead of <code>Conne
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
 
+
+
 #### Request {#Codec.SignalProcessingConnect_Request}
 
 <table>
@@ -221,6 +240,8 @@ The <code>start_time</code> value (in the CLOCK_MONOTONIC timeline) indicates wh
 the codec to start is completed.
 If the driver can't successfully start the codec it will close the codec protocol channel,
 in this case the client may obtain a new codec protocol channel and retry.</p>
+
+
 
 #### Request {#Codec.Start_Request}
 
@@ -250,6 +271,8 @@ the codec to stop is completed.
 If the driver can't successfully configure the codec to stop it will close the codec
 protocol channel, in this case the client may obtain a new codec protocol channel and retry.</p>
 
+
+
 #### Request {#Codec.Stop_Request}
 
 &lt;EMPTY&gt;
@@ -273,6 +296,8 @@ protocol channel, in this case the client may obtain a new codec protocol channe
 <code>WatchPlugState</code> sent by the client. The driver will not respond to subsequent client
 <code>WatchPlugState</code> calls until the plug state changes from what was most recently reported.</p>
 
+
+
 #### Request {#Codec.WatchPlugState_Request}
 
 &lt;EMPTY&gt;
@@ -295,11 +320,14 @@ protocol channel, in this case the client may obtain a new codec protocol channe
 <p>For an overview of the Codec protocols see
 <a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_codec.md">Codec Interface</a></p>
 
+
 ### Connect {#CodecConnector.Connect}
 
 <p>Connect to a Codec protocol server.
 This indirection into the Codec protocol allows us to support independent codec client
 connections.</p>
+
+
 
 #### Request {#CodecConnector.Connect_Request}
 
@@ -319,6 +347,7 @@ connections.</p>
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_dai">Digital Audio Interface</a>.</p>
 
+
 ### CreateRingBuffer {#Dai.CreateRingBuffer}
 
 <p><code>CreateRingBuffer</code> is sent by clients to select both a DAI format and a ring buffer format
@@ -327,6 +356,8 @@ what is supported by the client, and any other requirement. The <code>ring_buffe
 used to control the audio buffer, if a previous ring buffer channel had been established and
 was still active, the driver must close that (ring buffer) channel and make every attempt to
 gracefully quiesce any on-going streaming operations in the process.</p>
+
+
 
 #### Request {#Dai.CreateRingBuffer_Request}
 
@@ -360,6 +391,8 @@ may reply with an error status and the client may retry at a later time.
 Retrieving multiple <code>DaiSupportedFormats</code> allows for cases where exclusive combinations of
 the parameters in SupportedFormats may be supported.</p>
 
+
+
 #### Request {#Dai.GetDaiFormats_Request}
 
 &lt;EMPTY&gt;
@@ -382,6 +415,8 @@ the parameters in SupportedFormats may be supported.</p>
 <p>Retrieves top level health state.
 A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
 
+
+
 #### Request {#Dai.GetHealthState_Request}
 
 &lt;EMPTY&gt;
@@ -402,6 +437,8 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 ### GetProperties {#Dai.GetProperties}
 
 <p>Retrieves top level static properties.</p>
+
+
 
 #### Request {#Dai.GetProperties_Request}
 
@@ -426,6 +463,8 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 may reply with an error status and the client may retry at a later time.
 Retrieving multiple <code>SupportedFormats</code> allows for cases where exclusive combinations of
 the parameters in <code>SupportedFormats</code> may be supported.</p>
+
+
 
 #### Request {#Dai.GetRingBufferFormats_Request}
 
@@ -452,6 +491,8 @@ by the driver, in this case the client needs to obtain a new <code>ring_buffer</
 it will close the DAI protocol channel, in this case the client may obtain a new DAI
 protocol channel and retry.</p>
 
+
+
 #### Request {#Dai.Reset_Request}
 
 &lt;EMPTY&gt;
@@ -473,6 +514,8 @@ This method is named <code>SignalProcessingConnect</code> instead of <code>Conne
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
 
+
+
 #### Request {#Dai.SignalProcessingConnect_Request}
 
 <table>
@@ -491,9 +534,12 @@ improved clarity.</p>
 <p>For an overview of the DAI protocols see
 <a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_dai.md">Digital Audio Interface</a></p>
 
+
 ### Connect {#DaiConnector.Connect}
 
 <p>This connects to a DAI protocol server.</p>
+
+
 
 #### Request {#DaiConnector.Connect_Request}
 
@@ -511,10 +557,13 @@ improved clarity.</p>
 ## Health {#Health}
 *Defined in [fuchsia.hardware.audio/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/health.fidl;l=15)*
 
+
 ### GetHealthState {#Health.GetHealthState}
 
 <p>Retrieves top level health state.
 A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
+
+
 
 #### Request {#Health.GetHealthState_Request}
 
@@ -538,9 +587,12 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
 
+
 ### GetProperties {#RingBuffer.GetProperties}
 
 <p>Accessor for top level static properties.</p>
+
+
 
 #### Request {#RingBuffer.GetProperties_Request}
 
@@ -568,6 +620,8 @@ fit at least <code>min_frames</code>, and returns the actual <code>num_frames</c
 <code>WatchClockRecoveryPositionInfo</code> client requests at most at
 <code>clock_recovery_notifications_per_ring</code> frequency. These notifications are meant to be used
 for clock recovery.</p>
+
+
 
 #### Request {#RingBuffer.GetVmo_Request}
 
@@ -627,6 +681,8 @@ hardware to actually turn on, the driver replies with a <code>set_time</code> in
 hardware configuration was completed.
 For input channels, it is not required that the driver zero-out inactive channels.</p>
 
+
+
 #### Request {#RingBuffer.SetActiveChannels_Request}
 
 <table>
@@ -660,6 +716,8 @@ external_delay impact should not be incorporated into 'start_time'.
 If <code>SetActiveChannels</code> is not called before <code>Start</code>, then by default all channels will be
 active.</p>
 
+
+
 #### Request {#RingBuffer.Start_Request}
 
 &lt;EMPTY&gt;
@@ -681,6 +739,8 @@ active.</p>
 
 <p>Stop the ring buffer. Once this call's response is received, no further position
 notifications will be sent until <code>Start</code> is called again.</p>
+
+
 
 #### Request {#RingBuffer.Stop_Request}
 
@@ -704,6 +764,8 @@ estimated position to be used for clock recovery at most at
 <code>WatchClockRecoveryPositionInfo</code> may only be called after <code>GetVmo</code> was called, hence a
 <code>clock_recovery_notifications_per_ring</code> was specified.
 Must be delivered with timestamps that are monotonically increasing.</p>
+
+
 
 #### Request {#RingBuffer.WatchClockRecoveryPositionInfo_Request}
 
@@ -729,6 +791,8 @@ first <code>WatchDelayInfo</code> sent by the client. The driver will not respon
 <code>WatchDelayInfo</code> calls until the delay info changes from what was most recently reported.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
+
+
 #### Request {#RingBuffer.WatchDelayInfo_Request}
 
 &lt;EMPTY&gt;
@@ -751,6 +815,7 @@ first <code>WatchDelayInfo</code> sent by the client. The driver will not respon
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
 
+
 ### CreateRingBuffer {#StreamConfig.CreateRingBuffer}
 
 <p><code>CreateRingBuffer</code> is sent by clients to select a stream format based on information that
@@ -759,6 +824,8 @@ requirement. The <code>ring_buffer</code> channel is used to control the audio b
 ring buffer channel had been established and was still active, the driver must close that
 (ring buffer) channel and make every attempt to gracefully quiesce any on-going streaming
 operations in the process.</p>
+
+
 
 #### Request {#StreamConfig.CreateRingBuffer_Request}
 
@@ -784,6 +851,8 @@ operations in the process.</p>
 <p>Retrieves top level health state.
 A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
 
+
+
 #### Request {#StreamConfig.GetHealthState_Request}
 
 &lt;EMPTY&gt;
@@ -804,6 +873,8 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 ### GetProperties {#StreamConfig.GetProperties}
 
 <p>Retrieves top level static properties.</p>
+
+
 
 #### Request {#StreamConfig.GetProperties_Request}
 
@@ -834,6 +905,8 @@ bits per sample. In the case where the driver supports either 16 or 32 bits samp
 either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 &lt;&lt;16bits,32bits&gt;,&lt;48KHz,96KHz&gt;&gt;.</p>
 
+
+
 #### Request {#StreamConfig.GetSupportedFormats_Request}
 
 &lt;EMPTY&gt;
@@ -854,6 +927,8 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 ### SetGain {#StreamConfig.SetGain}
 
 <p>Client update of the gain state.</p>
+
+
 
 #### Request {#StreamConfig.SetGain_Request}
 
@@ -880,6 +955,8 @@ This method is named <code>SignalProcessingConnect</code> instead of <code>Conne
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
 
+
+
 #### Request {#StreamConfig.SignalProcessingConnect_Request}
 
 <table>
@@ -899,6 +976,8 @@ improved clarity.</p>
 sent by the client and this reply must include a <code>gain_db</code> set to 0dB or lower. The driver
 will not respond to subsequent client <code>WatchGainState</code> calls until the gain state changes
 from what was most recently reported.</p>
+
+
 
 #### Request {#StreamConfig.WatchGainState_Request}
 
@@ -923,6 +1002,8 @@ from what was most recently reported.</p>
 <code>WatchPlugState</code> sent by the client. The driver will not respond to subsequent client
 <code>WatchPlugState</code> calls until the plug state changes from what was most recently reported.</p>
 
+
+
 #### Request {#StreamConfig.WatchPlugState_Request}
 
 &lt;EMPTY&gt;
@@ -945,10 +1026,13 @@ from what was most recently reported.</p>
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a>.</p>
 
+
 ### Connect {#StreamConfigConnector.Connect}
 
 <p>Connect to a <code>StreamConfig</code> protocol.
 This method allows a component to serve FIDL outside the devhost's control.</p>
+
+
 
 #### Request {#StreamConfigConnector.Connect_Request}
 

@@ -16,6 +16,7 @@ media::StreamProcessor instances for decoders and encoders.</p>
 <p>The interface methods don't attempt to homogenize all codec types,
 preferring to have a separate dedicated message for decoders.</p>
 
+
 ### AttachLifetimeTracking {#CodecFactory.AttachLifetimeTracking}
 
 <p>AttachLifetimeTracking:</p>
@@ -60,6 +61,8 @@ bits on either end of the eventpair or its peer.</p>
 have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to transfer
 without causing CodecFactory channel failure).</p>
 
+
+
 #### Request {#CodecFactory.AttachLifetimeTracking_Request}
 
 <table>
@@ -90,6 +93,8 @@ CreateDecoder_Params params;
 [fill out params]
 CreateDecoder(params, decoder_request);</p>
 <p>See use_media_decoder code for more detail.</p>
+
+
 
 #### Request {#CodecFactory.CreateDecoder_Request}
 
@@ -122,6 +127,8 @@ status here because finding the Codec is allowed to be fully async, so
 we don't necessarily yet know on return from this method which Codec
 will be selected, if any.</p>
 
+
+
 #### Request {#CodecFactory.CreateEncoder_Request}
 
 <table>
@@ -148,6 +155,8 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
 <p>For now, the main CodecFactory will not send this.</p>
 <p>A SW-based local CodecFactory(s) will not send this event.</p>
 <p>Each codec in the list must be separately-described, for clean aggregation.</p>
+
+
 
 
 #### Response {#CodecFactory.OnCodecList_Response}

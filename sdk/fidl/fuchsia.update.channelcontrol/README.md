@@ -12,12 +12,15 @@
 *Defined in [fuchsia.update.channelcontrol/channelcontrol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.channelcontrol/channelcontrol.fidl;l=11)*
 <p>Control the target update channel, this is the channel we will use on the next update check.</p>
 
+
 ### GetCurrent {#ChannelControl.GetCurrent}
 
 <p>Retrieve the currently active update channel.</p>
 <ul>
 <li>response <code>channel</code> the currently active update channel.</li>
 </ul>
+
+
 
 #### Request {#ChannelControl.GetCurrent_Request}
 
@@ -48,6 +51,8 @@ checks.  It's always one of:
 <li>response <code>channel</code> the current target channel.</li>
 </ul>
 
+
+
 #### Request {#ChannelControl.GetTarget_Request}
 
 &lt;EMPTY&gt;
@@ -69,6 +74,8 @@ checks.  It's always one of:
 
 <p>Get the list of well-known target channels that can be passed to SetTarget().
 There may be other, unlisted channels.</p>
+
+
 
 #### Request {#ChannelControl.GetTargetList_Request}
 
@@ -97,6 +104,8 @@ valid.</p>
 <ul>
 <li>request <code>channel</code> the new target channel name (name used by the updater)</li>
 </ul>
+
+
 
 #### Request {#ChannelControl.SetTarget_Request}
 

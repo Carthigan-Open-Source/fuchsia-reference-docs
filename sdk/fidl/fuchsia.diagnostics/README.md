@@ -12,6 +12,7 @@
 *Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=151)*
 <p>Outer protocol for interacting with the different diagnostics data sources.</p>
 
+
 ### StreamDiagnostics {#ArchiveAccessor.StreamDiagnostics}
 
 <p>Creates an iterator over diagnostics data on the system.</p>
@@ -43,6 +44,8 @@ specifies how to configure the stream.</p>
 </li>
 </ul>
 
+
+
 #### Request {#ArchiveAccessor.StreamDiagnostics_Request}
 
 <table>
@@ -66,6 +69,7 @@ specifies how to configure the stream.</p>
 *Defined in [fuchsia.diagnostics/reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics/reader.fidl;l=177)*
 <p>Conceptually, a directory iterator, where each element in the iterator is a single
 complete file that can be concatenated with other results.</p>
+
 
 ### GetNext {#BatchIterator.GetNext}
 
@@ -93,6 +97,8 @@ dropped, but future calls to GetNext will provide new subsets of
 FormattedDataHierarchies.</li>
 </ul>
 
+
+
 #### Request {#BatchIterator.GetNext_Request}
 
 &lt;EMPTY&gt;
@@ -115,6 +121,7 @@ FormattedDataHierarchies.</li>
 <p>This protocol allows clients to modify the logging behavior of components
 in the system.</p>
 
+
 ### RegisterInterest {#LogSettings.RegisterInterest}
 
 <p>Requests a change in interest for the matched components.</p>
@@ -128,6 +135,8 @@ request, its previous interest request will be undone.</p>
 <p>When the connection to <code>LogSettings</code> is finished, the interests are
 undone. Each matched component minimum interest is updated with the
 new minimum interest in the set.</p>
+
+
 
 #### Request {#LogSettings.RegisterInterest_Request}
 

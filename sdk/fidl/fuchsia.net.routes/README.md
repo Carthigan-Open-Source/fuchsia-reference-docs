@@ -12,6 +12,7 @@
 *Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=27)*
 <p>Provides access to the system's routing state.</p>
 
+
 ### Resolve {#State.Resolve}
 
 <p>Resolves the route to a destination.</p>
@@ -27,6 +28,8 @@ be returned. The variant of <code>destination</code> determines variant of
 <ul>
 <li>error <code>ZX_ERR_ADDRESS_UNREACHABLE</code> if <code>destination</code> can't be resolved.</li>
 </ul>
+
+
 
 #### Request {#State.Resolve_Request}
 

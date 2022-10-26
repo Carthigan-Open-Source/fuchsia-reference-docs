@@ -19,6 +19,7 @@ below for each request why they might be invalid.</p>
 <p>The epitaph ZX_ERR_NO_RESOURCES indicates that the server can no longer store additional
 component data and will not service new connections.</p>
 
+
 ### Upsert {#ComponentDataRegister.Upsert}
 
 <p>Upserts, i.e. updates or inserts, extra component data to be included in feedback reports.</p>
@@ -59,6 +60,8 @@ to Upsert()):</p>
 <p>Note that the server will only hold at most MAX_NUM_ANNOTATIONS_PER_NAMESPACE distinct
 annotation keys per namespace, picking up the latest values.</p>
 
+
+
 #### Request {#ComponentDataRegister.Upsert_Request}
 
 <table>
@@ -80,11 +83,14 @@ annotation keys per namespace, picking up the latest values.</p>
 *Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=11)*
 <p>Provides the ability to file crash reports.</p>
 
+
 ### File {#CrashReporter.File}
 
 <p>Files a crash <code>report</code>.</p>
 <p>This could mean generating a crash report in a local crash report database or uploading the
 crash report to a remote crash server depending on the FIDL server's configuration.</p>
+
+
 
 #### Request {#CrashReporter.File_Request}
 
@@ -119,6 +125,7 @@ component under.</p>
 server. This API allows components to choose their own product while still benefiting from the
 platform's exception handling and crash reporting.</p>
 
+
 ### Upsert {#CrashReportingProductRegister.Upsert}
 
 <p>Upserts, i.e. updates or inserts, a crash reporting product for a given component URL.</p>
@@ -126,6 +133,8 @@ platform's exception handling and crash reporting.</p>
 <code>CrashReportingProduct</code> for that component.</p>
 <p>Prefer UpsertWithAck() if the component also files crash reports itself, to avoid race
 conditions and mis-attribution.</p>
+
+
 
 #### Request {#CrashReportingProductRegister.Upsert_Request}
 
@@ -152,6 +161,8 @@ conditions and mis-attribution.</p>
 <p>This allows clients to prevent races between filing crash reports and calls to Upsert.
 Otherwise if a crash report is filed before the upsert completes, the crash report will be
 attributed to the wrong product, leading to potentially incorrect crash data.</p>
+
+
 
 #### Request {#CrashReportingProductRegister.UpsertWithAck_Request}
 
@@ -181,6 +192,7 @@ attributed to the wrong product, leading to potentially incorrect crash data.</p
 <p>Provides data useful to attach to feedback reports, e.g., a crash report filed by the system, a
 user feedback report filed by a user or a bug report filed by a developer.</p>
 
+
 ### GetAnnotations {#DataProvider.GetAnnotations}
 
 <p>Returns a set of annotations about the device's state.</p>
@@ -189,6 +201,8 @@ user feedback report filed by a user or a bug report filed by a developer.</p>
 the annotations while others want both the annotations and the snapshot and generating the
 snapshot can take significantly more time than collecting the annotations, e.g., logs are
 only part of the snapshot and not part of the annotations and can take some time.</p>
+
+
 
 #### Request {#DataProvider.GetAnnotations_Request}
 
@@ -224,6 +238,8 @@ display, or there is not enough memory to allocate the screenshot image.</p>
 this call before changing the view while collecting a snapshot in the background is fine.
 There are also a lot of clients that are not interested in the screenshot.</p>
 
+
+
 #### Request {#DataProvider.GetScreenshot_Request}
 
 <table>
@@ -253,6 +269,8 @@ There are also a lot of clients that are not interested in the screenshot.</p>
 
 <p>Returns a snapshot of the device's state.</p>
 <p><code>snapshot</code> may be empty if there was an issue generating the snapshot.</p>
+
+
 
 #### Request {#DataProvider.GetSnapshot_Request}
 
@@ -284,6 +302,7 @@ There are also a lot of clients that are not interested in the screenshot.</p>
 <p>Used to externally control the data provider, say when disk space is becoming scarce or user
 privacy settings change.</p>
 
+
 ### DisableAndDropPersistentLogs {#DataProviderController.DisableAndDropPersistentLogs}
 
 <p>Disables persistent logging for the remainder of the boot and drops any logs that have been
@@ -292,6 +311,8 @@ be re-enabled at the moment due to the fact that a device is expected to reboot 
 persistent logging has been disabled.</p>
 <p>Be aware that any snapshots created during the next boot will not have logs from the
 current boot and can make debugging difficult.</p>
+
+
 
 #### Request {#DataProviderController.DisableAndDropPersistentLogs_Request}
 
@@ -309,11 +330,14 @@ current boot and can make debugging difficult.</p>
 is not intended to be used for any reporting purposes other than feedback,
 e.g., not intended to be used for telemetry.</p>
 
+
 ### GetId {#DeviceIdProvider.GetId}
 
 <p>Returns the device's feedback ID.</p>
 <p>This method follows the hanging-get pattern and won't return a value until the ID since the
 last call has changed.</p>
+
+
 
 #### Request {#DeviceIdProvider.GetId_Request}
 
@@ -338,7 +362,10 @@ last call has changed.</p>
 since many developers phrase their questions about shutdowns in terms of reboots and most
 components are interested in knowing why the system just rebooted.</p>
 
+
 ### Get {#LastRebootInfoProvider.Get}
+
+
 
 
 #### Request {#LastRebootInfoProvider.Get_Request}

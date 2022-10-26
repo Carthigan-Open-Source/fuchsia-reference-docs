@@ -12,6 +12,7 @@
 *Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=113)*
 <p>Network interface state inspection and observation.</p>
 
+
 ### GetWatcher {#State.GetWatcher}
 
 <p>Initialize a watcher for interface state.</p>
@@ -23,6 +24,8 @@ they occur, which can then be retrieved via the pipelined protocol.</p>
 cannot be allocated or if the queue is full when the server attempts
 to enqueue an event.</li>
 </ul>
+
+
 
 #### Request {#State.GetWatcher_Request}
 
@@ -48,6 +51,7 @@ to enqueue an event.</li>
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
 
+
 ### Watch {#Watcher.Watch}
 
 <p>Hanging get for an interface addition/deletion change.</p>
@@ -67,6 +71,8 @@ order in which the changes occurred.</p>
 <ul>
 <li>response <code>event</code> the interface change event.</li>
 </ul>
+
+
 
 #### Request {#Watcher.Watch_Request}
 

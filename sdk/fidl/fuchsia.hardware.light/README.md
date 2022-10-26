@@ -11,6 +11,7 @@
 ## Light {#Light}
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=44)*
 
+
 ### GetCurrentBrightnessValue {#Light.GetCurrentBrightnessValue}
 
 <p>Returns the current brightness value (0.0 - 1.0) of the light indicated by index, where 0.0
@@ -18,6 +19,8 @@ is minimum brightness and 1.0 is maximum.
 If the capability 'BRIGHTNESS' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
+
+
 
 #### Request {#Light.GetCurrentBrightnessValue_Request}
 
@@ -51,6 +54,8 @@ If the capability 'RGB' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
 
+
+
 #### Request {#Light.GetCurrentRgbValue_Request}
 
 <table>
@@ -83,6 +88,8 @@ the value is False.
 If the capability 'SIMPLE' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
+
+
 
 #### Request {#Light.GetCurrentSimpleValue_Request}
 
@@ -118,6 +125,8 @@ If the capability 'BRIGHTNESS' is not supported by this group, returns NOT_SUPPO
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
 
+
+
 #### Request {#Light.GetGroupCurrentBrightnessValue_Request}
 
 <table>
@@ -150,6 +159,8 @@ If group_id is invalid, INVALID_INDEX will be returned.
 If the capability 'RGB' is not supported by this group, returns NOT_SUPPORTED.
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
+
+
 
 #### Request {#Light.GetGroupCurrentRgbValue_Request}
 
@@ -185,6 +196,8 @@ If the capability 'SIMPLE' is not supported by this group, returns NOT_SUPPORTED
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
 
+
+
 #### Request {#Light.GetGroupCurrentSimpleValue_Request}
 
 <table>
@@ -214,6 +227,8 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 
 <p>Returns group info for the light group.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
+
+
 
 #### Request {#Light.GetGroupInfo_Request}
 
@@ -245,6 +260,8 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 <p>Returns info for the single light.
 index: Index of the light defined by board. Must be less than value returned by GetNumLights.</p>
 
+
+
 #### Request {#Light.GetInfo_Request}
 
 <table>
@@ -275,6 +292,8 @@ index: Index of the light defined by board. Must be less than value returned by 
 <p>Returns the total number of light groups (does not count single lights).
 The light groups are addressed using &quot;group_id&quot; parameter in the calls below.</p>
 
+
+
 #### Request {#Light.GetNumLightGroups_Request}
 
 &lt;EMPTY&gt;
@@ -298,6 +317,8 @@ The light groups are addressed using &quot;group_id&quot; parameter in the calls
 This will typically be 1 for a simple LED light, but may be greater than one for an array of
 lights or a more complicated lighting device.
 The multiple lights are addressed using &quot;index&quot; parameter in the calls below.</p>
+
+
 
 #### Request {#Light.GetNumLights_Request}
 
@@ -323,6 +344,8 @@ maximum.
 If the capability 'BRIGHTNESS' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
+
+
 
 #### Request {#Light.SetBrightnessValue_Request}
 
@@ -364,6 +387,8 @@ If the capability 'BRIGHTNESS' is not supported by this group, returns NOT_SUPPO
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
 
+
+
 #### Request {#Light.SetGroupBrightnessValue_Request}
 
 <table>
@@ -402,6 +427,8 @@ If group_id is invalid, INVALID_INDEX will be returned.
 If the capability 'RGB' is not supported by this group, returns NOT_SUPPORTED.
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
+
+
 
 #### Request {#Light.SetGroupRgbValue_Request}
 
@@ -443,6 +470,8 @@ If the capability 'SIMPLE' is not supported by this group, returns NOT_SUPPORTED
 Use GetGroupInfo to check if group supports this operation.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
 
+
+
 #### Request {#Light.SetGroupSimpleValue_Request}
 
 <table>
@@ -480,6 +509,8 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
 If the capability 'RGB' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
+
+
 
 #### Request {#Light.SetRgbValue_Request}
 
@@ -519,6 +550,8 @@ set to 'FALSE' to turn off the light.
 If the capability 'SIMPLE' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
+
+
 
 #### Request {#Light.SetSimpleValue_Request}
 

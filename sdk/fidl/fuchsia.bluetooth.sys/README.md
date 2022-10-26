@@ -17,6 +17,7 @@ plays an active role in these procedures can be managed using the HostWatcher pr
 <p>The procedures initiated by an Access protocol instance are terminated when the underlying
 channel is closed.</p>
 
+
 ### Connect {#Access.Connect}
 
 <p>Initiate a connection to the peer with the given <code>id</code>. This method connects both BR/EDR and
@@ -28,6 +29,8 @@ LE transports depending on the technologies that the peer is known to support.</
 <li>error Reports <code>Error.FAILED</code> if a connection to the peer cannot be initiated.</li>
 <li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
 </ul>
+
+
 
 #### Request {#Access.Connect_Request}
 
@@ -66,6 +69,8 @@ instances.</p>
 <li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
 </ul>
 
+
+
 #### Request {#Access.Disconnect_Request}
 
 <table>
@@ -101,6 +106,8 @@ given <code>id</code>.</p>
 <ul>
 <li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
 </ul>
+
+
 
 #### Request {#Access.Forget_Request}
 
@@ -139,6 +146,8 @@ discoverable mode session is active. NOTE: The system may remain discoverable un
 <ul>
 <li>error Reports Error.FAILED if inquiry mode cannot be entered.</li>
 </ul>
+
+
 
 #### Request {#Access.MakeDiscoverable_Request}
 
@@ -188,6 +197,8 @@ connected on the requested transport.</li>
 <li>error Reports <code>Error.FAILED</code> if an error occurs during pairing</li>
 </ul>
 
+
+
 #### Request {#Access.Pair_Request}
 
 <table>
@@ -227,6 +238,8 @@ discoverable mode.</p>
 <li>request <code>device_class</code> The device class to assign to the system.</li>
 </ul>
 
+
+
 #### Request {#Access.SetDeviceClass_Request}
 
 <table>
@@ -247,6 +260,8 @@ when the system is in discoverable mode and during name discovery procedures.</p
 <ul>
 <li>request <code>name</code> The complete local name to assign to the system.</li>
 </ul>
+
+
 
 #### Request {#Access.SetLocalName_Request}
 
@@ -276,6 +291,8 @@ previously assigned for this Access instance.</p>
 <h1>Deprecation - This method is folded into the fuchsia.bluetooth.sys/Pairing protocol. See</h1>
 <p>fxbug.dev/98413 for more details on the migration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
+
+
 
 #### Request {#Access.SetPairingDelegate_Request}
 
@@ -316,6 +333,8 @@ discovery is in progress. NOTE: The radio will continue performing discovery unt
 <li>error Reports Error.FAILED if discovery on either transport cannot be initiated.</li>
 </ul>
 
+
+
 #### Request {#Access.StartDiscovery_Request}
 
 <table>
@@ -352,6 +371,8 @@ added, modified, or removed from the entries reported since the most recent call
 <li>response <code>removed</code> Ids of peers that were removed since the last call to WatchPeers().</li>
 </ul>
 
+
+
 #### Request {#Access.WatchPeers_Request}
 
 &lt;EMPTY&gt;
@@ -386,10 +407,13 @@ unavailable even if new Bluetooth adapters are attached.</p>
 assume the Bluetooth identity of another device, this protocol should only be exposed to
 privileged components that can vouchsafe the origin of the data.</p>
 
+
 ### AddIdentities {#Bootstrap.AddIdentities}
 
 <p>Adds identities to be added to the unpopulated Bluetooth stack.</p>
 <p>Repeated calls will append identities.</p>
+
+
 
 #### Request {#Bootstrap.AddIdentities_Request}
 
@@ -411,6 +435,8 @@ channel regardless of success. Returns without error if successful and the stack
 considered initialized even if no bootstrapping data was written. Returns
 INVALID_HOST_IDENTITY if any host or bonded peer data is insufficient or inconsistent, with
 no effect (the client may retry by obtaining another protocol handle).</p>
+
+
 
 #### Request {#Bootstrap.Commit_Request}
 
@@ -436,6 +462,7 @@ apply to all bt-host drivers known to the system.</p>
 <p>This protocol should only be exposed to highly privileged components (e.g. Bluetooth developer
 tools in a testing/qualification environment).</p>
 
+
 ### Update {#Configuration.Update}
 
 <p>Applies the fields present in <code>settings</code> to all bt-host drivers known to the system. Any
@@ -448,6 +475,8 @@ need be present.</li>
 <li>response <code>result</code> A fully-populated table with the resultant settings after the new
 settings are applied.</li>
 </ul>
+
+
 
 #### Request {#Configuration.Update_Request}
 
@@ -478,6 +507,7 @@ settings are applied.</li>
 *Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=56)*
 <p>Protocol used to observe and manage the Bluetooth controllers on the system.</p>
 
+
 ### SetActive {#HostWatcher.SetActive}
 
 <p>Designates the host with the given <code>id</code> as active. All Bluetooth procedures will be routed
@@ -486,6 +516,8 @@ procedures will be terminated.</p>
 <ul>
 <li>error This can fail if a host with <code>id</code> was not found.</li>
 </ul>
+
+
 
 #### Request {#HostWatcher.SetActive_Request}
 
@@ -517,6 +549,8 @@ procedures will be terminated.</p>
 <p>Obtain a list of all available Bluetooth controllers and their state. A response is sent
 only if this list has changed since the last time the client has sent this message.</p>
 
+
+
 #### Request {#HostWatcher.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -539,6 +573,7 @@ only if this list has changed since the last time the client has sent this messa
 <p>Allows system clients to enable Bluetooth pairing.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
+
 ### SetPairingDelegate {#Pairing.SetPairingDelegate}
 
 <p>Assign a PairingDelegate to respond to pairing procedures. The provided I/O capabilities
@@ -554,6 +589,8 @@ peer connection was initiated by the local device.</p>
 <li>request <code>output</code> Bluetooth output capability, see <code>OutputCapability</code></li>
 <li>request <code>delegate</code> PairingDelegate which will receive pairing requests</li>
 </ul>
+
+
 
 #### Request {#Pairing.SetPairingDelegate_Request}
 
@@ -592,6 +629,7 @@ to accept or deny the pairing.</p>
 <p>Only one delegate is allowed to be set per system at a time. See
 <code>fuchsia.bluetooth.sys.Pairing</code> for how to set the pairing delegate.</p>
 
+
 ### OnLocalKeypress {#PairingDelegate.OnLocalKeypress}
 
 <p>The delegate can send this event to notify the peer of local keypresses
@@ -605,6 +643,8 @@ request.</p>
 <li>request <code>id</code> id of a peer with a pairing request active</li>
 <li>request <code>keypress</code> the type of notification which should be sent</li>
 </ul>
+
+
 
 
 #### Response {#PairingDelegate.OnLocalKeypress_Response}
@@ -634,6 +674,8 @@ by the peer, a timeout, or disconnection).</p>
 <li>request <code>id</code> The Bluetooth peer ID of the peer which was being paired.</li>
 <li>request <code>success</code> true if the pairing succeeded, otherwise false.</li>
 </ul>
+
+
 
 #### Request {#PairingDelegate.OnPairingComplete_Request}
 
@@ -676,6 +718,8 @@ otherwise.</li>
 <li>response <code>entered_passkey</code> passkey entered by the user. Ignored unless
 method is PASSKEY_ENTRY.</li>
 </ul>
+
+
 
 #### Request {#PairingDelegate.OnPairingRequest_Request}
 
@@ -735,6 +779,8 @@ once for each keypress.</p>
 <li>request <code>keypress</code> The type of event which was received.</li>
 </ul>
 
+
+
 #### Request {#PairingDelegate.OnRemoteKeypress_Request}
 
 <table>
@@ -762,6 +808,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 <li>Closing a token handle ends the procedure that it is attached to.</li>
 <li>The system closes a token handle to communicate that a procedure was internally terminated.</li>
 </ol>
+
 
 
 ## **STRUCTS**

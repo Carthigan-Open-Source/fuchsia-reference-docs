@@ -15,6 +15,7 @@
 all the outstanding requests and will cancel them all if the client closes
 the loader interface.</p>
 
+
 ### Fetch {#Loader.Fetch}
 
 <p>Initiate the given HTTP request, follow redirects, and return the final
@@ -23,6 +24,8 @@ response.</p>
 and return the final response as a reply to this message. To cancel the
 request, either close the loader interface or close the peer to the
 <code>event</code> included in the <code>request</code>.</p>
+
+
 
 #### Request {#Loader.Fetch_Request}
 
@@ -57,6 +60,8 @@ the given client.</p>
 Instead, each individual response along the redirect chain is delivered
 to the <code>LoaderClient</code>.</p>
 
+
+
 #### Request {#Loader.Start_Request}
 
 <table>
@@ -81,6 +86,7 @@ to the <code>LoaderClient</code>.</p>
 <p>A client interface used with <code>Loader.Start</code>.</p>
 <p>Closing the underlying channel will cancel the associated HTTP transaction.</p>
 
+
 ### OnResponse {#LoaderClient.OnResponse}
 
 <p>Called by the loader when the loader receives an HTTP response.</p>
@@ -88,6 +94,8 @@ to the <code>LoaderClient</code>.</p>
 table will describe the target the server requested. To follow the
 redirect, reply to this message. To not follow the redirect, close the
 underlying channel.</p>
+
+
 
 #### Request {#LoaderClient.OnResponse_Request}
 

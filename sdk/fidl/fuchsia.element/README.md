@@ -13,12 +13,15 @@
 <p>An interface to create, read, update, and delete annotations,
 typically on an element or its view.</p>
 
+
 ### GetAnnotations {#AnnotationController.GetAnnotations}
 
 <p>Returns the current <code>Annotations</code> for the element.</p>
 <ul>
 <li>error <code>GetAnnotationsError</code> if the annotations could not be returned.</li>
 </ul>
+
+
 
 #### Request {#AnnotationController.GetAnnotations_Request}
 
@@ -61,6 +64,8 @@ both <code>annotations_to_set</code> and <code>annotations_to_delete</code>.</li
 <li>error <code>UpdateAnnotationsError.TOO_MANY_ANNOTATIONS</code> if the operation results
 in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
 </ul>
+
+
 
 #### Request {#AnnotationController.UpdateAnnotations_Request}
 
@@ -105,6 +110,8 @@ previous request to complete, the connection will be closed.</p>
 <li>error <code>WatchAnnotationsError</code> if the annotations could not be returned.</li>
 </ul>
 
+
+
 #### Request {#AnnotationController.WatchAnnotations_Request}
 
 &lt;EMPTY&gt;
@@ -132,12 +139,15 @@ remains in the session and is not destroyed. Once <code>Controller</code> is clo
 the element and its component will be terminated. The element may also terminate
 itself, which will cause <code>Controller</code> to close.</p>
 
+
 ### GetAnnotations {#Controller.GetAnnotations}
 
 <p>Returns the current <code>Annotations</code> for the element.</p>
 <ul>
 <li>error <code>GetAnnotationsError</code> if the annotations could not be returned.</li>
 </ul>
+
+
 
 #### Request {#Controller.GetAnnotations_Request}
 
@@ -180,6 +190,8 @@ both <code>annotations_to_set</code> and <code>annotations_to_delete</code>.</li
 <li>error <code>UpdateAnnotationsError.TOO_MANY_ANNOTATIONS</code> if the operation results
 in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
 </ul>
+
+
 
 #### Request {#Controller.UpdateAnnotations_Request}
 
@@ -224,6 +236,8 @@ previous request to complete, the connection will be closed.</p>
 <li>error <code>WatchAnnotationsError</code> if the annotations could not be returned.</li>
 </ul>
 
+
+
 #### Request {#Controller.WatchAnnotations_Request}
 
 &lt;EMPTY&gt;
@@ -248,6 +262,7 @@ previous request to complete, the connection will be closed.</p>
 its child that presents element views.</p>
 <p>The presented views can be annotated with <code>fuchsia.element.Annotations</code> to communicate
 presentation properties to the <code>GraphicalPresenter</code>.</p>
+
 
 ### PresentView {#GraphicalPresenter.PresentView}
 
@@ -277,6 +292,8 @@ set, error <code>PresentViewError.INVALID_ARGS</code> is thrown.</li>
 <code>spec.view_ref</code> are missing or invalid</li>
 <li>error <code>PresentViewError</code> if the view could not be presented</li>
 </ul>
+
+
 
 #### Request {#GraphicalPresenter.PresentView_Request}
 
@@ -330,6 +347,7 @@ element to the session via the <code>Manager</code> protocol. Similarly,
 the element proposer may be part of an interactive user interface that
 proposes elements based on user input.</p>
 
+
 ### ProposeElement {#Manager.ProposeElement}
 
 <p>Proposes to add an element to the session.</p>
@@ -381,6 +399,8 @@ if <code>spec.arguments</code>:</li>
 </li>
 </ul>
 
+
+
 #### Request {#Manager.ProposeElement_Request}
 
 <table>
@@ -429,6 +449,7 @@ component once the <code>ViewController</code> is closed.</p>
 <li><code>ZX_OK</code> when the view is dismissed</li>
 </ul>
 
+
 ### Dismiss {#ViewController.Dismiss}
 
 <p>Instructs the presenter to dismiss the associated view.</p>
@@ -436,6 +457,8 @@ component once the <code>ViewController</code> is closed.</p>
 <code>ZX_OK</code> epitaph once any exit animation has been performed, the
 view/view holder connection has been severed, and the component
 instance serving the view can be terminated.</p>
+
+
 
 #### Request {#ViewController.Dismiss_Request}
 
@@ -445,6 +468,8 @@ instance serving the view can be terminated.</p>
 ### OnPresented {#ViewController.OnPresented}
 
 <p>Informs the view controller that the view was presented successfully.</p>
+
+
 
 
 #### Response {#ViewController.OnPresented_Response}
