@@ -774,7 +774,8 @@ Optional.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Command'>Command</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+</td>
         </tr>
         <tr id="Command.input">
 <td><h3 id="Command.input" class="add-link hide-from-toc">4</h3></td>
@@ -782,7 +783,8 @@ Optional.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#Command'>Command</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+</td>
         </tr>
 </table>
 
@@ -804,7 +806,8 @@ Optional.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#InputEvent'>InputEvent</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+</td>
         </tr>
         <tr id="Event.unhandled">
 <td><h3 id="Event.unhandled" class="add-link hide-from-toc">3</h3></td>

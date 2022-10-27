@@ -551,9 +551,9 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Command [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Command data-text="Command"}
-*Defined in [fuchsia.ui.views/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/commands.fidl;l=9)*
+*Defined in [fuchsia.ui.views/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/commands.fidl;l=8)*
 <p>DO NOT USE - Retained for ABI stability in fuchsia.ui.scenic.Command</p>
-<p>DO NOT USE</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Command.empty">
