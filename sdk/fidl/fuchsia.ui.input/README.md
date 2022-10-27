@@ -456,7 +456,8 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 </table>
 
 ### FocusEvent  {#FocusEvent data-text="FocusEvent"}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=147)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=151)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -824,11 +825,12 @@ is being pressed. A single report should be sent on every state change.</p>
 </table>
 
 ### PointerEvent  {#PointerEvent data-text="PointerEvent"}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=114)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=117)*
 <p>Pointers represent raw data about the user's interaction with the screen.</p>
 <p>The state transitions should be as follows:
 ADD (-&gt; HOVER) -&gt; DOWN -&gt; MOVE -&gt; UP (-&gt; HOVER) -&gt; REMOVE</p>
 <p>At any point after the initial ADD, a transition to CANCEL is also possible.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -966,7 +968,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 </table>
 
 ### SendKeyboardInputCmd  {#SendKeyboardInputCmd data-text="SendKeyboardInputCmd"}
-*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=19)*
+*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=15)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -989,7 +992,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 </table>
 
 ### SendPointerInputCmd  {#SendPointerInputCmd data-text="SendPointerInputCmd"}
-*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=24)*
+*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=21)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1075,11 +1079,8 @@ to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 </table>
 
 ### SetHardKeyboardDeliveryCmd  {#SetHardKeyboardDeliveryCmd data-text="SetHardKeyboardDeliveryCmd"}
-*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=35)*
-<p>Typically, clients should receive text inputs from an IME.</p>
-<p>For cases where no IME mediation is desired (such as a game application),
-this command requests Scenic to deliver hard keyboard events to the client.</p>
-<p>By default, Scenic will <em>not</em> deliver hard keyboard events to a client.</p>
+*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=27)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1094,8 +1095,8 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 </table>
 
 ### SetParallelDispatchCmd  {#SetParallelDispatchCmd data-text="SetParallelDispatchCmd"}
-*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=40)*
-<p>Obsolete. This command is a no-op.</p>
+*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=32)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1611,7 +1612,8 @@ calendar widget on the side, to aid in date time entry.</p>
 ### PointerEventPhase [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PointerEventPhase data-text="PointerEventPhase"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=69)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=71)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1672,7 +1674,8 @@ detection range or might have been disconnected from the system entirely.</p>
 ### PointerEventType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PointerEventType data-text="PointerEventType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=55)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=56)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1793,7 +1796,7 @@ position represents the start of the second line.</p>
 ### MediaButtonsEvent  {#MediaButtonsEvent data-text="MediaButtonsEvent"}
 
 
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=156)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=160)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -1835,7 +1838,8 @@ position represents the start of the second line.</p>
 ## **UNIONS**
 
 ### Command [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Command data-text="Command"}
-*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=6)*
+*Defined in [fuchsia.ui.input/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/commands.fidl;l=7)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Command.send_keyboard_input">
@@ -1844,9 +1848,7 @@ position represents the start of the second line.</p>
             <td>
                 <code><a class='link' href='#SendKeyboardInputCmd'>SendKeyboardInputCmd</a></code>
             </td>
-            <td><p>Commands for conveying input events to a <code>Session</code>.
-Structs defined in input_events.fidl.</p>
-</td>
+            <td></td>
         </tr>
         <tr id="Command.send_pointer_input">
 <td><h3 id="Command.send_pointer_input" class="add-link hide-from-toc">2</h3></td>
@@ -1862,8 +1864,7 @@ Structs defined in input_events.fidl.</p>
             <td>
                 <code><a class='link' href='#SetHardKeyboardDeliveryCmd'>SetHardKeyboardDeliveryCmd</a></code>
             </td>
-            <td><p>Command to enable/disable delivery of hard keyboard events.</p>
-</td>
+            <td></td>
         </tr>
         <tr id="Command.set_parallel_dispatch">
 <td><h3 id="Command.set_parallel_dispatch" class="add-link hide-from-toc">4</h3></td>
@@ -1871,14 +1872,12 @@ Structs defined in input_events.fidl.</p>
             <td>
                 <code><a class='link' href='#SetParallelDispatchCmd'>SetParallelDispatchCmd</a></code>
             </td>
-            <td><p>Obsolete. This command is a no-op.</p>
-</td>
+            <td></td>
         </tr>
 </table>
 
 ### InputEvent [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#InputEvent data-text="InputEvent"}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=164)*
-<p>This union does not include MediaButtonsEvent because it's processed differently.</p>
+*Defined in [fuchsia.ui.input/input_events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_events.fidl;l=167)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="InputEvent.pointer">
@@ -1887,7 +1886,8 @@ Structs defined in input_events.fidl.</p>
             <td>
                 <code><a class='link' href='#PointerEvent'>PointerEvent</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+</td>
         </tr>
         <tr id="InputEvent.keyboard">
 <td><h3 id="InputEvent.keyboard" class="add-link hide-from-toc">2</h3></td>
@@ -1903,7 +1903,8 @@ Structs defined in input_events.fidl.</p>
             <td>
                 <code><a class='link' href='#FocusEvent'>FocusEvent</a></code>
             </td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+</td>
         </tr>
 </table>
 
@@ -2090,29 +2091,31 @@ Structs defined in input_events.fidl.</p>
             <td></td>
         </tr>
         <tr id="kMousePrimaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=23">kMousePrimaryButton</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=24">kMousePrimaryButton</a></td>
                 <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Mouse buttons</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 </td>
         </tr>
         <tr id="kMouseSecondaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=24">kMouseSecondaryButton</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=26">kMouseSecondaryButton</a></td>
                 <td>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+</td>
         </tr>
         <tr id="kMouseTertiaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=25">kMouseTertiaryButton</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=28">kMouseTertiaryButton</a></td>
                 <td>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+</td>
         </tr>
         <tr id="kPause">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=19">kPause</a></td>
@@ -2140,21 +2143,22 @@ Structs defined in input_events.fidl.</p>
 </td>
         </tr>
         <tr id="kStylusPrimaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=28">kStylusPrimaryButton</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=30">kStylusPrimaryButton</a></td>
                 <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Stylus buttons</p>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 </td>
         </tr>
         <tr id="kStylusSecondaryButton">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=29">kStylusSecondaryButton</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/input_event_constants.fidl;l=32">kStylusSecondaryButton</a></td>
                 <td>
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+</td>
         </tr>
         <tr id="kVolumeDown">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input/usages.fidl;l=16">kVolumeDown</a></td>

@@ -149,9 +149,8 @@ registered media buttons event occurs.</p>
 
 
 ## PointerCaptureListenerHACK {#PointerCaptureListenerHACK}
-*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=10)*
-<p><code>Presentation.CapturePointerEvent</code> will consume this listener interface and
-call <code>OnEvent</code> when a pointer event occurs.</p>
+*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=9)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 
 ### OnPointerEvent {#PointerCaptureListenerHACK.OnPointerEvent}
@@ -173,14 +172,12 @@ call <code>OnEvent</code> when a pointer event occurs.</p>
 
 
 ## Presentation {#Presentation}
-*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=19)*
-<p>Allows clients of Presenter.Present() to control a presentation.
-Experimental.</p>
+*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=17)*
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 
 ### CapturePointerEventsHACK {#Presentation.CapturePointerEventsHACK}
 
-<p>This call exists so that base shell can capture pointer events.</p>
 
 
 
@@ -198,10 +195,11 @@ Experimental.</p>
 
 
 ## Presenter {#Presenter}
-*Defined in [fuchsia.ui.policy/presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presenter.fidl;l=12)*
+*Defined in [fuchsia.ui.policy/presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presenter.fidl;l=13)*
 <p>The Presenter service provides a way for applications to ask that a view be
 added to a view tree, leaving any window management concerns up to the
 discretion of the presenter implementation.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
 
 
 ### PresentOrReplaceView {#Presenter.PresentOrReplaceView}
