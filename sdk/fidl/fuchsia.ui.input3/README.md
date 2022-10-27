@@ -85,6 +85,7 @@ and <code>DispatchKey3()</code></li>
 <p>Products should take care to limit access to this protocol, as events injected
 with this protocol are indistinguishable from those coming from physical devices.</p>
 
+
 ### Inject {#KeyEventInjector.Inject}
 
 <p>Inject an event into the keyboard subsystem.</p>
@@ -95,6 +96,8 @@ and the consumer reported that it <code>HANDLED</code> the event</li>
 <li><code>NOT_HANDLED</code> if the keyboard subsystem did not deliever the event to
 any consumers, or no consumer reported that it <code>HANDLED</code> the event.</li>
 </ul>
+
+
 
 #### Request {#KeyEventInjector.Inject_Request}
 
@@ -126,6 +129,7 @@ any consumers, or no consumer reported that it <code>HANDLED</code> the event.</
 <p>Components may request this service from their namespace to be notified of
 physical key events.</p>
 
+
 ### AddListener {#Keyboard.AddListener}
 
 <p>Add a key event listener for the specified View.
@@ -134,6 +138,8 @@ should respond with a <code>Status</code>.</p>
 <p>The client calling <code>AddListener</code> should keep the connection to <code>Keyboard</code> alive
 for as long as the events from <code>KeyboardListener</code> need to be received.  Dropping the
 connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardListener</code> as well.</p>
+
+
 
 #### Request {#Keyboard.AddListener_Request}
 
@@ -162,6 +168,7 @@ connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardLi
 *Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=26)*
 <p>Client should implement this protocol to get notified of key events.</p>
 
+
 ### OnKeyEvent {#KeyboardListener.OnKeyEvent}
 
 <p>Called when a key event takes place, such as key press or release.</p>
@@ -173,6 +180,8 @@ clients of other related APIs.</p>
 <p>Clients that do not acknowledge their events will eventually be disconnected.</p>
 <p>Notification is only dispatched to a view that has focus. No other views,
 including parents or children, will get notified specifically via <code>OnKeyEvent</code>.</p>
+
+
 
 #### Request {#KeyboardListener.OnKeyEvent_Request}
 

@@ -11,6 +11,7 @@
 ## Factory {#Factory}
 *Defined in [fuchsia.ultrasound/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ultrasound/factory.fidl;l=11)*
 
+
 ### CreateCapturer {#Factory.CreateCapturer}
 
 <p>Creates a new <code>fuchsia.media.AudioCapturer</code> that is capable of capturing audio in
@@ -37,6 +38,8 @@ configurable, but instead returned from <code>CreateCapturer</code>.</p>
 configurable, but instead returned from <code>CreateCapturer</code>.</p>
 </li>
 </ul>
+
+
 
 #### Request {#Factory.CreateCapturer_Request}
 
@@ -95,6 +98,8 @@ configurable, but instead returned from <code>CreateRenderer</code>.</p>
 configurable, but instead returned from <code>CreateRenderer</code>.</p>
 </li>
 </ul>
+
+
 
 #### Request {#Factory.CreateRenderer_Request}
 

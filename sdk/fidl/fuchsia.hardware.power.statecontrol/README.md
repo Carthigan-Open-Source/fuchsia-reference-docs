@@ -24,12 +24,15 @@ and <a class='link' href='../fuchsia.hardware.power.statecontrol/'>fuchsia.hardw
 Alternatively, the caller could choose to use an asynchronous FIDL client with this protocol to
 avoid blocking their calling thread.</p>
 
+
 ### Mexec {#Admin.Mexec}
 
 <p>Performs a kernel mexec.</p>
 <p>It is expected that the ZBI items specified by
 <code>zx_system_mexec_payload_get()</code> have not yet been appended to the
 provided data ZBI.</p>
+
+
 
 #### Request {#Admin.Mexec_Request}
 
@@ -66,6 +69,8 @@ provided data ZBI.</p>
 
 <p>Asks the device to enter a fully on state.</p>
 
+
+
 #### Request {#Admin.PowerFullyOn_Request}
 
 &lt;EMPTY&gt;
@@ -87,6 +92,8 @@ provided data ZBI.</p>
 
 <p>Asks all devices to enter a powered off state.</p>
 
+
+
 #### Request {#Admin.Poweroff_Request}
 
 &lt;EMPTY&gt;
@@ -107,6 +114,8 @@ provided data ZBI.</p>
 ### Reboot {#Admin.Reboot}
 
 <p>Asks the device to reboot.</p>
+
+
 
 #### Request {#Admin.Reboot_Request}
 
@@ -137,6 +146,8 @@ provided data ZBI.</p>
 
 <p>Asks the device to reboot into the bootloader.</p>
 
+
+
 #### Request {#Admin.RebootToBootloader_Request}
 
 &lt;EMPTY&gt;
@@ -157,6 +168,8 @@ provided data ZBI.</p>
 ### RebootToRecovery {#Admin.RebootToRecovery}
 
 <p>Asks the device to reboot into the recovery partition.</p>
+
+
 
 #### Request {#Admin.RebootToRecovery_Request}
 
@@ -181,6 +194,8 @@ provided data ZBI.</p>
 x64. If a system state transition is already in progress then ZX_ERR_ALREADY_EXISTS is
 returned. If the device fails to reach the suspend power state then ZX_ERR_INTERNAL is
 returned. If the device successfully suspends, ZX_OK is returned when the device resumes.</p>
+
+
 
 #### Request {#Admin.SuspendToRam_Request}
 
@@ -207,7 +222,10 @@ before the system power state is changed. The channel will be used once to
 send a notification to the watcher. Once the watcher responds or the timeout
 expires, the channel will be closed by the client of RebootMethodsWatcher.</p>
 
+
 ### OnReboot {#RebootMethodsWatcher.OnReboot}
+
+
 
 
 #### Request {#RebootMethodsWatcher.OnReboot_Request}
@@ -234,6 +252,7 @@ method is called. The main purpose of this protocol is to be able to track
 reboot reasons. Consider relying on Component Framework's orderly shutdown
 if you're looking at using this protocol.</p>
 
+
 ### Register {#RebootMethodsWatcherRegister.Register}
 
 <p>Register a watcher to be notified when a Reboot method is called. The
@@ -241,6 +260,8 @@ Register channel will be used at most once to notify the watcher of an
 impending reboot and allow it the chance to respond.</p>
 <p>Watchers can unregister by closing the underlying channel.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
+
+
 
 #### Request {#RebootMethodsWatcherRegister.Register_Request}
 
@@ -269,6 +290,8 @@ the request.</p>
 watcher of an impending reboot and allow it the chance to respond.</p>
 <p>Watchers can unregister by closing their <code>RebootMethodsWatcher</code> channel.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
 
 #### Request {#RebootMethodsWatcherRegister.RegisterWithAck_Request}
 

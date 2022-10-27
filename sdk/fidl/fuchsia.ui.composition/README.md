@@ -11,12 +11,15 @@
 ## Allocator {#Allocator}
 *Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=100)*
 
+
 ### RegisterBufferCollection {#Allocator.RegisterBufferCollection}
 
 <p>A BufferCollection is a set of VMOs created by Sysmem and shared by a number of
 participants, one of which is the Flatland Renderer. Some content, such as Images, use a
 BufferCollection as their backing memory.</p>
 <p>See <a class='link' href='#RegisterBufferCollectionArgs'>RegisterBufferCollectionArgs</a> for information on each argument.</p>
+
+
 
 #### Request {#Allocator.RegisterBufferCollection_Request}
 
@@ -54,6 +57,7 @@ equal number of ChildViewWatcher instances.</p>
 exists; the connection will also be closed if the child's ViewCreationToken is dropped without
 using it to create a View.</p>
 
+
 ### GetStatus {#ChildViewWatcher.GetStatus}
 
 <p>A hanging get for receiving the status of a View. This provides information to the parent,
@@ -66,6 +70,8 @@ local scene graph to incorporate the child content.</p>
 <p>It is invalid to call <code>GetStatus</code> while a previous call is still pending. Doing so will
 cause both this channel and the Flatland channel that handed out ChildViewWatcher to be
 closed.</p>
+
+
 
 #### Request {#ChildViewWatcher.GetStatus_Request}
 
@@ -100,6 +106,8 @@ closed.</p>
 View if the View was created using CreateView2. This is because <code>CreateView</code> does not mint
 a ViewRef for that View.</p>
 
+
+
 #### Request {#ChildViewWatcher.GetViewRef_Request}
 
 &lt;EMPTY&gt;
@@ -129,11 +137,14 @@ particular output.</p>
 <p>All functions in this protocol are feed-forward. The operations they represent are not fully
 executed until <a class='link' href='#Present'>Present</a> is called.</p>
 
+
 ### AddChild {#Flatland.AddChild}
 
 <p>Adds a child Transform to a parent Transform. The new child Transform, and any Content
 attached to it or its children, will be rendered on top of the parent's Content, as well as
 any previously added children.</p>
+
+
 
 #### Request {#Flatland.AddChild_Request}
 
@@ -159,6 +170,8 @@ any previously added children.</p>
 <p>This function will reset all state on this interface. This includes destroying all existing
 View and Viewports without returning the associated Token to the caller.</p>
 
+
+
 #### Request {#Flatland.Clear_Request}
 
 &lt;EMPTY&gt;
@@ -169,6 +182,8 @@ View and Viewports without returning the associated Token to the caller.</p>
 <p>Creates a solid-color rectangle. By default a filled-rect does not have a defined
 color or size. It is necessary to call |SetSolidFill| to specify a color and size
 before a filled rect can be used for rendering. Not doing so will result the</p>
+
+
 
 #### Request {#Flatland.CreateFilledRect_Request}
 
@@ -194,6 +209,8 @@ the constraints specified by the backing BufferCollection (i.e. width and height
 valid range, etc.)</p>
 <p>Zero is not a valid Image id. All other values are valid, assuming they are not already in
 use for another piece of Content (see <a class='link' href='#ReleaseImage'>ReleaseImage</a> for more details).</p>
+
+
 
 #### Request {#Flatland.CreateImage_Request}
 
@@ -244,6 +261,8 @@ Transforms in the order the children were added. See <a class='link' href='#AddC
 <p>Zero is not a valid transform id. All other values are valid, assuming they are not already
 in use (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more details).</p>
 
+
+
 #### Request {#Flatland.CreateTransform_Request}
 
 <table>
@@ -288,6 +307,8 @@ such as touch, mouse or focus.
 The Flatland protocol provides no way for Views in the subgraph of a View created with
 <code>CreateView</code> to know that they are excluded from the ViewTree.</p>
 
+
+
 #### Request {#Flatland.CreateView_Request}
 
 <table>
@@ -311,6 +332,8 @@ The Flatland protocol provides no way for Views in the subgraph of a View create
 
 <p>Identical to <a class='link' href='#CreateView'>CreateView</a>, except it allows association of View identity (ViewRef) and
 view-bound protocols.</p>
+
+
 
 #### Request {#Flatland.CreateView2_Request}
 
@@ -362,6 +385,8 @@ in use for another piece of Content (see <a class='link' href='#ReleaseViewport'
 ViewCreationToken. When the ViewCreationToken dies, this ChildViewWatcher channel is
 destroyed.</p>
 
+
+
 #### Request {#Flatland.CreateViewport_Request}
 
 <table>
@@ -403,6 +428,8 @@ information.</p>
 </ul>
 
 
+
+
 #### Response {#Flatland.OnError_Response}
 
 <table>
@@ -425,6 +452,8 @@ the scene graph, and are globally visible.</p>
 they explicitly want feedback on prior frame presentation. All future frame information is
 given in the <a class='link' href='#OnNextFrameBegin'>OnNextFrameBegin</a> event.</p>
 <p>TODO(fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.</p>
+
+
 
 
 #### Response {#Flatland.OnFramePresented_Response}
@@ -451,6 +480,8 @@ this event fires.</p>
 <li>response <code>values</code> the table of information a client needs to produce its next frame. See
 <a class='link' href='#OnNextFrameBeginValues'>OnNextFrameBeginValues</a> for more information.</li>
 </ul>
+
+
 
 
 #### Response {#Flatland.OnNextFrameBegin_Response}
@@ -488,6 +519,8 @@ that were part of that frame.</p>
 <p>See <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#PresentArgs'>PresentArgs</a> documentation above for more detailed information
 on what arguments are passed in and their role.</p>
 
+
+
 #### Request {#Flatland.Present_Request}
 
 <table>
@@ -507,6 +540,8 @@ on what arguments are passed in and their role.</p>
 rendering. |rect_id| must have been instantiated with a call to
 |CreateFilledRect|. Once released, the ID immediately goes out of scope and is free
 to be used again.</p>
+
+
 
 #### Request {#Flatland.ReleaseFilledRect_Request}
 
@@ -532,6 +567,8 @@ reused when creating new Images.</p>
 <p>It is an error to call functions with a released id (unless that id has been reused to
 construct a new Image).</p>
 
+
+
 #### Request {#Flatland.ReleaseImage_Request}
 
 <table>
@@ -555,6 +592,8 @@ reused when creating new Transforms.</p>
 <p>It is an error to call functions with a released id (unless that id has been reused to
 construct a new Transform).</p>
 
+
+
 #### Request {#Flatland.ReleaseTransform_Request}
 
 <table>
@@ -571,6 +610,8 @@ construct a new Transform).</p>
 ### ReleaseView {#Flatland.ReleaseView}
 
 
+
+
 #### Request {#Flatland.ReleaseView_Request}
 
 &lt;EMPTY&gt;
@@ -585,6 +626,8 @@ Unlike other resources, Viewports are garbage collected by the system during the
 <p>Despite having a return type, this function is still feed-forward like <a class='link' href='#CreateView'>CreateView</a> and
 requires a call to <a class='link' href='#Present'>Present</a> to be executed. The ViewportCreationToken will be returned
 after the presented operations have been executed.</p>
+
+
 
 #### Request {#Flatland.ReleaseViewport_Request}
 
@@ -614,6 +657,8 @@ after the presented operations have been executed.</p>
 ### RemoveChild {#Flatland.RemoveChild}
 
 <p>Removes a child Transform from a parent Transform.</p>
+
+
 
 #### Request {#Flatland.RemoveChild_Request}
 
@@ -647,6 +692,8 @@ to be unclipped, meaning it will not have any bounds placed on its render region
 The clip width/height must be positive. Negative values will result in an error.
 Passing in an empty box to the |rect| parameter will remove the clip bounds.</p>
 
+
+
 #### Request {#Flatland.SetClipBoundary_Request}
 
 <table>
@@ -677,6 +724,8 @@ function on a Transform that already has Content will replace that Content.</p>
 <p>Calling this function with a Content id of 0 will remove any Content currently on the
 Transform.</p>
 
+
+
 #### Request {#Flatland.SetContent_Request}
 
 <table>
@@ -701,6 +750,8 @@ Transform.</p>
 <p>Set debug name of the current client that can be used by Flatland to print as a prefix to
 logs to help client distinguish what is theirs. <a class='link' href='#name'>name</a> can be an arbitrary string, but the
 current process name (see fsl::GetCurrentProcessName()) is a good default.</p>
+
+
 
 #### Request {#Flatland.SetDebugName_Request}
 
@@ -747,6 +798,8 @@ reverse &quot;render order&quot; of views, where a user expects to interact with
 visible, or front-most. For example, if a child View owns Content that is rendered over
 the parent View, the user expects to interact with the child's Content.</p>
 
+
+
 #### Request {#Flatland.SetHitRegions_Request}
 
 <table>
@@ -773,6 +826,8 @@ the parent View, the user expects to interact with the child's Content.</p>
 a call to |CreateImage|. For details on the different blend functions that are
 available, please refer to the BlendMode enum. If this function is not called,
 then the default blendmode is BlendMode::SRC.</p>
+
+
 
 #### Request {#Flatland.SetImageBlendingFunction_Request}
 
@@ -803,6 +858,8 @@ rendered on the display.</p>
 at ImageProperties from <a class='link' href='#CreateImage'>CreateImage</a>. The destination size will be affected by scaling if
 <a class='link' href='#SetScale'>SetScale</a> is used on the attached Transform or its parents.</p>
 
+
+
 #### Request {#Flatland.SetImageDestinationSize_Request}
 
 <table>
@@ -831,6 +888,8 @@ parent Transform Orientations. If this function is not called, then the default 
 is ImageFlip::NONE.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 
+
+
 #### Request {#Flatland.SetImageFlip_Request}
 
 <table>
@@ -854,6 +913,8 @@ is ImageFlip::NONE.</p>
 
 <p>Sets an opacity in linear space to be applied to a flatland image. Opacity values must
 be in the range [0.0, 1.0].</p>
+
+
 
 #### Request {#Flatland.SetImageOpacity_Request}
 
@@ -887,6 +948,8 @@ image_height) or if any of the values are negative, this will result in an error
 <p>If this method is not called, the default sample region is the rectangle with origin at
 (0, 0) and width and height set at ImageProperties from <a class='link' href='#CreateImage'>CreateImage</a>.</p>
 
+
+
 #### Request {#Flatland.SetImageSampleRegion_Request}
 
 <table>
@@ -918,6 +981,8 @@ rendered together first, and then have the parent's opacity applied as a post-ef
 Here, opacity is applied to each child individually. This may result in a very
 different effect.</p>
 
+
+
 #### Request {#Flatland.SetOpacity_Request}
 
 <table>
@@ -943,6 +1008,8 @@ different effect.</p>
 addressed in the documentation for <a class='link' href='#SetTranslation'>SetTranslation</a>. In Flatland, the +X axis is
 to the right and the +Y axis is down. There is no notion of a Z axis. CCW is defined
 from the POV of the user, as if a skeuomorphoic clock is displayed on the screen.</p>
+
+
 
 #### Request {#Flatland.SetOrientation_Request}
 
@@ -995,6 +1062,8 @@ reset any other transform's hit regions, by calling <a class='link' href='#SetHi
 vector.</li>
 </ul>
 
+
+
 #### Request {#Flatland.SetRootTransform_Request}
 
 <table>
@@ -1014,6 +1083,8 @@ vector.</li>
 addressed above. The (x,y) values in the VecF |scale| refer to the scale factor in the
 x-axis (width) and y-axis (height) respectively. Scale values must be normal 32-bit
 floating point values: https://en.wikipedia.org/wiki/Normal_number_%28computing%29</p>
+
+
 
 #### Request {#Flatland.SetScale_Request}
 
@@ -1041,6 +1112,8 @@ was created via a call to CreateFilledRect. The color is not premultiplied. Colo
 must be within the range [0,1] inclusive, and normal 32-bit
 floating point values: https://en.wikipedia.org/wiki/Normal_number_%28computing%29. Values
 that do not conform to these specifications will cause the channel to close.</p>
+
+
 
 #### Request {#Flatland.SetSolidFill_Request}
 
@@ -1088,6 +1161,8 @@ view-space position of CurrentTransform will be [2,1].</p>
 <p>Sets the translation on a Transform. The order of geometric attribute application is
 addressed above.</p>
 
+
+
 #### Request {#Flatland.SetTranslation_Request}
 
 <table>
@@ -1113,6 +1188,8 @@ addressed above.</p>
 have special properties that are not part of the Transform hierarchy. Those properties can
 be set using this function.</p>
 
+
+
 #### Request {#Flatland.SetViewportProperties_Request}
 
 <table>
@@ -1137,7 +1214,10 @@ be set using this function.</p>
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
+
 ### SetContent {#FlatlandDisplay.SetContent}
+
+
 
 
 #### Request {#FlatlandDisplay.SetContent_Request}
@@ -1167,6 +1247,8 @@ for the tree of Flatland content that are attached to this display. See
 <p>The default value is (1.0, 1.0). The valid values are 1.0 and above.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
+
+
 #### Request {#FlatlandDisplay.SetDevicePixelRatio_Request}
 
 <table>
@@ -1191,6 +1273,7 @@ duplicated and sent to each ParentViewportWatcher connection.</p>
 exists; the connection will also be closed if the parents's ViewportCreationToken is dropped
 without using it to create a Viewport.</p>
 
+
 ### GetLayout {#ParentViewportWatcher.GetLayout}
 
 <p>A hanging get for receiving layout information. Clients may receive layout information
@@ -1204,6 +1287,8 @@ changed.</p>
 <p>It is invalid to call <code>GetLayout</code> while a previous call is still pending. Doing so will
 cause both this channel and the Flatland channel that handed out ParentViewportWatcher to be
 closed.</p>
+
+
 
 #### Request {#ParentViewportWatcher.GetLayout_Request}
 
@@ -1232,6 +1317,8 @@ previously returned ParentViewportStatus.</p>
 cause both this channel and the Flatland channel that handed out ParentViewportWatcher to be
 closed.</p>
 
+
+
 #### Request {#ParentViewportWatcher.GetStatus_Request}
 
 &lt;EMPTY&gt;
@@ -1256,6 +1343,7 @@ ScreenCapture clients should familiarize themselves with the
 <a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollection'>BufferCollection</a> and <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Allocator'>Allocator</a> protocols
 as those are necessary to create the BufferCollections and images ScreenCapture uses.</p>
 
+
 ### Configure {#ScreenCapture.Configure}
 
 <p>Clients should first use the Allocator protocol to register a
@@ -1278,6 +1366,8 @@ shared buffers using <a class='link' href='#GetNextFrame'>GetNextFrame</a>.</p>
 if the client wishes to change any of the configuration settings. In
 this case all the buffers from the previous call to <a class='link' href='#Configure'>Configure</a> will
 be released.</p>
+
+
 
 #### Request {#ScreenCapture.Configure_Request}
 
@@ -1321,6 +1411,8 @@ MISSING_ARGS if a required argument is not present
 BUFFER_FULL if all buffers in the BufferCollection are in use. In this case, ReleaseFrame
 must be called to make a buffer available before this function can be called successfully.</p>
 
+
+
 #### Request {#ScreenCapture.GetNextFrame_Request}
 
 <table>
@@ -1350,6 +1442,8 @@ must be called to make a buffer available before this function can be called suc
 
 <p>Once the client no longer needs an image, they can call ReleaseFrame on
 the VMO index of the buffer so that the server can reuse it in the future.</p>
+
+
 
 #### Request {#ScreenCapture.ReleaseFrame_Request}
 
@@ -1381,6 +1475,7 @@ the VMO index of the buffer so that the server can reuse it in the future.</p>
 <p>Collects the current graphical content of a display.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
+
 ### Take {#Screenshot.Take}
 
 <p>Collects the current graphical content of a display in a specified buffer <code>format</code> in the
@@ -1391,6 +1486,8 @@ VSYNC.</p>
 will close the Screenshot connection with a ZX_ERR_SHOULD_WAIT epitaph.</p>
 <p>If capture fails due to an internal error, the server will close the Screenshot connection
 with a ZX_ERR_INTERNAL epitaph.</p>
+
+
 
 #### Request {#Screenshot.Take_Request}
 

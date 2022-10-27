@@ -13,6 +13,7 @@
 <p>Controls a UI test scene. Allows a test to attach test Views to the scene
 and add View-related instrumentation.</p>
 
+
 ### AttachClientView {#Controller.AttachClientView}
 
 <p>Elicits the server to request a view using the
@@ -27,6 +28,8 @@ attached to the scene.</p>
 <p>LIFE CYCLE</p>
 <p>Clients may drop the <code>Controller</code> connection once <code>AttachClientView</code> has
 returned.</p>
+
+
 
 #### Request {#Controller.AttachClientView_Request}
 
@@ -61,6 +64,8 @@ be scoped globally; we intend to restrict the scope to the client view's
 subtree as soon as it's feasible to do so.</p>
 <p>For more information on geometry observation, see the documentation
 in //sdk/fidl/fuchsia.ui.observation.geometry/watcher.fidl.</p>
+
+
 
 #### Request {#Controller.RegisterViewTreeWatcher_Request}
 

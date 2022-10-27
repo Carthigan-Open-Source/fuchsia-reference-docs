@@ -12,7 +12,10 @@
 *Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=69)*
 <p>Board provides an interface to retrieve hardware-specific information.</p>
 
+
 ### GetInfo {#Board.GetInfo}
+
+
 
 
 #### Request {#Board.GetInfo_Request}
@@ -36,7 +39,10 @@
 *Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=53)*
 <p>Device provides an interface to retrieve device-specific properties.</p>
 
+
 ### GetInfo {#Device.GetInfo}
+
+
 
 
 #### Request {#Device.GetInfo_Request}
@@ -60,7 +66,10 @@
 *Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=61)*
 <p>Product provides an interface to retrieve product-specific properties.</p>
 
+
 ### GetInfo {#Product.GetInfo}
+
+
 
 
 #### Request {#Product.GetInfo_Request}

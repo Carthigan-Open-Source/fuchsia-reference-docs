@@ -20,6 +20,7 @@ in memory. Clients are recommended to traverse the trees in depth-first
 order to reduce memory usage. Serving components are free to deny
 connections to avoid unbounded memory usage.</p>
 
+
 ### GetContent {#Tree.GetContent}
 
 <p>Get the content for the Inspect VMO backing this tree.</p>
@@ -29,6 +30,8 @@ lost, the serving component is free to clear the contents of returned
 shared buffers.</p>
 <p>Serving components may return different buffers to GetContent
 requests for the same Tree.</p>
+
+
 
 #### Request {#Tree.GetContent_Request}
 
@@ -53,6 +56,8 @@ requests for the same Tree.</p>
 <p>The underlying list of children may change in between calls to
 ListChildNames and OpenChild.</p>
 
+
+
 #### Request {#Tree.ListChildNames_Request}
 
 <table>
@@ -70,6 +75,8 @@ ListChildNames and OpenChild.</p>
 
 <p>Open a child Tree by name.</p>
 <p>If the child cannot be opened, the given request is closed.</p>
+
+
 
 #### Request {#Tree.OpenChild_Request}
 
@@ -94,12 +101,15 @@ ListChildNames and OpenChild.</p>
 *Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect/tree.fidl;l=24)*
 <p>Iterator protocol for listing the names of children of a particular Tree.</p>
 
+
 ### GetNext {#TreeNameIterator.GetNext}
 
 <p>Get the next batch of names.</p>
 <p>Returns an empty vector and closes the channel when no more names are present.
 Implementors may eagerly close the channel after sending the last batch.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
+
 
 #### Request {#TreeNameIterator.GetNext_Request}
 

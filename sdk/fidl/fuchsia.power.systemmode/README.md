@@ -13,6 +13,7 @@
 <p>A protocol that can be used to update the power configuration for a given
 <a class='link' href='#ClientType'>ClientType</a>.</p>
 
+
 ### Get {#ClientConfigurator.Get}
 
 <p>Gets the power configuration for the given <a class='link' href='#ClientType'>ClientType</a>.</p>
@@ -25,6 +26,8 @@ value will be absent.</p>
 <li><code>config</code> is the returned client-specific configuration, or an absent
 value if <code>client_type</code> does not have an existing configuration</li>
 </ul>
+
+
 
 #### Request {#ClientConfigurator.Get_Request}
 
@@ -76,6 +79,8 @@ by the <code>ClientConfig</code>.</p>
 <li><code>config</code> is the <a class='link' href='#ClientConfig'>ClientConfig</a> that will be set for <a class='link' href='#client_type'>client_type</a></li>
 </ul>
 
+
+
 #### Request {#ClientConfigurator.Set_Request}
 
 <table>
@@ -103,6 +108,7 @@ by the <code>ClientConfig</code>.</p>
 *Defined in [fuchsia.power.systemmode/systemmode.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.systemmode/systemmode.fidl;l=33)*
 <p>A protocol that can be used to request a change to the currently active
 system power modes.</p>
+
 
 ### Request {#Requester.Request}
 
@@ -133,6 +139,8 @@ Request(LOW_BATTERY, false);</p>
 <li>error a <a class='link' href='#ModeRequestError'>ModeRequestError</a> value indicating why the request was
 rejected.</li>
 </ul>
+
+
 
 #### Request {#Requester.Request_Request}
 

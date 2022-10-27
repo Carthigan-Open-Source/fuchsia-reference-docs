@@ -12,12 +12,15 @@
 *Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=95)*
 <p>A Network Device.</p>
 
+
 ### Clone {#Device.Clone}
 
 <p>Establishes a new connection to this device.</p>
 <ul>
 <li>request <code>device</code> the server end for the new connection.</li>
 </ul>
+
+
 
 #### Request {#Device.Clone_Request}
 
@@ -38,6 +41,8 @@
 <ul>
 <li>response <code>info</code> device information.</li>
 </ul>
+
+
 
 #### Request {#Device.GetInfo_Request}
 
@@ -66,6 +71,8 @@
 <p><code>port</code> is closed with a <code>ZX_ERR_NOT_FOUND</code> epitaph if no port with <code>id</code>
 exists.</p>
 
+
+
 #### Request {#Device.GetPort_Request}
 
 <table>
@@ -91,6 +98,8 @@ exists.</p>
 <ul>
 <li>request <code>watcher</code> server end of watcher channel.</li>
 </ul>
+
+
 
 #### Request {#Device.GetPortWatcher_Request}
 
@@ -127,6 +136,8 @@ contains invalid information.</li>
 device.</li>
 </ul>
 
+
+
 #### Request {#Device.OpenSession_Request}
 
 <table>
@@ -162,12 +173,15 @@ device.</li>
 *Defined in [fuchsia.hardware.network/instance.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/instance.fidl;l=15)*
 <p>An instance of a network device exposed on devfs.</p>
 
+
 ### GetDevice {#DeviceInstance.GetDevice}
 
 <p>Connects to the <a class='link' href='#Device'>Device</a> implementation.</p>
 <ul>
 <li>request <code>device</code> device handle.</li>
 </ul>
+
+
 
 #### Request {#DeviceInstance.GetDevice_Request}
 
@@ -188,11 +202,14 @@ device.</li>
 device health information.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
+
 ### LogDebugInfoToSyslog {#Diagnostics.LogDebugInfoToSyslog}
 
 <p>Requests that the device produces debugging information in the system
 logs.</p>
 <p>The call returns once device debug information has been produced.</p>
+
+
 
 #### Request {#Diagnostics.LogDebugInfoToSyslog_Request}
 
@@ -205,6 +222,7 @@ logs.</p>
 
 ## MacAddressing {#MacAddressing}
 *Defined in [fuchsia.hardware.network/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/mac.fidl;l=21)*
+
 
 ### AddMulticastAddress {#MacAddressing.AddMulticastAddress}
 
@@ -219,6 +237,8 @@ addresses is ignored.</p>
 <li>response <code>status</code> <code>ZX_ERR_INVALID_ARGS</code> if <code>address</code> is not a
 multicast address.</li>
 </ul>
+
+
 
 #### Request {#MacAddressing.AddMulticastAddress_Request}
 
@@ -258,6 +278,8 @@ instances.</p>
 <li>response <code>address</code> device's unicast MAC address.</li>
 </ul>
 
+
+
 #### Request {#MacAddressing.GetUnicastAddress_Request}
 
 &lt;EMPTY&gt;
@@ -285,6 +307,8 @@ instances.</p>
 <li>response <code>status</code> <code>ZX_ERR_INVALID_ARGS</code> if <code>address</code> is not a
 multicast address.</li>
 </ul>
+
+
 
 #### Request {#MacAddressing.RemoveMulticastAddress_Request}
 
@@ -333,6 +357,8 @@ the one that was requested (although never at one more restrictive).</p>
 mode more restrictive than the one requested.</li>
 </ul>
 
+
+
 #### Request {#MacAddressing.SetMode_Request}
 
 <table>
@@ -362,12 +388,15 @@ mode more restrictive than the one requested.</li>
 *Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=115)*
 <p>A logical port belonging to a <a class='link' href='#Device'>Device</a>.</p>
 
+
 ### Clone {#Port.Clone}
 
 <p>Establishes a new connection to this port.</p>
 <ul>
 <li>request <code>port</code> the server end for the new connection.</li>
 </ul>
+
+
 
 #### Request {#Port.Clone_Request}
 
@@ -386,6 +415,8 @@ mode more restrictive than the one requested.</li>
 
 <p>Retrieves a snapshot of traffic counters on this port.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+
+
 
 #### Request {#Port.GetCounters_Request}
 
@@ -411,6 +442,8 @@ mode more restrictive than the one requested.</li>
 <li>request <code>device</code> grants access to the parent device.</li>
 </ul>
 
+
+
 #### Request {#Port.GetDevice_Request}
 
 <table>
@@ -432,6 +465,8 @@ mode more restrictive than the one requested.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
+
+
 #### Request {#Port.GetDiagnostics_Request}
 
 <table>
@@ -451,6 +486,8 @@ mode more restrictive than the one requested.</li>
 <ul>
 <li>response <code>info</code> port information.</li>
 </ul>
+
+
 
 #### Request {#Port.GetInfo_Request}
 
@@ -477,6 +514,8 @@ mode more restrictive than the one requested.</li>
 port does not support mac addressing.</li>
 </ul>
 
+
+
 #### Request {#Port.GetMac_Request}
 
 <table>
@@ -496,6 +535,8 @@ port does not support mac addressing.</li>
 <ul>
 <li>response <code>status</code> snapshot of port's current status.</li>
 </ul>
+
+
 
 #### Request {#Port.GetStatus_Request}
 
@@ -529,6 +570,8 @@ If <code>StatusWatcher</code>'s internal queue is filled and new status changes
 occur, the oldest samples will be dropped to make room for new ones.</li>
 </ul>
 
+
+
 #### Request {#Port.GetStatusWatcher_Request}
 
 <table>
@@ -552,6 +595,7 @@ occur, the oldest samples will be dropped to make room for new ones.</li>
 *Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=149)*
 <p>Provides iteration over and updates for ports attached to a device.</p>
 
+
 ### Watch {#PortWatcher.Watch}
 
 <p>Get the next port event.</p>
@@ -567,6 +611,8 @@ hanging call to <code>Watch</code> at all times to avoid triggering this conditi
 <ul>
 <li>response <code>event</code> next port event.</li>
 </ul>
+
+
 
 #### Request {#PortWatcher.Watch_Request}
 
@@ -609,6 +655,7 @@ is sent over either the tx or rx FIFOs. Invalid descriptors include:
 - tx buffers not respecting <a class='link' href='#Info.min_tx_buffer_head'>Info.min_tx_buffer_head</a> or
 <a class='link' href='#Info.min_tx_buffer_tail'>Info.min_tx_buffer_tail</a>.</p>
 
+
 ### Attach {#Session.Attach}
 
 <p>Attaches the session to <code>port</code>.</p>
@@ -624,6 +671,8 @@ the data FIFOs and it may send frames destined to the specified <code>port</code
 port's supported frames.</li>
 <li>error <code>ZX_ERR_ALREADY_BOUND</code> if <code>port</code> is already attached.</li>
 </ul>
+
+
 
 #### Request {#Session.Attach_Request}
 
@@ -665,6 +714,8 @@ own all the buffers that are currently owned by the session (sent over
 either the rx or tx FIFOs) once the epitaph is received. Closing the rx
 or tx FIFO is equivalent to calling <code>Close</code>.</p>
 
+
+
 #### Request {#Session.Close_Request}
 
 &lt;EMPTY&gt;
@@ -684,6 +735,8 @@ doing so causes <code>ZX_ERR_NOT_FOUND</code> to be returned.</p>
 <li>error <code>ZX_ERR_NOT_FOUND</code> if the session is not currently attached to
 the port.</li>
 </ul>
+
+
 
 #### Request {#Session.Detach_Request}
 
@@ -714,6 +767,7 @@ the port.</li>
 *Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=72)*
 <p>Provides a way to receive updates on port status changes.</p>
 
+
 ### WatchStatus {#StatusWatcher.WatchStatus}
 
 <p><code>WatchStatus</code> blocks until the port's status has changed.</p>
@@ -726,6 +780,8 @@ status changed happened since the last call to <code>WatchStatus</code>.</p>
 <ul>
 <li>response <code>device_status</code> the most recent port status.</li>
 </ul>
+
+
 
 #### Request {#StatusWatcher.WatchStatus_Request}
 

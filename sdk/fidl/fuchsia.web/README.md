@@ -12,6 +12,7 @@
 *Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=211)*
 <p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of <a class='link' href='#Frame'>Frame</a>.</p>
 
+
 ### CreateFrame {#Context.CreateFrame}
 
 <p>Creates a new <a class='link' href='#Frame'>Frame</a> under this <a class='link' href='#Context'>Context</a>. Destruction of a <a class='link' href='#Context'>Context</a> triggers the
@@ -20,6 +21,8 @@ component but cannot be shared across multiple components.</p>
 <ul>
 <li><code>frame</code>: An interface request that will be bound to the created <a class='link' href='#Frame'>Frame</a>.</li>
 </ul>
+
+
 
 #### Request {#Context.CreateFrame_Request}
 
@@ -42,6 +45,8 @@ component but cannot be shared across multiple components.</p>
 This method will fail with <code>ZX_ERR_INVALID_ARGS</code> if the table is not clonable.</li>
 <li><code>frame</code>: An interface request that will be bound to the created <a class='link' href='#Frame'>Frame</a>.</li>
 </ul>
+
+
 
 #### Request {#Context.CreateFrameWithParams_Request}
 
@@ -66,6 +71,8 @@ This method will fail with <code>ZX_ERR_INVALID_ARGS</code> if the table is not 
 
 <p>Used to observe cookies for sites hosted under this Context.</p>
 
+
+
 #### Request {#Context.GetCookieManager_Request}
 
 <table>
@@ -89,6 +96,8 @@ number. Multiple calls may be queued to received the port number.</p>
 <a class='link' href='#CreateContextParams'>CreateContextParams</a> or the remote debugging service failed to start.</li>
 </ul>
 
+
+
 #### Request {#Context.GetRemoteDebuggingPort_Request}
 
 &lt;EMPTY&gt;
@@ -110,6 +119,7 @@ number. Multiple calls may be queued to received the port number.</p>
 *Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=17)*
 <p>The top-level service interface which allows for the creation of Context resources.</p>
 
+
 ### Create {#ContextProvider.Create}
 
 <p>Creates a new browser <a class='link' href='#Context'>Context</a> whose state is wholly independent and isolated from other
@@ -119,6 +129,8 @@ number. Multiple calls may be queued to received the port number.</p>
 <li><code>context</code>: An interface request which will receive a bound <a class='link' href='#Context'>Context</a>
 service.</li>
 </ul>
+
+
 
 #### Request {#ContextProvider.Create_Request}
 
@@ -143,10 +155,13 @@ service.</li>
 *Defined in [fuchsia.web/cookie.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=12)*
 <p>Provides methods for monitoring and accessing browser cookie state.</p>
 
+
 ### GetCookieList {#CookieManager.GetCookieList}
 
 <p>Returns a list of Cookies, optionally limited to those matching <code>url</code>, and optionally
 <code>name</code>. <code>cookies</code> iterates over the matching cookies, including their <code>value</code>s.</p>
+
+
 
 #### Request {#CookieManager.GetCookieList_Request}
 
@@ -182,6 +197,8 @@ fields are observed.</p>
 <p><code>changes</code> iterates over a stream of cookie changes. Additions or updates are expressed as
 complete cookies, while deletions are expressed as cookies with no <code>value</code> set.</p>
 
+
+
 #### Request {#CookieManager.ObserveCookieChanges_Request}
 
 <table>
@@ -211,11 +228,14 @@ complete cookies, while deletions are expressed as cookies with no <code>value</
 *Defined in [fuchsia.web/cookie.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/cookie.fidl;l=37)*
 <p>Used to iterator over a set of cookies, or a stream of changes to cookies.</p>
 
+
 ### GetNext {#CookiesIterator.GetNext}
 
 <p>Fetches the next batch of cookies, or of changes to cookies.
 RFC6265 does not specify an upper-bound on the number of cookies which
 may be stored.</p>
+
+
 
 #### Request {#CookiesIterator.GetNext_Request}
 
@@ -238,12 +258,15 @@ may be stored.</p>
 *Defined in [fuchsia.web/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/debug.fidl;l=8)*
 <p>The debug service which allows to enable the DevTools service on Contexts.</p>
 
+
 ### EnableDevTools {#Debug.EnableDevTools}
 
 <p>Enables the DevTools service on every subsequent <a class='link' href='#Context'>Context</a> creation and delivers
 subsequent DevTools events to the supplied <code>listener</code>. The callback indicates when the
 WebEngine is in a debuggable state. Events will be sent to every <code>listener</code> registered with
 this method.</p>
+
+
 
 #### Request {#Debug.EnableDevTools_Request}
 
@@ -266,6 +289,7 @@ this method.</p>
 *Defined in [fuchsia.web/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/debug.fidl;l=19)*
 <p>Interface used to observe DevTools service availability events.</p>
 
+
 ### OnContextDevToolsAvailable {#DevToolsListener.OnContextDevToolsAvailable}
 
 <p>Called when the DevTools service is available on a new <a class='link' href='#Context'>Context</a>.</p>
@@ -273,6 +297,8 @@ this method.</p>
 <li><code>listener</code>: Channel over which DevTools events for the new <a class='link' href='#Context'>Context</a> will
 be delivered. This channel will disconnect when the <a class='link' href='#Context'>Context</a> is destroyed.</li>
 </ul>
+
+
 
 #### Request {#DevToolsListener.OnContextDevToolsAvailable_Request}
 
@@ -291,6 +317,7 @@ be delivered. This channel will disconnect when the <a class='link' href='#Conte
 *Defined in [fuchsia.web/debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/debug.fidl;l=30)*
 <p>Interface supplied by the debugging component to observe the DevTools service opening event.</p>
 
+
 ### OnHttpPortOpen {#DevToolsPerContextListener.OnHttpPortOpen}
 
 <p>Called when the DevTools service starts accepting TCP connections on <code>port</code>. <code>port</code> will
@@ -298,6 +325,8 @@ remain open until the <a class='link' href='#Context'>Context</a> is destroyed.<
 <ul>
 <li><code>port</code>: The port used by the service.</li>
 </ul>
+
+
 
 #### Request {#DevToolsPerContextListener.OnHttpPortOpen_Request}
 
@@ -314,6 +343,7 @@ remain open until the <a class='link' href='#Context'>Context</a> is destroyed.<
 
 ## Frame {#Frame}
 *Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=154)*
+
 
 ### AddBeforeLoadJavaScript {#Frame.AddBeforeLoadJavaScript}
 
@@ -332,6 +362,8 @@ bindings were added. If a script is added which clobbers an existing script of t
 <li><code>BUFFER_NOT_UTF8</code>: <code>script</code> is not UTF-8 encoded.</li>
 <li><code>INVALID_ORIGIN</code>: <code>origins</code> is an empty vector.</li>
 </ul>
+
+
 
 #### Request {#Frame.AddBeforeLoadJavaScript_Request}
 
@@ -376,6 +408,8 @@ bindings were added. If a script is added which clobbers an existing script of t
 <code>allow</code> specifies whether to enable or disable the specified <code>types</code>.
 All input types are enabled by default.</p>
 
+
+
 #### Request {#Frame.ConfigureInputTypes_Request}
 
 <table>
@@ -402,6 +436,8 @@ the token to <a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a cla
 <p>See the description of <a class='link' href='#CreateContextParams.service_directory'>CreateContextParams.service_directory</a> for additional services
 that must be present when using this method.</p>
 
+
+
 #### Request {#Frame.CreateView_Request}
 
 <table>
@@ -421,6 +457,8 @@ that must be present when using this method.</p>
 Caller should pass the other end of the token to
 <a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Flatland.CreateViewport'>Flatland.CreateViewport</a> to attach the new Flatland view to its
 graph.</p>
+
+
 
 #### Request {#Frame.CreateView2_Request}
 
@@ -445,6 +483,8 @@ track the view.</p>
 and <code>view_token</code> will be closed.</p>
 <p>See the description of <a class='link' href='#CreateContextParams.service_directory'>CreateContextParams.service_directory</a> for additional services
 that must be present when using this method.</p>
+
+
 
 #### Request {#Frame.CreateViewWithViewRef_Request}
 
@@ -476,6 +516,8 @@ that must be present when using this method.</p>
 <p>Stops headless rendering of the Frame.</p>
 <p>May only be used on a Context created with the <code>HEADLESS</code> feature flag.</p>
 
+
+
 #### Request {#Frame.DisableHeadlessRendering_Request}
 
 &lt;EMPTY&gt;
@@ -486,6 +528,8 @@ that must be present when using this method.</p>
 <p>Enables headless rendering of the Frame.</p>
 <p>This is used when content depends on layout and/or animation events firing normally.
 May only be used on a Context created with the <code>HEADLESS</code> feature flag.</p>
+
+
 
 #### Request {#Frame.EnableHeadlessRendering_Request}
 
@@ -508,6 +552,8 @@ the script in arbitrary or unpredictable ways.</p>
 <li><code>INVALID_ORIGIN</code>: The <a class='link' href='#Frame'>Frame</a>'s current URL does not match any of the values in
 <code>origins</code> or <code>origins</code> is an empty vector.</li>
 </ul>
+
+
 
 #### Request {#Frame.ExecuteJavaScript_Request}
 
@@ -544,6 +590,8 @@ the script in arbitrary or unpredictable ways.</p>
 
 <p>Variant of <a class='link' href='#Frame.ExecuteJavaScript'>Frame.ExecuteJavaScript</a> which executes the supplied script without returning
 a result.</p>
+
+
 
 #### Request {#Frame.ExecuteJavaScriptNoResult_Request}
 
@@ -583,6 +631,8 @@ web content will be adjusted in response to changes in the pixel size of the Vie
 rather than changing the size reported to the content. Call with null <code>web_dips</code> to
 remove any prior forced content dimensions.</p>
 
+
+
 #### Request {#Frame.ForceContentDimensions_Request}
 
 <table>
@@ -601,6 +651,8 @@ remove any prior forced content dimensions.</p>
 <p>Returns a <a class='link' href='../fuchsia.media.sessions2/'>fuchsia.media.sessions2</a>/<a class='link' href='../fuchsia.media.sessions2/#Player'>Player</a> interface through which media (i.e.
 video/audio) playback in the frame may be observed, and/or controlled. Only one
 <a class='link' href='../fuchsia.media.sessions2/'>fuchsia.media.sessions2</a>/<a class='link' href='../fuchsia.media.sessions2/#Player'>Player</a> may be active at a time, for each <a class='link' href='#Frame'>Frame</a>.</p>
+
+
 
 #### Request {#Frame.GetMediaPlayer_Request}
 
@@ -624,6 +676,8 @@ reloaded, etc.</p>
 <a class='link' href='#NavigationController'>NavigationController</a>.</li>
 </ul>
 
+
+
 #### Request {#Frame.GetNavigationController_Request}
 
 <table>
@@ -641,6 +695,8 @@ reloaded, etc.</p>
 
 <p>Returns the amount of private (non-shared) physical memory used by the Frame's main
 document. The returned size might not reflect the memory usage of embedded iframes.</p>
+
+
 
 #### Request {#Frame.GetPrivateMemorySize_Request}
 
@@ -674,6 +730,8 @@ section 9.4.3 for more details on how the target origin policy is applied.</p>
 <li><code>INVALID_ORIGIN</code>: <code>origins</code> is an empty vector.</li>
 <li><code>NO_DATA_IN_MESSAGE</code>: The <code>data</code> property is missing in <code>message</code>.</li>
 </ul>
+
+
 
 #### Request {#Frame.PostMessage_Request}
 
@@ -711,6 +769,8 @@ section 9.4.3 for more details on how the target origin policy is applied.</p>
 <p>Removes a previously added JavaScript snippet identified by <code>id</code>. This is a no-op if there
 is no JavaScript snippet identified by <code>id</code>.</p>
 
+
+
 #### Request {#Frame.RemoveBeforeLoadJavaScript_Request}
 
 <table>
@@ -727,6 +787,8 @@ is no JavaScript snippet identified by <code>id</code>.</p>
 ### ResetContentAreaSettings {#Frame.ResetContentAreaSettings}
 
 <p>Reset the Frame's <a class='link' href='#ContentAreaSettings'>ContentAreaSettings</a> to default values.</p>
+
+
 
 #### Request {#Frame.ResetContentAreaSettings_Request}
 
@@ -746,6 +808,8 @@ playing as appropriate.</p>
 <p>Any elements that have begun fetching or loading media resources for the current source
 before media loading was blocked will continue to fetch, load, and start playback as
 appropriate. This includes calls to <code>play()</code> even after media loading is blocked.</p>
+
+
 
 #### Request {#Frame.SetBlockMediaLoading_Request}
 
@@ -769,6 +833,8 @@ appropriate. This includes calls to <code>play()</code> even after media loading
 resets logging to use the default <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a>.</li>
 </ul>
 
+
+
 #### Request {#Frame.SetConsoleLogSink_Request}
 
 <table>
@@ -789,6 +855,8 @@ time, including after the URL has loaded. Each call changes only the specified f
 overwriting any prior value.</p>
 <p>This method will fail with <code>ZX_ERR_NOT_SUPPORTED</code> if any value in <a class='link' href='#ContentAreaSettings'>ContentAreaSettings</a>
 is not supported by the Frame.</p>
+
+
 
 #### Request {#Frame.SetContentAreaSettings_Request}
 
@@ -821,6 +889,8 @@ severity.</li>
 <li><code>error()</code> is logged at <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogLevelFilter.ERROR'>LogLevelFilter.ERROR</a> severity.</li>
 </ul>
 
+
+
 #### Request {#Frame.SetJavaScriptLogLevel_Request}
 
 <table>
@@ -837,6 +907,8 @@ severity.</li>
 ### SetMediaSessionId {#Frame.SetMediaSessionId}
 
 <p><b>DEPRECATED </b>- use fuchsia.web.Frame.SetMediaSettings instead</p>
+
+
 #### Request {#Frame.SetMediaSessionId_Request}
 
 <table>
@@ -858,6 +930,8 @@ before the Frame is navigated to content in order to ensure that the settings ap
 all media streams. Due to request pipelining, this means doing so before calling
 <a class='link' href='#Frame.GetNavigationController()'>Frame.GetNavigationController()</a> and <a class='link' href='#NavigationController.LoadUrl()'>NavigationController.LoadUrl()</a>.</p>
 
+
+
 #### Request {#Frame.SetMediaSettings_Request}
 
 <table>
@@ -877,6 +951,8 @@ all media streams. Due to request pipelining, this means doing so before calling
 <ul>
 <li><code>listener</code>: The observer to use. Unregisters any existing listener if null.</li>
 </ul>
+
+
 
 #### Request {#Frame.SetNavigationEventListener_Request}
 
@@ -899,6 +975,8 @@ current navigation state immediately. After that, it's notified whenever the sta
 <li><code>listener</code>: The observer to use. Unregisters any existing listener if null.</li>
 <li><code>flags</code>: Flags for optional features that should be enabled for the listener.</li>
 </ul>
+
+
 
 #### Request {#Frame.SetNavigationEventListener2_Request}
 
@@ -928,6 +1006,8 @@ requests. <code>params</code> defines when the message is sent. After sending th
 until it receives a response.</p>
 <p>Should be called before <code>GetNavigationController</code> to ensure that it is applied to all
 navigations including the first <a class='link' href='#NavigationController.LoadURL'>NavigationController.LoadURL</a> request.</p>
+
+
 
 #### Request {#Frame.SetNavigationPolicyProvider_Request}
 
@@ -962,6 +1042,8 @@ resolution at which the view is rendered. Native (non-web) UI elements, such as 
 scroll bars and default mouse cursor, are not scaled. User may zoom the page further when
 pinch-zoom is enabled (see <a class='link' href='#InputTypes.GESTURE_PINCH'>InputTypes.GESTURE_PINCH</a>).</p>
 <p><b>DEPRECATED </b>- use fuchsia.web.Frame.SetContentAreaSettings instead</p>
+
+
 #### Request {#Frame.SetPageScale_Request}
 
 <table>
@@ -979,6 +1061,8 @@ pinch-zoom is enabled (see <a class='link' href='#InputTypes.GESTURE_PINCH'>Inpu
 
 <p>Sets the permission state for the specified <code>permission</code> and <code>web_origin</code>. By default, all
 permissions are denied.</p>
+
+
 
 #### Request {#Frame.SetPermissionState_Request}
 
@@ -1013,6 +1097,8 @@ present, then any new popup frame will be blocked.</p>
 <li><code>listener</code>: The listener to use. Unregisters any existing listener if null.</li>
 </ul>
 
+
+
 #### Request {#Frame.SetPopupFrameCreationListener_Request}
 
 <table>
@@ -1035,6 +1121,8 @@ Specifying <code>DEFAULT</code> means using the system settings, and requires th
 the <a class='link' href='#fuchsia.settings.Display'>fuchsia.settings.Display</a> service. If the service is not available, the <a class='link' href='#Frame'>Frame</a>
 will disconnect with <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p><b>DEPRECATED </b>- use fuchsia.web.Frame.SetContentAreaSettings instead</p>
+
+
 #### Request {#Frame.SetPreferredTheme_Request}
 
 <table>
@@ -1061,6 +1149,8 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 <code>ERR_BAD_STATE</code>.</li>
 </ul>
 
+
+
 #### Request {#Frame.SetUrlRequestRewriteRules_Request}
 
 <table>
@@ -1082,9 +1172,12 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 *Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=282)*
 <p>Used by <a class='link' href='#Context'>Context</a> clients to delegate <a class='link' href='#Frame'>Frame</a> hosting capabilities to selected peers.</p>
 
+
 ### CreateFrameWithParams {#FrameHost.CreateFrameWithParams}
 
 <p>Behaves identically to <a class='link' href='#Context.CreateFrameWithParams'>Context.CreateFrameWithParams</a>.</p>
+
+
 
 #### Request {#FrameHost.CreateFrameWithParams_Request}
 
@@ -1111,6 +1204,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
 the MessagePort channel is torn down.</p>
 
+
 ### PostMessage {#MessagePort.PostMessage}
 
 <p>Sends a <a class='link' href='#WebMessage'>WebMessage</a> to the peer. These are processed in order, one at a
@@ -1121,6 +1215,8 @@ time. It is not necessary for the caller to wait for the completion callback bef
 <li><code>BUFFER_NOT_UTF8</code>: The script in <code>message</code>'s <code>data</code> property is not UTF-8 encoded.</li>
 <li><code>NO_DATA_IN_MESSAGE</code>: The <code>data</code> property is missing in <code>message</code>.</li>
 </ul>
+
+
 
 #### Request {#MessagePort.PostMessage_Request}
 
@@ -1153,6 +1249,8 @@ time. It is not necessary for the caller to wait for the completion callback bef
 callback when it is ready to process another message. Unreceived messages are buffered
 on the sender's side and bounded by its available resources.</p>
 
+
+
 #### Request {#MessagePort.ReceiveMessage_Request}
 
 &lt;EMPTY&gt;
@@ -1174,11 +1272,14 @@ on the sender's side and bounded by its available resources.</p>
 *Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=47)*
 <p>Provides methods for controlling and querying the navigation state of a <a class='link' href='#Frame'>Frame</a>.</p>
 
+
 ### GetVisibleEntry {#NavigationController.GetVisibleEntry}
 
 <p>Returns information for the currently visible content regardless of loading state, or an
 empty entry if no content is being displayed.</p>
 <p><b>DEPRECATED </b>- Use a NavigationEventListener to receive state changes, instead.</p>
+
+
 #### Request {#NavigationController.GetVisibleEntry_Request}
 
 &lt;EMPTY&gt;
@@ -1200,6 +1301,8 @@ empty entry if no content is being displayed.</p>
 
 <p>Tells the <a class='link' href='#Frame'>Frame</a> to navigate to the previous page in its history, if any.</p>
 
+
+
 #### Request {#NavigationController.GoBack_Request}
 
 &lt;EMPTY&gt;
@@ -1208,6 +1311,8 @@ empty entry if no content is being displayed.</p>
 ### GoForward {#NavigationController.GoForward}
 
 <p>Tells the <a class='link' href='#Frame'>Frame</a> to navigate to the next page in its history, if any.</p>
+
+
 
 #### Request {#NavigationController.GoForward_Request}
 
@@ -1227,6 +1332,8 @@ cookies, HTTP headers, etc.)</li>
 <li><code>INVALID_URL</code>: The <code>url</code> parameter is invalid.</li>
 <li><code>INVALID_HEADER</code>: At least one of the headers in <a class='link' href='#LoadUrlParams.headers'>LoadUrlParams.headers</a> is invalid.</li>
 </ul>
+
+
 
 #### Request {#NavigationController.LoadUrl_Request}
 
@@ -1263,6 +1370,8 @@ cookies, HTTP headers, etc.)</li>
 
 <p>Tells the <a class='link' href='#Frame'>Frame</a> to reload the current page.</p>
 
+
+
 #### Request {#NavigationController.Reload_Request}
 
 <table>
@@ -1280,6 +1389,8 @@ cookies, HTTP headers, etc.)</li>
 
 <p>Tells the <a class='link' href='#Frame'>Frame</a> to stop the current navigation if a navigation is ongoing.</p>
 
+
+
 #### Request {#NavigationController.Stop_Request}
 
 &lt;EMPTY&gt;
@@ -1289,6 +1400,7 @@ cookies, HTTP headers, etc.)</li>
 *Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=11)*
 <p>Interface supplied by the embedder for receiving notifications about navigation events in a
 <a class='link' href='#Frame'>Frame</a>.</p>
+
 
 ### OnNavigationStateChanged {#NavigationEventListener.OnNavigationStateChanged}
 
@@ -1300,6 +1412,8 @@ notification. This means that some fields may have the same value as was previou
 reported, for example, if they changed to some other value and back again. If a field is
 unset, then its value has not changed at any time since the previous notification.</p>
 <p>Implementer must call the acknowledgement callback to receive new navigation events.</p>
+
+
 
 #### Request {#NavigationEventListener.OnNavigationStateChanged_Request}
 
@@ -1321,11 +1435,14 @@ unset, then its value has not changed at any time since the previous notificatio
 ## NavigationPolicyProvider {#NavigationPolicyProvider}
 *Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=26)*
 
+
 ### EvaluateRequestedNavigation {#NavigationPolicyProvider.EvaluateRequestedNavigation}
 
 <p>Called when the <a class='link' href='#Frame'>Frame</a> is processing a navigation request in one of the phase(s)
 specified in <a class='link' href='#NavigationPolicyProviderParams'>NavigationPolicyProviderParams</a>. Navigation is paused until the result is
 received. The returned <a class='link' href='#NavigationDecision'>NavigationDecision</a> defines how the navigation should proceed.</p>
+
+
 
 #### Request {#NavigationPolicyProvider.EvaluateRequestedNavigation_Request}
 
@@ -1355,11 +1472,14 @@ received. The returned <a class='link' href='#NavigationDecision'>NavigationDeci
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
 *Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=537)*
 
+
 ### OnPopupFrameCreated {#PopupFrameCreationListener.OnPopupFrameCreated}
 
 <p>Called when a <a class='link' href='#Frame'>Frame</a> has created a new popup <code>frame</code>. Information about the popup frame,
 and how it was created, is provided via <code>info</code>. Additional popup frames are delivered after
 the acknowledgement callback is invoked.</p>
+
+
 
 #### Request {#PopupFrameCreationListener.OnPopupFrameCreated_Request}
 

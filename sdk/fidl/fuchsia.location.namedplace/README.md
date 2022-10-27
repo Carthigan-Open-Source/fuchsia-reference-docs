@@ -18,6 +18,7 @@ inform Location Services of the inputs that should be used to
 determine the regulatory region whose rules should govern the
 operation of radios on the system.</p>
 
+
 ### SetRegion {#RegulatoryRegionConfigurator.SetRegion}
 
 <p>Sets the region.</p>
@@ -44,6 +45,8 @@ service2.SetRegion(&quot;BB&quot;);
 <li>request <code>region</code> the current regulatory region.</li>
 </ul>
 
+
+
 #### Request {#RegulatoryRegionConfigurator.SetRegion_Request}
 
 <table>
@@ -62,6 +65,7 @@ service2.SetRegion(&quot;BB&quot;);
 <p>The RegulatoryRegionWatcher protocol provides the mechanism for
 radio subsystems to learn the currently applicable regulatory
 region, and to be notified when that value changes.</p>
+
 
 ### GetRegionUpdate {#RegulatoryRegionWatcher.GetRegionUpdate}
 
@@ -89,6 +93,8 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 <ul>
 <li>response <code>new_region</code> the current regulatory region.</li>
 </ul>
+
+
 
 #### Request {#RegulatoryRegionWatcher.GetRegionUpdate_Request}
 
@@ -134,6 +140,8 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 <ul>
 <li>response <code>new_region</code> the current regulatory region.</li>
 </ul>
+
+
 
 #### Request {#RegulatoryRegionWatcher.GetUpdate_Request}
 

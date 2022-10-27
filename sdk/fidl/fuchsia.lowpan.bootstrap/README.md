@@ -14,6 +14,7 @@
 an existing Thread implementation to ensure continuity of the Thread network and
 other thread settings.</p>
 
+
 ### ImportSettings {#Thread.ImportSettings}
 
 <p>Import a json data file containing the Thread configuration as created by
@@ -44,6 +45,8 @@ Keys are simply decimal representation of uint16_t keys in double quotes.</p>
 <p>Settings are guaranteed to have been persisted upon successful
 completion of this call. The channel will be closed if importing
 settings fail.</p>
+
+
 
 #### Request {#Thread.ImportSettings_Request}
 

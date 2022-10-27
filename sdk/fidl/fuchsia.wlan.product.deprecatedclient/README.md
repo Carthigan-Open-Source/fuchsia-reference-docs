@@ -12,9 +12,12 @@
 *Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=32)*
 <p>Allows legacy interactions with a WLAN client interface.</p>
 
+
 ### Status {#DeprecatedClient.Status}
 
 <p>Queries the status of the most recently discovered WLAN client interface.</p>
+
+
 
 #### Request {#DeprecatedClient.Status_Request}
 

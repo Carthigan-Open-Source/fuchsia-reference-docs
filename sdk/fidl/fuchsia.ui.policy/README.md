@@ -12,12 +12,15 @@
 *Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=10)*
 <p>Service for exposing state and events of devices, such as media buttons.</p>
 
+
 ### RegisterListener {#DeviceListenerRegistry.RegisterListener}
 
 <p>Registers a listener to receive media button related events, such as
 changes from volume buttons and mute switches.
 On registration, the <code>listener</code> receives the last media button event that
 occurred, if one exists, and all media button events going forward.</p>
+
+
 
 #### Request {#DeviceListenerRegistry.RegisterListener_Request}
 
@@ -41,6 +44,8 @@ occurred, if one exists, and all media button events going forward.</p>
 <p>Registers a listener to receive media button related events, such as
 changes from volume buttons and mute switches.</p>
 <p><b>DEPRECATED </b>- Use RegisterListener() </p>
+
+
 #### Request {#DeviceListenerRegistry.RegisterMediaButtonsListener_Request}
 
 <table>
@@ -67,6 +72,7 @@ minimum value is applied to a display; it is best effort.</p>
 manipulate display backlight functionality.</p>
 <p>Reference. Related to fuchsia.hardware.display.Controller.</p>
 
+
 ### SetMinimumRgb {#DisplayBacklight.SetMinimumRgb}
 
 <p>Submits a new minimum color channel value for display backlight.</p>
@@ -75,6 +81,8 @@ minimum value M, each color channel's range will be limited to [M, 255].</p>
 <p>Flow control: The caller is allowed at most one in-flight
 |SetMinimumRgb| at at time. Subsequent calls must wait until the
 acknowledgment returns. Non-compliance results in channel closure.</p>
+
+
 
 #### Request {#DisplayBacklight.SetMinimumRgb_Request}
 
@@ -99,7 +107,10 @@ acknowledgment returns. Non-compliance results in channel closure.</p>
 will consume this listener interface and call <code>OnMediaButtonsEvent</code> when the
 registered media buttons event occurs.</p>
 
+
 ### OnEvent {#MediaButtonsListener.OnEvent}
+
+
 
 
 #### Request {#MediaButtonsListener.OnEvent_Request}
@@ -122,6 +133,8 @@ registered media buttons event occurs.</p>
 ### OnMediaButtonsEvent {#MediaButtonsListener.OnMediaButtonsEvent}
 
 <p><b>DEPRECATED </b>- Use OnEvent() </p>
+
+
 #### Request {#MediaButtonsListener.OnMediaButtonsEvent_Request}
 
 <table>
@@ -140,7 +153,10 @@ registered media buttons event occurs.</p>
 <p><code>Presentation.CapturePointerEvent</code> will consume this listener interface and
 call <code>OnEvent</code> when a pointer event occurs.</p>
 
+
 ### OnPointerEvent {#PointerCaptureListenerHACK.OnPointerEvent}
+
+
 
 
 #### Request {#PointerCaptureListenerHACK.OnPointerEvent_Request}
@@ -161,9 +177,12 @@ call <code>OnEvent</code> when a pointer event occurs.</p>
 <p>Allows clients of Presenter.Present() to control a presentation.
 Experimental.</p>
 
+
 ### CapturePointerEventsHACK {#Presentation.CapturePointerEventsHACK}
 
 <p>This call exists so that base shell can capture pointer events.</p>
+
+
 
 #### Request {#Presentation.CapturePointerEventsHACK_Request}
 
@@ -184,12 +203,15 @@ Experimental.</p>
 added to a view tree, leaving any window management concerns up to the
 discretion of the presenter implementation.</p>
 
+
 ### PresentOrReplaceView {#Presenter.PresentOrReplaceView}
 
 <p>Request that the View's contents be displayed on the screen as a <code>Presentation</code>.
 Destroys any existing presentations and replaces them with the new one.
 This is true whether the existing view was created by a call to
 PresentView, PresentOrReplaceView or PresentOrReplaceView2.</p>
+
+
 
 #### Request {#Presenter.PresentOrReplaceView_Request}
 
@@ -211,6 +233,8 @@ PresentView, PresentOrReplaceView or PresentOrReplaceView2.</p>
 
 
 ### PresentOrReplaceView2 {#Presenter.PresentOrReplaceView2}
+
+
 
 
 #### Request {#Presenter.PresentOrReplaceView2_Request}
@@ -243,6 +267,8 @@ PresentView, PresentOrReplaceView or PresentOrReplaceView2.</p>
 <p>Request that the View's contents be displayed on the screen as a <code>Presentation</code>.
 Each call to <code>PresentView</code> creates a new <code>Presentation</code>. Having more than one simultaneous
 <code>Presentation</code> (i.e. calling <code>PresentView</code> more than once) is not allowed and will result</p>
+
+
 
 #### Request {#Presenter.PresentView_Request}
 

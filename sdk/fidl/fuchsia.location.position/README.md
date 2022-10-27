@@ -15,9 +15,12 @@
 of this service are expected to be subject to different power and privacy
 controls than more general location services.</p>
 
+
 ### GetCurrent {#EmergencyProvider.GetCurrent}
 
 <p>Returns the current position, if available.</p>
+
+
 
 #### Request {#EmergencyProvider.GetCurrent_Request}
 

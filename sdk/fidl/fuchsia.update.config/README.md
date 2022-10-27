@@ -12,12 +12,15 @@
 *Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=28)*
 <p>The state of the update system's opt-out functionality.</p>
 
+
 ### Get {#OptOut.Get}
 
 <p>Gets the current update opt-out status.</p>
 <ul>
 <li>response <code>value</code> The user's current opt-out preference.</li>
 </ul>
+
+
 
 #### Request {#OptOut.Get_Request}
 
@@ -40,6 +43,7 @@
 *Defined in [fuchsia.update.config/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.config/config.fidl;l=40)*
 <p>Management for the state of the update system's opt-out functionality.</p>
 
+
 ### Set {#OptOutAdmin.Set}
 
 <p>Sets the update opt-out preference to <code>value</code>.</p>
@@ -49,6 +53,8 @@
 <ul>
 <li>error Any error encountered while persisting the new setting.</li>
 </ul>
+
+
 
 #### Request {#OptOutAdmin.Set_Request}
 

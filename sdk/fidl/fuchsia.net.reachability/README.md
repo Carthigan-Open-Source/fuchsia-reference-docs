@@ -12,6 +12,7 @@
 *Defined in [fuchsia.net.reachability/reachability.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.reachability/reachability.fidl;l=9)*
 <p>Provides snapshots of reachability state.</p>
 
+
 ### SetOptions {#Monitor.SetOptions}
 
 <p>Controls verbosity of results returned from calls to <a class='link' href='#Watch'>Watch</a>. If
@@ -21,6 +22,8 @@ over the channel.</p>
 invoked will result in closing the channel. If this method is not
 called before calling <a class='link' href='#Watch'>Watch</a>, <a class='link' href='#Snapshot'>Snapshot</a> responses will not be
 modified.</p>
+
+
 
 #### Request {#Monitor.SetOptions_Request}
 
@@ -51,6 +54,8 @@ closing the channel.</p>
 <ul>
 <li>response a snapshot of current system reachability state.</li>
 </ul>
+
+
 
 #### Request {#Monitor.Watch_Request}
 

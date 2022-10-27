@@ -13,10 +13,13 @@
 *Defined in [fuchsia.location.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.sensor/sensor.fidl;l=12)*
 <p>Passively accepts WLAN scan results.</p>
 
+
 ### ReportCurrentStations {#WlanBaseStationWatcher.ReportCurrentStations}
 
 <p>Provides a handle with which to enumerate the stations currently visible
 to the device.</p>
+
+
 
 #### Request {#WlanBaseStationWatcher.ReportCurrentStations_Request}
 

@@ -12,11 +12,14 @@
 *Defined in [fuchsia.ui.gfx/pose_buffer_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/pose_buffer_provider.fidl;l=10)*
 <p>A minimal fidl interface to allow sourcing the contents of a PoseBuffer from another service.</p>
 
+
 ### SetPoseBuffer {#PoseBufferProvider.SetPoseBuffer}
 
 <p>Sets the PoseBuffer and the parameters PoseBufferProvider will use to fill that PoseBuffer.
 Setting this when it is already set will replace the previously set parameters with the new
 parameters, which will release the provider's reference to the buffer.</p>
+
+
 
 #### Request {#PoseBufferProvider.SetPoseBuffer_Request}
 
@@ -52,7 +55,10 @@ parameters, which will release the provider's reference to the buffer.</p>
 ## SnapshotCallbackDEPRECATED {#SnapshotCallbackDEPRECATED}
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/commands.fidl;l=407)*
 
+
 ### OnData {#SnapshotCallbackDEPRECATED.OnData}
+
+
 
 
 #### Request {#SnapshotCallbackDEPRECATED.OnData_Request}

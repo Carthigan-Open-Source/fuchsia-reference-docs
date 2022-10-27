@@ -16,6 +16,7 @@ unable to upload events, it will try persisting them for later re-upload.
 For similar behavior, see Chromium's MetricsService:
 https://chromium.googlesource.com/chromium/src.git/+/HEAD/components/metrics/metrics_service.cc</p>
 
+
 ### OnCloseSoon {#MetricsRecorder.OnCloseSoon}
 
 <p>Indicates that this service will close all connections soon. Upon
@@ -23,6 +24,8 @@ receiving this event, each client should call Record() once for any
 available metrics and close its connection to this sevice. Otherwise,
 this service will close all incoming connections after a predefined
 timeout starting from the moment it broadcasts this event.</p>
+
+
 
 
 #### Response {#MetricsRecorder.OnCloseSoon_Response}
@@ -35,6 +38,8 @@ timeout starting from the moment it broadcasts this event.</p>
 provided metrics are successfully processed by the service. Clients
 should wait for a completion callback before sending subsequent Record()
 requests.</p>
+
+
 
 #### Request {#MetricsRecorder.Record_Request}
 

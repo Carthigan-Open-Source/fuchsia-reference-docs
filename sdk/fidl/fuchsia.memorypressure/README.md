@@ -12,6 +12,7 @@
 *Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=47)*
 <p>Registration protocol</p>
 
+
 ### RegisterWatcher {#Provider.RegisterWatcher}
 
 <p>Used to register for memory pressure level changes.
@@ -25,6 +26,8 @@ A low client count will help minimize system churn due to a large number of
 memory pressure messages in transit at the same time.
 Also, the more context a job has, the better equipped it will be to react to
 memory pressure by controlling the behavior of children jobs in its tree.</p>
+
+
 
 #### Request {#Provider.RegisterWatcher_Request}
 
@@ -43,6 +46,7 @@ memory pressure by controlling the behavior of children jobs in its tree.</p>
 *Defined in [fuchsia.memorypressure/memorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=68)*
 <p>Watcher protocol
 To be implemented by clients who wish to be notified on memory pressure level changes.</p>
+
 
 ### OnLevelChanged {#Watcher.OnLevelChanged}
 
@@ -81,6 +85,8 @@ same pressure level, particularly CRITICAL, to indicate that further action
 needs to be taken.</p>
 </li>
 </ol>
+
+
 
 #### Request {#Watcher.OnLevelChanged_Request}
 

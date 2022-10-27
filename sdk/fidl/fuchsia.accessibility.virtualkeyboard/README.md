@@ -24,11 +24,14 @@ For example, a11y_manager.</li>
 it (the protocol consumer) should retry <code>Registry.Register()</code>, applying
 back-off logic to avoid tight loops.</p>
 
+
 ### OnVisibilityChanged {#Listener.OnVisibilityChanged}
 
 <p>Informs the <code>Listener</code> of a change in keyboard visibility.</p>
 <p>Consumers of this protocol should wait for each call to be acknowledged
 before calling again, to avoid queueing large numbers of updates.</p>
+
+
 
 #### Request {#Listener.OnVisibilityChanged_Request}
 
@@ -61,6 +64,7 @@ For example, a11y_manager.</li>
 <li>Consumed by components which provide a GUI affordance for text input.</li>
 </ul>
 
+
 ### Register {#Registry.Register}
 
 <p>Registers the <code>View</code> referenced by <code>view_ref</code> as a <code>View</code>
@@ -83,6 +87,8 @@ allowed (e.g. only allowing a single registration at a time).</li>
 or when the <code>ViewRef</code> receives <code>ZX_EVENTPAIR_PEER_CLOSED</code>, the
 implementer should dispose of <code>listener</code>.</li>
 </ul>
+
+
 
 #### Request {#Registry.Register_Request}
 

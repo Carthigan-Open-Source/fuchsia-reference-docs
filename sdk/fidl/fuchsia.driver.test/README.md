@@ -13,12 +13,15 @@
 <p>This protocol is for the DriverTestRealm. It is an integration test
 framework for drivers.</p>
 
+
 ### Start {#Realm.Start}
 
 <p>Start the realm. Calling this will cause DriverTestRealm to start
 servicing other protocols (like /dev/). <code>args</code> is used to configure
 the DriverTestRealm.
 Calling <code>Start</code> while the realm is already started will return ZX_ERR_ALREADY_BOUND.</p>
+
+
 
 #### Request {#Realm.Start_Request}
 

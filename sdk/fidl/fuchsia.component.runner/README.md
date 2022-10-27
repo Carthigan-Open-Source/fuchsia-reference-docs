@@ -65,6 +65,7 @@ failures by terminating the component runner's job to ensure system
 stability.</li>
 </ul>
 
+
 ### Kill {#ComponentController.Kill}
 
 <p>Stop this component instance immediately.</p>
@@ -74,6 +75,8 @@ closes, component manager considers this component instance to be
 Stopped and the component's namespace will be torn down.</p>
 <p>In some cases Kill() may be issued before Stop(), but that is not
 guaranteed.</p>
+
+
 
 #### Request {#ComponentController.Kill_Request}
 
@@ -87,6 +90,8 @@ guaranteed.</p>
 component is publishing diagnostics about the runtime of the
 component. The component manager may optionally expose this data
 to clients.</p>
+
+
 
 
 #### Response {#ComponentController.OnPublishDiagnostics_Response}
@@ -109,6 +114,8 @@ connection with an epitaph. After the connection
 closes, component manager considers this component instance to be
 Stopped and the component's namespace will be torn down.</p>
 
+
+
 #### Request {#ComponentController.Stop_Request}
 
 &lt;EMPTY&gt;
@@ -122,6 +129,7 @@ environment for other components.</p>
 <p>Note: The component manager is the only intended direct client of this
 interface.</p>
 
+
 ### Start {#ComponentRunner.Start}
 
 <p>Start running a component instance described by <code>start_info</code>.</p>
@@ -131,6 +139,8 @@ lifetime of the newly started component instance.</p>
 protocol. In the event of an error, the runner must ensure that
 resources are cleaned up.</p>
 <p>Errors:</p>
+
+
 
 #### Request {#ComponentRunner.Start_Request}
 

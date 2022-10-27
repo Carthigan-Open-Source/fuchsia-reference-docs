@@ -18,6 +18,7 @@ keys to decrypt the source.</p>
 <p><a class='link' href='#W3C Encrypted Media Extensions'>W3C Encrypted Media Extensions</a>:
 https://www.w3.org/TR/encrypted-media</p>
 
+
 ### AddDataStore {#ClearKey.AddDataStore}
 
 <p>Adds a client data store to the <code>KeySystem</code>.</p>
@@ -34,6 +35,8 @@ added <code>data_store_id</code> and the server should close the channel.</li>
 <li>request <code>data_store_params</code> the parameters to be used for this data
 store.</li>
 </ul>
+
+
 
 #### Request {#ClearKey.AddDataStore_Request}
 
@@ -86,6 +89,8 @@ the server should close the <code>cdm</code>.</p>
 <li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
 </ul>
 
+
+
 #### Request {#ClearKey.CreateContentDecryptionModule2_Request}
 
 <table>
@@ -118,6 +123,8 @@ store to be removed. It is invalid for the client to provide
 been added or has been previously destroyed.</li>
 </ul>
 
+
+
 #### Request {#ClearKey.DestroyDataStoreAndConfirm_Request}
 
 <table>
@@ -146,6 +153,8 @@ whether it requires client-provided data stores to operate.</p>
 implementation.</li>
 </ul>
 
+
+
 #### Request {#ClearKey.GetProperties_Request}
 
 &lt;EMPTY&gt;
@@ -172,6 +181,7 @@ keys.</p>
 <p>From an EME client's perspective, this protocol has a 1:1 relationship with
 the MediaKeys object.</p>
 
+
 ### CreateDecryptor {#ContentDecryptionModule.CreateDecryptor}
 
 <p>Creates a Decryptor <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a> to be used to
@@ -183,6 +193,8 @@ the active sessions for this <a class='link' href='#ContentDecryptionModule'>Con
 <li>request <code>decryptor</code> the server endpoint of the
 <code>fuchsia.media/StreamProcessor</code>.</li>
 </ul>
+
+
 
 #### Request {#ContentDecryptionModule.CreateDecryptor_Request}
 
@@ -221,6 +233,8 @@ immediately close the <code>license_session</code>.</p>
 <li>response <code>session_id</code> an identifier that can be used to reload the
 session later (if persistent).</li>
 </ul>
+
+
 
 #### Request {#ContentDecryptionModule.CreateLicenseSession_Request}
 
@@ -269,6 +283,8 @@ such as &quot;1.2&quot; or &quot;2.0&quot;.</li>
 hypothetical key would be for this device if one could be licensed.</li>
 </ul>
 
+
+
 #### Request {#ContentDecryptionModule.GetKeyStatusForHdcpVersion_Request}
 
 <table>
@@ -307,6 +323,8 @@ prior to license arrival, it should also report
 schemes.</li>
 </ul>
 
+
+
 #### Request {#ContentDecryptionModule.GetSupportedEncryptionSchemes_Request}
 
 &lt;EMPTY&gt;
@@ -334,6 +352,8 @@ loaded from storage.</li>
 <li>request <code>license_session</code> the server endpoint of the
 <a class='link' href='#LicenseSession'>LicenseSession</a>.</li>
 </ul>
+
+
 
 #### Request {#ContentDecryptionModule.LoadLicenseSession_Request}
 
@@ -373,6 +393,8 @@ event should still be sent to notify the client that it can create
 <code>LicenseSession</code>s.</p>
 
 
+
+
 #### Response {#ContentDecryptionModule.OnProvisioned_Response}
 
 &lt;EMPTY&gt;
@@ -386,6 +408,8 @@ event should still be sent to notify the client that it can create
 <ul>
 <li>error an <a class='link' href='#Error'>Error</a> indicating the reason for failure.</li>
 </ul>
+
+
 
 #### Request {#ContentDecryptionModule.SetServerCertificate_Request}
 
@@ -415,6 +439,7 @@ event should still be sent to notify the client that it can create
 ## KeySystem {#KeySystem}
 *Defined in [fuchsia.media.drm/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/services.fidl;l=12)*
 
+
 ### AddDataStore {#KeySystem.AddDataStore}
 
 <p>Adds a client data store to the <code>KeySystem</code>.</p>
@@ -431,6 +456,8 @@ added <code>data_store_id</code> and the server should close the channel.</li>
 <li>request <code>data_store_params</code> the parameters to be used for this data
 store.</li>
 </ul>
+
+
 
 #### Request {#KeySystem.AddDataStore_Request}
 
@@ -483,6 +510,8 @@ the server should close the <code>cdm</code>.</p>
 <li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
 </ul>
 
+
+
 #### Request {#KeySystem.CreateContentDecryptionModule2_Request}
 
 <table>
@@ -515,6 +544,8 @@ store to be removed. It is invalid for the client to provide
 been added or has been previously destroyed.</li>
 </ul>
 
+
+
 #### Request {#KeySystem.DestroyDataStoreAndConfirm_Request}
 
 <table>
@@ -543,6 +574,8 @@ whether it requires client-provided data stores to operate.</p>
 implementation.</li>
 </ul>
 
+
+
 #### Request {#KeySystem.GetProperties_Request}
 
 &lt;EMPTY&gt;
@@ -567,6 +600,7 @@ media license and the encryption keys associated with it.</p>
 <p>If the client closes the <code>LicenseSession</code>, any derived Decryptors will also
 be closed as the encryption keys will no longer be maintained.</p>
 
+
 ### CreateDecryptor {#LicenseSession.CreateDecryptor}
 
 <p>Creates a Decryptor <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a> to be used to
@@ -578,6 +612,8 @@ keys maintained by this <a class='link' href='#LicenseSession'>LicenseSession</a
 <li>request <code>decryptor</code> the server endpoint of the
 <code>fuchsia.media/StreamProcessor</code>.</li>
 </ul>
+
+
 
 #### Request {#LicenseSession.CreateDecryptor_Request}
 
@@ -616,6 +652,8 @@ the <code>LicenseSession</code> channel.</p>
 <li>error an <a class='link' href='#Error'>Error</a> indicating the reason for failure.</li>
 </ul>
 
+
+
 #### Request {#LicenseSession.GenerateLicenseRelease_Request}
 
 &lt;EMPTY&gt;
@@ -646,6 +684,8 @@ be sent to the license server.</p>
 <ul>
 <li>error an <a class='link' href='#Error'>Error</a> indicating the reason for failure.</li>
 </ul>
+
+
 
 #### Request {#LicenseSession.GenerateLicenseRequest_Request}
 
@@ -683,6 +723,8 @@ expiration, renewal, or load of a persistent license session.</p>
 </ul>
 
 
+
+
 #### Response {#LicenseSession.OnKeyStatesChanged_Response}
 
 <table>
@@ -706,6 +748,8 @@ should send to the license server.</li>
 </ul>
 
 
+
+
 #### Response {#LicenseSession.OnLicenseMessageGenerated_Response}
 
 <table>
@@ -724,6 +768,8 @@ should send to the license server.</li>
 <p>This is always the first message sent by the <code>LicenseSession</code>.</p>
 
 
+
+
 #### Response {#LicenseSession.OnReady_Response}
 
 &lt;EMPTY&gt;
@@ -740,6 +786,8 @@ state of the <code>LicenseSession</code>.</li>
 <ul>
 <li>error an <a class='link' href='#Error'>Error</a> indicating the reason for failure.</li>
 </ul>
+
+
 
 #### Request {#LicenseSession.ProcessLicenseResponse_Request}
 
@@ -772,6 +820,7 @@ state of the <code>LicenseSession</code>.</li>
 <p>If the client closes the <code>PlayReady</code> channel, derived
 <code>ContentDecryptionModule</code>s will remain active.</p>
 
+
 ### AddDataStore {#PlayReady.AddDataStore}
 
 <p>Adds a client data store to the <code>KeySystem</code>.</p>
@@ -788,6 +837,8 @@ added <code>data_store_id</code> and the server should close the channel.</li>
 <li>request <code>data_store_params</code> the parameters to be used for this data
 store.</li>
 </ul>
+
+
 
 #### Request {#PlayReady.AddDataStore_Request}
 
@@ -840,6 +891,8 @@ the server should close the <code>cdm</code>.</p>
 <li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
 </ul>
 
+
+
 #### Request {#PlayReady.CreateContentDecryptionModule2_Request}
 
 <table>
@@ -872,6 +925,8 @@ store to be removed. It is invalid for the client to provide
 been added or has been previously destroyed.</li>
 </ul>
 
+
+
 #### Request {#PlayReady.DestroyDataStoreAndConfirm_Request}
 
 <table>
@@ -900,6 +955,8 @@ whether it requires client-provided data stores to operate.</p>
 implementation.</li>
 </ul>
 
+
+
 #### Request {#PlayReady.GetProperties_Request}
 
 &lt;EMPTY&gt;
@@ -927,6 +984,7 @@ individual content provider.</p>
 <p>DRM systems use the <a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a> to fetch the provisioning when
 the system determines that it is needed.</p>
 
+
 ### Fetch {#ProvisioningFetcher.Fetch}
 
 <p>Fetches provisioning from a server.</p>
@@ -939,6 +997,8 @@ a provisioning server.</li>
 <li>response <code>response</code> a <a class='link' href='#ProvisioningResponse'>ProvisioningResponse</a> message from the
 provisioning server.</li>
 </ul>
+
+
 
 #### Request {#ProvisioningFetcher.Fetch_Request}
 
@@ -971,6 +1031,7 @@ provisioning server.</li>
 <p>If the client closes the <code>Widevine</code> channel, derived
 <code>ContentDecryptionModule</code>s will remain active.</p>
 
+
 ### AddDataStore {#Widevine.AddDataStore}
 
 <p>Adds a client data store to the <code>KeySystem</code>.</p>
@@ -987,6 +1048,8 @@ added <code>data_store_id</code> and the server should close the channel.</li>
 <li>request <code>data_store_params</code> the parameters to be used for this data
 store.</li>
 </ul>
+
+
 
 #### Request {#Widevine.AddDataStore_Request}
 
@@ -1039,6 +1102,8 @@ the server should close the <code>cdm</code>.</p>
 <li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
 </ul>
 
+
+
 #### Request {#Widevine.CreateContentDecryptionModule2_Request}
 
 <table>
@@ -1071,6 +1136,8 @@ store to be removed. It is invalid for the client to provide
 been added or has been previously destroyed.</li>
 </ul>
 
+
+
 #### Request {#Widevine.DestroyDataStoreAndConfirm_Request}
 
 <table>
@@ -1098,6 +1165,8 @@ whether it requires client-provided data stores to operate.</p>
 <li>response <code>properties</code> the properties of the <code>KeySystem</code>
 implementation.</li>
 </ul>
+
+
 
 #### Request {#Widevine.GetProperties_Request}
 

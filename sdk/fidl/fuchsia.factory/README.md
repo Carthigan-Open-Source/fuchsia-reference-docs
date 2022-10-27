@@ -11,7 +11,10 @@
 ## AlphaFactoryStoreProvider {#AlphaFactoryStoreProvider}
 *Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=67)*
 
+
 ### GetFactoryStore {#AlphaFactoryStoreProvider.GetFactoryStore}
+
+
 
 
 #### Request {#AlphaFactoryStoreProvider.GetFactoryStore_Request}
@@ -33,7 +36,10 @@
 Cast-specific factory data: public certificates and keys for
 authentication with Cast servers.</p>
 
+
 ### GetFactoryStore {#CastCredentialsFactoryStoreProvider.GetFactoryStore}
+
+
 
 
 #### Request {#CastCredentialsFactoryStoreProvider.GetFactoryStore_Request}
@@ -58,7 +64,10 @@ surfaced by a component that implements FactoryStoreProvider (or any
 protocol that depends on it) are expected to be validated for consistency
 before being exposed to clients.</p>
 
+
 ### GetFactoryStore {#FactoryStoreProvider.GetFactoryStore}
+
+
 
 
 #### Request {#FactoryStoreProvider.GetFactoryStore_Request}
@@ -82,7 +91,10 @@ audio files, factory process metadata files, and more. Any raw files not
 covered by other FactoryStoreProviders or methods in fuchsia.hwinfo will
 appear here.</p>
 
+
 ### GetFactoryStore {#MiscFactoryStoreProvider.GetFactoryStore}
+
+
 
 
 #### Request {#MiscFactoryStoreProvider.GetFactoryStore_Request}
@@ -104,7 +116,10 @@ appear here.</p>
 PlayReady-specific factory data: public certificates and keys for
 authentication with PlayReady systems.</p>
 
+
 ### GetFactoryStore {#PlayReadyFactoryStoreProvider.GetFactoryStore}
+
+
 
 
 #### Request {#PlayReadyFactoryStoreProvider.GetFactoryStore_Request}
@@ -126,7 +141,10 @@ authentication with PlayReady systems.</p>
 Weave-specific factory data: public certificates, signing keys, and
 identity files for interoperation with a Weave-based home-area-network.</p>
 
+
 ### GetFactoryStore {#WeaveFactoryStoreProvider.GetFactoryStore}
+
+
 
 
 #### Request {#WeaveFactoryStoreProvider.GetFactoryStore_Request}
@@ -148,7 +166,10 @@ identity files for interoperation with a Weave-based home-area-network.</p>
 Widevine-specific factory data: public certificates and keys for
 authentication with Widevine systems.</p>
 
+
 ### GetFactoryStore {#WidevineFactoryStoreProvider.GetFactoryStore}
+
+
 
 
 #### Request {#WidevineFactoryStoreProvider.GetFactoryStore_Request}

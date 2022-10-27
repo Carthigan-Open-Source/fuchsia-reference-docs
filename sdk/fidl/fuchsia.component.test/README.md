@@ -11,6 +11,7 @@
 ## Builder {#Builder}
 *Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=136)*
 
+
 ### Build {#Builder.Build}
 
 <p>Assembles the realm being constructed and returns the URL for the root
@@ -27,6 +28,8 @@ component implementations.</p>
 <li><code>BUILD_ALREADY_CALLED</code>: The <code>Build</code> function has been called multiple
 times on this channel.</li>
 </ul>
+
+
 
 #### Request {#Builder.Build_Request}
 
@@ -56,6 +59,7 @@ times on this channel.</li>
 ## Realm {#Realm}
 *Defined in [fuchsia.component.test/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.test/realm_builder.fidl;l=355)*
 
+
 ### AddChild {#Realm.AddChild}
 
 <p>Adds a component to the realm.</p>
@@ -73,6 +77,8 @@ package.</li>
 <li><code>BUILD_ALREADY_CALLED</code>: The <code>Builder.Build</code> function has been called
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
+
+
 
 #### Request {#Realm.AddChild_Request}
 
@@ -125,6 +131,8 @@ given name.</li>
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
 
+
+
 #### Request {#Realm.AddChildFromDecl_Request}
 
 <table>
@@ -173,6 +181,8 @@ given name.</li>
 <li><code>BUILD_ALREADY_CALLED</code>: The <code>Builder.Build</code> function has been called
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
+
+
 
 #### Request {#Realm.AddChildRealm_Request}
 
@@ -233,6 +243,8 @@ should be used with <code>AddChild</code> instead of <code>AddLegacyChild</code>
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
 
+
+
 #### Request {#Realm.AddLegacyChild_Request}
 
 <table>
@@ -286,6 +298,8 @@ given name.</li>
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
 
+
+
 #### Request {#Realm.AddLocalChild_Request}
 
 <table>
@@ -335,6 +349,8 @@ involved manifests to fail validation.</li>
 <li><code>BUILD_ALREADY_CALLED</code>: The <code>Builder.Build</code> function has been called
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
+
+
 
 #### Request {#Realm.AddRoute_Request}
 
@@ -394,6 +410,8 @@ an absolute (not-relative) and modern (not legacy) URL.</li>
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
 
+
+
 #### Request {#Realm.GetComponentDecl_Request}
 
 <table>
@@ -428,6 +446,8 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
 
+
+
 #### Request {#Realm.GetRealmDecl_Request}
 
 &lt;EMPTY&gt;
@@ -451,6 +471,8 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 the builder.</p>
 <p>Allows calling <code>SetConfigValue</code> to override packaged configuration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
+
 
 #### Request {#Realm.InitMutableConfigFromPackage_Request}
 
@@ -482,6 +504,8 @@ the builder.</p>
 <p>Use only values provided to the builder for <code>name</code>'s configuration.</p>
 <p>Allows calling <code>SetConfigValue</code> to provide configuration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
+
 
 #### Request {#Realm.InitMutableConfigToEmpty_Request}
 
@@ -519,6 +543,8 @@ contents described in <code>directory_contents</code>.</p>
 <li><code>BUILD_ALREADY_CALLED</code>: The <code>Builder.Build</code> function has been called
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
+
+
 
 #### Request {#Realm.ReadOnlyDirectory_Request}
 
@@ -582,6 +608,8 @@ an absolute (not relative) and modern (not legacy) URL.</li>
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
 
+
+
 #### Request {#Realm.ReplaceComponentDecl_Request}
 
 <table>
@@ -614,6 +642,8 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 </table>
 
 ### ReplaceConfigValue {#Realm.ReplaceConfigValue}
+
+
 
 
 #### Request {#Realm.ReplaceConfigValue_Request}
@@ -663,6 +693,8 @@ for this realm, and thus this <code>Realm</code> channel can no longer be used.<
 for this realm, and thus this <code>Realm</code> channel can no longer be used.</li>
 </ul>
 
+
+
 #### Request {#Realm.ReplaceRealmDecl_Request}
 
 <table>
@@ -702,6 +734,8 @@ The value must conform to all constraints as defined by the schema.</p>
 <li><code>CONFIG_VALUE_INVALID</code>: <code>value</code> does not meet config schema constraints</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+
+
 
 #### Request {#Realm.SetConfigValue_Request}
 
@@ -745,6 +779,7 @@ The value must conform to all constraints as defined by the schema.</p>
 <p>This protocol can be used to instruct the Realm Builder Server to begin
 creating a new realm.</p>
 
+
 ### Create {#RealmBuilderFactory.Create}
 
 <p>Creates a new RealmBuilder. The client end of <code>realm_server_end</code> can be
@@ -752,6 +787,8 @@ used to mutate the realm that is being constructed, by doing things such
 as adding new children to the realm or adding capability routes between
 them. The client end of <code>builder_server_end</code> is used to finalize the
 realm, after which point it can be launched in a collection.</p>
+
+
 
 #### Request {#RealmBuilderFactory.Create_Request}
 
@@ -795,6 +832,8 @@ realm, after which point it can be launched in a collection.</p>
 <p>Identical to <code>Create</code>, but instead of the realm being empty by default
 it contains the contents of the manifest located at <code>relative_url</code>
 within <code>pkg_dir_handle</code>.</p>
+
+
 
 #### Request {#RealmBuilderFactory.CreateFromRelativeUrl_Request}
 

@@ -20,6 +20,7 @@ connection or through other connections.</p>
 specifically F_SETLK, F_SETLKW, and F_GETLK, functionality that code
 running on Fuchsia expects from other operating systems.</p>
 
+
 ### AdvisoryLock {#AdvisoryLocking.AdvisoryLock}
 
 <p>Acquires an advisory lock on the underlying file.</p>
@@ -43,6 +44,8 @@ example, another connection might hold a conflicting lock type.</li>
 <li><code>ZX_ERR_ACCESS_DENIED</code> This connection does not have sufficient rights
 to acquire the given type of lock.</li>
 </ul>
+
+
 
 #### Request {#AdvisoryLocking.AdvisoryLock_Request}
 
@@ -72,6 +75,7 @@ to acquire the given type of lock.</li>
 ## Directory {#Directory}
 *Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=188)*
 
+
 ### AddInotifyFilter {#Directory.AddInotifyFilter}
 
 <p>Adds a new inotify filter for an object relative to this directory object.</p>
@@ -96,6 +100,8 @@ to help the client correlate filter with events on this filter.</p>
 have a different server end of the socket and there will be a single client end per
 inotify instance on inotify init.</li>
 </ul>
+
+
 
 #### Request {#Directory.AddInotifyFilter_Request}
 
@@ -156,6 +162,8 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
+
+
 #### Request {#Directory.AdvisoryLock_Request}
 
 <table>
@@ -200,6 +208,8 @@ Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the righ
 It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
 <code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
 
+
+
 #### Request {#Directory.Clone_Request}
 
 <table>
@@ -229,6 +239,8 @@ regardless of status and without sending an epitaph.</p>
 to calling <code>Close</code> without knowing when the close has completed or its
 status.</p>
 
+
+
 #### Request {#Directory.Close_Request}
 
 &lt;EMPTY&gt;
@@ -252,6 +264,8 @@ status.</p>
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 <p><b>DEPRECATED </b>- replaced by fuchsia.unknown/Queryable.Query</p>
+
+
 #### Request {#Directory.DescribeDeprecated_Request}
 
 &lt;EMPTY&gt;
@@ -276,6 +290,8 @@ starting at seek offset 0.</p>
 <p>This method requires the <a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a> right. If this right is
 absent, <code>iterator</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</code> epitaph.</p>
 
+
+
 #### Request {#Directory.Enumerate_Request}
 
 <table>
@@ -299,6 +315,8 @@ absent, <code>iterator</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Directory.GetAttr_Request}
 
@@ -339,6 +357,8 @@ should not return more than necessary.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
 
+
+
 #### Request {#Directory.GetAttributes_Request}
 
 <table>
@@ -369,6 +389,8 @@ should not return more than necessary.</li>
 <p>Acquires information about the connection.</p>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#Directory.GetConnectionInfo_Request}
 
 &lt;EMPTY&gt;
@@ -390,6 +412,8 @@ should not return more than necessary.</li>
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Directory.GetFlags_Request}
 
@@ -421,6 +445,8 @@ in time. The token will remain valid for as long as the connection requesting th
 remains open.</p>
 <p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
+
 
 #### Request {#Directory.GetToken_Request}
 
@@ -455,6 +481,8 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
+
 
 #### Request {#Directory.Link_Request}
 
@@ -501,6 +529,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 (the same as would be returned by <code>Describe</code>).</p>
 
 
+
+
 #### Response {#Directory.OnOpen_Response}
 
 <table>
@@ -537,6 +567,8 @@ inherent <code>Describe</code> methods on the specific protocols. It exists as
 an optimization to avoid an additional round trip.</p>
 
 
+
+
 #### Response {#Directory.OnRepresentation_Response}
 
 <table>
@@ -571,6 +603,8 @@ OpenFlags.NOT_DIRECTORY flags, even if an object is not being created. If an obj
 being created, <code>mode</code> is otherwise ignored. If an object is being created and the mode
 type is not set, a directory will be created if OpenFlags.DIRECTORY is set (explicitly or
 implicitly), or otherwise a server chosen object type.</p>
+
+
 
 #### Request {#Directory.Open_Request}
 
@@ -618,6 +652,8 @@ what is allowed.</li>
 <li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
 </ul>
 
+
+
 #### Request {#Directory.Open2_Request}
 
 <table>
@@ -646,6 +682,8 @@ what is allowed.</li>
 ### Query {#Directory.Query}
 
 
+
+
 #### Request {#Directory.Query_Request}
 
 &lt;EMPTY&gt;
@@ -666,6 +704,8 @@ what is allowed.</li>
 ### QueryFilesystem {#Directory.QueryFilesystem}
 
 <p>Query the filesystem for filesystem-specific information.</p>
+
+
 
 #### Request {#Directory.QueryFilesystem_Request}
 
@@ -713,6 +753,8 @@ they will not get split across ReadDirent calls.</p>
 </code></pre>
 <p>This method does not require any rights, since one could always probe for
 directory contents by triggering name conflicts during file creation.</p>
+
+
 
 #### Request {#Directory.ReadDirents_Request}
 
@@ -765,6 +807,8 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 </li>
 </ul>
 
+
+
 #### Request {#Directory.Rename_Request}
 
 <table>
@@ -811,6 +855,8 @@ connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
 </ul>
 
+
+
 #### Request {#Directory.Reopen_Request}
 
 <table>
@@ -835,6 +881,8 @@ corresponding client end right away.</li>
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
+
+
 #### Request {#Directory.Rewind_Request}
 
 &lt;EMPTY&gt;
@@ -857,6 +905,8 @@ corresponding client end right away.</li>
 <p>Updates information about the node.</p>
 <p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
+
 
 #### Request {#Directory.SetAttr_Request}
 
@@ -898,6 +948,8 @@ Supported flags which can be turned on / off:</p>
 </ul>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#Directory.SetFlags_Request}
 
 <table>
@@ -932,6 +984,8 @@ underlying media has persisted the information, nor that any information
 is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Directory.Sync_Request}
 
@@ -976,6 +1030,8 @@ something other than a directory was found.</li>
 <li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
 </ul>
 
+
+
 #### Request {#Directory.Unlink_Request}
 
 <table>
@@ -1016,6 +1072,8 @@ the intent to update the corresponding attribute.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
 
+
+
 #### Request {#Directory.UpdateAttributes_Request}
 
 <table>
@@ -1047,6 +1105,8 @@ the intent to update the corresponding attribute.</li>
 watcher request channel.</p>
 <p>Options must be zero; it is reserved.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
+
+
 
 #### Request {#Directory.Watch_Request}
 
@@ -1089,6 +1149,7 @@ watcher request channel.</p>
 *Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=230)*
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
+
 ### Clone {#Directory1.Clone}
 
 <p>Create another connection to the same remote object.</p>
@@ -1107,6 +1168,8 @@ returns <code>ZX_ERR_ACCESS_DENIED</code>.
 Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
 It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
 <code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
+
+
 
 #### Request {#Directory1.Clone_Request}
 
@@ -1133,6 +1196,8 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 <p><b>DEPRECATED </b>- replaced by fuchsia.unknown/Queryable.Query</p>
+
+
 #### Request {#Directory1.DescribeDeprecated_Request}
 
 &lt;EMPTY&gt;
@@ -1154,6 +1219,8 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Directory1.GetAttr_Request}
 
@@ -1182,6 +1249,8 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Directory1.GetFlags_Request}
 
@@ -1213,6 +1282,8 @@ in time. The token will remain valid for as long as the connection requesting th
 remains open.</p>
 <p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
+
 
 #### Request {#Directory1.GetToken_Request}
 
@@ -1247,6 +1318,8 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
+
 
 #### Request {#Directory1.Link_Request}
 
@@ -1293,6 +1366,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 (the same as would be returned by <code>Describe</code>).</p>
 
 
+
+
 #### Response {#Directory1.OnOpen_Response}
 
 <table>
@@ -1334,6 +1409,8 @@ being created, <code>mode</code> is otherwise ignored. If an object is being cre
 type is not set, a directory will be created if OpenFlags.DIRECTORY is set (explicitly or
 implicitly), or otherwise a server chosen object type.</p>
 
+
+
 #### Request {#Directory1.Open_Request}
 
 <table>
@@ -1368,6 +1445,8 @@ implicitly), or otherwise a server chosen object type.</p>
 ### QueryFilesystem {#Directory1.QueryFilesystem}
 
 <p>Query the filesystem for filesystem-specific information.</p>
+
+
 
 #### Request {#Directory1.QueryFilesystem_Request}
 
@@ -1416,6 +1495,8 @@ they will not get split across ReadDirent calls.</p>
 <p>This method does not require any rights, since one could always probe for
 directory contents by triggering name conflicts during file creation.</p>
 
+
+
 #### Request {#Directory1.ReadDirents_Request}
 
 <table>
@@ -1452,6 +1533,8 @@ directory contents by triggering name conflicts during file creation.</p>
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
 
+
+
 #### Request {#Directory1.Rewind_Request}
 
 &lt;EMPTY&gt;
@@ -1474,6 +1557,8 @@ directory contents by triggering name conflicts during file creation.</p>
 <p>Updates information about the node.</p>
 <p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
+
 
 #### Request {#Directory1.SetAttr_Request}
 
@@ -1515,6 +1600,8 @@ Supported flags which can be turned on / off:</p>
 </ul>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#Directory1.SetFlags_Request}
 
 <table>
@@ -1546,6 +1633,8 @@ Supported flags which can be turned on / off:</p>
 watcher request channel.</p>
 <p>Options must be zero; it is reserved.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
+
+
 
 #### Request {#Directory1.Watch_Request}
 
@@ -1588,6 +1677,7 @@ watcher request channel.</p>
 *Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=49)*
 <p>A <a class='link' href='#Node2'>Node2</a> that is capable of containing other nodes.</p>
 
+
 ### AddInotifyFilter {#Directory2.AddInotifyFilter}
 
 <p>Adds a new inotify filter for an object relative to this directory object.</p>
@@ -1612,6 +1702,8 @@ to help the client correlate filter with events on this filter.</p>
 have a different server end of the socket and there will be a single client end per
 inotify instance on inotify init.</li>
 </ul>
+
+
 
 #### Request {#Directory2.AddInotifyFilter_Request}
 
@@ -1672,6 +1764,8 @@ example, another connection might hold a conflicting lock type.</li>
 to acquire the given type of lock.</li>
 </ul>
 
+
+
 #### Request {#Directory2.AdvisoryLock_Request}
 
 <table>
@@ -1707,6 +1801,8 @@ regardless of status and without sending an epitaph.</p>
 to calling <code>Close</code> without knowing when the close has completed or its
 status.</p>
 
+
+
 #### Request {#Directory2.Close_Request}
 
 &lt;EMPTY&gt;
@@ -1730,6 +1826,8 @@ status.</p>
 starting at seek offset 0.</p>
 <p>This method requires the <a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a> right. If this right is
 absent, <code>iterator</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</code> epitaph.</p>
+
+
 
 #### Request {#Directory2.Enumerate_Request}
 
@@ -1766,6 +1864,8 @@ should not return more than necessary.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
 
+
+
 #### Request {#Directory2.GetAttributes_Request}
 
 <table>
@@ -1795,6 +1895,8 @@ should not return more than necessary.</li>
 
 <p>Acquires information about the connection.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Directory2.GetConnectionInfo_Request}
 
@@ -1831,6 +1933,8 @@ inherent <code>Describe</code> methods on the specific protocols. It exists as
 an optimization to avoid an additional round trip.</p>
 
 
+
+
 #### Response {#Directory2.OnRepresentation_Response}
 
 <table>
@@ -1858,6 +1962,8 @@ what is allowed.</li>
 <li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
 </ul>
 
+
+
 #### Request {#Directory2.Open2_Request}
 
 <table>
@@ -1884,6 +1990,8 @@ what is allowed.</li>
 
 
 ### Query {#Directory2.Query}
+
+
 
 
 #### Request {#Directory2.Query_Request}
@@ -1922,6 +2030,8 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
 <p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> or <code>dst</code> is invalid.</p>
 </li>
 </ul>
+
+
 
 #### Request {#Directory2.Rename_Request}
 
@@ -1969,6 +2079,8 @@ connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
 </ul>
 
+
+
 #### Request {#Directory2.Reopen_Request}
 
 <table>
@@ -1997,6 +2109,8 @@ underlying media has persisted the information, nor that any information
 is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Directory2.Sync_Request}
 
@@ -2041,6 +2155,8 @@ something other than a directory was found.</li>
 <li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
 </ul>
 
+
+
 #### Request {#Directory2.Unlink_Request}
 
 <table>
@@ -2081,6 +2197,8 @@ the intent to update the corresponding attribute.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
 
+
+
 #### Request {#Directory2.UpdateAttributes_Request}
 
 <table>
@@ -2109,6 +2227,7 @@ the intent to update the corresponding attribute.</li>
 ## DirectoryIterator {#DirectoryIterator}
 *Defined in [fuchsia.io/directory2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory2.fidl;l=8)*
 
+
 ### GetNext {#DirectoryIterator.GetNext}
 
 <p>Reads a collection of variably sized directory entries into a buffer.</p>
@@ -2121,6 +2240,8 @@ maximum channel limit.</p>
 will be empty.</p>
 <p>This method does not require any rights, as the rights are checked
 in the <a class='link' href='#Directory.Enumerate'>Directory.Enumerate</a> call.</p>
+
+
 
 #### Request {#DirectoryIterator.GetNext_Request}
 
@@ -2157,11 +2278,13 @@ path to the entry the event is refering to. It will be empty if
 the event isn't referencing a particular entry (e.g. for the
 <code>IDLE</code> event).</p>
 
+
 ## File {#File}
 *Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=54)*
 <p>A <a class='link' href='#Node'>Node</a> which contains a sequence of bytes of definite length.</p>
 <p>NOTE: cloned connections do not share their seek offset with their source
 connection.</p>
+
 
 ### AdvisoryLock {#File.AdvisoryLock}
 
@@ -2186,6 +2309,8 @@ example, another connection might hold a conflicting lock type.</li>
 <li><code>ZX_ERR_ACCESS_DENIED</code> This connection does not have sufficient rights
 to acquire the given type of lock.</li>
 </ul>
+
+
 
 #### Request {#File.AdvisoryLock_Request}
 
@@ -2231,6 +2356,8 @@ Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the righ
 It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
 <code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
 
+
+
 #### Request {#File.Clone_Request}
 
 <table>
@@ -2260,6 +2387,8 @@ regardless of status and without sending an epitaph.</p>
 to calling <code>Close</code> without knowing when the close has completed or its
 status.</p>
 
+
+
 #### Request {#File.Close_Request}
 
 &lt;EMPTY&gt;
@@ -2278,6 +2407,8 @@ status.</p>
 </table>
 
 ### Describe {#File.Describe}
+
+
 
 
 #### Request {#File.Describe_Request}
@@ -2303,6 +2434,8 @@ status.</p>
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 <p><b>DEPRECATED </b>- replaced by fuchsia.unknown/Queryable.Query</p>
+
+
 #### Request {#File.DescribeDeprecated_Request}
 
 &lt;EMPTY&gt;
@@ -2324,6 +2457,8 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#File.GetAttr_Request}
 
@@ -2363,6 +2498,8 @@ should not return more than necessary.</li>
 <li><code>attributes</code> the returned attributes.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
+
+
 
 #### Request {#File.GetAttributes_Request}
 
@@ -2415,6 +2552,8 @@ implementation is free to choose the semantics of the returned VMO.</p>
 <li><a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> if <code>flags</code> includes <a class='link' href='#VmoFlags.EXECUTE'>VmoFlags.EXECUTE</a>.</li>
 </ul>
 
+
+
 #### Request {#File.GetBackingMemory_Request}
 
 <table>
@@ -2445,6 +2584,8 @@ implementation is free to choose the semantics of the returned VMO.</p>
 <p>Acquires information about the connection.</p>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#File.GetConnectionInfo_Request}
 
 &lt;EMPTY&gt;
@@ -2466,6 +2607,8 @@ implementation is free to choose the semantics of the returned VMO.</p>
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#File.GetFlags_Request}
 
@@ -2496,6 +2639,8 @@ implementation is free to choose the semantics of the returned VMO.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
+
+
 
 
 #### Response {#File.OnOpen_Response}
@@ -2534,6 +2679,8 @@ inherent <code>Describe</code> methods on the specific protocols. It exists as
 an optimization to avoid an additional round trip.</p>
 
 
+
+
 #### Response {#File.OnRepresentation_Response}
 
 <table>
@@ -2547,6 +2694,8 @@ an optimization to avoid an additional round trip.</p>
 </table>
 
 ### Query {#File.Query}
+
+
 
 
 #### Request {#File.Query_Request}
@@ -2569,6 +2718,8 @@ an optimization to avoid an additional round trip.</p>
 ### QueryFilesystem {#File.QueryFilesystem}
 
 <p>Query the filesystem for filesystem-specific information.</p>
+
+
 
 #### Request {#File.QueryFilesystem_Request}
 
@@ -2611,6 +2762,8 @@ read access without actually read anything, and return an empty
 </ul>
 <p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 <p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_TRANSFER_SIZE</code>.</p>
+
+
 
 #### Request {#File.Read_Request}
 
@@ -2655,6 +2808,8 @@ read access without actually reading anything, and return an empty
 <p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 <p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_TRANSFER_SIZE</code>.</p>
 
+
+
 #### Request {#File.ReadAt_Request}
 
 <table>
@@ -2695,6 +2850,8 @@ connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
 </ul>
 
+
+
 #### Request {#File.Reopen_Request}
 
 <table>
@@ -2722,6 +2879,8 @@ is discarded.
 If file size is increased by this operation, the extended area appears
 as if it was zeroed.</p>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
+
+
 
 #### Request {#File.Resize_Request}
 
@@ -2762,6 +2921,8 @@ of the file.</li>
 </ul>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#File.Seek_Request}
 
 <table>
@@ -2798,6 +2959,8 @@ of the file.</li>
 <p>Updates information about the node.</p>
 <p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
+
 
 #### Request {#File.SetAttr_Request}
 
@@ -2839,6 +3002,8 @@ Supported flags which can be turned on / off:</p>
 </ul>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#File.SetFlags_Request}
 
 <table>
@@ -2874,6 +3039,8 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#File.Sync_Request}
 
 &lt;EMPTY&gt;
@@ -2899,6 +3066,8 @@ between operations.</p>
 the intent to update the corresponding attribute.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+
+
 
 #### Request {#File.UpdateAttributes_Request}
 
@@ -2952,6 +3121,8 @@ in append mode.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 
+
+
 #### Request {#File.Write_Request}
 
 <table>
@@ -3002,6 +3173,8 @@ successful write of zero bytes.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
 
+
+
 #### Request {#File.WriteAt_Request}
 
 <table>
@@ -3042,8 +3215,10 @@ monitor directories.  When a directory is monitored, inotify will
 return events for the directory itself, and for files inside the
 directory.</p>
 
+
 ## Node {#Node}
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=119)*
+
 
 ### Clone {#Node.Clone}
 
@@ -3063,6 +3238,8 @@ returns <code>ZX_ERR_ACCESS_DENIED</code>.
 Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
 It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
 <code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
+
+
 
 #### Request {#Node.Clone_Request}
 
@@ -3093,6 +3270,8 @@ regardless of status and without sending an epitaph.</p>
 to calling <code>Close</code> without knowing when the close has completed or its
 status.</p>
 
+
+
 #### Request {#Node.Close_Request}
 
 &lt;EMPTY&gt;
@@ -3116,6 +3295,8 @@ status.</p>
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 <p><b>DEPRECATED </b>- replaced by fuchsia.unknown/Queryable.Query</p>
+
+
 #### Request {#Node.DescribeDeprecated_Request}
 
 &lt;EMPTY&gt;
@@ -3137,6 +3318,8 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Node.GetAttr_Request}
 
@@ -3177,6 +3360,8 @@ should not return more than necessary.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
 
+
+
 #### Request {#Node.GetAttributes_Request}
 
 <table>
@@ -3207,6 +3392,8 @@ should not return more than necessary.</li>
 <p>Acquires information about the connection.</p>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#Node.GetConnectionInfo_Request}
 
 &lt;EMPTY&gt;
@@ -3228,6 +3415,8 @@ should not return more than necessary.</li>
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Node.GetFlags_Request}
 
@@ -3258,6 +3447,8 @@ should not return more than necessary.</li>
 <p>Indicates the success or failure of the open operation, and optionally describes the
 object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
 (the same as would be returned by <code>Describe</code>).</p>
+
+
 
 
 #### Response {#Node.OnOpen_Response}
@@ -3296,6 +3487,8 @@ inherent <code>Describe</code> methods on the specific protocols. It exists as
 an optimization to avoid an additional round trip.</p>
 
 
+
+
 #### Response {#Node.OnRepresentation_Response}
 
 <table>
@@ -3309,6 +3502,8 @@ an optimization to avoid an additional round trip.</p>
 </table>
 
 ### Query {#Node.Query}
+
+
 
 
 #### Request {#Node.Query_Request}
@@ -3331,6 +3526,8 @@ an optimization to avoid an additional round trip.</p>
 ### QueryFilesystem {#Node.QueryFilesystem}
 
 <p>Query the filesystem for filesystem-specific information.</p>
+
+
 
 #### Request {#Node.QueryFilesystem_Request}
 
@@ -3364,6 +3561,8 @@ connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
 </ul>
 
+
+
 #### Request {#Node.Reopen_Request}
 
 <table>
@@ -3388,6 +3587,8 @@ corresponding client end right away.</li>
 <p>Updates information about the node.</p>
 <p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
+
 
 #### Request {#Node.SetAttr_Request}
 
@@ -3429,6 +3630,8 @@ Supported flags which can be turned on / off:</p>
 </ul>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#Node.SetFlags_Request}
 
 <table>
@@ -3464,6 +3667,8 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#Node.Sync_Request}
 
 &lt;EMPTY&gt;
@@ -3489,6 +3694,8 @@ between operations.</p>
 the intent to update the corresponding attribute.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+
+
 
 #### Request {#Node.UpdateAttributes_Request}
 
@@ -3519,6 +3726,7 @@ the intent to update the corresponding attribute.</li>
 *Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=125)*
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
+
 ### Clone {#Node1.Clone}
 
 <p>Create another connection to the same remote object.</p>
@@ -3537,6 +3745,8 @@ returns <code>ZX_ERR_ACCESS_DENIED</code>.
 Alternatively, pass <code>OpenFlags.CLONE_SAME_RIGHTS</code> to inherit the rights on the source connection.
 It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together with
 <code>OpenFlags.CLONE_SAME_RIGHTS</code>.</p>
+
+
 
 #### Request {#Node1.Clone_Request}
 
@@ -3563,6 +3773,8 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
 If the <code>Describe</code> operation fails, the connection is closed.</p>
 <p>This method does not require any rights.</p>
 <p><b>DEPRECATED </b>- replaced by fuchsia.unknown/Queryable.Query</p>
+
+
 #### Request {#Node1.DescribeDeprecated_Request}
 
 &lt;EMPTY&gt;
@@ -3584,6 +3796,8 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Node1.GetAttr_Request}
 
@@ -3612,6 +3826,8 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Node1.GetFlags_Request}
 
@@ -3644,6 +3860,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 (the same as would be returned by <code>Describe</code>).</p>
 
 
+
+
 #### Response {#Node1.OnOpen_Response}
 
 <table>
@@ -3665,6 +3883,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 ### QueryFilesystem {#Node1.QueryFilesystem}
 
 <p>Query the filesystem for filesystem-specific information.</p>
+
+
 
 #### Request {#Node1.QueryFilesystem_Request}
 
@@ -3694,6 +3914,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <p>Updates information about the node.</p>
 <p>This method requires following rights: <code>OpenFlags.RIGHT_WRITABLE</code>, otherwise returns
 <code>ZX_ERR_BAD_HANDLE</code>.</p>
+
+
 
 #### Request {#Node1.SetAttr_Request}
 
@@ -3735,6 +3957,8 @@ Supported flags which can be turned on / off:</p>
 </ul>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#Node1.SetFlags_Request}
 
 <table>
@@ -3765,6 +3989,7 @@ Supported flags which can be turned on / off:</p>
 <p>Node defines the minimal protocol for entities which can be accessed
 in a filesystem.</p>
 
+
 ### Close {#Node2.Close}
 
 <p>Terminates the connection.</p>
@@ -3774,6 +3999,8 @@ regardless of status and without sending an epitaph.</p>
 <p>Closing the client end of the channel should be semantically equivalent
 to calling <code>Close</code> without knowing when the close has completed or its
 status.</p>
+
+
 
 #### Request {#Node2.Close_Request}
 
@@ -3808,6 +4035,8 @@ should not return more than necessary.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.GET_ATTRIBUTES'>Rights.GET_ATTRIBUTES</a> right.</p>
 
+
+
 #### Request {#Node2.GetAttributes_Request}
 
 <table>
@@ -3837,6 +4066,8 @@ should not return more than necessary.</li>
 
 <p>Acquires information about the connection.</p>
 <p>This method does not require any rights.</p>
+
+
 
 #### Request {#Node2.GetConnectionInfo_Request}
 
@@ -3873,6 +4104,8 @@ inherent <code>Describe</code> methods on the specific protocols. It exists as
 an optimization to avoid an additional round trip.</p>
 
 
+
+
 #### Response {#Node2.OnRepresentation_Response}
 
 <table>
@@ -3886,6 +4119,8 @@ an optimization to avoid an additional round trip.</p>
 </table>
 
 ### Query {#Node2.Query}
+
+
 
 
 #### Request {#Node2.Query_Request}
@@ -3913,6 +4148,8 @@ an optimization to avoid an additional round trip.</p>
 connection. The caller may proceed to send messages on the
 corresponding client end right away.</li>
 </ul>
+
+
 
 #### Request {#Node2.Reopen_Request}
 
@@ -3943,6 +4180,8 @@ is committed to hardware. Clients may use <code>Sync</code> to ensure ordering
 between operations.</p>
 <p>This method does not require any rights.</p>
 
+
+
 #### Request {#Node2.Sync_Request}
 
 &lt;EMPTY&gt;
@@ -3968,6 +4207,8 @@ between operations.</p>
 the intent to update the corresponding attribute.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.UPDATE_ATTRIBUTES'>Rights.UPDATE_ATTRIBUTES</a> right.</p>
+
+
 
 #### Request {#Node2.UpdateAttributes_Request}
 
@@ -3997,6 +4238,7 @@ the intent to update the corresponding attribute.</li>
 ## Openable {#Openable}
 *Defined in [fuchsia.io/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/directory.fidl;l=194)*
 
+
 ### Open {#Openable.Open}
 
 <p>Opens a new object relative to this directory object.</p>
@@ -4019,6 +4261,8 @@ OpenFlags.NOT_DIRECTORY flags, even if an object is not being created. If an obj
 being created, <code>mode</code> is otherwise ignored. If an object is being created and the mode
 type is not set, a directory will be created if OpenFlags.DIRECTORY is set (explicitly or
 implicitly), or otherwise a server chosen object type.</p>
+
+
 
 #### Request {#Openable.Open_Request}
 
@@ -4054,6 +4298,7 @@ implicitly), or otherwise a server chosen object type.</p>
 ## Readable {#Readable}
 *Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=216)*
 
+
 ### Read {#Readable.Read}
 
 <p>Reads up to 'count' bytes at the seek offset.
@@ -4072,6 +4317,8 @@ read access without actually read anything, and return an empty
 </ul>
 <p>This method requires the <a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> right.</p>
 <p>Returns <code>ZX_ERR_OUT_OF_RANGE</code> if <code>count</code> is greater than <code>MAX_TRANSFER_SIZE</code>.</p>
+
+
 
 #### Request {#Readable.Read_Request}
 
@@ -4101,6 +4348,7 @@ read access without actually read anything, and return an empty
 ## Writable {#Writable}
 *Defined in [fuchsia.io/file2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/file2.fidl;l=243)*
 
+
 ### Write {#Writable.Write}
 
 <p>Writes data at the seek offset.
@@ -4127,6 +4375,8 @@ successful write of zero bytes.  The seek offset is still updated if
 in append mode.</li>
 </ul>
 <p>This method requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> right.</p>
+
+
 
 #### Request {#Writable.Write_Request}
 

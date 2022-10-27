@@ -15,6 +15,7 @@ the protocol to stop advertising. If the system internally stops advertising
 for any reason, the protocol will be closed to communicate this to the
 client.</p>
 
+
 ### OnConnected {#AdvertisedPeripheral.OnConnected}
 
 <p>Called when a remote LE central connects to this peripheral when
@@ -36,6 +37,8 @@ connection.</li>
 <li>response An empty response should be sent to acknowledge the
 connection and resume advertising (for flow control).</li>
 </ul>
+
+
 
 #### Request {#AdvertisedPeripheral.OnConnected_Request}
 
@@ -66,8 +69,10 @@ connection and resume advertising (for flow control).</li>
 stop advertising. If the system internally stops advertising for any reason, the handle will be
 closed to communicate this to the client.</p>
 
+
 ## Central {#Central}
 *Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=93)*
+
 
 ### Connect {#Central.Connect}
 
@@ -91,6 +96,8 @@ Connection should be used.
 connection.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
 
 #### Request {#Central.Connect_Request}
 
@@ -125,6 +132,8 @@ Returns the status of the operation in <code>status</code>.</p>
 role procedures. On failure, <code>gatt_client</code> will be closed and <code>status</code> will
 indicate an error.</p>
 <p><b>DEPRECATED </b>- Use Connect instead</p>
+
+
 #### Request {#Central.ConnectPeripheral_Request}
 
 <table>
@@ -166,6 +175,8 @@ indicate an error.</p>
 
 <p>Disconnects this Central's connection to the peripheral with the given identifier.</p>
 <p><b>DEPRECATED </b></p>
+
+
 #### Request {#Central.DisconnectPeripheral_Request}
 
 <table>
@@ -198,6 +209,8 @@ indicate an error.</p>
 connection, and/or bonding procedures based on its unique identifier. Returns null if
 <code>identifier</code> is not recognized.</p>
 <p><b>DEPRECATED </b></p>
+
+
 #### Request {#Central.GetPeripheral_Request}
 
 <table>
@@ -230,6 +243,8 @@ and/or bonding procedures. The results can be filtered based on service UUIDs th
 be present on the peripheral.</p>
 <p>This method only returns peripherals (i.e. connectable devices).</p>
 <p><b>DEPRECATED </b></p>
+
+
 #### Request {#Central.GetPeripherals_Request}
 
 <table>
@@ -262,6 +277,8 @@ contains the received signal strength of the advertising packet that generated t
 available.</p>
 <p><b>DEPRECATED </b></p>
 
+
+
 #### Response {#Central.OnDeviceDiscovered_Response}
 
 <table>
@@ -278,6 +295,8 @@ available.</p>
 
 <p>Called when this Central's connection to a peripheral with the given identifier is terminated.</p>
 <p><b>DEPRECATED </b></p>
+
+
 
 #### Response {#Central.OnPeripheralDisconnected_Response}
 
@@ -296,6 +315,8 @@ available.</p>
 <p>Called when the scan state changes, e.g. when a scan session terminates due to a call to
 Central.StopScan() or another unexpected condition.</p>
 <p><b>DEPRECATED </b></p>
+
+
 
 #### Response {#Central.OnScanStateChanged_Response}
 
@@ -339,6 +360,8 @@ protocol is only allowed 1 active scan.</li>
 started.</li>
 </ul>
 
+
+
 #### Request {#Central.Scan_Request}
 
 <table>
@@ -372,6 +395,8 @@ will be notified for all discoverable devices that are found. This is not recomm
 should generally filter results by at least one of <code>filter.service_uuids</code>,
 <code>filter.service_data</code>, and/or <code>filter.manufacturer_identifier</code>.</p>
 <p><b>DEPRECATED </b>- Use Scan instead</p>
+
+
 #### Request {#Central.StartScan_Request}
 
 <table>
@@ -401,6 +426,8 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 
 <p>Terminate a previously started scan session.</p>
 <p><b>DEPRECATED </b></p>
+
+
 #### Request {#Central.StopScan_Request}
 
 &lt;EMPTY&gt;
@@ -413,12 +440,15 @@ services and establish L2CAP channels.</p>
 <p>This lifetime of this capability is tied to that of the LE connection it represents. Closing the
 channel results in a disconnection if no other clients hold a Connection to the same peer.</p>
 
+
 ### RequestGattClient {#Connection.RequestGattClient}
 
 <p>The following epitaphs may be sent by the server on error:
 + <code>ZX_ERR_ALREADY_BOUND</code>: A Client server has already been bound in this Connection
 protocol. The existing Client should be used.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
+
+
 
 #### Request {#Connection.RequestGattClient_Request}
 
@@ -435,6 +465,7 @@ protocol. The existing Client should be used.</p>
 
 ## Peripheral {#Peripheral}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=114)*
+
 
 ### Advertise {#Peripheral.Advertise}
 
@@ -468,6 +499,8 @@ recommended before calling <code>Advertise</code> again.</li>
 <li>error If an error occurs, <code>advertised_peripheral</code> will be closed and a
 <code>PeripheralError</code> will be returned.</li>
 </ul>
+
+
 
 #### Request {#Peripheral.Advertise_Request}
 
@@ -515,6 +548,8 @@ indicate that the connection to the peer has been lost.</p>
 </ul>
 <p><b>DEPRECATED </b></p>
 
+
+
 #### Response {#Peripheral.OnPeerConnected_Response}
 
 <table>
@@ -556,6 +591,8 @@ advertising will be briefly enabled before it is terminated.</p>
 initiated. In this case the <code>handle</code> will be closed.</li>
 </ul>
 <p><b>DEPRECATED </b></p>
+
+
 #### Request {#Peripheral.StartAdvertising_Request}
 
 <table>
@@ -595,6 +632,7 @@ close the protocol to stop scanning. If a scan is stopped by the system, the
 protocol will be closed with the epitaph <code>CANCELED</code> to communicate this to
 the client.</p>
 
+
 ### Watch {#ScanResultWatcher.Watch}
 
 <p>Returns a list of all LE peers that satisfy the filters indicated in
@@ -607,6 +645,8 @@ will be canceled and the protocol will be closed.</p>
 <li>response <code>updated</code> Peers that were added or updated since the last
 call to Watch().</li>
 </ul>
+
+
 
 #### Request {#ScanResultWatcher.Watch_Request}
 

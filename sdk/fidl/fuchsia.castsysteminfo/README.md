@@ -12,10 +12,13 @@
 *Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=32)*
 <p>Exposes Cast system info, as modeled in the SystemInfo table.</p>
 
+
 ### GetSystemInfo {#Provider.GetSystemInfo}
 
 <p>Retrieves the SystemInfo fields that are generated at first boot and are
 available at startup.</p>
+
+
 
 #### Request {#Provider.GetSystemInfo_Request}
 

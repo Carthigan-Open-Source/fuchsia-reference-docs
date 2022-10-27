@@ -13,7 +13,10 @@
 <p>Routes interaction requests to the application instance identified
 by |session_id|.</p>
 
+
 ### SendInteraction {#InteractionHandler.SendInteraction}
+
+
 
 
 #### Request {#InteractionHandler.SendInteraction_Request}

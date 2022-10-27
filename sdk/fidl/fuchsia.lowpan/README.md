@@ -13,6 +13,7 @@
 <p>Protocol for discovering and resolving LoWPAN interfaces and their
 associated control protocol instances.</p>
 
+
 ### WatchDevices {#DeviceWatcher.WatchDevices}
 
 <p>Observes when devices are added or removed.</p>
@@ -33,6 +34,8 @@ fields, then the client should assume that the original device was
 removed and a new device instance started in its place. However, while
 the client should be able to handle this condition, it should not depend
 on the server will always have this behavior.</p>
+
+
 
 #### Request {#DeviceWatcher.WatchDevices_Request}
 
