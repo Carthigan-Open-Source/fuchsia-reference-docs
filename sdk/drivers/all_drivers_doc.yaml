@@ -1571,6 +1571,17 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - GPIO
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: gpio-init
+  path: //src/devices/gpio/drivers/gpio-init
+  short_description: GPIO init driver
+  supported_system_configurations: []
+- areas:
+  - GPIO
   - Test
   families:
   - generic
