@@ -39,7 +39,7 @@ __Options:__
   -v, --verbose     logs ffx output to stdio according to log level
   --help            display usage information
 
-Global Commands:
+Built-in Commands:
   config            View and switch default and user configurations
   daemon            Interact with/control the ffx daemon
   schema            Print out ffx schema
@@ -87,6 +87,7 @@ Global Commands:
   wlan              Developer tool for manipulating WLAN state.
   storage           Manage Fuchsia Filesystems
 
+Note: There may be more commands available, use `ffx commands` for a complete list.
 See 'ffx <command> help' for more information on a specific command.
 ```
 
