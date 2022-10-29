@@ -50,7 +50,7 @@ improved clarity.</p>
 ### GetElements {#Reader.GetElements}
 
 <p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
+Must return one or more processing elements, or ZX_ERR_NOT_SUPPORTED.</p>
 
 
 
@@ -74,7 +74,7 @@ Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
 ### GetTopologies {#Reader.GetTopologies}
 
 <p>Returns a vector of supported topologies.
-Must return one or more topologies, or ZX_ERR_NOT_SUPORTED.
+Must return one or more topologies, or ZX_ERR_NOT_SUPPORTED.
 If more than one topology is returned, then the client may choose any of the topologies from
 the list with <code>SetTopology</code>.
 If only one topology is returned, then the topology definition is informational only since
@@ -145,7 +145,7 @@ changes from what was most recently reported for that <code>processing_element_i
 ### GetElements {#SignalProcessing.GetElements}
 
 <p>Returns a vector of supported processing elements.
-Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
+Must return one or more processing elements, or ZX_ERR_NOT_SUPPORTED.</p>
 
 
 
@@ -169,7 +169,7 @@ Must return one or more processing elements, or ZX_ERR_NOT_SUPORTED.</p>
 ### GetTopologies {#SignalProcessing.GetTopologies}
 
 <p>Returns a vector of supported topologies.
-Must return one or more topologies, or ZX_ERR_NOT_SUPORTED.
+Must return one or more topologies, or ZX_ERR_NOT_SUPPORTED.
 If more than one topology is returned, then the client may choose any of the topologies from
 the list with <code>SetTopology</code>.
 If only one topology is returned, then the topology definition is informational only since
