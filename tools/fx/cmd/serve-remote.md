@@ -6,7 +6,7 @@ serve from a remote workstation
 usage: fx serve-remote [--no-serve] [--tunnel-ports=NNNN,..] HOSTNAME [REMOTE-PATH]
 
 HOSTNAME     the hostname of the workstation you want to serve from
-REMOTE-PATH  defaults to ~/fuchsia, the path to FUCHSIA_DIR on the remote workstation.
+REMOTE-PATH  defaults to ~/fuchsia. The path on the to FUCHSIA_DIR on the workstation.
 
  --no-serve                    only tunnel, do not start a package server
  --no-check-ssh-keys  do not verify that the default SSH
