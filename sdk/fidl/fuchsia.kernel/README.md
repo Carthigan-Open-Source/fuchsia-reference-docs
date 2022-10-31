@@ -76,7 +76,7 @@ limited to an unspecified rate, but approximately every few seconds).</p>
 
 ### Get {#CpuResource.Get}
 
-<p>Get an info resource handle.</p>
+<p>Get a CPU resource handle.</p>
 
 
 
