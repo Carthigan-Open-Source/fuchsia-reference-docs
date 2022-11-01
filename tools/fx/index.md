@@ -32,7 +32,6 @@ Command | Category | Description
 [cmc](cmd/cmc.md) | [Build](build.md) | Component manifest compiler
 [cp](cmd/cp.md) | [Device management](device_management.md) | copy a file to/from a target device
 [create](cmd/create.md) | [Source tree](source_tree.md) | Scaffold new projects
-[emu](cmd/emu.md) | [Run, inspect and debug](run_inspect_and_debug.md) | start fuchsia in an emulator
 [emu-remote](cmd/emu-remote.md) | [Other](other.md) | Remotely run emulator
 [exec](cmd/exec.md) | [Other](other.md) | read the current build config, then exec
 [fargo](cmd/fargo.md) | [Build](build.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
