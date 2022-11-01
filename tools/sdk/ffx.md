@@ -75,9 +75,8 @@ Built-in Commands:
   scrutiny          Audit the security of Fuchsia
   sdk               Modify or query the installed SDKs
   self-test         Execute the ffx self-test (e2e) suite
-  session           Control the current session. See
-                    https://fuchsia.dev/fuchsia-src/concepts/session/introduction
-                    for details.
+  session           Control the session component. See
+                    https://fuchsia.dev/glossary#session-component.
   setui             Modify and query settings.
   sl4f              Manage the sl4f server
   starnix           Control starnix processes
