@@ -1551,6 +1551,23 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - GPIO
+  families:
+  - axg
+  manufacturer: AMLogic
+  models:
+  - A113
+  - S905D2
+  - T931
+  - S905D3
+  - A311D
+  - A5
+  - A1
+  name: aml-gpio
+  path: //src/devices/gpio/drivers/aml-gpio
+  short_description: AMLogic GPIO driver
+  supported_system_configurations: []
+- areas:
+  - GPIO
   families: []
   manufacturer: Synaptics
   models: []
