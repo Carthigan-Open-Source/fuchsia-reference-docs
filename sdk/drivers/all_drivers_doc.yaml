@@ -1753,6 +1753,16 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: compat_v1_client_remote_test
+  path: //src/devices/misc/drivers/compat
+  short_description: Driver framework DFv1 client remote test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: compat_v1_create_test
   path: //src/devices/misc/drivers/compat
   short_description: Driver Framework DFv1 CompatLoader test driver
