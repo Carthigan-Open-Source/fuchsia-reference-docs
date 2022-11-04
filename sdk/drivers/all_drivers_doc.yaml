@@ -301,9 +301,11 @@ drivers_documentation:
   manufacturer: AMLogic
   models:
   - S912
-  name: aml-ethernet-s912
-  path: //src/connectivity/ethernet/drivers/aml-ethernet-s912
-  short_description: AMLogic S912 ethernet driver
+  - A311D
+  - A5
+  name: aml-ethernet
+  path: //src/connectivity/ethernet/drivers/aml-ethernet
+  short_description: AMLogic ethernet driver
   supported_system_configurations: []
 - areas:
   - Connectivity
@@ -1531,23 +1533,6 @@ drivers_documentation:
   name: aml-cpu-legacy
   path: //src/devices/cpu/drivers/aml-cpu-legacy
   short_description: AMLogic cpu frequency scaling driver for Sherlock
-  supported_system_configurations: []
-- areas:
-  - GPIO
-  families:
-  - axg
-  manufacturer: AMLogic
-  models:
-  - A113
-  - S905D2
-  - T931
-  - S905D3
-  - A311D
-  - A5
-  - A1
-  name: aml-axg-gpio
-  path: //src/devices/gpio/drivers/aml-axg-gpio
-  short_description: AMLogic GPIO driver
   supported_system_configurations: []
 - areas:
   - GPIO
