@@ -301,9 +301,11 @@ drivers_documentation:
   manufacturer: AMLogic
   models:
   - S912
-  name: aml-ethernet-s912
-  path: //src/connectivity/ethernet/drivers/aml-ethernet-s912
-  short_description: AMLogic S912 ethernet driver
+  - A311D
+  - A5
+  name: aml-ethernet
+  path: //src/connectivity/ethernet/drivers/aml-ethernet
+  short_description: AMLogic ethernet driver
   supported_system_configurations: []
 - areas:
   - Connectivity
