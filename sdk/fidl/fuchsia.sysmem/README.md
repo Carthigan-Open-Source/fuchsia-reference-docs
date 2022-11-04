@@ -3857,7 +3857,10 @@ Can be &lt; the width implied by stride_bytes.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>Stride in bytes of plane 0.  Planes beyond plane 0 (if any, depending on
+pixel_format) have a known fixed relationship with plane 0's stride.
+For Intel tiled textures, the stride is for the linearized version of the texture.</p>
+</td>
             <td>No default</td>
         </tr>
         <tr id="ImageFormat_2.display_width">
