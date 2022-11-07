@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## AttemptsMonitor {#AttemptsMonitor}
@@ -17,7 +16,6 @@ should implement this protocol and provide the client end to
 The Manager will close the client end of the AttemptsMonitor if there are
 more than 2 outstanding requests.</p>
 
-
 ### OnStart {#AttemptsMonitor.OnStart}
 
 <p>Called when a new update attempt has started.</p>
@@ -26,8 +24,6 @@ more than 2 outstanding requests.</p>
 <li>|options| Options for how this request should be performed.</li>
 <li>|monitor| A protocol on which to receive progress updates.</li>
 </ul>
-
-
 
 #### Request {#AttemptsMonitor.OnStart_Request}
 
@@ -42,7 +38,7 @@ more than 2 outstanding requests.</p>
         <tr>
             <td><code>monitor</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Monitor'>Monitor</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Monitor'>Monitor</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -66,7 +62,6 @@ update is committed, this means:</p>
 That way, if we discover the newly written version is bad (e.g. it cannot itself
 update), then the system can fall back to the previous committed version.</p>
 
-
 ### IsCurrentSystemCommitted {#CommitStatusProvider.IsCurrentSystemCommitted}
 
 <p>Determines whether the currently booted system is committed, and immediately
@@ -85,8 +80,6 @@ EventPairs will observe the <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal.</li>
 <ul>
 <li>response <code>event</code> an EventPair with rights <code>ZX_RIGHTS_BASIC</code>.</li>
 </ul>
-
-
 
 #### Request {#CommitStatusProvider.IsCurrentSystemCommitted_Request}
 
@@ -112,7 +105,6 @@ update, or follow the status of ongoing updates.</p>
 <p>The Manager provides a mechanism for checking for updates via the
 <a class='link' href='#Manager.CheckNow'>Manager.CheckNow</a> message.</p>
 
-
 ### CheckNow {#Manager.CheckNow}
 
 <p>Immediately check for an update, and optionally track the state and
@@ -137,8 +129,6 @@ closed.</p>
 <li>error If an update check cannot be started, an error will be returned.
 The <a class='link' href='#Monitor'>Monitor</a>, if provided, will not receive any notifications.</li>
 </ul>
-
-
 
 #### Request {#Manager.CheckNow_Request}
 
@@ -181,8 +171,6 @@ attempt, if there is one.</p>
 as update attempts start.</li>
 </ul>
 
-
-
 #### Request {#Manager.MonitorAllUpdateChecks_Request}
 
 <table>
@@ -216,8 +204,6 @@ method roughly daily.</p>
 update was pending reboot.</li>
 </ul>
 
-
-
 #### Request {#Manager.PerformPendingReboot_Request}
 
 &lt;EMPTY&gt;
@@ -242,7 +228,6 @@ update was pending reboot.</li>
 should implement this protocol and provide the client end to
 <a class='link' href='#Manager.CheckNow'>Manager.CheckNow</a>.</p>
 
-
 ### OnState {#Monitor.OnState}
 
 <p>Receives a status update for this update check.</p>
@@ -264,8 +249,6 @@ the <code>OnState()</code> requests in a timely manner.</p>
 <li>response        The implementation is ready to receive the next
 <a class='link' href='#State'>State</a> from the <a class='link' href='#Manager'>Manager</a>.</li>
 </ul>
-
-
 
 #### Request {#Monitor.OnState_Request}
 

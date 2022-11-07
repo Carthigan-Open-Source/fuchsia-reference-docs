@@ -5,14 +5,12 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Iovar {#Iovar}
 *Defined in [fuchsia.factory.wlan/iovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=13)*
 <p>Allows the factory testing tool to communicate to the firmware via the driver using
 a pre-formatted command buffer to observe and/or control the WLAN hardware's behavior.</p>
-
 
 ### Get {#Iovar.Get}
 
@@ -27,8 +25,6 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 <ul>
 <li>error a status code indicating why the request could not be completed.</li>
 </ul>
-
-
 
 #### Request {#Iovar.Get_Request}
 
@@ -77,8 +73,6 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 <ul>
 <li>error a status code indicating why the request could not be completed.</li>
 </ul>
-
-
 
 #### Request {#Iovar.Set_Request}
 

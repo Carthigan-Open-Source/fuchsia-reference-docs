@@ -5,20 +5,16 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Log {#Log}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=91)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=90)*
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
-
 
 ### DumpLogsSafe {#Log.DumpLogsSafe}
 
 <p>Dumps all cached logs by calling LogMany() followed by Done() on <code>log_listener</code>.
 A null <code>options</code> indicates no filtering is requested.</p>
-
-
 
 #### Request {#Log.DumpLogsSafe_Request}
 
@@ -45,8 +41,6 @@ A null <code>options</code> indicates no filtering is requested.</p>
 message.
 A null <code>options</code> indicates no filtering is requested.</p>
 
-
-
 #### Request {#Log.ListenSafe_Request}
 
 <table>
@@ -70,8 +64,6 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 <p>Listens to new log entries by calling Log() on <code>log_listener</code>.
 A null <code>options</code> indicates no filtering is requested.</p>
-
-
 
 #### Request {#Log.ListenSafeWithSelectors_Request}
 
@@ -99,15 +91,12 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=159)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=157)*
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
-
 
 ### Done {#LogListenerSafe.Done}
 
 <p>Called when this listener was passed to <code>DumpLogsSafe()</code> and all cached logs have been sent.</p>
-
-
 
 #### Request {#LogListenerSafe.Done_Request}
 
@@ -119,8 +108,6 @@ A null <code>options</code> indicates no filtering is requested.</p>
 <p>Called for single messages.</p>
 <p>The return value is used for flow control, and implementers should acknowledge receipt of
 each message in order to continue receiving future messages.</p>
-
-
 
 #### Request {#LogListenerSafe.Log_Request}
 
@@ -146,8 +133,6 @@ each message in order to continue receiving future messages.</p>
 <p>The return value is used for flow control, and implementers should acknowledge receipt of
 each batch in order to continue receiving future messages.</p>
 
-
-
 #### Request {#LogListenerSafe.LogMany_Request}
 
 <table>
@@ -166,17 +151,14 @@ each batch in order to continue receiving future messages.</p>
 &lt;EMPTY&gt;
 
 ## LogSink {#LogSink}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=126)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=124)*
 <p>Drains a program's logs.</p>
-
 
 ### Connect {#LogSink.Connect}
 
 <p>Send this socket to be drained.</p>
 <p>See //zircon/system/ulib/syslog/include/lib/syslog/wire_format.h for what is expected to be
 received over the socket.</p>
-
-
 
 #### Request {#LogSink.Connect_Request}
 
@@ -194,10 +176,8 @@ received over the socket.</p>
 ### ConnectStructured {#LogSink.ConnectStructured}
 
 <p>Send this socket to be drained, using the structured logs format.</p>
-<p>See //docs/reference/platform-spec/diagnostics/logs-encoding.md for what is expected to be
-received over the socket.</p>
-
-
+<p>See //docs/reference/diagnostics/logs/encoding.md for what is expected to be received over
+the socket.</p>
 
 #### Request {#LogSink.ConnectStructured_Request}
 
@@ -222,8 +202,6 @@ e.g. compile time configuration. Each client may only poll this once at a time.
 Invoking WaitForInterestChange a second time before the first call returns will
 result in an error being returned.</p>
 
-
-
 #### Request {#LogSink.WaitForInterestChange_Request}
 
 &lt;EMPTY&gt;
@@ -245,7 +223,7 @@ result in an error being returned.</p>
 ## **STRUCTS**
 
 ### LogFilterOptions  {#LogFilterOptions data-text="LogFilterOptions"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=46)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=45)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -316,7 +294,7 @@ Listener would be discarded if the limit is not followed.</p>
 </table>
 
 ### LogMessage  {#LogMessage data-text="LogMessage"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=74)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=73)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -383,7 +361,7 @@ count.</p>
 </table>
 
 ### LogSink_WaitForInterestChange_Response  {#LogSink_WaitForInterestChange_Response data-text="LogSink_WaitForInterestChange_Response"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=142)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=140)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -403,7 +381,7 @@ count.</p>
 ### InterestChangeError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InterestChangeError data-text="InterestChangeError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=118)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=116)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -419,7 +397,7 @@ without waiting for the first call to return.</p>
 ### LogLevelFilter [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LogLevelFilter data-text="LogLevelFilter"}
 Type: <code>int8</code>
 
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=16)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=15)*
 <p>Log levels used with log related filtering.
 Filtering uses a heuristic based on a threshold of
 minimum severity level - with any log equal to or
@@ -470,7 +448,7 @@ printable logs.</p>
 ## **UNIONS**
 
 ### LogSink_WaitForInterestChange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#LogSink_WaitForInterestChange_Result data-text="LogSink_WaitForInterestChange_Result"}
-*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=142)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=140)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="LogSink_WaitForInterestChange_Result.response">
@@ -498,12 +476,12 @@ printable logs.</p>
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
         <tr id="LOG_LEVEL_DEFAULT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=38">LOG_LEVEL_DEFAULT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=37">LOG_LEVEL_DEFAULT</a></td>
             <td><p>Default log level used to initialize loggers.</p>
 </td>
         </tr>
         <tr id="LOG_SEVERITY_MAX_STEP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=32">LOG_SEVERITY_MAX_STEP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=31">LOG_SEVERITY_MAX_STEP</a></td>
                 <td>
                     <code>6</code>
                 </td>
@@ -512,7 +490,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="LOG_SEVERITY_STEP_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=29">LOG_SEVERITY_STEP_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=28">LOG_SEVERITY_STEP_SIZE</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -521,7 +499,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="LOG_VERBOSITY_STEP_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=35">LOG_VERBOSITY_STEP_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=34">LOG_VERBOSITY_STEP_SIZE</a></td>
                 <td>
                     <code>1</code>
                 </td>
@@ -530,7 +508,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="MAX_DATAGRAM_LEN_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=72">MAX_DATAGRAM_LEN_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=71">MAX_DATAGRAM_LEN_BYTES</a></td>
                 <td>
                     <code>32768</code>
                 </td>
@@ -539,7 +517,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=156">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=154">MAX_LOG_MANY_SIZE_BYTES</a></td>
                 <td>
                     <code>16384</code>
                 </td>
@@ -548,7 +526,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="MAX_TAGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=41">MAX_TAGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=40">MAX_TAGS</a></td>
                 <td>
                     <code>16</code>
                 </td>
@@ -557,7 +535,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="MAX_TAGS_PER_LOG_MESSAGE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=69">MAX_TAGS_PER_LOG_MESSAGE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=68">MAX_TAGS_PER_LOG_MESSAGE</a></td>
                 <td>
                     <code>5</code>
                 </td>
@@ -566,7 +544,7 @@ printable logs.</p>
 </td>
         </tr>
         <tr id="MAX_TAG_LEN_BYTES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=44">MAX_TAG_LEN_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=43">MAX_TAG_LEN_BYTES</a></td>
                 <td>
                     <code>63</code>
                 </td>

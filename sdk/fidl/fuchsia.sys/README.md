@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
@@ -16,14 +15,11 @@ the <code>Detach</code> method has been called.</p>
 <p>If the component exits, this interface will be closed.</p>
 <p>Typically obtained via <code>Launcher.CreateComponent</code>.</p>
 
-
 ### Detach {#ComponentController.Detach}
 
 <p>Decouples the lifetime of the component from this controller.</p>
 <p>After calling <code>Detach</code>, the component will not be implicitly killed when
 this interface is closed.</p>
-
-
 
 #### Request {#ComponentController.Detach_Request}
 
@@ -35,8 +31,6 @@ this interface is closed.</p>
 <p>Terminates the component.</p>
 <p>This ComponentController connection is closed when the component has
 terminated.</p>
-
-
 
 #### Request {#ComponentController.Kill_Request}
 
@@ -50,8 +44,6 @@ terminated.</p>
 serve a directory over their <code>PA_DIRECTORY_REQUEST</code> handle.</p>
 
 
-
-
 #### Response {#ComponentController.OnDirectoryReady_Response}
 
 &lt;EMPTY&gt;
@@ -63,8 +55,6 @@ serve a directory over their <code>PA_DIRECTORY_REQUEST</code> handle.</p>
 its termination. The return_code is only valid if the termination
 reason is EXITED. If the termination reason is not EXITED, the
 return code is guaranteed not to be 0.</p>
-
-
 
 
 #### Response {#ComponentController.OnTerminated_Response}
@@ -86,11 +76,10 @@ return code is guaranteed not to be 0.</p>
 </table>
 
 ## Environment {#Environment}
-*Defined in [fuchsia.sys/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=34)*
+*Defined in [fuchsia.sys/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=33)*
 <p>An interface for managing a set of applications.</p>
 <p>Applications run inside environments, which provide ambient services and
 support for their lifecycle.</p>
-
 
 ### CreateNestedEnvironment {#Environment.CreateNestedEnvironment}
 
@@ -115,8 +104,6 @@ allow new components to be loaded in the new environment.</p>
 <p><code>options</code> provides additional options, see <code>EnvironmentOptions</code> for
 details.</p>
 
-
-
 #### Request {#Environment.CreateNestedEnvironment_Request}
 
 <table>
@@ -124,13 +111,13 @@ details.</p>
         <tr>
             <td><code>environment</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Environment'>Environment</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Environment'>Environment</a>&gt;</code>
             </td>
         </tr>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#EnvironmentController'>EnvironmentController</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#EnvironmentController'>EnvironmentController</a>&gt;</code>
             </td>
         </tr>
         <tr>
@@ -159,8 +146,6 @@ details.</p>
 <p>Gets a superset of services provided by this environment's
 <code>host_directory</code>.</p>
 
-
-
 #### Request {#Environment.GetDirectory_Request}
 
 <table>
@@ -168,7 +153,7 @@ details.</p>
         <tr>
             <td><code>directory_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>handle&lt;channel&gt;</code>
             </td>
         </tr>
 </table>
@@ -180,8 +165,6 @@ details.</p>
 <p>Applications created using this application launcher will be given the
 environment services provided by this environment's <code>host_directory</code>.</p>
 
-
-
 #### Request {#Environment.GetLauncher_Request}
 
 <table>
@@ -189,7 +172,7 @@ environment services provided by this environment's <code>host_directory</code>.
         <tr>
             <td><code>launcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Launcher'>Launcher</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Launcher'>Launcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -200,8 +183,6 @@ environment services provided by this environment's <code>host_directory</code>.
 <p>Gets a superset of services provided by this environment's
 <code>host_directory</code>.</p>
 
-
-
 #### Request {#Environment.GetServices_Request}
 
 <table>
@@ -209,7 +190,7 @@ environment services provided by this environment's <code>host_directory</code>.
         <tr>
             <td><code>services</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ServiceProvider'>ServiceProvider</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#ServiceProvider'>ServiceProvider</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -223,14 +204,11 @@ the <code>Detach</code> method has been called.</p>
 <p>If the environment is destroyed, this interface will be closed.</p>
 <p>Typically obtained via <code>Environment.CreateNestedEnvironment</code>.</p>
 
-
 ### Detach {#EnvironmentController.Detach}
 
 <p>Decouples the lifetime of the environment from this controller.</p>
 <p>After calling <code>Detach</code>, the environment will not be implicitly killed when
 this interface is closed.</p>
-
-
 
 #### Request {#EnvironmentController.Detach_Request}
 
@@ -243,8 +221,6 @@ this interface is closed.</p>
 <p>When an <code>Environment</code> is terminated, all applications launched
 in the environment (and in all transitively nested environments) are also
 killed.</p>
-
-
 
 #### Request {#EnvironmentController.Kill_Request}
 
@@ -260,8 +236,6 @@ killed.</p>
 <p>Event that is triggered when the environment is created.</p>
 
 
-
-
 #### Response {#EnvironmentController.OnCreated_Response}
 
 &lt;EMPTY&gt;
@@ -272,12 +246,9 @@ killed.</p>
 created in the context of an already-identified realm, so there is no need
 to explicitly identify the realm below.</p>
 
-
 ### GetJob {#JobProvider.GetJob}
 
 <p>Gets the root job associated with the realm.</p>
-
-
 
 #### Request {#JobProvider.GetJob_Request}
 
@@ -297,10 +268,9 @@ to explicitly identify the realm below.</p>
 </table>
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=85)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=80)*
 <p>An interface for creating component instances.</p>
 <p>Typically obtained via <code>Environment.GetLauncher</code>.</p>
-
 
 ### CreateComponent {#Launcher.CreateComponent}
 
@@ -312,8 +282,6 @@ its <code>EnvironmentHost</code>.</p>
 <p>The <code>controller</code> can be used to control the lifecycle of the created
 component instance. If an <code>ComponentController</code>'s interface is
 requested, the component instance is killed when the interface is closed.</p>
-
-
 
 #### Request {#Launcher.CreateComponent_Request}
 
@@ -328,7 +296,7 @@ requested, the component instance is killed when the interface is closed.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;?</code>
+                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;?</code>
             </td>
         </tr>
 </table>
@@ -338,14 +306,11 @@ requested, the component instance is killed when the interface is closed.</p>
 *Defined in [fuchsia.sys/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/loader.fidl;l=8)*
 <p>An interface for loading from packages.</p>
 
-
 ### LoadUrl {#Loader.LoadUrl}
 
 <p>Load a package by url.  The returned <code>package</code>'s <code>data</code> VMO handle will
 not have <code>ZX_RIGHT_EXECUTE</code>, but the <code>directory</code> field, if present, will
 have both the <code>READABLE</code> and <code>EXECUTABLE</code> rights.</p>
-
-
 
 #### Request {#Loader.LoadUrl_Request}
 
@@ -373,12 +338,11 @@ have both the <code>READABLE</code> and <code>EXECUTABLE</code> rights.</p>
 </table>
 
 ## Runner {#Runner}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=68)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=64)*
 <p>An interface for running components.</p>
 <p>Typically exposed by components that provide execution environments for
 particular classes of programs. For example, the Dart virtual machine
 exposes this interface to run Dart programs.</p>
-
 
 ### StartComponent {#Runner.StartComponent}
 
@@ -389,8 +353,6 @@ information is up to the component runner.</p>
 <p>The <code>controller</code> interface request typically originates from the
 <code>Launcher.CreateComponent</code> message that caused this component to be
 started.</p>
-
-
 
 #### Request {#Runner.StartComponent_Request}
 
@@ -411,14 +373,14 @@ started.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;?</code>
+                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;?</code>
             </td>
         </tr>
 </table>
 
 
 ## ServiceProvider {#ServiceProvider}
-*Defined in [fuchsia.sys/service_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/service_provider.fidl;l=15)*
+*Defined in [fuchsia.sys/service_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/service_provider.fidl;l=16)*
 <p>An interface through which a client may request services from a host.
 Instances of this interface are created within the context of an
 already-identified client and host pair, so there is no need to explicitly
@@ -426,14 +388,11 @@ identify the client or host in the methods below.</p>
 <p>This interface is deprecated.  Services should be published as directory
 entries instead, just like files.</p>
 
-
 ### ConnectToService {#ServiceProvider.ConnectToService}
 
 <p>Asks the host to provide the service identified by <code>service_name</code> through
 the <code>channel</code> endpoint supplied by the caller. If the host is not willing
 or able to provide the requested service, it should close the <code>channel</code>.</p>
-
-
 
 #### Request {#ServiceProvider.ConnectToService_Request}
 
@@ -458,7 +417,7 @@ or able to provide the requested service, it should close the <code>channel</cod
 ## **STRUCTS**
 
 ### EnvironmentOptions  {#EnvironmentOptions data-text="EnvironmentOptions"}
-*Defined in [fuchsia.sys/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=12)*
+*Defined in [fuchsia.sys/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=11)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -507,7 +466,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### FileDescriptor [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FileDescriptor data-text="FileDescriptor"}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=11)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=10)*
 <p>An FDIO file descriptor.</p>
 
 <table>
@@ -565,7 +524,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### FlatNamespace [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#FlatNamespace data-text="FlatNamespace"}
-*Defined in [fuchsia.sys/flat_namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/flat_namespace.fidl;l=9)*
+*Defined in [fuchsia.sys/flat_namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/flat_namespace.fidl;l=8)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -582,16 +541,16 @@ be persistent, and instead be deleted when this environment is killed.</p>
         <tr id="FlatNamespace.directories">
             <td><code>directories</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>vector&lt;channel&gt;</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+            <td><p>The directories mounted at each path in the namespace.</p>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
 ### LaunchInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#LaunchInfo data-text="LaunchInfo"}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=25)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=24)*
 <p>Information used to create an instance of a component and obtain
 services from it.</p>
 
@@ -641,9 +600,12 @@ ease the transition from the previous component interfaces.</p>
         <tr id="LaunchInfo.directory_request">
             <td><code>directory_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;?</code>
+                <code>handle&lt;channel&gt;?</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+            <td><p>The interface request for a Directory that points at the &quot;svc/&quot; subdirectory
+of the component's outgoing directory channel. The channel CANNOT be used
+to connect to other directories (such as &quot;debug/&quot; or &quot;diagnostics/&quot;) the component
+publishes in their outgoing directory.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -673,7 +635,7 @@ services are in addition to those coming from Environment.</p>
 </table>
 
 ### Package [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Package data-text="Package"}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=43)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=42)*
 <p>A binary representation of a component.</p>
 <p>Typically provided to <code>Runner.StartComponent</code> when starting a component.</p>
 
@@ -693,9 +655,11 @@ might contain a dartx package.</p>
         <tr id="Package.directory">
             <td><code>directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
+                <code>handle&lt;channel&gt;?</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+            <td><p>A directory containing the contents of the package. For example, if the
+component is stored in pkgfs, this directory will be the pkgfs
+directory containing the package.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -712,7 +676,7 @@ might contain a dartx package.</p>
 </table>
 
 ### ProgramMetadata  {#ProgramMetadata data-text="ProgramMetadata"}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=30)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=29)*
 <p>Program information about a component.</p>
 
 <table>
@@ -740,7 +704,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
 </table>
 
 ### ServiceList [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ServiceList data-text="ServiceList"}
-*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=67)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/launcher.fidl;l=63)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -765,16 +729,16 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
         <tr id="ServiceList.host_directory">
             <td><code>host_directory</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
+                <code>handle&lt;channel&gt;?</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+            <td><p>A channel to the directory hosting the services in <code>names</code>.</p>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
 ### StartupInfo [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#StartupInfo data-text="StartupInfo"}
-*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=14)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/runner.fidl;l=13)*
 <p>Information given to components at startup.</p>
 <p>For ELF binaries, this information is provided in the initialization
 message given to <code>libc</code> by <code>fuchsia.process.Launcher</code>.</p>
@@ -906,7 +870,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
         <tr id="kLabelMaxLength">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=10">kLabelMaxLength</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/environment.fidl;l=9">kLabelMaxLength</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -916,7 +880,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

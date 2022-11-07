@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
@@ -23,7 +22,6 @@ Because those gestures can conflict with assistive technology gestures,
 accessibility services offer some alternative ones which can be bound to the
 UI actions.</p>
 
-
 ### OnGesture {#Listener.OnGesture}
 
 <p>When accessibility services detect a gesture, the listener is informed
@@ -34,8 +32,6 @@ to be spoken. The message is expected to be localized, matching the
 same locale that the UI component is displaying its content.
 If the utterance is empty, it is assumed that no spoken output is
 necessary to describe the result of the action.</p>
-
-
 
 #### Request {#Listener.OnGesture_Request}
 
@@ -72,7 +68,6 @@ necessary to describe the result of the action.</p>
 *Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=57)*
 <p>An interface for registering a listener of accessibility gestures.</p>
 
-
 ### Register {#ListenerRegistry.Register}
 
 <p>A UI registers itself to start listening for accessibility gestures
@@ -82,8 +77,6 @@ This registry honors the last Register() call, and a previous listener
 is closed.
 In case of any failure, the channel of the listener is closed with an
 epitaph.</p>
-
-
 
 #### Request {#ListenerRegistry.Register_Request}
 

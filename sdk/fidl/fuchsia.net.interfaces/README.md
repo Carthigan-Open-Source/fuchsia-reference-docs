@@ -5,13 +5,11 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=113)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=63)*
 <p>Network interface state inspection and observation.</p>
-
 
 ### GetWatcher {#State.GetWatcher}
 
@@ -24,8 +22,6 @@ they occur, which can then be retrieved via the pipelined protocol.</p>
 cannot be allocated or if the queue is full when the server attempts
 to enqueue an event.</li>
 </ul>
-
-
 
 #### Request {#State.GetWatcher_Request}
 
@@ -40,17 +36,16 @@ to enqueue an event.</li>
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Watcher'>Watcher</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Watcher'>Watcher</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=148)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=85)*
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
-
 
 ### Watch {#Watcher.Watch}
 
@@ -69,10 +64,12 @@ multiple independent property changes occur. As a result, clients cannot
 assume that the order in which they observe the interface changes is the
 order in which the changes occurred.</p>
 <ul>
-<li>response <code>event</code> the interface change event.</li>
+<li>response <code>event</code> the interface change event. Properties of an added or
+existing interface will have all fields present. Property change
+events will always have the interface ID field present (the ID never
+changes); while other fields will only be present with the new value
+if the property has changed.</li>
 </ul>
-
-
 
 #### Request {#Watcher.Watch_Request}
 
@@ -106,7 +103,7 @@ order in which the changes occurred.</p>
 ### Address  {#Address data-text="Address"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=68)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=28)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -117,7 +114,6 @@ order in which the changes occurred.</p>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
             </td>
             <td><p>The address and prefix length.</p>
-<p>Required.</p>
 </td>
         </tr>
         <tr id="Address.valid_until">
@@ -134,18 +130,6 @@ derived from the monotonic clock.</p>
 <a href="https://fuchsia.dev/fuchsia-src/concepts/time/monotonic">monotonic clock semantics</a>,
 which implies that it has no meaning outside of the host on which it
 was generated and no meaning across host restarts.</p>
-<p>Optional; may be omitted due to disinterest.</p>
-</td>
-        </tr>
-        <tr id="Address.preferred_lifetime_info">
-<td><h3 id="Address.preferred_lifetime_info" class="add-link hide-from-toc">3</h3></td>
-            <td><code>preferred_lifetime_info</code></td>
-            <td>
-                <code><a class='link' href='#PreferredLifetimeInfo'>PreferredLifetimeInfo</a></code>
-            </td>
-            <td><p>Preferred lifetime information.</p>
-<p>Optional; may be omitted due to disinterest.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 </td>
         </tr>
 </table>
@@ -153,7 +137,7 @@ was generated and no meaning across host restarts.</p>
 ### Properties  {#Properties data-text="Properties"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=60)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=23)*
 <p>Properties of a network interface.</p>
 
 <table>
@@ -162,7 +146,7 @@ was generated and no meaning across host restarts.</p>
 <td><h3 id="Properties.id" class="add-link hide-from-toc">1</h3></td>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceId'>InterfaceId</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td><p>An opaque identifier for the interface. Its value will not be reused
 even if the device is removed and subsequently re-added. Immutable.</p>
@@ -175,8 +159,6 @@ even if the device is removed and subsequently re-added. Immutable.</p>
                 <code>vector&lt;<a class='link' href='#Address'>Address</a>&gt;</code>
             </td>
             <td><p>The addresses currently assigned to the interface.</p>
-<p>Addresses are sorted on <a class='link' href='#Address.addr'>Address.addr</a>, and no two addresses can
-have the same <code>Address.addr</code> value.</p>
 </td>
         </tr>
         <tr id="Properties.online">
@@ -219,7 +201,7 @@ have the same <code>Address.addr</code> value.</p>
 <td><h3 id="Properties.name" class="add-link hide-from-toc">7</h3></td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#Name'>Name</a></code>
+                <code><a class='link' href='#name'>name</a></code>
             </td>
             <td><p>The name of the interface. Immutable.</p>
 </td>
@@ -229,28 +211,17 @@ have the same <code>Address.addr</code> value.</p>
 ### WatcherOptions  {#WatcherOptions data-text="WatcherOptions"}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=125)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=78)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="WatcherOptions.address_properties_interest">
-<td><h3 id="WatcherOptions.address_properties_interest" class="add-link hide-from-toc">1</h3></td>
-            <td><code>address_properties_interest</code></td>
-            <td>
-                <code><a class='link' href='#AddressPropertiesInterest'>AddressPropertiesInterest</a></code>
-            </td>
-            <td><p>Bitfield for registering interest in address properties.</p>
-<p>Optional; interpreted as all bits set to 0 if not present.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
-        </tr>
 </table>
 
 
 ## **UNIONS**
 
 ### DeviceClass [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#DeviceClass data-text="DeviceClass"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=96)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=46)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="DeviceClass.loopback">
@@ -274,7 +245,7 @@ have the same <code>Address.addr</code> value.</p>
 </table>
 
 ### Event [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Event data-text="Event"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=169)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=110)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Event.existing">
@@ -284,7 +255,7 @@ have the same <code>Address.addr</code> value.</p>
                 <code><a class='link' href='#Properties'>Properties</a></code>
             </td>
             <td><p>Properties of an interface that existed when watching started.</p>
-<p>All interested fields and <a class='link' href='#Properties.id'>Properties.id</a> are set.</p>
+<p>All fields are set.</p>
 </td>
         </tr>
         <tr id="Event.added">
@@ -294,14 +265,14 @@ have the same <code>Address.addr</code> value.</p>
                 <code><a class='link' href='#Properties'>Properties</a></code>
             </td>
             <td><p>Properties of an interface that was added while watching.</p>
-<p>All interested fields and <a class='link' href='#Properties.id'>Properties.id</a> are set.</p>
+<p>All fields are set.</p>
 </td>
         </tr>
         <tr id="Event.removed">
 <td><h3 id="Event.removed" class="add-link hide-from-toc">3</h3></td>
             <td><code>removed</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceId'>InterfaceId</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td><p>ID of an interface that was removed while watching.</p>
 </td>
@@ -313,8 +284,7 @@ have the same <code>Address.addr</code> value.</p>
                 <code><a class='link' href='#Properties'>Properties</a></code>
             </td>
             <td><p>Properties of an interface that changed while watching.</p>
-<p>Only <a class='link' href='#Properties.id'>Properties.id</a> and interested fields which have changed
-are set with the new values.</p>
+<p>Only <a class='link' href='#Properties.id'>Properties.id</a> and changed fields are set.</p>
 </td>
         </tr>
         <tr id="Event.idle">
@@ -329,73 +299,6 @@ sent.</p>
         </tr>
 </table>
 
-### PreferredLifetimeInfo [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#PreferredLifetimeInfo data-text="PreferredLifetimeInfo"}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=25)*
-<p>Information about the preferred lifetime of an IP address or delegated
-prefix.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="PreferredLifetimeInfo.preferred_until">
-<td><h3 id="PreferredLifetimeInfo.preferred_until" class="add-link hide-from-toc">1</h3></td>
-            <td><code>preferred_until</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td><p>The end of the preferred lifetime.</p>
-<p>The address/prefix should <em>not</em> be considered deprecated if <code>zx.time</code>
-is in the past. <code>preferred_until</code> is exchanged as a means to inform
-the deadline where deprecation is expected to happen.</p>
-<p>The preferred lifetime of addresses is defined in
-<a href="https://tools.ietf.org/html/rfc4862#section-2">RFC 4862, section 2</a>.</p>
-<p>Addresses configured using a delegated prefix must have a preferred
-lifetime no longer than that of the prefix according to
-<a href="https://datatracker.ietf.org/doc/html/rfc8415#section-6.3">RFC 8415, section 6.3</a>.</p>
-<p>Must be greater than 0. If <code>zx.time.INFINITE</code>, the preferred lifetime
-does not expire.</p>
-</td>
-        </tr>
-        <tr id="PreferredLifetimeInfo.deprecated">
-<td><h3 id="PreferredLifetimeInfo.deprecated" class="add-link hide-from-toc">2</h3></td>
-            <td><code>deprecated</code></td>
-            <td>
-                <code><a class='link' href='#Empty'>Empty</a></code>
-            </td>
-            <td><p>The address/prefix is deprecated.</p>
-<p>Deprecated addresses should no longer be used for initiating
-new connections unless explicitly requested, or if no other
-non-deprecated addresses are assigned (as described in
-<a href="https://tools.ietf.org/html/rfc4862#section-1">RFC 4862, section 1</a>).</p>
-<p>Addresses configured using a deprecated delegated prefix must also be
-deprecated according to
-<a href="https://datatracker.ietf.org/doc/html/rfc8415#section-6.3">RFC 8415, section 6.3</a>.</p>
-<p>An address/prefix can become undeprecated if its preferred lifetime is
-extended.</p>
-</td>
-        </tr>
-</table>
-
-
-## **BITS**
-
-### AddressPropertiesInterest [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#AddressPropertiesInterest}
-Type: <code>uint64</code>
-
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=135)*
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="AddressPropertiesInterest.VALID_UNTIL">
-<td><h3 id="AddressPropertiesInterest.VALID_UNTIL" class="add-link hide-from-toc">VALID_UNTIL</h3></td>
-            <td>1</td>
-            <td></td>
-        </tr>
-        <tr id="AddressPropertiesInterest.PREFERRED_LIFETIME_INFO">
-<td><h3 id="AddressPropertiesInterest.PREFERRED_LIFETIME_INFO" class="add-link hide-from-toc">PREFERRED_LIFETIME_INFO</h3></td>
-            <td>2</td>
-            <td></td>
-        </tr>
-</table>
 
 
 ## **CONSTANTS**
@@ -413,12 +316,12 @@ Type: <code>uint64</code>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="Name">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=17">Name</a></td>
+        <tr id="name">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=17">name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#INTERFACE_NAME_LENGTH'>INTERFACE_NAME_LENGTH</a></code>]</td>
             <td><p>An interface name as a sequence of bytes.</p>

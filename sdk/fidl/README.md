@@ -175,15 +175,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.gpu.agis/index">fuchsia.gpu.agis</a></td>
-    <td> AGIS - Android GPU Inspector Service
-</td>
-</tr>
-<tr>
-    <td><a href="fuchsia.gpu.magma/index">fuchsia.gpu.magma</a></td>
-    <td> Magma is the driver model for GPUs/NPUs on Fuchsia.</td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.adc/index">fuchsia.hardware.adc</a></td>
     <td></td>
 </tr>
@@ -417,8 +408,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.recovery.ui/index">fuchsia.recovery.ui</a></td>
-    <td> This library defines the interfaces for communicating with Recovery UI components
-</td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.scenic.scheduling/index">fuchsia.scenic.scheduling</a></td>
@@ -458,9 +448,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.tracing.perfetto/index">fuchsia.tracing.perfetto</a></td>
-    <td> Library providing methods for connecting Perfetto clients to a system
- tracing service.
-</td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.tracing.provider/index">fuchsia.tracing.provider</a></td>
@@ -496,10 +484,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.input3/index">fuchsia.ui.input3</a></td>
-    <td> # Physical keyboard events</td>
-</tr>
-<tr>
-    <td><a href="fuchsia.ui.observation.geometry/index">fuchsia.ui.observation.geometry</a></td>
     <td></td>
 </tr>
 <tr>
@@ -557,14 +541,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.ui.test.input/index">fuchsia.ui.test.input</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.ui.test.scene/index">fuchsia.ui.test.scene</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.ui.types/index">fuchsia.ui.types</a></td>
     <td></td>
 </tr>
@@ -574,10 +550,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ultrasound/index">fuchsia.ultrasound</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.unknown/index">fuchsia.unknown</a></td>
     <td></td>
 </tr>
 <tr>
@@ -598,10 +570,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.url/index">fuchsia.url</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.version/index">fuchsia.version</a></td>
     <td></td>
 </tr>
 <tr>

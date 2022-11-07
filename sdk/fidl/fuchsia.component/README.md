@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Binder {#Binder}
@@ -22,19 +21,15 @@ zx.status epitaph.</p>
 <p>Note: The component doesn't need to serve this protocol, it is implemented
 by the framework.</p>
 
-
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=147)*
+*Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=149)*
 <p>A protocol to iterate over the list of children in a realm.</p>
-
 
 ### Next {#ChildIterator.Next}
 
 <p>Advance the iterator and return the next batch of children.</p>
 <p>Returns a vector of <code>ChildRef</code>. Returns an empty vector when there are
 no more children.</p>
-
-
 
 #### Request {#ChildIterator.Next_Request}
 
@@ -63,7 +58,6 @@ connections.</p>
 <p>The component framework provides this service to components that use
 <code>fuchsia.component.Realm</code>.</p>
 
-
 ### CreateChild {#Realm.CreateChild}
 
 <p>Creates a child component instance dynamically. When this function
@@ -81,8 +75,6 @@ in a <code>SingleRun</code> collection.</li>
 <li><code>NO_SPACE</code>: Could not allocate storage for the new instance.</li>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
-
-
 
 #### Request {#Realm.CreateChild_Request}
 
@@ -136,8 +128,6 @@ to a dynamic instance.</li>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
 
-
-
 #### Request {#Realm.DestroyChild_Request}
 
 <table>
@@ -179,8 +169,6 @@ does not have <code>ZX_RIGHT_WAIT</code>.</li>
 return <code>ACCESS_DENIED</code> or component manager may close <code>iter</code>.</li>
 </ul>
 
-
-
 #### Request {#Realm.ListChildren_Request}
 
 <table>
@@ -194,7 +182,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
         <tr>
             <td><code>iter</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ChildIterator'>ChildIterator</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#ChildIterator'>ChildIterator</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -230,8 +218,6 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
 
-
-
 #### Request {#Realm.OpenExposedDir_Request}
 
 <table>
@@ -245,7 +231,7 @@ to one of the capabilities contained within <code>exposed_dir</code>.</p>
         <tr>
             <td><code>exposed_dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -427,6 +413,7 @@ offer itself is destroyed simultaneously.</p>
 <p>In order to set this field to a non-empty value, the collection in which
 the child component is being created must specify
 <code>ComponentDecl.allowed_offers = STATIC_AND_DYNAMIC</code>.</p>
+<p>TODO(fxbug.dev/81109): Implementation is in progress.</p>
 </td>
         </tr>
 </table>
@@ -619,7 +606,7 @@ to a component. This is merely a limit for a single invocation of the
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

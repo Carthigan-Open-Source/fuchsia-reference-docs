@@ -5,13 +5,11 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Watcher {#Watcher}
 *Defined in [fuchsia.power.profile/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.profile/profile.fidl;l=25)*
 <p>Protocol for observing changes to the system power profile.</p>
-
 
 ### Watch {#Watcher.Watch}
 
@@ -21,8 +19,6 @@ profile, while subsequent calls will only return a new <code>profile</code> as t
 changes. This follows the
 <a href="https://fuchsia.dev/fuchsia-src/concepts/api/fidl#hanging-get">hanging get</a> pattern. Any
 errors are considered fatal and will result in the channel being closed.</p>
-
-
 
 #### Request {#Watcher.Watch_Request}
 

@@ -5,16 +5,12 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## CastProvider {#CastProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=29)*
 
-
 ### Get {#CastProvider.Get}
-
-
 
 
 #### Request {#CastProvider.Get_Request}
@@ -24,15 +20,13 @@
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
 ### Processed {#CastProvider.Processed}
-
-
 
 
 #### Request {#CastProvider.Processed_Request}
@@ -43,10 +37,7 @@
 ## DisplayProvider {#DisplayProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=34)*
 
-
 ### Get {#DisplayProvider.Get}
-
-
 
 
 #### Request {#DisplayProvider.Get_Request}
@@ -56,15 +47,13 @@
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
 ### Processed {#DisplayProvider.Processed}
-
-
 
 
 #### Request {#DisplayProvider.Processed_Request}
@@ -75,10 +64,7 @@
 ## KronkProvider {#KronkProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=39)*
 
-
 ### Get {#KronkProvider.Get}
-
-
 
 
 #### Request {#KronkProvider.Get_Request}
@@ -88,15 +74,13 @@
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
 ### Processed {#KronkProvider.Processed}
-
-
 
 
 #### Request {#KronkProvider.Processed_Request}
@@ -107,10 +91,7 @@
 ## ProductPolicyProvider {#ProductPolicyProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=49)*
 
-
 ### Get {#ProductPolicyProvider.Get}
-
-
 
 
 #### Request {#ProductPolicyProvider.Get_Request}
@@ -120,15 +101,13 @@
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
 ### Processed {#ProductPolicyProvider.Processed}
-
-
 
 
 #### Request {#ProductPolicyProvider.Processed_Request}
@@ -139,10 +118,7 @@
 ## Provider {#Provider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=21)*
 
-
 ### Get {#Provider.Get}
-
-
 
 
 #### Request {#Provider.Get_Request}
@@ -152,15 +128,13 @@
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
 ### Processed {#Provider.Processed}
-
-
 
 
 #### Request {#Provider.Processed_Request}
@@ -172,13 +146,10 @@
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=55)*
 <p>Protocol to watch for changes when a migration of system data is started.</p>
 
-
 ### Watch {#State.Watch}
 
 <p>Hanging get. Will return immediatedly on first call per connection
 and then on change after that.</p>
-
-
 
 #### Request {#State.Watch_Request}
 
@@ -200,10 +171,7 @@ and then on change after that.</p>
 ## UltrasoundProvider {#UltrasoundProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=44)*
 
-
 ### Get {#UltrasoundProvider.Get}
-
-
 
 
 #### Request {#UltrasoundProvider.Get_Request}
@@ -213,15 +181,13 @@ and then on change after that.</p>
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
 ### Processed {#UltrasoundProvider.Processed}
-
-
 
 
 #### Request {#UltrasoundProvider.Processed_Request}

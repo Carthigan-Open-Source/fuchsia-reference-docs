@@ -5,14 +5,12 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=94)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=80)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_codec">[Audio Codec Interface]</a>.</p>
-
 
 ### GetDaiFormats {#Codec.GetDaiFormats}
 
@@ -20,8 +18,6 @@
 may reply with an error status and the controller may retry at a later time.
 Retrieving multiple DaiSupportedFormats allows for cases where exclusive
 combinations of the parameters in DaiSupportedFormats may be supported.</p>
-
-
 
 #### Request {#Codec.GetDaiFormats_Request}
 
@@ -40,12 +36,31 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
         </tr>
 </table>
 
+### GetGainFormat {#Codec.GetGainFormat}
+
+<p>Retrieves gain format.</p>
+
+#### Request {#Codec.GetGainFormat_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Codec.GetGainFormat_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>gain_format</code></td>
+            <td>
+                <code><a class='link' href='#GainFormat'>GainFormat</a></code>
+            </td>
+        </tr>
+</table>
+
 ### GetHealthState {#Codec.GetHealthState}
 
 <p>Retrieves top level health state.
 A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
-
-
 
 #### Request {#Codec.GetHealthState_Request}
 
@@ -68,8 +83,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 
 <p>Retrieves textual information about the codec.</p>
 
-
-
 #### Request {#Codec.GetInfo_Request}
 
 &lt;EMPTY&gt;
@@ -91,8 +104,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 
 <p>Retrieves Plug Detect Capabilities.</p>
 
-
-
 #### Request {#Codec.GetPlugDetectCapabilities_Request}
 
 &lt;EMPTY&gt;
@@ -112,9 +123,7 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 
 ### IsBridgeable {#Codec.IsBridgeable}
 
-<p>Returns whether a codec is bridgeable.</p>
-
-
+<p>Retrieves bridgeable mode from a codec.</p>
 
 #### Request {#Codec.IsBridgeable_Request}
 
@@ -140,8 +149,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 codec it will close the codec protocol channel, in this case the client may obtain a new
 codec protocol channel and retry.</p>
 
-
-
 #### Request {#Codec.Reset_Request}
 
 &lt;EMPTY&gt;
@@ -155,8 +162,6 @@ codec protocol channel and retry.</p>
 
 <p>Sets a codec's bridged mode.  Only required if the codec supports bridged mode as specified
 by IsBridgeable's reply.</p>
-
-
 
 #### Request {#Codec.SetBridgedMode_Request}
 
@@ -173,10 +178,9 @@ by IsBridgeable's reply.</p>
 
 ### SetDaiFormat {#Codec.SetDaiFormat}
 
-<p>Sets the DAI format to be used in the interface between the controller and codec.
-Returns an error if not supported at the time of the request (e.g. for removable hardware).</p>
-
-
+<p>Sets the DAI format to be used in the interface between the controller and codec, if
+the codec is not able to support the DAI format anymore, e.g. for a removable component
+then the function may return an error status.</p>
 
 #### Request {#Codec.SetDaiFormat_Request}
 
@@ -203,6 +207,23 @@ Returns an error if not supported at the time of the request (e.g. for removable
         </tr>
 </table>
 
+### SetGainState {#Codec.SetGainState}
+
+<p>Client update of the gain state.</p>
+
+#### Request {#Codec.SetGainState_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>target_state</code></td>
+            <td>
+                <code><a class='link' href='#GainState'>GainState</a></code>
+            </td>
+        </tr>
+</table>
+
+
 ### SignalProcessingConnect {#Codec.SignalProcessingConnect}
 
 <p>Connect to a <code>SignalProcessing</code> protocol.
@@ -215,8 +236,6 @@ This method is named <code>SignalProcessingConnect</code> instead of <code>Conne
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
 
-
-
 #### Request {#Codec.SignalProcessingConnect_Request}
 
 <table>
@@ -224,7 +243,7 @@ improved clarity.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -240,8 +259,6 @@ The <code>start_time</code> value (in the CLOCK_MONOTONIC timeline) indicates wh
 the codec to start is completed.
 If the driver can't successfully start the codec it will close the codec protocol channel,
 in this case the client may obtain a new codec protocol channel and retry.</p>
-
-
 
 #### Request {#Codec.Start_Request}
 
@@ -271,8 +288,6 @@ the codec to stop is completed.
 If the driver can't successfully configure the codec to stop it will close the codec
 protocol channel, in this case the client may obtain a new codec protocol channel and retry.</p>
 
-
-
 #### Request {#Codec.Stop_Request}
 
 &lt;EMPTY&gt;
@@ -290,13 +305,35 @@ protocol channel, in this case the client may obtain a new codec protocol channe
         </tr>
 </table>
 
+### WatchGainState {#Codec.WatchGainState}
+
+<p>Get the gain state via a hanging get. The driver will reply to the first <code>WatchGainState</code>
+sent by the client and this reply must include a <code>gain_db</code> set to 0dB or lower. The driver
+will not respond to subsequent client <code>WatchGainState</code> calls until the gain state changes
+from what was most recently reported.</p>
+
+#### Request {#Codec.WatchGainState_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#Codec.WatchGainState_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>gain_state</code></td>
+            <td>
+                <code><a class='link' href='#GainState'>GainState</a></code>
+            </td>
+        </tr>
+</table>
+
 ### WatchPlugState {#Codec.WatchPlugState}
 
 <p>Get the plug detect state via a hanging get. The driver will reply to the first
 <code>WatchPlugState</code> sent by the client. The driver will not respond to subsequent client
 <code>WatchPlugState</code> calls until the plug state changes from what was most recently reported.</p>
-
-
 
 #### Request {#Codec.WatchPlugState_Request}
 
@@ -320,14 +357,11 @@ protocol channel, in this case the client may obtain a new codec protocol channe
 <p>For an overview of the Codec protocols see
 <a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_codec.md">Codec Interface</a></p>
 
-
 ### Connect {#CodecConnector.Connect}
 
 <p>Connect to a Codec protocol server.
 This indirection into the Codec protocol allows us to support independent codec client
 connections.</p>
-
-
 
 #### Request {#CodecConnector.Connect_Request}
 
@@ -336,7 +370,7 @@ connections.</p>
         <tr>
             <td><code>codec_protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Codec'>Codec</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Codec'>Codec</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -347,7 +381,6 @@ connections.</p>
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_dai">Digital Audio Interface</a>.</p>
 
-
 ### CreateRingBuffer {#Dai.CreateRingBuffer}
 
 <p><code>CreateRingBuffer</code> is sent by clients to select both a DAI format and a ring buffer format
@@ -356,8 +389,6 @@ what is supported by the client, and any other requirement. The <code>ring_buffe
 used to control the audio buffer, if a previous ring buffer channel had been established and
 was still active, the driver must close that (ring buffer) channel and make every attempt to
 gracefully quiesce any on-going streaming operations in the process.</p>
-
-
 
 #### Request {#Dai.CreateRingBuffer_Request}
 
@@ -378,7 +409,7 @@ gracefully quiesce any on-going streaming operations in the process.</p>
         <tr>
             <td><code>ring_buffer</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -390,8 +421,6 @@ gracefully quiesce any on-going streaming operations in the process.</p>
 may reply with an error status and the client may retry at a later time.
 Retrieving multiple <code>DaiSupportedFormats</code> allows for cases where exclusive combinations of
 the parameters in SupportedFormats may be supported.</p>
-
-
 
 #### Request {#Dai.GetDaiFormats_Request}
 
@@ -415,8 +444,6 @@ the parameters in SupportedFormats may be supported.</p>
 <p>Retrieves top level health state.
 A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
 
-
-
 #### Request {#Dai.GetHealthState_Request}
 
 &lt;EMPTY&gt;
@@ -437,8 +464,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 ### GetProperties {#Dai.GetProperties}
 
 <p>Retrieves top level static properties.</p>
-
-
 
 #### Request {#Dai.GetProperties_Request}
 
@@ -463,8 +488,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 may reply with an error status and the client may retry at a later time.
 Retrieving multiple <code>SupportedFormats</code> allows for cases where exclusive combinations of
 the parameters in <code>SupportedFormats</code> may be supported.</p>
-
-
 
 #### Request {#Dai.GetRingBufferFormats_Request}
 
@@ -491,8 +514,6 @@ by the driver, in this case the client needs to obtain a new <code>ring_buffer</
 it will close the DAI protocol channel, in this case the client may obtain a new DAI
 protocol channel and retry.</p>
 
-
-
 #### Request {#Dai.Reset_Request}
 
 &lt;EMPTY&gt;
@@ -514,8 +535,6 @@ This method is named <code>SignalProcessingConnect</code> instead of <code>Conne
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
 
-
-
 #### Request {#Dai.SignalProcessingConnect_Request}
 
 <table>
@@ -523,7 +542,7 @@ improved clarity.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -534,12 +553,9 @@ improved clarity.</p>
 <p>For an overview of the DAI protocols see
 <a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_dai.md">Digital Audio Interface</a></p>
 
-
 ### Connect {#DaiConnector.Connect}
 
 <p>This connects to a DAI protocol server.</p>
-
-
 
 #### Request {#DaiConnector.Connect_Request}
 
@@ -548,7 +564,7 @@ improved clarity.</p>
         <tr>
             <td><code>dai_protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Dai'>Dai</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Dai'>Dai</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -557,13 +573,10 @@ improved clarity.</p>
 ## Health {#Health}
 *Defined in [fuchsia.hardware.audio/health.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/health.fidl;l=15)*
 
-
 ### GetHealthState {#Health.GetHealthState}
 
 <p>Retrieves top level health state.
 A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
-
-
 
 #### Request {#Health.GetHealthState_Request}
 
@@ -583,16 +596,13 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 </table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=146)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=90)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
-
 
 ### GetProperties {#RingBuffer.GetProperties}
 
 <p>Accessor for top level static properties.</p>
-
-
 
 #### Request {#RingBuffer.GetProperties_Request}
 
@@ -620,8 +630,6 @@ fit at least <code>min_frames</code>, and returns the actual <code>num_frames</c
 <code>WatchClockRecoveryPositionInfo</code> client requests at most at
 <code>clock_recovery_notifications_per_ring</code> frequency. These notifications are meant to be used
 for clock recovery.</p>
-
-
 
 #### Request {#RingBuffer.GetVmo_Request}
 
@@ -681,8 +689,6 @@ hardware to actually turn on, the driver replies with a <code>set_time</code> in
 hardware configuration was completed.
 For input channels, it is not required that the driver zero-out inactive channels.</p>
 
-
-
 #### Request {#RingBuffer.SetActiveChannels_Request}
 
 <table>
@@ -716,8 +722,6 @@ external_delay impact should not be incorporated into 'start_time'.
 If <code>SetActiveChannels</code> is not called before <code>Start</code>, then by default all channels will be
 active.</p>
 
-
-
 #### Request {#RingBuffer.Start_Request}
 
 &lt;EMPTY&gt;
@@ -739,8 +743,6 @@ active.</p>
 
 <p>Stop the ring buffer. Once this call's response is received, no further position
 notifications will be sent until <code>Start</code> is called again.</p>
-
-
 
 #### Request {#RingBuffer.Stop_Request}
 
@@ -765,8 +767,6 @@ estimated position to be used for clock recovery at most at
 <code>clock_recovery_notifications_per_ring</code> was specified.
 Must be delivered with timestamps that are monotonically increasing.</p>
 
-
-
 #### Request {#RingBuffer.WatchClockRecoveryPositionInfo_Request}
 
 &lt;EMPTY&gt;
@@ -784,37 +784,10 @@ Must be delivered with timestamps that are monotonically increasing.</p>
         </tr>
 </table>
 
-### WatchDelayInfo {#RingBuffer.WatchDelayInfo}
-
-<p>Get information about delays via a hanging get. The driver will immediately reply to the
-first <code>WatchDelayInfo</code> sent by the client. The driver will not respond to subsequent client
-<code>WatchDelayInfo</code> calls until the delay info changes from what was most recently reported.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#RingBuffer.WatchDelayInfo_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#RingBuffer.WatchDelayInfo_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>delay_info</code></td>
-            <td>
-                <code><a class='link' href='#DelayInfo'>DelayInfo</a></code>
-            </td>
-        </tr>
-</table>
-
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=218)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=212)*
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a></p>
-
 
 ### CreateRingBuffer {#StreamConfig.CreateRingBuffer}
 
@@ -824,8 +797,6 @@ requirement. The <code>ring_buffer</code> channel is used to control the audio b
 ring buffer channel had been established and was still active, the driver must close that
 (ring buffer) channel and make every attempt to gracefully quiesce any on-going streaming
 operations in the process.</p>
-
-
 
 #### Request {#StreamConfig.CreateRingBuffer_Request}
 
@@ -840,7 +811,7 @@ operations in the process.</p>
         <tr>
             <td><code>ring_buffer</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -850,8 +821,6 @@ operations in the process.</p>
 
 <p>Retrieves top level health state.
 A driver not responding promptly can be used as an indication of an unhealthy driver.</p>
-
-
 
 #### Request {#StreamConfig.GetHealthState_Request}
 
@@ -873,8 +842,6 @@ A driver not responding promptly can be used as an indication of an unhealthy dr
 ### GetProperties {#StreamConfig.GetProperties}
 
 <p>Retrieves top level static properties.</p>
-
-
 
 #### Request {#StreamConfig.GetProperties_Request}
 
@@ -905,8 +872,6 @@ bits per sample. In the case where the driver supports either 16 or 32 bits samp
 either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 &lt;&lt;16bits,32bits&gt;,&lt;48KHz,96KHz&gt;&gt;.</p>
 
-
-
 #### Request {#StreamConfig.GetSupportedFormats_Request}
 
 &lt;EMPTY&gt;
@@ -927,8 +892,6 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 ### SetGain {#StreamConfig.SetGain}
 
 <p>Client update of the gain state.</p>
-
-
 
 #### Request {#StreamConfig.SetGain_Request}
 
@@ -955,8 +918,6 @@ This method is named <code>SignalProcessingConnect</code> instead of <code>Conne
 is intended to be composed, and hence the more verbose name allows differentiation and
 improved clarity.</p>
 
-
-
 #### Request {#StreamConfig.SignalProcessingConnect_Request}
 
 <table>
@@ -964,7 +925,7 @@ improved clarity.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.hardware.audio.signalprocessing/'>fuchsia.hardware.audio.signalprocessing</a>/<a class='link' href='../fuchsia.hardware.audio.signalprocessing/#SignalProcessing'>SignalProcessing</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -976,8 +937,6 @@ improved clarity.</p>
 sent by the client and this reply must include a <code>gain_db</code> set to 0dB or lower. The driver
 will not respond to subsequent client <code>WatchGainState</code> calls until the gain state changes
 from what was most recently reported.</p>
-
-
 
 #### Request {#StreamConfig.WatchGainState_Request}
 
@@ -1002,8 +961,6 @@ from what was most recently reported.</p>
 <code>WatchPlugState</code> sent by the client. The driver will not respond to subsequent client
 <code>WatchPlugState</code> calls until the plug state changes from what was most recently reported.</p>
 
-
-
 #### Request {#StreamConfig.WatchPlugState_Request}
 
 &lt;EMPTY&gt;
@@ -1026,13 +983,10 @@ from what was most recently reported.</p>
 <p>For an overview see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a>.</p>
 
-
 ### Connect {#StreamConfigConnector.Connect}
 
 <p>Connect to a <code>StreamConfig</code> protocol.
 This method allows a component to serve FIDL outside the devhost's control.</p>
-
-
 
 #### Request {#StreamConfigConnector.Connect_Request}
 
@@ -1041,7 +995,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
         <tr>
             <td><code>protocol</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#StreamConfig'>StreamConfig</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#StreamConfig'>StreamConfig</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1086,7 +1040,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Codec_GetDaiFormats_Response  {#Codec_GetDaiFormats_Response data-text="Codec_GetDaiFormats_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=151)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=137)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1101,7 +1055,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### Codec_SetDaiFormat_Response  {#Codec_SetDaiFormat_Response data-text="Codec_SetDaiFormat_Response"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=159)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=146)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1116,7 +1070,7 @@ This method allows a component to serve FIDL outside the devhost's control.</p>
 </table>
 
 ### DaiFormat  {#DaiFormat data-text="DaiFormat"}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=87)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=74)*
 <p>DAI format. Frames are made up of <code>number_of_channels</code> samples which have <code>bits_per_sample</code> bits
 of data within <code>bits_per_slot</code> arranged in <code>frame_format</code>. For more detailed information see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_dai">Digital Audio Interface</a>.</p>
@@ -1191,7 +1145,7 @@ fit.</p>
 </table>
 
 ### DaiFrameFormatCustom  {#DaiFrameFormatCustom data-text="DaiFrameFormatCustom"}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=68)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=58)*
 <p>Custom Frame format.</p>
 
 <table>
@@ -1210,10 +1164,7 @@ fit.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Clocking of data samples and frame sync output on either raising or falling sclk.
-If true then the sclk raises on the raising edge of the data and frame sync, i.e.
-the data will be sampled on the falling edge of sclk (the middle of the sclk cycle).
-Hence, if false then data will be sampled on the raising edge of sclk.</p>
+            <td><p>Clocking of data samples and frame sync output on either raising or falling sclk.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1240,7 +1191,7 @@ For example, for I2S with 32 bits slots set to 32, for TDM usually set to 1.</p>
 </table>
 
 ### DaiSupportedFormats  {#DaiSupportedFormats data-text="DaiSupportedFormats"}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=113)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=100)*
 <p>Formats supported by the DAI. Frames are made up of <code>number_of_channels</code> samples which have
 <code>bits_per_sample</code> bits of data within <code>bits_per_slot</code> bits arranged in <code>frame_formats</code>.
 All values listed in each vector are supported. When not all combinations supported by the driver
@@ -1397,7 +1348,7 @@ receiver.</p>
 </table>
 
 ### RingBufferPositionInfo  {#RingBufferPositionInfo data-text="RingBufferPositionInfo"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=124)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=68)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1408,8 +1359,8 @@ receiver.</p>
             </td>
             <td><p>The driver's best estimate of the time (in the CLOCK_MONOTONIC timeline) at which the
 playback/capture pointer reached the position indicated by <code>position</code>.
-<code>turn_on_delay</code> impact should not be incorporated into 'timestamp'.
-No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
+external_delay impact should not be incorporated into 'timestamp'.
+turn_on_delay impact should not be incorporated into 'timestamp'.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1426,7 +1377,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Response data-text="RingBuffer_GetVmo_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=179)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=123)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1449,7 +1400,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=224)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=168)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1511,24 +1462,6 @@ high clocked out at the rising edge of sclk. The frame sync must stay high for e
 clock cycle.</p>
 </td>
         </tr>
-        <tr id="DaiFrameFormatStandard.TDM2">
-<td><h3 id="DaiFrameFormatStandard.TDM2" class="add-link hide-from-toc">TDM2</h3></td>
-            <td><code>6</code></td>
-            <td><p>Left justified, variable number of channels, data starts one clock cycle after the frame
-sync changes from low to high clocked out at the rising edge of sclk. The frame sync must
-stay high for exactly 1 clock cycle.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="DaiFrameFormatStandard.TDM3">
-<td><h3 id="DaiFrameFormatStandard.TDM3" class="add-link hide-from-toc">TDM3</h3></td>
-            <td><code>7</code></td>
-            <td><p>Left justified, variable number of channels, data starts two clock cycles after the frame
-sync changes from low to high clocked out at the rising edge of sclk. The frame sync must
-stay high for exactly 1 clock cycle.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
 </table>
 
 ### DaiSampleFormat [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#DaiSampleFormat data-text="DaiSampleFormat"}
@@ -1564,10 +1497,32 @@ Type: <code>uint8</code>
         </tr>
 </table>
 
+### GainType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GainType data-text="GainType"}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=22)*
+<p>Gain type of representation.</p>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="GainType.DECIBELS">
+<td><h3 id="GainType.DECIBELS" class="add-link hide-from-toc">DECIBELS</h3></td>
+            <td><code>1</code></td>
+            <td><p>Gain specified in dB, for example -103.0dB or +3.2dB.</p>
+</td>
+        </tr>
+        <tr id="GainType.PERCENT">
+<td><h3 id="GainType.PERCENT" class="add-link hide-from-toc">PERCENT</h3></td>
+            <td><code>2</code></td>
+            <td><p>Gain specified as a percentage, for example 10.0% or 80.5%.</p>
+</td>
+        </tr>
+</table>
+
 ### GetVmoError [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#GetVmoError data-text="GetVmoError"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=136)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=80)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1694,7 +1649,7 @@ Each element of the vector defines attributes of a single channel.</p>
 ### CodecFormatInfo  {#CodecFormatInfo data-text="CodecFormatInfo"}
 
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=68)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=54)*
 <p>Codec format information.</p>
 
 <table>
@@ -1736,7 +1691,7 @@ actually stop playback/capture after a <code>Stop</code> command is issued.
 It may take some time for the hardware to get into fully stopped mode, for example due
 a power state change. This delay must be taken into account if playback/capture of samples
 after a 'Stop' command is not acceptable. Optional.
-If not included, the turn off delay is unknown.</p>
+If not included <code>turn_off_delay</code> is unknown.</p>
 </td>
         </tr>
 </table>
@@ -1779,59 +1734,6 @@ unspecified.</p>
         </tr>
 </table>
 
-### DelayInfo  {#DelayInfo data-text="DelayInfo"}
-
-
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=10)*
-<p>Delay information as returned by the driver.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="DelayInfo.internal_delay">
-<td><h3 id="DelayInfo.internal_delay" class="add-link hide-from-toc">1</h3></td>
-            <td><code>internal_delay</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-            <td><p>The driver's best estimate of the delay internal to the hardware it abstracts for
-the chosen format. If not included <code>internal_delay</code> is unknown. If unknown, the
-client may treat <code>internal_delay</code> as it chooses, e.g. may autodetect it, consider
-it zero, consider it a large number, etc.</p>
-<p><code>internal_delay</code> must be taken into account by the client when determining either
-the minimum lead time requirement (for playback) or the minimum capture delay (for
-capture).</p>
-<p>The data plane contents must be produced and consumed at the rate specified by the drivers
-configuration. However, some amount of buffering is required when moving data (for instance
-reading from or writing into the ring buffer for StreamConfig and Dai drivers), and this
-adds delay. In addition to this minimum buffering, more delay may be incurred by additional
-processing done in hardware or software.</p>
-<p>In many cases the hardware abstracted by the driver mostly adds delay in the form of a
-FIFO buffer used to transfer data in and out of an audio interconnect.
-In these cases, when consuming playback data, the hardware reads ahead by enough samples
-to fill the FIFO buffer; when producing capture data, samples are first held in the FIFO
-buffer before they are committed it to main system memory.
-In these cases <code>internal_delay</code> can be calculated based on the rate, frame size and the size
-of a hardware FIFO block.</p>
-</td>
-        </tr>
-        <tr id="DelayInfo.external_delay">
-<td><h3 id="DelayInfo.external_delay" class="add-link hide-from-toc">2</h3></td>
-            <td><code>external_delay</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-            <td><p>The driver's best estimate of the delay external to the hardware it abstracts for
-the chosen format. If not included <code>external_delay</code> is unknown. If unknown, the
-client may treat <code>external_delay</code> as it chooses, e.g. may autodetect it, consider
-it zero, consider it a large number, etc.</p>
-<p><code>external_delay</code> must be taken into account by the client when determining either
-the minimum lead time requirement (for playback) or the minimum capture delay (for
-capture).</p>
-</td>
-        </tr>
-</table>
-
 ### Format  {#Format data-text="Format"}
 
 
@@ -1846,6 +1748,72 @@ capture).</p>
                 <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
             </td>
             <td><p>Format supporting non-compressed PCM samples. Required.</p>
+</td>
+        </tr>
+</table>
+
+### GainFormat  {#GainFormat data-text="GainFormat"}
+
+
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=31)*
+<p>Gain format/parameters.</p>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="GainFormat.type">
+<td><h3 id="GainFormat.type" class="add-link hide-from-toc">1</h3></td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#GainType'>GainType</a></code>
+            </td>
+            <td><p>Specifies what the numbers for gain represent, e.g. a percentage. Required.</p>
+</td>
+        </tr>
+        <tr id="GainFormat.min_gain">
+<td><h3 id="GainFormat.min_gain" class="add-link hide-from-toc">2</h3></td>
+            <td><code>min_gain</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Minimum gain. Required.</p>
+</td>
+        </tr>
+        <tr id="GainFormat.max_gain">
+<td><h3 id="GainFormat.max_gain" class="add-link hide-from-toc">3</h3></td>
+            <td><code>max_gain</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Maximum gain. Required.</p>
+</td>
+        </tr>
+        <tr id="GainFormat.gain_step">
+<td><h3 id="GainFormat.gain_step" class="add-link hide-from-toc">4</h3></td>
+            <td><code>gain_step</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Gain step in decibels, this value must not be negative, but may be zero to convey an
+effectively continuous range of values. Must not exceed <code>max_gain_db</code> - <code>min_gain_db</code>.
+Required.</p>
+</td>
+        </tr>
+        <tr id="GainFormat.can_mute">
+<td><h3 id="GainFormat.can_mute" class="add-link hide-from-toc">5</h3></td>
+            <td><code>can_mute</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Gain mute capability. If not included, mute is not supported.</p>
+</td>
+        </tr>
+        <tr id="GainFormat.can_agc">
+<td><h3 id="GainFormat.can_agc" class="add-link hide-from-toc">6</h3></td>
+            <td><code>can_agc</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Automatic Gain Control (AGC) capability. If not included, AGC is not supported.</p>
 </td>
         </tr>
 </table>
@@ -2010,7 +1978,7 @@ respond to <code>WatchPlugState</code> only the first time it is called, with <c
 ### RingBufferProperties  {#RingBufferProperties data-text="RingBufferProperties"}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=47)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=9)*
 <p>Properties of the ring buffer. These values don't change once the ring buffer is created.</p>
 
 <table>
@@ -2025,7 +1993,6 @@ respond to <code>WatchPlugState</code> only the first time it is called, with <c
 the chosen format. When precisely synchronizing presentation across multiple entities
 (e.g. devices), the external delay should be taken into account.
 If not included <code>external_delay</code> is unknown.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 </td>
         </tr>
         <tr id="RingBufferProperties.fifo_depth">
@@ -2060,7 +2027,6 @@ undetected underruns when generating the data as determined by the <code>CreateR
 delays added by any software interfacing with the audio hardware do not occur under most
 scenarios, and must detect and report underruns. How an underrun is reported is not defined
 in this API.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
 </td>
         </tr>
         <tr id="RingBufferProperties.needs_cache_flush_or_invalidate">
@@ -2069,17 +2035,9 @@ in this API.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>When set to true, indicates that the ring buffer runs in a different cache coherency domain,
-hence clients need to make sure that their data has been flushed all the way to main memory
-(in the case of playback) or that their view of the ring buffer will need to be invalidated
-before read (in the case of capture).</p>
-<p>When set to false, indicates that the ring buffer runs in the same cache coherency domain,
-hence the driver does not require flushing/invalidation, as in there is no hardware external
-to the CPUs reading/writing from/to main memory bypassing the CPUs.
-Note that in this case the driver and client still need to make sure they synchronize their
-access to the data, for instance inserting the appropriate acquire fences before reading
-and release fences after writing.</p>
-<p>Required.</p>
+            <td><p>When set to true, indicates that clients need to make sure that their data has been flushed
+all the way to physical memory (in the case of playback) or that their view of the ring
+buffer will need to be invalidated before read (in the case of capture). Required.</p>
 </td>
         </tr>
         <tr id="RingBufferProperties.turn_on_delay">
@@ -2089,14 +2047,20 @@ and release fences after writing.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>The driver's best estimate of the amount of time it takes the hardware to actually start
-playback/capture, after a channel is activated by <code>SetActiveChannels</code>.
-Restated: the driver estimates that after <code>SetActiveChannels</code> enables a channel, its data
-will resume flowing at approximately <code>set_time</code> + <code>turn_on_delay</code>.
+playback/capture after:</p>
+<ol>
+<li>A <code>Start</code> command is completed as defined by the returned <code>start_time</code>, or</li>
+<li>A channel is moved from the inactive to the active state using the <code>SetActiveChannels</code>
+command and is completed as defined by the returned <code>set_time</code> making a channel active to
+actually playback/capture some time after the same channel was made inactive by a previous
+<code>SetActiveChannels</code> command.
 It may take some time for the hardware to get into fully operational mode, for example due
 a power state change or communication delays within the driver's multiple hardware entities
 as in a Bluetooth driver. This delay must be taken into account if not getting the initial
-audio samples played or captured is not acceptable.
-If not included <code>turn_on_delay</code> is unknown.</p>
+audio samples played or captured is not acceptable. If not included, turn_on_delay is
+considered 0.
+If not included <code>turn_on_delay</code> is unknown.</li>
+</ol>
 </td>
         </tr>
 </table>
@@ -2114,13 +2078,7 @@ If not included <code>turn_on_delay</code> is unknown.</p>
             <td>
                 <code>uint8[16]</code>
             </td>
-            <td><p>A unique identifier. If not included, there is no unique id for the StreamConfig.
-<code>unique_id</code> arrays starting with 0x42, 0x54, ... (or <code>BT</code> in ASCII) are
-reserved for drivers implementing Bluetooth technologies.
-<code>unique_id</code> arrays starting with 0x55, 0x53, 0x42, ... (or <code>USB</code> in ASCII) are
-reserved for drivers implementing USB technologies.
-Note that even though the above values map to readable ASCII characters, array
-values can span the entire uint8 range (0-255).</p>
+            <td><p>A unique identifier. If not included, there is no unique id for the StreamConfig.</p>
 </td>
         </tr>
         <tr id="StreamProperties.is_input">
@@ -2259,7 +2217,7 @@ notification updates to recover the hardware's clock.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_GetDaiFormats_Result data-text="Codec_GetDaiFormats_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=151)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=137)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_GetDaiFormats_Result.response">
@@ -2281,7 +2239,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### Codec_SetDaiFormat_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Codec_SetDaiFormat_Result data-text="Codec_SetDaiFormat_Result"}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=159)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=146)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Codec_SetDaiFormat_Result.response">
@@ -2372,7 +2330,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=179)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=123)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_GetVmo_Result.response">
@@ -2394,7 +2352,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=224)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=168)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
@@ -2583,7 +2541,7 @@ notification updates to recover the hardware's clock.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

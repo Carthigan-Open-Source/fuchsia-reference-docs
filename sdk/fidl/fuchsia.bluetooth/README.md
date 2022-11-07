@@ -6,7 +6,6 @@
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
-
 ## **STRUCTS**
 
 ### Address  {#Address data-text="Address"}
@@ -724,7 +723,7 @@ specifications (v5.2, Vol 4, Part E, 7.3.11 and Vol 3, Part C, 12.1).</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

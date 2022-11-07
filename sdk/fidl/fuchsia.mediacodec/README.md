@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## CodecFactory {#CodecFactory}
@@ -15,7 +14,6 @@
 media::StreamProcessor instances for decoders and encoders.</p>
 <p>The interface methods don't attempt to homogenize all codec types,
 preferring to have a separate dedicated message for decoders.</p>
-
 
 ### AttachLifetimeTracking {#CodecFactory.AttachLifetimeTracking}
 
@@ -61,8 +59,6 @@ bits on either end of the eventpair or its peer.</p>
 have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to transfer
 without causing CodecFactory channel failure).</p>
 
-
-
 #### Request {#CodecFactory.AttachLifetimeTracking_Request}
 
 <table>
@@ -94,8 +90,6 @@ CreateDecoder_Params params;
 CreateDecoder(params, decoder_request);</p>
 <p>See use_media_decoder code for more detail.</p>
 
-
-
 #### Request {#CodecFactory.CreateDecoder_Request}
 
 <table>
@@ -109,7 +103,7 @@ CreateDecoder(params, decoder_request);</p>
         <tr>
             <td><code>decoder</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -127,8 +121,6 @@ status here because finding the Codec is allowed to be fully async, so
 we don't necessarily yet know on return from this method which Codec
 will be selected, if any.</p>
 
-
-
 #### Request {#CodecFactory.CreateEncoder_Request}
 
 <table>
@@ -142,7 +134,7 @@ will be selected, if any.</p>
         <tr>
             <td><code>encoder</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -155,8 +147,6 @@ main CodecFactory connects to the driver-local CodecFactory.</p>
 <p>For now, the main CodecFactory will not send this.</p>
 <p>A SW-based local CodecFactory(s) will not send this event.</p>
 <p>Each codec in the list must be separately-described, for clean aggregation.</p>
-
-
 
 
 #### Response {#CodecFactory.OnCodecList_Response}

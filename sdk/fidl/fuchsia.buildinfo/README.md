@@ -5,19 +5,15 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
 *Defined in [fuchsia.buildinfo/buildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=32)*
 <p>Returns build information about a Fuchsia system.</p>
 
-
 ### GetBuildInfo {#Provider.GetBuildInfo}
 
 <p>Returns a table of build information.</p>
-
-
 
 #### Request {#Provider.GetBuildInfo_Request}
 

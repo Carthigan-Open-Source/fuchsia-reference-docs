@@ -5,14 +5,12 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
 *Defined in [fuchsia.power.clientlevel/clientlevel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.power.clientlevel/clientlevel.fidl;l=22)*
 <p>Allows a client to connect a <a class='link' href='#Watcher'>Watcher</a> to the power level of a given
 <a class='link' href='#ClientType'>ClientType</a>.</p>
-
 
 ### Connect {#Connector.Connect}
 
@@ -36,8 +34,6 @@ connected to the <a class='link' href='#ClientType'>ClientType</a> power level.<
 </li>
 </ul>
 
-
-
 #### Request {#Connector.Connect_Request}
 
 <table>
@@ -51,7 +47,7 @@ connected to the <a class='link' href='#ClientType'>ClientType</a> power level.<
         <tr>
             <td><code>watcher</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Watcher'>Watcher</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Watcher'>Watcher</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -66,7 +62,6 @@ server endpoint of a <code>Watcher</code> channel must first be connected to the
 level of the desired <a class='link' href='#ClientType'>ClientType</a> using the <a class='link' href='#Connector.Connect'>Connector.Connect</a> method.
 The client endpoint of a <code>Watcher</code> channel is only useful after it has been
 connected in this way.</p>
-
 
 ### Watch {#Watcher.Watch}
 
@@ -85,8 +80,6 @@ pattern.</p>
 <li><code>level</code> is an unsigned integer representing the power level of the
 connected <a class='link' href='#ClientType'>ClientType</a>.</li>
 </ul>
-
-
 
 #### Request {#Watcher.Watch_Request}
 

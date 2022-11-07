@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## SemanticListener {#SemanticListener}
@@ -13,12 +12,9 @@
 <p>A semantic provider is the client-side interface that the manager can use to enable or disable
 semantic updates, and to ask clients to perform accessibility actions.</p>
 
-
 ### HitTest {#SemanticListener.HitTest}
 
 <p>Asks the semantics provider to perform hit testing and return the result.</p>
-
-
 
 #### Request {#SemanticListener.HitTest_Request}
 
@@ -49,8 +45,6 @@ semantic updates, and to ask clients to perform accessibility actions.</p>
 
 <p>Asks the semantics provider to perform an accessibility action on the
 node with node id in the front-end.</p>
-
-
 
 #### Request {#SemanticListener.OnAccessibilityActionRequested_Request}
 
@@ -90,8 +84,6 @@ The semantics manager will clear all state when this is called with updates_enab
 When called with updates_enabled = true, the client should sent the full state of the
 current semantic tree.</p>
 
-
-
 #### Request {#SemanticListener.OnSemanticsModeChanged_Request}
 
 <table>
@@ -125,15 +117,12 @@ FIDL-compatible chunks, but commit them all at once.</p>
 invalid tree or unrecognized parent node id, the server will close the channel. The client is
 responsible for reconnecting and re-sending its state from scratch.</p>
 
-
 ### CommitUpdates {#SemanticTree.CommitUpdates}
 
 <p>Commits pending changes to node tree associated with the view using UpdateSemanticNodes and
 DeleteSemanticNodes. Updates are processed in the order in which they are received. If the
 committed updates result in an ill-formed tree (for example a missing root node or a cycle)
 the semantic manager will close the channel.</p>
-
-
 
 #### Request {#SemanticTree.CommitUpdates_Request}
 
@@ -147,8 +136,6 @@ the semantic manager will close the channel.</p>
 ### DeleteSemanticNodes {#SemanticTree.DeleteSemanticNodes}
 
 <p>Tells the root to remove nodes with node_ids from the semantic tree on the next commit.</p>
-
-
 
 #### Request {#SemanticTree.DeleteSemanticNodes_Request}
 
@@ -170,8 +157,6 @@ and does not wait for CommitUpdates(). It is the caller's
 responsibility to fire events on nodes that have been already commited.
 The return callback is invoked to acknowledge that the event was received.</p>
 
-
-
 #### Request {#SemanticTree.SendSemanticEvent_Request}
 
 <table>
@@ -192,8 +177,6 @@ The return callback is invoked to acknowledge that the event was received.</p>
 ### UpdateSemanticNodes {#SemanticTree.UpdateSemanticNodes}
 
 <p>Sends new/updated nodes to the root to add to the cache on the next commit.</p>
-
-
 
 #### Request {#SemanticTree.UpdateSemanticNodes_Request}
 
@@ -217,10 +200,7 @@ semantics manager supplies an interface to update, commit and delete information
 semantic tree for that view. If the semantic manager encounters an error, it will close the
 channel, delete any associated data and rely on the client to re-register.</p>
 
-
 ### RegisterViewForSemantics {#SemanticsManager.RegisterViewForSemantics}
-
-
 
 
 #### Request {#SemanticsManager.RegisterViewForSemantics_Request}
@@ -242,7 +222,7 @@ channel, delete any associated data and rely on the client to re-register.</p>
         <tr>
             <td><code>semantic_tree_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#SemanticTree'>SemanticTree</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#SemanticTree'>SemanticTree</a>&gt;</code>
             </td>
         </tr>
 </table>

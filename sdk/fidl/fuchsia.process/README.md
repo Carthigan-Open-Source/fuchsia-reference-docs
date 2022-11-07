@@ -5,11 +5,10 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=114)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=117)*
 <p>A low-level interface for launching processes.</p>
 <p>This interface is used for manually assembling a process. The caller supplies
 all the capabilities for the newly created process.</p>
@@ -21,13 +20,10 @@ state often use this interface directly. These clients use the
 <code>CreateWithoutStarting</code> method to create the process without actually
 starting it.</p>
 
-
 ### AddArgs {#Launcher.AddArgs}
 
 <p>Adds the given arguments to the command-line for the process.</p>
 <p>Calling this method multiple times concatenates the arguments.</p>
-
-
 
 #### Request {#Launcher.AddArgs_Request}
 
@@ -47,8 +43,6 @@ starting it.</p>
 <p>Adds the given variables to the environment variables for the process.</p>
 <p>Calling this method multiple times concatenates the variables.</p>
 
-
-
 #### Request {#Launcher.AddEnvirons_Request}
 
 <table>
@@ -66,8 +60,6 @@ starting it.</p>
 
 <p>Adds the given handles to the startup handles for the process.</p>
 <p>Calling this method multiple times concatenates the handles.</p>
-
-
 
 #### Request {#Launcher.AddHandles_Request}
 
@@ -88,8 +80,6 @@ starting it.</p>
 <p>The paths in the namespace must be non-overlapping. See
 <a href="https://fuchsia.dev/fuchsia-src/concepts/process/namespaces">https://fuchsia.dev/fuchsia-src/concepts/process/namespaces</a> for details.</p>
 <p>Calling this method multiple times concatenates the names.</p>
-
-
 
 #### Request {#Launcher.AddNames_Request}
 
@@ -112,8 +102,6 @@ state and is ready to launch another process.</p>
 <p>The caller is responsible for calling <code>zx_process_start</code> using the data
 in <code>ProcessStartData</code> to actually start the process.</p>
 <p><code>data</code> is present if, and only if, <code>status</code> is <code>ZX_OK</code>.</p>
-
-
 
 #### Request {#Launcher.CreateWithoutStarting_Request}
 
@@ -153,8 +141,6 @@ in <code>ProcessStartData</code> to actually start the process.</p>
 state and is ready to launch another process.</p>
 <p><code>process</code> is present if, and only if, <code>status</code> is <code>ZX_OK</code>.</p>
 
-
-
 #### Request {#Launcher.Launch_Request}
 
 <table>
@@ -186,29 +172,8 @@ state and is ready to launch another process.</p>
         </tr>
 </table>
 
-### SetOptions {#Launcher.SetOptions}
-
-<p>Sets the options with which the process is created.</p>
-<p>Calling this method multiple times will overwrite the current options.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#Launcher.SetOptions_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>options</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-</table>
-
-
 ## Resolver {#Resolver}
-*Defined in [fuchsia.process/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/resolver.fidl;l=31)*
+*Defined in [fuchsia.process/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/resolver.fidl;l=28)*
 <p>An interface for resolving names to executables and library loaders.</p>
 <p>An executable itself is often not sufficient to create a working process
 because many executables also load shared libraries. On Fuchsia, there is no
@@ -221,7 +186,6 @@ associated shared libraries.</p>
 <p>This interface is rarely used directly. Instead, <code>fdio_spawn</code> and
 <code>fdio_spawn_etc</code> use this interface internally when they try to run a file
 with a <code>#!resolve</code> directive.</p>
-<p><b>DEPRECATED </b></p>
 
 ### Resolve {#Resolver.Resolve}
 
@@ -234,8 +198,6 @@ handle when launching the process.</p>
 <p>For example, the resolver might locate the given <code>name</code> inside a package
 and return the executable binary from the package as well as a shared
 library loader scoped to that package.</p>
-
-
 
 #### Request {#Resolver.Resolve_Request}
 
@@ -473,6 +435,14 @@ their intended use by the new process as namespace entries.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/launcher.fidl;l=101">MAX</a></td>
+                <td>
+                    <code>4294967295</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
         <tr id="MAX_RESOLVE_NAME_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process/resolver.fidl;l=10">MAX_RESOLVE_NAME_SIZE</a></td>
                 <td>

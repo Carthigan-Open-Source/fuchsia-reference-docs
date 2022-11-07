@@ -5,13 +5,11 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
 *Defined in [fuchsia.sysmem/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/allocator.fidl;l=13)*
 <p>Allocates system memory buffers.</p>
-
 
 ### AllocateNonSharedCollection {#Allocator.AllocateNonSharedCollection}
 
@@ -32,8 +30,6 @@ keep the client end of this channel open while using the
 BufferCollection, and should notice when this channel closes and stop
 using the BufferCollection ASAP.</p>
 
-
-
 #### Request {#Allocator.AllocateNonSharedCollection_Request}
 
 <table>
@@ -41,7 +37,7 @@ using the BufferCollection ASAP.</p>
         <tr>
             <td><code>collection_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -55,8 +51,6 @@ converted into a BufferCollection using BindSharedCollection().</p>
 <p>Success/failure to populate the BufferCollection with buffers is
 determined via the BufferCollection interface.</p>
 
-
-
 #### Request {#Allocator.AllocateSharedCollection_Request}
 
 <table>
@@ -64,7 +58,7 @@ determined via the BufferCollection interface.</p>
         <tr>
             <td><code>token_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -90,8 +84,6 @@ BufferCollection channel is a single participant's connection to the
 logical BufferCollection.  There typically will be other participants
 with their own BufferCollection channel to the logical BufferCollection.</p>
 
-
-
 #### Request {#Allocator.BindSharedCollection_Request}
 
 <table>
@@ -105,7 +97,7 @@ with their own BufferCollection channel to the logical BufferCollection.</p>
         <tr>
             <td><code>buffer_collection_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -116,15 +108,13 @@ with their own BufferCollection channel to the logical BufferCollection.</p>
 <p>Set information about the current client that can be used by sysmem to
 help debug leaking memory and hangs waiting for constraints. |name| can
 be an arbitrary string, but the current process name (see
-fsl::GetCurrentProcessName()) is a good default. |id| can be an
-arbitrary id, but the current process ID (see
-fsl::GetCurrentProcessKoid()) is a good default.</p>
-<p>This information is propagated to all BufferCollections created using
+fsl::GetCurrentProcessName()) is a good default. |id| can be an arbitrary
+id, but the current process ID (see fsl::GetCurrentProcessKoid()) is a
+good default.
+This information is propagated to all BufferCollections created using
 BindSharedCollection() or AllocateNonSharedCollection() from this
 allocator. It does not affect BufferCollectionTokens, since they are
 often passed cross-process and should have their names managed manually.</p>
-
-
 
 #### Request {#Allocator.SetDebugClientInfo_Request}
 
@@ -183,8 +173,6 @@ be a zx_status_t from the FIDL layer.</p>
 be a BufferCollectionToken channel.  This can be obtained from
 zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
 
-
-
 #### Request {#Allocator.ValidateBufferCollectionToken_Request}
 
 <table>
@@ -211,7 +199,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
 </table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=549)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=225)*
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
 with other participants.  In other words, an instance of the BufferCollection
@@ -234,6 +222,28 @@ out) before allocating a new BufferCollection, to help control physical
 memory fragmentation and avoid overlap of buffer allocation lifetimes for
 the old and new collections. Collections can be large enough that it's worth
 avoiding allocation overlap (in time).</p>
+
+### AllocateSingleBuffer {#BufferCollection.AllocateSingleBuffer}
+
+<p>This allocates a new buffer that is consistent with the most recent call
+to SetConstraints(), if possible.  If not possible, this indicates the
+failure via OnNewBufferAllocated().</p>
+<p>Only a participant with write can do this.  Coordination among multiple
+participants with write is outside the scope of this interface.</p>
+<p>The participant is (intentionally) never informed of other participant's
+constraints.</p>
+
+#### Request {#BufferCollection.AllocateSingleBuffer_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>buffer_index</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr>
+</table>
 
 
 ### AttachLifetimeTracking {#BufferCollection.AttachLifetimeTracking}
@@ -292,8 +302,6 @@ signal bits on either end of the eventpair or its peer.</p>
 <p>The server_end may lack ZX_RIGHT_SIGNAL or ZX_RIGHT_SIGNAL_PEER, but
 must have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to
 transfer without causing CodecFactory channel failure).</p>
-
-
 
 #### Request {#BufferCollection.AttachLifetimeTracking_Request}
 
@@ -374,8 +382,6 @@ to help diagnose the bug in client code):</p>
 <li>0xFFFFFFFF (this is reasonable when an attenuation mask is computed)</li>
 </ul>
 
-
-
 #### Request {#BufferCollection.AttachToken_Request}
 
 <table>
@@ -389,7 +395,7 @@ to help diagnose the bug in client code):</p>
         <tr>
             <td><code>token_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -400,8 +406,6 @@ to help diagnose the bug in client code):</p>
 <p>This returns the same result code as WaitForBuffersAllocated if the
 buffer collection has been allocated or failed, or <code>ZX_ERR_UNAVAILABLE</code>
 if WaitForBuffersAllocated would block.</p>
-
-
 
 #### Request {#BufferCollection.CheckBuffersAllocated_Request}
 
@@ -420,82 +424,26 @@ if WaitForBuffersAllocated would block.</p>
         </tr>
 </table>
 
-### Close {#BufferCollection.Close}
+### CheckSingleBufferAllocated {#BufferCollection.CheckSingleBufferAllocated}
 
-<p>On a BufferCollectionToken channel:</p>
-<p>Normally a participant will convert a BufferCollectionToken into a
-BufferCollection view, but a particpant is also free to Close() the
-token (and then close the channel immediately or shortly later in
-response to server closing its end), which avoids causing logical buffer
-collection failure.  Normally an unexpected token channel close will
-cause logical buffer collection failure (the only exceptions being
-certain cases involving AttachToken() or SetDispensable()).</p>
-<p>On a BufferCollection channel:</p>
-<p>By default the server handles unexpected failure of a BufferCollection
-by failing the whole logical buffer collection.  Partly this is to
-expedite closing VMO handles to reclaim memory when any participant
-fails.  If a participant would like to cleanly close a BufferCollection
-view without causing logical buffer collection failure, the participant
-can send Close() before closing the client end of the BufferCollection
-channel.  If this is the last BufferCollection view, the logical buffer
-collection will still go away.  The Close() can occur before or after
-SetConstraints().  If before SetConstraints(), the buffer collection
-won't require constraints from this node in order to allocate.  If
-after SetConstraints(), the constraints are retained and aggregated
-along with any subsequent logical allocation(s), despite the lack of
-channel connection.</p>
-<p>On a BufferCollectionTokenGroup channel:</p>
-<p>By default, unexpected failure of a BufferCollectionTokenGroup will
-trigger failure of the logical BufferCollectionTokenGroup and will
-propagate failure to its parent.  To close a BufferCollectionTokenGroup
-channel without failing the logical group or propagating failure, send
-Close() before closing the channel client endpoint.</p>
-<p>If Close() occurs before AllChildrenPresent(), the logical buffer
-collection will still fail despite the Close() (because sysmem can't be
-sure whether all relevant children were created, so it's ambiguous
-whether all relevant constraints will be provided to sysmem).  If
-Close() occurs after AllChildrenPresent(), the children and all their
-constraints remain intact (just as they would if the
-BufferCollectionTokenGroup channel had remained open), and the close
-doesn't trigger or propagate failure.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+<p>A participant can use this message to have sysmem verify that this
+buffer_index exists.  This message is intentionally ignored by the
+server if the buffer_index <em>does</em> exist.  In that case, the client will
+see OnAllocateSingleBufferDone() soon with status == <code>ZX_OK</code> (if the
+client hasn't already seen that message).  If on the other hand the
+buffer_index does not exist, this message causes the server to send
+OnAllocateSingleBufferDone() with status == <code>ZX_ERR_NOT_FOUND</code>.  A
+particpant will typically use this when the participant receives a new
+buffer_index that the participant doesn't yet know about, to ensure that
+the participant won't be waiting forever for the
+OnAllocateSingleBufferDone() message regarding this buffer_index.</p>
 
-
-
-#### Request {#BufferCollection.Close_Request}
-
-&lt;EMPTY&gt;
-
-
-### DeprecatedClose {#BufferCollection.DeprecatedClose}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollection.DeprecatedClose_Request}
-
-&lt;EMPTY&gt;
-
-
-### DeprecatedSetDebugClientInfo {#BufferCollection.DeprecatedSetDebugClientInfo}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollection.DeprecatedSetDebugClientInfo_Request}
+#### Request {#BufferCollection.CheckSingleBufferAllocated_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>id</code></td>
+            <td><code>buffer_index</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -503,53 +451,50 @@ doesn't trigger or propagate failure.</p>
 </table>
 
 
-### DeprecatedSetName {#BufferCollection.DeprecatedSetName}
+### Close {#BufferCollection.Close}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+<p>The server handles unexpected failure of a BufferCollection by failing
+the whole logical buffer collection.  Partly this is to expedite closing
+VMO handles.  If a participant would like to cleanly close a
+BufferCollection view without causing logical buffer collection failure,
+the participant can send Close() before closing the client end of the
+BufferCollection channel.  If this is the last BufferCollection view, the
+logical buffer collection will still go away.</p>
+
+#### Request {#BufferCollection.Close_Request}
+
+&lt;EMPTY&gt;
 
 
+### CloseSingleBuffer {#BufferCollection.CloseSingleBuffer}
 
-#### Request {#BufferCollection.DeprecatedSetName_Request}
+<p>The CloseBuffer() doesn't immediately force all VMO handles to that
+buffer to close, but it does close any handle held by sysmem, and does
+notify all participants of the desire to close the buffer at which point
+each participant that's listening may close their handle to the buffer.</p>
+<p>Only a particpant with write can do this.  Coordination among multiple
+participants with write is outside of the scope of this interface.</p>
+<p><code>buffer_index</code> indicates which buffer to close.  If the buffer is already
+closed this has no effect (idempotent).</p>
+
+#### Request {#BufferCollection.CloseSingleBuffer_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>priority</code></td>
+            <td><code>buffer_index</code></td>
             <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
+                <code>uint64</code>
             </td>
         </tr>
 </table>
 
 
-### DeprecatedSync {#BufferCollection.DeprecatedSync}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollection.DeprecatedSync_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#BufferCollection.DeprecatedSync_Response}
-
-&lt;EMPTY&gt;
-
 ### GetAuxBuffers {#BufferCollection.GetAuxBuffers}
 
-<p>Deprecated</p>
 <p>Allows getting any aux buffers allocated after using
 SetConstraintsAuxBuffers().</p>
-<p>Sending this message is not permitted until WaitForBuffersAllocated()
-completes.</p>
+<p>Sending this message is not permitted until WaitForBuffersAllocated() completes.</p>
 <p>On failure, status will be a failing status and
 buffer_collection_info_aux_buffers won't be filled out, and won't have
 any handles.</p>
@@ -564,9 +509,6 @@ filled out to match the main buffer_count.</p>
 <p>It's legal for a participant that set
 &quot;allow_clear_aux_buffers_for_secure&quot; false to call GetAuxBuffers(), in
 which case buffer[0].vmo will not be set.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
-
-
 
 #### Request {#BufferCollection.GetAuxBuffers_Request}
 
@@ -591,147 +533,14 @@ which case buffer[0].vmo will not be set.</p>
         </tr>
 </table>
 
-### GetNodeRef {#BufferCollection.GetNodeRef}
-
-<p>This gets an event handle that can be used as a parameter to
-IsAlternateFor() called on any Node.  The client will not be granted the
-right to signal this event, as this handle should only be used as proof
-that the client obtained this handle from this Node.</p>
-<p>Because this is a get not a set, no Sync() is needed between the
-GetNodeRef() and the call to IsAlternateFor(), despite the two calls
-potentially being on different channels.</p>
-<p>See also IsAlternateFor().</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollection.GetNodeRef_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#BufferCollection.GetNodeRef_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>node_ref</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr>
-</table>
-
-### IsAlternateFor {#BufferCollection.IsAlternateFor}
-
-<p>This checks whether the calling node is in a subtree rooted at a
-different child token of a common parent BufferCollectionTokenGroup, in
-relation to the passed-in node_ref.</p>
-<p>This call is for assisting with admission control de-duplication, and
-with debugging.</p>
-<p>The node_ref must be obtained using GetNodeRef() of a
-BufferCollectionToken, BufferCollection, or BufferCollectionTokenGroup.</p>
-<p>The node_ref can be a duplicated handle; it's not necessary to call
-GetNodeRef() for every call to IsAlternateFor().</p>
-<p>If a calling token may not actually be a valid token at all due to
-a potentially hostile/untrusted provider of the token, call
-ValidateBufferCollectionToken() first instead of potentially getting
-stuck indefinitely if IsAlternateFor() never responds due to a calling
-token not being a real token (not really talking to sysmem).  Another
-option is to call BindSharedCollection with this token first which also
-validates the token along with converting it to a BufferCollection, then
-call BufferCollection IsAlternateFor().</p>
-<p>error values:</p>
-<p>ZX_ERR_NOT_FOUND means the node_ref wasn't found within the same logical
-buffer collection as the calling Node.  Before logical allocation and
-within the same logical allocation sub-tree, this essentially means that
-the node_ref was never part of this logical buffer collection, since
-before logical allocation all node_refs that come into existence remain
-in existence at least until logical allocation (including Node(s) that
-have done a Close() and closed their channel), and for ZX_ERR_NOT_FOUND
-to be returned, this Node's channel needs to still be connected server
-side, which won't be the case if the whole logical allocation has
-failed.  After logical allocation or in a different logical allocation
-sub-tree there are additional potential reasons for this error.  For
-example a different logical allocation (separated from this Node(s)
-logical allocation by an AttachToken() or SetDispensable()) can fail its
-sub-tree deleting those Node(s), or a BufferCollectionTokenGroup may
-exist and may select a different child sub-tree than the sub-tree the
-node_ref is in causing deletion of the node_ref Node.  The only time
-sysmem keeps a Node around after that Node has no corresponding channel
-is when Close() is used and the Node's sub-tree has not yet failed.
-Another reason for this error is if the node_ref is an eventpair handle
-with sufficient rights, but isn't actually a real node_ref obtained from
-GetNodeRef().</p>
-<p>ZX_ERR_INVALID_ARGS means the caller passed a node_ref that isn't an
-eventpair handle, or doesn't have the needed rights expected on a real
-node_ref.</p>
-<p>No other failing status codes are returned by this call.  However,
-sysmem may add additional codes in future, so the client should have
-sensible default handling for any failing status code.</p>
-<p>On success, is_alternate has the following meaning:</p>
-<ul>
-<li>true - The first parent node in common between the calling node and
-the node_ref Node is a BufferCollectionTokenGroup.  This means that
-the calling Node and the node_ref Node will <em>not</em> have both their
-constraints apply - rather sysmem will choose one or the other of
-the constraints - never both.  This is because only one child of
-a BufferCollectionTokenGroup is selected during logical allocation,
-with only that one child's sub-tree contributing to constraints
-aggregation.</li>
-<li>false - The first parent node in common between the calling Node and
-the node_ref Node is not a BufferCollectionTokenGroup.  Currently,
-this means the first parent node in common is a
-BufferCollectionToken or BufferCollection (regardless of not
-Close()ed or Close()ed).  This means that the calling Node and the
-node_ref Node <em>may</em> have both their constraints apply during
-constraints aggregation of the logical allocation, if both Node(s)
-are selected by any parent BufferCollectionTokenGroup(s) involved.
-In this case, there is no BufferCollectionTokenGroup that will
-directly prevent the two Node(s) from both being selected and their
-constraints both aggregated, but even when false, one or both
-Node(s) may still be eliminated from consideration if one or both
-Node(s) has a direct or indirect parent BufferCollectionTokenGroup
-which selects a child sub-tree other than the sub-tree containing
-the calling Node or node_ref Node.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollection.IsAlternateFor_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>node_ref</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#BufferCollection.IsAlternateFor_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node_IsAlternateFor_Result'>Node_IsAlternateFor_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### SetConstraints {#BufferCollection.SetConstraints}
 
 <p>Provide BufferCollectionConstraints to the logical BufferCollection.</p>
 <p>A participant may only call SetConstraints() once.</p>
 <p>Sometimes the initiator is a participant only in the sense of wanting to
-keep an eye on success/failure to populate with buffers, and zx.status
-on failure.  In that case, <code>has_constraints</code> can be false, and
-<code>constraints</code> will be ignored.</p>
+keep an eye on success/failure to populate with buffers, and zx.status on
+failure.  In that case, <code>has_constraints</code> can be false, and <code>constraints</code>
+will be ignored.</p>
 <p>VMO handles will not be provided to the client that sends null
 constraints - that can be intentional for an initiator that doesn't need
 VMO handles.  Not having VMO handles doesn't prevent the initator from
@@ -749,8 +558,6 @@ VMO handles in BufferCollectionInfo, but can still find out how many
 buffers were allocated and can still refer to buffers by their
 buffer_index.</p>
 <p><code>constraints</code> are constraints on the buffer collection.</p>
-
-
 
 #### Request {#BufferCollection.SetConstraints_Request}
 
@@ -773,15 +580,11 @@ buffer_index.</p>
 
 ### SetConstraintsAuxBuffers {#BufferCollection.SetConstraintsAuxBuffers}
 
-<p>Deprecated</p>
 <p>Optionally sent before SetConstraints() to set constraints related to
 clear (not encrypted, not in protected/secure memory) aux buffers.  This
 is only valid when sent before SetConstraints().  Invalid settings may
 not result in channel closure until SetConstraints() is received by
 sysmem.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
-
-
 
 #### Request {#BufferCollection.SetConstraintsAuxBuffers_Request}
 
@@ -798,29 +601,7 @@ sysmem.</p>
 
 ### SetDebugClientInfo {#BufferCollection.SetDebugClientInfo}
 
-<p>Set information about the current client that can be used by sysmem to
-help debug leaking memory and hangs waiting for constraints. |name| can
-be an arbitrary string, but the current process name (see
-fsl::GetCurrentProcessName()) is a good default. |id| can be an
-arbitrary id, but the current process ID (see
-fsl::GetCurrentProcessKoid()) is a good default.</p>
-<p>Also used when verbose logging is enabled (see SetVerboseLogging()) to
-indicate which client is closing their channel first, leading to
-sub-tree failure (which can be normal if the purpose of the sub-tree is
-over, but if happening earlier than expected, the
-client-channel-specific name can help diagnose where the failure is
-first coming from, from sysmem's point of view).</p>
-<p>By default (unless overriden by this message or using
-Allocator.SetDebugClientInfo()), a Node will copy info from its
-parent Node at the time the child Node is created.  While this can be
-better than nothing, it's often better for each participant to use
-Node.SetDebugClientInfo() or Allocator.SetDebugClientInfo() to keep the
-info directly relevant to the current client.  Also, SetVerboseLogging()
-can be used to help disambiguate if a Node is suspected of having info
-that was copied from its parent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
+<p>See BufferCollectionToken.SetClientDebugInfo.</p>
 
 #### Request {#BufferCollection.SetDebugClientInfo_Request}
 
@@ -841,38 +622,11 @@ that was copied from its parent.</p>
 </table>
 
 
-### SetDebugTimeoutLogDeadline {#BufferCollection.SetDebugTimeoutLogDeadline}
-
-<p>Sysmem logs a warning if not all clients have set constraints 5 seconds
-after creating a collection. Clients can call this method to change
-when the log is printed. If multiple client set the deadline, it's
-unspecified which deadline will take effect.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollection.SetDebugTimeoutLogDeadline_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>deadline</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-        </tr>
-</table>
-
-
 ### SetName {#BufferCollection.SetName}
 
-<p>Set a name for VMOs in this buffer collection. The name may be truncated
-shorter. The name only affects VMOs allocated after it's set - this call
-does not rename existing VMOs. If multiple clients set different names
-then the larger priority value will win.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
+<p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
+only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
+multiple clients set different names then the larger priority value will win.</p>
 
 #### Request {#BufferCollection.SetName_Request}
 
@@ -893,75 +647,9 @@ then the larger priority value will win.</p>
 </table>
 
 
-### SetVerboseLogging {#BufferCollection.SetVerboseLogging}
-
-<p>Verbose logging includes constraints set via SetConstraints() from each
-client along with info set via SetDebugClientInfo() and the structure of
-the tree of Node(s).</p>
-<p>Normally sysmem prints only a single line complaint when aggregation
-fails, with just the specific detailed reason that aggregation failed,
-with minimal context.  While this is often enough to diagnose a problem
-if only a small change was made and the system had been working before
-the small change, it's often not particularly helpful for getting a new
-buffer collection to work for the first time.  Especially with more
-complex trees of nodes, involving things like AttachToken(),
-SetDispensable(), BufferCollectionTokenGroup nodes, and associated
-sub-trees of nodes, verbose logging may help in diagnosing what the tree
-looks like and why it's failing a logical allocation, or why a tree or
-sub-tree is failing sooner than expected.</p>
-<p>The intent of the extra logging is to be acceptable from a performance
-point of view, if only enabled on a low number of buffer collections.
-If we're not tracking down a bug, we shouldn't send this message.</p>
-<p>If too many participants leave verbose logging enabled, we may end up
-needing to require that system-wide sysmem verbose logging be permitted
-via some other setting, to avoid sysmem spamming the log too much due to
-this message.</p>
-<p>This may be a NOP for some nodes due to intentional policy associated
-with the node, if we don't trust a node enough to let it turn on verbose
-logging.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollection.SetVerboseLogging_Request}
-
-&lt;EMPTY&gt;
-
-
 ### Sync {#BufferCollection.Sync}
 
-<p>Ensure that previous messages, including Duplicate() messages on a
-token, collection, or group, have been received server side.</p>
-<p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
-valid sysmem token risks the Sync() hanging forever.  See
-ValidateBufferCollectionToken() for one way to mitigate the possibility
-of a hostile/fake BufferCollectionToken at the cost of one round trip.
-Another way is to pass the token to BindSharedCollection(), which also
-validates the token as part of exchanging it for a BufferCollection
-channel, and BufferCollection Sync() can then be used.</p>
-<p>After a Sync(), it's then safe to send the client end of token_request
-to another participant knowing the server will recognize the token when
-it's sent into BindSharedCollection() by the other participant.</p>
-<p>Other options include waiting for each token.Duplicate() to complete
-individually (using separate call to token.Sync() after each), or
-calling Sync() on BufferCollection after the token has been turned in
-via BindSharedCollection().</p>
-<p>Another way to mitigate is to avoid calling Sync() on the token, and
-instead later deal with potential failure of BufferCollection.Sync() if
-the original token was invalid.  This option can be preferable from a
-performance point of view, but requires client code to delay sending
-tokens duplicated from this token until after client code has converted
-the duplicating token to a BufferCollection and received successful
-response from BufferCollection.Sync() (or received
-OnDuplicatedTokensKnownByServer()).</p>
-<p>Prefer using BufferCollection.Sync() instead, when feasible (see above).
-When BufferCollection.Sync() isn't feasible, the caller must already
-know that this token is/was valid, or BufferCollectionToken.Sync() may
-hang forever.  See ValidateBufferCollectionToken() to check token
-validity first if the token isn't already known to be (is/was) valid.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
+<p>See comments on BufferCollectionToken::Sync().</p>
 
 #### Request {#BufferCollection.Sync_Request}
 
@@ -980,8 +668,8 @@ some failure detail if allocation has been attempted but failed.</p>
 <ul>
 <li>All BufferCollectionToken(s) of the logical BufferCollectionToken
 must be turned in via BindSharedCollection().</li>
-<li>All BufferCollection(s) of the logical BufferCollection must have
-had SetConstraints() sent to them.</li>
+<li>All BufferCollection(s) of the logical BufferCollection must have had
+SetConstraints() sent to them.</li>
 </ul>
 <p>Returns <code>ZX_OK</code> if successful.
 Returns <code>ZX_ERR_NO_MEMORY</code> if the request is valid but cannot be
@@ -992,8 +680,6 @@ Returns <code>ZX_ERR_INVALID_ARGS</code> if the request is malformed.
 Returns <code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be
 satisfied, perhaps due to hardware limitations.</p>
 <p><code>buffer_collection_info</code> has the VMO handles and other related info.</p>
-
-
 
 #### Request {#BufferCollection.WaitForBuffersAllocated_Request}
 
@@ -1018,126 +704,18 @@ satisfied, perhaps due to hardware limitations.</p>
         </tr>
 </table>
 
-## BufferCollectionToken {#BufferCollectionToken}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=305)*
-<p>A BufferCollectionToken is not a BufferCollection, but rather a way to
-identify a potential shared BufferCollection prior to the BufferCollection
-being allocated.</p>
-<p>We use a channel for the BufferCollectionToken instead of a single eventpair
-(pair) because this way we can detect error conditions like a participant
-dying mid-create.</p>
+### WaitForSingleBufferAllocated {#BufferCollection.WaitForSingleBufferAllocated}
 
+<p>Completes when AllocateBuffer is done.  Callers who wish to avoid
+blocking a thread while waiting can use OnAllocateSingleBufferDone()
+instead.</p>
 
-### Close {#BufferCollectionToken.Close}
-
-<p>On a BufferCollectionToken channel:</p>
-<p>Normally a participant will convert a BufferCollectionToken into a
-BufferCollection view, but a particpant is also free to Close() the
-token (and then close the channel immediately or shortly later in
-response to server closing its end), which avoids causing logical buffer
-collection failure.  Normally an unexpected token channel close will
-cause logical buffer collection failure (the only exceptions being
-certain cases involving AttachToken() or SetDispensable()).</p>
-<p>On a BufferCollection channel:</p>
-<p>By default the server handles unexpected failure of a BufferCollection
-by failing the whole logical buffer collection.  Partly this is to
-expedite closing VMO handles to reclaim memory when any participant
-fails.  If a participant would like to cleanly close a BufferCollection
-view without causing logical buffer collection failure, the participant
-can send Close() before closing the client end of the BufferCollection
-channel.  If this is the last BufferCollection view, the logical buffer
-collection will still go away.  The Close() can occur before or after
-SetConstraints().  If before SetConstraints(), the buffer collection
-won't require constraints from this node in order to allocate.  If
-after SetConstraints(), the constraints are retained and aggregated
-along with any subsequent logical allocation(s), despite the lack of
-channel connection.</p>
-<p>On a BufferCollectionTokenGroup channel:</p>
-<p>By default, unexpected failure of a BufferCollectionTokenGroup will
-trigger failure of the logical BufferCollectionTokenGroup and will
-propagate failure to its parent.  To close a BufferCollectionTokenGroup
-channel without failing the logical group or propagating failure, send
-Close() before closing the channel client endpoint.</p>
-<p>If Close() occurs before AllChildrenPresent(), the logical buffer
-collection will still fail despite the Close() (because sysmem can't be
-sure whether all relevant children were created, so it's ambiguous
-whether all relevant constraints will be provided to sysmem).  If
-Close() occurs after AllChildrenPresent(), the children and all their
-constraints remain intact (just as they would if the
-BufferCollectionTokenGroup channel had remained open), and the close
-doesn't trigger or propagate failure.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.Close_Request}
-
-&lt;EMPTY&gt;
-
-
-### CreateBufferCollectionTokenGroup {#BufferCollectionToken.CreateBufferCollectionTokenGroup}
-
-<p>Most sysmem clients and many participants don't need to care about this
-message or about BufferCollectionTokenGroup(s) in general.</p>
-<p>A BufferCollectionTokenGroup is used to create a 1 of N OR among N child
-tokens.  The child tokens which are not selected during aggregation will
-fail (close), which a potential participant should notice when their
-BufferCollection channel client endpoint sees PEER_CLOSED, allowing the
-participant to clean up the speculative usage that didn't end up
-happening (similarly to a normal BufferCollection server end closing
-on failure of a logical buffer collection).</p>
-<p>See comments on protocol BufferCollectionTokenGroup.</p>
-<p>Any rights_attenuation_mask or AttachToken()/SetDispensable() to be
-applied to the whole group can be achieved with a token for this purpose
-as a direct parent of the group.</p>
-<p>group_request - the server end of a BufferCollectionTokenGroup channel
-to be served by sysmem.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.CreateBufferCollectionTokenGroup_Request}
+#### Request {#BufferCollection.WaitForSingleBufferAllocated_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>group_request</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionTokenGroup'>BufferCollectionTokenGroup</a>&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-### DeprecatedClose {#BufferCollectionToken.DeprecatedClose}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.DeprecatedClose_Request}
-
-&lt;EMPTY&gt;
-
-
-### DeprecatedSetDebugClientInfo {#BufferCollectionToken.DeprecatedSetDebugClientInfo}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.DeprecatedSetDebugClientInfo_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>id</code></td>
+            <td><code>buffer_index</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -1145,64 +723,46 @@ to be served by sysmem.</p>
 </table>
 
 
-### DeprecatedSetDebugTimeoutLogDeadline {#BufferCollectionToken.DeprecatedSetDebugTimeoutLogDeadline}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.DeprecatedSetDebugTimeoutLogDeadline_Request}
+#### Response {#BufferCollection.WaitForSingleBufferAllocated_Response}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>deadline</code></td>
+            <td><code>status</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr>
+        <tr>
+            <td><code>buffer_info</code></td>
+            <td>
+                <code><a class='link' href='#SingleBufferInfo'>SingleBufferInfo</a></code>
             </td>
         </tr>
 </table>
 
+## BufferCollectionToken {#BufferCollectionToken}
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=17)*
+<p>A BufferCollectionToken is not a BufferCollection, but rather a way to
+identify a potential shared BufferCollection prior to the BufferCollection
+being allocated.</p>
+<p>We use a channel for the BufferCollectionToken instead of a single eventpair
+(pair) because this way we can detect error conditions like a participant
+dying mid-create.</p>
 
-### DeprecatedSetName {#BufferCollectionToken.DeprecatedSetName}
+### Close {#BufferCollectionToken.Close}
 
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+<p>Normally a participant will convert the token into a BufferCollection
+view, but a particpant is also free to Close() the token (and then close
+the channel immediately or shortly later in response to server closing
+its end), which avoids causing logical buffer collection failure.
+Normally an unexpected token channel close will cause
+logical buffer collection failure.</p>
 
-
-
-#### Request {#BufferCollectionToken.DeprecatedSetName_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>priority</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr>
-</table>
-
-
-### DeprecatedSync {#BufferCollectionToken.DeprecatedSync}
-
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.DeprecatedSync_Request}
+#### Request {#BufferCollectionToken.Close_Request}
 
 &lt;EMPTY&gt;
 
-
-#### Response {#BufferCollectionToken.DeprecatedSync_Response}
-
-&lt;EMPTY&gt;
 
 ### Duplicate {#BufferCollectionToken.Duplicate}
 
@@ -1244,8 +804,6 @@ attenuation should be applied.</p>
 The client end of this channel acts as another participant in creating the
 shared BufferCollection.</p>
 
-
-
 #### Request {#BufferCollectionToken.Duplicate_Request}
 
 <table>
@@ -1259,7 +817,7 @@ shared BufferCollection.</p>
         <tr>
             <td><code>token_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -1271,13 +829,8 @@ shared BufferCollection.</p>
 shared BufferCollection. A new token will be returned for each entry in
 the <code>rights_attenuation_masks</code> array. The return value is the client
 ends of each new participant token.</p>
-<p>If the calling token may not actually be a valid token at all due to
-a potentially hostile/untrusted provider of the token, consider using
-ValidateBufferCollectionToken() first instead of potentially getting
-stuck indefinitely if DuplicateSync() never responds due to the calling
-token not being a real token.</p>
-<p>In contrast to Duplicate(), no Sync() (see &quot;protocol Node&quot;) is needed
-after calling this method.</p>
+<p>In contrast to Duplicate(), no Sync() is needed after calling this
+method.</p>
 <p>All tokens must be turned in via BindSharedCollection() or Close() for a
 BufferCollection to be successfully created.</p>
 <p>In each entry of <code>rights_attenuation_masks</code>, rights bits that are zero
@@ -1287,8 +840,6 @@ attenuate the rights available to a participant. This does not allow a
 participant to gain rights that the participant doesn't already have.
 The value ZX_RIGHT_SAME_RIGHTS can be used to specify that no
 attenuation should be applied.</p>
-
-
 
 #### Request {#BufferCollectionToken.DuplicateSync_Request}
 
@@ -1315,164 +866,14 @@ attenuation should be applied.</p>
         </tr>
 </table>
 
-### GetNodeRef {#BufferCollectionToken.GetNodeRef}
-
-<p>This gets an event handle that can be used as a parameter to
-IsAlternateFor() called on any Node.  The client will not be granted the
-right to signal this event, as this handle should only be used as proof
-that the client obtained this handle from this Node.</p>
-<p>Because this is a get not a set, no Sync() is needed between the
-GetNodeRef() and the call to IsAlternateFor(), despite the two calls
-potentially being on different channels.</p>
-<p>See also IsAlternateFor().</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.GetNodeRef_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#BufferCollectionToken.GetNodeRef_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>node_ref</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr>
-</table>
-
-### IsAlternateFor {#BufferCollectionToken.IsAlternateFor}
-
-<p>This checks whether the calling node is in a subtree rooted at a
-different child token of a common parent BufferCollectionTokenGroup, in
-relation to the passed-in node_ref.</p>
-<p>This call is for assisting with admission control de-duplication, and
-with debugging.</p>
-<p>The node_ref must be obtained using GetNodeRef() of a
-BufferCollectionToken, BufferCollection, or BufferCollectionTokenGroup.</p>
-<p>The node_ref can be a duplicated handle; it's not necessary to call
-GetNodeRef() for every call to IsAlternateFor().</p>
-<p>If a calling token may not actually be a valid token at all due to
-a potentially hostile/untrusted provider of the token, call
-ValidateBufferCollectionToken() first instead of potentially getting
-stuck indefinitely if IsAlternateFor() never responds due to a calling
-token not being a real token (not really talking to sysmem).  Another
-option is to call BindSharedCollection with this token first which also
-validates the token along with converting it to a BufferCollection, then
-call BufferCollection IsAlternateFor().</p>
-<p>error values:</p>
-<p>ZX_ERR_NOT_FOUND means the node_ref wasn't found within the same logical
-buffer collection as the calling Node.  Before logical allocation and
-within the same logical allocation sub-tree, this essentially means that
-the node_ref was never part of this logical buffer collection, since
-before logical allocation all node_refs that come into existence remain
-in existence at least until logical allocation (including Node(s) that
-have done a Close() and closed their channel), and for ZX_ERR_NOT_FOUND
-to be returned, this Node's channel needs to still be connected server
-side, which won't be the case if the whole logical allocation has
-failed.  After logical allocation or in a different logical allocation
-sub-tree there are additional potential reasons for this error.  For
-example a different logical allocation (separated from this Node(s)
-logical allocation by an AttachToken() or SetDispensable()) can fail its
-sub-tree deleting those Node(s), or a BufferCollectionTokenGroup may
-exist and may select a different child sub-tree than the sub-tree the
-node_ref is in causing deletion of the node_ref Node.  The only time
-sysmem keeps a Node around after that Node has no corresponding channel
-is when Close() is used and the Node's sub-tree has not yet failed.
-Another reason for this error is if the node_ref is an eventpair handle
-with sufficient rights, but isn't actually a real node_ref obtained from
-GetNodeRef().</p>
-<p>ZX_ERR_INVALID_ARGS means the caller passed a node_ref that isn't an
-eventpair handle, or doesn't have the needed rights expected on a real
-node_ref.</p>
-<p>No other failing status codes are returned by this call.  However,
-sysmem may add additional codes in future, so the client should have
-sensible default handling for any failing status code.</p>
-<p>On success, is_alternate has the following meaning:</p>
-<ul>
-<li>true - The first parent node in common between the calling node and
-the node_ref Node is a BufferCollectionTokenGroup.  This means that
-the calling Node and the node_ref Node will <em>not</em> have both their
-constraints apply - rather sysmem will choose one or the other of
-the constraints - never both.  This is because only one child of
-a BufferCollectionTokenGroup is selected during logical allocation,
-with only that one child's sub-tree contributing to constraints
-aggregation.</li>
-<li>false - The first parent node in common between the calling Node and
-the node_ref Node is not a BufferCollectionTokenGroup.  Currently,
-this means the first parent node in common is a
-BufferCollectionToken or BufferCollection (regardless of not
-Close()ed or Close()ed).  This means that the calling Node and the
-node_ref Node <em>may</em> have both their constraints apply during
-constraints aggregation of the logical allocation, if both Node(s)
-are selected by any parent BufferCollectionTokenGroup(s) involved.
-In this case, there is no BufferCollectionTokenGroup that will
-directly prevent the two Node(s) from both being selected and their
-constraints both aggregated, but even when false, one or both
-Node(s) may still be eliminated from consideration if one or both
-Node(s) has a direct or indirect parent BufferCollectionTokenGroup
-which selects a child sub-tree other than the sub-tree containing
-the calling Node or node_ref Node.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.IsAlternateFor_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>node_ref</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#BufferCollectionToken.IsAlternateFor_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node_IsAlternateFor_Result'>Node_IsAlternateFor_Result</a></code>
-            </td>
-        </tr>
-</table>
-
 ### SetDebugClientInfo {#BufferCollectionToken.SetDebugClientInfo}
 
 <p>Set information about the current client that can be used by sysmem to
 help debug leaking memory and hangs waiting for constraints. |name| can
 be an arbitrary string, but the current process name (see
-fsl::GetCurrentProcessName()) is a good default. |id| can be an
-arbitrary id, but the current process ID (see
-fsl::GetCurrentProcessKoid()) is a good default.</p>
-<p>Also used when verbose logging is enabled (see SetVerboseLogging()) to
-indicate which client is closing their channel first, leading to
-sub-tree failure (which can be normal if the purpose of the sub-tree is
-over, but if happening earlier than expected, the
-client-channel-specific name can help diagnose where the failure is
-first coming from, from sysmem's point of view).</p>
-<p>By default (unless overriden by this message or using
-Allocator.SetDebugClientInfo()), a Node will copy info from its
-parent Node at the time the child Node is created.  While this can be
-better than nothing, it's often better for each participant to use
-Node.SetDebugClientInfo() or Allocator.SetDebugClientInfo() to keep the
-info directly relevant to the current client.  Also, SetVerboseLogging()
-can be used to help disambiguate if a Node is suspected of having info
-that was copied from its parent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
+fsl::GetCurrentProcessName()) is a good default. |id| can be an arbitrary
+id, but the current process ID (see fsl::GetCurrentProcessKoid()) is a
+good default.</p>
 
 #### Request {#BufferCollectionToken.SetDebugClientInfo_Request}
 
@@ -1499,9 +900,6 @@ that was copied from its parent.</p>
 after creating a collection. Clients can call this method to change
 when the log is printed. If multiple client set the deadline, it's
 unspecified which deadline will take effect.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 
 #### Request {#BufferCollectionToken.SetDebugTimeoutLogDeadline_Request}
 
@@ -1550,19 +948,7 @@ from the server end due to abrupt failure of any BufferCollectionToken
 or BufferCollection that the client has SetDispensable() and given out
 to another process.  For this reason, the client should take extra care
 to notice failure of that other process via other means.</p>
-<p>While it is possible (and potentially useful) to SetDispensable() on a
-direct child of a BufferCollectionTokenGroup, it isn't possible to later
-replace a failed dispensable token that was a direct child of a group
-with a new token using AttachToken() (since there's no AttachToken() on
-a group).  Instead, to enable AttachToken() replacement in this case,
-create an additional non-dispensable token (node) that's a direct child
-of the group and make the existing dispensable token a child of the
-additional token (node).  This way, the additional token (node) that is
-a direct child of the group has BufferCollection.AttachToken() which can
-be used to replace the failed dispensable token.</p>
 <p>SetDispensable() on an already-dispensable token is idempotent.</p>
-
-
 
 #### Request {#BufferCollectionToken.SetDispensable_Request}
 
@@ -1571,13 +957,9 @@ be used to replace the failed dispensable token.</p>
 
 ### SetName {#BufferCollectionToken.SetName}
 
-<p>Set a name for VMOs in this buffer collection. The name may be truncated
-shorter. The name only affects VMOs allocated after it's set - this call
-does not rename existing VMOs. If multiple clients set different names
-then the larger priority value will win.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
+<p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
+only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
+multiple clients set different names then the larger priority value will win.</p>
 
 #### Request {#BufferCollectionToken.SetName_Request}
 
@@ -1598,75 +980,32 @@ then the larger priority value will win.</p>
 </table>
 
 
-### SetVerboseLogging {#BufferCollectionToken.SetVerboseLogging}
-
-<p>Verbose logging includes constraints set via SetConstraints() from each
-client along with info set via SetDebugClientInfo() and the structure of
-the tree of Node(s).</p>
-<p>Normally sysmem prints only a single line complaint when aggregation
-fails, with just the specific detailed reason that aggregation failed,
-with minimal context.  While this is often enough to diagnose a problem
-if only a small change was made and the system had been working before
-the small change, it's often not particularly helpful for getting a new
-buffer collection to work for the first time.  Especially with more
-complex trees of nodes, involving things like AttachToken(),
-SetDispensable(), BufferCollectionTokenGroup nodes, and associated
-sub-trees of nodes, verbose logging may help in diagnosing what the tree
-looks like and why it's failing a logical allocation, or why a tree or
-sub-tree is failing sooner than expected.</p>
-<p>The intent of the extra logging is to be acceptable from a performance
-point of view, if only enabled on a low number of buffer collections.
-If we're not tracking down a bug, we shouldn't send this message.</p>
-<p>If too many participants leave verbose logging enabled, we may end up
-needing to require that system-wide sysmem verbose logging be permitted
-via some other setting, to avoid sysmem spamming the log too much due to
-this message.</p>
-<p>This may be a NOP for some nodes due to intentional policy associated
-with the node, if we don't trust a node enough to let it turn on verbose
-logging.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionToken.SetVerboseLogging_Request}
-
-&lt;EMPTY&gt;
-
-
 ### Sync {#BufferCollectionToken.Sync}
 
-<p>Ensure that previous messages, including Duplicate() messages on a
-token, collection, or group, have been received server side.</p>
+<p>Ensure that previous Duplicate() messages have been received server side,
+so that it's safe to send the client end of token_request to another
+participant knowing the server will recognize the token when it's sent
+into BindSharedCollection by the other participant.</p>
+<p>Other options include waiting for each Duplicate() to complete
+individually (using separate call to BufferCollectionToken.Sync() after
+each), or calling Sync() on BufferCollection after this token has
+been turned in via BindSharedCollection().</p>
 <p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
 valid sysmem token risks the Sync() hanging forever.  See
 ValidateBufferCollectionToken() for one way to mitigate the possibility
-of a hostile/fake BufferCollectionToken at the cost of one round trip.
-Another way is to pass the token to BindSharedCollection(), which also
-validates the token as part of exchanging it for a BufferCollection
-channel, and BufferCollection Sync() can then be used.</p>
-<p>After a Sync(), it's then safe to send the client end of token_request
-to another participant knowing the server will recognize the token when
-it's sent into BindSharedCollection() by the other participant.</p>
-<p>Other options include waiting for each token.Duplicate() to complete
-individually (using separate call to token.Sync() after each), or
-calling Sync() on BufferCollection after the token has been turned in
-via BindSharedCollection().</p>
+of a hostile/fake BufferCollectionToken at the cost of one round trip.</p>
 <p>Another way to mitigate is to avoid calling Sync() on the token, and
 instead later deal with potential failure of BufferCollection.Sync() if
 the original token was invalid.  This option can be preferable from a
 performance point of view, but requires client code to delay sending
 tokens duplicated from this token until after client code has converted
-the duplicating token to a BufferCollection and received successful
-response from BufferCollection.Sync() (or received
-OnDuplicatedTokensKnownByServer()).</p>
+this token to a BufferCollection and received successful response from
+BufferCollection.Sync() (or received OnDuplicatedTokensKnownByServer()).</p>
 <p>Prefer using BufferCollection.Sync() instead, when feasible (see above).
 When BufferCollection.Sync() isn't feasible, the caller must already
 know that this token is/was valid, or BufferCollectionToken.Sync() may
 hang forever.  See ValidateBufferCollectionToken() to check token
 validity first if the token isn't already known to be (is/was) valid.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 
 #### Request {#BufferCollectionToken.Sync_Request}
 
@@ -1674,522 +1013,6 @@ validity first if the token isn't already known to be (is/was) valid.</p>
 
 
 #### Response {#BufferCollectionToken.Sync_Response}
-
-&lt;EMPTY&gt;
-
-## BufferCollectionTokenGroup {#BufferCollectionTokenGroup}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=945)*
-<p>The sysmem implementation is guaranteed to be consistent with a logical /
-conceptual model as follows:</p>
-<p>As usual, a logical allocation considers either the root and all nodes with
-connectivity to the root that don't transit an AttachToken(), or a sub-tree
-rooted at an AttachToken() token and all nodes with connectivity to that
-subtree that don't transit another AttachToken().  This is called the
-logical allocation pruned sub-tree, or pruned sub-tree for short.</p>
-<p>During constraints aggregation, each BufferCollectionTokenGroup will select
-a single child token among its children.  The rest of the children will
-appear to fail the logical allocation, while the selected child may succeed.</p>
-<p>When more than one BufferCollectionTokenGroup exists in the overall logical
-allocation pruned sub-tree, the relative priority between two groups is
-equivalent to their ordering in a DFS pre-order iteration of the tree, with
-parents higher priority than children, and left children higher priority
-than right children.</p>
-<p>When a particular child of a group is selected (whether provisionally during
-a constraints aggregation attempt, or as a final selection), the
-non-selection of other children of the group can potentially &quot;hide&quot; other
-groups under those non-selected children.</p>
-<p>Within a logical allocation, aggregation is attempted first by provisionally
-selecting the child 0 of the highest-priority group, and child 0 of the next
-highest-priority group that isn't hidden by the provisional selections so
-far, etc.</p>
-<p>If that aggregation attempt fails, aggregation will be attempted with the
-ordinal 0 child of all the same groups except the lowest priority non-hidden
-group which will provisionally select its ordinal 1 child (and then child 2
-and so on).  If a new lowest-priority group is un-hidden as provisional
-selections are updated, that newly un-hidden lowest-priority group has all
-its children considered in order, before changing the provisional selection
-in the former lowest-priority group.  In terms of result, this is equivalent
-to systematic enumeration of all possible combinations of choices in a
-counting-like order updating the lowest-priority group the most often and
-the highest-priority group the least often.  Rather than actually attempting
-aggregation with all the combinations, we can skip over combinations which
-are redundant/equivalent due to hiding without any change to the result.</p>
-<p>Attempted aggregations of enumerated non-equivalent combinations of choices
-continue in this manner until either (a) all aggregation attempts fail in
-which case the overall logical allocation fails, or (b) until an attempted
-aggregation succeeds, in which case buffer allocation (if needed) is
-attempted once.  If buffer allocation based on the first successful
-aggregation fails, the overall logical allocation fails (there is no buffer
-allocation retry / re-attempt).  If buffer allocation succeeds (or is not
-needed), the logical allocation succeeds.</p>
-<p>If this prioritization scheme cannot reasonably work for your usage of
-sysmem, please contact sysmem folks to discuss potentially adding a way to
-achieve what you need.</p>
-<p>Please avoid creating a large number of BufferCollectionTokenGroup(s) per
-logical allocation, especially with large number of children overall, and
-especially in cases where aggregation may reasonably be expected to often
-fail using ordinal 0 children and possibly with later children as well.  We
-anticipate mitigating potentially high time complexity of evaluating too
-many child combinations/selections across too many groups by simply failing
-logical allocation beyond a certain (fairly high, but not huge) max number
-of considered group child combinations/selections.  More advanced (and more
-complicated) mitigation is not anticipated to be practically necessary or
-worth the added complexity.  Please contact sysmem folks if the max limit
-is getting hit or if you anticipate it getting hit, to discuss potential
-options.</p>
-<p>Prefer to use multiple ImageFormatConstraints in a single
-BufferCollectionConstraints when feasible (when a participant just needs to
-express the ability to work with more than a single PixelFormat, with
-sysmem choosing which PixelFormat to use among those supported by all
-participants).</p>
-<p>Similar to BufferCollectionToken and BufferCollection, closure of the
-BufferCollectionTokenGroup channel without sending Close() first will cause
-logical buffer collection failure (or sub-tree failure if using
-SetDispensable() or AttachToken() and the BufferCollectionTokenGroup is part
-of a sub-tree under such a node that doesn't propagate failure to its
-parent).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-### AllChildrenPresent {#BufferCollectionTokenGroup.AllChildrenPresent}
-
-<p>AllChildrenPresent()</p>
-<p>After creating all children, the client must call AllChildrenPresent()
-to inform sysmem that no more children will be created, so that sysmem
-can know when it's ok to start aggregating constraints.</p>
-<p>If Close() is to be sent, it should be sent <em>after</em>
-AllChildrenPresent(), else failure of the group and propagation of the
-failure to the group's parent will still be triggered.</p>
-
-
-
-#### Request {#BufferCollectionTokenGroup.AllChildrenPresent_Request}
-
-&lt;EMPTY&gt;
-
-
-### Close {#BufferCollectionTokenGroup.Close}
-
-<p>On a BufferCollectionToken channel:</p>
-<p>Normally a participant will convert a BufferCollectionToken into a
-BufferCollection view, but a particpant is also free to Close() the
-token (and then close the channel immediately or shortly later in
-response to server closing its end), which avoids causing logical buffer
-collection failure.  Normally an unexpected token channel close will
-cause logical buffer collection failure (the only exceptions being
-certain cases involving AttachToken() or SetDispensable()).</p>
-<p>On a BufferCollection channel:</p>
-<p>By default the server handles unexpected failure of a BufferCollection
-by failing the whole logical buffer collection.  Partly this is to
-expedite closing VMO handles to reclaim memory when any participant
-fails.  If a participant would like to cleanly close a BufferCollection
-view without causing logical buffer collection failure, the participant
-can send Close() before closing the client end of the BufferCollection
-channel.  If this is the last BufferCollection view, the logical buffer
-collection will still go away.  The Close() can occur before or after
-SetConstraints().  If before SetConstraints(), the buffer collection
-won't require constraints from this node in order to allocate.  If
-after SetConstraints(), the constraints are retained and aggregated
-along with any subsequent logical allocation(s), despite the lack of
-channel connection.</p>
-<p>On a BufferCollectionTokenGroup channel:</p>
-<p>By default, unexpected failure of a BufferCollectionTokenGroup will
-trigger failure of the logical BufferCollectionTokenGroup and will
-propagate failure to its parent.  To close a BufferCollectionTokenGroup
-channel without failing the logical group or propagating failure, send
-Close() before closing the channel client endpoint.</p>
-<p>If Close() occurs before AllChildrenPresent(), the logical buffer
-collection will still fail despite the Close() (because sysmem can't be
-sure whether all relevant children were created, so it's ambiguous
-whether all relevant constraints will be provided to sysmem).  If
-Close() occurs after AllChildrenPresent(), the children and all their
-constraints remain intact (just as they would if the
-BufferCollectionTokenGroup channel had remained open), and the close
-doesn't trigger or propagate failure.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionTokenGroup.Close_Request}
-
-&lt;EMPTY&gt;
-
-
-### CreateChild {#BufferCollectionTokenGroup.CreateChild}
-
-<p>Create a child token.  Before passing the client end of this token to
-BindSharedCollection(), completion of Sync() after CreateChild() is
-required.  Or the client can use CreateChildrenSync() which essentially
-includes the Sync().</p>
-<p>token_request - the server end of the new token channel.</p>
-<p>rights_attenuation_mask - If ZX_RIGHT_SAME_RIGHTS, the created token
-allows the holder to get the same rights to buffers as the parent token
-(of the group) had.</p>
-
-
-
-#### Request {#BufferCollectionTokenGroup.CreateChild_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionTokenGroupCreateChildRequest'>BufferCollectionTokenGroupCreateChildRequest</a></code>
-            </td>
-        </tr>
-</table>
-
-
-### CreateChildrenSync {#BufferCollectionTokenGroup.CreateChildrenSync}
-
-<p>Create 1 or more child tokens at once, synchronously.  In contrast to
-CreateChild(), no Sync() completion is required before passing the
-client end of a returned token to BindSharedCollection().</p>
-<p>The size of the rights_attentuation_mask determines the number of
-created child tokens.</p>
-<p>The lower-index child tokens are higher priority (attempted sooner) than
-higher-index child tokens.</p>
-<p>As per all child tokens, successful aggregation will choose exactly one
-child among all created children (across all children created across
-potentially multiple calls to CreateChild() and CreateChildrenSync()).</p>
-<p>The maximum permissible total number of children per group, and total
-number of nodes in an overall tree (from the root) are capped to limits
-which are not configurable via these protocols.</p>
-
-
-
-#### Request {#BufferCollectionTokenGroup.CreateChildrenSync_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>rights_attenuation_masks</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#rights'>rights</a>&gt;[64]</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#BufferCollectionTokenGroup.CreateChildrenSync_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>tokens</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;[64]</code>
-            </td>
-        </tr>
-</table>
-
-### GetNodeRef {#BufferCollectionTokenGroup.GetNodeRef}
-
-<p>This gets an event handle that can be used as a parameter to
-IsAlternateFor() called on any Node.  The client will not be granted the
-right to signal this event, as this handle should only be used as proof
-that the client obtained this handle from this Node.</p>
-<p>Because this is a get not a set, no Sync() is needed between the
-GetNodeRef() and the call to IsAlternateFor(), despite the two calls
-potentially being on different channels.</p>
-<p>See also IsAlternateFor().</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionTokenGroup.GetNodeRef_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#BufferCollectionTokenGroup.GetNodeRef_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>node_ref</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr>
-</table>
-
-### IsAlternateFor {#BufferCollectionTokenGroup.IsAlternateFor}
-
-<p>This checks whether the calling node is in a subtree rooted at a
-different child token of a common parent BufferCollectionTokenGroup, in
-relation to the passed-in node_ref.</p>
-<p>This call is for assisting with admission control de-duplication, and
-with debugging.</p>
-<p>The node_ref must be obtained using GetNodeRef() of a
-BufferCollectionToken, BufferCollection, or BufferCollectionTokenGroup.</p>
-<p>The node_ref can be a duplicated handle; it's not necessary to call
-GetNodeRef() for every call to IsAlternateFor().</p>
-<p>If a calling token may not actually be a valid token at all due to
-a potentially hostile/untrusted provider of the token, call
-ValidateBufferCollectionToken() first instead of potentially getting
-stuck indefinitely if IsAlternateFor() never responds due to a calling
-token not being a real token (not really talking to sysmem).  Another
-option is to call BindSharedCollection with this token first which also
-validates the token along with converting it to a BufferCollection, then
-call BufferCollection IsAlternateFor().</p>
-<p>error values:</p>
-<p>ZX_ERR_NOT_FOUND means the node_ref wasn't found within the same logical
-buffer collection as the calling Node.  Before logical allocation and
-within the same logical allocation sub-tree, this essentially means that
-the node_ref was never part of this logical buffer collection, since
-before logical allocation all node_refs that come into existence remain
-in existence at least until logical allocation (including Node(s) that
-have done a Close() and closed their channel), and for ZX_ERR_NOT_FOUND
-to be returned, this Node's channel needs to still be connected server
-side, which won't be the case if the whole logical allocation has
-failed.  After logical allocation or in a different logical allocation
-sub-tree there are additional potential reasons for this error.  For
-example a different logical allocation (separated from this Node(s)
-logical allocation by an AttachToken() or SetDispensable()) can fail its
-sub-tree deleting those Node(s), or a BufferCollectionTokenGroup may
-exist and may select a different child sub-tree than the sub-tree the
-node_ref is in causing deletion of the node_ref Node.  The only time
-sysmem keeps a Node around after that Node has no corresponding channel
-is when Close() is used and the Node's sub-tree has not yet failed.
-Another reason for this error is if the node_ref is an eventpair handle
-with sufficient rights, but isn't actually a real node_ref obtained from
-GetNodeRef().</p>
-<p>ZX_ERR_INVALID_ARGS means the caller passed a node_ref that isn't an
-eventpair handle, or doesn't have the needed rights expected on a real
-node_ref.</p>
-<p>No other failing status codes are returned by this call.  However,
-sysmem may add additional codes in future, so the client should have
-sensible default handling for any failing status code.</p>
-<p>On success, is_alternate has the following meaning:</p>
-<ul>
-<li>true - The first parent node in common between the calling node and
-the node_ref Node is a BufferCollectionTokenGroup.  This means that
-the calling Node and the node_ref Node will <em>not</em> have both their
-constraints apply - rather sysmem will choose one or the other of
-the constraints - never both.  This is because only one child of
-a BufferCollectionTokenGroup is selected during logical allocation,
-with only that one child's sub-tree contributing to constraints
-aggregation.</li>
-<li>false - The first parent node in common between the calling Node and
-the node_ref Node is not a BufferCollectionTokenGroup.  Currently,
-this means the first parent node in common is a
-BufferCollectionToken or BufferCollection (regardless of not
-Close()ed or Close()ed).  This means that the calling Node and the
-node_ref Node <em>may</em> have both their constraints apply during
-constraints aggregation of the logical allocation, if both Node(s)
-are selected by any parent BufferCollectionTokenGroup(s) involved.
-In this case, there is no BufferCollectionTokenGroup that will
-directly prevent the two Node(s) from both being selected and their
-constraints both aggregated, but even when false, one or both
-Node(s) may still be eliminated from consideration if one or both
-Node(s) has a direct or indirect parent BufferCollectionTokenGroup
-which selects a child sub-tree other than the sub-tree containing
-the calling Node or node_ref Node.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionTokenGroup.IsAlternateFor_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>node_ref</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#BufferCollectionTokenGroup.IsAlternateFor_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node_IsAlternateFor_Result'>Node_IsAlternateFor_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetDebugClientInfo {#BufferCollectionTokenGroup.SetDebugClientInfo}
-
-<p>Set information about the current client that can be used by sysmem to
-help debug leaking memory and hangs waiting for constraints. |name| can
-be an arbitrary string, but the current process name (see
-fsl::GetCurrentProcessName()) is a good default. |id| can be an
-arbitrary id, but the current process ID (see
-fsl::GetCurrentProcessKoid()) is a good default.</p>
-<p>Also used when verbose logging is enabled (see SetVerboseLogging()) to
-indicate which client is closing their channel first, leading to
-sub-tree failure (which can be normal if the purpose of the sub-tree is
-over, but if happening earlier than expected, the
-client-channel-specific name can help diagnose where the failure is
-first coming from, from sysmem's point of view).</p>
-<p>By default (unless overriden by this message or using
-Allocator.SetDebugClientInfo()), a Node will copy info from its
-parent Node at the time the child Node is created.  While this can be
-better than nothing, it's often better for each participant to use
-Node.SetDebugClientInfo() or Allocator.SetDebugClientInfo() to keep the
-info directly relevant to the current client.  Also, SetVerboseLogging()
-can be used to help disambiguate if a Node is suspected of having info
-that was copied from its parent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionTokenGroup.SetDebugClientInfo_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-### SetDebugTimeoutLogDeadline {#BufferCollectionTokenGroup.SetDebugTimeoutLogDeadline}
-
-<p>Sysmem logs a warning if not all clients have set constraints 5 seconds
-after creating a collection. Clients can call this method to change
-when the log is printed. If multiple client set the deadline, it's
-unspecified which deadline will take effect.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionTokenGroup.SetDebugTimeoutLogDeadline_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>deadline</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-        </tr>
-</table>
-
-
-### SetName {#BufferCollectionTokenGroup.SetName}
-
-<p>Set a name for VMOs in this buffer collection. The name may be truncated
-shorter. The name only affects VMOs allocated after it's set - this call
-does not rename existing VMOs. If multiple clients set different names
-then the larger priority value will win.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionTokenGroup.SetName_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>priority</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr>
-</table>
-
-
-### SetVerboseLogging {#BufferCollectionTokenGroup.SetVerboseLogging}
-
-<p>Verbose logging includes constraints set via SetConstraints() from each
-client along with info set via SetDebugClientInfo() and the structure of
-the tree of Node(s).</p>
-<p>Normally sysmem prints only a single line complaint when aggregation
-fails, with just the specific detailed reason that aggregation failed,
-with minimal context.  While this is often enough to diagnose a problem
-if only a small change was made and the system had been working before
-the small change, it's often not particularly helpful for getting a new
-buffer collection to work for the first time.  Especially with more
-complex trees of nodes, involving things like AttachToken(),
-SetDispensable(), BufferCollectionTokenGroup nodes, and associated
-sub-trees of nodes, verbose logging may help in diagnosing what the tree
-looks like and why it's failing a logical allocation, or why a tree or
-sub-tree is failing sooner than expected.</p>
-<p>The intent of the extra logging is to be acceptable from a performance
-point of view, if only enabled on a low number of buffer collections.
-If we're not tracking down a bug, we shouldn't send this message.</p>
-<p>If too many participants leave verbose logging enabled, we may end up
-needing to require that system-wide sysmem verbose logging be permitted
-via some other setting, to avoid sysmem spamming the log too much due to
-this message.</p>
-<p>This may be a NOP for some nodes due to intentional policy associated
-with the node, if we don't trust a node enough to let it turn on verbose
-logging.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionTokenGroup.SetVerboseLogging_Request}
-
-&lt;EMPTY&gt;
-
-
-### Sync {#BufferCollectionTokenGroup.Sync}
-
-<p>Ensure that previous messages, including Duplicate() messages on a
-token, collection, or group, have been received server side.</p>
-<p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
-valid sysmem token risks the Sync() hanging forever.  See
-ValidateBufferCollectionToken() for one way to mitigate the possibility
-of a hostile/fake BufferCollectionToken at the cost of one round trip.
-Another way is to pass the token to BindSharedCollection(), which also
-validates the token as part of exchanging it for a BufferCollection
-channel, and BufferCollection Sync() can then be used.</p>
-<p>After a Sync(), it's then safe to send the client end of token_request
-to another participant knowing the server will recognize the token when
-it's sent into BindSharedCollection() by the other participant.</p>
-<p>Other options include waiting for each token.Duplicate() to complete
-individually (using separate call to token.Sync() after each), or
-calling Sync() on BufferCollection after the token has been turned in
-via BindSharedCollection().</p>
-<p>Another way to mitigate is to avoid calling Sync() on the token, and
-instead later deal with potential failure of BufferCollection.Sync() if
-the original token was invalid.  This option can be preferable from a
-performance point of view, but requires client code to delay sending
-tokens duplicated from this token until after client code has converted
-the duplicating token to a BufferCollection and received successful
-response from BufferCollection.Sync() (or received
-OnDuplicatedTokensKnownByServer()).</p>
-<p>Prefer using BufferCollection.Sync() instead, when feasible (see above).
-When BufferCollection.Sync() isn't feasible, the caller must already
-know that this token is/was valid, or BufferCollectionToken.Sync() may
-hang forever.  See ValidateBufferCollectionToken() to check token
-validity first if the token isn't already known to be (is/was) valid.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#BufferCollectionTokenGroup.Sync_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#BufferCollectionTokenGroup.Sync_Response}
 
 &lt;EMPTY&gt;
 
@@ -2210,14 +1033,11 @@ for proper functioning of at least the BufferCollection interface since
 that interface has requests that don't complete until the devhost has
 constraints from other participants.</p>
 
-
 ### Connect {#DriverConnector.Connect}
 
 <p>This one-way message sends in the server end of an Allocator channel.</p>
 <p><code>allocator_request</code> will be served by the sysmem driver (or the channel
 will close).</p>
-
-
 
 #### Request {#DriverConnector.Connect_Request}
 
@@ -2226,15 +1046,13 @@ will close).</p>
         <tr>
             <td><code>allocator_request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Allocator'>Allocator</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Allocator'>Allocator</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
 ### SetAuxServiceDirectory {#DriverConnector.SetAuxServiceDirectory}
-
-
 
 
 #### Request {#DriverConnector.SetAuxServiceDirectory_Request}
@@ -2249,367 +1067,6 @@ will close).</p>
         </tr>
 </table>
 
-
-## Node {#Node}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=26)*
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-### Close {#Node.Close}
-
-<p>On a BufferCollectionToken channel:</p>
-<p>Normally a participant will convert a BufferCollectionToken into a
-BufferCollection view, but a particpant is also free to Close() the
-token (and then close the channel immediately or shortly later in
-response to server closing its end), which avoids causing logical buffer
-collection failure.  Normally an unexpected token channel close will
-cause logical buffer collection failure (the only exceptions being
-certain cases involving AttachToken() or SetDispensable()).</p>
-<p>On a BufferCollection channel:</p>
-<p>By default the server handles unexpected failure of a BufferCollection
-by failing the whole logical buffer collection.  Partly this is to
-expedite closing VMO handles to reclaim memory when any participant
-fails.  If a participant would like to cleanly close a BufferCollection
-view without causing logical buffer collection failure, the participant
-can send Close() before closing the client end of the BufferCollection
-channel.  If this is the last BufferCollection view, the logical buffer
-collection will still go away.  The Close() can occur before or after
-SetConstraints().  If before SetConstraints(), the buffer collection
-won't require constraints from this node in order to allocate.  If
-after SetConstraints(), the constraints are retained and aggregated
-along with any subsequent logical allocation(s), despite the lack of
-channel connection.</p>
-<p>On a BufferCollectionTokenGroup channel:</p>
-<p>By default, unexpected failure of a BufferCollectionTokenGroup will
-trigger failure of the logical BufferCollectionTokenGroup and will
-propagate failure to its parent.  To close a BufferCollectionTokenGroup
-channel without failing the logical group or propagating failure, send
-Close() before closing the channel client endpoint.</p>
-<p>If Close() occurs before AllChildrenPresent(), the logical buffer
-collection will still fail despite the Close() (because sysmem can't be
-sure whether all relevant children were created, so it's ambiguous
-whether all relevant constraints will be provided to sysmem).  If
-Close() occurs after AllChildrenPresent(), the children and all their
-constraints remain intact (just as they would if the
-BufferCollectionTokenGroup channel had remained open), and the close
-doesn't trigger or propagate failure.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#Node.Close_Request}
-
-&lt;EMPTY&gt;
-
-
-### GetNodeRef {#Node.GetNodeRef}
-
-<p>This gets an event handle that can be used as a parameter to
-IsAlternateFor() called on any Node.  The client will not be granted the
-right to signal this event, as this handle should only be used as proof
-that the client obtained this handle from this Node.</p>
-<p>Because this is a get not a set, no Sync() is needed between the
-GetNodeRef() and the call to IsAlternateFor(), despite the two calls
-potentially being on different channels.</p>
-<p>See also IsAlternateFor().</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#Node.GetNodeRef_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node.GetNodeRef_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>node_ref</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr>
-</table>
-
-### IsAlternateFor {#Node.IsAlternateFor}
-
-<p>This checks whether the calling node is in a subtree rooted at a
-different child token of a common parent BufferCollectionTokenGroup, in
-relation to the passed-in node_ref.</p>
-<p>This call is for assisting with admission control de-duplication, and
-with debugging.</p>
-<p>The node_ref must be obtained using GetNodeRef() of a
-BufferCollectionToken, BufferCollection, or BufferCollectionTokenGroup.</p>
-<p>The node_ref can be a duplicated handle; it's not necessary to call
-GetNodeRef() for every call to IsAlternateFor().</p>
-<p>If a calling token may not actually be a valid token at all due to
-a potentially hostile/untrusted provider of the token, call
-ValidateBufferCollectionToken() first instead of potentially getting
-stuck indefinitely if IsAlternateFor() never responds due to a calling
-token not being a real token (not really talking to sysmem).  Another
-option is to call BindSharedCollection with this token first which also
-validates the token along with converting it to a BufferCollection, then
-call BufferCollection IsAlternateFor().</p>
-<p>error values:</p>
-<p>ZX_ERR_NOT_FOUND means the node_ref wasn't found within the same logical
-buffer collection as the calling Node.  Before logical allocation and
-within the same logical allocation sub-tree, this essentially means that
-the node_ref was never part of this logical buffer collection, since
-before logical allocation all node_refs that come into existence remain
-in existence at least until logical allocation (including Node(s) that
-have done a Close() and closed their channel), and for ZX_ERR_NOT_FOUND
-to be returned, this Node's channel needs to still be connected server
-side, which won't be the case if the whole logical allocation has
-failed.  After logical allocation or in a different logical allocation
-sub-tree there are additional potential reasons for this error.  For
-example a different logical allocation (separated from this Node(s)
-logical allocation by an AttachToken() or SetDispensable()) can fail its
-sub-tree deleting those Node(s), or a BufferCollectionTokenGroup may
-exist and may select a different child sub-tree than the sub-tree the
-node_ref is in causing deletion of the node_ref Node.  The only time
-sysmem keeps a Node around after that Node has no corresponding channel
-is when Close() is used and the Node's sub-tree has not yet failed.
-Another reason for this error is if the node_ref is an eventpair handle
-with sufficient rights, but isn't actually a real node_ref obtained from
-GetNodeRef().</p>
-<p>ZX_ERR_INVALID_ARGS means the caller passed a node_ref that isn't an
-eventpair handle, or doesn't have the needed rights expected on a real
-node_ref.</p>
-<p>No other failing status codes are returned by this call.  However,
-sysmem may add additional codes in future, so the client should have
-sensible default handling for any failing status code.</p>
-<p>On success, is_alternate has the following meaning:</p>
-<ul>
-<li>true - The first parent node in common between the calling node and
-the node_ref Node is a BufferCollectionTokenGroup.  This means that
-the calling Node and the node_ref Node will <em>not</em> have both their
-constraints apply - rather sysmem will choose one or the other of
-the constraints - never both.  This is because only one child of
-a BufferCollectionTokenGroup is selected during logical allocation,
-with only that one child's sub-tree contributing to constraints
-aggregation.</li>
-<li>false - The first parent node in common between the calling Node and
-the node_ref Node is not a BufferCollectionTokenGroup.  Currently,
-this means the first parent node in common is a
-BufferCollectionToken or BufferCollection (regardless of not
-Close()ed or Close()ed).  This means that the calling Node and the
-node_ref Node <em>may</em> have both their constraints apply during
-constraints aggregation of the logical allocation, if both Node(s)
-are selected by any parent BufferCollectionTokenGroup(s) involved.
-In this case, there is no BufferCollectionTokenGroup that will
-directly prevent the two Node(s) from both being selected and their
-constraints both aggregated, but even when false, one or both
-Node(s) may still be eliminated from consideration if one or both
-Node(s) has a direct or indirect parent BufferCollectionTokenGroup
-which selects a child sub-tree other than the sub-tree containing
-the calling Node or node_ref Node.</li>
-</ul>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#Node.IsAlternateFor_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>node_ref</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#Node.IsAlternateFor_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Node_IsAlternateFor_Result'>Node_IsAlternateFor_Result</a></code>
-            </td>
-        </tr>
-</table>
-
-### SetDebugClientInfo {#Node.SetDebugClientInfo}
-
-<p>Set information about the current client that can be used by sysmem to
-help debug leaking memory and hangs waiting for constraints. |name| can
-be an arbitrary string, but the current process name (see
-fsl::GetCurrentProcessName()) is a good default. |id| can be an
-arbitrary id, but the current process ID (see
-fsl::GetCurrentProcessKoid()) is a good default.</p>
-<p>Also used when verbose logging is enabled (see SetVerboseLogging()) to
-indicate which client is closing their channel first, leading to
-sub-tree failure (which can be normal if the purpose of the sub-tree is
-over, but if happening earlier than expected, the
-client-channel-specific name can help diagnose where the failure is
-first coming from, from sysmem's point of view).</p>
-<p>By default (unless overriden by this message or using
-Allocator.SetDebugClientInfo()), a Node will copy info from its
-parent Node at the time the child Node is created.  While this can be
-better than nothing, it's often better for each participant to use
-Node.SetDebugClientInfo() or Allocator.SetDebugClientInfo() to keep the
-info directly relevant to the current client.  Also, SetVerboseLogging()
-can be used to help disambiguate if a Node is suspected of having info
-that was copied from its parent.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#Node.SetDebugClientInfo_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr>
-</table>
-
-
-### SetDebugTimeoutLogDeadline {#Node.SetDebugTimeoutLogDeadline}
-
-<p>Sysmem logs a warning if not all clients have set constraints 5 seconds
-after creating a collection. Clients can call this method to change
-when the log is printed. If multiple client set the deadline, it's
-unspecified which deadline will take effect.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#Node.SetDebugTimeoutLogDeadline_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>deadline</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-        </tr>
-</table>
-
-
-### SetName {#Node.SetName}
-
-<p>Set a name for VMOs in this buffer collection. The name may be truncated
-shorter. The name only affects VMOs allocated after it's set - this call
-does not rename existing VMOs. If multiple clients set different names
-then the larger priority value will win.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#Node.SetName_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>priority</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr>
-        <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr>
-</table>
-
-
-### SetVerboseLogging {#Node.SetVerboseLogging}
-
-<p>Verbose logging includes constraints set via SetConstraints() from each
-client along with info set via SetDebugClientInfo() and the structure of
-the tree of Node(s).</p>
-<p>Normally sysmem prints only a single line complaint when aggregation
-fails, with just the specific detailed reason that aggregation failed,
-with minimal context.  While this is often enough to diagnose a problem
-if only a small change was made and the system had been working before
-the small change, it's often not particularly helpful for getting a new
-buffer collection to work for the first time.  Especially with more
-complex trees of nodes, involving things like AttachToken(),
-SetDispensable(), BufferCollectionTokenGroup nodes, and associated
-sub-trees of nodes, verbose logging may help in diagnosing what the tree
-looks like and why it's failing a logical allocation, or why a tree or
-sub-tree is failing sooner than expected.</p>
-<p>The intent of the extra logging is to be acceptable from a performance
-point of view, if only enabled on a low number of buffer collections.
-If we're not tracking down a bug, we shouldn't send this message.</p>
-<p>If too many participants leave verbose logging enabled, we may end up
-needing to require that system-wide sysmem verbose logging be permitted
-via some other setting, to avoid sysmem spamming the log too much due to
-this message.</p>
-<p>This may be a NOP for some nodes due to intentional policy associated
-with the node, if we don't trust a node enough to let it turn on verbose
-logging.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#Node.SetVerboseLogging_Request}
-
-&lt;EMPTY&gt;
-
-
-### Sync {#Node.Sync}
-
-<p>Ensure that previous messages, including Duplicate() messages on a
-token, collection, or group, have been received server side.</p>
-<p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
-valid sysmem token risks the Sync() hanging forever.  See
-ValidateBufferCollectionToken() for one way to mitigate the possibility
-of a hostile/fake BufferCollectionToken at the cost of one round trip.
-Another way is to pass the token to BindSharedCollection(), which also
-validates the token as part of exchanging it for a BufferCollection
-channel, and BufferCollection Sync() can then be used.</p>
-<p>After a Sync(), it's then safe to send the client end of token_request
-to another participant knowing the server will recognize the token when
-it's sent into BindSharedCollection() by the other participant.</p>
-<p>Other options include waiting for each token.Duplicate() to complete
-individually (using separate call to token.Sync() after each), or
-calling Sync() on BufferCollection after the token has been turned in
-via BindSharedCollection().</p>
-<p>Another way to mitigate is to avoid calling Sync() on the token, and
-instead later deal with potential failure of BufferCollection.Sync() if
-the original token was invalid.  This option can be preferable from a
-performance point of view, but requires client code to delay sending
-tokens duplicated from this token until after client code has converted
-the duplicating token to a BufferCollection and received successful
-response from BufferCollection.Sync() (or received
-OnDuplicatedTokensKnownByServer()).</p>
-<p>Prefer using BufferCollection.Sync() instead, when feasible (see above).
-When BufferCollection.Sync() isn't feasible, the caller must already
-know that this token is/was valid, or BufferCollectionToken.Sync() may
-hang forever.  See ValidateBufferCollectionToken() to check token
-validity first if the token isn't already known to be (is/was) valid.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
-#### Request {#Node.Sync_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node.Sync_Response}
-
-&lt;EMPTY&gt;
 
 ## SecureMem {#SecureMem}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=26)*
@@ -2626,7 +1083,6 @@ physical memory.  Presently, fixed-location secure heaps are configured via
 TEE, as the plumbing goes from the bootloader to the TEE.  However, this
 protocol intentionally doesn't care which heaps are dynamically-allocated
 and which are fixed-location.</p>
-
 
 ### AddSecureHeapPhysicalRange {#SecureMem.AddSecureHeapPhysicalRange}
 
@@ -2660,8 +1116,6 @@ with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are possible, such as from communication failures or
 server propagation of zx_status_t failures.</li>
 </ul>
-
-
 
 #### Request {#SecureMem.AddSecureHeapPhysicalRange_Request}
 
@@ -2724,8 +1178,6 @@ with TEE which doesn't generate zx_status_t errors).</li>
 server propagation of zx_status_t failures.</li>
 </ul>
 
-
-
 #### Request {#SecureMem.DeleteSecureHeapPhysicalRange_Request}
 
 <table>
@@ -2755,23 +1207,15 @@ server propagation of zx_status_t failures.</li>
 
 <p>This request from sysmem to the securemem driver gets the properties of
 a protected/secure heap.</p>
-<p>This only handles heaps with a single contiguous physical extent.</p>
-<p>The heap's entire physical range is indicated in case this request needs
-some physical space to auto-detect how many ranges are REE-usable.  Any
-temporary HW protection ranges will be deleted before this request
-completes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 
 #### Request {#SecureMem.GetPhysicalSecureHeapProperties_Request}
 
 <table>
     <tr><th>Name</th><th>Type</th></tr>
         <tr>
-            <td><code>entire_heap</code></td>
+            <td><code>heap</code></td>
             <td>
-                <code><a class='link' href='#SecureHeapAndRange'>SecureHeapAndRange</a></code>
+                <code><a class='link' href='#HeapType'>HeapType</a></code>
             </td>
         </tr>
 </table>
@@ -2809,8 +1253,6 @@ with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are possible, such as from communication failures or
 server propagation of zx_status_t failures</li>
 </ul>
-
-
 
 #### Request {#SecureMem.GetPhysicalSecureHeaps_Request}
 
@@ -2867,8 +1309,6 @@ with TEE which doesn't generate zx_status_t errors).</li>
 server propagation of zx_status_t failures.</li>
 </ul>
 
-
-
 #### Request {#SecureMem.ModifySecureHeapPhysicalRange_Request}
 
 <table>
@@ -2910,8 +1350,6 @@ covering range is typically the entire physical range (or a range
 which covers even more) of a heap configured by the TEE and whose
 configuration is conveyed to sysmem via GetPhysicalSecureHeaps().</p>
 <p>Ongoing DMA is not disrupted by this request.</p>
-
-
 
 #### Request {#SecureMem.ZeroSubRange_Request}
 
@@ -3451,7 +1889,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### ColorSpace  {#ColorSpace data-text="ColorSpace"}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=124)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=118)*
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
 Parametric color spaces may require additional properties.</p>
@@ -3857,10 +2295,7 @@ Can be &lt; the width implied by stride_bytes.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Stride in bytes of plane 0.  Planes beyond plane 0 (if any, depending on
-pixel_format) have a known fixed relationship with plane 0's stride.
-For Intel tiled textures, the stride is for the linearized version of the texture.</p>
-</td>
+            <td></td>
             <td>No default</td>
         </tr>
         <tr id="ImageFormat_2.display_width">
@@ -4017,21 +2452,6 @@ Defaults to 1 if not specified.</p>
         </tr>
 </table>
 
-### Node_IsAlternateFor_Response  {#Node_IsAlternateFor_Response data-text="Node_IsAlternateFor_Response"}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=293)*
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Node_IsAlternateFor_Response.is_alternate">
-            <td><code>is_alternate</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### PixelFormat  {#PixelFormat data-text="PixelFormat"}
 *Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=11)*
 <p>Describes how the pixels within an image are represented.
@@ -4069,17 +2489,17 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### SecureMem_AddSecureHeapPhysicalRange_Response  {#SecureMem_AddSecureHeapPhysicalRange_Response data-text="SecureMem_AddSecureHeapPhysicalRange_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=112)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=97)*
 
 &lt;EMPTY&gt;
 
 ### SecureMem_DeleteSecureHeapPhysicalRange_Response  {#SecureMem_DeleteSecureHeapPhysicalRange_Response data-text="SecureMem_DeleteSecureHeapPhysicalRange_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=154)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=139)*
 
 &lt;EMPTY&gt;
 
 ### SecureMem_GetPhysicalSecureHeapProperties_Response  {#SecureMem_GetPhysicalSecureHeapProperties_Response data-text="SecureMem_GetPhysicalSecureHeapProperties_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=64)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=56)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -4109,12 +2529,12 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### SecureMem_ModifySecureHeapPhysicalRange_Response  {#SecureMem_ModifySecureHeapPhysicalRange_Response data-text="SecureMem_ModifySecureHeapPhysicalRange_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=199)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=184)*
 
 &lt;EMPTY&gt;
 
 ### SecureMem_ZeroSubRange_Response  {#SecureMem_ZeroSubRange_Response data-text="SecureMem_ZeroSubRange_Response"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=220)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=205)*
 
 &lt;EMPTY&gt;
 
@@ -4249,7 +2669,7 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### ColorSpaceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpaceType data-text="ColorSpaceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=154)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=148)*
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
 example, we'd add a separate entry to this list for that variant.  Similarly
@@ -4335,14 +2755,6 @@ insufficiently-defined combos).</p>
             <td><p>Either the pixel format doesn't represent a color, or it's in an
 application-specific colorspace that isn't describable by another entry
 in this enum.</p>
-</td>
-        </tr>
-        <tr id="ColorSpaceType.DO_NOT_CARE">
-<td><h3 id="ColorSpaceType.DO_NOT_CARE" class="add-link hide-from-toc">DO_NOT_CARE</h3></td>
-            <td><code>4294967294</code></td>
-            <td><p>The sysmem client is explicitly indicating that the sysmem client does
-not care which color space is chosen / used.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 </td>
         </tr>
 </table>
@@ -4541,51 +2953,15 @@ Compatible with VK_FORMAT_A2B10G10R10_UNORM_PACK32.
 Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 </td>
         </tr>
-        <tr id="PixelFormatType.DO_NOT_CARE">
-<td><h3 id="PixelFormatType.DO_NOT_CARE" class="add-link hide-from-toc">DO_NOT_CARE</h3></td>
-            <td><code>4294967294</code></td>
-            <td><p>The sysmem client is explicitly indicating that the sysmem client does
-not care which pixel format is chosen / used.  When setting this value,
-the sysmem client must not set format_modifier_value.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
 </table>
 
 
 ## **TABLES**
 
-### BufferCollectionTokenGroupCreateChildRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#BufferCollectionTokenGroupCreateChildRequest data-text="BufferCollectionTokenGroupCreateChildRequest"}
-
-
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=958)*
-
-<table>
-    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
-        <tr id="BufferCollectionTokenGroupCreateChildRequest.token_request">
-<td><h3 id="BufferCollectionTokenGroupCreateChildRequest.token_request" class="add-link hide-from-toc">1</h3></td>
-            <td><code>token_request</code></td>
-            <td>
-                <code>server_end&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
-            </td>
-            <td><p>Must be set.</p>
-</td>
-        </tr>
-        <tr id="BufferCollectionTokenGroupCreateChildRequest.rights_attenuation_mask">
-<td><h3 id="BufferCollectionTokenGroupCreateChildRequest.rights_attenuation_mask" class="add-link hide-from-toc">2</h3></td>
-            <td><code>rights_attenuation_mask</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>If not set, the default is ZX_RIGHT_SAME_RIGHTS.</p>
-</td>
-        </tr>
-</table>
-
 ### SecureHeapAndRange  {#SecureHeapAndRange data-text="SecureHeapAndRange"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=295)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=280)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4610,7 +2986,7 @@ the sysmem client must not set format_modifier_value.</p>
 ### SecureHeapAndRangeModification  {#SecureHeapAndRangeModification data-text="SecureHeapAndRangeModification"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=300)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=285)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4643,7 +3019,7 @@ the sysmem client must not set format_modifier_value.</p>
 ### SecureHeapAndRanges  {#SecureHeapAndRanges data-text="SecureHeapAndRanges"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=280)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=265)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4673,7 +3049,7 @@ overlapping).</p>
 ### SecureHeapProperties  {#SecureHeapProperties data-text="SecureHeapProperties"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=223)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=208)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4753,7 +3129,7 @@ may ZX_PANIC().</p>
 ### SecureHeapRange  {#SecureHeapRange data-text="SecureHeapRange"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=272)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=257)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4780,7 +3156,7 @@ may ZX_PANIC().</p>
 ### SecureHeapsAndRanges  {#SecureHeapsAndRanges data-text="SecureHeapsAndRanges"}
 
 
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=291)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=276)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -4797,30 +3173,8 @@ may ZX_PANIC().</p>
 
 ## **UNIONS**
 
-### Node_IsAlternateFor_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Node_IsAlternateFor_Result data-text="Node_IsAlternateFor_Result"}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=293)*
-<table>
-    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
-        <tr id="Node_IsAlternateFor_Result.response">
-<td><h3 id="Node_IsAlternateFor_Result.response" class="add-link hide-from-toc">1</h3></td>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Node_IsAlternateFor_Response'>Node_IsAlternateFor_Response</a></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="Node_IsAlternateFor_Result.err">
-<td><h3 id="Node_IsAlternateFor_Result.err" class="add-link hide-from-toc">2</h3></td>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr>
-</table>
-
 ### SecureMem_AddSecureHeapPhysicalRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_AddSecureHeapPhysicalRange_Result data-text="SecureMem_AddSecureHeapPhysicalRange_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=112)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=97)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SecureMem_AddSecureHeapPhysicalRange_Result.response">
@@ -4842,7 +3196,7 @@ may ZX_PANIC().</p>
 </table>
 
 ### SecureMem_DeleteSecureHeapPhysicalRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_DeleteSecureHeapPhysicalRange_Result data-text="SecureMem_DeleteSecureHeapPhysicalRange_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=154)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=139)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SecureMem_DeleteSecureHeapPhysicalRange_Result.response">
@@ -4864,7 +3218,7 @@ may ZX_PANIC().</p>
 </table>
 
 ### SecureMem_GetPhysicalSecureHeapProperties_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_GetPhysicalSecureHeapProperties_Result data-text="SecureMem_GetPhysicalSecureHeapProperties_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=64)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=56)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SecureMem_GetPhysicalSecureHeapProperties_Result.response">
@@ -4908,7 +3262,7 @@ may ZX_PANIC().</p>
 </table>
 
 ### SecureMem_ModifySecureHeapPhysicalRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_ModifySecureHeapPhysicalRange_Result data-text="SecureMem_ModifySecureHeapPhysicalRange_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=199)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=184)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SecureMem_ModifySecureHeapPhysicalRange_Result.response">
@@ -4930,7 +3284,7 @@ may ZX_PANIC().</p>
 </table>
 
 ### SecureMem_ZeroSubRange_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#SecureMem_ZeroSubRange_Result data-text="SecureMem_ZeroSubRange_Result"}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=220)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=205)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="SecureMem_ZeroSubRange_Result.response">
@@ -5277,23 +3631,6 @@ may ZX_PANIC().</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-        <tr id="MAX_COUNT_CREATE_CHILDREN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=19">MAX_COUNT_CREATE_CHILDREN</a></td>
-                <td>
-                    <code>64</code>
-                </td>
-                <td><code>int32</code></td>
-            <td><p>Actually creating this many children isn't recommended in most typical
-scenarios, but isn't prevented, for testing reasons, and just in case an
-unusual scenario needs it.  Mitigation of potentially high time complexity
-in sysmem will limit the actual number of group child combinations
-considered in aggregation attempts to a separate maximum that is not
-settable via these protocols.  The maximum number of total nodes in a sysmem
-token tree is limited to a separate maximum that is not settable via these
-protocols.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
         <tr id="MAX_COUNT_DUPLICATES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=8">MAX_COUNT_DUPLICATES</a></td>
                 <td>
@@ -5311,7 +3648,7 @@ protocols.</p>
             <td></td>
         </tr>
         <tr id="MAX_HEAPS_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=269">MAX_HEAPS_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=254">MAX_HEAPS_COUNT</a></td>
                 <td>
                     <code>32</code>
                 </td>
@@ -5319,7 +3656,7 @@ protocols.</p>
             <td></td>
         </tr>
         <tr id="MAX_RANGES_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=270">MAX_RANGES_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=255">MAX_RANGES_COUNT</a></td>
                 <td>
                     <code>128</code>
                 </td>

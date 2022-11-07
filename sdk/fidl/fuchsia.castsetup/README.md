@@ -7,13 +7,11 @@
 This API is not to be used within the Fuchsia tree.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ApiRegistry {#ApiRegistry}
 *Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=33)*
 <p>Registry that hosts APIs on behalf of clients.</p>
-
 
 ### RegisterApi {#ApiRegistry.RegisterApi}
 
@@ -24,8 +22,6 @@ the same path, then the last registration is bound, and the rest are unbound.</p
 data in the form of a JSON string.</p>
 <p><code>security_state</code> indicates what level of security the caller must
 adhere to.</p>
-
-
 
 #### Request {#ApiRegistry.RegisterApi_Request}
 
@@ -62,13 +58,10 @@ adhere to.</p>
 *Defined in [fuchsia.castsetup/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/server.fidl;l=14)*
 <p>Registered API that handles an incoming request.</p>
 
-
 ### HandleRequest {#ApiRequestHandler.HandleRequest}
 
 <p>Called to handle a request to this setup API. The request <code>data</code> is JSON.
 The response <code>data</code> must be JSON.</p>
-
-
 
 #### Request {#ApiRequestHandler.HandleRequest_Request}
 
@@ -105,13 +98,10 @@ The response <code>data</code> must be JSON.</p>
 *Defined in [fuchsia.castsetup/cast_setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsetup/cast_setup.fidl;l=8)*
 <p>Interface that allows watching of changes to the cast setup state.</p>
 
-
 ### Watch {#StateWatcher.Watch}
 
 <p>Will immediately return on first call; subsequent calls will return on
 change.</p>
-
-
 
 #### Request {#StateWatcher.Watch_Request}
 

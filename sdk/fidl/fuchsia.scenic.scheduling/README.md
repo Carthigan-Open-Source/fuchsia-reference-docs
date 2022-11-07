@@ -6,7 +6,6 @@
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
-
 ## **STRUCTS**
 
 ### FramePresentedInfo  {#FramePresentedInfo data-text="FramePresentedInfo"}

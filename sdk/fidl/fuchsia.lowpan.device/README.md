@@ -5,18 +5,14 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Counters {#Counters}
 *Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=34)*
 
-
 ### Get {#Counters.Get}
 
 <p>Returns a snapshot of the counters without resetting the counters.</p>
-
-
 
 #### Request {#Counters.Get_Request}
 
@@ -40,8 +36,6 @@
 <p>Resets all of the counters to zero returning the counter values
 immediately prior.</p>
 
-
-
 #### Request {#Counters.Reset_Request}
 
 &lt;EMPTY&gt;
@@ -64,7 +58,6 @@ immediately prior.</p>
 <p>Protocol for connecting to <a class='link' href='#Counters'>Counters</a> on a LoWPAN
 interface.</p>
 
-
 ### Connect {#CountersConnector.Connect}
 
 <p>Connects to the <a class='link' href='#DeviceCounters'>DeviceCounters</a> protocol on the
@@ -83,8 +76,6 @@ given name.</li>
 does not support this protocol.</li>
 </ul>
 
-
-
 #### Request {#CountersConnector.Connect_Request}
 
 <table>
@@ -98,20 +89,19 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Counters'>Counters</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Counters'>Counters</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
 ## Device {#Device}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=294)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=293)*
 <p>LoWPAN Device Protocol.</p>
 <p>This protocol provides clients with a way to control and
 monitor the device.</p>
 <p>Note that aspects of the device that deal with PII must
 be monitored and controlled via the <a class='link' href='#DeviceExtra'>DeviceExtra</a> protocol.</p>
-
 
 ### GetSupportedNetworkTypes {#Device.GetSupportedNetworkTypes}
 
@@ -119,8 +109,6 @@ be monitored and controlled via the <a class='link' href='#DeviceExtra'>DeviceEx
 <p>LoWPAN devices typically only support a single network type,
 but some devices may support more than one. Up to <code>MAX_NETWORK_TYPES</code>
 network types may be returned.</p>
-
-
 
 #### Request {#Device.GetSupportedNetworkTypes_Request}
 
@@ -157,8 +145,6 @@ assuming it wasn't already empty.</li>
 <p>If the interface was not previously provisioned,
 calling this method does nothing.</p>
 
-
-
 #### Request {#Device.LeaveNetwork_Request}
 
 &lt;EMPTY&gt;
@@ -194,8 +180,6 @@ The resulting change in state can be monitored via <code>WatchDeviceState()</cod
 Any error that prevents the operation from completing successfully
 will result in the protocol being closed.</p>
 
-
-
 #### Request {#Device.ProvisionNetwork_Request}
 
 <table>
@@ -226,8 +210,6 @@ The resulting change in state can be monitored via <code>WatchDeviceState()</cod
 Any error that prevents the operation from completing successfully
 will result in the protocol being closed.</p>
 
-
-
 #### Request {#Device.SetActive_Request}
 
 <table>
@@ -255,8 +237,6 @@ and returns the delta against the device's internal state.</p>
 the latest and most accurate state values, even if several changes
 had happened in-between calls.</p>
 
-
-
 #### Request {#Device.WatchDeviceState_Request}
 
 &lt;EMPTY&gt;
@@ -275,10 +255,9 @@ had happened in-between calls.</p>
 </table>
 
 ## DeviceConnector {#DeviceConnector}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=264)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=263)*
 <p>Protocol for connecting to <a class='link' href='#Device'>Device</a> on a LoWPAN
 interface.</p>
-
 
 ### Connect {#DeviceConnector.Connect}
 
@@ -298,8 +277,6 @@ given name.</li>
 does not support this protocol.</li>
 </ul>
 
-
-
 #### Request {#DeviceConnector.Connect_Request}
 
 <table>
@@ -313,19 +290,18 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
         </tr>
 </table>
 
 
 ## DeviceExtra {#DeviceExtra}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=414)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=413)*
 <p>LoWPAN Device &quot;Extra&quot; Protocol.</p>
 <p>This protocol provides clients with a way to control and
 monitor aspects of the LoWPAN device that can, either
 directly or indirectly, leak PII or cryptographic keys.</p>
-
 
 ### GetCredential {#DeviceExtra.GetCredential}
 
@@ -334,8 +310,6 @@ directly or indirectly, leak PII or cryptographic keys.</p>
 to <code>ProvisionNetwork</code>, <code>JoinNetwork</code>, or <code>FormNetwork</code>. If the
 device is not provisioned (for example, by calling <code>LeaveNetwork()</code>)
 then this method returns nothing.</p>
-
-
 
 #### Request {#DeviceExtra.GetCredential_Request}
 
@@ -362,9 +336,6 @@ which may differ from the static factory-assigned MAC address.</p>
 device is re-associated to a different network or a factory
 reset is performed.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#DeviceExtra.GetCurrentMacAddress_Request}
 
 &lt;EMPTY&gt;
@@ -404,8 +375,6 @@ following calls:</p>
 <li><code>DeviceExtra.FormNetwork()</code></li>
 </ul>
 
-
-
 #### Request {#DeviceExtra.WatchIdentity_Request}
 
 &lt;EMPTY&gt;
@@ -424,10 +393,9 @@ following calls:</p>
 </table>
 
 ## DeviceExtraConnector {#DeviceExtraConnector}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=386)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=385)*
 <p>Protocol for connecting to <a class='link' href='#DeviceExtra'>DeviceExtra</a> on a LoWPAN
 interface.</p>
-
 
 ### Connect {#DeviceExtraConnector.Connect}
 
@@ -447,8 +415,6 @@ given name.</li>
 does not support this protocol.</li>
 </ul>
 
-
-
 #### Request {#DeviceExtraConnector.Connect_Request}
 
 <table>
@@ -462,7 +428,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#DeviceExtra'>DeviceExtra</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#DeviceExtra'>DeviceExtra</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -470,7 +436,6 @@ does not support this protocol.</li>
 
 ## EnergyScan {#EnergyScan}
 *Defined in [fuchsia.lowpan.device/energy_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/energy_scanner.fidl;l=86)*
-
 
 ### StartEnergyScan {#EnergyScan.StartEnergyScan}
 
@@ -490,8 +455,6 @@ in progress.</p>
 energy for a location and thus be used to determine or refine coarse
 location information.</p>
 
-
-
 #### Request {#EnergyScan.StartEnergyScan_Request}
 
 <table>
@@ -505,7 +468,7 @@ location information.</p>
         <tr>
             <td><code>stream</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#EnergyScanResultStream'>EnergyScanResultStream</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#EnergyScanResultStream'>EnergyScanResultStream</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -515,7 +478,6 @@ location information.</p>
 *Defined in [fuchsia.lowpan.device/energy_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/energy_scanner.fidl;l=63)*
 <p>Protocol for connecting to <a class='link' href='#EnergyScan'>EnergyScan</a> on a LoWPAN
 interface.</p>
-
 
 ### Connect {#EnergyScanConnector.Connect}
 
@@ -535,8 +497,6 @@ given name.</li>
 does not support this protocol.</li>
 </ul>
 
-
-
 #### Request {#EnergyScanConnector.Connect_Request}
 
 <table>
@@ -550,7 +510,7 @@ does not support this protocol.</li>
         <tr>
             <td><code>server_end</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#EnergyScan'>EnergyScan</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#EnergyScan'>EnergyScan</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -561,13 +521,10 @@ does not support this protocol.</li>
 <p>Protocol for returning the results of an energy scan operation.</p>
 <p>Closing the protocol will cancel the associated scan operation.</p>
 
-
 ### Next {#EnergyScanResultStream.Next}
 
 <p>Called to fetch the next set of energy scan results.</p>
 <p>The last set will have zero items and the protocol will be closed.</p>
-
-
 
 #### Request {#EnergyScanResultStream.Next_Request}
 
@@ -621,7 +578,7 @@ the network.</p>
 ### ConnectivityState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ConnectivityState data-text="ConnectivityState"}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=124)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=123)*
 <p>LoWPAN Connectivity State</p>
 <p>This enum describes the level of connectivity being provided
 by a device.</p>
@@ -736,7 +693,7 @@ except that the device remains unprovisioned.</p>
 ### Role [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Role data-text="Role"}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=60)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=59)*
 <p>LoWPAN Role Type.</p>
 <p>This type describes the role a device can assume on a network.</p>
 
@@ -878,8 +835,7 @@ considered as a synonym to Role::ROUTER.</p>
                 <code><a class='link' href='#IpCounters'>IpCounters</a></code>
             </td>
             <td><p>IP Counters for TX.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
         </tr>
         <tr id="AllCounters.ip_rx">
 <td><h3 id="AllCounters.ip_rx" class="add-link hide-from-toc">7</h3></td>
@@ -888,8 +844,7 @@ considered as a synonym to Role::ROUTER.</p>
                 <code><a class='link' href='#IpCounters'>IpCounters</a></code>
             </td>
             <td><p>IP Counters for RX.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
         </tr>
 </table>
 
@@ -991,7 +946,7 @@ deactivated</p>
 ### DeviceState  {#DeviceState data-text="DeviceState"}
 
 
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=247)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=246)*
 <p>Combined State for LoWPAN Devices</p>
 <p>Contains the various properties of a LoWPAN device
 that define its current operational state.</p>
@@ -1193,7 +1148,6 @@ must be ignored when read and zero when set.</p>
 *Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=214)*
 <p>Counters associated with the IP layer.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="IpCounters.success">
@@ -1479,7 +1433,7 @@ TX only.</p>
 ## **UNIONS**
 
 ### Credential [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Credential data-text="Credential"}
-*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=228)*
+*Defined in [fuchsia.lowpan.device/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device.fidl;l=227)*
 <p>Describes a LoWPAN credential.</p>
 <p>Currently only supports a symmetric network key,
 but may be extended in the future to support other
@@ -1582,7 +1536,7 @@ time by a scan stream.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

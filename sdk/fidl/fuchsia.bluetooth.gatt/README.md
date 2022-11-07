@@ -5,18 +5,14 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Client {#Client}
 *Defined in [fuchsia.bluetooth.gatt/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/client.fidl;l=221)*
 
-
 ### ConnectToService {#Client.ConnectToService}
 
 <p>Connects the RemoteService with the given identifier.</p>
-
-
 
 #### Request {#Client.ConnectToService_Request}
 
@@ -31,7 +27,7 @@
         <tr>
             <td><code>service</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#RemoteService'>RemoteService</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#RemoteService'>RemoteService</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -45,8 +41,6 @@ ServiceInfo structures will contain only basic information about each
 service and the <code>characteristics</code> and <code>includes</code> fields will be null.</p>
 <p>To further interact with services, clients must obtain a RemoteService
 handle by calling ConnectToService().</p>
-
-
 
 #### Request {#Client.ListServices_Request}
 
@@ -83,7 +77,6 @@ handle by calling ConnectToService().</p>
 *Defined in [fuchsia.bluetooth.gatt/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/server.fidl;l=55)*
 <p>Interface for communicating with a published service.</p>
 
-
 ### NotifyValue {#LocalService.NotifyValue}
 
 <p>Sends a notification carrying the <code>value</code> of the characteristic with the
@@ -93,8 +86,6 @@ peer fails to confirm the indication, the link between the peer and the
 local adapter will be closed.</p>
 <p>This method has no effect if the peer has not enabled notifications or
 indications on the requested characteristic.</p>
-
-
 
 #### Request {#LocalService.NotifyValue_Request}
 
@@ -132,8 +123,6 @@ indications on the requested characteristic.</p>
 <p>Removes the service that this interface instance corresponds to. Does
 nothing if the service is already removed.</p>
 
-
-
 #### Request {#LocalService.RemoveService_Request}
 
 &lt;EMPTY&gt;
@@ -143,14 +132,11 @@ nothing if the service is already removed.</p>
 *Defined in [fuchsia.bluetooth.gatt/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/server.fidl;l=9)*
 <p>Interface for responding to requests on a local service.</p>
 
-
 ### OnCharacteristicConfiguration {#LocalServiceDelegate.OnCharacteristicConfiguration}
 
 <p>Notifies the delegate when a remote device with <code>peer_id</code> enables or
 disables notifications or indications on the characteristic with the given
 <code>characteristic_id</code>.</p>
-
-
 
 #### Request {#LocalServiceDelegate.OnCharacteristicConfiguration_Request}
 
@@ -191,8 +177,6 @@ must respond to the request by returning the characteristic value. If the
 read request resulted in an error it should be returned in <code>error_code</code>.
 On success, <code>error_code</code> should be set to NO_ERROR and a <code>value</code> should be
 provided.</p>
-
-
 
 #### Request {#LocalServiceDelegate.OnReadValue_Request}
 
@@ -235,8 +219,6 @@ provided.</p>
 
 <p>Called when a remote device issues a request to write the value of the
 characteristic or descriptor with the given identifier.</p>
-
-
 
 #### Request {#LocalServiceDelegate.OnWriteValue_Request}
 
@@ -281,8 +263,6 @@ characteristic or descriptor with the given identifier.</p>
 characteristic with the given identifier. This can be called on a
 characteristic with the WRITE_WITHOUT_RESPONSE property.</p>
 
-
-
 #### Request {#LocalServiceDelegate.OnWriteWithoutResponse_Request}
 
 <table>
@@ -311,13 +291,10 @@ characteristic with the WRITE_WITHOUT_RESPONSE property.</p>
 ## RemoteService {#RemoteService}
 *Defined in [fuchsia.bluetooth.gatt/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/client.fidl;l=17)*
 
-
 ### DiscoverCharacteristics {#RemoteService.DiscoverCharacteristics}
 
 <p>Returns the characteristics and characteristic descriptors that belong to
 this service.</p>
-
-
 
 #### Request {#RemoteService.DiscoverCharacteristics_Request}
 
@@ -360,8 +337,6 @@ error occurs while writing to the descriptor.</p>
 the peer sends a notification or indication. The local host will
 automically confirm indications.</p>
 
-
-
 #### Request {#RemoteService.NotifyCharacteristic_Request}
 
 <table>
@@ -399,8 +374,6 @@ automically confirm indications.</p>
 Called when a characteristic value notification or indication is received.</p>
 
 
-
-
 #### Response {#RemoteService.OnCharacteristicValueUpdated_Response}
 
 <table>
@@ -429,8 +402,6 @@ bytes. <code>ReadCharacteristic</code>, <code>ReadLongCharacteristic()</code>, <
 <code>ReadLongDescriptor()</code> should be used to read the complete values.</p>
 <p>This method is useful for reading values before discovery has completed, thereby
 reducing latency.</p>
-
-
 
 #### Request {#RemoteService.ReadByType_Request}
 
@@ -465,8 +436,6 @@ reply. If <code>status</code> indicates an error <code>value</code> will be empt
 this method will return only the first (MTU - 1) bytes of the value. Use
 ReadLongCharacteristic() to read larger values or starting at a non-zero
 offset.</p>
-
-
 
 #### Request {#RemoteService.ReadCharacteristic_Request}
 
@@ -507,8 +476,6 @@ in the reply. If <code>status</code> indicates an error, <code>value</code> can 
 this method will return only the first (MTU - 1) bytes of the value. Use
 ReadLongDescriptor() to read larger values or starting at a non-zero
 offset.</p>
-
-
 
 #### Request {#RemoteService.ReadDescriptor_Request}
 
@@ -553,8 +520,6 @@ a. <code>max_bytes</code> is 0;
 b. The <code>offset</code> is invalid;
 c. The characteristic does not have a long value;
 d. The server does not support the long read procedure.</p>
-
-
 
 #### Request {#RemoteService.ReadLongCharacteristic_Request}
 
@@ -611,8 +576,6 @@ a. <code>max_bytes</code> is 0;
 b. The <code>offset</code> is invalid;
 c. The server does not support the long read procedure.</p>
 
-
-
 #### Request {#RemoteService.ReadLongDescriptor_Request}
 
 <table>
@@ -664,8 +627,6 @@ a. The size of <code>value</code> exceeds the current MTU.
 b. The characteristic referred to by <code>id</code> does not have the 'write'
 property.</p>
 
-
-
 #### Request {#RemoteService.WriteCharacteristic_Request}
 
 <table>
@@ -703,8 +664,6 @@ property.</p>
 acknowledgement from the peer. This method has no response and its delivery
 cannot be confirmed.</p>
 
-
-
 #### Request {#RemoteService.WriteCharacteristicWithoutResponse_Request}
 
 <table>
@@ -731,8 +690,6 @@ may return an error if:
 a. The size of <code>value</code> exceeds the current MTU.
 b. <code>id</code> refers to an internally reserved descriptor type (e.g. the Client
 Characteristic Configuration descriptor).</p>
-
-
 
 #### Request {#RemoteService.WriteDescriptor_Request}
 
@@ -779,8 +736,6 @@ to execute than Short Writes. It is not recommended to send a short write
 while a long write is in process to the same id and data range. The order
 of the responses from this function signify the order in which the remote
 service received them, not necessarily the order in which it is called.</p>
-
-
 
 #### Request {#RemoteService.WriteLongCharacteristic_Request}
 
@@ -841,8 +796,6 @@ while a long write is in process to the same id and data range. The order
 of the responses from this function signify the order in which the remote
 service received them, not necessarily the order in which it is called.</p>
 
-
-
 #### Request {#RemoteService.WriteLongDescriptor_Request}
 
 <table>
@@ -883,7 +836,6 @@ service received them, not necessarily the order in which it is called.</p>
 ## Server {#Server}
 *Defined in [fuchsia.bluetooth.gatt/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt/server.fidl;l=78)*
 
-
 ### PublishService {#Server.PublishService}
 
 <p>Publishes the given service so that it is available to all remote peers.
@@ -895,8 +847,6 @@ sent to <code>delegate</code>.</p>
 service cannot be published then the handle for <code>service</code> will be closed.</p>
 <p>Returns the success or failure status of the call and a unique identifier
 that can be used to unregister the service.</p>
-
-
 
 #### Request {#Server.PublishService_Request}
 
@@ -917,7 +867,7 @@ that can be used to unregister the service.</p>
         <tr>
             <td><code>service</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#LocalService'>LocalService</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#LocalService'>LocalService</a>&gt;</code>
             </td>
         </tr>
 </table>

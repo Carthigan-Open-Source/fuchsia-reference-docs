@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Admin {#Admin}
@@ -24,15 +23,12 @@ and <a class='link' href='../fuchsia.hardware.power.statecontrol/'>fuchsia.hardw
 Alternatively, the caller could choose to use an asynchronous FIDL client with this protocol to
 avoid blocking their calling thread.</p>
 
-
 ### Mexec {#Admin.Mexec}
 
 <p>Performs a kernel mexec.</p>
 <p>It is expected that the ZBI items specified by
 <code>zx_system_mexec_payload_get()</code> have not yet been appended to the
 provided data ZBI.</p>
-
-
 
 #### Request {#Admin.Mexec_Request}
 
@@ -69,8 +65,6 @@ provided data ZBI.</p>
 
 <p>Asks the device to enter a fully on state.</p>
 
-
-
 #### Request {#Admin.PowerFullyOn_Request}
 
 &lt;EMPTY&gt;
@@ -92,8 +86,6 @@ provided data ZBI.</p>
 
 <p>Asks all devices to enter a powered off state.</p>
 
-
-
 #### Request {#Admin.Poweroff_Request}
 
 &lt;EMPTY&gt;
@@ -114,8 +106,6 @@ provided data ZBI.</p>
 ### Reboot {#Admin.Reboot}
 
 <p>Asks the device to reboot.</p>
-
-
 
 #### Request {#Admin.Reboot_Request}
 
@@ -146,8 +136,6 @@ provided data ZBI.</p>
 
 <p>Asks the device to reboot into the bootloader.</p>
 
-
-
 #### Request {#Admin.RebootToBootloader_Request}
 
 &lt;EMPTY&gt;
@@ -169,8 +157,6 @@ provided data ZBI.</p>
 
 <p>Asks the device to reboot into the recovery partition.</p>
 
-
-
 #### Request {#Admin.RebootToRecovery_Request}
 
 &lt;EMPTY&gt;
@@ -189,12 +175,6 @@ provided data ZBI.</p>
 </table>
 
 ### SuspendToRam {#Admin.SuspendToRam}
-
-<p>Asks the device to enter the suspend to RAM (S3) power state. Currently only supported on
-x64. If a system state transition is already in progress then ZX_ERR_ALREADY_EXISTS is
-returned. If the device fails to reach the suspend power state then ZX_ERR_INTERNAL is
-returned. If the device successfully suspends, ZX_OK is returned when the device resumes.</p>
-
 
 
 #### Request {#Admin.SuspendToRam_Request}
@@ -215,17 +195,13 @@ returned. If the device successfully suspends, ZX_OK is returned when the device
 </table>
 
 ## RebootMethodsWatcher {#RebootMethodsWatcher}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=123)*
-<p>Allows components to be notified when Reboot related methods are called.
-Watchers will be given 'MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS' to return
-before the system power state is changed. The channel will be used once to
-send a notification to the watcher. Once the watcher responds or the timeout
-expires, the channel will be closed by the client of RebootMethodsWatcher.</p>
-
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=94)*
+<p>Allows components to be notified when Reboot related methods are called. Watchers will be given
+'MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS' to return before the system power state is changed.
+The channel will be used once to send a notification to the watcher. Once the watcher responds
+or the timeout expires, the channel will be closed by the client of RebootMethodsWatcher.</p>
 
 ### OnReboot {#RebootMethodsWatcher.OnReboot}
-
-
 
 
 #### Request {#RebootMethodsWatcher.OnReboot_Request}
@@ -246,22 +222,17 @@ expires, the channel will be closed by the client of RebootMethodsWatcher.</p>
 &lt;EMPTY&gt;
 
 ## RebootMethodsWatcherRegister {#RebootMethodsWatcherRegister}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=83)*
-<p>Allows components to register a callback that will be executed when a Reboot
-method is called. The main purpose of this protocol is to be able to track
-reboot reasons. Consider relying on Component Framework's orderly shutdown
-if you're looking at using this protocol.</p>
-
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=79)*
+<p>Allows components to register a callback that will be executed when a Reboot method is called.
+The main purpose of this protocol is to be able to track reboot reasons. Consider relying on
+Component Framework's orderly shutdown if you're looking at using this protocol.</p>
 
 ### Register {#RebootMethodsWatcherRegister.Register}
 
-<p>Register a watcher to be notified when a Reboot method is called. The
-Register channel will be used at most once to notify the watcher of an
-impending reboot and allow it the chance to respond.</p>
+<p>Register a watcher to be notified when a Reboot method is called. The Register channel
+will be used at most once to notify the watcher of an impending reboot and allow it
+the chance to respond.</p>
 <p>Watchers can unregister by closing the underlying channel.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
-
-
 
 #### Request {#RebootMethodsWatcherRegister.Register_Request}
 
@@ -275,40 +246,6 @@ impending reboot and allow it the chance to respond.</p>
         </tr>
 </table>
 
-
-### RegisterWithAck {#RebootMethodsWatcherRegister.RegisterWithAck}
-
-<p>Registers a watcher to be notified when a Reboot method is called.</p>
-<p>Once the watcher has been successfully registered with the server, then
-the request will be completed and the RebootMethodsWatcherRegister
-channel will be left open (though a client is free to close it at this
-time).</p>
-<p>If there is an error in registering the watcher, then the
-RebootMethodsWatcherRegister channel will be closed without completing
-the request.</p>
-<p>The provided <code>watcher</code> channel will be used at most once to notify the
-watcher of an impending reboot and allow it the chance to respond.</p>
-<p>Watchers can unregister by closing their <code>RebootMethodsWatcher</code> channel.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#RebootMethodsWatcherRegister.RegisterWithAck_Request}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>watcher</code></td>
-            <td>
-                <code><a class='link' href='#RebootMethodsWatcher'>RebootMethodsWatcher</a></code>
-            </td>
-        </tr>
-</table>
-
-
-#### Response {#RebootMethodsWatcherRegister.RegisterWithAck_Response}
-
-&lt;EMPTY&gt;
 
 
 ## **STRUCTS**
@@ -344,7 +281,7 @@ watcher of an impending reboot and allow it the chance to respond.</p>
 &lt;EMPTY&gt;
 
 ### Admin_SuspendToRam_Response  {#Admin_SuspendToRam_Response data-text="Admin_SuspendToRam_Response"}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=75)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=71)*
 
 &lt;EMPTY&gt;
 
@@ -604,7 +541,7 @@ Type: <code>uint8</code>
 </table>
 
 ### Admin_SuspendToRam_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Admin_SuspendToRam_Result data-text="Admin_SuspendToRam_Result"}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=75)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl;l=71)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Admin_SuspendToRam_Result.response">

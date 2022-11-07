@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
@@ -65,7 +64,6 @@ failures by terminating the component runner's job to ensure system
 stability.</li>
 </ul>
 
-
 ### Kill {#ComponentController.Kill}
 
 <p>Stop this component instance immediately.</p>
@@ -75,8 +73,6 @@ closes, component manager considers this component instance to be
 Stopped and the component's namespace will be torn down.</p>
 <p>In some cases Kill() may be issued before Stop(), but that is not
 guaranteed.</p>
-
-
 
 #### Request {#ComponentController.Kill_Request}
 
@@ -90,8 +86,6 @@ guaranteed.</p>
 component is publishing diagnostics about the runtime of the
 component. The component manager may optionally expose this data
 to clients.</p>
-
-
 
 
 #### Response {#ComponentController.OnPublishDiagnostics_Response}
@@ -114,8 +108,6 @@ connection with an epitaph. After the connection
 closes, component manager considers this component instance to be
 Stopped and the component's namespace will be torn down.</p>
 
-
-
 #### Request {#ComponentController.Stop_Request}
 
 &lt;EMPTY&gt;
@@ -129,7 +121,6 @@ environment for other components.</p>
 <p>Note: The component manager is the only intended direct client of this
 interface.</p>
 
-
 ### Start {#ComponentRunner.Start}
 
 <p>Start running a component instance described by <code>start_info</code>.</p>
@@ -139,8 +130,6 @@ lifetime of the newly started component instance.</p>
 protocol. In the event of an error, the runner must ensure that
 resources are cleaned up.</p>
 <p>Errors:</p>
-
-
 
 #### Request {#ComponentRunner.Start_Request}
 
@@ -155,7 +144,7 @@ resources are cleaned up.</p>
         <tr>
             <td><code>controller</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -256,7 +245,7 @@ invalid.</p>
 <td><h3 id="ComponentStartInfo.outgoing_dir" class="add-link hide-from-toc">4</h3></td>
             <td><code>outgoing_dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
             <td><p>The directory this component serves.</p>
 </td>
@@ -265,7 +254,7 @@ invalid.</p>
 <td><h3 id="ComponentStartInfo.runtime_dir" class="add-link hide-from-toc">5</h3></td>
             <td><code>runtime_dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
             <td><p>The directory served by the runner to present runtime information about
 the component. The runner must either serve it, or drop it to avoid

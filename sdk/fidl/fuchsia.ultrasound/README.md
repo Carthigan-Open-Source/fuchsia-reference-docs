@@ -5,12 +5,10 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Factory {#Factory}
 *Defined in [fuchsia.ultrasound/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ultrasound/factory.fidl;l=11)*
-
 
 ### CreateCapturer {#Factory.CreateCapturer}
 
@@ -39,8 +37,6 @@ configurable, but instead returned from <code>CreateCapturer</code>.</p>
 </li>
 </ul>
 
-
-
 #### Request {#Factory.CreateCapturer_Request}
 
 <table>
@@ -48,7 +44,7 @@ configurable, but instead returned from <code>CreateCapturer</code>.</p>
         <tr>
             <td><code>request</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioCapturer'>AudioCapturer</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioCapturer'>AudioCapturer</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -99,8 +95,6 @@ configurable, but instead returned from <code>CreateRenderer</code>.</p>
 </li>
 </ul>
 
-
-
 #### Request {#Factory.CreateRenderer_Request}
 
 <table>
@@ -108,7 +102,7 @@ configurable, but instead returned from <code>CreateRenderer</code>.</p>
         <tr>
             <td><code>renderer</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderer'>AudioRenderer</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderer'>AudioRenderer</a>&gt;</code>
             </td>
         </tr>
 </table>

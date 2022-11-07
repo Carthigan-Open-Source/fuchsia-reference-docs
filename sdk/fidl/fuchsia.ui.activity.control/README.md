@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Control {#Control}
@@ -19,7 +18,6 @@ Service will no longer determine state based on input to the
 fuchsia.ui.activity.Tracker protocol, and instead will only report state
 transitions occuring through the Control protocol.</p>
 
-
 ### SetState {#Control.SetState}
 
 <p>Sets the Activity Service's state to <code>state</code>.
@@ -27,9 +25,6 @@ All listeners registered through the Provider protocol will immediately
 be notified of the new state.</p>
 <p>Typically, state transitions should occur minutes apart (e.g.
 transition from ACTIVE to IDLE after 15 minutes of inactivity).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
 
 #### Request {#Control.SetState_Request}
 

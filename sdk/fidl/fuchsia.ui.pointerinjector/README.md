@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -16,7 +15,6 @@ The associated |Config| applies to injected pointer events.</p>
 <em>dispatch</em> of pointer events to UI clients within that target's view tree
 will depend on the dispatch policy and the scene topology.</p>
 
-
 ### Inject {#Device.Inject}
 
 <p>Injects events into a target.</p>
@@ -26,8 +24,6 @@ batches per injection call.</p>
 <p>Flow control: The caller is allowed at most one in-flight |Inject| call
 at at time: subsequent |Inject| calls must wait until the acknowledgment
 returns. Non-compliance results in channel closure.</p>
-
-
 
 #### Request {#Device.Inject_Request}
 
@@ -91,7 +87,6 @@ channel is closed. If an event stream was in flight, the server dispatches a
 final CANCEL event following channel closure; this CANCEL event is then
 propagated according to dispatch policy.</p>
 
-
 ### Register {#Registry.Register}
 
 <p>Sets up a context for a |Device|, the target for the |Device|, and
@@ -101,8 +96,6 @@ context. These parameters are specified in a |Config|.</p>
 request will be denied: the channel will be closed.</p>
 <p>The return event tells the caller that (1) the server has processed the
 call, and (2) the |Device| is connected.</p>
-
-
 
 #### Request {#Registry.Register_Request}
 
@@ -117,7 +110,7 @@ call, and (2) the |Device| is connected.</p>
         <tr>
             <td><code>injector</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -698,7 +691,7 @@ The particular dispatch policy is specified in |Config|.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

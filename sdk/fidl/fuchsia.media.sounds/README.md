@@ -5,13 +5,11 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Player {#Player}
 *Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=14)*
 <p>Allows clients to play fire-and-forget sounds.</p>
-
 
 ### AddSoundBuffer {#Player.AddSoundBuffer}
 
@@ -20,8 +18,6 @@ maintained for the client. The service will retain a handle to the buffer's VMO 
 sound is removed and is no longer playing or until the connection is closed.</p>
 <p>If <code>id</code> identifies an existing sound in the collection, the service will close the
 connection.</p>
-
-
 
 #### Request {#Player.AddSoundBuffer_Request}
 
@@ -55,8 +51,6 @@ If <code>id</code> identifies an existing sound in the collection, the service w
 connection. Returns the duration of the sound or an error status returned from an I/O
 operation.</p>
 <p>Currently, only PCM WAV files and Ogg/Opus files are supported.</p>
-
-
 
 #### Request {#Player.AddSoundFromFile_Request}
 
@@ -97,8 +91,6 @@ If <code>id</code> doesn't identify an existing sound in the collection, the met
 <code>PlaySoundError.NO_SUCH_SOUND</code>. The most recent <code>PlaySound</code> call for a given valid id can
 be stopped using <code>StopPlayingSound</code>, in which case, this method returns
 <code>PlaySoundError.STOPPED</code>.</p>
-
-
 
 #### Request {#Player.PlaySound_Request}
 
@@ -141,8 +133,6 @@ This is tolerated so that clients don't have to wait for the response from
 <p>Removing an unneeded sound frees the resources associated with that sound, principally
 the VMO required to store the uncompressed sound.</p>
 
-
-
 #### Request {#Player.RemoveSound_Request}
 
 <table>
@@ -162,8 +152,6 @@ the VMO required to store the uncompressed sound.</p>
 <code>PlaySound</code> for that sound. If <code>id</code> doesn't identify an existing sound in the collection
 or if the sound is not currently playing, this method does nothing. If more than one
 <code>PlaySound</code> method is currently pending for that sound, only the most recent is stopped.</p>
-
-
 
 #### Request {#Player.StopPlayingSound_Request}
 

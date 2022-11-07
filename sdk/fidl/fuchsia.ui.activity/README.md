@@ -5,24 +5,19 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
-*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=27)*
+*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=24)*
 <p>The Listener protocol subscribes to changes in the system's activity
 state. Clients which care about the activity state of the system are
 expected to implement this protocol and subscribe via Provider.WatchState.</p>
-
 
 ### OnStateChanged {#Listener.OnStateChanged}
 
 <p>Callback that is invoked whenever the system state changes.
 The Listener is expected to acknowledge each call explicitly and will
 not receive new state until this acknowledgement is done.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
 
 #### Request {#Listener.OnStateChanged_Request}
 
@@ -48,10 +43,9 @@ not receive new state until this acknowledgement is done.</p>
 &lt;EMPTY&gt;
 
 ## Provider {#Provider}
-*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=12)*
+*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=11)*
 <p>The Provider protocol offers a subscription interface through
 which clients can watch for changes in the system's activity state.</p>
-
 
 ### WatchState {#Provider.WatchState}
 
@@ -59,9 +53,6 @@ which clients can watch for changes in the system's activity state.</p>
 The server will always invoke listener.OnStateChanged at least once with
 the initial state, and after that invoke listener.OnStateChanged
 whenever the system's state changes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
 
 #### Request {#Provider.WatchState_Request}
 
@@ -77,19 +68,15 @@ whenever the system's state changes.</p>
 
 
 ## Tracker {#Tracker}
-*Defined in [fuchsia.ui.activity/tracker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/tracker.fidl;l=14)*
+*Defined in [fuchsia.ui.activity/tracker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/tracker.fidl;l=13)*
 <p>The Tracker protocol collects evidence of user activity and uses this
 evidence to set the system's activity state.</p>
-
 
 ### EndOngoingActivity {#Tracker.EndOngoingActivity}
 
 <p>Reports the end of an ongoing activity such as media playback.
 <code>activity_id</code> is the nonce which was passed into StartOngoingActivity.
 <code>end_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
 
 #### Request {#Tracker.EndOngoingActivity_Request}
 
@@ -118,9 +105,6 @@ evidence to set the system's activity state.</p>
 
 <p>Reports a discrete activity such as a keystroke.
 <code>event_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
 
 #### Request {#Tracker.ReportDiscreteActivity_Request}
 
@@ -151,9 +135,6 @@ evidence to set the system's activity state.</p>
 <code>activity_id</code> is a unique identifier which is expected to be later
 passed to EndOngoingActivity.
 <code>start_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
 
 #### Request {#Tracker.StartOngoingActivity_Request}
 
@@ -283,7 +264,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 
 
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

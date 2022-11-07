@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
@@ -15,12 +14,9 @@ description of this and related process bootstrapping protocols, and
 for specifics about the default global loader service's
 interpretation of names, paths, and configurations.</p>
 
-
 ### Clone {#Loader.Clone}
 
 <p>Obtain a new loader service connection.</p>
-
-
 
 #### Request {#Loader.Clone_Request}
 
@@ -29,7 +25,7 @@ interpretation of names, paths, and configurations.</p>
         <tr>
             <td><code>loader</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#Loader'>Loader</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#Loader'>Loader</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -53,8 +49,6 @@ interpretation of names, paths, and configurations.</p>
 configuration.  This is intended to affect how later
 <code>LoadObject</code> requests decide what particular implementation
 file to supply for a given name.</p>
-
-
 
 #### Request {#Loader.Config_Request}
 
@@ -85,8 +79,6 @@ file to supply for a given name.</p>
 
 <p>Cleanly shutdown the connection to the Loader service.</p>
 
-
-
 #### Request {#Loader.Done_Request}
 
 &lt;EMPTY&gt;
@@ -96,8 +88,6 @@ file to supply for a given name.</p>
 
 <p>The dynamic linker sends <code>object_name</code> and gets back a VMO
 handle containing the file.</p>
-
-
 
 #### Request {#Loader.LoadObject_Request}
 

@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## CastKeySigner {#CastKeySigner}
@@ -14,15 +13,12 @@
 It is intended for short-term use only and will not be supported on all
 devices. It will eventually be replaced by an attestation service.</p>
 
-
 ### GetCertificateChain {#CastKeySigner.GetCertificateChain}
 
 <p>Get the Cast certificate chain.</p>
 <p>The return value is the error code or the certificate chain if
 the operation succeeds. The chain contains Cast key cert,
 one or more intermediate CA certs and root CA cert.</p>
-
-
 
 #### Request {#CastKeySigner.GetCertificateChain_Request}
 
@@ -47,8 +43,6 @@ one or more intermediate CA certs and root CA cert.</p>
 <p>The input is hash value.
 The return value is the error code or the signature if the operation
 succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
-
-
 
 #### Request {#CastKeySigner.SignHash_Request}
 

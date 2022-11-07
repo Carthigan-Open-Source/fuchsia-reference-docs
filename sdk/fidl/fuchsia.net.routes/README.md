@@ -5,13 +5,11 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## State {#State}
 *Defined in [fuchsia.net.routes/routes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.routes/routes.fidl;l=27)*
 <p>Provides access to the system's routing state.</p>
-
 
 ### Resolve {#State.Resolve}
 
@@ -28,8 +26,6 @@ be returned. The variant of <code>destination</code> determines variant of
 <ul>
 <li>error <code>ZX_ERR_ADDRESS_UNREACHABLE</code> if <code>destination</code> can't be resolved.</li>
 </ul>
-
-
 
 #### Request {#State.Resolve_Request}
 
@@ -114,7 +110,7 @@ link that requires a MAC address.</p>
 <td><h3 id="Destination.interface_id" class="add-link hide-from-toc">3</h3></td>
             <td><code>interface_id</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#InterfaceId'>InterfaceId</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td><p>The interface identifier over which the destination can be reached.</p>
 </td>

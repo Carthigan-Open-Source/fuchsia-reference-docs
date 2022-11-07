@@ -11,7 +11,6 @@
 
 
 
-
 ## **CONSTANTS**
 
 <table>
@@ -28,7 +27,7 @@ be long enough to accommodate most non-data: URLs.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Resolver {#Resolver}
@@ -20,7 +19,6 @@ in your realm's manifest.</p>
 <p>Note: The component manager is the only intended direct client of this
 interface.</p>
 
-
 ### Resolve {#Resolver.Resolve}
 
 <p>Resolves a component with the given absolute URL.</p>
@@ -28,8 +26,6 @@ interface.</p>
 <p>If successful, returns information about the component
 that was resolved.</p>
 <p>On failure, returns a <code>ResolverError</code> error.</p>
-
-
 
 #### Request {#Resolver.Resolve_Request}
 
@@ -71,8 +67,6 @@ path to its containing subpackage (for example,
 <p><code>context</code> is the <code>resolution_context</code> of a previously-resolved
 <code>Component</code>, providing the context for resoving a relative URL.</p>
 
-
-
 #### Request {#Resolver.ResolveWithContext_Request}
 
 <table>
@@ -106,26 +100,6 @@ path to its containing subpackage (for example,
 
 
 ## **STRUCTS**
-
-### Context  {#Context data-text="Context"}
-*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=82)*
-<p>A component resolution context, used when resolving component URLs relative
-to another component. The context is stored in a byte array that persists a
-value used by the target <code>Resolver</code> to locate and resolve a component by
-relative path (for example, by a subpackage name).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="Context.bytes">
-            <td><code>bytes</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### Resolver_ResolveWithContext_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Resolver_ResolveWithContext_Response data-text="Resolver_ResolveWithContext_Response"}
 *Defined in [fuchsia.component.resolution/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/resolver.fidl;l=50)*
@@ -236,7 +210,7 @@ Type: <code>uint32</code>
 ### Component [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Component data-text="Component"}
 
 
-*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=13)*
+*Defined in [fuchsia.component.resolution/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=12)*
 <p>A component is a unit of executable software.</p>
 <p>This object provides the component's declaration, access to its package's
 content, and relevant metadata as resolved <code>fuchsia.component.resolution.Resolver</code>.</p>
@@ -310,16 +284,6 @@ with a parent <code>Component</code>.</p>
 <code>Resolve</code> and <code>ResolveWithContext</code>. Relative path component URLs can
 only be resolved via <code>ResolveWithContext</code>, which requires a valid
 resolution <code>Context</code>.</p>
-</td>
-        </tr>
-        <tr id="Component.abi_revision">
-<td><h3 id="Component.abi_revision" class="add-link hide-from-toc">6</h3></td>
-            <td><code>abi_revision</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.version/'>fuchsia.version</a>/<a class='link' href='../fuchsia.version/#AbiRevision'>AbiRevision</a></code>
-            </td>
-            <td><p>The target ABI revision of the resolved component.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 </td>
         </tr>
 </table>
@@ -415,14 +379,28 @@ resolution <code>Context</code>.</p>
             <td><p>Max length of component URL.</p>
 </td>
         </tr>
-        <tr id="MAX_RESOLUTION_CONTEXT_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=73">MAX_RESOLUTION_CONTEXT_SIZE</a></td>
+        <tr id="MAX_RESOLUTION_CONTEXT_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=70">MAX_RESOLUTION_CONTEXT_LENGTH</a></td>
                 <td>
                     <code>8192</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of bytes for a <code>Context</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
+</td>
+        </tr>
+</table>
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="Context">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.resolution/component.fidl;l=75">Context</a></td>
+            <td>
+                <code>vector</code>[<code><a class='link' href='#MAX_RESOLUTION_CONTEXT_LENGTH'>MAX_RESOLUTION_CONTEXT_LENGTH</a></code>]</td>
+            <td><p>A byte array that persists a value used by the target <code>Resolver</code> to locate
+and resolve a component by relative path (for example, by a subpackage
+name).</p>
 </td>
         </tr>
 </table>

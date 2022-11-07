@@ -5,21 +5,17 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Call {#Call}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=328)*
 <p>Controls the lifecycle of a call that has been routed through a headset.</p>
 
-
 ### RequestActive {#Call.RequestActive}
 
 <p>Request that the Call be set to the ONGOING_ACTIVE CallState.
 This has the side effect of placing all other Calls that are routed to
 this peer in the ONGOING_HELD call state if it succeeds.</p>
-
-
 
 #### Request {#Call.RequestActive_Request}
 
@@ -30,8 +26,6 @@ this peer in the ONGOING_HELD call state if it succeeds.</p>
 
 <p>Request that the Call be set to the ONGOING_HELD CallState</p>
 
-
-
 #### Request {#Call.RequestHold_Request}
 
 &lt;EMPTY&gt;
@@ -40,8 +34,6 @@ this peer in the ONGOING_HELD call state if it succeeds.</p>
 ### RequestTerminate {#Call.RequestTerminate}
 
 <p>Request that the Call be TERMINATED.</p>
-
-
 
 #### Request {#Call.RequestTerminate_Request}
 
@@ -52,8 +44,6 @@ this peer in the ONGOING_HELD call state if it succeeds.</p>
 
 <p>Request that the Call's audio be transfered to the Audio Gateway and
 the call state set to TRANSFERRED_TO_AG.</p>
-
-
 
 #### Request {#Call.RequestTransferAudio_Request}
 
@@ -67,8 +57,6 @@ connection. The request returns after the code has been transmitted to
 the network.</p>
 <p>Can return an error if the call manager failed to transmit the code to
 the network.</p>
-
-
 
 #### Request {#Call.SendDtmfCode_Request}
 
@@ -100,8 +88,6 @@ the network.</p>
 <p>A hanging get method for call state. See the <code>CallState</code> documentation
 for information on possible states.</p>
 
-
-
 #### Request {#Call.WatchState_Request}
 
 &lt;EMPTY&gt;
@@ -122,7 +108,6 @@ for information on possible states.</p>
 ## CallManager {#CallManager}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=82)*
 
-
 ### PeerConnected {#CallManager.PeerConnected}
 
 <p>Signal that a peer that supports the HFP Hands-Free role is connected.</p>
@@ -133,8 +118,6 @@ it must close the handle with a <code>ZX_ERR_UNAVAILABLE</code> epitaph.</p>
 <p>Multiple concurrent PeerConnected requests can be made by the client.
 The empty response is used as a flow control mechanism to allow the
 client to limit the number of pending PeerConnected requests.</p>
-
-
 
 #### Request {#CallManager.PeerConnected_Request}
 
@@ -149,7 +132,7 @@ client to limit the number of pending PeerConnected requests.</p>
         <tr>
             <td><code>handle</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#PeerHandler'>PeerHandler</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#PeerHandler'>PeerHandler</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -179,15 +162,12 @@ with this error, the client should not attempt to reopen it using the
 invalid arguments are passed to requests. See documentation on specific
 requests for more details.</p>
 
-
 ### SetMicrophoneGain {#HeadsetGain.SetMicrophoneGain}
 
 <p>Make a request to the Headset to set the microphone gain to <code>requested</code>.</p>
 <p><code>requested</code> must be in the range [0-15] inclusive. Any values outside of
 this range will result in the channel closing with a
 <code>ZX_ERR_INVALID_ARGUMENT</code> epitaph.</p>
-
-
 
 #### Request {#HeadsetGain.SetMicrophoneGain_Request}
 
@@ -209,8 +189,6 @@ this range will result in the channel closing with a
 this range will result in the channel closing with a
 <code>ZX_ERR_INVALID_ARGUMENT</code> epitaph.</p>
 
-
-
 #### Request {#HeadsetGain.SetSpeakerGain_Request}
 
 <table>
@@ -229,8 +207,6 @@ this range will result in the channel closing with a
 <p>Hanging get to watch for updates to the headset microphone gain. Responses
 represent the current gain value that is set.</p>
 <p>The returned <code>gain</code> value will always be in the range [0-15] inclusive.</p>
-
-
 
 #### Request {#HeadsetGain.WatchMicrophoneGain_Request}
 
@@ -255,8 +231,6 @@ represent the current gain value that is set.</p>
 represent the current gain value that is set.</p>
 <p>The returned <code>gain</code> value will always be in the range [0-15] inclusive.</p>
 
-
-
 #### Request {#HeadsetGain.WatchSpeakerGain_Request}
 
 &lt;EMPTY&gt;
@@ -277,7 +251,6 @@ represent the current gain value that is set.</p>
 ## Hfp {#Hfp}
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=69)*
 
-
 ### Register {#Hfp.Register}
 
 <p>Register as the call manager for this device.</p>
@@ -285,8 +258,6 @@ represent the current gain value that is set.</p>
 registered at the time a call to <code>Register</code> is made, the newer
 CallManager channel will be closed.</p>
 <p>A call manager can be unregistered by closing either end of the channel.</p>
-
-
 
 #### Request {#Hfp.Register_Request}
 
@@ -310,7 +281,6 @@ associated with this peer handler are closed. This includes any Call,
 and HeadsetGain protocols. Channels closed by a server end will include an
 epitaph <code>ZX_ERR_HANDLE_CLOSED</code> in this situation.</p>
 
-
 ### GainControl {#PeerHandler.GainControl}
 
 <p>Tear off protocol for Headset Gain.</p>
@@ -318,8 +288,6 @@ epitaph <code>ZX_ERR_HANDLE_CLOSED</code> in this situation.</p>
 at any given time. Older HeadsetGain protocols are given preference. If
 a HeadsetGain protocol is active when a new GainControl request is made,
 the new HeadsetGain protocol will be closed immediately.</p>
-
-
 
 #### Request {#PeerHandler.GainControl_Request}
 
@@ -338,8 +306,6 @@ the new HeadsetGain protocol will be closed immediately.</p>
 
 <p>Request the name of the network operator for the call manager. A null
 value is returned if there is no operator name available.</p>
-
-
 
 #### Request {#PeerHandler.QueryOperator_Request}
 
@@ -362,8 +328,6 @@ value is returned if there is no operator name available.</p>
 
 <p>Headset battery level from 0 ~ 100
 See https://www.bluetooth.com/specifications/assigned-numbers/hands-free-profile/</p>
-
-
 
 #### Request {#PeerHandler.ReportHeadsetBatteryLevel_Request}
 
@@ -389,8 +353,6 @@ ZX_ERR_NOT_SUPPORTED can be used if the system does not support
 the requested action.
 ZX_ERR_ALREADY_EXISTS can be used if there is already a call in progress
 and the system does not support additional calls.</p>
-
-
 
 #### Request {#PeerHandler.RequestOutgoingCall_Request}
 
@@ -424,8 +386,6 @@ functionality on the AG based on the <code>enabled</code> boolean.
 A <code>ZX_ERR_NOT_SUPPORTED</code> error is returned if Noice Reduction/Echo
 Cancellation is not supported by the device.</p>
 
-
-
 #### Request {#PeerHandler.SetNrecMode_Request}
 
 <table>
@@ -457,8 +417,6 @@ Cancellation is not supported by the device.</p>
 or more numbers returned. Sending more than 128 numbers is not supported
 at this time.</p>
 
-
-
 #### Request {#PeerHandler.SubscriberNumberInformation_Request}
 
 &lt;EMPTY&gt;
@@ -487,8 +445,6 @@ called for the first time.</p>
 initialization process of the peer, and updates are propagated to the
 peer if it supports AG Indicators.</p>
 
-
-
 #### Request {#PeerHandler.WatchNetworkInformation_Request}
 
 &lt;EMPTY&gt;
@@ -511,8 +467,6 @@ peer if it supports AG Indicators.</p>
 <p>Hanging get which returns when a new call Client is initiated by the
 call manager or an ongoing call is transferred to the headset.
 <code>RequestOutgoingCall</code> can be called before or after <code>WatchNextCall</code>.</p>
-
-
 
 #### Request {#PeerHandler.WatchNextCall_Request}
 
@@ -1025,7 +979,7 @@ place. See HFP v1.8 Section 4.16.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

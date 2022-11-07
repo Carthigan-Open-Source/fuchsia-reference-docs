@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## VolumePolicyController {#VolumePolicyController}
@@ -14,7 +13,6 @@
 fuchsia.settings.Audio API.</p>
 <p>Policies are automatically persisted across reboots and take effect again on
 boot.</p>
-
 
 ### AddPolicy {#VolumePolicyController.AddPolicy}
 
@@ -30,8 +28,6 @@ closed.</p>
 <p>Adding a policy will immediately adjust the audio setting values if they
 don't yet conform to the policy, such as reducing the volume if it's
 greater than a specified maximum volume.</p>
-
-
 
 #### Request {#VolumePolicyController.AddPolicy_Request}
 
@@ -69,8 +65,6 @@ greater than a specified maximum volume.</p>
 <p>Gets a list of volume policy properties, including possible transforms
 and active policies for the property.</p>
 
-
-
 #### Request {#VolumePolicyController.GetProperties_Request}
 
 &lt;EMPTY&gt;
@@ -92,8 +86,6 @@ and active policies for the property.</p>
 
 <p>Removes a policy with the given policy id.</p>
 <p>Any client of this API can remove policies set by any other client.</p>
-
-
 
 #### Request {#VolumePolicyController.RemovePolicy_Request}
 
@@ -410,7 +402,7 @@ the volume level to clamp the audio stream to.</p>
 
 
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

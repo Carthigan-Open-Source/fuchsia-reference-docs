@@ -5,16 +5,12 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## AlphaFactoryStoreProvider {#AlphaFactoryStoreProvider}
 *Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.factory/factory.fidl;l=67)*
 
-
 ### GetFactoryStore {#AlphaFactoryStoreProvider.GetFactoryStore}
-
-
 
 
 #### Request {#AlphaFactoryStoreProvider.GetFactoryStore_Request}
@@ -24,7 +20,7 @@
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -36,10 +32,7 @@
 Cast-specific factory data: public certificates and keys for
 authentication with Cast servers.</p>
 
-
 ### GetFactoryStore {#CastCredentialsFactoryStoreProvider.GetFactoryStore}
-
-
 
 
 #### Request {#CastCredentialsFactoryStoreProvider.GetFactoryStore_Request}
@@ -49,7 +42,7 @@ authentication with Cast servers.</p>
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -64,10 +57,7 @@ surfaced by a component that implements FactoryStoreProvider (or any
 protocol that depends on it) are expected to be validated for consistency
 before being exposed to clients.</p>
 
-
 ### GetFactoryStore {#FactoryStoreProvider.GetFactoryStore}
-
-
 
 
 #### Request {#FactoryStoreProvider.GetFactoryStore_Request}
@@ -77,7 +67,7 @@ before being exposed to clients.</p>
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -91,10 +81,7 @@ audio files, factory process metadata files, and more. Any raw files not
 covered by other FactoryStoreProviders or methods in fuchsia.hwinfo will
 appear here.</p>
 
-
 ### GetFactoryStore {#MiscFactoryStoreProvider.GetFactoryStore}
-
-
 
 
 #### Request {#MiscFactoryStoreProvider.GetFactoryStore_Request}
@@ -104,7 +91,7 @@ appear here.</p>
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -116,10 +103,7 @@ appear here.</p>
 PlayReady-specific factory data: public certificates and keys for
 authentication with PlayReady systems.</p>
 
-
 ### GetFactoryStore {#PlayReadyFactoryStoreProvider.GetFactoryStore}
-
-
 
 
 #### Request {#PlayReadyFactoryStoreProvider.GetFactoryStore_Request}
@@ -129,7 +113,7 @@ authentication with PlayReady systems.</p>
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -141,10 +125,7 @@ authentication with PlayReady systems.</p>
 Weave-specific factory data: public certificates, signing keys, and
 identity files for interoperation with a Weave-based home-area-network.</p>
 
-
 ### GetFactoryStore {#WeaveFactoryStoreProvider.GetFactoryStore}
-
-
 
 
 #### Request {#WeaveFactoryStoreProvider.GetFactoryStore_Request}
@@ -154,7 +135,7 @@ identity files for interoperation with a Weave-based home-area-network.</p>
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -166,10 +147,7 @@ identity files for interoperation with a Weave-based home-area-network.</p>
 Widevine-specific factory data: public certificates and keys for
 authentication with Widevine systems.</p>
 
-
 ### GetFactoryStore {#WidevineFactoryStoreProvider.GetFactoryStore}
-
-
 
 
 #### Request {#WidevineFactoryStoreProvider.GetFactoryStore_Request}
@@ -179,7 +157,7 @@ authentication with Widevine systems.</p>
         <tr>
             <td><code>dir</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr>
 </table>

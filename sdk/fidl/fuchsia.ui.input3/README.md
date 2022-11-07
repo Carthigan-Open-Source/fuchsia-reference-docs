@@ -3,65 +3,12 @@
 [TOC]
 # fuchsia.ui.input3
 
-<h1>Physical keyboard events</h1>
-<p>Fuchsia's Keyboard service provides a mechanism for delivering physical keyboard
-events to all interested clients.</p>
-<h2>Rendered Docs</h2>
-<ul>
-<li><a href="https://fuchsia.dev/reference/fidl/fuchsia.ui.input3">FIDL</a></li>
-<li><a href="https://fuchsia-docs.firebaseapp.com/rust/fidl_fuchsia_ui_input3/index.html">Rust</a></li>
-</ul>
-<h2>Overview</h2>
-<p>Key events are delivered only to the components subscribed via <code>Keyboard</code> FIDL
-protocol. Components interested in the service, should list FIDL service in the
-components manifest, and it will be injected when the component is started.</p>
-<p>Typical use-cases:</p>
-<ul>
-<li>TAB navigation between form fields.</li>
-<li>Arrow keys navigation in menus, lists.</li>
-<li>Pressing “f” to open a <strong>F</strong>ile from a menu.</li>
-<li>Closing popups on ESC.</li>
-<li>WASD navigation in games.</li>
-</ul>
-<p>Media buttons, shortcuts, and text entry (IME) related events are delivered
-separately via specialized interfaces.</p>
-<p>Key events are only delivered to components in the Scenic focus chain.
-Only focused components receive key events.</p>
-<p>Key events are delivered in root to leaf order - i.e. parent components first.</p>
-<p>Parent components have the ability to block further event propagation via
-<code>KeyboardListener.OnKeyEvent</code> by returning <code>KeyEventStatus.Handled</code> to prevent
-event’s propagation.</p>
-<p>Clients are notified of keys being pressed or released via <code>Pressed</code> and
-<code>Released</code> event types.</p>
-<p>Clients are notified of keys pressed or released while client wasn't available
-(e.g. not focused, or not started) via <code>Sync</code> and <code>Cancel</code> event types. Those
-events will delivered for relevant events only, e.g. keys pressed and held while
-client was not available.</p>
-<h2>Example</h2>
-<pre><code class="language-rust">use fidl_fuchsia_ui_input3 as ui_input;
-
-let keyboard = connect_to_protocol::&lt;ui_input::KeyboardMarker&gt;()
-    .context(&quot;Failed to connect to Keyboard service&quot;)?;
-
-let (listener_client_end, mut listener_stream) =
-    create_request_stream::&lt;ui_input::KeyboardListenerMarker&gt;()?;
-
-keyboard.add_listener(view_ref, listener_client_end).await.expect(&quot;add_listener&quot;);
-
-match listener_stream.next().await {
-    Some(Ok(ui_input::KeyboardListenerRequest::OnKeyEvent { event, responder, .. })) =&gt; {
-        assert_eq!(event.key, Some(fuchsia_input::Key::A));
-        responder.send(ui_input::Status::Handled).expect(&quot;response from key listener&quot;)
-    },
-}
-</code></pre>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
-
 
 ## **PROTOCOLS**
 
 ## KeyEventInjector {#KeyEventInjector}
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=69)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=65)*
 <p>Provides the ability to inject <code>KeyEvent</code>s into the keyboard subsystem.</p>
 <h1>Roles</h1>
 <p>This protocol will typically be:</p>
@@ -85,7 +32,6 @@ and <code>DispatchKey3()</code></li>
 <p>Products should take care to limit access to this protocol, as events injected
 with this protocol are indistinguishable from those coming from physical devices.</p>
 
-
 ### Inject {#KeyEventInjector.Inject}
 
 <p>Inject an event into the keyboard subsystem.</p>
@@ -96,8 +42,6 @@ and the consumer reported that it <code>HANDLED</code> the event</li>
 <li><code>NOT_HANDLED</code> if the keyboard subsystem did not deliever the event to
 any consumers, or no consumer reported that it <code>HANDLED</code> the event.</li>
 </ul>
-
-
 
 #### Request {#KeyEventInjector.Inject_Request}
 
@@ -129,7 +73,6 @@ any consumers, or no consumer reported that it <code>HANDLED</code> the event.</
 <p>Components may request this service from their namespace to be notified of
 physical key events.</p>
 
-
 ### AddListener {#Keyboard.AddListener}
 
 <p>Add a key event listener for the specified View.
@@ -138,8 +81,6 @@ should respond with a <code>Status</code>.</p>
 <p>The client calling <code>AddListener</code> should keep the connection to <code>Keyboard</code> alive
 for as long as the events from <code>KeyboardListener</code> need to be received.  Dropping the
 connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardListener</code> as well.</p>
-
-
 
 #### Request {#Keyboard.AddListener_Request}
 
@@ -168,20 +109,17 @@ connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardLi
 *Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=26)*
 <p>Client should implement this protocol to get notified of key events.</p>
 
-
 ### OnKeyEvent {#KeyboardListener.OnKeyEvent}
 
-<p>Called when a key event takes place, such as key press or release.</p>
-<p>Protocol implementers must respond to acknowledge the event by returning Status
+<p>Called when a key event takes place, such as key press or release.
+Protocol implementers must respond to acknowledge the event by returning Status
 in a timely manner, i.e. not introducing significant delays to the
-input pipeline (typically 10s of milliseconds).</p>
-<p>Returning <code>NOT_HANDLED</code> means the event may be offered to other
-clients of other related APIs.</p>
-<p>Clients that do not acknowledge their events will eventually be disconnected.</p>
-<p>Notification is only dispatched to a view that has focus. No other views,
-including parents or children, will get notified specifically via <code>OnKeyEvent</code>.</p>
-
-
+input pipeline (typically 10s of milliseconds).
+Returning <code>NOT_HANDLED</code> means the event will propagate to another client or listener.
+Clients that do not acknowledge their events will eventually be disconnected.
+Notification is only dispatched when the View is focused (ViewRef is on FocusChain).
+Parent Views receive the notification first, child Views last.
+Returning <code>HANDLED</code> will stop event propagation to other clients and listeners.</p>
 
 #### Request {#KeyboardListener.OnKeyEvent_Request}
 
@@ -215,7 +153,7 @@ including parents or children, will get notified specifically via <code>OnKeyEve
 ### KeyEventStatus [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#KeyEventStatus data-text="KeyEventStatus"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=87)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=83)*
 <p>Return type for clients key events listener.</p>
 <p>We do not expect new values to be added to this enum.</p>
 
@@ -247,67 +185,29 @@ Type: <code>uint32</code>
         <tr id="KeyEventType.PRESSED">
 <td><h3 id="KeyEventType.PRESSED" class="add-link hide-from-toc">PRESSED</h3></td>
             <td><code>1</code></td>
-            <td><p>Key is actuated.</p>
-<p>Receiving this event type means that a key has been actuated
-at the timestamp when the event is received, and while the event
-recipient is focused.</p>
-<p>For example, if the key is a keyboard key, then it was just
-pressed.</p>
+            <td><p>Key is pressed down.</p>
 </td>
         </tr>
         <tr id="KeyEventType.RELEASED">
 <td><h3 id="KeyEventType.RELEASED" class="add-link hide-from-toc">RELEASED</h3></td>
             <td><code>2</code></td>
-            <td><p>Key is no longer actuated.</p>
-<p>Receiving this event type means that a key has been de-actuated
-at the timestamp when the event is received, and while the event
-recipient is focused.</p>
-<p>For example, if the key is a keyboard key, then it was just
-released.</p>
+            <td><p>Key is released.</p>
 </td>
         </tr>
         <tr id="KeyEventType.SYNC">
 <td><h3 id="KeyEventType.SYNC" class="add-link hide-from-toc">SYNC</h3></td>
             <td><code>3</code></td>
-            <td><p>Key was actuated while the client wasn't able to receive it,
-and is still actuated now that the client is able to receive
-key events.</p>
-<p>This may happen in a few ways:</p>
-<pre><code>- A new device was connected while its key was actuated.
-- The key was actuated while the event recipient did not
-  have focus.
-</code></pre>
-<p>Therefore, this is not a &quot;regular&quot; key actuation. It reports
-now that the key has been actuated in the unknown past. Some
-event recipients may therefore decide that this is not an
-actionable key event, while some others may decide that it is.</p>
-<p>For example, recipients that trigger some user action may
-decide to ignore <code>SYNC</code> events, to avoid spurious actions. In
-contrast, recipients that keep track of the keyboard
-state may want to consider a <code>SYNC</code> event as a signal
-to update the key's state to actuated.</p>
+            <td><p>Key was pressed while the client wasn't able to receive it, e.g new device connected
+with a key held down or before system was started.
+Client should not handle this as a key press.</p>
 </td>
         </tr>
         <tr id="KeyEventType.CANCEL">
 <td><h3 id="KeyEventType.CANCEL" class="add-link hide-from-toc">CANCEL</h3></td>
             <td><code>4</code></td>
-            <td><p>Key may have been actuated, but its actuation has
-become invalid due to an event other than a key
-de-actuation.</p>
-<p>This may happen in a few ways:</p>
-<pre><code>- A device was disconnected while its key was actuated.
-- The event recipient just lost focus.
-</code></pre>
-<p>Therefore, this is not a &quot;regular&quot; key de-actuation. It reports
-the key is no longer validly actuated due to an event other than
-a key release. Some event recipients may therefore decide that
-this is not an actionable key event, while some others may
-decide that it is.</p>
-<p>For example, recipients which trigger some user action may
-decide to ignore <code>CANCEL</code> events, to avoid spurious actions. In
-contrast, recipients that keep track of the keyboard
-state may want to consider a <code>CANCEL</code> event as a signal to update
-the key's state to being de-actuated.</p>
+            <td><p>Key was released while the client wasn't able to receive it, e.g device was disconnected
+or focus lost.
+Client should not handle this as a key release.</p>
 </td>
         </tr>
 </table>
@@ -315,165 +215,17 @@ the key's state to being de-actuated.</p>
 ### NonPrintableKey [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#NonPrintableKey data-text="NonPrintableKey"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=119)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=39)*
 <p>NonPrintableKey represents the meaning of a non-symbolic key on a keyboard.</p>
-<p>The definition of each key is derived from <a href="https://www.w3.org/TR/uievents-key/#named-key-attribute-values">W3C named values of a key
-attribute</a>.</p>
-<h2>API version 9 and onwards</h2>
-<p>Starting from API version 9, the enum value space is subdivided based on the
-subsection numbers of the section <a href="https://www.w3.org/TR/uievents-key/#named-key-attribute-values">Named Key Attribute Values</a>, multiplied
-by 0x1000.</p>
-<p>For example, the keys from section <a href="https://www.w3.org/TR/uievents-key/#keys-multimedia">3.10 Multimedia keys</a> will be located
-at <code>0xa000</code>-<code>0xafff</code>. The values and reservations that were present
-in this enum prior to the introduction of the convention have not been moved,
-and values that go logically into pre-existing sections have been inserted
-into their logical place using the prior convention (see below). This allows
-us to extract the section ranges if this is for some reason useful to the
-application.</p>
-<h2>Prior to API version 9</h2>
-<p>The space of the nonprintable keys is subdivided roughly to correspond to the
-subsections of Section 3 of the document Named Key Attribute Values.
-The choice for the section values is arbitrary, so long as blocks of
-values are allocated at once, and the keys with similar purpose are kept
-together.</p>
-<h2>Reserved ranges</h2>
-<p>The space of possible values for [NonPrintableKey] is subdivided into a
-number of ranges, with the intention that the enum values are placed in
-the appropriate range when added.</p>
-<ul>
-<li>Special keys: 0x00-0x10</li>
-<li>Modifier keys: 0x11-0x30</li>
-<li>Whitespace keys: 0x31-0x40</li>
-<li>Navigation keys: 0x61-0x80</li>
-<li>General-purpose function keys: 0x9000-0x9FFF</li>
-</ul>
+<p>The definition of each key is derived from W3C named values of a key attribute:
+https://www.w3.org/TR/uievents-key/#named-key-attribute-values</p>
+<p>The space of the arrow keys is subdivided roughly to correspond to the
+subsections of section 3 of that document.  The choice for the section
+values is arbitrary, so long as blocks of values are allocated at once, and
+the keys with similar purpose are kept together.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="NonPrintableKey.UNIDENTIFIED">
-<td><h3 id="NonPrintableKey.UNIDENTIFIED" class="add-link hide-from-toc">UNIDENTIFIED</h3></td>
-            <td><code>0</code></td>
-            <td><p>This key value is used when an implementation is unable to identify
-another key value, due to either hardware, platform, or software
-constraints.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.ALT">
-<td><h3 id="NonPrintableKey.ALT" class="add-link hide-from-toc">ALT</h3></td>
-            <td><code>17</code></td>
-            <td><p>The Alt (Alternative) key.</p>
-<p>This key enables the alternate modifier function for interpreting concurrent
-or subsequent keyboard input.
-This key value is also used for the Apple Option key.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.ALT_GRAPH">
-<td><h3 id="NonPrintableKey.ALT_GRAPH" class="add-link hide-from-toc">ALT_GRAPH</h3></td>
-            <td><code>18</code></td>
-            <td><p>The Alternate Graphics (AltGr or AltGraph).</p>
-<p>This key is used enable the ISO Level 3 shift modifier (the standard Shift key is the level
-2 modifier). See <a href="http://www.iso.org/iso/home/store/catalogue_tc/catalogue_detail.htm?csnumber=51645">ISO9995-1</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.CAPS_LOCK">
-<td><h3 id="NonPrintableKey.CAPS_LOCK" class="add-link hide-from-toc">CAPS_LOCK</h3></td>
-            <td><code>19</code></td>
-            <td><p>The Caps Lock (Capital) key.</p>
-<p>Toggle capital character lock function for interpreting subsequent keyboard input event.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.CONTROL">
-<td><h3 id="NonPrintableKey.CONTROL" class="add-link hide-from-toc">CONTROL</h3></td>
-            <td><code>20</code></td>
-            <td><p>The Control or Ctrl key, to enable control modifier function for interpreting concurrent or
-subsequent keyboard input.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.FN">
-<td><h3 id="NonPrintableKey.FN" class="add-link hide-from-toc">FN</h3></td>
-            <td><code>21</code></td>
-            <td><p>The Function switch Fn key.</p>
-<p>Activating this key simultaneously with another key changes that key’s value to an alternate
-character or function. This key is often handled directly in the keyboard hardware and does
-not usually generate key events.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.FN_LOCK">
-<td><h3 id="NonPrintableKey.FN_LOCK" class="add-link hide-from-toc">FN_LOCK</h3></td>
-            <td><code>22</code></td>
-            <td><p>The Function-Lock (FnLock or F-Lock) key.</p>
-<p>Activating this key switches the mode of the keyboard to changes some keys' values to an
-alternate character or function. This key is often handled directly in the keyboard hardware
-and does not usually generate key events.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.META">
-<td><h3 id="NonPrintableKey.META" class="add-link hide-from-toc">META</h3></td>
-            <td><code>23</code></td>
-            <td><p>The Meta key, to enable meta modifier function for interpreting concurrent or subsequent
-keyboard input.</p>
-<p>This key value is used for the Windows Logo key and the Apple Command or ⌘ key.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.NUM_LOCK">
-<td><h3 id="NonPrintableKey.NUM_LOCK" class="add-link hide-from-toc">NUM_LOCK</h3></td>
-            <td><code>24</code></td>
-            <td><p>The NumLock or Number Lock key, to toggle numpad mode function for interpreting subsequent
-keyboard input.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.SCROLL_LOCK">
-<td><h3 id="NonPrintableKey.SCROLL_LOCK" class="add-link hide-from-toc">SCROLL_LOCK</h3></td>
-            <td><code>25</code></td>
-            <td><p>The Scroll Lock key, to toggle between scrolling and cursor movement modes.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.SHIFT">
-<td><h3 id="NonPrintableKey.SHIFT" class="add-link hide-from-toc">SHIFT</h3></td>
-            <td><code>26</code></td>
-            <td><p>The Shift key, to enable shift modifier function for interpreting concurrent or subsequent
-keyboard input.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.SYMBOL">
-<td><h3 id="NonPrintableKey.SYMBOL" class="add-link hide-from-toc">SYMBOL</h3></td>
-            <td><code>27</code></td>
-            <td><p>The Symbol modifier key (used on some virtual keyboards).</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.SYMBOL_LOCK">
-<td><h3 id="NonPrintableKey.SYMBOL_LOCK" class="add-link hide-from-toc">SYMBOL_LOCK</h3></td>
-            <td><code>28</code></td>
-            <td><p>The Symbol Lock key.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.HYPER">
-<td><h3 id="NonPrintableKey.HYPER" class="add-link hide-from-toc">HYPER</h3></td>
-            <td><code>29</code></td>
-            <td><p>The Hyper key. A legacy modifier.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.SUPER">
-<td><h3 id="NonPrintableKey.SUPER" class="add-link hide-from-toc">SUPER</h3></td>
-            <td><code>30</code></td>
-            <td><p>The Super key. A legacy modifier.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
         <tr id="NonPrintableKey.ENTER">
 <td><h3 id="NonPrintableKey.ENTER" class="add-link hide-from-toc">ENTER</h3></td>
             <td><code>49</code></td>
@@ -542,231 +294,6 @@ character to the left for LTR languages).</p>
             <td><p>The &quot;Page Up&quot; key.</p>
 </td>
         </tr>
-        <tr id="NonPrintableKey.ESCAPE">
-<td><h3 id="NonPrintableKey.ESCAPE" class="add-link hide-from-toc">ESCAPE</h3></td>
-            <td><code>24581</code></td>
-            <td><p>The <code>Escape</code> or <code>Esc</code> key.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.SELECT">
-<td><h3 id="NonPrintableKey.SELECT" class="add-link hide-from-toc">SELECT</h3></td>
-            <td><code>24588</code></td>
-            <td><p>The Select key. Used to select the window of a task to focus on.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.BRIGHTNESS_DOWN">
-<td><h3 id="NonPrintableKey.BRIGHTNESS_DOWN" class="add-link hide-from-toc">BRIGHTNESS_DOWN</h3></td>
-            <td><code>28672</code></td>
-            <td><p>The Brightness Down key. Typically controls the display brightness.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.BRIGHTNESS_UP">
-<td><h3 id="NonPrintableKey.BRIGHTNESS_UP" class="add-link hide-from-toc">BRIGHTNESS_UP</h3></td>
-            <td><code>28673</code></td>
-            <td><p>The Brightness Up key. Typically controls the display brightness.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F1">
-<td><h3 id="NonPrintableKey.F1" class="add-link hide-from-toc">F1</h3></td>
-            <td><code>36865</code></td>
-            <td><p>The F1 key, a general purpose function key, as index 1.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F2">
-<td><h3 id="NonPrintableKey.F2" class="add-link hide-from-toc">F2</h3></td>
-            <td><code>36866</code></td>
-            <td><p>The F2 key, a general purpose function key, as index 2.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F3">
-<td><h3 id="NonPrintableKey.F3" class="add-link hide-from-toc">F3</h3></td>
-            <td><code>36867</code></td>
-            <td><p>The F3 key, a general purpose function key, as index 3.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F4">
-<td><h3 id="NonPrintableKey.F4" class="add-link hide-from-toc">F4</h3></td>
-            <td><code>36868</code></td>
-            <td><p>The F4 key, a general purpose function key, as index 4.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F5">
-<td><h3 id="NonPrintableKey.F5" class="add-link hide-from-toc">F5</h3></td>
-            <td><code>36869</code></td>
-            <td><p>The F5 key, a general purpose function key, as index 5.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F6">
-<td><h3 id="NonPrintableKey.F6" class="add-link hide-from-toc">F6</h3></td>
-            <td><code>36870</code></td>
-            <td><p>The F6 key, a general purpose function key, as index 6.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F7">
-<td><h3 id="NonPrintableKey.F7" class="add-link hide-from-toc">F7</h3></td>
-            <td><code>36871</code></td>
-            <td><p>The F7 key, a general purpose function key, as index 7.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F8">
-<td><h3 id="NonPrintableKey.F8" class="add-link hide-from-toc">F8</h3></td>
-            <td><code>36872</code></td>
-            <td><p>The F8 key, a general purpose function key, as index 8.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F9">
-<td><h3 id="NonPrintableKey.F9" class="add-link hide-from-toc">F9</h3></td>
-            <td><code>36873</code></td>
-            <td><p>The F9 key, a general purpose function key, as index 9.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F10">
-<td><h3 id="NonPrintableKey.F10" class="add-link hide-from-toc">F10</h3></td>
-            <td><code>36874</code></td>
-            <td><p>The F10 key, a general purpose function key, as index 10.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F11">
-<td><h3 id="NonPrintableKey.F11" class="add-link hide-from-toc">F11</h3></td>
-            <td><code>36875</code></td>
-            <td><p>The F11 key, a general purpose function key, as index 11.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.F12">
-<td><h3 id="NonPrintableKey.F12" class="add-link hide-from-toc">F12</h3></td>
-            <td><code>36876</code></td>
-            <td><p>The F1 key, a general purpose function key, as index 12.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.SOFT_1">
-<td><h3 id="NonPrintableKey.SOFT_1" class="add-link hide-from-toc">SOFT_1</h3></td>
-            <td><code>36881</code></td>
-            <td><p>General purpose virtual function key, as index 1.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.SOFT_2">
-<td><h3 id="NonPrintableKey.SOFT_2" class="add-link hide-from-toc">SOFT_2</h3></td>
-            <td><code>36882</code></td>
-            <td><p>General purpose virtual function key, as index 2.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.SOFT_3">
-<td><h3 id="NonPrintableKey.SOFT_3" class="add-link hide-from-toc">SOFT_3</h3></td>
-            <td><code>36883</code></td>
-            <td><p>General purpose virtual function key, as index 3.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.SOFT_4">
-<td><h3 id="NonPrintableKey.SOFT_4" class="add-link hide-from-toc">SOFT_4</h3></td>
-            <td><code>36884</code></td>
-            <td><p>General purpose virtual function key, as index 4.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.MEDIA_PLAY_PAUSE">
-<td><h3 id="NonPrintableKey.MEDIA_PLAY_PAUSE" class="add-link hide-from-toc">MEDIA_PLAY_PAUSE</h3></td>
-            <td><code>40968</code></td>
-            <td><p>Pause the currently playing media.</p>
-<p>NOTE: Media controller devices should use this value rather than
-<code>PAUSE</code> for their pause keys.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.AUDIO_VOLUME_DOWN">
-<td><h3 id="NonPrintableKey.AUDIO_VOLUME_DOWN" class="add-link hide-from-toc">AUDIO_VOLUME_DOWN</h3></td>
-            <td><code>49162</code></td>
-            <td><p>Decrease audio volume.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.AUDIO_VOLUME_UP">
-<td><h3 id="NonPrintableKey.AUDIO_VOLUME_UP" class="add-link hide-from-toc">AUDIO_VOLUME_UP</h3></td>
-            <td><code>49163</code></td>
-            <td><p>Increase audio volume.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.AUDIO_VOLUME_MUTE">
-<td><h3 id="NonPrintableKey.AUDIO_VOLUME_MUTE" class="add-link hide-from-toc">AUDIO_VOLUME_MUTE</h3></td>
-            <td><code>49164</code></td>
-            <td><p>Toggle between muted state and prior volume level.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.BROWSER_BACK">
-<td><h3 id="NonPrintableKey.BROWSER_BACK" class="add-link hide-from-toc">BROWSER_BACK</h3></td>
-            <td><code>61440</code></td>
-            <td><p>Navigate to previous content or page in current history.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.BROWSER_FAVORITES">
-<td><h3 id="NonPrintableKey.BROWSER_FAVORITES" class="add-link hide-from-toc">BROWSER_FAVORITES</h3></td>
-            <td><code>61441</code></td>
-            <td><p>Open the list of browser favorites.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.BROWSER_FORWARD">
-<td><h3 id="NonPrintableKey.BROWSER_FORWARD" class="add-link hide-from-toc">BROWSER_FORWARD</h3></td>
-            <td><code>61442</code></td>
-            <td><p>Navigate to next content or page in current history.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.BROWSER_HOME">
-<td><h3 id="NonPrintableKey.BROWSER_HOME" class="add-link hide-from-toc">BROWSER_HOME</h3></td>
-            <td><code>61443</code></td>
-            <td><p>Go to the user’s preferred home page.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.BROWSER_REFRESH">
-<td><h3 id="NonPrintableKey.BROWSER_REFRESH" class="add-link hide-from-toc">BROWSER_REFRESH</h3></td>
-            <td><code>61444</code></td>
-            <td><p>Refresh the current page or content.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.BROWSER_SEARCH">
-<td><h3 id="NonPrintableKey.BROWSER_SEARCH" class="add-link hide-from-toc">BROWSER_SEARCH</h3></td>
-            <td><code>61445</code></td>
-            <td><p>Call up the user’s preferred search page.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.BROWSER_STOP">
-<td><h3 id="NonPrintableKey.BROWSER_STOP" class="add-link hide-from-toc">BROWSER_STOP</h3></td>
-            <td><code>61446</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
-        <tr id="NonPrintableKey.ZOOM_TOGGLE">
-<td><h3 id="NonPrintableKey.ZOOM_TOGGLE" class="add-link hide-from-toc">ZOOM_TOGGLE</h3></td>
-            <td><code>73799</code></td>
-            <td><p>Toggle between full-screen and scaled content, or alter magnification level.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
-        </tr>
 </table>
 
 
@@ -775,7 +302,7 @@ character to the left for LTR languages).</p>
 ### KeyEvent  {#KeyEvent data-text="KeyEvent"}
 
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=443)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=103)*
 <p>A Keyboard event generated to reflect key input. <code>timestamp</code> and <code>type</code> are required.
 At least one of <code>key</code> and <code>key_meaning</code>  must be set for a valid event.</p>
 
@@ -880,7 +407,7 @@ Caps Lock key is not currently actuated.</p>
 ## **UNIONS**
 
 ### KeyMeaning [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#KeyMeaning data-text="KeyMeaning"}
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=430)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/events.fidl;l=90)*
 <p>The meaning of the key press. This is typically the Unicode codepoint inserted
 by this event, or an enum representing a key that corresponds to whitespace or
 is otherwise unprintable.</p>

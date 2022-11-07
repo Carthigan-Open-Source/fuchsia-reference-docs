@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## CacheControl {#CacheControl}
@@ -13,12 +12,9 @@
 <p>An interface for interacting with the isolated system cache. Typically only
 accessed from tests.</p>
 
-
 ### Clear {#CacheControl.Clear}
 
 <p>Causes all isolated caches for the system to be cleared.</p>
-
-
 
 #### Request {#CacheControl.Clear_Request}
 

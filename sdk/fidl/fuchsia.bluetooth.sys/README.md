@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Access {#Access}
@@ -16,7 +15,6 @@ Access Profile (see Core Specification v5.1, Vol 3, Part C).</p>
 plays an active role in these procedures can be managed using the HostWatcher protocol.</p>
 <p>The procedures initiated by an Access protocol instance are terminated when the underlying
 channel is closed.</p>
-
 
 ### Connect {#Access.Connect}
 
@@ -29,8 +27,6 @@ LE transports depending on the technologies that the peer is known to support.</
 <li>error Reports <code>Error.FAILED</code> if a connection to the peer cannot be initiated.</li>
 <li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
 </ul>
-
-
 
 #### Request {#Access.Connect_Request}
 
@@ -69,8 +65,6 @@ instances.</p>
 <li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
 </ul>
 
-
-
 #### Request {#Access.Disconnect_Request}
 
 <table>
@@ -106,8 +100,6 @@ given <code>id</code>.</p>
 <ul>
 <li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
 </ul>
-
-
 
 #### Request {#Access.Forget_Request}
 
@@ -147,8 +139,6 @@ discoverable mode session is active. NOTE: The system may remain discoverable un
 <li>error Reports Error.FAILED if inquiry mode cannot be entered.</li>
 </ul>
 
-
-
 #### Request {#Access.MakeDiscoverable_Request}
 
 <table>
@@ -156,7 +146,7 @@ discoverable mode session is active. NOTE: The system may remain discoverable un
         <tr>
             <td><code>token</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -197,8 +187,6 @@ connected on the requested transport.</li>
 <li>error Reports <code>Error.FAILED</code> if an error occurs during pairing</li>
 </ul>
 
-
-
 #### Request {#Access.Pair_Request}
 
 <table>
@@ -238,8 +226,6 @@ discoverable mode.</p>
 <li>request <code>device_class</code> The device class to assign to the system.</li>
 </ul>
 
-
-
 #### Request {#Access.SetDeviceClass_Request}
 
 <table>
@@ -260,8 +246,6 @@ when the system is in discoverable mode and during name discovery procedures.</p
 <ul>
 <li>request <code>name</code> The complete local name to assign to the system.</li>
 </ul>
-
-
 
 #### Request {#Access.SetLocalName_Request}
 
@@ -291,9 +275,6 @@ previously assigned for this Access instance.</p>
 <h1>Deprecation - This method is folded into the fuchsia.bluetooth.sys/Pairing protocol. See</h1>
 <p>fxbug.dev/98413 for more details on the migration.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
-
-
-
 #### Request {#Access.SetPairingDelegate_Request}
 
 <table>
@@ -333,8 +314,6 @@ discovery is in progress. NOTE: The radio will continue performing discovery unt
 <li>error Reports Error.FAILED if discovery on either transport cannot be initiated.</li>
 </ul>
 
-
-
 #### Request {#Access.StartDiscovery_Request}
 
 <table>
@@ -342,7 +321,7 @@ discovery is in progress. NOTE: The radio will continue performing discovery unt
         <tr>
             <td><code>token</code></td>
             <td>
-                <code>server_end&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
             </td>
         </tr>
 </table>
@@ -370,8 +349,6 @@ added, modified, or removed from the entries reported since the most recent call
 <li>response <code>updated</code> Peers that were added or updated since the last call to WatchPeers().</li>
 <li>response <code>removed</code> Ids of peers that were removed since the last call to WatchPeers().</li>
 </ul>
-
-
 
 #### Request {#Access.WatchPeers_Request}
 
@@ -407,13 +384,10 @@ unavailable even if new Bluetooth adapters are attached.</p>
 assume the Bluetooth identity of another device, this protocol should only be exposed to
 privileged components that can vouchsafe the origin of the data.</p>
 
-
 ### AddIdentities {#Bootstrap.AddIdentities}
 
 <p>Adds identities to be added to the unpopulated Bluetooth stack.</p>
 <p>Repeated calls will append identities.</p>
-
-
 
 #### Request {#Bootstrap.AddIdentities_Request}
 
@@ -435,8 +409,6 @@ channel regardless of success. Returns without error if successful and the stack
 considered initialized even if no bootstrapping data was written. Returns
 INVALID_HOST_IDENTITY if any host or bonded peer data is insufficient or inconsistent, with
 no effect (the client may retry by obtaining another protocol handle).</p>
-
-
 
 #### Request {#Bootstrap.Commit_Request}
 
@@ -462,7 +434,6 @@ apply to all bt-host drivers known to the system.</p>
 <p>This protocol should only be exposed to highly privileged components (e.g. Bluetooth developer
 tools in a testing/qualification environment).</p>
 
-
 ### Update {#Configuration.Update}
 
 <p>Applies the fields present in <code>settings</code> to all bt-host drivers known to the system. Any
@@ -475,8 +446,6 @@ need be present.</li>
 <li>response <code>result</code> A fully-populated table with the resultant settings after the new
 settings are applied.</li>
 </ul>
-
-
 
 #### Request {#Configuration.Update_Request}
 
@@ -504,9 +473,8 @@ settings are applied.</li>
 </table>
 
 ## HostWatcher {#HostWatcher}
-*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=56)*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=44)*
 <p>Protocol used to observe and manage the Bluetooth controllers on the system.</p>
-
 
 ### SetActive {#HostWatcher.SetActive}
 
@@ -516,8 +484,6 @@ procedures will be terminated.</p>
 <ul>
 <li>error This can fail if a host with <code>id</code> was not found.</li>
 </ul>
-
-
 
 #### Request {#HostWatcher.SetActive_Request}
 
@@ -549,8 +515,6 @@ procedures will be terminated.</p>
 <p>Obtain a list of all available Bluetooth controllers and their state. A response is sent
 only if this list has changed since the last time the client has sent this message.</p>
 
-
-
 #### Request {#HostWatcher.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -569,28 +533,20 @@ only if this list has changed since the last time the client has sent this messa
 </table>
 
 ## Pairing {#Pairing}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=11)*
+*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=10)*
 <p>Allows system clients to enable Bluetooth pairing.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
 ### SetPairingDelegate {#Pairing.SetPairingDelegate}
 
 <p>Assign a PairingDelegate to respond to pairing procedures. The provided I/O capabilities
 will be used to determine the pairing methods used.</p>
-<p>Only one PairingDelegate can be set at a time system-wide - if this is called
-while another delegate is set, the new delegate will be closed immediately.
-Closing a PairingDelegate after it is set aborts all ongoing pairing procedures
-without accepting and unsets the delegate.</p>
-<p>If no PairingDelegate is set, all pairings will be rejected even if the
-peer connection was initiated by the local device.</p>
+<p>Only one PairingDelegate can be registered at a time. Closing a PairingDelegate aborts all
+ongoing pairing procedures.</p>
 <ul>
-<li>request <code>input</code> Bluetooth input capability, see <code>InputCapability</code></li>
-<li>request <code>output</code> Bluetooth output capability, see <code>OutputCapability</code></li>
-<li>request <code>delegate</code> PairingDelegate which will receive pairing requests</li>
+<li>request <code>input</code> Bluetooth input capability</li>
+<li>request <code>output</code> Bluetooth output capability</li>
+<li>request <code>delegate</code> The client end of a PairingDelegate channel.</li>
 </ul>
-
-
 
 #### Request {#Pairing.SetPairingDelegate_Request}
 
@@ -618,33 +574,12 @@ peer connection was initiated by the local device.</p>
 
 
 ## PairingDelegate {#PairingDelegate}
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=114)*
-<p>A Bluetooth Pairing Delegate is responsible for confirming or denying
-pairing requests received from Bluetooth peers that connect or are
-being connected to the local device.</p>
-<p>Any new pairing will result in a call to <code>PairingDelegate.OnPairingRequest</code>,
-including pairings where the InputCapability and OutputCapability are set
-to none. The delegate is expected to have enough context to derive whether
-to accept or deny the pairing.</p>
-<p>Only one delegate is allowed to be set per system at a time. See
-<code>fuchsia.bluetooth.sys.Pairing</code> for how to set the pairing delegate.</p>
-
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=54)*
 
 ### OnLocalKeypress {#PairingDelegate.OnLocalKeypress}
 
 <p>The delegate can send this event to notify the peer of local keypresses
 during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
-<p>Sending local keypress events can allow the user additional time for
-pairing when entering a passkey.</p>
-<p>This should only be sent after an OnPairingRequest has been received
-with a PASSKEY_ENTRY method, and before the reponse for that pairing
-request.</p>
-<ul>
-<li>request <code>id</code> id of a peer with a pairing request active</li>
-<li>request <code>keypress</code> the type of notification which should be sent</li>
-</ul>
-
-
 
 
 #### Response {#PairingDelegate.OnLocalKeypress_Response}
@@ -667,15 +602,9 @@ request.</p>
 
 ### OnPairingComplete {#PairingDelegate.OnPairingComplete}
 
-<p>Called when the pairing procedure for a peer has been completed.
+<p>Called if the pairing procedure for the device with the given ID is completed.
 This can be due to successful completion or an error (e.g. due to cancellation
-by the peer, a timeout, or disconnection).</p>
-<ul>
-<li>request <code>id</code> The Bluetooth peer ID of the peer which was being paired.</li>
-<li>request <code>success</code> true if the pairing succeeded, otherwise false.</li>
-</ul>
-
-
+by the peer, a timeout, or disconnection) which is indicated by <code>success</code>.</p>
 
 #### Request {#PairingDelegate.OnPairingComplete_Request}
 
@@ -698,28 +627,16 @@ by the peer, a timeout, or disconnection).</p>
 
 ### OnPairingRequest {#PairingDelegate.OnPairingRequest}
 
-<p>Called to confirm a pairing. The pairing process will be continued if
-<code>accept</code> response is true and rejected otherwise.
-If the pairing method requires a passkey it must be included as well.
-Pairing methods that do not require a passkey ignore the <code>entered_passkey</code>
-repsonse.</p>
-<p>The pairing can fail (usually by timeout or peer disconnect) before the
-response is received. The OnPairingComplete method will be called when this
-occurs.  Any response sent in this case will be ignored.</p>
-<ul>
-<li>request <code>peer</code> information about the peer being paired</li>
-<li>request <code>method</code> method of pairing active. See <code>PairingMethod</code></li>
-<li>request <code>displayed_passkey</code> a passkey to display to the user if
-PASSKEY_DISPLAY or PASSKEY_COMPARISON is being used. Meaningless
-otherwise.</li>
-</ul>
-<ul>
-<li>response <code>accept</code> true if the pairing is accepted</li>
-<li>response <code>entered_passkey</code> passkey entered by the user. Ignored unless
-method is PASSKEY_ENTRY.</li>
-</ul>
-
-
+<p>Called to initiate a pairing request. The delegate must respond with &quot;true&quot; or &quot;false&quot; to
+either accept or reject the pairing request. If the pairing method requires a passkey
+this is returned as well.</p>
+<p>Any response from this method will be ignored if the OnPairingComplete
+event has already been sent for <code>peer</code>.</p>
+<p>The <code>displayed_passkey</code> parameter should be displayed to the user if <code>method</code> equals
+<code>PairingMethod.PASSKEY_DISPLAY</code> or <code>PairingMethod.PASSKEY_COMPARISON</code>. Otherwise, this parameter
+has no meaning and should be ignored.</p>
+<p>The <code>entered_passkey</code> parameter only has meaning if <code>method</code> equals
+<code>PairingMethod.PASSKEY_ENTRY</code>. It will be ignored otherwise.</p>
 
 #### Request {#PairingDelegate.OnPairingRequest_Request}
 
@@ -770,16 +687,7 @@ method is PASSKEY_ENTRY.</li>
 <code>PairingMethod.PASSKEY_DISPLAY</code>.</p>
 <p>This event is used to provide key press events to the delegate for a responsive user
 experience as the user types the passkey on the peer device. This event will be called
-once for each keypress.</p>
-<p>This event will only be called between when an OnPairingRequest has been sent for
-<code>id</code> and when OnPairingComplete is sent.</p>
-<p>Note: many devices do not send these events</p>
-<ul>
-<li>request <code>id</code> The peer id of the peer that sent the keypress event.</li>
-<li>request <code>keypress</code> The type of event which was received.</li>
-</ul>
-
-
+once for each key-press.</p>
 
 #### Request {#PairingDelegate.OnRemoteKeypress_Request}
 
@@ -808,7 +716,6 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 <li>Closing a token handle ends the procedure that it is attached to.</li>
 <li>The system closes a token handle to communicate that a procedure was internally terminated.</li>
 </ol>
-
 
 
 ## **STRUCTS**
@@ -849,7 +756,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 &lt;EMPTY&gt;
 
 ### HostWatcher_SetActive_Response  {#HostWatcher_SetActive_Response data-text="HostWatcher_SetActive_Response"}
-*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=70)*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=58)*
 
 &lt;EMPTY&gt;
 
@@ -1090,35 +997,26 @@ Type: <code>uint32</code>
 ### InputCapability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#InputCapability data-text="InputCapability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=37)*
-<p>Input Capabilities for pairing exchanges.
-These should be set based on the ability of the local system to enter
-responses to pairing requests.
-See Volume 3, Part C, Table 5.3 for more information.</p>
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=10)*
+<p>Input and Output Capabilities for pairing exchanges.
+See Volume 3, Part C, Table 5.3 and 5.4</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="InputCapability.NONE">
 <td><h3 id="InputCapability.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
-            <td><p>There is no user input method available for responding 'yes' or 'no' to
-a pairing request.
-Note: setting this setting will mean most pairings are considered
-unauthenticated and vulnerable to machine-in-the-middle attacks.</p>
-</td>
+            <td></td>
         </tr>
         <tr id="InputCapability.CONFIRMATION">
 <td><h3 id="InputCapability.CONFIRMATION" class="add-link hide-from-toc">CONFIRMATION</h3></td>
             <td><code>2</code></td>
-            <td><p>The user can respond yes or no to a request.</p>
-</td>
+            <td></td>
         </tr>
         <tr id="InputCapability.KEYBOARD">
 <td><h3 id="InputCapability.KEYBOARD" class="add-link hide-from-toc">KEYBOARD</h3></td>
             <td><code>3</code></td>
-            <td><p>The user has a keyboard (or other UI) where they can type a numerical code
-and signal they have finished or cancel.</p>
-</td>
+            <td></td>
         </tr>
 </table>
 
@@ -1156,35 +1054,26 @@ communication; it merely enforces stricter policies on all encrypted communicati
 ### OutputCapability [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#OutputCapability data-text="OutputCapability"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=54)*
-<p>Output Capabilities for pairing excanges.
-These should be set based on the ability of the local system to display
-information to the user initiating or accepting a Bluetooth pairing.
-See Volume 3, Part C, Table 5.4 for more information.</p>
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=16)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="OutputCapability.NONE">
 <td><h3 id="OutputCapability.NONE" class="add-link hide-from-toc">NONE</h3></td>
             <td><code>1</code></td>
-            <td><p>There is no display available for pairing.</p>
-</td>
+            <td></td>
         </tr>
         <tr id="OutputCapability.DISPLAY">
 <td><h3 id="OutputCapability.DISPLAY" class="add-link hide-from-toc">DISPLAY</h3></td>
             <td><code>2</code></td>
-            <td><p>There is a display that can show at least a six-digit decimal number.</p>
-</td>
+            <td></td>
         </tr>
 </table>
 
 ### PairingKeypress [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PairingKeypress data-text="PairingKeypress"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=88)*
-<p>Used to convey information to the peer on progress typing a passkey. The
-various types of keypresses can be used to customize what is communicated to
-the user requesting a pairing.</p>
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=40)*
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -1217,7 +1106,7 @@ the user requesting a pairing.</p>
 ### PairingMethod [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#PairingMethod data-text="PairingMethod"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.sys/pairing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing.fidl;l=63)*
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl;l=23)*
 <p>Different types required by the Security Manager for pairing methods.
 Bluetooth SIG has different requirements for different device capabilities.</p>
 
@@ -1226,32 +1115,28 @@ Bluetooth SIG has different requirements for different device capabilities.</p>
         <tr id="PairingMethod.CONSENT">
 <td><h3 id="PairingMethod.CONSENT" class="add-link hide-from-toc">CONSENT</h3></td>
             <td><code>1</code></td>
-            <td><p>The user is asked to accept or reject pairing.
-This is the minimum method - even when both devices do not support
-input or output, the delegate will be asked to confirm any pairing
-not initiated with user intent.</p>
+            <td><p>The user is asked to accept or reject pairing.</p>
 </td>
         </tr>
         <tr id="PairingMethod.PASSKEY_DISPLAY">
 <td><h3 id="PairingMethod.PASSKEY_DISPLAY" class="add-link hide-from-toc">PASSKEY_DISPLAY</h3></td>
             <td><code>2</code></td>
-            <td><p>The user is shown a 6-digit numerical passkey on this device which they
-must enter on the peer device.</p>
+            <td><p>The user is shown a 6-digit numerical passkey which they must enter on the
+peer device.</p>
 </td>
         </tr>
         <tr id="PairingMethod.PASSKEY_COMPARISON">
 <td><h3 id="PairingMethod.PASSKEY_COMPARISON" class="add-link hide-from-toc">PASSKEY_COMPARISON</h3></td>
             <td><code>3</code></td>
-            <td><p>The user is shown a 6-digit numerical passkey on this device which will
-also shown on the peer device. The user must compare the passkeys and
-accept the pairing if the passkeys match.</p>
+            <td><p>The user is shown a 6-digit numerical passkey which will also shown on the
+peer device. The user must compare the passkeys and accept the pairing if
+the passkeys match.</p>
 </td>
         </tr>
         <tr id="PairingMethod.PASSKEY_ENTRY">
 <td><h3 id="PairingMethod.PASSKEY_ENTRY" class="add-link hide-from-toc">PASSKEY_ENTRY</h3></td>
             <td><code>4</code></td>
-            <td><p>The user is asked to enter a 6-digit passkey on this device which is
-communicated via the peer device.</p>
+            <td><p>The user is asked to enter a 6-digit passkey.</p>
 </td>
         </tr>
 </table>
@@ -1484,11 +1369,8 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
             </td>
-            <td><p>The identity address - this is always the Public address of the host.</p>
-<h1>Deprecation</h1>
-<p>The <code>addresses</code> field provides more information about the host.</p>
+            <td><p>The identity address.</p>
 <p>This field is always present.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: HEAD</span></div>
 </td>
         </tr>
         <tr id="HostInfo.active">
@@ -1528,18 +1410,6 @@ LE physical channels.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether or not device discovery is currently being performed.</p>
-</td>
-        </tr>
-        <tr id="HostInfo.addresses">
-<td><h3 id="HostInfo.addresses" class="add-link hide-from-toc">8</h3></td>
-            <td><code>addresses</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a>&gt;</code>
-            </td>
-            <td><p>The addresses (LE and/or BR/EDR) associated with the host.</p>
-<p>The Public address is always reported first.</p>
-<p>This field is always present.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 </td>
         </tr>
 </table>
@@ -2051,7 +1921,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 </table>
 
 ### HostWatcher_SetActive_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#HostWatcher_SetActive_Result data-text="HostWatcher_SetActive_Result"}
-*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=70)*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl;l=58)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="HostWatcher_SetActive_Result.response">
@@ -2090,7 +1960,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

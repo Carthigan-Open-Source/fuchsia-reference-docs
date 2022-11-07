@@ -5,20 +5,16 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
 *Defined in [fuchsia.kernel/kernel-counter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-counter.fidl;l=12)*
 <p>Protocol for retrieving kcounter information.</p>
 
-
 ### GetInspectVmo {#Counter.GetInspectVmo}
 
 <p>Retrives a VMO containining summarized kcounter data. The vmo returned
 in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewhere.</p>
-
-
 
 #### Request {#Counter.GetInspectVmo_Request}
 
@@ -49,8 +45,6 @@ in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewher
 data may not be updated if it was already recently updated (updates are
 limited to an unspecified rate, but approximately every few seconds).</p>
 
-
-
 #### Request {#Counter.UpdateInspectVmo_Request}
 
 &lt;EMPTY&gt;
@@ -73,12 +67,9 @@ limited to an unspecified rate, but approximately every few seconds).</p>
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_RSRC_SYSTEM_CPU_BASE</code>.</p>
 
-
 ### Get {#CpuResource.Get}
 
-<p>Get a CPU resource handle.</p>
-
-
+<p>Get an info resource handle.</p>
 
 #### Request {#CpuResource.Get_Request}
 
@@ -101,13 +92,10 @@ limited to an unspecified rate, but approximately every few seconds).</p>
 *Defined in [fuchsia.kernel/kernel-debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-debug.fidl;l=14)*
 <p>Acts on behalf of the caller to interact with privileged debug system calls.</p>
 
-
 ### SendDebugCommand {#DebugBroker.SendDebugCommand}
 
 <p>Pass debug command through to the kernel shell.
 Look at zx_debug_send_command syscall handling to find valid values.</p>
-
-
 
 #### Request {#DebugBroker.SendDebugCommand_Request}
 
@@ -137,8 +125,6 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 ### SetTracingEnabled {#DebugBroker.SetTracingEnabled}
 
 <p>Sets whether kernel tracing (ktrace) is enabled or disabled.</p>
-
-
 
 #### Request {#DebugBroker.SetTracingEnabled_Request}
 
@@ -170,12 +156,9 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_RSRC_SYSTEM_DEBUG_BASE</code>.</p>
 
-
 ### Get {#DebugResource.Get}
 
 <p>Get a debug resource handle.</p>
-
-
 
 #### Request {#DebugResource.Get_Request}
 
@@ -198,12 +181,9 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 *Defined in [fuchsia.kernel/hypervisor-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/hypervisor-resource.fidl;l=10)*
 <p>Protocol for providing the hypervisor resource.</p>
 
-
 ### Get {#HypervisorResource.Get}
 
 <p>Get a hypervisor resource handle.</p>
-
-
 
 #### Request {#HypervisorResource.Get_Request}
 
@@ -227,12 +207,9 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_RSRC_SYSTEM_INFO_BASE</code>.</p>
 
-
 ### Get {#InfoResource.Get}
 
 <p>Get an info resource handle.</p>
-
-
 
 #### Request {#InfoResource.Get_Request}
 
@@ -255,12 +232,9 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 *Defined in [fuchsia.kernel/ioport-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/ioport-resource.fidl;l=10)*
 <p>Protocol for providing an IO Port resource with access to all valid ranges.</p>
 
-
 ### Get {#IoportResource.Get}
 
 <p>Get an IO Port resource handle.</p>
-
-
 
 #### Request {#IoportResource.Get_Request}
 
@@ -283,12 +257,9 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 *Defined in [fuchsia.kernel/irq-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/irq-resource.fidl;l=10)*
 <p>Protocol for providing an IRQ resource with access to all valid ranges.</p>
 
-
 ### Get {#IrqResource.Get}
 
 <p>Get an IRQ resource handle.</p>
-
-
 
 #### Request {#IrqResource.Get_Request}
 
@@ -307,47 +278,13 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr>
 </table>
 
-## MexecResource {#MexecResource}
-*Defined in [fuchsia.kernel/mexec-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/mexec-resource.fidl;l=13)*
-<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
-<code>ZX_RSRC_SYSTEM_MEXEC_BASE</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-### Get {#MexecResource.Get}
-
-<p>Get an MEXEC resource handle as <code>resource</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
-
-
-#### Request {#MexecResource.Get_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#MexecResource.Get_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>resource</code></td>
-            <td>
-                <code>handle&lt;resource&gt;</code>
-            </td>
-        </tr>
-</table>
-
 ## MmioResource {#MmioResource}
 *Defined in [fuchsia.kernel/mmio-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/mmio-resource.fidl;l=10)*
 <p>Protocol for providing an MMIO resource with access to all valid ranges.</p>
 
-
 ### Get {#MmioResource.Get}
 
 <p>Get an MMIO resource handle.</p>
-
-
 
 #### Request {#MmioResource.Get_Request}
 
@@ -371,12 +308,9 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_RSRC_SYSTEM_POWER_BASE</code>.</p>
 
-
 ### Get {#PowerResource.Get}
 
 <p>Get a power resource handle.</p>
-
-
 
 #### Request {#PowerResource.Get_Request}
 
@@ -400,12 +334,9 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing the root job.</p>
 <p>TODO(fxbug.dev/33856): Do not use this without first consulting the Zircon team.</p>
 
-
 ### Get {#RootJob.Get}
 
 <p>Get the root <code>job</code>.</p>
-
-
 
 #### Request {#RootJob.Get_Request}
 
@@ -429,12 +360,9 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing the root job with restricted rights, specifically:
 INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 
-
 ### Get {#RootJobForInspect.Get}
 
 <p>Get the root <code>job</code>.</p>
-
-
 
 #### Request {#RootJobForInspect.Get_Request}
 
@@ -457,12 +385,9 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 *Defined in [fuchsia.kernel/smc-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/smc-resource.fidl;l=10)*
 <p>Protocol for providing an SMC resource with access to all valid ranges.</p>
 
-
 ### Get {#SmcResource.Get}
 
 <p>Get an SMC resource handle.</p>
-
-
 
 #### Request {#SmcResource.Get_Request}
 
@@ -490,15 +415,12 @@ capability, programs that just want stats should use this service instead. If fo
 the protocol fails to retrieve stats, which will be an un-recoverable error, it will close the
 channel.</p>
 
-
 ### GetCpuLoad {#Stats.GetCpuLoad}
 
 <p>Gets the average load as a percentage (0.0 - 100.0) from each CPU over the specified
 duration.</p>
 <p>Load is calculated as (100 - %idle), where %idle is the percentage value of idle_time (from
 PerCpuStats) over a time duration.</p>
-
-
 
 #### Request {#Stats.GetCpuLoad_Request}
 
@@ -528,8 +450,6 @@ PerCpuStats) over a time duration.</p>
 ### GetCpuStats {#Stats.GetCpuStats}
 
 
-
-
 #### Request {#Stats.GetCpuStats_Request}
 
 &lt;EMPTY&gt;
@@ -550,8 +470,6 @@ PerCpuStats) over a time duration.</p>
 ### GetMemoryStats {#Stats.GetMemoryStats}
 
 
-
-
 #### Request {#Stats.GetMemoryStats_Request}
 
 &lt;EMPTY&gt;
@@ -570,8 +488,6 @@ PerCpuStats) over a time duration.</p>
 </table>
 
 ### GetMemoryStatsExtended {#Stats.GetMemoryStatsExtended}
-
-
 
 
 #### Request {#Stats.GetMemoryStatsExtended_Request}
@@ -597,12 +513,9 @@ PerCpuStats) over a time duration.</p>
 <code>ZX_SYS_RSRC_BASE_VMEX</code> to programs that should be able to mark VMOs as
 executable.</p>
 
-
 ### Get {#VmexResource.Get}
 
 <p>Get a VMEX resource handle.</p>
-
-
 
 #### Request {#VmexResource.Get_Request}
 
