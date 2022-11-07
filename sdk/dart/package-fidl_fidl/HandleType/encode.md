@@ -14,7 +14,7 @@
 void encode
 ([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, [Handle](../../zircon/Handle-class.md) value, int offset, int depth)
 
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

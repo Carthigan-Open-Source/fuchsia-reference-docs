@@ -15,7 +15,7 @@
 [InspectMetadata](../../package-fuchsia_inspect_reader/InspectMetadata-class.md) buildMetadata
 (Map&lt;String, dynamic>? metadataSource)
 
-_<span class="feature override">override</span>_
+_<span class="feature">override</span>_
 
 
 

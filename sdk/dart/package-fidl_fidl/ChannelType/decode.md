@@ -14,7 +14,7 @@
 [Channel](../../zircon/Channel-class.md) decode
 ([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
 
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

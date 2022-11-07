@@ -15,7 +15,7 @@
 int connect
 (dynamic flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [dynamic parentFlags])
 
-_<span class="feature override">override</span>_
+_<span class="feature">override</span>_
 
 
 
@@ -42,6 +42,13 @@ int connect(OpenFlags flags, int mode, fidl.InterfaceRequest<Node> request,
   }
 
   var connectFlags = filterForNodeReference(flags);
+
+  // Explicitly expand OpenFlags.posixDeprecated into new equivalent flags.
+  // TODO(fxbug.dev/81185): Remove entire branch when flag is removed from fuchsia.io.
+  if ((connectFlags & OpenFlags.posixDeprecated) != OpenFlags.$none) {
+    connectFlags |= OpenFlags.posixWritable | OpenFlags.posixExecutable;
+    connectFlags &= ~OpenFlags.posixDeprecated;
+  }
 
   parentFlags ??= Flags.fsRightsDefault();
   // Grant POSIX clients additional rights.

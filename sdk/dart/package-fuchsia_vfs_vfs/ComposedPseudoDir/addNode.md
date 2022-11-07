@@ -15,7 +15,7 @@
 int addNode
 (String name, [Vnode](../../package-fuchsia_vfs_vfs/Vnode-class.md) node)
 
-_<span class="feature override">override</span>_
+_<span class="feature">override</span>_
 
 
 

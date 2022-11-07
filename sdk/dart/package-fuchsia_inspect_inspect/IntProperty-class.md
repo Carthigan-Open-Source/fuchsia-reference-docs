@@ -32,7 +32,7 @@ Creates an <a href="../package-fuchsia_inspect_inspect/IntProperty-class.md">Int
 
 
 The hash code for this object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -41,7 +41,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 A representation of the runtime type of the object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -50,7 +50,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 Returns true only if this <code>Property</code> is present in underlying storage.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -63,7 +63,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 Adds <code>delta</code> to the value of this metric.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -74,7 +74,7 @@ _<span class="feature inherited">inherited</span>_
 Deletes this <code>Property</code> from underlying storage.
 Calls on a deleted <code>Property</code> have no effect and do not result in an
 error.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -83,7 +83,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 Invoked when a non-existent method or property is accessed.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -92,7 +92,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 Sets the value of this <code>Property</code>.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -101,7 +101,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 Subtracts <code>delta</code> from the value of this metric.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -110,7 +110,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 A string representation of this object.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -123,7 +123,7 @@ _<span class="feature inherited">inherited</span>_
 
 
 The equality operator.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

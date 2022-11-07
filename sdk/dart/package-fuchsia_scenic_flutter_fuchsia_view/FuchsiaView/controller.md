@@ -11,7 +11,7 @@
 
 [FuchsiaViewController](../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController-class.md) controller
   
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 

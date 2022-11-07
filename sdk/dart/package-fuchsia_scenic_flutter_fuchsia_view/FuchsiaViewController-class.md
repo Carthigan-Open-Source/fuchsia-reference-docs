@@ -42,7 +42,7 @@ Constructor.
 
 
 Returns true when platform view is connected.  
-_<span class="feature read-only">read-only</span>_
+_<span class="feature">read-only</span>_
 
 
 
@@ -51,7 +51,7 @@ _<span class="feature read-only">read-only</span>_
 
 
 The hash code for this object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -60,7 +60,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 Callback when pointer events are dispatched on top of child view.  
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 
@@ -69,7 +69,7 @@ _<span class="feature final">final</span>_
 
 
 Callback when the connection to child's view is connected to view tree.  
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 
@@ -78,7 +78,7 @@ _<span class="feature final">final</span>_
 
 
 Callback when the child's view is disconnected from view tree.  
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 
@@ -87,7 +87,7 @@ _<span class="feature final">final</span>_
 
 
 Callback when the child view's state changes.  
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 
@@ -96,7 +96,7 @@ _<span class="feature final">final</span>_
 
 
 A representation of the runtime type of the object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -106,7 +106,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 The raw value of the <code>ViewHolderToken</code> or <code>ViewportCreationToken</code> where
 this view is attached.  
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 
@@ -115,7 +115,7 @@ _<span class="feature final">final</span>_
 
 
 Returns the viewport rect of the child view in parent's coordinates.  
-_<span class="feature read-only">read-only</span>_
+_<span class="feature">read-only</span>_
 
 
 
@@ -124,7 +124,7 @@ _<span class="feature read-only">read-only</span>_
 
 
 The future that completes when the platform view is connected.  
-_<span class="feature read-only">read-only</span>_
+_<span class="feature">read-only</span>_
 
 
 
@@ -174,7 +174,7 @@ Dispose relevant resources when the view is take <code>OffStage</code> by Flutte
 
 
 Invoked when a non-existent method or property is accessed.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -204,7 +204,7 @@ viewId. Note that this method should only be used with the Flatland API
 
 
 A string representation of this object.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -226,7 +226,7 @@ Updates properties on the platform view given it's <a href="../package-fuchsia_s
 
 
 The equality operator.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

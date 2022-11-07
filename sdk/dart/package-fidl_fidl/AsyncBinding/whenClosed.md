@@ -12,7 +12,7 @@
 
 Future&lt;void> whenClosed
   
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

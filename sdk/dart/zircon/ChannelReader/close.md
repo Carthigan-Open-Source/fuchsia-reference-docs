@@ -27,8 +27,7 @@ void close() {
   if (!isBound) {
     return;
   }
-  _waiter?.cancel();
-  _waiter = null;
+  _waiter!.cancel();
   _channel!.close();
   _channel = null;
 }

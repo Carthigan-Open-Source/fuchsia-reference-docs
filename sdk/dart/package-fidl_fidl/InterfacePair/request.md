@@ -10,7 +10,7 @@
 
 [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T> request
   
-_<span class="feature read / write">read / write</span>_
+_<span class="feature">read / write</span>_
 
 
 

@@ -39,9 +39,6 @@ InterfaceRequest<T> request() {
     throw FidlError(
         "AsyncProxyController<${$interfaceName}> couldn't create channel: ${getStringForStatus(pair.status)}");
   }
-  _reader
-    ..onReadable = _handleReadable
-    ..onError = _handleError;
   _reader.bind(pair.first!);
   state = InterfaceState.bound;
 

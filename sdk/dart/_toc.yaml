@@ -2293,6 +2293,138 @@ toc:
   - heading: Top-level Properties
   - title: log
     path: /reference/dart/package-fuchsia_logger_logger/log.md
+- heading: fuchsia_modular
+- title: agent
+  path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
+  section:
+  - heading: Classes
+  - title: Agent
+    path: /reference/dart/package-fuchsia_modular_agent/Agent-class.md
+    section:
+    - heading: Constructors
+    - title: Agent
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/Agent.md
+    - heading: Methods
+    - title: exposeService
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/exposeService.md
+    - title: exposeServiceProvider
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/exposeServiceProvider.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/operator_equals.md
+    - title: serve
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/serve.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/runtimeType.md
+  - heading: Typedefs
+  - title: ServiceProvider
+    path: /reference/dart/package-fuchsia_modular_agent/ServiceProvider.md
+- title: codecs
+  path: /reference/dart/codecs/codecs-library.md
+- title: lifecycle
+  path: /reference/dart/package-fuchsia_modular_lifecycle/package-fuchsia_modular_lifecycle-library.md
+  section:
+  - heading: Classes
+  - title: Lifecycle
+    path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle-class.md
+    section:
+    - heading: Constructors
+    - title: Lifecycle
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/Lifecycle.md
+    - heading: Methods
+    - title: addTerminateListener
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/addTerminateListener.md
+    - title: enableLifecycleEvents
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/enableLifecycleEvents.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/runtimeType.md
+- title: logger
+  path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
+- title: module
+  path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
+  section:
+  - heading: Classes
+  - title: Intent
+    path: /reference/dart/package-fuchsia_modular_module/Intent-class.md
+    section:
+    - heading: Constructors
+    - title: Intent
+      path: /reference/dart/package-fuchsia_modular_module/Intent/Intent.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_modular_module/Intent/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_modular_module/Intent/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_modular_module/Intent/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_modular_module/Intent/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_modular_module/Intent/runtimeType.md
+  - title: Module
+    path: /reference/dart/package-fuchsia_modular_module/Module-class.md
+    section:
+    - heading: Constructors
+    - title: Module
+      path: /reference/dart/package-fuchsia_modular_module/Module/Module.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_modular_module/Module/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_modular_module/Module/operator_equals.md
+    - title: removeSelfFromStory
+      path: /reference/dart/package-fuchsia_modular_module/Module/removeSelfFromStory.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_modular_module/Module/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_modular_module/Module/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_modular_module/Module/runtimeType.md
+  - title: ModuleStateException
+    path: /reference/dart/package-fuchsia_modular_module/ModuleStateException-class.md
+    section:
+    - heading: Constructors
+    - title: ModuleStateException
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/ModuleStateException.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/hashCode.md
+    - title: message
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/message.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/runtimeType.md
+- title: service_connection
+  path: /reference/dart/package-fuchsia_modular_service_connection/package-fuchsia_modular_service_connection-library.md
+  section:
+  - heading: Functions
+  - title: connectToAgentService
+    path: /reference/dart/package-fuchsia_modular_service_connection/connectToAgentService.md
+  - title: deprecatedConnectToAgentService
+    path: /reference/dart/package-fuchsia_modular_service_connection/deprecatedConnectToAgentService.md
 - heading: fuchsia_scenic
 - title: views
   path: /reference/dart/package-fuchsia_scenic_views/package-fuchsia_scenic_views-library.md
@@ -2420,8 +2552,6 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/useFlatland.md
     - title: usePointerInjection
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/usePointerInjection.md
-    - title: usePointerInjection2
-      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/usePointerInjection2.md
     - title: viewHolderToken
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/viewHolderToken.md
     - title: viewRef
@@ -2486,8 +2616,6 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/deregister.md
     - title: destroyView
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/destroyView.md
-    - title: dispatchPointerEvent
-      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/dispatchPointerEvent.md
     - title: noSuchMethod
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/noSuchMethod.md
     - title: operator ==
@@ -2659,9 +2787,6 @@ toc:
       path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/hashCode.md
     - title: runtimeType
       path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/runtimeType.md
-  - heading: Functions
-  - title: getVmServicePort
-    path: /reference/dart/package-fuchsia_services_services/getVmServicePort.md
 - heading: fuchsia_vfs
 - title: vfs
   path: /reference/dart/package-fuchsia_vfs_vfs/package-fuchsia_vfs_vfs-library.md
@@ -2726,14 +2851,12 @@ toc:
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/close.md
     - title: connect
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/connect.md
+    - title: describe
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describe.md
     - title: describe2
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describe2.md
-    - title: describeDeprecated
-      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describeDeprecated.md
     - title: getBackingMemory
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/getBackingMemory.md
-    - title: getConnectionInfo
-      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/getConnectionInfo.md
     - title: inodeNumber
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/inodeNumber.md
     - title: type
@@ -2745,12 +2868,12 @@ toc:
     - title: PseudoVmoFile.readOnly
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/PseudoVmoFile.readOnly.md
     - heading: Methods
-    - title: describeDeprecated
-      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describeDeprecated.md
+    - title: describe
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe.md
+    - title: describe2
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe2.md
     - title: getBackingMemory
       path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/getBackingMemory.md
-    - title: getConnectionInfo
-      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/getConnectionInfo.md
   - title: RemoteDir
     path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir-class.md
     section:
@@ -2790,12 +2913,12 @@ toc:
     - title: VmoFile.readOnly
       path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/VmoFile.readOnly.md
     - heading: Methods
-    - title: describeDeprecated
-      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describeDeprecated.md
+    - title: describe
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describe.md
+    - title: describe2
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describe2.md
     - title: getBackingMemory
       path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/getBackingMemory.md
-    - title: getConnectionInfo
-      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/getConnectionInfo.md
   - title: Vnode
     path: /reference/dart/package-fuchsia_vfs_vfs/Vnode-class.md
     section:

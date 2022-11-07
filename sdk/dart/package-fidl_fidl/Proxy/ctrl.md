@@ -10,7 +10,7 @@
 
 [ProxyController](../../package-fidl_fidl/ProxyController-class.md)&lt;T> ctrl
   
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 

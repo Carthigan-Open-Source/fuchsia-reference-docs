@@ -14,7 +14,7 @@
 dynamic noSuchMethod
 (Invocation invocation)
 
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -60,7 +60,6 @@ invocation, a type error occurs at the invocation.</p>
 
 ```dart
 @pragma("vm:entry-point")
-@pragma("wasm:entry-point")
 external dynamic noSuchMethod(Invocation invocation);
 ```
 

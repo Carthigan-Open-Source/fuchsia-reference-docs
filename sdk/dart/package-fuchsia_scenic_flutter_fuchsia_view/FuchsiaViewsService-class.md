@@ -26,7 +26,7 @@ Fuchsia specific platform views.</p>
 
 
 The hash code for this object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -35,7 +35,7 @@ _<span class="feature read-only">read-only</span><span class="feature inherited"
 
 
 The <code>MethodChannel</code> used to communicate with Flutter Embedder.  
-_<span class="feature read-only">read-only</span>_
+_<span class="feature">read-only</span>_
 
 
 
@@ -44,7 +44,7 @@ _<span class="feature read-only">read-only</span>_
 
 
 A representation of the runtime type of the object.  
-_<span class="feature read-only">read-only</span><span class="feature inherited">inherited</span>_
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
 
 
 
@@ -79,21 +79,12 @@ Destroys the platform view associated with <code>viewId</code>.
 
 
 
-##### [dispatchPointerEvent](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/dispatchPointerEvent.md)({required int viewId, required dynamic pointer, int? viewRef}) Future&lt;void>
-
-
-
-Dispatch <code>PointerEvent</code> event to <code>viewId</code>.  
-
-
-
-
 ##### [noSuchMethod](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/noSuchMethod.md)(Invocation invocation) dynamic
 
 
 
 Invoked when a non-existent method or property is accessed.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -111,7 +102,7 @@ Register a <code>MethodCall</code> handler for a given <code>viewId</code>.
 
 
 A string representation of this object.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -133,7 +124,7 @@ Updates view properties of the platform view associated with <code>viewId</code>
 
 
 The equality operator.  
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 
@@ -146,7 +137,7 @@ _<span class="feature inherited">inherited</span>_
 
 
   
-_<span class="feature final">final</span>_
+_<span class="feature">final</span>_
 
 
 

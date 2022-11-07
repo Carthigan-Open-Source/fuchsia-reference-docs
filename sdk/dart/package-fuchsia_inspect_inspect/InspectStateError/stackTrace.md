@@ -13,7 +13,7 @@
 
 StackTrace? stackTrace
   
-_<span class="feature inherited">inherited</span>_
+_<span class="feature">inherited</span>_
 
 
 

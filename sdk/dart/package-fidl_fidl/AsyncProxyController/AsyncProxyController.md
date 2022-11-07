@@ -23,6 +23,9 @@ property of a <code>TProxy</code> object.</p>
 
 ```dart
 AsyncProxyController({this.$serviceName, this.$interfaceName}) {
+  _reader
+    ..onReadable = _handleReadable
+    ..onError = _handleError;
   whenClosed.then((_) {
     for (final Completer completer in _completerMap.values) {
       if (!completer.isCompleted) {
@@ -31,9 +34,6 @@ AsyncProxyController({this.$serviceName, this.$interfaceName}) {
       }
     }
     _completerMap.clear();
-    // Clean up to prevent object leaks.
-    onEpitaphReceived = null;
-    onResponse = null;
   }, onError: (_) {
     // Ignore errors.
   });
