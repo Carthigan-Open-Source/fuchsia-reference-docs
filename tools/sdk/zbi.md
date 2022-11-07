@@ -159,6 +159,5 @@ Extracted items use the file names shown below:
     BOOTLOADER_FILE      001.bootloader_file.zbi    001.bootloader_file.bin
     DEVICETREE           001.devicetree.zbi         001.devicetree.dtb
     ENTROPY              001.entropy.zbi            001.entropy.bin
-    EFI_MEMORY_ATTRIBUTES_TABLE 001.efi_memory_attributes_table.zbi 001.efi_memory_attributes_table.bin
 ```
 

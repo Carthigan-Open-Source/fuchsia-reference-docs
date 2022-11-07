@@ -26,13 +26,6 @@ Options
       --analytics=disable          Disable collection of analytics and save the
                                    status in a configuration file.
 
-  --attach=<koid|filter>
-  -a <koid|filter>
-      Attaches to the given process or creates a filter that matches current
-      and future processes. The argument will be parsed in the same way as the
-      "attach" command in the console. Multiple attaches can be specified to
-      match more than one process.
-
   --build-dir=<path>
   -b <path>
       Adds the given directory to the list of build directories. These
@@ -68,6 +61,12 @@ Options
       Starts the debug adapter that serves debug adapter protocol.
       This is useful for connecting the debugger with an IDE.
 
+  --filter=<regexp>
+  -f <regexp>
+      Adds a job filter to the default job. This will automatically attach
+      to processes matching this regexp that are launched in the job. Multiple
+      filters can be specified to match more than one process.
+
   --help
   -h
       Prints all command-line switches.
@@ -82,6 +81,11 @@ Options
   -n
       Disables automatically attaching to all processes found in Process Limbo
       upon successful connection.
+
+  --quit-agent-on-exit
+      Will send a quit message to a connected debug agent in order for it to
+      shutdown. This is so that zxdb doesn't leak unwanted debug agents on
+      "on-the-fly" debugging sessions.
 
   --run=<program>
   -r <program>
