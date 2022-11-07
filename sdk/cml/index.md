@@ -80,27 +80,6 @@ Include paths cannot have cycles. For instance this is invalid:
 A includes B, B includes A.
 A cycle such as the above will result in a compile-time error.
 
-### `disable` {#disable}
-
-_`object` (optional)_
-
-The `disable` section disables certain features in a particular CML that are
-otherwise enforced by cmc.
-
-- `must_offer_protocol`: (_optional array of `string`_) Lists protocols for which the option "experimental_must_offer_protocol" is disabled.
-- `must_use_protocol`: (_optional array of `string`_) Lists protocols for which the option "experimental_must_use_protocol" is disabled.
-
-Example:
-
-```json5
-disable: {
-    must_offer_protocol: [ "fuchsia.logger.LogSink", "fuchsia.component.Binder" ],
-    must_use_protocol: [ "fuchsia.logger.LogSink" ],
-}
-```
-
-
-
 ### `program` {#program}
 
 _`object` (optional)_
@@ -305,7 +284,7 @@ environments: [
         ],
         resolvers: [
             {
-                resolver: "full-resolver",
+                resolver: "universe-resolver",
                 from: "parent",
                 scheme: "fuchsia-pkg",
             },
@@ -353,7 +332,7 @@ One and only one of the capability type keys (`protocol`, `directory`, `service`
 
   For `resolver`, the target of the path MUST be a channel and MUST speak
   the protocol `fuchsia.component.resolution.Resolver`.
-- `rights`: (_optional `array of string`_) (`directory` only) The maximum [directory rights][doc-directory-rights] that may be set
+- `rights`: (_optional `string`_) (`directory` only) The maximum [directory rights][doc-directory-rights] that may be set
   when using this directory.
 - `from`: (_optional `string`_) (`storage` only) The source component of an existing directory capability backing this
   storage capability, one of:
@@ -427,13 +406,8 @@ this component and the capability's source.
       handle these dependencies becoming unavailable. This type exists to keep
       track of weak dependencies that resulted from migrations into v2
       components.
-- `availability`: (_optional `string`_) `availability` _(optional)_: The expectations around this capability's availability. One
-  of:
-  -   `required` (default): a required dependency, the component is unable to perform its
-      work without this capability.
-  -   `optional`: an optional dependency, the component will be able to function without this
-      capability (although if the capability is unavailable some functionality may be
-      disabled).
+- `availability`: (_optional `string`_) Determines whether this capability is required to be available, or if its presence is
+  optional.
 
 Example:
 
@@ -523,8 +497,8 @@ expose: [
         as: "web",
     },
     {
-        resolver: "full-resolver",
-        from: "#full-resolver",
+        resolver: "universe-resolver",
+        from: "#universe_resolver",
     },
 ],
 ```
@@ -579,19 +553,11 @@ instance or a [child collection][doc-collections].
 - `filter`: (_optional `object`_) TODO(fxb/96705): Complete.
 - `event_stream`: (_optional `string or array of strings`_) TODO(fxb/96705): Complete.
 - `scope`: (_optional `string or array of strings`_) TODO(fxb/96705): Complete.
-- `availability`: (_optional `string`_) `availability` _(optional)_: The expectations around this capability's availability. One
-  of:
-  -   `required` (default): a required dependency, the target of this offer must receive this
-      capability.
-  -   `optional`: an optional dependency, the target of this offer may or may not receive
-      this capability, and the target must consume this capability as `optional`.
-  -   `same_as_target`: the availability expectations of this capability will match whatever
-      the target's. If the target requires the capability, then this field is set to
-      `required`. If the target has an optional dependency on the capability, then the field
-      is set to `optional`.
+- `availability`: (_optional `string`_) Whether or not this capability must be present. Defaults to `required`.
 - `source_availability`: (_optional `string`_) Whether or not the source of this offer must exist. If set to `unknown`, the source of this
   offer will be rewritten to `void` if the source does not exist (i.e. is not defined in this
-  manifest). Defaults to `required`.
+  manifest). The availability must be set to `optional` when `source_availability` is set to
+  `unknown`. Defaults to `required`.
 
 Example:
 
@@ -634,7 +600,7 @@ offer: [
         to: [ "#user-shell" ],
     },
     {
-        resolver: "full-resolver",
+        resolver: "universe-resolver",
         from: "parent",
         to: [ "#user-shell" ],
     },
