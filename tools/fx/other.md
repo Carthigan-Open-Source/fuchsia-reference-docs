@@ -2,7 +2,6 @@
 
 Command | Description
 ------- | -----------
-[build-metrics](cmd/build-metrics.md) | manage build metrics configuration
 [emu-remote](cmd/emu-remote.md) | Remotely run emulator
 [exec](cmd/exec.md) | read the current build config, then exec
 [flash-remote](cmd/flash-remote.md) | Remotely build, fetch and flash
@@ -22,7 +21,8 @@ Command | Description
 [vendor](cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
 [arm-esr](cmd/arm-esr.md) | decode ARM Exception Syndrome Register values
 [bisect-rustc](cmd/bisect-rustc.md) | 
-[clippy](cmd/clippy.md) | Runs a Rust helper script inside the fx environment under the lock
+[clippy](cmd/clippy.md) | Runs a Rust helper script inside the fx environment
+[component-surveyor](cmd/component-surveyor.md) | produce a dump of v1 components in CSV form.
 [extract-zbi](cmd/extract-zbi.md) | 
 [ffx](cmd/ffx.md) | execute ffx - future fx
 [fidltags](cmd/fidltags.md) | generate tags for .fidl files
@@ -39,7 +39,6 @@ Command | Description
 [set-relay](cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-go](cmd/setup-go.md) | Set up the checkout for Go development.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
-[size-check](cmd/size-check.md) | Convenience wrapper for running the product size checker.
 [smoke-test](cmd/smoke-test.md) | Runs a Python helper script inside the fx environment
 [sniff.py](cmd/sniff.py.md) | 
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables

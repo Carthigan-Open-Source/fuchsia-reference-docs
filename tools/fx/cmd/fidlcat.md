@@ -1,6 +1,6 @@
 # fx fidlcat
 
-Deprecated, please use "ffx debug fidl"
+(deprecated) run fidlcat on given target.
 
 ```none
 No help found. Try `fx fidlcat -h`

@@ -13,8 +13,6 @@ toc:
   path: /reference/tools/fx/cmd/testgen.md
 - title: "core-tests"
   path: /reference/tools/fx/cmd/core-tests.md
-- title: "coverage"
-  path: /reference/tools/fx/cmd/coverage.md
 - title: "dart-remote-test"
   path: /reference/tools/fx/cmd/dart-remote-test.md
 - title: "exec-host-tests"

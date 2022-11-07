@@ -3,7 +3,6 @@
 Command | Description
 ------- | -----------
 [args](cmd/args.md) | manually edit args.gn for the current build directory
-[bazel](cmd/bazel.md) | Run experimental Bazel build for Fuchsia platform tree
 [build](cmd/build.md) | Run Ninja to build Fuchsia
 [clean](cmd/clean.md) | clean the current Fuchsia build artifacts
 [clean-build](cmd/clean-build.md) | Clean the build directory and then perform a full build
@@ -26,7 +25,6 @@ Command | Description
 [ninja](cmd/ninja.md) | directly run the build system. Don't use for regular workflows.
 [ninjatrace2json](cmd/ninjatrace2json.md) | Collect Ninja trace information for analysis in chrome://tracing
 [repro](cmd/repro.md) | Locally replicate the result of infra builds and tests
-[run-in-build-dir](cmd/run-in-build-dir.md) | Run the given command at the root of the current build directory
 [self-build](cmd/self-build.md) | build the minimal host dependencies to run fx main workflows
 [set](cmd/set.md) | set up a build directory
 [set-build-dir](cmd/set-build-dir.md) | set the default build directory used by other fx commands
@@ -34,5 +32,4 @@ Command | Description
 [check-deps](cmd/check-deps.md) | checks dependency graph in areas
 [compdb](cmd/compdb.md) | DEPRECATED
 [goma](cmd/goma.md) | manage Goma distributed compilation client
-[symbol-index](cmd/symbol-index.md) | (deprecated) manipulate the symbol-index file
-[validate-sdk](cmd/validate-sdk.md) | Attempt to build a few known SDK-based OOT repos based on a core SDK
+[symbol-index](cmd/symbol-index.md) | manipulate the symbol-index file

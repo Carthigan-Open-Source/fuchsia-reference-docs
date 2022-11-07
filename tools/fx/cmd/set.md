@@ -53,9 +53,6 @@ optional arguments:
                         attempts to make builds faster using remote build
                         servers. Defaults to detecting whether goma has been
                         set up via `fx goma`.
-  --cxx-rbe             If set, use reclient (RBE) to build C++ targets.
-                        This takes precedence over --goma.
-                        Default: disabled
   --rust-rbe            If set, use the remote backend (RBE) service for building
                         Rust targets.  RBE offloads work onto remote servers and
                         offers caching benefits to accelerate builds.
@@ -107,10 +104,7 @@ optional arguments:
                         produced by the build. Multiple labels can be
                         provided delimited by commas or the --with-host
                         argument can be provided multiple times.
-  --cargo-toml-gen      Enable generation of Cargo.toml files.
-  --fint-params-path    Used to specify a path to a fint parameters file, as
-                        selected by `fx repro`. If set, no other flags that
-                        influence the build configuration should be set.
+  --cargo-toml-gen      Enable generation of Cargo.toml files
   --dev                 Always recompile fx-set from source.
 
 Example:

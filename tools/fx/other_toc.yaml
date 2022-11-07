@@ -1,6 +1,4 @@
 toc:
-- title: "build-metrics"
-  path: /reference/tools/fx/cmd/build-metrics.md
 - title: "emu-remote"
   path: /reference/tools/fx/cmd/emu-remote.md
 - title: "exec"
@@ -41,6 +39,8 @@ toc:
   path: /reference/tools/fx/cmd/bisect-rustc.md
 - title: "clippy"
   path: /reference/tools/fx/cmd/clippy.md
+- title: "component-surveyor"
+  path: /reference/tools/fx/cmd/component-surveyor.md
 - title: "extract-zbi"
   path: /reference/tools/fx/cmd/extract-zbi.md
 - title: "ffx"
@@ -73,8 +73,6 @@ toc:
   path: /reference/tools/fx/cmd/setup-go.md
 - title: "setup-usb-ethernet"
   path: /reference/tools/fx/cmd/setup-usb-ethernet.md
-- title: "size-check"
-  path: /reference/tools/fx/cmd/size-check.md
 - title: "smoke-test"
   path: /reference/tools/fx/cmd/smoke-test.md
 - title: "sniff.py"

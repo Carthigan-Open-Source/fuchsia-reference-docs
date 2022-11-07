@@ -3,6 +3,7 @@
 Command | Description
 ------- | -----------
 [bootfs-size-report](cmd/bootfs-size-report.md) | produce an uncompressed size report from a ZBI
+[emu](cmd/emu.md) | start fuchsia in an emulator
 [host-tool](cmd/host-tool.md) | run a host tool produced by the build
 [klog](cmd/klog.md) | listen for kernel logs
 [log](cmd/log.md) | listen for logs from the on-device log\_listener
@@ -14,10 +15,12 @@ Command | Description
 [binutils](cmd/binutils.md) | Provides a shortcut to the prebuilt LLVM binutils tools
 [blobstats](cmd/blobstats.md) | compute some blobfs statistics from the build
 [bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | extract a snoop log from a snapshot as pcap formatted data
+[component-graph](cmd/component-graph.md) | start component graph server to map component topology
 [cpu-stats](cmd/cpu-stats.md) | generate a report of CPU stats from a snapshot
+[debug](cmd/debug.md) | (deprecated) run the debug agent on target and connect to it with zxdb
 [disk-extract-serial-log](cmd/disk-extract-serial-log.md) | Extract disk image from serial logs.
 [extract-pprof](cmd/extract-pprof.md) | Extract pprof data from inspect.json
-[fidlcat](cmd/fidlcat.md) | Deprecated, please use "ffx debug fidl"
+[fidlcat](cmd/fidlcat.md) | (deprecated) run fidlcat on given target.
 [fuzz](cmd/fuzz.md) | run a fuzz test on target a device
 [gdb](cmd/gdb.md) | Run GDB, the GNU DeBugger.
 [gnu](cmd/gnu.md) | Provides a shortcut to the prebuilt GNU diagnostic tools
