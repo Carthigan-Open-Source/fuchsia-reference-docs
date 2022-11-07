@@ -153,6 +153,7 @@ Command | Category | Description
 [fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Deprecated, please use "ffx debug fidl"
 [fidldoc](cmd/fidldoc.md) | [Documentation](documentation.md) | generate documentation for FIDL
 [fidltags](cmd/fidltags.md) | [Other](other.md) | generate tags for .fidl files
+[flash-buckeye](cmd/flash-buckeye.md) | [Other](other.md) | Flash Fuchsia onto a buckeye board that has already been provisioned with
 [force-ota-from-devhost](cmd/force-ota-from-devhost.md) | [Software delivery](software_delivery.md) | force an Over The Air system update from devhost (reboots!)
 [format-code](cmd/format-code.md) | [Source tree](source_tree.md) | runs source formatters on modified files
 [fuzz](cmd/fuzz.md) | [Run, inspect and debug](run_inspect_and_debug.md) | run a fuzz test on target a device

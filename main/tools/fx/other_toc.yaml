@@ -47,6 +47,8 @@ toc:
   path: /reference/tools/fx/cmd/ffx.md
 - title: "fidltags"
   path: /reference/tools/fx/cmd/fidltags.md
+- title: "flash-buckeye"
+  path: /reference/tools/fx/cmd/flash-buckeye.md
 - title: "gce"
   path: /reference/tools/fx/cmd/gce.md
 - title: "gen-cargo"
