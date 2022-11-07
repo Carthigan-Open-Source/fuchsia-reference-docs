@@ -1,0 +1,157 @@
+
+
+
+# Float32Type class
+
+
+
+
+
+
+
+
+
+
+
+
+**Inheritance**
+
+- Object
+- [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;double, Float32List>
+- Float32Type
+
+
+
+
+
+
+
+
+## Constructors
+
+[Float32Type](../package-fidl_fidl/Float32Type/Float32Type.md) ()
+
+  _const_ 
+
+
+## Properties
+
+##### [hashCode](../package-fidl_fidl/FidlType/hashCode.md) &#8594; int
+
+
+
+The hash code for this object.  
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
+
+
+
+##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md) &#8594; int
+
+
+
+  
+_<span class="feature">final</span><span class="feature">inherited</span>_
+
+
+
+##### [runtimeType](../package-fidl_fidl/FidlType/runtimeType.md) &#8594; Type
+
+
+
+A representation of the runtime type of the object.  
+_<span class="feature">read-only</span><span class="feature">inherited</span>_
+
+
+
+
+
+## Methods
+
+##### [decode](../package-fidl_fidl/Float32Type/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth) double
+
+
+
+  
+_<span class="feature">override</span>_
+
+
+
+##### [decodeArray](../package-fidl_fidl/Float32Type/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset, int depth) Float32List
+
+
+
+  
+_<span class="feature">override</span>_
+
+
+
+##### [decodeObject](../package-fidl_fidl/FidlType/decodeObject.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int inlineSize, int depth) double
+
+
+
+  
+_<span class="feature">inherited</span>_
+
+
+
+##### [encode](../package-fidl_fidl/Float32Type/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, double value, int offset, int depth) void
+
+
+
+  
+_<span class="feature">override</span>_
+
+
+
+##### [encodeArray](../package-fidl_fidl/Float32Type/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;double> value, int offset, int depth) void
+
+
+
+  
+_<span class="feature">override</span>_
+
+
+
+##### [noSuchMethod](../package-fidl_fidl/FidlType/noSuchMethod.md)(Invocation invocation) dynamic
+
+
+
+Invoked when a non-existent method or property is accessed.  
+_<span class="feature">inherited</span>_
+
+
+
+##### [toString](../package-fidl_fidl/FidlType/toString.md)() String
+
+
+
+A string representation of this object.  
+_<span class="feature">inherited</span>_
+
+
+
+
+
+## Operators
+
+##### [operator ==](../package-fidl_fidl/FidlType/operator_equals.md)(Object other) bool
+
+
+
+The equality operator.  
+_<span class="feature">inherited</span>_
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

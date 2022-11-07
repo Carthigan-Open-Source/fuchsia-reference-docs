@@ -1,0 +1,34 @@
+
+
+
+# isCompatible method
+
+
+
+
+
+
+
+
+bool isCompatible
+()
+
+_<span class="feature">inherited</span>_
+
+
+
+
+
+
+## Implementation
+
+```dart
+bool isCompatible() => magic == kMagicNumberInitial;
+```
+
+
+
+
+
+
+
