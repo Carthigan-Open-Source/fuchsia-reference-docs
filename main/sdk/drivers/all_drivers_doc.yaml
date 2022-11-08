@@ -249,19 +249,6 @@ drivers_documentation:
 - areas:
   - Bluetooth
   - Connectivity
-  - Test
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: bt-hci-emulator
-  path: //src/connectivity/bluetooth/hci/emulator
-  short_description: Bluetooth HCI controller emulator driver for integration tests
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
   families:
   - generic
   manufacturer: ''
@@ -292,6 +279,19 @@ drivers_documentation:
   name: bt-hci-broadcom
   path: //src/connectivity/bluetooth/hci/vendor/broadcom
   short_description: Broadcom Bluetooth HCI driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  - Test
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bt-hci-virtual
+  path: //src/connectivity/bluetooth/hci/virtual
+  short_description: Bluetooth HCI virtual controller driver for integration tests
   supported_system_configurations: []
 - areas:
   - Connectivity
