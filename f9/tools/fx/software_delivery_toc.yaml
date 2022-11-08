@@ -1,0 +1,43 @@
+toc:
+- title: "add-update-source"
+  path: /reference/tools/fx/cmd/add-update-source.md
+- title: "DEPRECATED! build-push"
+  path: /reference/tools/fx/cmd/build-push.md
+- title: "is-package-server-running"
+  path: /reference/tools/fx/cmd/is-package-server-running.md
+- title: "mkzedboot"
+  path: /reference/tools/fx/cmd/mkzedboot.md
+- title: "mkzedboot-remote"
+  path: /reference/tools/fx/cmd/mkzedboot-remote.md
+- title: "netboot"
+  path: /reference/tools/fx/cmd/netboot.md
+- title: "ota"
+  path: /reference/tools/fx/cmd/ota.md
+- title: "pave"
+  path: /reference/tools/fx/cmd/pave.md
+- title: "pave-zedboot"
+  path: /reference/tools/fx/cmd/pave-zedboot.md
+- title: "DEPRECATED! push-package"
+  path: /reference/tools/fx/cmd/push-package.md
+- title: "report-bug"
+  path: /reference/tools/fx/cmd/report-bug.md
+- title: "serve"
+  path: /reference/tools/fx/cmd/serve.md
+- title: "serve-updates"
+  path: /reference/tools/fx/cmd/serve-updates.md
+- title: "DEPRECATED! update"
+  path: /reference/tools/fx/cmd/update.md
+- title: "update-if-in-base"
+  path: /reference/tools/fx/cmd/update-if-in-base.md
+- title: "force-ota-from-devhost"
+  path: /reference/tools/fx/cmd/force-ota-from-devhost.md
+- title: "gc"
+  path: /reference/tools/fx/cmd/gc.md
+- title: "mkinstaller"
+  path: /reference/tools/fx/cmd/mkinstaller.md
+- title: "remove-update-source"
+  path: /reference/tools/fx/cmd/remove-update-source.md
+- title: "show-package"
+  path: /reference/tools/fx/cmd/show-package.md
+- title: "unarchive-package"
+  path: /reference/tools/fx/cmd/unarchive-package.md

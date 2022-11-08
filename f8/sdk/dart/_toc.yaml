@@ -1,0 +1,3764 @@
+toc:
+- title: Overview
+  path: /reference/dart/index.md
+- heading: Fuchsia
+- title: Fuchsia
+  path: /reference/dart/Fuchsia/Fuchsia-library.md
+- heading: fidl
+- title: fidl
+  path: /reference/dart/package-fidl_fidl/package-fidl_fidl-library.md
+  section:
+  - heading: Classes
+  - title: ArrayType
+    path: /reference/dart/package-fidl_fidl/ArrayType-class.md
+    section:
+    - heading: Constructors
+    - title: ArrayType
+      path: /reference/dart/package-fidl_fidl/ArrayType/ArrayType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/ArrayType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/ArrayType/encode.md
+    - heading: Properties
+    - title: element
+      path: /reference/dart/package-fidl_fidl/ArrayType/element.md
+    - title: elementCount
+      path: /reference/dart/package-fidl_fidl/ArrayType/elementCount.md
+    - title: inlineSize
+      path: /reference/dart/package-fidl_fidl/ArrayType/inlineSize.md
+  - title: AsyncBinding
+    path: /reference/dart/package-fidl_fidl/AsyncBinding-class.md
+    section:
+    - heading: Constructors
+    - title: AsyncBinding
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/AsyncBinding.md
+    - heading: Methods
+    - title: bind
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/bind.md
+    - title: close
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/close.md
+    - title: handleMessage
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/handleMessage.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/operator_equals.md
+    - title: sendMessage
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/sendMessage.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/toString.md
+    - title: unbind
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/unbind.md
+    - title: wrap
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/wrap.md
+    - heading: Properties
+    - title: $interfaceName
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/$interfaceName.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/hashCode.md
+    - title: impl
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/impl.md
+    - title: isBound
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/isBound.md
+    - title: isClosed
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/isClosed.md
+    - title: isUnbound
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/isUnbound.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/runtimeType.md
+    - title: state
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/state.md
+    - title: stateChanges
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/stateChanges.md
+    - title: whenBound
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/whenBound.md
+    - title: whenClosed
+      path: /reference/dart/package-fidl_fidl/AsyncBinding/whenClosed.md
+  - title: AsyncProxy
+    path: /reference/dart/package-fidl_fidl/AsyncProxy-class.md
+    section:
+    - heading: Constructors
+    - title: AsyncProxy
+      path: /reference/dart/package-fidl_fidl/AsyncProxy/AsyncProxy.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/AsyncProxy/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/AsyncProxy/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/AsyncProxy/toString.md
+    - heading: Properties
+    - title: ctrl
+      path: /reference/dart/package-fidl_fidl/AsyncProxy/ctrl.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/AsyncProxy/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/AsyncProxy/runtimeType.md
+  - title: AsyncProxyController
+    path: /reference/dart/package-fidl_fidl/AsyncProxyController-class.md
+    section:
+    - heading: Constructors
+    - title: AsyncProxyController
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/AsyncProxyController.md
+    - heading: Methods
+    - title: bind
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/bind.md
+    - title: close
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/close.md
+    - title: getCompleter
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/getCompleter.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/operator_equals.md
+    - title: proxyError
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/proxyError.md
+    - title: request
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/request.md
+    - title: sendMessage
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/sendMessage.md
+    - title: sendMessageWithResponse
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/sendMessageWithResponse.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/toString.md
+    - title: unbind
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/unbind.md
+    - heading: Properties
+    - title: $interfaceName
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/$interfaceName.md
+    - title: $serviceName
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/$serviceName.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/hashCode.md
+    - title: isBound
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/isBound.md
+    - title: isClosed
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/isClosed.md
+    - title: isUnbound
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/isUnbound.md
+    - title: onEpitaphReceived
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/onEpitaphReceived.md
+    - title: onResponse
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/onResponse.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/runtimeType.md
+    - title: state
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/state.md
+    - title: stateChanges
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/stateChanges.md
+    - title: whenBound
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/whenBound.md
+    - title: whenClosed
+      path: /reference/dart/package-fidl_fidl/AsyncProxyController/whenClosed.md
+  - title: Binding
+    path: /reference/dart/package-fidl_fidl/Binding-class.md
+    section:
+    - heading: Constructors
+    - title: Binding
+      path: /reference/dart/package-fidl_fidl/Binding/Binding.md
+    - heading: Methods
+    - title: bind
+      path: /reference/dart/package-fidl_fidl/Binding/bind.md
+    - title: close
+      path: /reference/dart/package-fidl_fidl/Binding/close.md
+    - title: handleMessage
+      path: /reference/dart/package-fidl_fidl/Binding/handleMessage.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/Binding/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/Binding/operator_equals.md
+    - title: sendMessage
+      path: /reference/dart/package-fidl_fidl/Binding/sendMessage.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/Binding/toString.md
+    - title: unbind
+      path: /reference/dart/package-fidl_fidl/Binding/unbind.md
+    - title: wrap
+      path: /reference/dart/package-fidl_fidl/Binding/wrap.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/Binding/hashCode.md
+    - title: impl
+      path: /reference/dart/package-fidl_fidl/Binding/impl.md
+    - title: isBound
+      path: /reference/dart/package-fidl_fidl/Binding/isBound.md
+    - title: onBind
+      path: /reference/dart/package-fidl_fidl/Binding/onBind.md
+    - title: onClose
+      path: /reference/dart/package-fidl_fidl/Binding/onClose.md
+    - title: onConnectionError
+      path: /reference/dart/package-fidl_fidl/Binding/onConnectionError.md
+    - title: onUnbind
+      path: /reference/dart/package-fidl_fidl/Binding/onUnbind.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/Binding/runtimeType.md
+  - title: Bits
+    path: /reference/dart/package-fidl_fidl/Bits-class.md
+    section:
+    - heading: Constructors
+    - title: Bits
+      path: /reference/dart/package-fidl_fidl/Bits/Bits.md
+    - heading: Methods
+    - title: getUnknownBits
+      path: /reference/dart/package-fidl_fidl/Bits/getUnknownBits.md
+    - title: hasUnknownBits
+      path: /reference/dart/package-fidl_fidl/Bits/hasUnknownBits.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/Bits/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/Bits/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/Bits/toString.md
+    - heading: Properties
+    - title: $value
+      path: /reference/dart/package-fidl_fidl/Bits/$value.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/Bits/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/Bits/runtimeType.md
+  - title: BitsType
+    path: /reference/dart/package-fidl_fidl/BitsType-class.md
+    section:
+    - heading: Constructors
+    - title: BitsType
+      path: /reference/dart/package-fidl_fidl/BitsType/BitsType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/BitsType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/BitsType/encode.md
+    - heading: Properties
+    - title: ctor
+      path: /reference/dart/package-fidl_fidl/BitsType/ctor.md
+    - title: inlineSize
+      path: /reference/dart/package-fidl_fidl/BitsType/inlineSize.md
+    - title: type
+      path: /reference/dart/package-fidl_fidl/BitsType/type.md
+  - title: BoolType
+    path: /reference/dart/package-fidl_fidl/BoolType-class.md
+    section:
+    - heading: Constructors
+    - title: BoolType
+      path: /reference/dart/package-fidl_fidl/BoolType/BoolType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/BoolType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/BoolType/encode.md
+  - title: ChannelType
+    path: /reference/dart/package-fidl_fidl/ChannelType-class.md
+    section:
+    - heading: Constructors
+    - title: ChannelType
+      path: /reference/dart/package-fidl_fidl/ChannelType/ChannelType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/ChannelType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/ChannelType/encode.md
+    - title: unwrap
+      path: /reference/dart/package-fidl_fidl/ChannelType/unwrap.md
+    - title: wrap
+      path: /reference/dart/package-fidl_fidl/ChannelType/wrap.md
+    - heading: Properties
+    - title: objectType
+      path: /reference/dart/package-fidl_fidl/ChannelType/objectType.md
+    - title: rights
+      path: /reference/dart/package-fidl_fidl/ChannelType/rights.md
+  - title: Decoder
+    path: /reference/dart/package-fidl_fidl/Decoder-class.md
+    section:
+    - heading: Constructors
+    - title: Decoder
+      path: /reference/dart/package-fidl_fidl/Decoder/Decoder.md
+    - title: Decoder.fromRawArgs
+      path: /reference/dart/package-fidl_fidl/Decoder/Decoder.fromRawArgs.md
+    - heading: Methods
+    - title: checkPadding
+      path: /reference/dart/package-fidl_fidl/Decoder/checkPadding.md
+    - title: claimBytes
+      path: /reference/dart/package-fidl_fidl/Decoder/claimBytes.md
+    - title: claimHandle
+      path: /reference/dart/package-fidl_fidl/Decoder/claimHandle.md
+    - title: countClaimedHandles
+      path: /reference/dart/package-fidl_fidl/Decoder/countClaimedHandles.md
+    - title: countUnclaimedBytes
+      path: /reference/dart/package-fidl_fidl/Decoder/countUnclaimedBytes.md
+    - title: countUnclaimedHandles
+      path: /reference/dart/package-fidl_fidl/Decoder/countUnclaimedHandles.md
+    - title: decodeBool
+      path: /reference/dart/package-fidl_fidl/Decoder/decodeBool.md
+    - title: decodeFloat32
+      path: /reference/dart/package-fidl_fidl/Decoder/decodeFloat32.md
+    - title: decodeFloat64
+      path: /reference/dart/package-fidl_fidl/Decoder/decodeFloat64.md
+    - title: decodeInt16
+      path: /reference/dart/package-fidl_fidl/Decoder/decodeInt16.md
+    - title: decodeInt32
+      path: /reference/dart/package-fidl_fidl/Decoder/decodeInt32.md
+    - title: decodeInt64
+      path: /reference/dart/package-fidl_fidl/Decoder/decodeInt64.md
+    - title: decodeInt8
+      path: /reference/dart/package-fidl_fidl/Decoder/decodeInt8.md
+    - title: decodeUint16
+      path: /reference/dart/package-fidl_fidl/Decoder/decodeUint16.md
+    - title: decodeUint32
+      path: /reference/dart/package-fidl_fidl/Decoder/decodeUint32.md
+    - title: decodeUint64
+      path: /reference/dart/package-fidl_fidl/Decoder/decodeUint64.md
+    - title: decodeUint8
+      path: /reference/dart/package-fidl_fidl/Decoder/decodeUint8.md
+    - title: nextOffset
+      path: /reference/dart/package-fidl_fidl/Decoder/nextOffset.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/Decoder/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/Decoder/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/Decoder/toString.md
+    - heading: Properties
+    - title: data
+      path: /reference/dart/package-fidl_fidl/Decoder/data.md
+    - title: handleInfos
+      path: /reference/dart/package-fidl_fidl/Decoder/handleInfos.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/Decoder/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/Decoder/runtimeType.md
+    - title: wireFormat
+      path: /reference/dart/package-fidl_fidl/Decoder/wireFormat.md
+  - title: Encoder
+    path: /reference/dart/package-fidl_fidl/Encoder-class.md
+    section:
+    - heading: Constructors
+    - title: Encoder
+      path: /reference/dart/package-fidl_fidl/Encoder/Encoder.md
+    - heading: Methods
+    - title: addHandleDisposition
+      path: /reference/dart/package-fidl_fidl/Encoder/addHandleDisposition.md
+    - title: alloc
+      path: /reference/dart/package-fidl_fidl/Encoder/alloc.md
+    - title: countHandles
+      path: /reference/dart/package-fidl_fidl/Encoder/countHandles.md
+    - title: encodeBool
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeBool.md
+    - title: encodeFloat32
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeFloat32.md
+    - title: encodeFloat64
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeFloat64.md
+    - title: encodeInt16
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeInt16.md
+    - title: encodeInt32
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeInt32.md
+    - title: encodeInt64
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeInt64.md
+    - title: encodeInt8
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeInt8.md
+    - title: encodeMessageHeader
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeMessageHeader.md
+    - title: encodeUint16
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeUint16.md
+    - title: encodeUint32
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeUint32.md
+    - title: encodeUint64
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeUint64.md
+    - title: encodeUint8
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeUint8.md
+    - title: encodeUnknownMethodResponse
+      path: /reference/dart/package-fidl_fidl/Encoder/encodeUnknownMethodResponse.md
+    - title: nextOffset
+      path: /reference/dart/package-fidl_fidl/Encoder/nextOffset.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/Encoder/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/Encoder/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/Encoder/toString.md
+    - heading: Properties
+    - title: data
+      path: /reference/dart/package-fidl_fidl/Encoder/data.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/Encoder/hashCode.md
+    - title: message
+      path: /reference/dart/package-fidl_fidl/Encoder/message.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/Encoder/runtimeType.md
+    - title: wireFormat
+      path: /reference/dart/package-fidl_fidl/Encoder/wireFormat.md
+  - title: Enum
+    path: /reference/dart/package-fidl_fidl/Enum-class.md
+    section:
+    - heading: Constructors
+    - title: Enum
+      path: /reference/dart/package-fidl_fidl/Enum/Enum.md
+    - heading: Methods
+    - title: isUnknown
+      path: /reference/dart/package-fidl_fidl/Enum/isUnknown.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/Enum/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/Enum/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/Enum/toString.md
+    - heading: Properties
+    - title: $value
+      path: /reference/dart/package-fidl_fidl/Enum/$value.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/Enum/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/Enum/runtimeType.md
+  - title: EnumType
+    path: /reference/dart/package-fidl_fidl/EnumType-class.md
+    section:
+    - heading: Constructors
+    - title: EnumType
+      path: /reference/dart/package-fidl_fidl/EnumType/EnumType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/EnumType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/EnumType/encode.md
+    - heading: Properties
+    - title: ctor
+      path: /reference/dart/package-fidl_fidl/EnumType/ctor.md
+    - title: inlineSize
+      path: /reference/dart/package-fidl_fidl/EnumType/inlineSize.md
+    - title: type
+      path: /reference/dart/package-fidl_fidl/EnumType/type.md
+    - title: values
+      path: /reference/dart/package-fidl_fidl/EnumType/values.md
+  - title: EnvelopeHeader
+    path: /reference/dart/package-fidl_fidl/EnvelopeHeader-class.md
+    section:
+    - heading: Constructors
+    - title: EnvelopeHeader
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/EnvelopeHeader.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/toString.md
+    - heading: Properties
+    - title: contentLocation
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/contentLocation.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/hashCode.md
+    - title: numBytes
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/numBytes.md
+    - title: numHandles
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/numHandles.md
+    - title: presence
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/presence.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/EnvelopeHeader/runtimeType.md
+  - title: EventPairType
+    path: /reference/dart/package-fidl_fidl/EventPairType-class.md
+    section:
+    - heading: Constructors
+    - title: EventPairType
+      path: /reference/dart/package-fidl_fidl/EventPairType/EventPairType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/EventPairType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/EventPairType/encode.md
+    - title: unwrap
+      path: /reference/dart/package-fidl_fidl/EventPairType/unwrap.md
+    - title: wrap
+      path: /reference/dart/package-fidl_fidl/EventPairType/wrap.md
+    - heading: Properties
+    - title: objectType
+      path: /reference/dart/package-fidl_fidl/EventPairType/objectType.md
+    - title: rights
+      path: /reference/dart/package-fidl_fidl/EventPairType/rights.md
+  - title: FidlError
+    path: /reference/dart/package-fidl_fidl/FidlError-class.md
+    section:
+    - heading: Constructors
+    - title: FidlError
+      path: /reference/dart/package-fidl_fidl/FidlError/FidlError.md
+    - title: FidlError.fromTransportErr
+      path: /reference/dart/package-fidl_fidl/FidlError/FidlError.fromTransportErr.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/FidlError/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/FidlError/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/FidlError/toString.md
+    - heading: Properties
+    - title: code
+      path: /reference/dart/package-fidl_fidl/FidlError/code.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/FidlError/hashCode.md
+    - title: message
+      path: /reference/dart/package-fidl_fidl/FidlError/message.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/FidlError/runtimeType.md
+  - title: FidlRangeCheckError
+    path: /reference/dart/package-fidl_fidl/FidlRangeCheckError-class.md
+    section:
+    - heading: Constructors
+    - title: FidlRangeCheckError
+      path: /reference/dart/package-fidl_fidl/FidlRangeCheckError/FidlRangeCheckError.md
+    - heading: Methods
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/FidlRangeCheckError/toString.md
+    - heading: Properties
+    - title: code
+      path: /reference/dart/package-fidl_fidl/FidlRangeCheckError/code.md
+    - title: max
+      path: /reference/dart/package-fidl_fidl/FidlRangeCheckError/max.md
+    - title: message
+      path: /reference/dart/package-fidl_fidl/FidlRangeCheckError/message.md
+    - title: min
+      path: /reference/dart/package-fidl_fidl/FidlRangeCheckError/min.md
+    - title: value
+      path: /reference/dart/package-fidl_fidl/FidlRangeCheckError/value.md
+  - title: FidlStateException
+    path: /reference/dart/package-fidl_fidl/FidlStateException-class.md
+    section:
+    - heading: Constructors
+    - title: FidlStateException
+      path: /reference/dart/package-fidl_fidl/FidlStateException/FidlStateException.md
+  - title: FidlType
+    path: /reference/dart/package-fidl_fidl/FidlType-class.md
+    section:
+    - heading: Constructors
+    - title: FidlType
+      path: /reference/dart/package-fidl_fidl/FidlType/FidlType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/FidlType/decode.md
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/FidlType/decodeArray.md
+    - title: decodeObject
+      path: /reference/dart/package-fidl_fidl/FidlType/decodeObject.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/FidlType/encode.md
+    - title: encodeArray
+      path: /reference/dart/package-fidl_fidl/FidlType/encodeArray.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/FidlType/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/FidlType/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/FidlType/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/FidlType/hashCode.md
+    - title: inlineSize
+      path: /reference/dart/package-fidl_fidl/FidlType/inlineSize.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/FidlType/runtimeType.md
+  - title: Float32Type
+    path: /reference/dart/package-fidl_fidl/Float32Type-class.md
+    section:
+    - heading: Constructors
+    - title: Float32Type
+      path: /reference/dart/package-fidl_fidl/Float32Type/Float32Type.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/Float32Type/decode.md
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/Float32Type/decodeArray.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/Float32Type/encode.md
+    - title: encodeArray
+      path: /reference/dart/package-fidl_fidl/Float32Type/encodeArray.md
+  - title: Float64Type
+    path: /reference/dart/package-fidl_fidl/Float64Type-class.md
+    section:
+    - heading: Constructors
+    - title: Float64Type
+      path: /reference/dart/package-fidl_fidl/Float64Type/Float64Type.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/Float64Type/decode.md
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/Float64Type/decodeArray.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/Float64Type/encode.md
+    - title: encodeArray
+      path: /reference/dart/package-fidl_fidl/Float64Type/encodeArray.md
+  - title: HandleType
+    path: /reference/dart/package-fidl_fidl/HandleType-class.md
+    section:
+    - heading: Constructors
+    - title: HandleType
+      path: /reference/dart/package-fidl_fidl/HandleType/HandleType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/HandleType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/HandleType/encode.md
+    - title: unwrap
+      path: /reference/dart/package-fidl_fidl/HandleType/unwrap.md
+    - title: wrap
+      path: /reference/dart/package-fidl_fidl/HandleType/wrap.md
+    - heading: Properties
+    - title: objectType
+      path: /reference/dart/package-fidl_fidl/HandleType/objectType.md
+    - title: rights
+      path: /reference/dart/package-fidl_fidl/HandleType/rights.md
+  - title: IncomingMessage
+    path: /reference/dart/package-fidl_fidl/IncomingMessage-class.md
+    section:
+    - heading: Constructors
+    - title: IncomingMessage
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/IncomingMessage.md
+    - title: IncomingMessage.fromOutgoingMessage
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/IncomingMessage.fromOutgoingMessage.md
+    - title: IncomingMessage.fromReadEtcResult
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/IncomingMessage.fromReadEtcResult.md
+    - heading: Methods
+    - title: closeHandles
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/closeHandles.md
+    - title: hexDump
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/hexDump.md
+    - title: isCompatible
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/isCompatible.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/toString.md
+    - heading: Properties
+    - title: data
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/data.md
+    - title: handleInfos
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/handleInfos.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/hashCode.md
+    - title: magic
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/magic.md
+    - title: ordinal
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/ordinal.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/runtimeType.md
+    - title: strictness
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/strictness.md
+    - title: txid
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/txid.md
+    - title: wireFormat
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/wireFormat.md
+  - title: Int16Type
+    path: /reference/dart/package-fidl_fidl/Int16Type-class.md
+    section:
+    - heading: Constructors
+    - title: Int16Type
+      path: /reference/dart/package-fidl_fidl/Int16Type/Int16Type.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/Int16Type/decode.md
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/Int16Type/decodeArray.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/Int16Type/encode.md
+    - title: encodeArray
+      path: /reference/dart/package-fidl_fidl/Int16Type/encodeArray.md
+  - title: Int32Type
+    path: /reference/dart/package-fidl_fidl/Int32Type-class.md
+    section:
+    - heading: Constructors
+    - title: Int32Type
+      path: /reference/dart/package-fidl_fidl/Int32Type/Int32Type.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/Int32Type/decode.md
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/Int32Type/decodeArray.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/Int32Type/encode.md
+    - title: encodeArray
+      path: /reference/dart/package-fidl_fidl/Int32Type/encodeArray.md
+  - title: Int64Type
+    path: /reference/dart/package-fidl_fidl/Int64Type-class.md
+    section:
+    - heading: Constructors
+    - title: Int64Type
+      path: /reference/dart/package-fidl_fidl/Int64Type/Int64Type.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/Int64Type/decode.md
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/Int64Type/decodeArray.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/Int64Type/encode.md
+    - title: encodeArray
+      path: /reference/dart/package-fidl_fidl/Int64Type/encodeArray.md
+  - title: Int8Type
+    path: /reference/dart/package-fidl_fidl/Int8Type-class.md
+    section:
+    - heading: Constructors
+    - title: Int8Type
+      path: /reference/dart/package-fidl_fidl/Int8Type/Int8Type.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/Int8Type/decode.md
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/Int8Type/decodeArray.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/Int8Type/encode.md
+    - title: encodeArray
+      path: /reference/dart/package-fidl_fidl/Int8Type/encodeArray.md
+  - title: InterfaceHandle
+    path: /reference/dart/package-fidl_fidl/InterfaceHandle-class.md
+    section:
+    - heading: Constructors
+    - title: InterfaceHandle
+      path: /reference/dart/package-fidl_fidl/InterfaceHandle/InterfaceHandle.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fidl_fidl/InterfaceHandle/close.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/InterfaceHandle/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/InterfaceHandle/operator_equals.md
+    - title: passChannel
+      path: /reference/dart/package-fidl_fidl/InterfaceHandle/passChannel.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/InterfaceHandle/toString.md
+    - heading: Properties
+    - title: channel
+      path: /reference/dart/package-fidl_fidl/InterfaceHandle/channel.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/InterfaceHandle/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/InterfaceHandle/runtimeType.md
+  - title: InterfaceHandleType
+    path: /reference/dart/package-fidl_fidl/InterfaceHandleType-class.md
+    section:
+    - heading: Constructors
+    - title: InterfaceHandleType
+      path: /reference/dart/package-fidl_fidl/InterfaceHandleType/InterfaceHandleType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/InterfaceHandleType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/InterfaceHandleType/encode.md
+  - title: InterfacePair
+    path: /reference/dart/package-fidl_fidl/InterfacePair-class.md
+    section:
+    - heading: Constructors
+    - title: InterfacePair
+      path: /reference/dart/package-fidl_fidl/InterfacePair/InterfacePair.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/InterfacePair/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/InterfacePair/operator_equals.md
+    - title: passHandle
+      path: /reference/dart/package-fidl_fidl/InterfacePair/passHandle.md
+    - title: passRequest
+      path: /reference/dart/package-fidl_fidl/InterfacePair/passRequest.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/InterfacePair/toString.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/package-fidl_fidl/InterfacePair/handle.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/InterfacePair/hashCode.md
+    - title: request
+      path: /reference/dart/package-fidl_fidl/InterfacePair/request.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/InterfacePair/runtimeType.md
+  - title: InterfaceRequest
+    path: /reference/dart/package-fidl_fidl/InterfaceRequest-class.md
+    section:
+    - heading: Constructors
+    - title: InterfaceRequest
+      path: /reference/dart/package-fidl_fidl/InterfaceRequest/InterfaceRequest.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fidl_fidl/InterfaceRequest/close.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/InterfaceRequest/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/InterfaceRequest/operator_equals.md
+    - title: passChannel
+      path: /reference/dart/package-fidl_fidl/InterfaceRequest/passChannel.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/InterfaceRequest/toString.md
+    - heading: Properties
+    - title: channel
+      path: /reference/dart/package-fidl_fidl/InterfaceRequest/channel.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/InterfaceRequest/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/InterfaceRequest/runtimeType.md
+  - title: InterfaceRequestType
+    path: /reference/dart/package-fidl_fidl/InterfaceRequestType-class.md
+    section:
+    - heading: Constructors
+    - title: InterfaceRequestType
+      path: /reference/dart/package-fidl_fidl/InterfaceRequestType/InterfaceRequestType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/InterfaceRequestType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/InterfaceRequestType/encode.md
+  - title: MemberType
+    path: /reference/dart/package-fidl_fidl/MemberType-class.md
+    section:
+    - heading: Constructors
+    - title: MemberType
+      path: /reference/dart/package-fidl_fidl/MemberType/MemberType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/MemberType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/MemberType/encode.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/MemberType/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/MemberType/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/MemberType/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/MemberType/hashCode.md
+    - title: offset
+      path: /reference/dart/package-fidl_fidl/MemberType/offset.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/MemberType/runtimeType.md
+    - title: type
+      path: /reference/dart/package-fidl_fidl/MemberType/type.md
+  - title: MethodException
+    path: /reference/dart/package-fidl_fidl/MethodException-class.md
+    section:
+    - heading: Constructors
+    - title: MethodException
+      path: /reference/dart/package-fidl_fidl/MethodException/MethodException.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/MethodException/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/MethodException/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/MethodException/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/MethodException/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/MethodException/runtimeType.md
+    - title: value
+      path: /reference/dart/package-fidl_fidl/MethodException/value.md
+  - title: MethodType
+    path: /reference/dart/package-fidl_fidl/MethodType-class.md
+    section:
+    - heading: Constructors
+    - title: MethodType
+      path: /reference/dart/package-fidl_fidl/MethodType/MethodType.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/MethodType/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/MethodType/operator_equals.md
+    - title: requestInlineSize
+      path: /reference/dart/package-fidl_fidl/MethodType/requestInlineSize.md
+    - title: responseInlineSize
+      path: /reference/dart/package-fidl_fidl/MethodType/responseInlineSize.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/MethodType/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/MethodType/hashCode.md
+    - title: name
+      path: /reference/dart/package-fidl_fidl/MethodType/name.md
+    - title: request
+      path: /reference/dart/package-fidl_fidl/MethodType/request.md
+    - title: requestInlineSizeV2
+      path: /reference/dart/package-fidl_fidl/MethodType/requestInlineSizeV2.md
+    - title: response
+      path: /reference/dart/package-fidl_fidl/MethodType/response.md
+    - title: responseInlineSizeV2
+      path: /reference/dart/package-fidl_fidl/MethodType/responseInlineSizeV2.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/MethodType/runtimeType.md
+  - title: None
+    path: /reference/dart/package-fidl_fidl/None-class.md
+    section:
+    - heading: Constructors
+    - title: None
+      path: /reference/dart/package-fidl_fidl/None/None.md
+  - title: NullableHandleType
+    path: /reference/dart/package-fidl_fidl/NullableHandleType-class.md
+    section:
+    - heading: Constructors
+    - title: NullableHandleType
+      path: /reference/dart/package-fidl_fidl/NullableHandleType/NullableHandleType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/NullableHandleType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/NullableHandleType/encode.md
+  - title: NullableInterfaceHandleType
+    path: /reference/dart/package-fidl_fidl/NullableInterfaceHandleType-class.md
+    section:
+    - heading: Constructors
+    - title: NullableInterfaceHandleType
+      path: /reference/dart/package-fidl_fidl/NullableInterfaceHandleType/NullableInterfaceHandleType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/NullableInterfaceHandleType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/NullableInterfaceHandleType/encode.md
+  - title: NullableInterfaceRequestType
+    path: /reference/dart/package-fidl_fidl/NullableInterfaceRequestType-class.md
+    section:
+    - heading: Constructors
+    - title: NullableInterfaceRequestType
+      path: /reference/dart/package-fidl_fidl/NullableInterfaceRequestType/NullableInterfaceRequestType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/NullableInterfaceRequestType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/NullableInterfaceRequestType/encode.md
+  - title: NullableStringType
+    path: /reference/dart/package-fidl_fidl/NullableStringType-class.md
+    section:
+    - heading: Constructors
+    - title: NullableStringType
+      path: /reference/dart/package-fidl_fidl/NullableStringType/NullableStringType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/NullableStringType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/NullableStringType/encode.md
+    - heading: Properties
+    - title: maybeElementCount
+      path: /reference/dart/package-fidl_fidl/NullableStringType/maybeElementCount.md
+  - title: NullableUnionType
+    path: /reference/dart/package-fidl_fidl/NullableUnionType-class.md
+    section:
+    - heading: Constructors
+    - title: NullableUnionType
+      path: /reference/dart/package-fidl_fidl/NullableUnionType/NullableUnionType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/NullableUnionType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/NullableUnionType/encode.md
+    - heading: Properties
+    - title: ctor
+      path: /reference/dart/package-fidl_fidl/NullableUnionType/ctor.md
+    - title: flexible
+      path: /reference/dart/package-fidl_fidl/NullableUnionType/flexible.md
+    - title: members
+      path: /reference/dart/package-fidl_fidl/NullableUnionType/members.md
+    - title: resource
+      path: /reference/dart/package-fidl_fidl/NullableUnionType/resource.md
+  - title: NullableVectorType
+    path: /reference/dart/package-fidl_fidl/NullableVectorType-class.md
+    section:
+    - heading: Constructors
+    - title: NullableVectorType
+      path: /reference/dart/package-fidl_fidl/NullableVectorType/NullableVectorType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/NullableVectorType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/NullableVectorType/encode.md
+    - heading: Properties
+    - title: element
+      path: /reference/dart/package-fidl_fidl/NullableVectorType/element.md
+    - title: maybeElementCount
+      path: /reference/dart/package-fidl_fidl/NullableVectorType/maybeElementCount.md
+  - title: OptionalNullable
+    path: /reference/dart/package-fidl_fidl/OptionalNullable-class.md
+    section:
+    - heading: Constructors
+    - title: OptionalNullable.undefined
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/OptionalNullable.undefined.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/operator_equals.md
+    - title: or
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/or.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/hashCode.md
+    - title: isDefined
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/isDefined.md
+    - title: isUndefined
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/isUndefined.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/OptionalNullable/runtimeType.md
+  - title: OutgoingMessage
+    path: /reference/dart/package-fidl_fidl/OutgoingMessage-class.md
+    section:
+    - heading: Constructors
+    - title: OutgoingMessage
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/OutgoingMessage.md
+    - heading: Methods
+    - title: closeHandles
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/closeHandles.md
+    - title: hexDump
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/hexDump.md
+    - title: isCompatible
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/isCompatible.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/toString.md
+    - heading: Properties
+    - title: data
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/data.md
+    - title: handleDispositions
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/handleDispositions.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/hashCode.md
+    - title: magic
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/magic.md
+    - title: ordinal
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/ordinal.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/runtimeType.md
+    - title: strictness
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/strictness.md
+    - title: txid
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/txid.md
+    - title: wireFormat
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/wireFormat.md
+  - title: PointerType
+    path: /reference/dart/package-fidl_fidl/PointerType-class.md
+    section:
+    - heading: Constructors
+    - title: PointerType
+      path: /reference/dart/package-fidl_fidl/PointerType/PointerType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/PointerType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/PointerType/encode.md
+    - title: validateEncoded
+      path: /reference/dart/package-fidl_fidl/PointerType/validateEncoded.md
+    - heading: Properties
+    - title: element
+      path: /reference/dart/package-fidl_fidl/PointerType/element.md
+  - title: Proxy
+    path: /reference/dart/package-fidl_fidl/Proxy-class.md
+    section:
+    - heading: Constructors
+    - title: Proxy
+      path: /reference/dart/package-fidl_fidl/Proxy/Proxy.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/Proxy/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/Proxy/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/Proxy/toString.md
+    - heading: Properties
+    - title: ctrl
+      path: /reference/dart/package-fidl_fidl/Proxy/ctrl.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/Proxy/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/Proxy/runtimeType.md
+  - title: ProxyController
+    path: /reference/dart/package-fidl_fidl/ProxyController-class.md
+    section:
+    - heading: Constructors
+    - title: ProxyController
+      path: /reference/dart/package-fidl_fidl/ProxyController/ProxyController.md
+    - heading: Methods
+    - title: bind
+      path: /reference/dart/package-fidl_fidl/ProxyController/bind.md
+    - title: close
+      path: /reference/dart/package-fidl_fidl/ProxyController/close.md
+    - title: getCallback
+      path: /reference/dart/package-fidl_fidl/ProxyController/getCallback.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/ProxyController/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/ProxyController/operator_equals.md
+    - title: proxyError
+      path: /reference/dart/package-fidl_fidl/ProxyController/proxyError.md
+    - title: request
+      path: /reference/dart/package-fidl_fidl/ProxyController/request.md
+    - title: sendMessage
+      path: /reference/dart/package-fidl_fidl/ProxyController/sendMessage.md
+    - title: sendMessageWithResponse
+      path: /reference/dart/package-fidl_fidl/ProxyController/sendMessageWithResponse.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/ProxyController/toString.md
+    - title: unbind
+      path: /reference/dart/package-fidl_fidl/ProxyController/unbind.md
+    - heading: Properties
+    - title: $interfaceName
+      path: /reference/dart/package-fidl_fidl/ProxyController/$interfaceName.md
+    - title: $serviceName
+      path: /reference/dart/package-fidl_fidl/ProxyController/$serviceName.md
+    - title: bound
+      path: /reference/dart/package-fidl_fidl/ProxyController/bound.md
+    - title: error
+      path: /reference/dart/package-fidl_fidl/ProxyController/error.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/ProxyController/hashCode.md
+    - title: isBound
+      path: /reference/dart/package-fidl_fidl/ProxyController/isBound.md
+    - title: onBind
+      path: /reference/dart/package-fidl_fidl/ProxyController/onBind.md
+    - title: onClose
+      path: /reference/dart/package-fidl_fidl/ProxyController/onClose.md
+    - title: onConnectionError
+      path: /reference/dart/package-fidl_fidl/ProxyController/onConnectionError.md
+    - title: onResponse
+      path: /reference/dart/package-fidl_fidl/ProxyController/onResponse.md
+    - title: onUnbind
+      path: /reference/dart/package-fidl_fidl/ProxyController/onUnbind.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/ProxyController/runtimeType.md
+  - title: ProxyError
+    path: /reference/dart/package-fidl_fidl/ProxyError-class.md
+    section:
+    - heading: Constructors
+    - title: ProxyError
+      path: /reference/dart/package-fidl_fidl/ProxyError/ProxyError.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/ProxyError/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/ProxyError/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/ProxyError/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/ProxyError/hashCode.md
+    - title: message
+      path: /reference/dart/package-fidl_fidl/ProxyError/message.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/ProxyError/runtimeType.md
+  - title: Service
+    path: /reference/dart/package-fidl_fidl/Service-class.md
+    section:
+    - heading: Constructors
+    - title: Service
+      path: /reference/dart/package-fidl_fidl/Service/Service.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/Service/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/Service/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/Service/toString.md
+    - heading: Properties
+    - title: $serviceData
+      path: /reference/dart/package-fidl_fidl/Service/$serviceData.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/Service/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/Service/runtimeType.md
+  - title: ServiceData
+    path: /reference/dart/package-fidl_fidl/ServiceData-class.md
+    section:
+    - heading: Constructors
+    - title: ServiceData
+      path: /reference/dart/package-fidl_fidl/ServiceData/ServiceData.md
+    - heading: Methods
+    - title: getBinding
+      path: /reference/dart/package-fidl_fidl/ServiceData/getBinding.md
+    - title: getName
+      path: /reference/dart/package-fidl_fidl/ServiceData/getName.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/ServiceData/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/ServiceData/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/ServiceData/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/ServiceData/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/ServiceData/runtimeType.md
+  - title: SimpleFidlType
+    path: /reference/dart/package-fidl_fidl/SimpleFidlType-class.md
+    section:
+    - heading: Constructors
+    - title: SimpleFidlType
+      path: /reference/dart/package-fidl_fidl/SimpleFidlType/SimpleFidlType.md
+    - heading: Methods
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/SimpleFidlType/decodeArray.md
+  - title: SocketType
+    path: /reference/dart/package-fidl_fidl/SocketType-class.md
+    section:
+    - heading: Constructors
+    - title: SocketType
+      path: /reference/dart/package-fidl_fidl/SocketType/SocketType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/SocketType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/SocketType/encode.md
+    - title: unwrap
+      path: /reference/dart/package-fidl_fidl/SocketType/unwrap.md
+    - title: wrap
+      path: /reference/dart/package-fidl_fidl/SocketType/wrap.md
+    - heading: Properties
+    - title: objectType
+      path: /reference/dart/package-fidl_fidl/SocketType/objectType.md
+    - title: rights
+      path: /reference/dart/package-fidl_fidl/SocketType/rights.md
+  - title: Some
+    path: /reference/dart/package-fidl_fidl/Some-class.md
+    section:
+    - heading: Constructors
+    - title: Some
+      path: /reference/dart/package-fidl_fidl/Some/Some.md
+  - title: StatusType
+    path: /reference/dart/package-fidl_fidl/StatusType-class.md
+    section:
+    - heading: Constructors
+    - title: StatusType
+      path: /reference/dart/package-fidl_fidl/StatusType/StatusType.md
+  - title: StringType
+    path: /reference/dart/package-fidl_fidl/StringType-class.md
+    section:
+    - heading: Constructors
+    - title: StringType
+      path: /reference/dart/package-fidl_fidl/StringType/StringType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/StringType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/StringType/encode.md
+    - heading: Properties
+    - title: maybeElementCount
+      path: /reference/dart/package-fidl_fidl/StringType/maybeElementCount.md
+  - title: Struct
+    path: /reference/dart/package-fidl_fidl/Struct-class.md
+    section:
+    - heading: Constructors
+    - title: Struct
+      path: /reference/dart/package-fidl_fidl/Struct/Struct.md
+    - heading: Methods
+    - title: $encode
+      path: /reference/dart/package-fidl_fidl/Struct/$encode.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/Struct/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/Struct/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/Struct/toString.md
+    - heading: Properties
+    - title: $fields
+      path: /reference/dart/package-fidl_fidl/Struct/$fields.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/Struct/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/Struct/runtimeType.md
+  - title: StructType
+    path: /reference/dart/package-fidl_fidl/StructType-class.md
+    section:
+    - heading: Constructors
+    - title: StructType
+      path: /reference/dart/package-fidl_fidl/StructType/StructType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/StructType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/StructType/encode.md
+    - heading: Properties
+    - title: structDecode
+      path: /reference/dart/package-fidl_fidl/StructType/structDecode.md
+  - title: Table
+    path: /reference/dart/package-fidl_fidl/Table-class.md
+    section:
+    - heading: Constructors
+    - title: Table
+      path: /reference/dart/package-fidl_fidl/Table/Table.md
+    - heading: Methods
+    - title: $field
+      path: /reference/dart/package-fidl_fidl/Table/$field.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/Table/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/Table/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/Table/toString.md
+    - heading: Properties
+    - title: $fields
+      path: /reference/dart/package-fidl_fidl/Table/$fields.md
+    - title: $unknownData
+      path: /reference/dart/package-fidl_fidl/Table/$unknownData.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/Table/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/Table/runtimeType.md
+  - title: TableType
+    path: /reference/dart/package-fidl_fidl/TableType-class.md
+    section:
+    - heading: Constructors
+    - title: TableType
+      path: /reference/dart/package-fidl_fidl/TableType/TableType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/TableType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/TableType/encode.md
+    - heading: Properties
+    - title: ctor
+      path: /reference/dart/package-fidl_fidl/TableType/ctor.md
+    - title: members
+      path: /reference/dart/package-fidl_fidl/TableType/members.md
+    - title: resource
+      path: /reference/dart/package-fidl_fidl/TableType/resource.md
+  - title: TransportErrType
+    path: /reference/dart/package-fidl_fidl/TransportErrType-class.md
+    section:
+    - heading: Constructors
+    - title: TransportErrType
+      path: /reference/dart/package-fidl_fidl/TransportErrType/TransportErrType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/TransportErrType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/TransportErrType/encode.md
+  - title: Uint16Type
+    path: /reference/dart/package-fidl_fidl/Uint16Type-class.md
+    section:
+    - heading: Constructors
+    - title: Uint16Type
+      path: /reference/dart/package-fidl_fidl/Uint16Type/Uint16Type.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/Uint16Type/decode.md
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/Uint16Type/decodeArray.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/Uint16Type/encode.md
+    - title: encodeArray
+      path: /reference/dart/package-fidl_fidl/Uint16Type/encodeArray.md
+  - title: Uint32Type
+    path: /reference/dart/package-fidl_fidl/Uint32Type-class.md
+    section:
+    - heading: Constructors
+    - title: Uint32Type
+      path: /reference/dart/package-fidl_fidl/Uint32Type/Uint32Type.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/Uint32Type/decode.md
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/Uint32Type/decodeArray.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/Uint32Type/encode.md
+    - title: encodeArray
+      path: /reference/dart/package-fidl_fidl/Uint32Type/encodeArray.md
+  - title: Uint64Type
+    path: /reference/dart/package-fidl_fidl/Uint64Type-class.md
+    section:
+    - heading: Constructors
+    - title: Uint64Type
+      path: /reference/dart/package-fidl_fidl/Uint64Type/Uint64Type.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/Uint64Type/decode.md
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/Uint64Type/decodeArray.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/Uint64Type/encode.md
+    - title: encodeArray
+      path: /reference/dart/package-fidl_fidl/Uint64Type/encodeArray.md
+  - title: Uint8Type
+    path: /reference/dart/package-fidl_fidl/Uint8Type-class.md
+    section:
+    - heading: Constructors
+    - title: Uint8Type
+      path: /reference/dart/package-fidl_fidl/Uint8Type/Uint8Type.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/Uint8Type/decode.md
+    - title: decodeArray
+      path: /reference/dart/package-fidl_fidl/Uint8Type/decodeArray.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/Uint8Type/encode.md
+    - title: encodeArray
+      path: /reference/dart/package-fidl_fidl/Uint8Type/encodeArray.md
+  - title: Union
+    path: /reference/dart/package-fidl_fidl/Union-class.md
+    section:
+    - heading: Constructors
+    - title: Union
+      path: /reference/dart/package-fidl_fidl/Union/Union.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/Union/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/Union/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/Union/toString.md
+    - heading: Properties
+    - title: $data
+      path: /reference/dart/package-fidl_fidl/Union/$data.md
+    - title: $ordinal
+      path: /reference/dart/package-fidl_fidl/Union/$ordinal.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/Union/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/Union/runtimeType.md
+  - title: UnionType
+    path: /reference/dart/package-fidl_fidl/UnionType-class.md
+    section:
+    - heading: Constructors
+    - title: UnionType
+      path: /reference/dart/package-fidl_fidl/UnionType/UnionType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/UnionType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/UnionType/encode.md
+    - heading: Properties
+    - title: ctor
+      path: /reference/dart/package-fidl_fidl/UnionType/ctor.md
+    - title: flexible
+      path: /reference/dart/package-fidl_fidl/UnionType/flexible.md
+    - title: members
+      path: /reference/dart/package-fidl_fidl/UnionType/members.md
+    - title: resource
+      path: /reference/dart/package-fidl_fidl/UnionType/resource.md
+  - title: UnknownEvent
+    path: /reference/dart/package-fidl_fidl/UnknownEvent-class.md
+    section:
+    - heading: Constructors
+    - title: UnknownEvent
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/UnknownEvent.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/hashCode.md
+    - title: ordinal
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/ordinal.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/UnknownEvent/runtimeType.md
+  - title: UnknownMethodException
+    path: /reference/dart/package-fidl_fidl/UnknownMethodException-class.md
+    section:
+    - heading: Constructors
+    - title: UnknownMethodException
+      path: /reference/dart/package-fidl_fidl/UnknownMethodException/UnknownMethodException.md
+  - title: UnknownRawData
+    path: /reference/dart/package-fidl_fidl/UnknownRawData-class.md
+    section:
+    - heading: Constructors
+    - title: UnknownRawData
+      path: /reference/dart/package-fidl_fidl/UnknownRawData/UnknownRawData.md
+    - heading: Methods
+    - title: closeHandles
+      path: /reference/dart/package-fidl_fidl/UnknownRawData/closeHandles.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/UnknownRawData/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/UnknownRawData/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/UnknownRawData/toString.md
+    - heading: Properties
+    - title: data
+      path: /reference/dart/package-fidl_fidl/UnknownRawData/data.md
+    - title: handles
+      path: /reference/dart/package-fidl_fidl/UnknownRawData/handles.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/UnknownRawData/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/UnknownRawData/runtimeType.md
+  - title: UnknownRawDataType
+    path: /reference/dart/package-fidl_fidl/UnknownRawDataType-class.md
+    section:
+    - heading: Constructors
+    - title: UnknownRawDataType
+      path: /reference/dart/package-fidl_fidl/UnknownRawDataType/UnknownRawDataType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/UnknownRawDataType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/UnknownRawDataType/encode.md
+    - heading: Properties
+    - title: numBytes
+      path: /reference/dart/package-fidl_fidl/UnknownRawDataType/numBytes.md
+    - title: numHandles
+      path: /reference/dart/package-fidl_fidl/UnknownRawDataType/numHandles.md
+  - title: VectorType
+    path: /reference/dart/package-fidl_fidl/VectorType-class.md
+    section:
+    - heading: Constructors
+    - title: VectorType
+      path: /reference/dart/package-fidl_fidl/VectorType/VectorType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/VectorType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/VectorType/encode.md
+    - heading: Properties
+    - title: element
+      path: /reference/dart/package-fidl_fidl/VectorType/element.md
+    - title: maybeElementCount
+      path: /reference/dart/package-fidl_fidl/VectorType/maybeElementCount.md
+  - title: VmoType
+    path: /reference/dart/package-fidl_fidl/VmoType-class.md
+    section:
+    - heading: Constructors
+    - title: VmoType
+      path: /reference/dart/package-fidl_fidl/VmoType/VmoType.md
+    - heading: Methods
+    - title: decode
+      path: /reference/dart/package-fidl_fidl/VmoType/decode.md
+    - title: encode
+      path: /reference/dart/package-fidl_fidl/VmoType/encode.md
+    - title: unwrap
+      path: /reference/dart/package-fidl_fidl/VmoType/unwrap.md
+    - title: wrap
+      path: /reference/dart/package-fidl_fidl/VmoType/wrap.md
+    - heading: Properties
+    - title: objectType
+      path: /reference/dart/package-fidl_fidl/VmoType/objectType.md
+    - title: rights
+      path: /reference/dart/package-fidl_fidl/VmoType/rights.md
+  - heading: Enums
+  - title: CallStrictness
+    path: /reference/dart/package-fidl_fidl/CallStrictness.md
+    section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/CallStrictness/values-constant.md
+    - heading: Constructors
+    - title: CallStrictness
+      path: /reference/dart/package-fidl_fidl/CallStrictness/CallStrictness.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/CallStrictness/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/CallStrictness/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/CallStrictness/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/CallStrictness/hashCode.md
+    - title: index
+      path: /reference/dart/package-fidl_fidl/CallStrictness/index.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/CallStrictness/runtimeType.md
+  - title: EnvelopeContentLocation
+    path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation.md
+    section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/values-constant.md
+    - heading: Constructors
+    - title: EnvelopeContentLocation
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/EnvelopeContentLocation.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/hashCode.md
+    - title: index
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/index.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/EnvelopeContentLocation/runtimeType.md
+  - title: EnvelopePresence
+    path: /reference/dart/package-fidl_fidl/EnvelopePresence.md
+    section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/values-constant.md
+    - heading: Constructors
+    - title: EnvelopePresence
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/EnvelopePresence.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/hashCode.md
+    - title: index
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/index.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/EnvelopePresence/runtimeType.md
+  - title: FidlErrorCode
+    path: /reference/dart/package-fidl_fidl/FidlErrorCode.md
+    section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/FidlErrorCode/values-constant.md
+    - heading: Constructors
+    - title: FidlErrorCode
+      path: /reference/dart/package-fidl_fidl/FidlErrorCode/FidlErrorCode.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/FidlErrorCode/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/FidlErrorCode/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/FidlErrorCode/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/FidlErrorCode/hashCode.md
+    - title: index
+      path: /reference/dart/package-fidl_fidl/FidlErrorCode/index.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/FidlErrorCode/runtimeType.md
+  - title: InterfaceState
+    path: /reference/dart/package-fidl_fidl/InterfaceState.md
+    section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/InterfaceState/values-constant.md
+    - heading: Constructors
+    - title: InterfaceState
+      path: /reference/dart/package-fidl_fidl/InterfaceState/InterfaceState.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/InterfaceState/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/InterfaceState/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/InterfaceState/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/InterfaceState/hashCode.md
+    - title: index
+      path: /reference/dart/package-fidl_fidl/InterfaceState/index.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/InterfaceState/runtimeType.md
+  - title: TransportErr
+    path: /reference/dart/package-fidl_fidl/TransportErr.md
+    section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/TransportErr/values-constant.md
+    - heading: Constructors
+    - title: TransportErr
+      path: /reference/dart/package-fidl_fidl/TransportErr/TransportErr.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/TransportErr/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/TransportErr/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/TransportErr/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/TransportErr/hashCode.md
+    - title: index
+      path: /reference/dart/package-fidl_fidl/TransportErr/index.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/TransportErr/runtimeType.md
+  - title: WireFormat
+    path: /reference/dart/package-fidl_fidl/WireFormat.md
+    section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fidl_fidl/WireFormat/values-constant.md
+    - heading: Constructors
+    - title: WireFormat
+      path: /reference/dart/package-fidl_fidl/WireFormat/WireFormat.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/WireFormat/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/WireFormat/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/WireFormat/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/WireFormat/hashCode.md
+    - title: index
+      path: /reference/dart/package-fidl_fidl/WireFormat/index.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/WireFormat/runtimeType.md
+  - heading: Functions
+  - title: align
+    path: /reference/dart/package-fidl_fidl/align.md
+  - title: decodeMessage
+    path: /reference/dart/package-fidl_fidl/decodeMessage.md
+  - title: decodeMessageWithCallback
+    path: /reference/dart/package-fidl_fidl/decodeMessageWithCallback.md
+  - title: encodeMessage
+    path: /reference/dart/package-fidl_fidl/encodeMessage.md
+  - title: encodeMessageWithCallback
+    path: /reference/dart/package-fidl_fidl/encodeMessageWithCallback.md
+  - title: envelopeSize
+    path: /reference/dart/package-fidl_fidl/envelopeSize.md
+  - title: handleException
+    path: /reference/dart/package-fidl_fidl/handleException.md
+  - title: performCtrlWithExceptionHandling
+    path: /reference/dart/package-fidl_fidl/performCtrlWithExceptionHandling.md
+  - title: performWithExceptionHandling
+    path: /reference/dart/package-fidl_fidl/performWithExceptionHandling.md
+  - title: strictnessFromFlags
+    path: /reference/dart/package-fidl_fidl/strictnessFromFlags.md
+  - title: strictnessToFlags
+    path: /reference/dart/package-fidl_fidl/strictnessToFlags.md
+  - heading: Top-level Constants
+  - title: epitaphOrdinal
+    path: /reference/dart/package-fidl_fidl/epitaphOrdinal-constant.md
+  - title: kAllocAbsent
+    path: /reference/dart/package-fidl_fidl/kAllocAbsent-constant.md
+  - title: kAllocPresent
+    path: /reference/dart/package-fidl_fidl/kAllocPresent-constant.md
+  - title: kEnvelopeInlineMarker
+    path: /reference/dart/package-fidl_fidl/kEnvelopeInlineMarker-constant.md
+  - title: kEnvelopeOutOfLineMarker
+    path: /reference/dart/package-fidl_fidl/kEnvelopeOutOfLineMarker-constant.md
+  - title: kHandleAbsent
+    path: /reference/dart/package-fidl_fidl/kHandleAbsent-constant.md
+  - title: kHandlePresent
+    path: /reference/dart/package-fidl_fidl/kHandlePresent-constant.md
+  - title: kInlineEnvelopeContentSize
+    path: /reference/dart/package-fidl_fidl/kInlineEnvelopeContentSize-constant.md
+  - title: kMagicNumberInitial
+    path: /reference/dart/package-fidl_fidl/kMagicNumberInitial-constant.md
+  - title: kMaxCount
+    path: /reference/dart/package-fidl_fidl/kMaxCount-constant.md
+  - title: kMessageDyanmicFlagOffset
+    path: /reference/dart/package-fidl_fidl/kMessageDyanmicFlagOffset-constant.md
+  - title: kMessageFlagOffset
+    path: /reference/dart/package-fidl_fidl/kMessageFlagOffset-constant.md
+  - title: kMessageHeaderSize
+    path: /reference/dart/package-fidl_fidl/kMessageHeaderSize-constant.md
+  - title: kMessageMagicOffset
+    path: /reference/dart/package-fidl_fidl/kMessageMagicOffset-constant.md
+  - title: kMessageOrdinalOffset
+    path: /reference/dart/package-fidl_fidl/kMessageOrdinalOffset-constant.md
+  - title: kMessageTxidOffset
+    path: /reference/dart/package-fidl_fidl/kMessageTxidOffset-constant.md
+  - title: kWireFormatDefault
+    path: /reference/dart/package-fidl_fidl/kWireFormatDefault-constant.md
+  - title: kWireFormatV2FlagMask
+    path: /reference/dart/package-fidl_fidl/kWireFormatV2FlagMask-constant.md
+  - heading: Typedefs
+  - title: BitsFactory
+    path: /reference/dart/package-fidl_fidl/BitsFactory.md
+  - title: EnumFactory
+    path: /reference/dart/package-fidl_fidl/EnumFactory.md
+  - title: EpitaphHandler
+    path: /reference/dart/package-fidl_fidl/EpitaphHandler.md
+  - title: IncomingMessageSink
+    path: /reference/dart/package-fidl_fidl/IncomingMessageSink.md
+  - title: OutgoingMessageSink
+    path: /reference/dart/package-fidl_fidl/OutgoingMessageSink.md
+  - title: StructDecode
+    path: /reference/dart/package-fidl_fidl/StructDecode.md
+  - title: TableFactory
+    path: /reference/dart/package-fidl_fidl/TableFactory.md
+  - title: UnionFactory
+    path: /reference/dart/package-fidl_fidl/UnionFactory.md
+- heading: fuchsia
+- title: fuchsia
+  path: /reference/dart/package-fuchsia_fuchsia/package-fuchsia_fuchsia-library.md
+  section:
+  - heading: Classes
+  - title: MxStartupInfo
+    path: /reference/dart/package-fuchsia_fuchsia/MxStartupInfo-class.md
+    section:
+    - heading: Constructors
+    - title: MxStartupInfo
+      path: /reference/dart/package-fuchsia_fuchsia/MxStartupInfo/MxStartupInfo.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_fuchsia/MxStartupInfo/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_fuchsia/MxStartupInfo/operator_equals.md
+    - title: takeEnvironment
+      path: /reference/dart/package-fuchsia_fuchsia/MxStartupInfo/takeEnvironment.md
+    - title: takeOutgoingServices
+      path: /reference/dart/package-fuchsia_fuchsia/MxStartupInfo/takeOutgoingServices.md
+    - title: takeViewRef
+      path: /reference/dart/package-fuchsia_fuchsia/MxStartupInfo/takeViewRef.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_fuchsia/MxStartupInfo/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_fuchsia/MxStartupInfo/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_fuchsia/MxStartupInfo/runtimeType.md
+  - heading: Functions
+  - title: exit
+    path: /reference/dart/package-fuchsia_fuchsia/exit.md
+- heading: fuchsia_inspect
+- title: inspect
+  path: /reference/dart/package-fuchsia_inspect_inspect/package-fuchsia_inspect_inspect-library.md
+  section:
+  - heading: Classes
+  - title: BoolProperty
+    path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty-class.md
+    section:
+    - heading: Methods
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/delete.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/operator_equals.md
+    - title: setValue
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/setValue.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/valid.md
+  - title: ByteDataProperty
+    path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty-class.md
+    section:
+    - heading: Constructors
+    - title: ByteDataProperty.deleted
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/ByteDataProperty.deleted.md
+    - heading: Methods
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/delete.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/operator_equals.md
+    - title: setValue
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/setValue.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/valid.md
+  - title: DoubleProperty
+    path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty-class.md
+    section:
+    - heading: Constructors
+    - title: DoubleProperty.deleted
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/DoubleProperty.deleted.md
+    - heading: Methods
+    - title: add
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/add.md
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/delete.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/operator_equals.md
+    - title: setValue
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/setValue.md
+    - title: subtract
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/subtract.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/valid.md
+  - title: Inspect
+    path: /reference/dart/package-fuchsia_inspect_inspect/Inspect-class.md
+    section:
+    - heading: Constructors
+    - title: Inspect
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/Inspect.md
+    - title: Inspect.forTesting
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/Inspect.forTesting.md
+    - heading: Methods
+    - title: configure
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/configure.md
+    - title: nextInstanceWithName
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/nextInstanceWithName.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/noSuchMethod.md
+    - title: onDemand
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/onDemand.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/operator_equals.md
+    - title: serve
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/serve.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/hashCode.md
+    - title: health
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/health.md
+    - title: nameToInstanceCount
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/nameToInstanceCount.md
+    - title: root
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/root.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/runtimeType.md
+  - title: InspectStateError
+    path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError-class.md
+    section:
+    - heading: Constructors
+    - title: InspectStateError
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/InspectStateError.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/hashCode.md
+    - title: message
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/message.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/runtimeType.md
+    - title: stackTrace
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/stackTrace.md
+  - title: IntProperty
+    path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty-class.md
+    section:
+    - heading: Constructors
+    - title: IntProperty.deleted
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/IntProperty.deleted.md
+    - heading: Methods
+    - title: add
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/add.md
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/delete.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/operator_equals.md
+    - title: setValue
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/setValue.md
+    - title: subtract
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/subtract.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/valid.md
+  - title: Node
+    path: /reference/dart/package-fuchsia_inspect_inspect/Node-class.md
+    section:
+    - heading: Constructors
+    - title: Node.deleted
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/Node.deleted.md
+    - heading: Methods
+    - title: boolProperty
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/boolProperty.md
+    - title: byteDataProperty
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/byteDataProperty.md
+    - title: child
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/child.md
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/delete.md
+    - title: doubleProperty
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/doubleProperty.md
+    - title: intProperty
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/intProperty.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/operator_equals.md
+    - title: stringProperty
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/stringProperty.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/valid.md
+  - title: StringProperty
+    path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty-class.md
+    section:
+    - heading: Constructors
+    - title: StringProperty.deleted
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/StringProperty.deleted.md
+    - heading: Methods
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/delete.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/operator_equals.md
+    - title: setValue
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/setValue.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/valid.md
+  - heading: Functions
+  - title: uniqueName
+    path: /reference/dart/package-fuchsia_inspect_inspect/uniqueName.md
+- title: reader
+  path: /reference/dart/package-fuchsia_inspect_reader/package-fuchsia_inspect_reader-library.md
+  section:
+  - heading: Classes
+  - title: ArchiveReader
+    path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader-class.md
+    section:
+    - heading: Methods
+    - title: forInspect
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/forInspect.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/operator_equals.md
+    - title: snapshot
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/snapshot.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/toString.md
+    - heading: Properties
+    - title: diagnosticsConfiguration
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/diagnosticsConfiguration.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/runtimeType.md
+    - title: selectors
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/selectors.md
+  - title: DiagnosticsConfiguration
+    path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration-class.md
+    section:
+    - heading: Constructors
+    - title: DiagnosticsConfiguration
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/DiagnosticsConfiguration.md
+    - heading: Methods
+    - title: buildMetadata
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/buildMetadata.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/toString.md
+    - heading: Properties
+    - title: dataType
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/dataType.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/runtimeType.md
+  - title: DiagnosticsData
+    path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData-class.md
+    section:
+    - heading: Constructors
+    - title: DiagnosticsData
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/DiagnosticsData.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/toString.md
+    - heading: Properties
+    - title: dataType
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/dataType.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/hashCode.md
+    - title: metadata
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/metadata.md
+    - title: moniker
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/moniker.md
+    - title: payload
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/payload.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/runtimeType.md
+    - title: version
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/version.md
+  - title: InspectConfiguration
+    path: /reference/dart/package-fuchsia_inspect_reader/InspectConfiguration-class.md
+    section:
+    - heading: Constructors
+    - title: InspectConfiguration
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectConfiguration/InspectConfiguration.md
+    - heading: Methods
+    - title: buildMetadata
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectConfiguration/buildMetadata.md
+    - heading: Properties
+    - title: dataType
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectConfiguration/dataType.md
+  - title: InspectMetadata
+    path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata-class.md
+    section:
+    - heading: Constructors
+    - title: InspectMetadata
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/InspectMetadata.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/toString.md
+    - heading: Properties
+    - title: componentUrl
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/componentUrl.md
+    - title: errors
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/errors.md
+    - title: filename
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/filename.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/runtimeType.md
+    - title: timeStamp
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/timeStamp.md
+  - title: Selector
+    path: /reference/dart/package-fuchsia_inspect_reader/Selector-class.md
+    section:
+    - heading: Constructors
+    - title: Selector.fromRawSelector
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/Selector.fromRawSelector.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/runtimeType.md
+- title: testing
+  path: /reference/dart/package-fuchsia_inspect_testing/package-fuchsia_inspect_testing-library.md
+  section:
+  - heading: Classes
+  - title: FakeVmoHolder
+    path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder-class.md
+    section:
+    - heading: Constructors
+    - title: FakeVmoHolder
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/FakeVmoHolder.md
+    - title: FakeVmoHolder.fromVmo
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/FakeVmoHolder.fromVmo.md
+    - title: FakeVmoHolder.usingData
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/FakeVmoHolder.usingData.md
+    - heading: Methods
+    - title: beginWork
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/beginWork.md
+    - title: commit
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/commit.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/operator_equals.md
+    - title: read
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/read.md
+    - title: readInt64
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/readInt64.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/toString.md
+    - title: write
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/write.md
+    - title: writeInt64
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/writeInt64.md
+    - title: writeInt64Direct
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/writeInt64Direct.md
+    - heading: Properties
+    - title: bytes
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/bytes.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/runtimeType.md
+    - title: size
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/size.md
+    - title: vmo
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/vmo.md
+  - title: NodeMatcher
+    path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher-class.md
+    section:
+    - heading: Methods
+    - title: at
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/at.md
+    - title: missingChild
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/missingChild.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/operator_equals.md
+    - title: property
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/property.md
+    - title: propertyEquals
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/propertyEquals.md
+    - title: propertyNotEquals
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/propertyNotEquals.md
+    - title: resetErrors
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/resetErrors.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/toString.md
+    - heading: Properties
+    - title: errors
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/errors.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/runtimeType.md
+  - title: PropertyMatcher
+    path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher-class.md
+    section:
+    - heading: Methods
+    - title: equals
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/equals.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/noSuchMethod.md
+    - title: notEquals
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/notEquals.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/operator_equals.md
+    - title: resetErrors
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/resetErrors.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/toString.md
+    - heading: Properties
+    - title: errors
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/errors.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/runtimeType.md
+  - title: VmoMatcher
+    path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher-class.md
+    section:
+    - heading: Constructors
+    - title: VmoMatcher
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/VmoMatcher.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/noSuchMethod.md
+    - title: node
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/node.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/operator_equals.md
+    - title: resetErrors
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/resetErrors.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/toString.md
+    - heading: Properties
+    - title: errors
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/errors.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/runtimeType.md
+  - heading: Top-level Constants
+  - title: hasNoErrors
+    path: /reference/dart/package-fuchsia_inspect_testing/hasNoErrors-constant.md
+- heading: fuchsia_logger
+- title: logger
+  path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
+- heading: fuchsia_modular
+- title: agent
+  path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
+  section:
+  - heading: Classes
+  - title: Agent
+    path: /reference/dart/package-fuchsia_modular_agent/Agent-class.md
+    section:
+    - heading: Constructors
+    - title: Agent
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/Agent.md
+    - heading: Methods
+    - title: exposeService
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/exposeService.md
+    - title: exposeServiceProvider
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/exposeServiceProvider.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/operator_equals.md
+    - title: serve
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/serve.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/runtimeType.md
+  - heading: Typedefs
+  - title: ServiceProvider
+    path: /reference/dart/package-fuchsia_modular_agent/ServiceProvider.md
+- title: codecs
+  path: /reference/dart/codecs/codecs-library.md
+- title: lifecycle
+  path: /reference/dart/package-fuchsia_modular_lifecycle/package-fuchsia_modular_lifecycle-library.md
+  section:
+  - heading: Classes
+  - title: Lifecycle
+    path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle-class.md
+    section:
+    - heading: Constructors
+    - title: Lifecycle
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/Lifecycle.md
+    - heading: Methods
+    - title: addTerminateListener
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/addTerminateListener.md
+    - title: enableLifecycleEvents
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/enableLifecycleEvents.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/runtimeType.md
+- title: logger
+  path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
+- title: module
+  path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
+  section:
+  - heading: Classes
+  - title: Intent
+    path: /reference/dart/package-fuchsia_modular_module/Intent-class.md
+    section:
+    - heading: Constructors
+    - title: Intent
+      path: /reference/dart/package-fuchsia_modular_module/Intent/Intent.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_modular_module/Intent/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_modular_module/Intent/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_modular_module/Intent/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_modular_module/Intent/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_modular_module/Intent/runtimeType.md
+  - title: Module
+    path: /reference/dart/package-fuchsia_modular_module/Module-class.md
+    section:
+    - heading: Constructors
+    - title: Module
+      path: /reference/dart/package-fuchsia_modular_module/Module/Module.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_modular_module/Module/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_modular_module/Module/operator_equals.md
+    - title: removeSelfFromStory
+      path: /reference/dart/package-fuchsia_modular_module/Module/removeSelfFromStory.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_modular_module/Module/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_modular_module/Module/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_modular_module/Module/runtimeType.md
+  - title: ModuleStateException
+    path: /reference/dart/package-fuchsia_modular_module/ModuleStateException-class.md
+    section:
+    - heading: Constructors
+    - title: ModuleStateException
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/ModuleStateException.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/hashCode.md
+    - title: message
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/message.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/runtimeType.md
+- title: service_connection
+  path: /reference/dart/package-fuchsia_modular_service_connection/package-fuchsia_modular_service_connection-library.md
+  section:
+  - heading: Functions
+  - title: connectToAgentService
+    path: /reference/dart/package-fuchsia_modular_service_connection/connectToAgentService.md
+  - title: deprecatedConnectToAgentService
+    path: /reference/dart/package-fuchsia_modular_service_connection/deprecatedConnectToAgentService.md
+- heading: fuchsia_scenic
+- title: views
+  path: /reference/dart/package-fuchsia_scenic_views/package-fuchsia_scenic_views-library.md
+  section:
+  - heading: Classes
+  - title: ScenicContext
+    path: /reference/dart/package-fuchsia_scenic_views/ScenicContext-class.md
+    section:
+    - heading: Constructors
+    - title: ScenicContext
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/ScenicContext.md
+    - heading: Methods
+    - title: hostViewRef
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/hostViewRef.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/runtimeType.md
+  - title: ViewTokenPair
+    path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair-class.md
+    section:
+    - heading: Constructors
+    - title: ViewTokenPair
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/ViewTokenPair.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/runtimeType.md
+    - title: viewHolderToken
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/viewHolderToken.md
+    - title: viewToken
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/viewToken.md
+- heading: fuchsia_scenic_flutter
+- title: fuchsia_view
+  path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/package-fuchsia_scenic_flutter_fuchsia_view-library.md
+  section:
+  - heading: Classes
+  - title: FocusState
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState-class.md
+    section:
+    - heading: Methods
+    - title: isFocused
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/isFocused.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/operator_equals.md
+    - title: requestFocus
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/requestFocus.md
+    - title: requestFocusById
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/requestFocusById.md
+    - title: stream
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/stream.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/hashCode.md
+    - title: instance
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/instance.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/runtimeType.md
+  - title: FuchsiaView
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md
+    section:
+    - heading: Constructors
+    - title: FuchsiaView
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/FuchsiaView.md
+    - heading: Methods
+    - title: createState
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/createState.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/toString.md
+    - heading: Properties
+    - title: controller
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/controller.md
+    - title: focusable
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/focusable.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/hashCode.md
+    - title: hitTestable
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/hitTestable.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/runtimeType.md
+    - title: viewOcclusionHint
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/viewOcclusionHint.md
+  - title: FuchsiaViewConnection
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection-class.md
+    section:
+    - heading: Constructors
+    - title: FuchsiaViewConnection
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/FuchsiaViewConnection.md
+    - title: FuchsiaViewConnection.flatland
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/FuchsiaViewConnection.flatland.md
+    - heading: Methods
+    - title: onPointerInjectionError
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/onPointerInjectionError.md
+    - title: requestFocus
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/requestFocus.md
+    - heading: Properties
+    - title: hostViewRef
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/hostViewRef.md
+    - title: pointerInjector
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/pointerInjector.md
+    - title: useFlatland
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/useFlatland.md
+    - title: usePointerInjection
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/usePointerInjection.md
+    - title: viewHolderToken
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/viewHolderToken.md
+    - title: viewRef
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/viewRef.md
+    - title: viewportCreationToken
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/viewportCreationToken.md
+  - title: FuchsiaViewController
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController-class.md
+    section:
+    - heading: Constructors
+    - title: FuchsiaViewController
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/FuchsiaViewController.md
+    - heading: Methods
+    - title: clearFocus
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/clearFocus.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connect.md
+    - title: dispatchPointerEvent
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispatchPointerEvent.md
+    - title: dispose
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispose.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/operator_equals.md
+    - title: requestFocus
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/requestFocus.md
+    - title: requestFocusById
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/requestFocusById.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/toString.md
+    - title: update
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/update.md
+    - heading: Properties
+    - title: connected
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connected.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md
+    - title: onPointerEvent
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/onPointerEvent.md
+    - title: onViewConnected
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/onViewConnected.md
+    - title: onViewDisconnected
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/onViewDisconnected.md
+    - title: onViewStateChanged
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/onViewStateChanged.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/runtimeType.md
+    - title: viewId
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md
+    - title: viewport
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewport.md
+    - title: whenConnected
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/whenConnected.md
+  - title: FuchsiaViewsService
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService-class.md
+    section:
+    - heading: Methods
+    - title: createView
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/createView.md
+    - title: deregister
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/deregister.md
+    - title: destroyView
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/destroyView.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/operator_equals.md
+    - title: register
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/register.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/toString.md
+    - title: updateView
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/updateView.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/hashCode.md
+    - title: instance
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/instance.md
+    - title: platformViewChannel
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/platformViewChannel.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/runtimeType.md
+  - heading: Typedefs
+  - title: FuchsiaPointerEventsCallback
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaPointerEventsCallback.md
+  - title: FuchsiaViewConnectionCallback
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md
+  - title: FuchsiaViewConnectionStateCallback
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionStateCallback.md
+- heading: fuchsia_services
+- title: services
+  path: /reference/dart/package-fuchsia_services_services/package-fuchsia_services_services-library.md
+  section:
+  - heading: Classes
+  - title: ComponentContext
+    path: /reference/dart/package-fuchsia_services_services/ComponentContext-class.md
+    section:
+    - heading: Constructors
+    - title: ComponentContext
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.md
+    - title: ComponentContext.create
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.create.md
+    - title: ComponentContext.createAndServe
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.createAndServe.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/hashCode.md
+    - title: outgoing
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/outgoing.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/runtimeType.md
+    - title: svc
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/svc.md
+  - title: Incoming
+    path: /reference/dart/package-fuchsia_services_services/Incoming-class.md
+    section:
+    - heading: Constructors
+    - title: Incoming
+      path: /reference/dart/package-fuchsia_services_services/Incoming/Incoming.md
+    - title: Incoming.fromSvcPath
+      path: /reference/dart/package-fuchsia_services_services/Incoming/Incoming.fromSvcPath.md
+    - title: Incoming.withDirectory
+      path: /reference/dart/package-fuchsia_services_services/Incoming/Incoming.withDirectory.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fuchsia_services_services/Incoming/close.md
+    - title: connectToService
+      path: /reference/dart/package-fuchsia_services_services/Incoming/connectToService.md
+    - title: connectToServiceByNameWithChannel
+      path: /reference/dart/package-fuchsia_services_services/Incoming/connectToServiceByNameWithChannel.md
+    - title: connectToServiceWithChannel
+      path: /reference/dart/package-fuchsia_services_services/Incoming/connectToServiceWithChannel.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_services_services/Incoming/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_services_services/Incoming/operator_equals.md
+    - title: request
+      path: /reference/dart/package-fuchsia_services_services/Incoming/request.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_services_services/Incoming/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_services_services/Incoming/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_services_services/Incoming/runtimeType.md
+  - title: IncomingStateException
+    path: /reference/dart/package-fuchsia_services_services/IncomingStateException-class.md
+    section:
+    - heading: Constructors
+    - title: IncomingStateException
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/IncomingStateException.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/hashCode.md
+    - title: message
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/message.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/runtimeType.md
+  - title: Outgoing
+    path: /reference/dart/package-fuchsia_services_services/Outgoing-class.md
+    section:
+    - heading: Constructors
+    - title: Outgoing
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/Outgoing.md
+    - heading: Methods
+    - title: addPublicService
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/addPublicService.md
+    - title: close
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/close.md
+    - title: ctrlDir
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/ctrlDir.md
+    - title: debugDir
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/debugDir.md
+    - title: diagnosticsDir
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/diagnosticsDir.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/operator_equals.md
+    - title: publicDir
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/publicDir.md
+    - title: rootDir
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/rootDir.md
+    - title: serve
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/serve.md
+    - title: serveFromStartupInfo
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/serveFromStartupInfo.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/runtimeType.md
+  - title: ServiceProviderImpl
+    path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl-class.md
+    section:
+    - heading: Constructors
+    - title: ServiceProviderImpl
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/ServiceProviderImpl.md
+    - heading: Methods
+    - title: addServiceForName
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/addServiceForName.md
+    - title: bind
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/bind.md
+    - title: close
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/close.md
+    - title: connectToService
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/connectToService.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/runtimeType.md
+- heading: fuchsia_vfs
+- title: vfs
+  path: /reference/dart/package-fuchsia_vfs_vfs/package-fuchsia_vfs_vfs-library.md
+  section:
+  - heading: Classes
+  - title: ComposedPseudoDir
+    path: /reference/dart/package-fuchsia_vfs_vfs/ComposedPseudoDir-class.md
+    section:
+    - heading: Constructors
+    - title: ComposedPseudoDir
+      path: /reference/dart/package-fuchsia_vfs_vfs/ComposedPseudoDir/ComposedPseudoDir.md
+    - heading: Methods
+    - title: addNode
+      path: /reference/dart/package-fuchsia_vfs_vfs/ComposedPseudoDir/addNode.md
+    - title: open
+      path: /reference/dart/package-fuchsia_vfs_vfs/ComposedPseudoDir/open.md
+  - title: PseudoDir
+    path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir-class.md
+    section:
+    - heading: Constructors
+    - title: PseudoDir
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/PseudoDir.md
+    - heading: Methods
+    - title: addNode
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/addNode.md
+    - title: close
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/close.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/connect.md
+    - title: inodeNumber
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/inodeNumber.md
+    - title: isEmpty
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/isEmpty.md
+    - title: listNodeNames
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/listNodeNames.md
+    - title: lookup
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/lookup.md
+    - title: open
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/open.md
+    - title: removeAllNodes
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/removeAllNodes.md
+    - title: removeNode
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/removeNode.md
+    - title: serve
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/serve.md
+    - title: type
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/type.md
+  - title: PseudoFile
+    path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile-class.md
+    section:
+    - heading: Constructors
+    - title: PseudoFile.readOnly
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readOnly.md
+    - title: PseudoFile.readOnlyStr
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readOnlyStr.md
+    - title: PseudoFile.readWrite
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWrite.md
+    - title: PseudoFile.readWriteStr
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWriteStr.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/close.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/connect.md
+    - title: describe
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describe.md
+    - title: describe2
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describe2.md
+    - title: getBackingMemory
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/getBackingMemory.md
+    - title: inodeNumber
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/inodeNumber.md
+    - title: type
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/type.md
+  - title: PseudoVmoFile
+    path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile-class.md
+    section:
+    - heading: Constructors
+    - title: PseudoVmoFile.readOnly
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/PseudoVmoFile.readOnly.md
+    - heading: Methods
+    - title: describe
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe.md
+    - title: describe2
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe2.md
+    - title: getBackingMemory
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/getBackingMemory.md
+  - title: RemoteDir
+    path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir-class.md
+    section:
+    - heading: Constructors
+    - title: RemoteDir
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/RemoteDir.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/close.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/connect.md
+    - title: inodeNumber
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/inodeNumber.md
+    - title: open
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/open.md
+    - title: type
+      path: /reference/dart/package-fuchsia_vfs_vfs/RemoteDir/type.md
+  - title: Service
+    path: /reference/dart/package-fuchsia_vfs_vfs/Service-class.md
+    section:
+    - heading: Constructors
+    - title: Service.withConnector
+      path: /reference/dart/package-fuchsia_vfs_vfs/Service/Service.withConnector.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fuchsia_vfs_vfs/Service/close.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_vfs_vfs/Service/connect.md
+    - title: inodeNumber
+      path: /reference/dart/package-fuchsia_vfs_vfs/Service/inodeNumber.md
+    - title: type
+      path: /reference/dart/package-fuchsia_vfs_vfs/Service/type.md
+  - title: VmoFile
+    path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile-class.md
+    section:
+    - heading: Constructors
+    - title: VmoFile.readOnly
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/VmoFile.readOnly.md
+    - heading: Methods
+    - title: describe
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describe.md
+    - title: describe2
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describe2.md
+    - title: getBackingMemory
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/getBackingMemory.md
+  - title: Vnode
+    path: /reference/dart/package-fuchsia_vfs_vfs/Vnode-class.md
+    section:
+    - heading: Constructors
+    - title: Vnode
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/Vnode.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/close.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/connect.md
+    - title: filterForNodeReference
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/filterForNodeReference.md
+    - title: inodeNumber
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/inodeNumber.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/noSuchMethod.md
+    - title: open
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/open.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/operator_equals.md
+    - title: sendErrorEvent
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/sendErrorEvent.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/toString.md
+    - title: type
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/type.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/runtimeType.md
+  - heading: Enums
+  - title: VmoSharingMode
+    path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode.md
+    section:
+    - heading: Constants
+    - title: values
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/values-constant.md
+    - heading: Constructors
+    - title: VmoSharingMode
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/VmoSharingMode.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/hashCode.md
+    - title: index
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/index.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/runtimeType.md
+  - heading: Typedefs
+  - title: Connector
+    path: /reference/dart/package-fuchsia_vfs_vfs/Connector.md
+  - title: ReadFn
+    path: /reference/dart/package-fuchsia_vfs_vfs/ReadFn.md
+  - title: ReadFnStr
+    path: /reference/dart/package-fuchsia_vfs_vfs/ReadFnStr.md
+  - title: VmoFn
+    path: /reference/dart/package-fuchsia_vfs_vfs/VmoFn.md
+  - title: WriteFn
+    path: /reference/dart/package-fuchsia_vfs_vfs/WriteFn.md
+  - title: WriteFnStr
+    path: /reference/dart/package-fuchsia_vfs_vfs/WriteFnStr.md
+- heading: zircon
+- title: zircon
+  path: /reference/dart/zircon/zircon-library.md
+  section:
+  - heading: Classes
+  - title: Channel
+    path: /reference/dart/zircon/Channel-class.md
+    section:
+    - heading: Constants
+    - title: MAX_MSG_BYTES
+      path: /reference/dart/zircon/Channel/MAX_MSG_BYTES-constant.md
+    - title: MAX_MSG_HANDLES
+      path: /reference/dart/zircon/Channel/MAX_MSG_HANDLES-constant.md
+    - title: PEER_CLOSED
+      path: /reference/dart/zircon/Channel/PEER_CLOSED-constant.md
+    - title: READABLE
+      path: /reference/dart/zircon/Channel/READABLE-constant.md
+    - title: READ_MAY_DISCARD
+      path: /reference/dart/zircon/Channel/READ_MAY_DISCARD-constant.md
+    - title: WRITABLE
+      path: /reference/dart/zircon/Channel/WRITABLE-constant.md
+    - heading: Constructors
+    - title: Channel
+      path: /reference/dart/zircon/Channel/Channel.md
+    - title: Channel.fromFile
+      path: /reference/dart/zircon/Channel/Channel.fromFile.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/zircon/Channel/close.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/Channel/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/Channel/operator_equals.md
+    - title: passHandle
+      path: /reference/dart/zircon/Channel/passHandle.md
+    - title: queryAndRead
+      path: /reference/dart/zircon/Channel/queryAndRead.md
+    - title: queryAndReadEtc
+      path: /reference/dart/zircon/Channel/queryAndReadEtc.md
+    - title: toString
+      path: /reference/dart/zircon/Channel/toString.md
+    - title: write
+      path: /reference/dart/zircon/Channel/write.md
+    - title: writeEtc
+      path: /reference/dart/zircon/Channel/writeEtc.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/zircon/Channel/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/Channel/hashCode.md
+    - title: isValid
+      path: /reference/dart/zircon/Channel/isValid.md
+    - title: runtimeType
+      path: /reference/dart/zircon/Channel/runtimeType.md
+  - title: ChannelPair
+    path: /reference/dart/zircon/ChannelPair-class.md
+    section:
+    - heading: Constructors
+    - title: ChannelPair
+      path: /reference/dart/zircon/ChannelPair/ChannelPair.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/ChannelPair/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/ChannelPair/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/ChannelPair/toString.md
+    - heading: Properties
+    - title: first
+      path: /reference/dart/zircon/ChannelPair/first.md
+    - title: hashCode
+      path: /reference/dart/zircon/ChannelPair/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/zircon/ChannelPair/runtimeType.md
+    - title: second
+      path: /reference/dart/zircon/ChannelPair/second.md
+    - title: status
+      path: /reference/dart/zircon/ChannelPair/status.md
+  - title: ChannelReader
+    path: /reference/dart/zircon/ChannelReader-class.md
+    section:
+    - heading: Constructors
+    - title: ChannelReader
+      path: /reference/dart/zircon/ChannelReader/ChannelReader.md
+    - heading: Methods
+    - title: bind
+      path: /reference/dart/zircon/ChannelReader/bind.md
+    - title: close
+      path: /reference/dart/zircon/ChannelReader/close.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/ChannelReader/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/ChannelReader/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/ChannelReader/toString.md
+    - title: unbind
+      path: /reference/dart/zircon/ChannelReader/unbind.md
+    - heading: Properties
+    - title: channel
+      path: /reference/dart/zircon/ChannelReader/channel.md
+    - title: hashCode
+      path: /reference/dart/zircon/ChannelReader/hashCode.md
+    - title: isBound
+      path: /reference/dart/zircon/ChannelReader/isBound.md
+    - title: onError
+      path: /reference/dart/zircon/ChannelReader/onError.md
+    - title: onReadable
+      path: /reference/dart/zircon/ChannelReader/onReadable.md
+    - title: runtimeType
+      path: /reference/dart/zircon/ChannelReader/runtimeType.md
+  - title: ChannelReaderError
+    path: /reference/dart/zircon/ChannelReaderError-class.md
+    section:
+    - heading: Constructors
+    - title: ChannelReaderError
+      path: /reference/dart/zircon/ChannelReaderError/ChannelReaderError.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/ChannelReaderError/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/ChannelReaderError/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/ChannelReaderError/toString.md
+    - heading: Properties
+    - title: error
+      path: /reference/dart/zircon/ChannelReaderError/error.md
+    - title: hashCode
+      path: /reference/dart/zircon/ChannelReaderError/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/zircon/ChannelReaderError/runtimeType.md
+    - title: stacktrace
+      path: /reference/dart/zircon/ChannelReaderError/stacktrace.md
+  - title: EventPair
+    path: /reference/dart/zircon/EventPair-class.md
+    section:
+    - heading: Constants
+    - title: PEER_CLOSED
+      path: /reference/dart/zircon/EventPair/PEER_CLOSED-constant.md
+    - title: SIGNALED
+      path: /reference/dart/zircon/EventPair/SIGNALED-constant.md
+    - heading: Constructors
+    - title: EventPair
+      path: /reference/dart/zircon/EventPair/EventPair.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/zircon/EventPair/close.md
+    - title: duplicate
+      path: /reference/dart/zircon/EventPair/duplicate.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/EventPair/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/EventPair/operator_equals.md
+    - title: passHandle
+      path: /reference/dart/zircon/EventPair/passHandle.md
+    - title: toString
+      path: /reference/dart/zircon/EventPair/toString.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/zircon/EventPair/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/EventPair/hashCode.md
+    - title: isValid
+      path: /reference/dart/zircon/EventPair/isValid.md
+    - title: runtimeType
+      path: /reference/dart/zircon/EventPair/runtimeType.md
+  - title: EventPairPair
+    path: /reference/dart/zircon/EventPairPair-class.md
+    section:
+    - heading: Constructors
+    - title: EventPairPair
+      path: /reference/dart/zircon/EventPairPair/EventPairPair.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/EventPairPair/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/EventPairPair/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/EventPairPair/toString.md
+    - heading: Properties
+    - title: first
+      path: /reference/dart/zircon/EventPairPair/first.md
+    - title: hashCode
+      path: /reference/dart/zircon/EventPairPair/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/zircon/EventPairPair/runtimeType.md
+    - title: second
+      path: /reference/dart/zircon/EventPairPair/second.md
+    - title: status
+      path: /reference/dart/zircon/EventPairPair/status.md
+  - title: FromFileResult
+    path: /reference/dart/zircon/FromFileResult-class.md
+    section:
+    - heading: Constructors
+    - title: FromFileResult
+      path: /reference/dart/zircon/FromFileResult/FromFileResult.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/FromFileResult/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/FromFileResult/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/FromFileResult/toString.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/zircon/FromFileResult/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/FromFileResult/hashCode.md
+    - title: numBytes
+      path: /reference/dart/zircon/FromFileResult/numBytes.md
+    - title: runtimeType
+      path: /reference/dart/zircon/FromFileResult/runtimeType.md
+    - title: status
+      path: /reference/dart/zircon/FromFileResult/status.md
+  - title: GetSizeResult
+    path: /reference/dart/zircon/GetSizeResult-class.md
+    section:
+    - heading: Constructors
+    - title: GetSizeResult
+      path: /reference/dart/zircon/GetSizeResult/GetSizeResult.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/GetSizeResult/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/GetSizeResult/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/GetSizeResult/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/zircon/GetSizeResult/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/zircon/GetSizeResult/runtimeType.md
+    - title: size
+      path: /reference/dart/zircon/GetSizeResult/size.md
+    - title: status
+      path: /reference/dart/zircon/GetSizeResult/status.md
+  - title: Handle
+    path: /reference/dart/zircon/Handle-class.md
+    section:
+    - heading: Constructors
+    - title: Handle.invalid
+      path: /reference/dart/zircon/Handle/Handle.invalid.md
+    - heading: Methods
+    - title: asyncWait
+      path: /reference/dart/zircon/Handle/asyncWait.md
+    - title: close
+      path: /reference/dart/zircon/Handle/close.md
+    - title: duplicate
+      path: /reference/dart/zircon/Handle/duplicate.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/Handle/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/Handle/operator_equals.md
+    - title: replace
+      path: /reference/dart/zircon/Handle/replace.md
+    - title: toString
+      path: /reference/dart/zircon/Handle/toString.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/zircon/Handle/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/Handle/hashCode.md
+    - title: isValid
+      path: /reference/dart/zircon/Handle/isValid.md
+    - title: koid
+      path: /reference/dart/zircon/Handle/koid.md
+    - title: runtimeType
+      path: /reference/dart/zircon/Handle/runtimeType.md
+  - title: HandleDisposition
+    path: /reference/dart/zircon/HandleDisposition-class.md
+    section:
+    - heading: Constructors
+    - title: HandleDisposition
+      path: /reference/dart/zircon/HandleDisposition/HandleDisposition.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/HandleDisposition/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/HandleDisposition/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/HandleDisposition/toString.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/zircon/HandleDisposition/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/HandleDisposition/hashCode.md
+    - title: operation
+      path: /reference/dart/zircon/HandleDisposition/operation.md
+    - title: result
+      path: /reference/dart/zircon/HandleDisposition/result.md
+    - title: rights
+      path: /reference/dart/zircon/HandleDisposition/rights.md
+    - title: runtimeType
+      path: /reference/dart/zircon/HandleDisposition/runtimeType.md
+    - title: type
+      path: /reference/dart/zircon/HandleDisposition/type.md
+  - title: HandleInfo
+    path: /reference/dart/zircon/HandleInfo-class.md
+    section:
+    - heading: Constructors
+    - title: HandleInfo
+      path: /reference/dart/zircon/HandleInfo/HandleInfo.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/HandleInfo/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/HandleInfo/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/HandleInfo/toString.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/zircon/HandleInfo/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/HandleInfo/hashCode.md
+    - title: rights
+      path: /reference/dart/zircon/HandleInfo/rights.md
+    - title: runtimeType
+      path: /reference/dart/zircon/HandleInfo/runtimeType.md
+    - title: type
+      path: /reference/dart/zircon/HandleInfo/type.md
+  - title: HandlePairResult
+    path: /reference/dart/zircon/HandlePairResult-class.md
+    section:
+    - heading: Constructors
+    - title: HandlePairResult
+      path: /reference/dart/zircon/HandlePairResult/HandlePairResult.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/HandlePairResult/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/HandlePairResult/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/HandlePairResult/toString.md
+    - heading: Properties
+    - title: first
+      path: /reference/dart/zircon/HandlePairResult/first.md
+    - title: hashCode
+      path: /reference/dart/zircon/HandlePairResult/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/zircon/HandlePairResult/runtimeType.md
+    - title: second
+      path: /reference/dart/zircon/HandlePairResult/second.md
+    - title: status
+      path: /reference/dart/zircon/HandlePairResult/status.md
+  - title: HandleResult
+    path: /reference/dart/zircon/HandleResult-class.md
+    section:
+    - heading: Constructors
+    - title: HandleResult
+      path: /reference/dart/zircon/HandleResult/HandleResult.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/HandleResult/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/HandleResult/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/HandleResult/toString.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/zircon/HandleResult/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/HandleResult/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/zircon/HandleResult/runtimeType.md
+    - title: status
+      path: /reference/dart/zircon/HandleResult/status.md
+  - title: HandleWaiter
+    path: /reference/dart/zircon/HandleWaiter-class.md
+    section:
+    - heading: Methods
+    - title: cancel
+      path: /reference/dart/zircon/HandleWaiter/cancel.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/HandleWaiter/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/HandleWaiter/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/HandleWaiter/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/zircon/HandleWaiter/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/zircon/HandleWaiter/runtimeType.md
+  - title: MapResult
+    path: /reference/dart/zircon/MapResult-class.md
+    section:
+    - heading: Constructors
+    - title: MapResult
+      path: /reference/dart/zircon/MapResult/MapResult.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/MapResult/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/MapResult/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/MapResult/toString.md
+    - heading: Properties
+    - title: data
+      path: /reference/dart/zircon/MapResult/data.md
+    - title: hashCode
+      path: /reference/dart/zircon/MapResult/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/zircon/MapResult/runtimeType.md
+    - title: status
+      path: /reference/dart/zircon/MapResult/status.md
+  - title: ReadEtcResult
+    path: /reference/dart/zircon/ReadEtcResult-class.md
+    section:
+    - heading: Constructors
+    - title: ReadEtcResult
+      path: /reference/dart/zircon/ReadEtcResult/ReadEtcResult.md
+    - heading: Methods
+    - title: bytesAsUTF8String
+      path: /reference/dart/zircon/ReadEtcResult/bytesAsUTF8String.md
+    - title: bytesAsUint8List
+      path: /reference/dart/zircon/ReadEtcResult/bytesAsUint8List.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/ReadEtcResult/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/ReadEtcResult/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/ReadEtcResult/toString.md
+    - heading: Properties
+    - title: bytes
+      path: /reference/dart/zircon/ReadEtcResult/bytes.md
+    - title: handleInfos
+      path: /reference/dart/zircon/ReadEtcResult/handleInfos.md
+    - title: hashCode
+      path: /reference/dart/zircon/ReadEtcResult/hashCode.md
+    - title: numBytes
+      path: /reference/dart/zircon/ReadEtcResult/numBytes.md
+    - title: runtimeType
+      path: /reference/dart/zircon/ReadEtcResult/runtimeType.md
+    - title: status
+      path: /reference/dart/zircon/ReadEtcResult/status.md
+  - title: ReadResult
+    path: /reference/dart/zircon/ReadResult-class.md
+    section:
+    - heading: Constructors
+    - title: ReadResult
+      path: /reference/dart/zircon/ReadResult/ReadResult.md
+    - heading: Methods
+    - title: bytesAsUTF8String
+      path: /reference/dart/zircon/ReadResult/bytesAsUTF8String.md
+    - title: bytesAsUint8List
+      path: /reference/dart/zircon/ReadResult/bytesAsUint8List.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/ReadResult/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/ReadResult/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/ReadResult/toString.md
+    - heading: Properties
+    - title: bytes
+      path: /reference/dart/zircon/ReadResult/bytes.md
+    - title: handles
+      path: /reference/dart/zircon/ReadResult/handles.md
+    - title: hashCode
+      path: /reference/dart/zircon/ReadResult/hashCode.md
+    - title: numBytes
+      path: /reference/dart/zircon/ReadResult/numBytes.md
+    - title: runtimeType
+      path: /reference/dart/zircon/ReadResult/runtimeType.md
+    - title: status
+      path: /reference/dart/zircon/ReadResult/status.md
+  - title: SizedVmo
+    path: /reference/dart/zircon/SizedVmo-class.md
+    section:
+    - heading: Constructors
+    - title: SizedVmo
+      path: /reference/dart/zircon/SizedVmo/SizedVmo.md
+    - title: SizedVmo.fromFile
+      path: /reference/dart/zircon/SizedVmo/SizedVmo.fromFile.md
+    - title: SizedVmo.fromUint8List
+      path: /reference/dart/zircon/SizedVmo/SizedVmo.fromUint8List.md
+    - heading: Properties
+    - title: size
+      path: /reference/dart/zircon/SizedVmo/size.md
+  - title: Socket
+    path: /reference/dart/zircon/Socket-class.md
+    section:
+    - heading: Constants
+    - title: DATAGRAM
+      path: /reference/dart/zircon/Socket/DATAGRAM-constant.md
+    - title: DISPOSITION_WRITE_DISABLED
+      path: /reference/dart/zircon/Socket/DISPOSITION_WRITE_DISABLED-constant.md
+    - title: DISPOSITION_WRITE_ENABLED
+      path: /reference/dart/zircon/Socket/DISPOSITION_WRITE_ENABLED-constant.md
+    - title: PEER_CLOSED
+      path: /reference/dart/zircon/Socket/PEER_CLOSED-constant.md
+    - title: PEER_WRITE_DISABLED
+      path: /reference/dart/zircon/Socket/PEER_WRITE_DISABLED-constant.md
+    - title: READABLE
+      path: /reference/dart/zircon/Socket/READABLE-constant.md
+    - title: STREAM
+      path: /reference/dart/zircon/Socket/STREAM-constant.md
+    - title: WRITABLE
+      path: /reference/dart/zircon/Socket/WRITABLE-constant.md
+    - title: WRITE_DISABLED
+      path: /reference/dart/zircon/Socket/WRITE_DISABLED-constant.md
+    - heading: Constructors
+    - title: Socket
+      path: /reference/dart/zircon/Socket/Socket.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/zircon/Socket/close.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/Socket/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/Socket/operator_equals.md
+    - title: passHandle
+      path: /reference/dart/zircon/Socket/passHandle.md
+    - title: read
+      path: /reference/dart/zircon/Socket/read.md
+    - title: toString
+      path: /reference/dart/zircon/Socket/toString.md
+    - title: write
+      path: /reference/dart/zircon/Socket/write.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/zircon/Socket/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/Socket/hashCode.md
+    - title: isValid
+      path: /reference/dart/zircon/Socket/isValid.md
+    - title: runtimeType
+      path: /reference/dart/zircon/Socket/runtimeType.md
+  - title: SocketPair
+    path: /reference/dart/zircon/SocketPair-class.md
+    section:
+    - heading: Constructors
+    - title: SocketPair
+      path: /reference/dart/zircon/SocketPair/SocketPair.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/SocketPair/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/SocketPair/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/SocketPair/toString.md
+    - heading: Properties
+    - title: first
+      path: /reference/dart/zircon/SocketPair/first.md
+    - title: hashCode
+      path: /reference/dart/zircon/SocketPair/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/zircon/SocketPair/runtimeType.md
+    - title: second
+      path: /reference/dart/zircon/SocketPair/second.md
+    - title: status
+      path: /reference/dart/zircon/SocketPair/status.md
+  - title: SocketReader
+    path: /reference/dart/zircon/SocketReader-class.md
+    section:
+    - heading: Constructors
+    - title: SocketReader
+      path: /reference/dart/zircon/SocketReader/SocketReader.md
+    - heading: Methods
+    - title: bind
+      path: /reference/dart/zircon/SocketReader/bind.md
+    - title: close
+      path: /reference/dart/zircon/SocketReader/close.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/SocketReader/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/SocketReader/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/SocketReader/toString.md
+    - title: unbind
+      path: /reference/dart/zircon/SocketReader/unbind.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/zircon/SocketReader/hashCode.md
+    - title: isBound
+      path: /reference/dart/zircon/SocketReader/isBound.md
+    - title: onError
+      path: /reference/dart/zircon/SocketReader/onError.md
+    - title: onReadable
+      path: /reference/dart/zircon/SocketReader/onReadable.md
+    - title: runtimeType
+      path: /reference/dart/zircon/SocketReader/runtimeType.md
+    - title: socket
+      path: /reference/dart/zircon/SocketReader/socket.md
+  - title: SocketReaderError
+    path: /reference/dart/zircon/SocketReaderError-class.md
+    section:
+    - heading: Constructors
+    - title: SocketReaderError
+      path: /reference/dart/zircon/SocketReaderError/SocketReaderError.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/SocketReaderError/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/SocketReaderError/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/SocketReaderError/toString.md
+    - heading: Properties
+    - title: error
+      path: /reference/dart/zircon/SocketReaderError/error.md
+    - title: hashCode
+      path: /reference/dart/zircon/SocketReaderError/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/zircon/SocketReaderError/runtimeType.md
+    - title: stackTrace
+      path: /reference/dart/zircon/SocketReaderError/stackTrace.md
+    - title: stacktrace
+      path: /reference/dart/zircon/SocketReaderError/stacktrace.md
+  - title: System
+    path: /reference/dart/zircon/System-class.md
+    section:
+    - heading: Methods
+    - title: channelCreate
+      path: /reference/dart/zircon/System/channelCreate.md
+    - title: channelFromFile
+      path: /reference/dart/zircon/System/channelFromFile.md
+    - title: channelQueryAndRead
+      path: /reference/dart/zircon/System/channelQueryAndRead.md
+    - title: channelQueryAndReadEtc
+      path: /reference/dart/zircon/System/channelQueryAndReadEtc.md
+    - title: channelWrite
+      path: /reference/dart/zircon/System/channelWrite.md
+    - title: channelWriteEtc
+      path: /reference/dart/zircon/System/channelWriteEtc.md
+    - title: clockGetMonotonic
+      path: /reference/dart/zircon/System/clockGetMonotonic.md
+    - title: connectToService
+      path: /reference/dart/zircon/System/connectToService.md
+    - title: eventpairCreate
+      path: /reference/dart/zircon/System/eventpairCreate.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/System/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/System/operator_equals.md
+    - title: socketCreate
+      path: /reference/dart/zircon/System/socketCreate.md
+    - title: socketRead
+      path: /reference/dart/zircon/System/socketRead.md
+    - title: socketWrite
+      path: /reference/dart/zircon/System/socketWrite.md
+    - title: toString
+      path: /reference/dart/zircon/System/toString.md
+    - title: vmoCreate
+      path: /reference/dart/zircon/System/vmoCreate.md
+    - title: vmoFromFile
+      path: /reference/dart/zircon/System/vmoFromFile.md
+    - title: vmoGetSize
+      path: /reference/dart/zircon/System/vmoGetSize.md
+    - title: vmoMap
+      path: /reference/dart/zircon/System/vmoMap.md
+    - title: vmoRead
+      path: /reference/dart/zircon/System/vmoRead.md
+    - title: vmoSetSize
+      path: /reference/dart/zircon/System/vmoSetSize.md
+    - title: vmoWrite
+      path: /reference/dart/zircon/System/vmoWrite.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/zircon/System/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/zircon/System/runtimeType.md
+  - title: Vmo
+    path: /reference/dart/zircon/Vmo-class.md
+    section:
+    - heading: Constructors
+    - title: Vmo
+      path: /reference/dart/zircon/Vmo/Vmo.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/zircon/Vmo/close.md
+    - title: duplicate
+      path: /reference/dart/zircon/Vmo/duplicate.md
+    - title: getSize
+      path: /reference/dart/zircon/Vmo/getSize.md
+    - title: map
+      path: /reference/dart/zircon/Vmo/map.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/Vmo/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/Vmo/operator_equals.md
+    - title: passHandle
+      path: /reference/dart/zircon/Vmo/passHandle.md
+    - title: read
+      path: /reference/dart/zircon/Vmo/read.md
+    - title: setSize
+      path: /reference/dart/zircon/Vmo/setSize.md
+    - title: toString
+      path: /reference/dart/zircon/Vmo/toString.md
+    - title: write
+      path: /reference/dart/zircon/Vmo/write.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/zircon/Vmo/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/Vmo/hashCode.md
+    - title: isValid
+      path: /reference/dart/zircon/Vmo/isValid.md
+    - title: runtimeType
+      path: /reference/dart/zircon/Vmo/runtimeType.md
+  - title: WriteResult
+    path: /reference/dart/zircon/WriteResult-class.md
+    section:
+    - heading: Constructors
+    - title: WriteResult
+      path: /reference/dart/zircon/WriteResult/WriteResult.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/WriteResult/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/WriteResult/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/WriteResult/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/zircon/WriteResult/hashCode.md
+    - title: numBytes
+      path: /reference/dart/zircon/WriteResult/numBytes.md
+    - title: runtimeType
+      path: /reference/dart/zircon/WriteResult/runtimeType.md
+    - title: status
+      path: /reference/dart/zircon/WriteResult/status.md
+  - title: ZirconApiError
+    path: /reference/dart/zircon/ZirconApiError-class.md
+    section:
+    - heading: Constructors
+    - title: ZirconApiError
+      path: /reference/dart/zircon/ZirconApiError/ZirconApiError.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/ZirconApiError/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/ZirconApiError/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/ZirconApiError/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/zircon/ZirconApiError/hashCode.md
+    - title: message
+      path: /reference/dart/zircon/ZirconApiError/message.md
+    - title: runtimeType
+      path: /reference/dart/zircon/ZirconApiError/runtimeType.md
+    - title: stackTrace
+      path: /reference/dart/zircon/ZirconApiError/stackTrace.md
+  - title: ZxStatusException
+    path: /reference/dart/zircon/ZxStatusException-class.md
+    section:
+    - heading: Constructors
+    - title: ZxStatusException
+      path: /reference/dart/zircon/ZxStatusException/ZxStatusException.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/ZxStatusException/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/ZxStatusException/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/ZxStatusException/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/zircon/ZxStatusException/hashCode.md
+    - title: message
+      path: /reference/dart/zircon/ZxStatusException/message.md
+    - title: runtimeType
+      path: /reference/dart/zircon/ZxStatusException/runtimeType.md
+    - title: status
+      path: /reference/dart/zircon/ZxStatusException/status.md
+  - heading: Typedefs
+  - title: AsyncWaitCallback
+    path: /reference/dart/zircon/AsyncWaitCallback.md
+  - title: ChannelReaderErrorHandler
+    path: /reference/dart/zircon/ChannelReaderErrorHandler.md
+  - title: ChannelReaderReadableHandler
+    path: /reference/dart/zircon/ChannelReaderReadableHandler.md
+  - title: SocketReaderErrorHandler
+    path: /reference/dart/zircon/SocketReaderErrorHandler.md
+  - title: SocketReaderReadableHandler
+    path: /reference/dart/zircon/SocketReaderReadableHandler.md

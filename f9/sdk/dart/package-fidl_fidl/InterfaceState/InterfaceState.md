@@ -1,0 +1,24 @@
+
+
+
+# InterfaceState constructor
+
+
+
+
+
+
+const
+InterfaceState()
+
+
+
+
+
+
+
+
+
+
+
+
