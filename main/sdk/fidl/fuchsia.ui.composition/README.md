@@ -1043,7 +1043,8 @@ calling SetRootTransform(0) clears the current Root, destroying any previously r
 objects that are not referenced by the new root.</p>
 <p>Note that every View has a clip boundary equivalent to its logical size. Anything outside
 that clip boundary will not be rendered. Hence, the Root Transform has a useful coordinate
-space of (0, 0) to (logical_size.width, logical_size.height).</p>
+space of (0, 0) to (logical_size.width, logical_size.height), where (0, 0) is the upper left
+corner.</p>
 <p>Setting the root transform installs a full screen hit region on the root transform. Clients
 may remove this hit region if they don't want users to be able to interact with the root
 transform's content. For additional details on hit regions, see the <a class='link' href='#SetHitRegions'>SetHitRegions</a>
@@ -1111,7 +1112,9 @@ floating point values: https://en.wikipedia.org/wiki/Normal_number_%28computing%
 was created via a call to CreateFilledRect. The color is not premultiplied. Color values
 must be within the range [0,1] inclusive, and normal 32-bit
 floating point values: https://en.wikipedia.org/wiki/Normal_number_%28computing%29. Values
-that do not conform to these specifications will cause the channel to close.</p>
+that do not conform to these specifications will cause the channel to close.
+The rectangle's top left corner will be at (0, 0) in its transform's coordinate space.
+Hence, its bottom right corner will be at (size.width, size.height).</p>
 
 
 
@@ -1210,7 +1213,7 @@ be set using this function.</p>
 
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1001)*
+*Defined in [fuchsia.ui.composition/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/flatland.fidl;l=1004)*
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
