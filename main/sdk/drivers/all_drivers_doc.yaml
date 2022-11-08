@@ -100,9 +100,9 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: wlan
-  path: //src/connectivity/wlan/drivers/wlan
-  short_description: WLAN SoftMAC driver
+  name: wlanphy_dfv2
+  path: //src/connectivity/wlan/drivers/wlanphy
+  short_description: WLAN PHY layer driver
   supported_system_configurations: []
 - areas:
   - Connectivity
@@ -112,9 +112,9 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: wlanphy_dfv2
-  path: //src/connectivity/wlan/drivers/wlanphy
-  short_description: WLAN PHY layer driver
+  name: wlansoftmac
+  path: //src/connectivity/wlan/drivers/wlansoftmac
+  short_description: WLAN SoftMAC driver
   supported_system_configurations: []
 - areas:
   - Connectivity
