@@ -2315,6 +2315,26 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: child
+  path: //src/devices/tests/banjo-proxy
+  short_description: Driver Framework banjo proxy child driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: parent
+  path: //src/devices/tests/banjo-proxy
+  short_description: Driver Framework banjo proxy parent driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: bind-fail-test-driver
   path: //src/devices/tests/bind-fail-test
   short_description: Driver Framework bind test driver
