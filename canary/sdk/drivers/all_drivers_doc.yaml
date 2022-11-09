@@ -100,9 +100,9 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: wlan
-  path: //src/connectivity/wlan/drivers/wlan
-  short_description: WLAN SoftMAC driver
+  name: wlanphy_dfv2
+  path: //src/connectivity/wlan/drivers/wlanphy
+  short_description: WLAN PHY layer driver
   supported_system_configurations: []
 - areas:
   - Connectivity
@@ -112,9 +112,9 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: wlanphy_dfv2
-  path: //src/connectivity/wlan/drivers/wlanphy
-  short_description: WLAN PHY layer driver
+  name: wlansoftmac
+  path: //src/connectivity/wlan/drivers/wlansoftmac
+  short_description: WLAN SoftMAC driver
   supported_system_configurations: []
 - areas:
   - Connectivity
@@ -249,19 +249,6 @@ drivers_documentation:
 - areas:
   - Bluetooth
   - Connectivity
-  - Test
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: bt-hci-emulator
-  path: //src/connectivity/bluetooth/hci/emulator
-  short_description: Bluetooth HCI controller emulator driver for integration tests
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
   families:
   - generic
   manufacturer: ''
@@ -292,6 +279,19 @@ drivers_documentation:
   name: bt-hci-broadcom
   path: //src/connectivity/bluetooth/hci/vendor/broadcom
   short_description: Broadcom Bluetooth HCI driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  - Test
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bt-hci-virtual
+  path: //src/connectivity/bluetooth/hci/virtual
+  short_description: Bluetooth HCI virtual controller driver for integration tests
   supported_system_configurations: []
 - areas:
   - Connectivity
