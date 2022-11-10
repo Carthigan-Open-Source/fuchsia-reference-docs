@@ -917,7 +917,7 @@ is otherwise unprintable.</p>
 ### LockState [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#LockState}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=70)*
+*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=74)*
 <p>A bit field of lock states which are currently active.</p>
 <p>Lock state reports whether the lock is active for the keys which have a lock
 state (need to be pressed once to activate, and one more time to deactivate).
@@ -972,12 +972,15 @@ current use too.</p>
 ### Modifiers [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Modifiers}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=16)*
+*Defined in [fuchsia.ui.input3/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=20)*
 <p>Declares all the modifiers supported by Fuchsia's input subsystem.</p>
 <p>Modifiers are special keys that modify the purpose or the function
 of other keys when used in combination with them.  In the Modifiers type,
 a bit is set if the specific modifier key is actuated (held down),
 irrespective of whether the modifier has an associated lock state or not.</p>
+<p><strong>NOTE:</strong> If you want to examine the lock state (such as whether Caps
+Lock needs to turn all letters into uppercase),you want [LockState]
+instead.</p>
 <p>Somewhat specially, and as a convenience for the users, the modifiers that
 have &quot;left&quot; and &quot;right&quot; flavors have special bit values which can be used
 if the distinction between sides does not matter.</p>

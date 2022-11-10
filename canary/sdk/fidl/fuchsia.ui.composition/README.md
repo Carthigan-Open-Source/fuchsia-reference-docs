@@ -1482,7 +1482,10 @@ the VMO index of the buffer so that the server can reuse it in the future.</p>
 ### Take {#Screenshot.Take}
 
 <p>Collects the current graphical content of a display in a specified buffer <code>format</code> in the
-sRGB color space.</p>
+sRGB color space. Note that the sRGB color space is non-linear, meaning that unit tests
+doing pixel equality checks making use of non-fully saturated colors should convert to a
+linear color space.</p>
+<p>TODO(fxbug.dev/114595): Link to fuchsia.dev documentation when it's up.</p>
 <p>Screenshot is taken immediately, populated with the display's content from the most recent
 VSYNC.</p>
 <p>If the client calls <a class='link' href='#Take'>Take</a> a second time before a first <a class='link' href='#Take'>Take</a> call returns, the server
@@ -2378,7 +2381,7 @@ applied.</p>
 ### ScreenshotTakeRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotTakeRequest data-text="ScreenshotTakeRequest"}
 
 
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=32)*
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=36)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -2396,7 +2399,7 @@ applied.</p>
 ### ScreenshotTakeResponse [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ScreenshotTakeResponse data-text="ScreenshotTakeResponse"}
 
 
-*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=35)*
+*Defined in [fuchsia.ui.composition/screenshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/screenshot.fidl;l=39)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
