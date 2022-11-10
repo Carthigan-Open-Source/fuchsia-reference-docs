@@ -3,7 +3,7 @@
 run zircon core-tests
 
 ```none
-usage: core-tests [-...`fx run-zbi-test` switches...] [--gtest_filter=<FILTER>]
+usage: core-tests [-...`fx run-boot-test` switches...] [--gtest_filter=<FILTER>]
        [--gtest_repeat=<REPEAT>]
 ```
 

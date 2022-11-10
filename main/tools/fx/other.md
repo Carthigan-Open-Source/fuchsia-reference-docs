@@ -34,7 +34,7 @@ Command | Description
 [make-fuchsia-vol](cmd/make-fuchsia-vol.md) | build a fuchsia persistent disk
 [qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | Generate CIPD files to download the current QEMU package.
 [roll-compiler](cmd/roll-compiler.md) | 
-[run-zbi-test.py](cmd/run-zbi-test.py.md) | 
+[run-boot-test.py](cmd/run-boot-test.py.md) | 
 [rustdoc](cmd/rustdoc.md) | Runs a Rust helper script inside the fx environment
 [rustfmt](cmd/rustfmt.md) | Runs a Rust helper script inside the fx environment
 [set-relay](cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.

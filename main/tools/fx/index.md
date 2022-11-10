@@ -178,13 +178,13 @@ Command | Category | Description
 [qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | [Other](other.md) | Generate CIPD files to download the current QEMU package.
 [remove-update-source](cmd/remove-update-source.md) | [Software delivery](software_delivery.md) | deregisters dev host as target's update source
 [roll-compiler](cmd/roll-compiler.md) | [Other](other.md) | 
+[run-boot-test](cmd/run-boot-test.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Run a ZBI test
+[run-boot-test.py](cmd/run-boot-test.py.md) | [Other](other.md) | 
 [run-dart-action](cmd/run-dart-action.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Run Dart actions (analysis, test, target-test)
 [run-e2e-tests](cmd/run-e2e-tests.md) | [Test](test.md) | run e2e tests
 [run-in-build](cmd/run-in-build.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Run a command in the build directory
 [run-recovery](cmd/run-recovery.md) | [Run, inspect and debug](run_inspect_and_debug.md) | start Fuchsia System Recovery in qemu
-[run-zbi-test](cmd/run-zbi-test.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Run a ZBI test
 [run-zbi-test-remote](cmd/run-zbi-test-remote.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Remotely build a ZBI test, fetch and run it
-[run-zbi-test.py](cmd/run-zbi-test.py.md) | [Other](other.md) | 
 [rustdoc](cmd/rustdoc.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment
 [rustdoc](cmd/rustdoc.md) | [Documentation](documentation.md) | generate documentation for Rust code
 [rustfmt](cmd/rustfmt.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment

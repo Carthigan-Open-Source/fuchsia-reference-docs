@@ -31,7 +31,7 @@ the GN graph relative to the build directory.
                `flash`-- returns the list of images needed to flash
                `mkzedboot` -- returns the list of images needed to mkzedboot
                `tools` -- returns the list of host tools
-               `zbi-tests`-- returns the list of ZBI tests
+               `boot-tests`-- returns the list of boot tests
                `generated-sources`-- returns the list of generated sources
                 (e.g., FIDL and Banjo bindings).
 
