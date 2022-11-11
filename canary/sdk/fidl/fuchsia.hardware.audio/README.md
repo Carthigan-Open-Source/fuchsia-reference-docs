@@ -2210,7 +2210,7 @@ Required.</p>
 <td><h3 id="StreamProperties.clock_domain" class="add-link hide-from-toc">11</h3></td>
             <td><code>clock_domain</code></td>
             <td>
-                <code><a class='link' href='#clock_domain'>clock_domain</a></code>
+                <code><a class='link' href='#ClockDomain'>ClockDomain</a></code>
             </td>
             <td><p>An identifier for the clock domain in which this hardware operates. If
 two hardware devices have the same clock domain, their clock rates are
@@ -2587,8 +2587,8 @@ notification updates to recover the hardware's clock.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
-        <tr id="clock_domain">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=20">clock_domain</a></td>
+        <tr id="ClockDomain">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=20">ClockDomain</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
