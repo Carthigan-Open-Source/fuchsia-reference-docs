@@ -3059,9 +3059,9 @@ drivers_documentation:
   - T931
   - A5
   - A1
-  name: aml-thermal-s905d2g
-  path: //src/devices/thermal/drivers/aml-thermal-s905d2g
-  short_description: AMLogic S905D2G thermal driver
+  name: aml-thermal
+  path: //src/devices/thermal/drivers/aml-thermal
+  short_description: AMLogic thermal driver
   supported_system_configurations: []
 - areas:
   - Thermal
