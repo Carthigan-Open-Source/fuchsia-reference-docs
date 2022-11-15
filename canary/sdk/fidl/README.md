@@ -37,6 +37,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.bluetooth.fastpair/index">fuchsia.bluetooth.fastpair</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.bluetooth.gatt/index">fuchsia.bluetooth.gatt</a></td>
     <td></td>
 </tr>

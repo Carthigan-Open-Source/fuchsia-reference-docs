@@ -1,9 +1,9 @@
 toc:
 - versioning:
     library_name: fidl
-    versions: ["HEAD", "7", "8", "9"]
+    versions: ["HEAD", "7", "8", "9", "10"]
     selector_label: API Level
-    default_version: "9"
+    default_version: "10"
 - title: Overview
   path: /reference/fidl/README.md
 - title: API
@@ -29,6 +29,9 @@ toc:
   - title: fuchsia.bluetooth.a2dp
     path: /reference/fidl/fuchsia.bluetooth.a2dp
     version_added: "7"
+  - title: fuchsia.bluetooth.fastpair
+    path: /reference/fidl/fuchsia.bluetooth.fastpair
+    version_added: "10"
   - title: fuchsia.bluetooth.gatt
     path: /reference/fidl/fuchsia.bluetooth.gatt
     version_added: "7"
