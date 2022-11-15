@@ -3706,6 +3706,17 @@ drivers_documentation:
   - Media
   - Audio
   families: []
+  manufacturer: Dialog
+  models:
+  - da7219
+  name: da7219-dfv2
+  path: //src/media/audio/drivers/codecs/da7219
+  short_description: Dialog DA7219 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
   manufacturer: Maxim
   models:
   - Max98373
