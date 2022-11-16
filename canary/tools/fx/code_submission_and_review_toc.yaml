@@ -1,4 +1,8 @@
 toc:
+- title: "doc-checker-new"
+  path: /reference/tools/fx/cmd/doc-checker-new.md
+- title: "mdlint"
+  path: /reference/tools/fx/cmd/mdlint.md
 - title: "gerrit-split-cl"
   path: /reference/tools/fx/cmd/gerrit-split-cl.md
 - title: "gerrit-submit"

@@ -32,6 +32,7 @@ Command | Category | Description
 [cmc](cmd/cmc.md) | [Build](build.md) | Component manifest compiler
 [cp](cmd/cp.md) | [Device management](device_management.md) | copy a file to/from a target device
 [create](cmd/create.md) | [Source tree](source_tree.md) | Scaffold new projects
+[doc-checker-new](cmd/doc-checker-new.md) | [Code submission and review](code_submission_and_review.md) | Check the markdown documentation using a variety of checks.
 [emu-remote](cmd/emu-remote.md) | [Other](other.md) | Remotely run emulator
 [exec](cmd/exec.md) | [Other](other.md) | read the current build config, then exec
 [fargo](cmd/fargo.md) | [Build](build.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
@@ -62,6 +63,7 @@ Command | Category | Description
 [list-products](cmd/list-products.md) | [Build](build.md) | list products available for building
 [list-usb-disks](cmd/list-usb-disks.md) | [Other](other.md) | list attached usb disks
 [log](cmd/log.md) | [Run, inspect and debug](run_inspect_and_debug.md) | listen for logs from the on-device log\_listener
+[mdlint](cmd/mdlint.md) | [Code submission and review](code_submission_and_review.md) | Markdown linter
 [mem](cmd/mem.md) | [Diagnostic](diagnostic.md) | invoke mem tool on target device
 [merge-package-config](cmd/merge-package-config.md) | [Other](other.md) | 
 [metrics](cmd/metrics.md) | [Other](other.md) | manage collection of metrics in fx tools
