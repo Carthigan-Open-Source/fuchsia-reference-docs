@@ -208,8 +208,10 @@ Returns an error if not supported at the time of the request (e.g. for removable
 <p>Connect to a <code>SignalProcessing</code> protocol.
 Multiple connections may be supported, if a new connection request is not supported, i.e.
 the maximum number of connections have already been created, for instance one, then the
-channel will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
-If signal processing is not supported at all, then the channel will be closed with a
+<code>protocol</code> channel (not the channel upon which <code>SignalProcessingConnect</code> is being called)
+will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+If signal processing is not supported at all, then the <code>protocol</code> channel (again, not the
+channel upon which <code>SignalProcessingConnect</code> is being called) will be closed with a
 ZX_ERR_NOT_SUPPORTED epitaph.
 This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
 is intended to be composed, and hence the more verbose name allows differentiation and
@@ -507,8 +509,10 @@ protocol channel and retry.</p>
 <p>Connect to a <code>SignalProcessing</code> protocol.
 Multiple connections may be supported, if a new connection request is not supported, i.e.
 the maximum number of connections have already been created, for instance one, then the
-channel will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
-If signal processing is not supported at all, then the channel will be closed with a
+<code>protocol</code> channel (not the channel upon which <code>SignalProcessingConnect</code> is being called)
+will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+If signal processing is not supported at all, then the <code>protocol</code> channel (again, not the
+channel upon which <code>SignalProcessingConnect</code> is being called) will be closed with a
 ZX_ERR_NOT_SUPPORTED epitaph.
 This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
 is intended to be composed, and hence the more verbose name allows differentiation and
@@ -948,8 +952,10 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 <p>Connect to a <code>SignalProcessing</code> protocol.
 Multiple connections may be supported, if a new connection request is not supported, i.e.
 the maximum number of connections have already been created, for instance one, then the
-channel will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
-If signal processing is not supported at all, then the channel will be closed with a
+<code>protocol</code> channel (not the channel upon which <code>SignalProcessingConnect</code> is being called)
+will be closed with an ZX_ERR_ALREADY_BOUND epitaph.
+If signal processing is not supported at all, then the <code>protocol</code> channel (again, not the
+channel upon which <code>SignalProcessingConnect</code> is being called) will be closed with a
 ZX_ERR_NOT_SUPPORTED epitaph.
 This method is named <code>SignalProcessingConnect</code> instead of <code>Connect</code> because this protocol
 is intended to be composed, and hence the more verbose name allows differentiation and
