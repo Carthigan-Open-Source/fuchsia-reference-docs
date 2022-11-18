@@ -9,13 +9,17 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.ui.test.scene/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.scene/controller.fidl;l=14)*
+*Defined in [fuchsia.ui.test.scene/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.scene/controller.fidl;l=15)*
 <p>Controls a UI test scene. Allows a test to attach test Views to the scene
 and add View-related instrumentation.</p>
 
 
 ### AttachClientView {#Controller.AttachClientView}
 
+<p>*** NOTE: <code>ViewProvider</code> is no longer the preferred way for a parent
+and child view to agree on a ViewportCreationToken / ViewCreationToken
+pair. Flatland-based clients are encouraged to use <code>PresentView</code> (below)
+instead of <code>AttachClientView</code>.</p>
 <p>Elicits the server to request a view using the
 <code>fuchsia.ui.app.ViewProvider</code> handle provided, and attach it to the
 scene.</p>
@@ -23,7 +27,7 @@ scene.</p>
 <p>This method returns the KOID for the client view's <code>ViewRef</code>.</p>
 <p>SYNCHRONIZATION</p>
 <p>This call returns as soon as the client <code>ViewRef</code> is available. Note
-that this signal does NOT necessarily indicate that the view has been 
+that this signal does NOT necessarily indicate that the view has been
 attached to the scene.</p>
 <p>LIFE CYCLE</p>
 <p>Clients may drop the <code>Controller</code> connection once <code>AttachClientView</code> has
@@ -55,6 +59,29 @@ returned.</p>
             </td>
         </tr>
 </table>
+
+### PresentClientView {#Controller.PresentClientView}
+
+<p>Elicits the server to create a viewport using <code>viewport_creation_token</code>.</p>
+<p>LIFE CYCLE</p>
+<p>Clients may drop the <code>Controller</code> connection once <code>PresentClientView</code> has
+returned.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+
+
+
+#### Request {#Controller.PresentClientView_Request}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#ControllerPresentClientViewRequest'>ControllerPresentClientViewRequest</a></code>
+            </td>
+        </tr>
+</table>
+
 
 ### RegisterViewTreeWatcher {#Controller.RegisterViewTreeWatcher}
 
@@ -92,7 +119,7 @@ in //sdk/fidl/fuchsia.ui.observation.geometry/watcher.fidl.</p>
 ### ControllerAttachClientViewRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ControllerAttachClientViewRequest data-text="ControllerAttachClientViewRequest"}
 
 
-*Defined in [fuchsia.ui.test.scene/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.scene/controller.fidl;l=33)*
+*Defined in [fuchsia.ui.test.scene/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.scene/controller.fidl;l=39)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -103,6 +130,24 @@ in //sdk/fidl/fuchsia.ui.observation.geometry/watcher.fidl.</p>
                 <code><a class='link' href='../fuchsia.ui.app/'>fuchsia.ui.app</a>/<a class='link' href='../fuchsia.ui.app/#ViewProvider'>ViewProvider</a></code>
             </td>
             <td></td>
+        </tr>
+</table>
+
+### ControllerPresentClientViewRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ControllerPresentClientViewRequest data-text="ControllerPresentClientViewRequest"}
+
+
+*Defined in [fuchsia.ui.test.scene/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.scene/controller.fidl;l=52)*
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="ControllerPresentClientViewRequest.viewport_creation_token">
+<td><h3 id="ControllerPresentClientViewRequest.viewport_creation_token" class="add-link hide-from-toc">1</h3></td>
+            <td><code>viewport_creation_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
+</td>
         </tr>
 </table>
 
