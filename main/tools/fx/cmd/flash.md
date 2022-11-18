@@ -11,6 +11,8 @@ usage: fx flash [-s <serial>] [--build|--no-build] [--pave]
  --skip-verify            Skip hardware verification. This is dangerous, please be
                           sure the images you are flashing match the device. Only
                           supported with ffx
+ --no-bootloader-reboot   Don't reboot bootloader after flashing firmware or
+                          recovery fastboot image.
 
 Defaults are defined by the "incremental" feature:
    'fx --enable=incremental flash'  defaults to "--build"
