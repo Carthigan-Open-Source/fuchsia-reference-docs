@@ -5,13 +5,16 @@ start fuchsia in qemu with a FVM disk
 ```none
 start fuchsia in qemu with a FVM disk
 
-usage: fx qemu [--no-build] [-z <zbi_image>] [--archive <tgt>]
+usage: fx qemu [--no-build] [-z <zbi_image>] [--uefi <image>] [--archive <tgt>]
 
      -z <zbi_image>   use <zbi_image> instead of the default.
+     --uefi <image>   Boot through UEFI and do so with the supplied UEFI filesystem or disk
+                      image. Mutually exclusive with '-z' and '-t'.
      --no-build       do not attempt to build the fvm and the default zbi images.
                       A custom zbi image passed by a '-z' flag is never built.
      --archive <tgt>  Don't actually run QEMU.  Instead, create a compressed tarball archive
                       named "<tgt>.tgz" which contains all of the images needed to run QEMU.
+
 
 When generating an archive, either two or three files are typically included in the
 archive.  They are:
