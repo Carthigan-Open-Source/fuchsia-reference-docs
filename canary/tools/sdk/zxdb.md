@@ -33,6 +33,13 @@ Options
       "attach" command in the console. Multiple attaches can be specified to
       match more than one process.
 
+  --build-dir=<path>
+  -b <path>
+      Adds the given directory to the list of build directories. These
+      directories are where source file names from the symbols are relative to.
+      There can be multiple ones which will be searched in order.
+      It populates the "build-dirs" setting (see "get build-dirs").
+
   --build-id-dir=<path>
       Adds the given directory to the symbol search path. Multiple
       --build-id-dir switches can be passed to add multiple directories.

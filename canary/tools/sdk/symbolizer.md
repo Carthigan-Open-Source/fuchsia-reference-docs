@@ -30,6 +30,14 @@ Options
   --auth
       Starts the authentication process for symbol servers.
 
+  --build-id-dir=<path>
+      Adds the given directory to the symbol search path. Multiple
+      --build-id-dir switches can be passed to add multiple directories.
+      The directory must have the same structure as a .build-id directory,
+      that is, each symbol file lives at xx/yyyyyyyy.debug where xx is
+      the first two characters of the build ID and yyyyyyyy is the rest.
+      However, the name of the directory doesn't need to be .build-id.
+
   --dumpfile-output=<path>
       Write the dumpfile output to the given file.
 
