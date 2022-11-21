@@ -510,19 +510,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Connectivity
-  - Test
-  - Wlan
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: wlanphy-testdev
-  path: //src/connectivity/wlan/drivers/testing
-  short_description: WLAN PHY layer testing driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
   - Wlan
   families:
   - brcmfmac
