@@ -85,6 +85,7 @@ Built-in Commands:
   triage            Analyze Logs and Inspect in snapshots to find problems.
   wlan              Developer tool for manipulating WLAN state.
   storage           Manage Fuchsia Filesystems
+  guest             Manage guest operating systems
 
 Note: There may be more commands available, use `ffx commands` for a complete list.
 See 'ffx <command> help' for more information on a specific command.
