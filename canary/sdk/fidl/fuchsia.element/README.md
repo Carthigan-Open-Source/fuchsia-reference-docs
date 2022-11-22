@@ -763,16 +763,6 @@ Flatland views.</p>
 views.</p>
 </td>
         </tr>
-        <tr id="ViewSpec.viewport_creation_token">
-<td><h3 id="ViewSpec.viewport_creation_token" class="add-link hide-from-toc">4</h3></td>
-            <td><code>viewport_creation_token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
-            </td>
-            <td><p>The viewport creation token for the presented Flatland view. Must be
-unset for Gfx views.</p>
-</td>
-        </tr>
         <tr id="ViewSpec.annotations">
 <td><h3 id="ViewSpec.annotations" class="add-link hide-from-toc">3</h3></td>
             <td><code>annotations</code></td>
@@ -788,6 +778,16 @@ component uses <code>ElementManager</code> to add an element to the session, and
 an annotation, the presenter can expect that annotation to be passed back in
 <code>ViewSpec.annotations</code> for the associated view.</p>
 <p>Optional.</p>
+</td>
+        </tr>
+        <tr id="ViewSpec.viewport_creation_token">
+<td><h3 id="ViewSpec.viewport_creation_token" class="add-link hide-from-toc">4</h3></td>
+            <td><code>viewport_creation_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewportCreationToken'>ViewportCreationToken</a></code>
+            </td>
+            <td><p>The viewport creation token for the presented Flatland view. Must be
+unset for Gfx views.</p>
 </td>
         </tr>
 </table>

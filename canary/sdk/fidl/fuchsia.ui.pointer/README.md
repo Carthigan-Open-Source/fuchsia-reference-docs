@@ -601,15 +601,6 @@ priority over lower-priority &quot;yes&quot; claims.</p>
 Required.</p>
 </td>
         </tr>
-        <tr id="MouseDeviceInfo.relative_motion_range">
-<td><h3 id="MouseDeviceInfo.relative_motion_range" class="add-link hide-from-toc">5</h3></td>
-            <td><code>relative_motion_range</code></td>
-            <td>
-                <code><a class='link' href='#RelativeMotionRange'>RelativeMotionRange</a></code>
-            </td>
-            <td><p>Range of relative movement values issued by the device.</p>
-</td>
-        </tr>
         <tr id="MouseDeviceInfo.scroll_v_range">
 <td><h3 id="MouseDeviceInfo.scroll_v_range" class="add-link hide-from-toc">2</h3></td>
             <td><code>scroll_v_range</code></td>
@@ -635,6 +626,15 @@ Required.</p>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td><p>Button identifiers issued by the device, in priority order.</p>
+</td>
+        </tr>
+        <tr id="MouseDeviceInfo.relative_motion_range">
+<td><h3 id="MouseDeviceInfo.relative_motion_range" class="add-link hide-from-toc">5</h3></td>
+            <td><code>relative_motion_range</code></td>
+            <td>
+                <code><a class='link' href='#RelativeMotionRange'>RelativeMotionRange</a></code>
+            </td>
+            <td><p>Range of relative movement values issued by the device.</p>
 </td>
         </tr>
 </table>
@@ -757,16 +757,6 @@ Required.</p>
 Required.</p>
 </td>
         </tr>
-        <tr id="MousePointerSample.relative_motion">
-<td><h3 id="MousePointerSample.relative_motion" class="add-link hide-from-toc">6</h3></td>
-            <td><code>relative_motion</code></td>
-            <td>
-                <code><a class='link' href='#RelativeMotion'>RelativeMotion</a></code>
-            </td>
-            <td><p>The relative movement performed, independent of the viewport's
-coordinate system.</p>
-</td>
-        </tr>
         <tr id="MousePointerSample.scroll_v">
 <td><h3 id="MousePointerSample.scroll_v" class="add-link hide-from-toc">3</h3></td>
             <td><code>scroll_v</code></td>
@@ -783,6 +773,25 @@ coordinate system.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative horizontal scrolling displacement by detent.</p>
+</td>
+        </tr>
+        <tr id="MousePointerSample.pressed_buttons">
+<td><h3 id="MousePointerSample.pressed_buttons" class="add-link hide-from-toc">5</h3></td>
+            <td><code>pressed_buttons</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[32]</code>
+            </td>
+            <td><p>Identifiers of currently pressed buttons.</p>
+</td>
+        </tr>
+        <tr id="MousePointerSample.relative_motion">
+<td><h3 id="MousePointerSample.relative_motion" class="add-link hide-from-toc">6</h3></td>
+            <td><code>relative_motion</code></td>
+            <td>
+                <code><a class='link' href='#RelativeMotion'>RelativeMotion</a></code>
+            </td>
+            <td><p>The relative movement performed, independent of the viewport's
+coordinate system.</p>
 </td>
         </tr>
         <tr id="MousePointerSample.scroll_v_physical_pixel">
@@ -814,15 +823,6 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
             <td><p>Indicated if the scroll event is from a precision scroll device (HI_RES
 mouse or touchpad). Clients may want to play interpolation animations
 on non precision scroll device for smooth scrolling.</p>
-</td>
-        </tr>
-        <tr id="MousePointerSample.pressed_buttons">
-<td><h3 id="MousePointerSample.pressed_buttons" class="add-link hide-from-toc">5</h3></td>
-            <td><code>pressed_buttons</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[32]</code>
-            </td>
-            <td><p>Identifiers of currently pressed buttons.</p>
 </td>
         </tr>
 </table>

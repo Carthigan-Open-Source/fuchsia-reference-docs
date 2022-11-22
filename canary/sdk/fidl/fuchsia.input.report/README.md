@@ -1201,6 +1201,15 @@ state.</p>
             <td><p><code>mouse</code> is the report generated if the device contains a mouse.</p>
 </td>
         </tr>
+        <tr id="InputReport.trace_id">
+<td><h3 id="InputReport.trace_id" class="add-link hide-from-toc">3</h3></td>
+            <td><code>trace_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Unique ID to connect trace async begin/end events.</p>
+</td>
+        </tr>
         <tr id="InputReport.sensor">
 <td><h3 id="InputReport.sensor" class="add-link hide-from-toc">4</h3></td>
             <td><code>sensor</code></td>
@@ -1236,15 +1245,6 @@ state.</p>
             </td>
             <td><p><code>consumer_controls</code> is the report generated if the device contains a
 ConsumerControl device.</p>
-</td>
-        </tr>
-        <tr id="InputReport.trace_id">
-<td><h3 id="InputReport.trace_id" class="add-link hide-from-toc">3</h3></td>
-            <td><code>trace_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Unique ID to connect trace async begin/end events.</p>
 </td>
         </tr>
         <tr id="InputReport.report_id">
@@ -1424,26 +1424,6 @@ to the device.</p>
             <td><p>The range of relative Y movement.</p>
 </td>
         </tr>
-        <tr id="MouseInputDescriptor.position_x">
-<td><h3 id="MouseInputDescriptor.position_x" class="add-link hide-from-toc">6</h3></td>
-            <td><code>position_x</code></td>
-            <td>
-                <code><a class='link' href='#Axis'>Axis</a></code>
-            </td>
-            <td><p>The range of the position of X.
-The main use of position is from virtual mice like over VNC.</p>
-</td>
-        </tr>
-        <tr id="MouseInputDescriptor.position_y">
-<td><h3 id="MouseInputDescriptor.position_y" class="add-link hide-from-toc">7</h3></td>
-            <td><code>position_y</code></td>
-            <td>
-                <code><a class='link' href='#Axis'>Axis</a></code>
-            </td>
-            <td><p>The range of the position of Y.
-The main use of position is from virtual mice like over VNC.</p>
-</td>
-        </tr>
         <tr id="MouseInputDescriptor.scroll_v">
 <td><h3 id="MouseInputDescriptor.scroll_v" class="add-link hide-from-toc">3</h3></td>
             <td><code>scroll_v</code></td>
@@ -1469,6 +1449,26 @@ The main use of position is from virtual mice like over VNC.</p>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td><p>This is a vector of ids for the mouse buttons.</p>
+</td>
+        </tr>
+        <tr id="MouseInputDescriptor.position_x">
+<td><h3 id="MouseInputDescriptor.position_x" class="add-link hide-from-toc">6</h3></td>
+            <td><code>position_x</code></td>
+            <td>
+                <code><a class='link' href='#Axis'>Axis</a></code>
+            </td>
+            <td><p>The range of the position of X.
+The main use of position is from virtual mice like over VNC.</p>
+</td>
+        </tr>
+        <tr id="MouseInputDescriptor.position_y">
+<td><h3 id="MouseInputDescriptor.position_y" class="add-link hide-from-toc">7</h3></td>
+            <td><code>position_y</code></td>
+            <td>
+                <code><a class='link' href='#Axis'>Axis</a></code>
+            </td>
+            <td><p>The range of the position of Y.
+The main use of position is from virtual mice like over VNC.</p>
 </td>
         </tr>
 </table>
@@ -1502,26 +1502,6 @@ converting it to absolute movement.</p>
             <td><p>Relative Y positional displacement.</p>
 </td>
         </tr>
-        <tr id="MouseInputReport.position_x">
-<td><h3 id="MouseInputReport.position_x" class="add-link hide-from-toc">6</h3></td>
-            <td><code>position_x</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td><p>The position of X.
-The main use of position is from virtual mice like over VNC.</p>
-</td>
-        </tr>
-        <tr id="MouseInputReport.position_y">
-<td><h3 id="MouseInputReport.position_y" class="add-link hide-from-toc">7</h3></td>
-            <td><code>position_y</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td><p>The position of Y.
-The main use of position is from virtual mice like over VNC.</p>
-</td>
-        </tr>
         <tr id="MouseInputReport.scroll_v">
 <td><h3 id="MouseInputReport.scroll_v" class="add-link hide-from-toc">3</h3></td>
             <td><code>scroll_v</code></td>
@@ -1547,6 +1527,26 @@ The main use of position is from virtual mice like over VNC.</p>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td><p>A list of currently pressed buttons.</p>
+</td>
+        </tr>
+        <tr id="MouseInputReport.position_x">
+<td><h3 id="MouseInputReport.position_x" class="add-link hide-from-toc">6</h3></td>
+            <td><code>position_x</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>The position of X.
+The main use of position is from virtual mice like over VNC.</p>
+</td>
+        </tr>
+        <tr id="MouseInputReport.position_y">
+<td><h3 id="MouseInputReport.position_y" class="add-link hide-from-toc">7</h3></td>
+            <td><code>position_y</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>The position of Y.
+The main use of position is from virtual mice like over VNC.</p>
 </td>
         </tr>
 </table>
@@ -1664,6 +1664,15 @@ requested from the sensor, or sent to the sensor.</p>
 supports.</p>
 </td>
         </tr>
+        <tr id="SensorFeatureDescriptor.sensitivity">
+<td><h3 id="SensorFeatureDescriptor.sensitivity" class="add-link hide-from-toc">2</h3></td>
+            <td><code>sensitivity</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
+            </td>
+            <td><p>Sets the sensitivity for the given <code>SensorType</code>.</p>
+</td>
+        </tr>
         <tr id="SensorFeatureDescriptor.supports_reporting_state">
 <td><h3 id="SensorFeatureDescriptor.supports_reporting_state" class="add-link hide-from-toc">3</h3></td>
             <td><code>supports_reporting_state</code></td>
@@ -1672,15 +1681,6 @@ supports.</p>
             </td>
             <td><p>If this is true then SensorFeatureReport supports setting a
 SensorReportingState.</p>
-</td>
-        </tr>
-        <tr id="SensorFeatureDescriptor.sensitivity">
-<td><h3 id="SensorFeatureDescriptor.sensitivity" class="add-link hide-from-toc">2</h3></td>
-            <td><code>sensitivity</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
-            </td>
-            <td><p>Sets the sensitivity for the given <code>SensorType</code>.</p>
 </td>
         </tr>
         <tr id="SensorFeatureDescriptor.threshold_high">
@@ -1742,15 +1742,6 @@ current configuration.</p>
             <td><p>The time between reports sent by the sensor.</p>
 </td>
         </tr>
-        <tr id="SensorFeatureReport.reporting_state">
-<td><h3 id="SensorFeatureReport.reporting_state" class="add-link hide-from-toc">3</h3></td>
-            <td><code>reporting_state</code></td>
-            <td>
-                <code><a class='link' href='#SensorReportingState'>SensorReportingState</a></code>
-            </td>
-            <td><p>This determines when the sensor will send reports.</p>
-</td>
-        </tr>
         <tr id="SensorFeatureReport.sensitivity">
 <td><h3 id="SensorFeatureReport.sensitivity" class="add-link hide-from-toc">2</h3></td>
             <td><code>sensitivity</code></td>
@@ -1759,6 +1750,15 @@ current configuration.</p>
             </td>
             <td><p>The sensitivity for various <code>SensorType</code>. This vector must be given in
 the order of the descriptor's <code>sensitivity</code> vector.</p>
+</td>
+        </tr>
+        <tr id="SensorFeatureReport.reporting_state">
+<td><h3 id="SensorFeatureReport.reporting_state" class="add-link hide-from-toc">3</h3></td>
+            <td><code>reporting_state</code></td>
+            <td>
+                <code><a class='link' href='#SensorReportingState'>SensorReportingState</a></code>
+            </td>
+            <td><p>This determines when the sensor will send reports.</p>
 </td>
         </tr>
         <tr id="SensorFeatureReport.threshold_high">

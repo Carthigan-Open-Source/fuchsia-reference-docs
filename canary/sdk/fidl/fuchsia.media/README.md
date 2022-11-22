@@ -5515,49 +5515,6 @@ changed, but not an error if the same value is repeated.</p>
             </td>
             <td></td>
         </tr>
-        <tr id="EncryptedFormat.">
-<td><h3 id="EncryptedFormat." class="add-link hide-from-toc">7</h3></td>
-            <td><code>RESERVED</code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr>
-        <tr id="EncryptedFormat.scheme">
-<td><h3 id="EncryptedFormat.scheme" class="add-link hide-from-toc">6</h3></td>
-            <td><code>scheme</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p><code>scheme</code> specifies which encryption scheme to use, such as
-<code>fuchsia.media.ENCRYPTION_SCHEME_CENC</code>.
-Usage:</p>
-<ul>
-<li>It is required to be set prior to delivery of input packets.</li>
-<li>Changing the scheme mid-stream is only permitted in some scenarios.
-Once an encrypted scheme is selected for a stream, the scheme may
-only be set to <code>fuchsia.media.ENCRYPTION_SCHEME_UNENCRYPTED</code> or that
-same initial encrypted scheme. The scheme may be set to
-<code>fuchsia.media.ENCRYPTION_SCHEME_UNENCRYPTED</code> at any point.</li>
-</ul>
-</td>
-        </tr>
-        <tr id="EncryptedFormat.key_id">
-<td><h3 id="EncryptedFormat.key_id" class="add-link hide-from-toc">8</h3></td>
-            <td><code>key_id</code></td>
-            <td>
-                <code><a class='link' href='#KeyId'>KeyId</a></code>
-            </td>
-            <td><p><code>key_id</code> identifies the key that should be used for decrypting
-subsequent data.
-Usage:</p>
-<ul>
-<li>It is required to be set prior to delivery of input packets to a
-decryptor.</li>
-<li>This may be changed multiple times during a data stream.</li>
-</ul>
-</td>
-        </tr>
         <tr id="EncryptedFormat.init_vector">
 <td><h3 id="EncryptedFormat.init_vector" class="add-link hide-from-toc">3</h3></td>
             <td><code>init_vector</code></td>
@@ -5603,6 +5560,49 @@ Usage:</p>
 <li>This is not allowed for CENC and CBC1 and required for CENS and CBCS.</li>
 <li>If required, it must be set prior to the delivery of input packets to
 a decryptor.</li>
+<li>This may be changed multiple times during a data stream.</li>
+</ul>
+</td>
+        </tr>
+        <tr id="EncryptedFormat.scheme">
+<td><h3 id="EncryptedFormat.scheme" class="add-link hide-from-toc">6</h3></td>
+            <td><code>scheme</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p><code>scheme</code> specifies which encryption scheme to use, such as
+<code>fuchsia.media.ENCRYPTION_SCHEME_CENC</code>.
+Usage:</p>
+<ul>
+<li>It is required to be set prior to delivery of input packets.</li>
+<li>Changing the scheme mid-stream is only permitted in some scenarios.
+Once an encrypted scheme is selected for a stream, the scheme may
+only be set to <code>fuchsia.media.ENCRYPTION_SCHEME_UNENCRYPTED</code> or that
+same initial encrypted scheme. The scheme may be set to
+<code>fuchsia.media.ENCRYPTION_SCHEME_UNENCRYPTED</code> at any point.</li>
+</ul>
+</td>
+        </tr>
+        <tr id="EncryptedFormat.">
+<td><h3 id="EncryptedFormat." class="add-link hide-from-toc">7</h3></td>
+            <td><code>RESERVED</code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr>
+        <tr id="EncryptedFormat.key_id">
+<td><h3 id="EncryptedFormat.key_id" class="add-link hide-from-toc">8</h3></td>
+            <td><code>key_id</code></td>
+            <td>
+                <code><a class='link' href='#KeyId'>KeyId</a></code>
+            </td>
+            <td><p><code>key_id</code> identifies the key that should be used for decrypting
+subsequent data.
+Usage:</p>
+<ul>
+<li>It is required to be set prior to delivery of input packets to a
+decryptor.</li>
 <li>This may be changed multiple times during a data stream.</li>
 </ul>
 </td>
@@ -6185,14 +6185,6 @@ client nor server ever has a reason to consider the latest version to be
 stale, so there would be no benefit to disallowing even values).</p>
 </td>
         </tr>
-        <tr id="StreamBufferConstraints.single_buffer_mode_allowed">
-<td><h3 id="StreamBufferConstraints.single_buffer_mode_allowed" class="add-link hide-from-toc">12</h3></td>
-            <td><code>single_buffer_mode_allowed</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p><b>DEPRECATED </b>- Ignore. Obsolete.</p></td>
-        </tr>
         <tr id="StreamBufferConstraints.default_settings">
 <td><h3 id="StreamBufferConstraints.default_settings" class="add-link hide-from-toc">2</h3></td>
             <td><code>default_settings</code></td>
@@ -6273,6 +6265,14 @@ stale, so there would be no benefit to disallowing even values).</p>
             </td>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p></td>
         </tr>
+        <tr id="StreamBufferConstraints.single_buffer_mode_allowed">
+<td><h3 id="StreamBufferConstraints.single_buffer_mode_allowed" class="add-link hide-from-toc">12</h3></td>
+            <td><code>single_buffer_mode_allowed</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p><b>DEPRECATED </b>- Ignore. Obsolete.</p></td>
+        </tr>
         <tr id="StreamBufferConstraints.is_physically_contiguous_required">
 <td><h3 id="StreamBufferConstraints.is_physically_contiguous_required" class="add-link hide-from-toc">13</h3></td>
             <td><code>is_physically_contiguous_required</code></td>
@@ -6324,20 +6324,6 @@ sufficiently caught up before the server will generate any more output.</p>
 buffers again using the same buffer_constraints_version_ordinal.</p>
 </td>
         </tr>
-        <tr id="StreamBufferPartialSettings.sysmem_token">
-<td><h3 id="StreamBufferPartialSettings.sysmem_token" class="add-link hide-from-toc">6</h3></td>
-            <td><code>sysmem_token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
-            </td>
-            <td><p>The client end of a BufferCollectionToken channel, which the
-StreamProcessor will use to deliver constraints to sysmem and learn of
-buffers allocated by sysmem.</p>
-<p>The client guarantees that the token is already known to sysmem (via
-BufferCollectionToken.Sync(), BufferCollection.Sync(), or
-BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
-</td>
-        </tr>
         <tr id="StreamBufferPartialSettings.single_buffer_mode">
 <td><h3 id="StreamBufferPartialSettings.single_buffer_mode" class="add-link hide-from-toc">3</h3></td>
             <td><code>single_buffer_mode</code></td>
@@ -6361,6 +6347,20 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
                 <code>uint32</code>
             </td>
             <td><p><b>DEPRECATED </b>- Ignore. Use fuchsia.sysmem.BufferCollection.SetConstraints() </p></td>
+        </tr>
+        <tr id="StreamBufferPartialSettings.sysmem_token">
+<td><h3 id="StreamBufferPartialSettings.sysmem_token" class="add-link hide-from-toc">6</h3></td>
+            <td><code>sysmem_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+            <td><p>The client end of a BufferCollectionToken channel, which the
+StreamProcessor will use to deliver constraints to sysmem and learn of
+buffers allocated by sysmem.</p>
+<p>The client guarantees that the token is already known to sysmem (via
+BufferCollectionToken.Sync(), BufferCollection.Sync(), or
+BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
+</td>
         </tr>
 </table>
 
