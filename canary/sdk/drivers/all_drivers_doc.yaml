@@ -510,19 +510,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Connectivity
-  - Test
-  - Wlan
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: wlanphy-testdev
-  path: //src/connectivity/wlan/drivers/testing
-  short_description: WLAN PHY layer testing driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
   - Wlan
   families:
   - brcmfmac
@@ -2502,36 +2489,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: device-group-driver
-  path: //src/devices/tests/device-group-test/drivers
-  short_description: Driver Framework device group test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: leaf-driver
-  path: //src/devices/tests/device-group-test/drivers
-  short_description: Driver Framework device group test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root-driver
-  path: //src/devices/tests/device-group-test/drivers
-  short_description: Driver Framework device group test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: test-driver
   path: //src/devices/tests/device-watcher
   short_description: Driver Framework device watcher test driver
@@ -2692,6 +2649,36 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
+  name: leaf-driver
+  path: //src/devices/tests/node-group-test/drivers
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: node-group-driver
+  path: //src/devices/tests/node-group-test/drivers
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root-driver
+  path: //src/devices/tests/node-group-test/drivers
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
   name: test-nonbindable
   path: //src/devices/tests/nonbindable
   short_description: Driver Framework nonbindable test driver
@@ -2752,26 +2739,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: device_group
-  path: //src/devices/tests/v2/compat-device-group/device-group
-  short_description: Driver Framework device group test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/v2/compat-device-group/root
-  short_description: Root driver for Compat test
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: leaf
   path: //src/devices/tests/v2/compat-globals/leaf
   short_description: Leaf driver for Compat test
@@ -2784,6 +2751,26 @@ drivers_documentation:
   models: []
   name: root
   path: //src/devices/tests/v2/compat-globals/root
+  short_description: Root driver for Compat test
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: node_group
+  path: //src/devices/tests/v2/compat-node-group/node-group
+  short_description: Driver Framework node group test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/compat-node-group/root
   short_description: Root driver for Compat test
   supported_system_configurations: []
 - areas:
@@ -2873,26 +2860,6 @@ drivers_documentation:
   manufacturer: ''
   models: []
   name: leaf
-  path: //src/devices/tests/v2/device_group
-  short_description: Driver Framework devicegroup integration test leaf driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/v2/device_group
-  short_description: Driver Framework devicegroup integration test root driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: leaf
   path: //src/devices/tests/v2/dynamic_offers
   short_description: Driver Framework dynamic offers integration test leaf driver
   supported_system_configurations: []
@@ -2955,6 +2922,26 @@ drivers_documentation:
   name: v1
   path: //src/devices/tests/v2/interop
   short_description: Driver Framework interop integration test v1 driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: leaf
+  path: //src/devices/tests/v2/node_group
+  short_description: Driver Framework nodegroup integration test leaf driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: root
+  path: //src/devices/tests/v2/node_group
+  short_description: Driver Framework nodegroup integration test root driver
   supported_system_configurations: []
 - areas:
   - DriverFramework
