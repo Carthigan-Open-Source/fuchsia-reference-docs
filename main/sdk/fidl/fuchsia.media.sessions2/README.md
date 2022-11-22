@@ -1327,16 +1327,6 @@ to be MEDIA.</p>
 the duration is assumed to be unknown.</p>
 </td>
         </tr>
-        <tr id="PlayerStatus.is_live">
-<td><h3 id="PlayerStatus.is_live" class="add-link hide-from-toc">8</h3></td>
-            <td><code>is_live</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether the playing media is live (such as television or a live stream).</p>
-<p>If this field is omitted, the value is unchanged. Initially, the value is false.</p>
-</td>
-        </tr>
         <tr id="PlayerStatus.player_state">
 <td><h3 id="PlayerStatus.player_state" class="add-link hide-from-toc">2</h3></td>
             <td><code>player_state</code></td>
@@ -1398,6 +1388,16 @@ the remaining constituent fields are 0.</p>
             <td><p>An error the player may have encountered.</p>
 <p>This field is omitted unless there is an error. Once an error is indicated, it cannot
 be rescinded.</p>
+</td>
+        </tr>
+        <tr id="PlayerStatus.is_live">
+<td><h3 id="PlayerStatus.is_live" class="add-link hide-from-toc">8</h3></td>
+            <td><code>is_live</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the playing media is live (such as television or a live stream).</p>
+<p>If this field is omitted, the value is unchanged. Initially, the value is false.</p>
 </td>
         </tr>
 </table>

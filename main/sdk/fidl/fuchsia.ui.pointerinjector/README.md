@@ -343,15 +343,6 @@ have injected events dispatched to it, regardless of other factors, such
 as surface occlusion by clients inside and outside of |target|.</p>
 </td>
         </tr>
-        <tr id="Config.relative_motion_range">
-<td><h3 id="Config.relative_motion_range" class="add-link hide-from-toc">10</h3></td>
-            <td><code>relative_motion_range</code></td>
-            <td>
-                <code><a class='link' href='#RelativeMotionRange'>RelativeMotionRange</a></code>
-            </td>
-            <td><p>Range of X and Y motion by a mouse device.</p>
-</td>
-        </tr>
         <tr id="Config.scroll_v_range">
 <td><h3 id="Config.scroll_v_range" class="add-link hide-from-toc">7</h3></td>
             <td><code>scroll_v_range</code></td>
@@ -387,6 +378,15 @@ injector can specify [0x2, 0x1, ... ] in this <a class='link' href='#buttons'>bu
 discerning UI client can distinguish between the ground truth (which physical button was
 pressed) versus the desired interpretation (what priority does that physical button have, on
 the current system).</p>
+</td>
+        </tr>
+        <tr id="Config.relative_motion_range">
+<td><h3 id="Config.relative_motion_range" class="add-link hide-from-toc">10</h3></td>
+            <td><code>relative_motion_range</code></td>
+            <td>
+                <code><a class='link' href='#RelativeMotionRange'>RelativeMotionRange</a></code>
+            </td>
+            <td><p>Range of X and Y motion by a mouse device.</p>
 </td>
         </tr>
 </table>
@@ -466,16 +466,6 @@ It is unique only to a specific pointer device.</p>
             <td><p>The position of this event, in the viewport's coordinate system.</p>
 </td>
         </tr>
-        <tr id="PointerSample.relative_motion">
-<td><h3 id="PointerSample.relative_motion" class="add-link hide-from-toc">7</h3></td>
-            <td><code>relative_motion</code></td>
-            <td>
-                <code><a class='link' href='#RelativeMotion'>RelativeMotion</a></code>
-            </td>
-            <td><p>The movement of a mouse, independent of the viewport's coordinate
-system.</p>
-</td>
-        </tr>
         <tr id="PointerSample.scroll_v">
 <td><h3 id="PointerSample.scroll_v" class="add-link hide-from-toc">4</h3></td>
             <td><code>scroll_v</code></td>
@@ -492,6 +482,25 @@ system.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative horizontal scrolling displacement by detent.</p>
+</td>
+        </tr>
+        <tr id="PointerSample.pressed_buttons">
+<td><h3 id="PointerSample.pressed_buttons" class="add-link hide-from-toc">6</h3></td>
+            <td><code>pressed_buttons</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[32]</code>
+            </td>
+            <td><p>Identifiers of currently pressed buttons.</p>
+</td>
+        </tr>
+        <tr id="PointerSample.relative_motion">
+<td><h3 id="PointerSample.relative_motion" class="add-link hide-from-toc">7</h3></td>
+            <td><code>relative_motion</code></td>
+            <td>
+                <code><a class='link' href='#RelativeMotion'>RelativeMotion</a></code>
+            </td>
+            <td><p>The movement of a mouse, independent of the viewport's coordinate
+system.</p>
 </td>
         </tr>
         <tr id="PointerSample.scroll_v_physical_pixel">
@@ -523,15 +532,6 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
             <td><p>Indicated if the scroll event is from a precision scroll device (HI_RES
 mouse or touchpad). Clients may want to play interpolation animations
 on non precision scroll device for smooth scrolling.</p>
-</td>
-        </tr>
-        <tr id="PointerSample.pressed_buttons">
-<td><h3 id="PointerSample.pressed_buttons" class="add-link hide-from-toc">6</h3></td>
-            <td><code>pressed_buttons</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[32]</code>
-            </td>
-            <td><p>Identifiers of currently pressed buttons.</p>
 </td>
         </tr>
 </table>

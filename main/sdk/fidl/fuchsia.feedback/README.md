@@ -704,15 +704,6 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
             <td><p>The name of the program that crashed, e.g., the process or component's name.</p>
 </td>
         </tr>
-        <tr id="CrashReport.program_uptime">
-<td><h3 id="CrashReport.program_uptime" class="add-link hide-from-toc">6</h3></td>
-            <td><code>program_uptime</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-            <td><p>How long the program was running before it crashed.</p>
-</td>
-        </tr>
         <tr id="CrashReport.specific_report">
 <td><h3 id="CrashReport.specific_report" class="add-link hide-from-toc">2</h3></td>
             <td><code>specific_report</code></td>
@@ -759,6 +750,15 @@ same event.</p>
 <p>Unlike the crash signature, crash reports sharing the same ID correspond to different
 crashes, but can be considered as belonging to the same event, e.g., a crash in a low-level
 server causing a crash in a high-level UI widget.</p>
+</td>
+        </tr>
+        <tr id="CrashReport.program_uptime">
+<td><h3 id="CrashReport.program_uptime" class="add-link hide-from-toc">6</h3></td>
+            <td><code>program_uptime</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>How long the program was running before it crashed.</p>
 </td>
         </tr>
         <tr id="CrashReport.crash_signature">

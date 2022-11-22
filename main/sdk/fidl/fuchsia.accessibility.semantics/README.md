@@ -893,6 +893,16 @@ the x, y, and z components.</p>
 <p>TODO(fxb.dev/87181): Deprecate.</p>
 </td>
         </tr>
+        <tr id="Node.container_id">
+<td><h3 id="Node.container_id" class="add-link hide-from-toc">9</h3></td>
+            <td><code>container_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Node ID of the ancestor of this node that is used as the target of |transform|.
+If not present, this is interpreted as this node's parent.</p>
+</td>
+        </tr>
         <tr id="Node.node_to_container_transform">
 <td><h3 id="Node.node_to_container_transform" class="add-link hide-from-toc">10</h3></td>
             <td><code>node_to_container_transform</code></td>
@@ -915,16 +925,6 @@ If <code>container_id</code> is unset, this post-translation will NOT be applied
 [ 0    0    0    1  ]</p>
 <p>where Sx, Sy, and Sz are scale factors and Tx, Ty, Tz are the translation factors for
 the x, y, and z components.</p>
-</td>
-        </tr>
-        <tr id="Node.container_id">
-<td><h3 id="Node.container_id" class="add-link hide-from-toc">9</h3></td>
-            <td><code>container_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Node ID of the ancestor of this node that is used as the target of |transform|.
-If not present, this is interpreted as this node's parent.</p>
 </td>
         </tr>
 </table>
