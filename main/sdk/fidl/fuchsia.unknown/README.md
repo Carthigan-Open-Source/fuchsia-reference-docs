@@ -35,7 +35,7 @@ connection-scoped state, if any.</p>
 
 ## Closeable {#Closeable}
 *Defined in [fuchsia.unknown/unknown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.unknown/unknown.fidl;l=21)*
-<p>Provides a means of synchrnously closing a connection.</p>
+<p>Provides a means of synchronously closing a connection.</p>
 
 
 ### Close {#Closeable.Close}
