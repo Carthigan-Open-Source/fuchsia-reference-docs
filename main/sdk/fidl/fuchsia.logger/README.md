@@ -173,8 +173,8 @@ each batch in order to continue receiving future messages.</p>
 ### Connect {#LogSink.Connect}
 
 <p>Send this socket to be drained.</p>
-<p>See //zircon/system/ulib/syslog/include/lib/syslog/wire_format.h for what is expected to be
-received over the socket.</p>
+<p>See <a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/system/ulib/syslog/include/lib/syslog/wire_format.h">wire_format.h</a>
+for what is expected to be received over the socket.</p>
 
 
 
@@ -194,8 +194,8 @@ received over the socket.</p>
 ### ConnectStructured {#LogSink.ConnectStructured}
 
 <p>Send this socket to be drained, using the structured logs format.</p>
-<p>See //docs/reference/platform-spec/diagnostics/logs-encoding.md for what is expected to be
-received over the socket.</p>
+<p>See <a href="https://fuchsia.dev/fuchsia-src/reference/platform-spec/diagnostics/logs-encoding">Encoding structured records</a>
+for what is expected to be received over the socket.</p>
 
 
 
@@ -341,7 +341,7 @@ Listener would be discarded if the limit is not followed.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>https://fuchsia.dev/fuchsia-src/reference/syscalls/clock_get_monotonic.md</p>
+            <td><p><a href="https://fuchsia.dev/fuchsia-src/reference/syscalls/clock_get_monotonic.md">zx_clock_get_monotonic</a></p>
 </td>
             <td>No default</td>
         </tr>
@@ -358,9 +358,9 @@ Listener would be discarded if the limit is not followed.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>See //zircon/system/ulib/syslog/include/lib/syslog/wire_format.h. As messages
-can be served out of order, this should only be logged if more than last
-count.</p>
+            <td><p>See <a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/system/ulib/syslog/include/lib/syslog/wire_format.h">wire_format.h</a>.
+As messages can be served out of order, this should only be logged if more than
+last count.</p>
 </td>
             <td>No default</td>
         </tr>
