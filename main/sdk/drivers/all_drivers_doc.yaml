@@ -1048,6 +1048,15 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Board
+  families: []
+  manufacturer: nxp
+  models: []
+  name: imx8mmevk
+  path: //src/devices/board/drivers/imx8mmevk
+  short_description: imx8mm-evk board driver
+  supported_system_configurations: []
+- areas:
+  - Board
   - Test
   families: []
   manufacturer: ''
