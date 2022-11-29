@@ -61,7 +61,18 @@ Built-in Commands:
   flutter           Interact with Flutter components on the target.
   fuzz              Start and manage fuzzers.
   input             Config input feature
-  inspect           Query component nodes exposed via the Inspect API
+  inspect           Query component nodes exposed via the Inspect API. 
+
+If you
+                    wish to see the JSON format of Inspect, you must pass
+                    `--machine json` to the `ffx` command. 
+For example to see
+                    the Inspect JSON of all components running in the system,
+                    run: 
+
+```
+ffx --machine json inspect show
+```
   log               Display logs from a target device
   overnet           Interact with the Overnet mesh
   package           Create and publish Fuchsia packages
