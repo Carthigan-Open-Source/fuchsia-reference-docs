@@ -4,7 +4,7 @@
 
 ## fdio_flat_namespace struct {:#fdio_flat_namespace}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#101)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#130)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="kwd">struct</span> <span class="typ">fdio_flat_namespace</span> {
@@ -35,7 +35,7 @@ path[i] is the user-readable name of that element (e.g., "/bin").
 
 ## fdio_ns_bind(…) {:#fdio_ns_bind}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#45)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#74)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_bind</b>(<span class="typ">fdio_ns_t *</span> ns,
@@ -65,7 +65,7 @@ Ownership of `h` is transferred to `ns`: it is closed on error.
 
 ## fdio_ns_bind_fd(…) {:#fdio_ns_bind_fd}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#89)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#118)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_bind_fd</b>(<span class="typ">fdio_ns_t *</span> ns,
@@ -100,9 +100,42 @@ Closing the fd after success does not affect namespace.
     object.
 
 
+## fdio_ns_bind_local(…) {:#fdio_ns_bind_local}
+
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#53)
+
+<pre class="devsite-disable-click-to-copy">
+<span class="typ">zx_status_t</span> <b>fdio_ns_bind_local</b>(<span class="typ">fdio_ns_t *</span> ns,
+                               <span class="typ">const char *</span> path,
+                               <span class="typ">fdio_open_local_func_t</span> on_open,
+                               <span class="typ">void *</span> context);
+</pre>
+
+Create a new local entry within a namespace.
+
+Opening the path will run the given `on_open` with the given `context` to
+populate the file. The callback must set the zxio operations table, and can
+set an internal state inside the provided storage.
+
+The path must be an absolute path like "/x/y/z". It is relative to the root
+of the namespace.
+
+### Errors
+
+  * `ZX_ERR_BAD_STATE`: Namespace is already in use and immutable.
+
+  * `ZX_ERR_ALREADY_EXISTS`: There is already a mounted directory there.
+
+  * `ZX_ERR_NOT_SUPPORTED`: `path` would shadow a mounted directory.
+
+  * `ZX_ERR_INVALID_ARGS`: `path` is null or is not an absolute path.
+
+  * `ZX_ERR_BAD_PATH`: `path` is not a valid path.
+
+
 ## fdio_ns_chdir(…) {:#fdio_ns_chdir}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#95)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#124)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_chdir</b>(<span class="typ">fdio_ns_t *</span> ns);
@@ -113,7 +146,7 @@ Changes the current directory to "/" in the provided namespace.
 
 ## fdio_ns_connect(…) {:#fdio_ns_connect}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#126)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#155)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_connect</b>(<span class="typ">fdio_ns_t *</span> ns,
@@ -129,7 +162,7 @@ starting with "/".
 
 ## fdio_ns_create(…) {:#fdio_ns_create}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#18)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#20)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_create</b>(<span class="typ">fdio_ns_t **</span> out);
@@ -140,7 +173,7 @@ Create a new, empty namespace
 
 ## fdio_ns_destroy(…) {:#fdio_ns_destroy}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#25)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#27)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_destroy</b>(<span class="typ">fdio_ns_t *</span> ns);
@@ -155,7 +188,7 @@ This function always returns `ZX_OK`.
 
 ## fdio_ns_export(…) {:#fdio_ns_export}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#120)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#149)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_export</b>(<span class="typ">fdio_ns_t *</span> ns,
@@ -171,7 +204,7 @@ The whole data structure can be released with fdio_ns_free_flat_ns().
 
 ## fdio_ns_export_root(…) {:#fdio_ns_export_root}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#121)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#150)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_export_root</b>(<span class="typ">fdio_flat_namespace_t **</span> out);
@@ -180,7 +213,7 @@ The whole data structure can be released with fdio_ns_free_flat_ns().
 
 ## fdio_ns_free_flat_ns(…) {:#fdio_ns_free_flat_ns}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#178)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#207)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">void</span> <b>fdio_ns_free_flat_ns</b>(<span class="typ">fdio_flat_namespace_t *</span> ns);
@@ -193,7 +226,7 @@ Closes all handles contained within `ns`.
 
 ## fdio_ns_get_installed(…) {:#fdio_ns_get_installed}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#98)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#127)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_get_installed</b>(<span class="typ">fdio_ns_t **</span> ns);
@@ -204,7 +237,7 @@ Retrieve the fdio "global" namespace (if any).
 
 ## fdio_ns_is_bound(…) {:#fdio_ns_is_bound}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#62)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#91)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">bool</span> <b>fdio_ns_is_bound</b>(<span class="typ">fdio_ns_t *</span> ns,
@@ -216,7 +249,7 @@ Whether `path` is bound to a remote directory in `ns`.
 
 ## fdio_ns_open(…) {:#fdio_ns_open}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#151)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#180)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_open</b>(<span class="typ">fdio_ns_t *</span> ns,
@@ -249,7 +282,7 @@ exists.
 
 ## fdio_ns_opendir(…) {:#fdio_ns_opendir}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#92)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#121)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">int</span> <b>fdio_ns_opendir</b>(<span class="typ">fdio_ns_t *</span> ns);
@@ -260,7 +293,7 @@ Opens the root directory of the namespace as a file descriptor
 
 ## fdio_ns_service_connect(…) {:#fdio_ns_service_connect}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#172)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#201)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_service_connect</b>(<span class="typ">fdio_ns_t *</span> ns,
@@ -290,7 +323,7 @@ exists.
 
 ## fdio_ns_unbind(…) {:#fdio_ns_unbind}
 
-[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#59)
+[Declaration source code](https://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/lib/fdio/include/lib/fdio/namespace.h#88)
 
 <pre class="devsite-disable-click-to-copy">
 <span class="typ">zx_status_t</span> <b>fdio_ns_unbind</b>(<span class="typ">fdio_ns_t *</span> ns,

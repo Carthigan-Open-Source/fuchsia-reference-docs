@@ -203,6 +203,7 @@ other processes:
   - [fdio_handle_fd(…)](io.h.md#fdio_handle_fd)
   - [fdio_ns_bind(…)](namespace.h.md#fdio_ns_bind)
   - [fdio_ns_bind_fd(…)](namespace.h.md#fdio_ns_bind_fd)
+  - [fdio_ns_bind_local(…)](namespace.h.md#fdio_ns_bind_local)
   - [fdio_ns_chdir(…)](namespace.h.md#fdio_ns_chdir)
   - [fdio_ns_connect(…)](namespace.h.md#fdio_ns_connect)
   - [fdio_ns_create(…)](namespace.h.md#fdio_ns_create)
