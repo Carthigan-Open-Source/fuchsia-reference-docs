@@ -9,7 +9,7 @@
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=81)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=83)*
 <p>These are the original interfaces, which are being used for compatibility.
 The names are preserved from the ones in camera.h for porting ease.</p>
 
@@ -284,7 +284,7 @@ a device in GetFormats, GetStream and GetStreamAndBufferCollection.</p>
 </table>
 
 ## Stream {#Stream}
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=112)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=114)*
 
 
 ### OnFrameAvailable {#Stream.OnFrameAvailable}
@@ -418,7 +418,7 @@ simultaneously.</p>
 </table>
 
 ### FrameAvailableEvent  {#FrameAvailableEvent data-text="FrameAvailableEvent"}
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=57)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=59)*
 <p>Sent by the driver to the client when a frame is available for processing,
 or an error occurred.</p>
 
@@ -453,7 +453,7 @@ or an error occurred.</p>
 </table>
 
 ### FrameRate  {#FrameRate data-text="FrameRate"}
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=67)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=69)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -489,10 +489,19 @@ or an error occurred.</p>
             <td></td>
             <td>No default</td>
         </tr>
+        <tr id="Metadata.data_size">
+            <td><code>data_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### VideoFormat  {#VideoFormat data-text="VideoFormat"}
-*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=73)*
+*Defined in [fuchsia.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera/camera.fidl;l=75)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
