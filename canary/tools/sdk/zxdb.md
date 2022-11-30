@@ -61,6 +61,10 @@ Options
       Starts the debug adapter that serves debug adapter protocol.
       This is useful for connecting the debugger with an IDE.
 
+  --execute=<command>
+  -e <command>
+      Execute one zxdb command. Multiple commands will be executed sequentially.
+
   --help
   -h
       Prints all command-line switches.
@@ -75,11 +79,6 @@ Options
   -n
       Disables automatically attaching to all processes found in Process Limbo
       upon successful connection.
-
-  --run=<program>
-  -r <program>
-      Attempts to run a binary in the target system. The debugger must be
-      already connected to the debug_agent (use with -c).
 
   --script-file=<file>
   -S <file>
