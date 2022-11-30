@@ -495,7 +495,7 @@ goldfish Buffer or ColorBuffer.</p>
 </table>
 
 ## Pipe {#Pipe}
-*Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl;l=31)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl;l=30)*
 
 
 ### DoCall {#Pipe.DoCall}
@@ -742,8 +742,7 @@ Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not writable.</p>
 
 <p>Open pipe. A protocol request <code>pipe_request</code> provides an interface
 to the pipe. Multiple pipes can be opened for a single device.
-Closing the device connection will also close all pipe connections.
-TODO(fxbug.dev/6547): Unify <code>device</code> and <code>pipe</code>.</p>
+Closing the device connection will also close all pipe connections.</p>
 
 
 
