@@ -1660,9 +1660,7 @@ Type: <code>uint8</code>
             </td>
             <td><p>Minimum frequency guaranteed to be emitted by (or captured in) this channel, in Hz. Optional.
 If both <code>min_frequency</code> and <code>max_frequency</code> are not included, then this channel is assumed
-to cover the full frequency range of this device.
-TODO(fxbug.dev/81743): Define expectations beyond these min/max limits and enable drivers
-to express tolerances related to this.</p>
+to cover the full frequency range of this device.</p>
 </td>
         </tr>
         <tr id="ChannelAttributes.max_frequency">
@@ -1673,9 +1671,7 @@ to express tolerances related to this.</p>
             </td>
             <td><p>Maximum frequency guaranteed to be emitted by (or captured in) this channel, in Hz. Optional.
 If both <code>min_frequency</code> and <code>max_frequency</code> are not included, then this channel is assumed
-to cover the full frequency range of this device.
-TODO(fxbug.dev/81743): Define expectations beyond these min/max limits and enable drivers
-to express tolerances related to this.</p>
+to cover the full frequency range of this device.</p>
 </td>
         </tr>
 </table>
