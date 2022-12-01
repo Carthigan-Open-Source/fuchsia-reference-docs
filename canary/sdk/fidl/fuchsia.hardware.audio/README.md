@@ -717,8 +717,10 @@ For input channels, it is not required that the driver zero-out inactive channel
 <p>Start the ring buffer. The <code>start_time</code> value (in the CLOCK_MONOTONIC timeline) indicates
 when position began moving, starting at the beginning of the ring buffer.
 external_delay impact should not be incorporated into 'start_time'.
-If <code>SetActiveChannels</code> is not called before <code>Start</code>, then by default all channels will be
-active.</p>
+If <code>Start</code> is called before <code>SetActiveChannels</code>, then by default all channels are active.
+If <code>Start</code> is called before <code>GetVmo</code>, the channel must be closed with <code>ZX_ERR_BAD_STATE</code>.
+If <code>Start</code> is called while this RingBuffer is already started, the channel must be closed
+with an error <code>ZX_ERR_BAD_STATE</code> returned.</p>
 
 
 
@@ -742,7 +744,8 @@ active.</p>
 ### Stop {#RingBuffer.Stop}
 
 <p>Stop the ring buffer. Once this call's response is received, no further position
-notifications will be sent until <code>Start</code> is called again.</p>
+notifications will be sent until <code>Start</code> is called again.
+If <code>Stop</code> is called before <code>GetVmo</code>, the channel must be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 
@@ -1432,7 +1435,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Response data-text="RingBuffer_GetVmo_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=179)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=183)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1455,7 +1458,7 @@ No delays indicated in <code>DelayInfo</code> should be incorporated.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Response  {#RingBuffer_SetActiveChannels_Response data-text="RingBuffer_SetActiveChannels_Response"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=224)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=231)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
@@ -1657,9 +1660,7 @@ Type: <code>uint8</code>
             </td>
             <td><p>Minimum frequency guaranteed to be emitted by (or captured in) this channel, in Hz. Optional.
 If both <code>min_frequency</code> and <code>max_frequency</code> are not included, then this channel is assumed
-to cover the full frequency range of this device.
-TODO(fxbug.dev/81743): Define expectations beyond these min/max limits and enable drivers
-to express tolerances related to this.</p>
+to cover the full frequency range of this device.</p>
 </td>
         </tr>
         <tr id="ChannelAttributes.max_frequency">
@@ -1670,9 +1671,7 @@ to express tolerances related to this.</p>
             </td>
             <td><p>Maximum frequency guaranteed to be emitted by (or captured in) this channel, in Hz. Optional.
 If both <code>min_frequency</code> and <code>max_frequency</code> are not included, then this channel is assumed
-to cover the full frequency range of this device.
-TODO(fxbug.dev/81743): Define expectations beyond these min/max limits and enable drivers
-to express tolerances related to this.</p>
+to cover the full frequency range of this device.</p>
 </td>
         </tr>
 </table>
@@ -2378,7 +2377,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_GetVmo_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RingBuffer_GetVmo_Result data-text="RingBuffer_GetVmo_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=179)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=183)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_GetVmo_Result.response">
@@ -2400,7 +2399,7 @@ notification updates to recover the hardware's clock.</p>
 </table>
 
 ### RingBuffer_SetActiveChannels_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#RingBuffer_SetActiveChannels_Result data-text="RingBuffer_SetActiveChannels_Result"}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=224)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=231)*
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="RingBuffer_SetActiveChannels_Result.response">
