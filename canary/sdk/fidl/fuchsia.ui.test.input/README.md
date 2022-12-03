@@ -183,7 +183,7 @@ fixture).</p>
 
 
 ## Registry {#Registry}
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=12)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=39)*
 <p>*** This protocol must not be used in production. ***</p>
 <p>Enables clients to register fake input devices, which can be used to
 inject input events directly into Input Pipeline.</p>
@@ -331,10 +331,8 @@ fixture).</p>
 
 
 ## TouchScreen {#TouchScreen}
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=16)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=13)*
 <p>A tool to inject touch events into Input Pipeline.</p>
-<p>NOTE: The fake touch screen's logical coordinate space spans [-1000, 1000] on
-both the x and y axes.</p>
 <p>Please extend as necessary.</p>
 
 
@@ -393,6 +391,42 @@ time required to inject a single event.</p>
 
 
 ## **ENUMS**
+
+### CoordinateUnit [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#CoordinateUnit data-text="CoordinateUnit"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=10)*
+<p>Indicates the units used to specify spatial event parameters (unless otherwise
+noted).</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="CoordinateUnit.DEFAULT">
+<td><h3 id="CoordinateUnit.DEFAULT" class="add-link hide-from-toc">DEFAULT</h3></td>
+            <td><code>0</code></td>
+            <td><p>The physical display is mapped to a coordinate space spanning [-1000, 1000]
+on both the x and y axes, where positive x extends rightward and positive y
+extends downward.</p>
+<p>Example: (500, -500) in the default coordinate space maps to the center of
+the top-right quadrant of the physical display.</p>
+</td>
+        </tr>
+        <tr id="CoordinateUnit.PHYSICAL_PIXELS">
+<td><h3 id="CoordinateUnit.PHYSICAL_PIXELS" class="add-link hide-from-toc">PHYSICAL_PIXELS</h3></td>
+            <td><code>1</code></td>
+            <td><p>The physical display is mapped to a coordinate space spanning (0, 0) -
+(dispaly width, display height), where positive x extends rightward and
+positive y extends downward.</p>
+<p>Test writers should use <code>fuchsia.ui.display.singleton.Info</code> to retrieve
+the physical dimensions of the display.</p>
+<p>Note that this space matches both the size AND orientation of the physical
+display, so it will NOT mirror any rotations applied to the scene graph.</p>
+<p>In general, test writers should NOT assume that a particular view's logical
+coordinate space matches the physical coordinate space.</p>
+</td>
+        </tr>
+</table>
 
 ### MouseButton [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#MouseButton data-text="MouseButton"}
 Type: <code>uint32</code>
@@ -699,7 +733,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterKeyboardRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterKeyboardRequest data-text="RegistryRegisterKeyboardRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=49)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=80)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -716,7 +750,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMediaButtonsDeviceRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMediaButtonsDeviceRequest data-text="RegistryRegisterMediaButtonsDeviceRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=36)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=67)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -733,7 +767,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterMouseRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterMouseRequest data-text="RegistryRegisterMouseRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=62)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=93)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -750,7 +784,7 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
 ### RegistryRegisterTouchScreenRequest [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#RegistryRegisterTouchScreenRequest data-text="RegistryRegisterTouchScreenRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=23)*
+*Defined in [fuchsia.ui.test.input/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/registry.fidl;l=50)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -761,6 +795,16 @@ is computed with accelerator, detent / mm to pixel ratio, etc.</p>
                 <code>server_end&lt;<a class='link' href='#TouchScreen'>TouchScreen</a>&gt;</code>
             </td>
             <td></td>
+        </tr>
+        <tr id="RegistryRegisterTouchScreenRequest.coordinate_unit">
+<td><h3 id="RegistryRegisterTouchScreenRequest.coordinate_unit" class="add-link hide-from-toc">2</h3></td>
+            <td><code>coordinate_unit</code></td>
+            <td>
+                <code><a class='link' href='#CoordinateUnit'>CoordinateUnit</a></code>
+            </td>
+            <td><p>Indicates the coordinate space in which to describe touch events.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
         </tr>
 </table>
 
@@ -825,7 +869,7 @@ listener are free to agree on an arbitrary value.</p>
 ### TouchScreenSimulateSwipeRequest  {#TouchScreenSimulateSwipeRequest data-text="TouchScreenSimulateSwipeRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=33)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=31)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -835,7 +879,8 @@ listener are free to agree on an arbitrary value.</p>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Vec'>Vec</a></code>
             </td>
-            <td><p>Starting location of the swipe, in the input device's logical coordinate space.</p>
+            <td><p>Starting location of the swipe, in the coordinate units specified during
+registration.</p>
 </td>
         </tr>
         <tr id="TouchScreenSimulateSwipeRequest.end_location">
@@ -844,7 +889,8 @@ listener are free to agree on an arbitrary value.</p>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Vec'>Vec</a></code>
             </td>
-            <td><p>End location of the swipe, in the input device's logical coordinate space.</p>
+            <td><p>End location of the swipe, in the coordinate units specified during
+registration.</p>
 </td>
         </tr>
         <tr id="TouchScreenSimulateSwipeRequest.move_event_count">
@@ -861,7 +907,7 @@ listener are free to agree on an arbitrary value.</p>
 ### TouchScreenSimulateTapRequest  {#TouchScreenSimulateTapRequest data-text="TouchScreenSimulateTapRequest"}
 
 
-*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=18)*
+*Defined in [fuchsia.ui.test.input/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.test.input/touch.fidl;l=15)*
 
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
@@ -871,7 +917,8 @@ listener are free to agree on an arbitrary value.</p>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Vec'>Vec</a></code>
             </td>
-            <td><p>Location of the tap event, in the input device's logical coordinate space.</p>
+            <td><p>Location of the tap event, in the coordinate units specified during
+registration.</p>
 </td>
         </tr>
 </table>

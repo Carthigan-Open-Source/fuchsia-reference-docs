@@ -1349,7 +1349,7 @@ For more detailed information see
 ### PcmFormat  {#PcmFormat data-text="PcmFormat"}
 *Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=102)*
 <p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
-which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_channel</code>.
+which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>.
 bytes. For more detailed information see
 <a href="https://fuchsia.dev/fuchsia-src/concepts/drivers/driver_architectures/audio_drivers/audio_streaming">Audio Driver Streaming Interface</a>.</p>
 
@@ -1966,7 +1966,7 @@ Required.</p>
                 <code>vector&lt;uint8&gt;[8]</code>
             </td>
             <td><p>Vector of possible number of bits in a sample in ascending order, must be equal or smaller
-than <code>bytes_per_channel</code> for samples to fit. If smaller, bits are left justified, and any
+than <code>bytes_per_sample</code> for samples to fit. If smaller, bits are left justified, and any
 additional bits will be ignored. Required.</p>
 </td>
         </tr>
