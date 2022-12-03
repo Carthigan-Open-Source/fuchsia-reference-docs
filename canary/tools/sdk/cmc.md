@@ -121,35 +121,35 @@ __OPTIONS:__
         --config-package-path <config_package_path>
             path within the component's package at which its configuration will be available
 
-    -d, --depfile <depfile>                                                         
+    -d, --depfile <depfile>                                        
             depfile for includes
             
             If specified, include paths will be listed here, delimited by newlines.
-        --experimental-force-runner <experimental_force_runner>
+        --experimental-force-runner <experimental_force_runner>    
             override runner to this value in resulting CML
             
             If specified, the program.runner field will be set to this value. This option is EXPERIMENTAL and subject to
             removal without warning.
-        --experimental-must-offer-protocol <experimental_must_offer_protocol>...
-            protocols to verify that all children and collections are offered
-            
-            If specified, for each offer named, cmc will require that all children or collections in `files` have been
-            offered a capability named for the offer specified.  This can be used to help find missing offers of
-            important capabilities, like fuchsia.logger.LogSink
-        --experimental-must-use-protocol <experimental_must_use_protocol>...
-            protocols to verify that all children and collections are used
-            
-            If specified, for each offer named, cmc will require that the offer is in a use block. This can be used to
-            help find missing usages of important capabilities, like fuchsia.logger.LogSink
     -f, --features <features>...
             The set of non-standard features to compile with. Only applies to CML files.
 
-    -p, --includepath <includepath>...
+    -p, --includepath <includepath>...                             
             base paths for resolving includes [default: ]
 
     -r, --includeroot <includeroot>
             base path for resolving include paths that start with "//" [default: ]
 
+        --must-offer-protocol <must_offer_protocol>...
+            protocols to verify that all children and collections are offered
+            
+            If specified, for each offer named, cmc will require that all children or collections in `files` have been
+            offered a capability named for the offer specified.  This can be used to help find missing offers of
+            important capabilities, like fuchsia.logger.LogSink
+        --must-use-protocol <must_use_protocol>...
+            protocols to verify that all children and collections are used
+            
+            If specified, for each offer named, cmc will require that the offer is in a use block. This can be used to
+            help find missing usages of important capabilities, like fuchsia.logger.LogSink
     -o, --output <output>
             file to write the formatted results to, will print to stdout if not provided
 
@@ -326,20 +326,20 @@ __OPTIONS:__
 
 ```none {: style="white-space: break-spaces;" .devsite-disable-click-to-copy}
 
-        --experimental-must-offer-protocol <experimental_must_offer_protocol>...
-            protocols to verify that all children and collections are offered
-            
-            If specified, for each offer named, cmc will require that all children or collections in `files` have been
-            offered a capability named for the offer specified.  This can be used to help find missing offers of
-            important capabilities, like fuchsia.logger.LogSink
-        --experimental-must-use-protocol <experimental_must_use_protocol>...
-            protocols to verify that all children and collections are used
-            
-            If specified, for each offer named, cmc will require that the offer is in a use block. This can be used to
-            help find missing usages of important capabilities, like fuchsia.logger.LogSink
         --extra_schema <extra_schemas>...
             extra JSON schema files to additionally validate against. A custom error message - to be displayed if the
             schema fails to validate - can be specified by adding a ':' separator and the message after the path.
+        --must-offer-protocol <must_offer_protocol>...
+            verifies that all children and collections are offered the given protocols
+            
+            If specified, for each protocol named, cmc will require that all children or collections in `files` have
+            been offered the given protocol. This can be used to help find missing offers of capabilities like
+            `fuchsia.logger.LogSink`
+        --must-use-protocol <must_use_protocol>...        
+            verifies that components use the given protocols
+            
+            If specified, for each protocol named, cmc will require that each component in `files` uses the given
+            protocol. This can be used to help find missing usages of capabilities like `fuchsia.logger.LogSink`
 
 ARGS:
     <FILE>...    
