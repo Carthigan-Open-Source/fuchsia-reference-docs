@@ -149,9 +149,6 @@ toc:
   - title: fuchsia.hardware.audio.signalprocessing
     path: /reference/fidl/fuchsia.hardware.audio.signalprocessing
     version_added: "7"
-  - title: fuchsia.hardware.goldfish
-    path: /reference/fidl/fuchsia.hardware.goldfish
-    version_added: "7"
   - title: fuchsia.hardware.light
     path: /reference/fidl/fuchsia.hardware.light
     version_added: "7"
