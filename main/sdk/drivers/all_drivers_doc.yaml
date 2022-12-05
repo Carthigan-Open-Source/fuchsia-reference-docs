@@ -181,6 +181,17 @@ drivers_documentation:
 - areas:
   - Bluetooth
   - Connectivity
+  families: []
+  manufacturer: Marvell
+  models:
+  - 88W8987
+  name: bt-hci-marvell
+  path: //src/connectivity/bluetooth/hci/vendor/marvell
+  short_description: Marvell Bluetooth HCI driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
   - Test
   families:
   - generic
