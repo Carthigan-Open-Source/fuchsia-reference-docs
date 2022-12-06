@@ -181,6 +181,17 @@ drivers_documentation:
 - areas:
   - Bluetooth
   - Connectivity
+  families: []
+  manufacturer: Marvell
+  models:
+  - 88W8987
+  name: bt-hci-marvell
+  path: //src/connectivity/bluetooth/hci/vendor/marvell
+  short_description: Marvell Bluetooth HCI driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
   - Test
   families:
   - generic
@@ -1700,16 +1711,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: compat_v1_child_device_instance_test
-  path: //src/devices/misc/drivers/compat
-  short_description: Driver Framework DFv2 Instance test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: compat_v1_client_remote_test
   path: //src/devices/misc/drivers/compat
   short_description: Driver framework DFv1 client remote test driver
@@ -2443,16 +2444,6 @@ drivers_documentation:
   name: ddk-firmware-test-driver
   path: //src/devices/tests/ddk-firmware-test
   short_description: Driver Framework firmware test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: ddk-instance-lifecycle-test-driver
-  path: //src/devices/tests/ddk-instance-lifecycle-test
-  short_description: Driver Framework instance lifecycle test driver
   supported_system_configurations: []
 - areas:
   - DriverFramework
