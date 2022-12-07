@@ -388,19 +388,6 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: virtio_ethernet
-  path: //src/connectivity/ethernet/drivers/virtio
-  short_description: PCI Virtio ethernet driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: virtio_netdevice
   path: //src/connectivity/ethernet/drivers/virtio
   short_description: PCI Virtio ethernet driver
