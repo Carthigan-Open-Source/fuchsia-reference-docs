@@ -388,19 +388,6 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: virtio_ethernet
-  path: //src/connectivity/ethernet/drivers/virtio
-  short_description: PCI Virtio ethernet driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: virtio_netdevice
   path: //src/connectivity/ethernet/drivers/virtio
   short_description: PCI Virtio ethernet driver
@@ -1135,15 +1122,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: luis-factory-rndis
-  path: //src/devices/board/drivers/sherlock
-  short_description: Luis factory RNDIS board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
   name: sherlock
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock board driver
@@ -1165,15 +1143,6 @@ drivers_documentation:
   name: sherlock-factory
   path: //src/devices/board/drivers/sherlock
   short_description: Sherlock factory board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
-  name: sherlock-factory-rndis
-  path: //src/devices/board/drivers/sherlock
-  short_description: Sherlock factory RNDIS board driver
   supported_system_configurations: []
 - areas:
   - Board
