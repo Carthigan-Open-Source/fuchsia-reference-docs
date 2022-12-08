@@ -8,6 +8,7 @@ usage: fx update-3p-owners  [--num-threads N]
                             [--integration-manifest FILE]
                             [--skip-rustc-3p-update]
                             [--skip-existing]
+                            [--dry-run]
 
 Updates OWNERS files for projects, based on gn target references. For any
 given project, the tool adds as owners the owners of the projects that depend
@@ -30,6 +31,8 @@ Arguments:
 --skip-rustc-3p-update:        skip updating rustc_library and rustc_binary
                                third_party dependencies.
 
+--dry-run:                     print the generated content without creating
+                               OWNERS files.
 
 See https://fuchsia.dev/fuchsia-src/development/languages/rust/third_party.md
 for more details.
