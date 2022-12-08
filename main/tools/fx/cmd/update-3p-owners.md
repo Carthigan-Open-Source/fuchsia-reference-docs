@@ -6,6 +6,7 @@ updates OWNERS files for third\_party dependencies
 usage: fx update-3p-owners  [--num-threads N]
                             [--rust-metadata FILE]
                             [--integration-manifest FILE]
+                            [--path PROJECT_PATH]
                             [--skip-rustc-3p-update]
                             [--skip-existing]
                             [--dry-run]
@@ -27,6 +28,9 @@ Arguments:
 --skip-existing:               only generate OWNERS files for projects
                                missing owners; does not update existing
                                OWNERS files.
+
+--path PROJECT_PATH:           update OWNERS for the projects in the
+                               specified path; accepts wildcard.
 
 --skip-rustc-3p-update:        skip updating rustc_library and rustc_binary
                                third_party dependencies.
