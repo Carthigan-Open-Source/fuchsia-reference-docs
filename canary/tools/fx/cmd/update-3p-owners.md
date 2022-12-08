@@ -4,34 +4,39 @@ updates OWNERS files for third\_party dependencies
 
 ```none
 usage: fx update-3p-owners  [--num-threads N]
-                            [--rust-only | --integration-only]
+                            [--rust-metadata FILE]
+                            [--integration-manifest FILE]
+                            [--path PROJECT_PATH]
                             [--skip-rustc-3p-update]
                             [--skip-existing]
+                            [--dry-run]
 
 Updates OWNERS files for projects, based on gn target references. For any
 given project, the tool adds as owners the owners of the projects that depend
 on that project.
 
-By default, the tool updates OWNERS for:
-  - third_party/rust_crates/vendor/*, for Rust crates specified in
-    third_party/rust_crates/Cargo.toml
-  - integration third party projects specified in
-    integration/third_party/flower.
 
 Arguments:
---num-threads N:           run on N threads.
+--num-threads N:               run on N threads.
 
---rust-only:               update OWNERS files only for Rust crates,
-                           specified in third_party/rust_crates/Cargo.toml.
+--rust-metadata FILE:          update OWNERS for the projects specified in
+                               the rust metadata JSON FILE.
 
---integration-only:        update OWNERS files only for projects specified
-                           in integration/third_party/flower.
+--integration-manifest FILE:   update OWNERS for the projects specified in
+                               the integration manifest XML FILE.
 
---skip-existing:           only generate OWNERS files for projects missing
-                           owners; does not update existing OWNERS files.
+--skip-existing:               only generate OWNERS files for projects
+                               missing owners; does not update existing
+                               OWNERS files.
 
---skip-rustc-3p-update:    skip updating rustc_library and rustc_binary
-                           third_party dependencies.
+--path PROJECT_PATH:           update OWNERS for the projects in the
+                               specified path; accepts wildcard.
+
+--skip-rustc-3p-update:        skip updating rustc_library and rustc_binary
+                               third_party dependencies.
+
+--dry-run:                     print the generated content without creating
+                               OWNERS files.
 
 See https://fuchsia.dev/fuchsia-src/development/languages/rust/third_party.md
 for more details.
