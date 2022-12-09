@@ -1800,9 +1800,7 @@ unspecified.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>The driver's best estimate of the delay internal to the hardware it abstracts for
-the chosen format. If not included <code>internal_delay</code> is unknown. If unknown, the
-client may treat <code>internal_delay</code> as it chooses, e.g. may autodetect it, consider
-it zero, consider it a large number, etc.</p>
+the chosen format.</p>
 <p><code>internal_delay</code> must be taken into account by the client when determining either
 the minimum lead time requirement (for playback) or the minimum capture delay (for
 capture).</p>
@@ -1818,6 +1816,7 @@ to fill the FIFO buffer; when producing capture data, samples are first held in 
 buffer before they are committed it to main system memory.
 In these cases <code>internal_delay</code> can be calculated based on the rate, frame size and the size
 of a hardware FIFO block.</p>
+<p>Required.</p>
 </td>
         </tr>
         <tr id="DelayInfo.external_delay">
