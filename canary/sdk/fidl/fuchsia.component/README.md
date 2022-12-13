@@ -53,6 +53,51 @@ no more children.</p>
         </tr>
 </table>
 
+## EventStream {#EventStream}
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=193)*
+<p>Listener for events on the component hierarchy.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+
+### GetNext {#EventStream.GetNext}
+
+
+
+
+#### Request {#EventStream.GetNext_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#EventStream.GetNext_Response}
+
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+        <tr>
+            <td><code>events</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;</code>
+            </td>
+        </tr>
+</table>
+
+### WaitForReady {#EventStream.WaitForReady}
+
+<p>Returns immediately. Used to indicate that the FIDL connection
+completed. This is needed for non-static streams to verify
+that subscribe has completed before components are started.</p>
+
+
+
+#### Request {#EventStream.WaitForReady_Request}
+
+&lt;EMPTY&gt;
+
+
+#### Response {#EventStream.WaitForReady_Response}
+
+&lt;EMPTY&gt;
+
 ## Realm {#Realm}
 *Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=33)*
 <p>A protocol used by a component instance to manage its own realm, such as for
@@ -379,8 +424,112 @@ or one of the handles provided to the call had insufficient rights.</p>
         </tr>
 </table>
 
+### EventType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#EventType data-text="EventType"}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=23)*
+<p>These EventTypes are used for the EventStream protocol.
+They are FIDL versions of the EventType enum in hooks.rs and have
+the same meaning.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr>
+        <tr id="EventType.CAPABILITY_REQUESTED">
+<td><h3 id="EventType.CAPABILITY_REQUESTED" class="add-link hide-from-toc">CAPABILITY_REQUESTED</h3></td>
+            <td><code>1</code></td>
+            <td><p>A capability provided by this component has been requested. The event
+payload carries the request channel.</p>
+</td>
+        </tr>
+        <tr id="EventType.DIRECTORY_READY">
+<td><h3 id="EventType.DIRECTORY_READY" class="add-link hide-from-toc">DIRECTORY_READY</h3></td>
+            <td><code>2</code></td>
+            <td><p>A directory exposed to the framework by a component is available.</p>
+</td>
+        </tr>
+        <tr id="EventType.DISCOVERED">
+<td><h3 id="EventType.DISCOVERED" class="add-link hide-from-toc">DISCOVERED</h3></td>
+            <td><code>3</code></td>
+            <td><p>A component instance was discovered. This is the first stage in the lifecycle
+of components. Dispatched for dynamic children when they're created, for static
+children when their parent is resolved, and for the root when the component manager
+starts.</p>
+</td>
+        </tr>
+        <tr id="EventType.DESTROYED">
+<td><h3 id="EventType.DESTROYED" class="add-link hide-from-toc">DESTROYED</h3></td>
+            <td><code>4</code></td>
+            <td><p>The instance is destroyed and no longer exists.</p>
+</td>
+        </tr>
+        <tr id="EventType.RESOLVED">
+<td><h3 id="EventType.RESOLVED" class="add-link hide-from-toc">RESOLVED</h3></td>
+            <td><code>5</code></td>
+            <td><p>An instance's declaration was resolved successfully for the first time.</p>
+</td>
+        </tr>
+        <tr id="EventType.STARTED">
+<td><h3 id="EventType.STARTED" class="add-link hide-from-toc">STARTED</h3></td>
+            <td><code>6</code></td>
+            <td><p>This instance has started, according to component manager. However, if this is an
+executable component, the runner has further work to do to launch the component.</p>
+</td>
+        </tr>
+        <tr id="EventType.STOPPED">
+<td><h3 id="EventType.STOPPED" class="add-link hide-from-toc">STOPPED</h3></td>
+            <td><code>7</code></td>
+            <td><p>An instance was stopped successfully.</p>
+</td>
+        </tr>
+        <tr id="EventType.DEBUG_STARTED">
+<td><h3 id="EventType.DEBUG_STARTED" class="add-link hide-from-toc">DEBUG_STARTED</h3></td>
+            <td><code>8</code></td>
+            <td><p>Similar to STARTED, except the payload will carry an eventpair that the subscriber
+could use to defer the launch of the component. This allows, e.g., a debugger to
+perform some setup before any processes are created.</p>
+</td>
+        </tr>
+        <tr id="EventType.UNRESOLVED">
+<td><h3 id="EventType.UNRESOLVED" class="add-link hide-from-toc">UNRESOLVED</h3></td>
+            <td><code>9</code></td>
+            <td><p>An instance was unresolved successfully.</p>
+</td>
+        </tr>
+</table>
+
 
 ## **TABLES**
+
+### CapabilityRequestedPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CapabilityRequestedPayload data-text="CapabilityRequestedPayload"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=105)*
+<p>Payload for CapabilityRequested events</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="CapabilityRequestedPayload.name">
+<td><h3 id="CapabilityRequestedPayload.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>The name of the capability.</p>
+</td>
+        </tr>
+        <tr id="CapabilityRequestedPayload.capability">
+<td><h3 id="CapabilityRequestedPayload.capability" class="add-link hide-from-toc">2</h3></td>
+            <td><code>capability</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td><p>A handle to the server end of the channel to host
+capability.</p>
+</td>
+        </tr>
+</table>
 
 ### CreateChildArgs [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#CreateChildArgs data-text="CreateChildArgs"}
 
@@ -431,8 +580,335 @@ the child component is being created must specify
         </tr>
 </table>
 
+### DebugStartedPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DebugStartedPayload data-text="DebugStartedPayload"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=150)*
+<p>Payload for DebugStarted events.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DebugStartedPayload.runtime_dir">
+<td><h3 id="DebugStartedPayload.runtime_dir" class="add-link hide-from-toc">1</h3></td>
+            <td><code>runtime_dir</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td><p>The directory served by the runner to present runtime and runner-specific information
+about the component. The other side is sent to the runner in ComponentStartInfo.
+For example, it can be queried to know whether the component is an ELF component and
+supports the break_on_start protocol below.</p>
+</td>
+        </tr>
+        <tr id="DebugStartedPayload.break_on_start">
+<td><h3 id="DebugStartedPayload.break_on_start" class="add-link hide-from-toc">2</h3></td>
+            <td><code>break_on_start</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>An eventpair that can be used by debuggers to defer the launch of the component,
+e.g., ELF debuggers can setup the exception channel on the job while holding
+the eventpair, then drop the eventpair to notify the runner that processes could
+be created. The other side is sent to the runner in ComponentStartInfo.</p>
+</td>
+        </tr>
+</table>
+
+### DestroyedPayload  {#DestroyedPayload data-text="DestroyedPayload"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=124)*
+<p>Payload for Destroyed events.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### DirectoryReadyPayload [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#DirectoryReadyPayload data-text="DirectoryReadyPayload"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=95)*
+<p>Payload for DirectoryReady events</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="DirectoryReadyPayload.name">
+<td><h3 id="DirectoryReadyPayload.name" class="add-link hide-from-toc">1</h3></td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#name'>name</a></code>
+            </td>
+            <td><p>The name of the capability.</p>
+</td>
+        </tr>
+        <tr id="DirectoryReadyPayload.node">
+<td><h3 id="DirectoryReadyPayload.node" class="add-link hide-from-toc">2</h3></td>
+            <td><code>node</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
+            </td>
+            <td><p>Channel to the directory capability.</p>
+</td>
+        </tr>
+</table>
+
+### DiscoveredPayload  {#DiscoveredPayload data-text="DiscoveredPayload"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=120)*
+<p>Payload for Discovered events.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### Event [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#Event data-text="Event"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=182)*
+<p>Contains all information about a single event</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="Event.header">
+<td><h3 id="Event.header" class="add-link hide-from-toc">1</h3></td>
+            <td><code>header</code></td>
+            <td>
+                <code><a class='link' href='#EventHeader'>EventHeader</a></code>
+            </td>
+            <td><p>Information about the component for which this event was generated.</p>
+</td>
+        </tr>
+        <tr id="Event.payload">
+<td><h3 id="Event.payload" class="add-link hide-from-toc">2</h3></td>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#EventPayload'>EventPayload</a></code>
+            </td>
+            <td><p>Optional payload for some event types</p>
+</td>
+        </tr>
+</table>
+
+### EventHeader  {#EventHeader data-text="EventHeader"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=166)*
+<p>A head providing metadata about a target component instance.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="EventHeader.event_type">
+<td><h3 id="EventHeader.event_type" class="add-link hide-from-toc">1</h3></td>
+            <td><code>event_type</code></td>
+            <td>
+                <code><a class='link' href='#EventType'>EventType</a></code>
+            </td>
+            <td><p>Event type corresponding to the event</p>
+</td>
+        </tr>
+        <tr id="EventHeader.moniker">
+<td><h3 id="EventHeader.moniker" class="add-link hide-from-toc">2</h3></td>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>Relative moniker identifying the component instance. Relative to the scope of the event.</p>
+</td>
+        </tr>
+        <tr id="EventHeader.component_url">
+<td><h3 id="EventHeader.component_url" class="add-link hide-from-toc">3</h3></td>
+            <td><code>component_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+            <td><p>URL used to resolve the component.</p>
+</td>
+        </tr>
+        <tr id="EventHeader.timestamp">
+<td><h3 id="EventHeader.timestamp" class="add-link hide-from-toc">4</h3></td>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>Time when the event occurred.</p>
+</td>
+        </tr>
+</table>
+
+### PurgedPayload  {#PurgedPayload data-text="PurgedPayload"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=116)*
+<p>Payload for Purged events.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### ResolvedPayload  {#ResolvedPayload data-text="ResolvedPayload"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=128)*
+<p>Payload for Resolved events.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### StartedPayload  {#StartedPayload data-text="StartedPayload"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=136)*
+<p>Payload for Started events.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
+### StoppedPayload  {#StoppedPayload data-text="StoppedPayload"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=140)*
+<p>Payload for Stopped events.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+        <tr id="StoppedPayload.status">
+<td><h3 id="StoppedPayload.status" class="add-link hide-from-toc">1</h3></td>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td><p>The epitaph set on the fuchsia.component.runner/ComponentController
+protocol channel. This is the exit status of the component. The
+possible status values and their meaning are described in the definition
+of the ComponentController protocol.</p>
+</td>
+        </tr>
+</table>
+
+### UnresolvedPayload  {#UnresolvedPayload data-text="UnresolvedPayload"}
+
+
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=132)*
+<p>Payload for Unresolved events.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+
+<table>
+    <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
+</table>
+
 
 ## **UNIONS**
+
+### EventPayload [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#EventPayload data-text="EventPayload"}
+*Defined in [fuchsia.component/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=61)*
+<p>Encapsulates additional data/protocols for some event types.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+<table>
+    <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
+        <tr id="EventPayload.capability_requested">
+<td><h3 id="EventPayload.capability_requested" class="add-link hide-from-toc">1</h3></td>
+            <td><code>capability_requested</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityRequestedPayload'>CapabilityRequestedPayload</a></code>
+            </td>
+            <td><p>Payload for CapabilityRequested events</p>
+</td>
+        </tr>
+        <tr id="EventPayload.purged">
+<td><h3 id="EventPayload.purged" class="add-link hide-from-toc">2</h3></td>
+            <td><code>purged</code></td>
+            <td>
+                <code><a class='link' href='#PurgedPayload'>PurgedPayload</a></code>
+            </td>
+            <td><p>Payload for Purged events.</p>
+</td>
+        </tr>
+        <tr id="EventPayload.directory_ready">
+<td><h3 id="EventPayload.directory_ready" class="add-link hide-from-toc">3</h3></td>
+            <td><code>directory_ready</code></td>
+            <td>
+                <code><a class='link' href='#DirectoryReadyPayload'>DirectoryReadyPayload</a></code>
+            </td>
+            <td><p>Payload for DirectoryReady events</p>
+</td>
+        </tr>
+        <tr id="EventPayload.discovered">
+<td><h3 id="EventPayload.discovered" class="add-link hide-from-toc">4</h3></td>
+            <td><code>discovered</code></td>
+            <td>
+                <code><a class='link' href='#DiscoveredPayload'>DiscoveredPayload</a></code>
+            </td>
+            <td><p>Payload for Discovered events.</p>
+</td>
+        </tr>
+        <tr id="EventPayload.destroyed">
+<td><h3 id="EventPayload.destroyed" class="add-link hide-from-toc">5</h3></td>
+            <td><code>destroyed</code></td>
+            <td>
+                <code><a class='link' href='#DestroyedPayload'>DestroyedPayload</a></code>
+            </td>
+            <td><p>Payload for Destroyed events.</p>
+</td>
+        </tr>
+        <tr id="EventPayload.resolved">
+<td><h3 id="EventPayload.resolved" class="add-link hide-from-toc">6</h3></td>
+            <td><code>resolved</code></td>
+            <td>
+                <code><a class='link' href='#ResolvedPayload'>ResolvedPayload</a></code>
+            </td>
+            <td><p>Payload for Resolved events</p>
+</td>
+        </tr>
+        <tr id="EventPayload.started">
+<td><h3 id="EventPayload.started" class="add-link hide-from-toc">7</h3></td>
+            <td><code>started</code></td>
+            <td>
+                <code><a class='link' href='#StartedPayload'>StartedPayload</a></code>
+            </td>
+            <td><p>Payload for Started events</p>
+</td>
+        </tr>
+        <tr id="EventPayload.stopped">
+<td><h3 id="EventPayload.stopped" class="add-link hide-from-toc">8</h3></td>
+            <td><code>stopped</code></td>
+            <td>
+                <code><a class='link' href='#StoppedPayload'>StoppedPayload</a></code>
+            </td>
+            <td><p>Payload for Stopped events</p>
+</td>
+        </tr>
+        <tr id="EventPayload.debug_started">
+<td><h3 id="EventPayload.debug_started" class="add-link hide-from-toc">9</h3></td>
+            <td><code>debug_started</code></td>
+            <td>
+                <code><a class='link' href='#DebugStartedPayload'>DebugStartedPayload</a></code>
+            </td>
+            <td><p>Payload for DebugStarted events</p>
+</td>
+        </tr>
+        <tr id="EventPayload.unresolved">
+<td><h3 id="EventPayload.unresolved" class="add-link hide-from-toc">10</h3></td>
+            <td><code>unresolved</code></td>
+            <td>
+                <code><a class='link' href='#UnresolvedPayload'>UnresolvedPayload</a></code>
+            </td>
+            <td><p>Payload for Unresolved events</p>
+</td>
+        </tr>
+</table>
 
 ### Realm_CreateChild_Result [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Realm_CreateChild_Result data-text="Realm_CreateChild_Result"}
 *Defined in [fuchsia.component/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=73)*
@@ -528,6 +1004,17 @@ the child component is being created must specify
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr>
+        <tr id="MAX_CAPABILITY_ID_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=13">MAX_CAPABILITY_ID_LENGTH</a></td>
+                <td>
+                    <code>50</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>The maximum string length of a capability ID.
+This value is currently set arbitrarily.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
+</td>
+        </tr>
         <tr id="MAX_CHILD_COUNT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/realm.fidl;l=21">MAX_CHILD_COUNT</a></td>
                 <td>
@@ -556,6 +1043,16 @@ to a component. This is merely a limit for a single invocation of the
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of dynamic offers that can target a created component.</p>
+</td>
+        </tr>
+        <tr id="MAX_ERROR_DESCRIPTION_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component/events.fidl;l=17">MAX_ERROR_DESCRIPTION_LENGTH</a></td>
+                <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>The maximum string length of an error description.</p>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 11</span></div>
 </td>
         </tr>
         <tr id="MAX_HANDLE_COUNT">
