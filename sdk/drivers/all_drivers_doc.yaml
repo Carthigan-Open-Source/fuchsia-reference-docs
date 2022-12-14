@@ -301,11 +301,9 @@ drivers_documentation:
   manufacturer: AMLogic
   models:
   - S912
-  - A311D
-  - A5
-  name: aml-ethernet
-  path: //src/connectivity/ethernet/drivers/aml-ethernet
-  short_description: AMLogic ethernet driver
+  name: aml-ethernet-s912
+  path: //src/connectivity/ethernet/drivers/aml-ethernet-s912
+  short_description: AMLogic S912 ethernet driver
   supported_system_configurations: []
 - areas:
   - Connectivity
@@ -686,17 +684,6 @@ drivers_documentation:
   short_description: Broadcom BCM43xx FullMAC WLAN testing driver
   supported_system_configurations: []
 - areas:
-  - Connectivity
-  - Ethernet
-  families: []
-  manufacturer: Intel
-  models:
-  - I225-LM
-  name: igc
-  path: //src/connectivity/ethernet/drivers/third_party/igc
-  short_description: FreeBSD Intel ethernet driver(NUC 11 and later)
-  supported_system_configurations: []
-- areas:
   - USB
   families:
   - generic
@@ -931,6 +918,18 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
+  name: nvme-cpp
+  path: //src/devices/block/drivers/nvme-cpp
+  short_description: NVMe controller driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
   name: pci-sdhci
   path: //src/devices/block/drivers/pci-sdhci
   short_description: PCI SDHCI driver
@@ -1066,24 +1065,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Board
-  families: []
-  manufacturer: ''
-  models: []
-  name: buckeye
-  path: //src/devices/board/drivers/buckeye
-  short_description: BUCKEYE board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
-  name: clover
-  path: //src/devices/board/drivers/clover
-  short_description: clover board driver
-  supported_system_configurations: []
-- areas:
-  - Board
   - Test
   families: []
   manufacturer: ''
@@ -1109,15 +1090,6 @@ drivers_documentation:
   name: nelson-module
   path: //src/devices/board/drivers/nelson
   short_description: Nelson board driver
-  supported_system_configurations: []
-- areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
-  name: pinecrest
-  path: //src/devices/board/drivers/pinecrest
-  short_description: Pinecrest board driver
   supported_system_configurations: []
 - areas:
   - Board
@@ -1470,7 +1442,6 @@ drivers_documentation:
   - g12b
   - sm1
   - a5
-  - a1
   manufacturer: AMLogic
   models: []
   name: amlogic-clk
@@ -1534,9 +1505,8 @@ drivers_documentation:
   - S905D3
   - A311D
   - A5
-  - A1
-  name: aml-gpio
-  path: //src/devices/gpio/drivers/aml-gpio
+  name: aml-axg-gpio
+  path: //src/devices/gpio/drivers/aml-axg-gpio
   short_description: AMLogic GPIO driver
   supported_system_configurations: []
 - areas:
@@ -1716,26 +1686,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: compat_v1_child_device_instance_test
-  path: //src/devices/misc/drivers/compat
-  short_description: Driver Framework DFv2 Instance test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: compat_v1_client_remote_test
-  path: //src/devices/misc/drivers/compat
-  short_description: Driver framework DFv1 client remote test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: compat_v1_create_test
   path: //src/devices/misc/drivers/compat
   short_description: Driver Framework DFv1 CompatLoader test driver
@@ -1827,7 +1777,6 @@ drivers_documentation:
   - T931
   - S905D3
   - A311D
-  - A5
   name: aml-nna
   path: //src/devices/ml/drivers/aml-nna
   short_description: AMLogic NNA driver
@@ -2635,16 +2584,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: isolated-child
-  path: //src/devices/tests/fidl-protocol
-  short_description: Driver Framework FIDL test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: parent
   path: //src/devices/tests/fidl-protocol
   short_description: Driver Framework FIDL test driver
@@ -2747,26 +2686,6 @@ drivers_documentation:
   models: []
   name: root
   path: //src/devices/tests/v2/compat/root
-  short_description: Root driver for Compat test
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: device_group
-  path: //src/devices/tests/v2/compat-device-group/device-group
-  short_description: Driver Framework device group test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: root
-  path: //src/devices/tests/v2/compat-device-group/root
   short_description: Root driver for Compat test
   supported_system_configurations: []
 - areas:
@@ -2925,16 +2844,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: root
-  path: //src/devices/tests/v2/inspect
-  short_description: Root driver for inspect test
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: leaf
   path: //src/devices/tests/v2/interop
   short_description: Driver Framework interop integration test leaf driver
@@ -3038,7 +2947,6 @@ drivers_documentation:
   - S905D2G
   - T931
   - A5
-  - A1
   name: aml-thermal-s905d2g
   path: //src/devices/thermal/drivers/aml-thermal-s905d2g
   short_description: AMLogic S905D2G thermal driver
