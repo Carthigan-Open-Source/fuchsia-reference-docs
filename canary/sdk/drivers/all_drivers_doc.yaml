@@ -1827,6 +1827,16 @@ drivers_documentation:
 - areas:
   - NAND
   - Storage
+  families: []
+  manufacturer: AMLogic
+  models: []
+  name: aml-spinand
+  path: //src/devices/nand/drivers/aml-spinand
+  short_description: AMLogic SPI NAND device driver
+  supported_system_configurations: []
+- areas:
+  - NAND
+  - Storage
   families:
   - generic
   manufacturer: ''
