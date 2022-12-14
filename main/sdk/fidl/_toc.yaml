@@ -149,6 +149,9 @@ toc:
   - title: fuchsia.hardware.audio.signalprocessing
     path: /reference/fidl/fuchsia.hardware.audio.signalprocessing
     version_added: "7"
+  - title: fuchsia.hardware.i2c
+    path: /reference/fidl/fuchsia.hardware.i2c
+    version_added: "10"
   - title: fuchsia.hardware.light
     path: /reference/fidl/fuchsia.hardware.light
     version_added: "7"
