@@ -5,20 +5,16 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ActivityReporter {#ActivityReporter}
 *Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=10)*
 <p>A protocol for monitoring the usage activity of the AudioRenderers and AudioCapturers.</p>
 
-
 ### WatchCaptureActivity {#ActivityReporter.WatchCaptureActivity}
 
 <p>Notifies the client whenever there is a change in the set of active AudioCaptureUsages.
 It returns immediately the first time that it is called.</p>
-
-
 
 #### Request {#ActivityReporter.WatchCaptureActivity_Request}
 
@@ -42,8 +38,6 @@ It returns immediately the first time that it is called.</p>
 <p>Notifies the client whenever there is a change in the set of active AudioRenderUsages.
 It returns immediately the first time that it is called.</p>
 
-
-
 #### Request {#ActivityReporter.WatchRenderActivity_Request}
 
 &lt;EMPTY&gt;
@@ -64,14 +58,11 @@ It returns immediately the first time that it is called.</p>
 ## Audio {#Audio}
 *Defined in [fuchsia.media/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=7)*
 
-
 ### CreateAudioCapturer {#Audio.CreateAudioCapturer}
 
 <p>Creates an AudioCapturer which either captures from the current default
 audio input device, or loops-back from the current default audio output
 device based on value passed for the loopback flag.</p>
-
-
 
 #### Request {#Audio.CreateAudioCapturer_Request}
 
@@ -95,8 +86,6 @@ device based on value passed for the loopback flag.</p>
 ### CreateAudioRenderer {#Audio.CreateAudioRenderer}
 
 
-
-
 #### Request {#Audio.CreateAudioRenderer_Request}
 
 <table>
@@ -113,8 +102,6 @@ device based on value passed for the loopback flag.</p>
 ### SetSystemGain {#Audio.SetSystemGain}
 
 <p><b>DEPRECATED </b></p>
-
-
 #### Request {#Audio.SetSystemGain_Request}
 
 <table>
@@ -131,8 +118,6 @@ device based on value passed for the loopback flag.</p>
 ### SetSystemMute {#Audio.SetSystemMute}
 
 <p><b>DEPRECATED </b></p>
-
-
 #### Request {#Audio.SetSystemMute_Request}
 
 <table>
@@ -149,8 +134,6 @@ device based on value passed for the loopback flag.</p>
 ### SystemGainMuteChanged {#Audio.SystemGainMuteChanged}
 
 <p><b>DEPRECATED </b></p>
-
-
 
 #### Response {#Audio.SystemGainMuteChanged_Response}
 
@@ -177,7 +160,7 @@ device based on value passed for the loopback flag.</p>
 CreateAudioCapturer method, which may be used by clients to capture audio
 from either the current default audio input device, or the current default
 audio output device depending on the flags passed during creation.</p>
-<p><strong>Format support</strong></p>
+<p>** Format support **</p>
 <p>See (Get|Set)StreamType below. By default, the captured stream type will be
 initially determined by the currently configured stream type of the source
 that the AudioCapturer was bound to at creation time. Users may either fetch
@@ -186,7 +169,7 @@ resampled or converted to a type of their choosing by calling SetStreamType.
 Note: the stream type may only be set while the system is not running,
 meaning that there are no pending capture regions (specified using CaptureAt)
 and that the system is not currently running in 'async' capture mode.</p>
-<p><strong>Buffers and memory management</strong></p>
+<p>** Buffers and memory management **</p>
 <p>Audio data is captured into a shared memory buffer (a VMO) supplied by the
 user to the AudioCapturer during the AddPayloadBuffer call.  Please note the
 following requirements related to the management of the payload buffer.</p>
@@ -207,11 +190,11 @@ StartAsyncCapture.</li>
 writable, mappable and transferable.</li>
 <li>Users should always treat the payload buffer as read-only.</li>
 </ul>
-<p><strong>Synchronous vs. Asynchronous capture mode</strong></p>
+<p>** Synchronous vs. Asynchronous capture mode **</p>
 <p>The AudioCapturer interface can be used in one of two mutually exclusive
 modes: Synchronous and Asynchronous.  A description of each mode and their
 tradeoffs is given below.</p>
-<p><strong>Synchronous mode</strong></p>
+<p>** Synchronous mode **</p>
 <p>By default, AudioCapturer instances are running in 'sync' mode.  They will
 only capture data when a user supplies at least one region to capture into
 using the CaptureAt method.  Regions supplied in this way will be filled in
@@ -233,7 +216,7 @@ an OnEndOfStream event will be produced.  While an AudioCapturer will never
 overwrite any region of the payload buffer after a completed region is
 returned, it may overwrite the unfilled portions of a partially filled
 buffer which has been returned as a result of a DiscardAllPackets operation.</p>
-<p><strong>Asynchronous mode</strong></p>
+<p>** Asynchronous mode **</p>
 <p>While running in 'async' mode, clients do not need to explicitly supply
 shared buffer regions to be filled by the AudioCapturer instance. Instead, a
 client enters into 'async' mode by calling StartAsyncCapture and supplying a
@@ -259,7 +242,7 @@ stopped.</li>
 <li>To attempt any operation except for SetGain while in the process of
 stopping.</li>
 </ul>
-<p><strong>Synchronizing with a StopAsyncCapture operation</strong></p>
+<p>** Synchronizing with a StopAsyncCapture operation **</p>
 <p>Stopping asynchronous capture mode and returning to synchronous capture mode
 is an operation which takes time.  Aside from SetGain, users may not call any
 other methods on the AudioCapturer interface after calling StopAsyncCapture
@@ -282,7 +265,7 @@ synthesize an empty packet with no timestamp, and offset/length set to zero,
 in order to deliver a packet with the end-of-stream flag set on it.  Once
 users have seen the end-of-stream flag after calling stop, the AudioCapturer
 has finished the stop operation and returned to synchronous operating mode.</p>
-<p><strong>Timing and Overflows</strong></p>
+<p>** Timing and Overflows **</p>
 <p>All media packets produced by an AudioCapturer instance will have their PTS
 field filled out with the capture time of the audio expressed as a timestamp
 given by the reference clock timeline. Note: this timestamp is actually a
@@ -332,7 +315,7 @@ error, but in general it is something which should never normally happen.
 In practice, however, if it does, the next produced packet will be flagged
 as being discontinuous.</li>
 </ol>
-<p><strong>Synchronous vs. Asynchronous Trade-offs</strong></p>
+<p>** Synchronous vs. Asynchronous Trade-offs **</p>
 <p>The choice of operating in synchronous vs. asynchronous mode is up to the
 user, and depending on the user's requirements, there are some advantages and
 disadvantages to each choice.</p>
@@ -357,7 +340,6 @@ of 'async' mode should be careful to use a buffer large enough to ensure that
 they will be able to process their data before an AudioCapturer will be
 forced to overwrite it.</p>
 
-
 ### AddPayloadBuffer {#AudioCapturer.AddPayloadBuffer}
 
 <p>Adds a payload buffer to the current buffer set associated with the
@@ -365,8 +347,6 @@ connection. A <code>StreamPacket</code> struct reference a payload buffer in the
 current set by ID using the <code>StreamPacket.payload_buffer_id</code> field.</p>
 <p>A buffer with ID <code>id</code> must not be in the current set when this method is
 invoked, otherwise the service will close the connection.</p>
-
-
 
 #### Request {#AudioCapturer.AddPayloadBuffer_Request}
 
@@ -391,8 +371,6 @@ invoked, otherwise the service will close the connection.</p>
 
 <p>Binds to the gain control for this AudioCapturer.</p>
 
-
-
 #### Request {#AudioCapturer.BindGainControl_Request}
 
 <table>
@@ -410,8 +388,6 @@ invoked, otherwise the service will close the connection.</p>
 
 <p>Explicitly specifies a region of the shared payload buffer for the audio
 input to capture into.</p>
-
-
 
 #### Request {#AudioCapturer.CaptureAt_Request}
 
@@ -453,8 +429,6 @@ input to capture into.</p>
 ### DiscardAllPackets {#AudioCapturer.DiscardAllPackets}
 
 
-
-
 #### Request {#AudioCapturer.DiscardAllPackets_Request}
 
 &lt;EMPTY&gt;
@@ -467,8 +441,6 @@ input to capture into.</p>
 ### DiscardAllPacketsNoReply {#AudioCapturer.DiscardAllPacketsNoReply}
 
 
-
-
 #### Request {#AudioCapturer.DiscardAllPacketsNoReply_Request}
 
 &lt;EMPTY&gt;
@@ -478,8 +450,6 @@ input to capture into.</p>
 
 <p>Retrieves the stream's reference clock. The returned handle will have READ, DUPLICATE
 and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINUOUS.</p>
-
-
 
 #### Request {#AudioCapturer.GetReferenceClock_Request}
 
@@ -507,8 +477,6 @@ was created -- of the source (input or looped-back output) to which the
 AudioCapturer is bound. Even if this matches the client's desired format,
 <code>SetPcmStreamType</code> must still be called.</p>
 
-
-
 #### Request {#AudioCapturer.GetStreamType_Request}
 
 &lt;EMPTY&gt;
@@ -531,8 +499,6 @@ AudioCapturer is bound. Even if this matches the client's desired format,
 <p>Indicates that the stream has ended.</p>
 
 
-
-
 #### Response {#AudioCapturer.OnEndOfStream_Response}
 
 &lt;EMPTY&gt;
@@ -542,8 +508,6 @@ AudioCapturer is bound. Even if this matches the client's desired format,
 <p>Delivers a packet produced by the service. When the client is done with
 the payload memory, the client must call <code>ReleasePacket</code> to release the
 payload memory.</p>
-
-
 
 
 #### Response {#AudioCapturer.OnPacketProduced_Response}
@@ -562,8 +526,6 @@ payload memory.</p>
 
 <p>Releases payload memory associated with a packet previously delivered
 via <code>OnPacketProduced</code>.</p>
-
-
 
 #### Request {#AudioCapturer.ReleasePacket_Request}
 
@@ -585,8 +547,6 @@ connection.</p>
 <p>A buffer with ID <code>id</code> must exist in the current set when this method is
 invoked, otherwise the service will will close the connection.</p>
 
-
-
 #### Request {#AudioCapturer.RemovePayloadBuffer_Request}
 
 <table>
@@ -606,8 +566,6 @@ invoked, otherwise the service will will close the connection.</p>
 material to be reformatted/resampled if needed in order to produce the
 requested stream type. Must be called before the payload buffer is
 established.</p>
-
-
 
 #### Request {#AudioCapturer.SetPcmStreamType_Request}
 
@@ -635,8 +593,6 @@ If the client wants a reference clock that is initially <code>CLOCK_MONOTONIC</c
 diverge at some later time, they should create a clone of the monotonic clock, set
 this as the stream's reference clock, then rate-adjust it subsequently as needed.</p>
 
-
-
 #### Request {#AudioCapturer.SetReferenceClock_Request}
 
 <table>
@@ -655,8 +611,6 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 <p>Sets the usage of the capture stream.  This may be changed on the fly, but
 packets in flight may be affected by the new usage.  By default the
 Capturer is created with the FOREGROUND usage.</p>
-
-
 
 #### Request {#AudioCapturer.SetUsage_Request}
 
@@ -678,8 +632,6 @@ packets of exactly 'frames_per_packet' number of frames each. The
 OnPacketProduced event (of StreamSink) will be used to inform the client
 of produced packets.</p>
 
-
-
 #### Request {#AudioCapturer.StartAsyncCapture_Request}
 
 <table>
@@ -698,8 +650,6 @@ of produced packets.</p>
 <p>Stops capturing in 'async' capture mode and (optionally) deliver a callback
 that may be used by the client if explicit synchronization is needed.</p>
 
-
-
 #### Request {#AudioCapturer.StopAsyncCapture_Request}
 
 &lt;EMPTY&gt;
@@ -712,8 +662,6 @@ that may be used by the client if explicit synchronization is needed.</p>
 ### StopAsyncCaptureNoReply {#AudioCapturer.StopAsyncCaptureNoReply}
 
 
-
-
 #### Request {#AudioCapturer.StopAsyncCaptureNoReply_Request}
 
 &lt;EMPTY&gt;
@@ -723,12 +671,9 @@ that may be used by the client if explicit synchronization is needed.</p>
 *Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=34)*
 <p>Interface for playing and controlling audio.</p>
 
-
 ### BindVolumeControl {#AudioConsumer.BindVolumeControl}
 
 <p>Binds to this <code>AudioConsumer</code> volume control for control and notifications.</p>
-
-
 
 #### Request {#AudioConsumer.BindVolumeControl_Request}
 
@@ -754,8 +699,6 @@ the second stream sink is used, and so on.</p>
 <p>If an unsupported compression type is supplied, the
 <code>stream_sink_request</code> request will be closed with an epitaph value of
 <code>ZX_ERR_INVALID_ARGS</code>.</p>
-
-
 
 #### Request {#AudioConsumer.CreateStreamSink_Request}
 
@@ -793,8 +736,6 @@ the second stream sink is used, and so on.</p>
 <p>Indicates that the last packet prior to the end of the stream has been rendered.</p>
 
 
-
-
 #### Response {#AudioConsumer.OnEndOfStream_Response}
 
 &lt;EMPTY&gt;
@@ -804,8 +745,6 @@ the second stream sink is used, and so on.</p>
 <p>Requests to change the playback rate of the renderer. 1.0 means normal
 playback. Negative rates are not supported. The new rate will be
 reflected in the updated status. The default rate of any newly created <code>StreamSink</code> is 1.0.</p>
-
-
 
 #### Request {#AudioConsumer.SetRate_Request}
 
@@ -843,8 +782,6 @@ packets, the lead time requirements, and whether <code>LOW_LATENCY</code> has be
 specified.</p>
 <p>The actual start time will be reflected in the updated status.</p>
 
-
-
 #### Request {#AudioConsumer.Start_Request}
 
 <table>
@@ -875,8 +812,6 @@ specified.</p>
 <p>Stops rendering as soon as possible after this method is called. The actual stop time will
 be reflected in the updated status.</p>
 
-
-
 #### Request {#AudioConsumer.Stop_Request}
 
 &lt;EMPTY&gt;
@@ -887,8 +822,6 @@ be reflected in the updated status.</p>
 <p>Gets the current status of the consumer using the long get pattern. The consumer responds
 to this method when the status changes - initially with respect to the initial status value
 and thereafter with respect to the previously-reported status value.</p>
-
-
 
 #### Request {#AudioConsumer.WatchStatus_Request}
 
@@ -910,12 +843,9 @@ and thereafter with respect to the previously-reported status value.</p>
 ## AudioCore {#AudioCore}
 *Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=81)*
 
-
 ### BindUsageVolumeControl {#AudioCore.BindUsageVolumeControl}
 
 <p>Binds to a volume control protocol for the given usage.</p>
-
-
 
 #### Request {#AudioCore.BindUsageVolumeControl_Request}
 
@@ -941,8 +871,6 @@ and thereafter with respect to the previously-reported status value.</p>
 <p>Creates an AudioCapturer which either captures from the current default
 audio input device, or loops-back from the current default audio output
 device based on value passed for the loopback flag.</p>
-
-
 
 #### Request {#AudioCore.CreateAudioCapturer_Request}
 
@@ -975,8 +903,6 @@ See <code>AudioCaptureUsage</code> for more details.</p>
 can be created.</p>
 <p>TODO(fxbug.dev/45240): Implement</p>
 
-
-
 #### Request {#AudioCore.CreateAudioCapturerWithConfiguration_Request}
 
 <table>
@@ -1006,8 +932,6 @@ can be created.</p>
 
 <p>Creates an AudioRenderer which outputs audio to the default device.</p>
 
-
-
 #### Request {#AudioCore.CreateAudioRenderer_Request}
 
 <table>
@@ -1024,8 +948,6 @@ can be created.</p>
 ### EnableDeviceSettings {#AudioCore.EnableDeviceSettings}
 
 <p><b>DEPRECATED </b></p>
-
-
 #### Request {#AudioCore.EnableDeviceSettings_Request}
 
 <table>
@@ -1043,8 +965,6 @@ can be created.</p>
 
 <p>Queries the decibel value that maps to a volume percentage [0, 1] for a particular <code>usage</code>.
 This is the same mapping as used by the VolumeControl from <code>BindUsageVolumeControl</code>.</p>
-
-
 
 #### Request {#AudioCore.GetDbFromVolume_Request}
 
@@ -1083,8 +1003,6 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 <code>usage</code>. This is the same mapping as used by the VolumeControl from
 <code>BindUsageVolumeControl</code>.</p>
 
-
-
 #### Request {#AudioCore.GetVolumeFromDb_Request}
 
 <table>
@@ -1121,8 +1039,6 @@ This is the same mapping as used by the VolumeControl from <code>BindUsageVolume
 <p>Re-loads the platform policy configuration.  Falls back to a default config if the platform
 does not provide a config.</p>
 
-
-
 #### Request {#AudioCore.LoadDefaults_Request}
 
 &lt;EMPTY&gt;
@@ -1133,8 +1049,6 @@ does not provide a config.</p>
 <p>Re-initializes the set of rules that are currently governing the interaction of streams in
 audio_core.  The default behavior is 'NONE'.</p>
 
-
-
 #### Request {#AudioCore.ResetInteractions_Request}
 
 &lt;EMPTY&gt;
@@ -1144,8 +1058,6 @@ audio_core.  The default behavior is 'NONE'.</p>
 
 <p>Sets the Usage gain applied to Capturers. By default, the gain for all
 capture usages is set to Unity (0 db).</p>
-
-
 
 #### Request {#AudioCore.SetCaptureUsageGain_Request}
 
@@ -1171,8 +1083,6 @@ capture usages is set to Unity (0 db).</p>
 <p>Sets how audio_core handles interactions of multiple active streams simultaneously.  If
 streams of Usage <code>active</code> are processing audio, and streams of Usage <code>affected</code> are as well,
 the Behavior specified will be applied to the streams of Usage <code>affected</code>.</p>
-
-
 
 #### Request {#AudioCore.SetInteraction_Request}
 
@@ -1203,8 +1113,6 @@ the Behavior specified will be applied to the streams of Usage <code>affected</c
 
 <p>Sets the Usage gain applied to Renderers. By default, the gain for all
 render usages is set to Unity (0 db).</p>
-
-
 
 #### Request {#AudioCore.SetRenderUsageGain_Request}
 
@@ -1240,8 +1148,6 @@ the range -160 db to 0 db, inclusive. This setting is applied to all
 audio output devices. Audio input devices are unaffected.
 Does not affect System Mute.</p>
 <p><b>DEPRECATED </b></p>
-
-
 #### Request {#AudioCore.SetSystemGain_Request}
 
 <table>
@@ -1261,8 +1167,6 @@ Does not affect System Mute.</p>
 Audio input devices are unaffected. Changes to the System Mute state do
 not affect the value of System Gain.</p>
 <p><b>DEPRECATED </b></p>
-
-
 #### Request {#AudioCore.SetSystemMute_Request}
 
 <table>
@@ -1283,8 +1187,6 @@ connects to AudioCore, the system immediately sends that client a
 SystemGainMuteChanged event with the current system Gain|Mute settings.
 Subsequent events will be sent when these Gain|Mute values change.</p>
 <p><b>DEPRECATED </b></p>
-
-
 
 #### Response {#AudioCore.SystemGainMuteChanged_Response}
 
@@ -1307,10 +1209,7 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
 ## AudioDeviceEnumerator {#AudioDeviceEnumerator}
 *Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=39)*
 
-
 ### AddDeviceByChannel {#AudioDeviceEnumerator.AddDeviceByChannel}
-
-
 
 
 #### Request {#AudioDeviceEnumerator.AddDeviceByChannel_Request}
@@ -1344,8 +1243,6 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
 <p>Fetch the device ID of the current default input or output device, or
 <code>ZX_KOID_INVALID</code> if no such device exists.</p>
 <p><b>DEPRECATED </b></p>
-
-
 #### Request {#AudioDeviceEnumerator.GetDefaultInputDevice_Request}
 
 &lt;EMPTY&gt;
@@ -1366,8 +1263,6 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
 ### GetDefaultOutputDevice {#AudioDeviceEnumerator.GetDefaultOutputDevice}
 
 <p><b>DEPRECATED </b></p>
-
-
 #### Request {#AudioDeviceEnumerator.GetDefaultOutputDevice_Request}
 
 &lt;EMPTY&gt;
@@ -1404,8 +1299,6 @@ gain_info structure, while passing (SetAudioGainFlag_GainValid |
 SetAudioGainFlag_MuteValid) will cause both the mute and the gain
 status to be changed simultaneously.</p>
 
-
-
 #### Request {#AudioDeviceEnumerator.GetDeviceGain_Request}
 
 <table>
@@ -1441,8 +1334,6 @@ status to be changed simultaneously.</p>
 
 <p>Obtain the list of currently active audio devices.</p>
 
-
-
 #### Request {#AudioDeviceEnumerator.GetDevices_Request}
 
 &lt;EMPTY&gt;
@@ -1463,8 +1354,6 @@ status to be changed simultaneously.</p>
 ### OnDefaultDeviceChanged {#AudioDeviceEnumerator.OnDefaultDeviceChanged}
 
 <p><b>DEPRECATED </b></p>
-
-
 
 #### Response {#AudioDeviceEnumerator.OnDefaultDeviceChanged_Response}
 
@@ -1490,8 +1379,6 @@ status to be changed simultaneously.</p>
 device change.</p>
 
 
-
-
 #### Response {#AudioDeviceEnumerator.OnDeviceAdded_Response}
 
 <table>
@@ -1505,8 +1392,6 @@ device change.</p>
 </table>
 
 ### OnDeviceGainChanged {#AudioDeviceEnumerator.OnDeviceGainChanged}
-
-
 
 
 
@@ -1532,8 +1417,6 @@ device change.</p>
 
 
 
-
-
 #### Response {#AudioDeviceEnumerator.OnDeviceRemoved_Response}
 
 <table>
@@ -1547,8 +1430,6 @@ device change.</p>
 </table>
 
 ### SetDeviceGain {#AudioDeviceEnumerator.SetDeviceGain}
-
-
 
 
 #### Request {#AudioDeviceEnumerator.SetDeviceGain_Request}
@@ -1589,7 +1470,6 @@ enqueued when these &quot;configuring&quot; methods are called. Thus it is best 
 <code>DiscardAllPackets</code> on the AudioRenderer (and ideally <code>Stop</code> before <code>DiscardAllPackets</code>), prior
 to reconfiguring the renderer.</p>
 
-
 ### AddPayloadBuffer {#AudioRenderer.AddPayloadBuffer}
 
 <p>Adds a payload buffer to the current buffer set associated with the
@@ -1597,8 +1477,6 @@ connection. A <code>StreamPacket</code> struct reference a payload buffer in the
 current set by ID using the <code>StreamPacket.payload_buffer_id</code> field.</p>
 <p>A buffer with ID <code>id</code> must not be in the current set when this method is
 invoked, otherwise the service will close the connection.</p>
-
-
 
 #### Request {#AudioRenderer.AddPayloadBuffer_Request}
 
@@ -1623,8 +1501,6 @@ invoked, otherwise the service will close the connection.</p>
 
 <p>Binds to the gain control for this AudioRenderer.</p>
 
-
-
 #### Request {#AudioRenderer.BindGainControl_Request}
 
 <table>
@@ -1644,8 +1520,6 @@ invoked, otherwise the service will close the connection.</p>
 and not yet released. The response is sent after all packets have been
 released.</p>
 
-
-
 #### Request {#AudioRenderer.DiscardAllPackets_Request}
 
 &lt;EMPTY&gt;
@@ -1659,8 +1533,6 @@ released.</p>
 
 <p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
 and not yet released.</p>
-
-
 
 #### Request {#AudioRenderer.DiscardAllPacketsNoReply_Request}
 
@@ -1690,8 +1562,6 @@ function is determined by the call to Play(...)</li>
 Then the packet is late, and some (or all) of the packet's payload will
 need to be skipped in order to present the packet at the scheduled time.</p>
 
-
-
 #### Request {#AudioRenderer.EnableMinLeadTimeEvents_Request}
 
 <table>
@@ -1710,8 +1580,6 @@ need to be skipped in order to present the packet at the scheduled time.</p>
 <p>Indicates the stream has ended. The precise semantics of this method are
 determined by the inheriting interface.</p>
 
-
-
 #### Request {#AudioRenderer.EndOfStream_Request}
 
 &lt;EMPTY&gt;
@@ -1725,8 +1593,6 @@ of format/rate, so lead time will be recalculated after <code>SetPcmStreamType</
 If min lead time events are enabled before <code>SetPcmStreamType</code> (with
 <code>EnableMinLeadTimeEvents(true)</code>), then an event will be generated in
 response to <code>SetPcmStreamType</code>.</p>
-
-
 
 #### Request {#AudioRenderer.GetMinLeadTime_Request}
 
@@ -1750,8 +1616,6 @@ response to <code>SetPcmStreamType</code>.</p>
 <p>Retrieves the stream's reference clock. The returned handle will have READ, DUPLICATE
 and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINUOUS.</p>
 
-
-
 #### Request {#AudioRenderer.GetReferenceClock_Request}
 
 &lt;EMPTY&gt;
@@ -1770,8 +1634,6 @@ and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINU
 </table>
 
 ### OnMinLeadTimeChanged {#AudioRenderer.OnMinLeadTimeChanged}
-
-
 
 
 
@@ -1794,8 +1656,6 @@ the relationship between the media and reference timelines which was
 established (if requested).</p>
 <p>If the AudioRenderer is already in the paused state when this called,
 the previously-established timeline values are returned (if requested).</p>
-
-
 
 #### Request {#AudioRenderer.Pause_Request}
 
@@ -1821,8 +1681,6 @@ the previously-established timeline values are returned (if requested).</p>
 </table>
 
 ### PauseNoReply {#AudioRenderer.PauseNoReply}
-
-
 
 
 #### Request {#AudioRenderer.PauseNoReply_Request}
@@ -1933,8 +1791,6 @@ clock) 'reference_time'. Here the user would call
 </li>
 </ol>
 
-
-
 #### Request {#AudioRenderer.Play_Request}
 
 <table>
@@ -1975,8 +1831,6 @@ clock) 'reference_time'. Here the user would call
 ### PlayNoReply {#AudioRenderer.PlayNoReply}
 
 
-
-
 #### Request {#AudioRenderer.PlayNoReply_Request}
 
 <table>
@@ -2003,8 +1857,6 @@ connection.</p>
 <p>A buffer with ID <code>id</code> must exist in the current set when this method is
 invoked, otherwise the service will will close the connection.</p>
 
-
-
 #### Request {#AudioRenderer.RemovePayloadBuffer_Request}
 
 <table>
@@ -2024,8 +1876,6 @@ invoked, otherwise the service will will close the connection.</p>
 done with the associated payload memory.</p>
 <p><code>packet</code> must be valid for the current buffer set, otherwise the service
 will close the connection.</p>
-
-
 
 #### Request {#AudioRenderer.SendPacket_Request}
 
@@ -2052,8 +1902,6 @@ The inheriting interface must define that.</p>
 <p><code>packet</code> must be valid for the current buffer set, otherwise the service
 will close the connection.</p>
 
-
-
 #### Request {#AudioRenderer.SendPacketNoReply_Request}
 
 <table>
@@ -2074,8 +1922,6 @@ that the stream encoding is <code>AUDIO_ENCODING_LPCM</code>.</p>
 <p>This must be called before <code>Play</code> or <code>PlayNoReply</code>. After a call to <code>SetPcmStreamType</code>,
 the client must then send an <code>AddPayloadBuffer</code> request, then the various <code>StreamSink</code>
 methods such as <code>SendPacket</code>/<code>SendPacketNoReply</code>.</p>
-
-
 
 #### Request {#AudioRenderer.SetPcmStreamType_Request}
 
@@ -2150,8 +1996,6 @@ For this reason, specifying PTS units with a frequency greater than 8192x
 the frame rate (or NOT calling SetPtsUnits, which accepts the default PTS
 unit of 1 nanosec) will result in a default continuity threshold of zero.</p>
 
-
-
 #### Request {#AudioRenderer.SetPtsContinuityThreshold_Request}
 
 <table>
@@ -2170,8 +2014,6 @@ unit of 1 nanosec) will result in a default continuity threshold of zero.</p>
 <p>Sets the units used by the presentation (media) timeline. By default, PTS units are
 nanoseconds (as if this were called with numerator of 1e9 and denominator of 1).
 This ratio must lie between 1/60 (1 tick per minute) and 1e9/1 (1ns per tick).</p>
-
-
 
 #### Request {#AudioRenderer.SetPtsUnits_Request}
 
@@ -2205,8 +2047,6 @@ If a client wants a reference clock that is initially <code>CLOCK_MONOTONIC</cod
 diverge at some later time, they should create a clone of the monotonic clock, set
 this as the stream's reference clock, then rate-adjust it subsequently as needed.</p>
 
-
-
 #### Request {#AudioRenderer.SetReferenceClock_Request}
 
 <table>
@@ -2225,8 +2065,6 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 <p>Sets the usage of the render stream. This method may not be called after
 <code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
 
-
-
 #### Request {#AudioRenderer.SetUsage_Request}
 
 <table>
@@ -2243,35 +2081,19 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 ## ProfileProvider {#ProfileProvider}
 *Defined in [fuchsia.media/profile_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/profile_provider.fidl;l=9)*
 
-
 ### RegisterHandlerWithCapacity {#ProfileProvider.RegisterHandlerWithCapacity}
 
 <p>Register a thread as a media thread. This notifies the media subsystem that this thread
 should have an elevated scheduling profile applied to it in order to meet audio or video
 deadlines.</p>
-<p><code>name</code> is the name of a system scheduling role to apply to the thread given by
-<code>thread_handle</code> -- different products may customize the underlying scheduling strategy based
-on the requested role. <code>period</code> is the suggested interval to be scheduled at. <code>period</code> may
-be zero if the thread has no preferred scheduling interval. <code>capacity</code> is the proportion of
-the scheduling interval the thread needs to be running to achieve good performance or to
-meet the scheduling deadline defined by <code>period</code>. <code>capacity</code> may be zero if the workload has
-no firm runtime requirements. Note that <code>capacity</code> should be a good faith estimate based on
-the worst case runtime the thread requires each period.  Excessive capacity requests may
-be rejected or result in scaling back the performance of other threads to fit resource
-limits.</p>
-<p>Capacity, max runtime, and period have the following relationship:</p>
-<p>capacity = max runtime / period</p>
-<p>Where:</p>
-<p>0 &lt;= max runtime &lt;= period    and    0 &lt;= capacity &lt;= 1</p>
-<p>For heterogeneous systems, the capacity should be planned / measured against the highest
-performance processor(s) in the system. The system will automatically adjust the effective
-capacity to account for slower processors and operating points and will avoid processors and
-operating points that are too slow to meet the requested scheduling parameters (provided
-they are reasonable).</p>
-<p>Returns the period and capacity (actually maximum runtime) that was applied, either of which
-may be zero to indicate not applicable.</p>
-
-
+<p><code>name</code> is the name of the component requesting the profile. <code>period</code> is the suggested
+interval to be scheduled at. If <code>period</code> is 0, then the server will select an appropriate
+interval in an implemenation dependent way. <code>capacity</code> is the suggested CPU capacity to
+reserve for <code>thread_handle</code>. For example, with a 0.1 capacity, 10% of a core will be
+reserved for the thread. For heterogeneous systems, this capacity should be planned against
+the highest performance processor(s) in the system.</p>
+<p>Returns the period and capacity that was applied, if a deadline profile was selected.
+Returns 0 if no deadline profile was selected.</p>
 
 #### Request {#ProfileProvider.RegisterHandlerWithCapacity_Request}
 
@@ -2326,8 +2148,6 @@ may be zero to indicate not applicable.</p>
 
 <p>Reset a thread's scheduling profile to the default.</p>
 
-
-
 #### Request {#ProfileProvider.UnregisterHandler_Request}
 
 <table>
@@ -2355,14 +2175,11 @@ may be zero to indicate not applicable.</p>
 *Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=11)*
 <p>Interface for creating audio consumers bound to a session.</p>
 
-
 ### CreateAudioConsumer {#SessionAudioConsumerFactory.CreateAudioConsumer}
 
 <p>Creates an <code>AudioConsumer</code>, which is an interface for playing audio, bound
 to a particular session. <code>session_id</code> is the identifier of the media session
 for which audio is to be rendered.</p>
-
-
 
 #### Request {#SessionAudioConsumerFactory.CreateAudioConsumer_Request}
 
@@ -2387,7 +2204,6 @@ for which audio is to be rendered.</p>
 *Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=108)*
 <p>A StreamSink that uses StreamBufferSet for buffer management.</p>
 
-
 ### AddPayloadBuffer {#SimpleStreamSink.AddPayloadBuffer}
 
 <p>Adds a payload buffer to the current buffer set associated with the
@@ -2395,8 +2211,6 @@ connection. A <code>StreamPacket</code> struct reference a payload buffer in the
 current set by ID using the <code>StreamPacket.payload_buffer_id</code> field.</p>
 <p>A buffer with ID <code>id</code> must not be in the current set when this method is
 invoked, otherwise the service will close the connection.</p>
-
-
 
 #### Request {#SimpleStreamSink.AddPayloadBuffer_Request}
 
@@ -2423,8 +2237,6 @@ invoked, otherwise the service will close the connection.</p>
 and not yet released. The response is sent after all packets have been
 released.</p>
 
-
-
 #### Request {#SimpleStreamSink.DiscardAllPackets_Request}
 
 &lt;EMPTY&gt;
@@ -2439,8 +2251,6 @@ released.</p>
 <p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
 and not yet released.</p>
 
-
-
 #### Request {#SimpleStreamSink.DiscardAllPacketsNoReply_Request}
 
 &lt;EMPTY&gt;
@@ -2450,8 +2260,6 @@ and not yet released.</p>
 
 <p>Indicates the stream has ended. The precise semantics of this method are
 determined by the inheriting interface.</p>
-
-
 
 #### Request {#SimpleStreamSink.EndOfStream_Request}
 
@@ -2464,8 +2272,6 @@ determined by the inheriting interface.</p>
 connection.</p>
 <p>A buffer with ID <code>id</code> must exist in the current set when this method is
 invoked, otherwise the service will will close the connection.</p>
-
-
 
 #### Request {#SimpleStreamSink.RemovePayloadBuffer_Request}
 
@@ -2486,8 +2292,6 @@ invoked, otherwise the service will will close the connection.</p>
 done with the associated payload memory.</p>
 <p><code>packet</code> must be valid for the current buffer set, otherwise the service
 will close the connection.</p>
-
-
 
 #### Request {#SimpleStreamSink.SendPacket_Request}
 
@@ -2514,8 +2318,6 @@ The inheriting interface must define that.</p>
 <p><code>packet</code> must be valid for the current buffer set, otherwise the service
 will close the connection.</p>
 
-
-
 #### Request {#SimpleStreamSink.SendPacketNoReply_Request}
 
 <table>
@@ -2535,7 +2337,6 @@ will close the connection.</p>
 inherited along with <code>StreamSink</code> or <code>StreamSource</code> to enable the transport
 of elementary streams between clients and services.</p>
 
-
 ### AddPayloadBuffer {#StreamBufferSet.AddPayloadBuffer}
 
 <p>Adds a payload buffer to the current buffer set associated with the
@@ -2543,8 +2344,6 @@ connection. A <code>StreamPacket</code> struct reference a payload buffer in the
 current set by ID using the <code>StreamPacket.payload_buffer_id</code> field.</p>
 <p>A buffer with ID <code>id</code> must not be in the current set when this method is
 invoked, otherwise the service will close the connection.</p>
-
-
 
 #### Request {#StreamBufferSet.AddPayloadBuffer_Request}
 
@@ -2571,8 +2370,6 @@ invoked, otherwise the service will close the connection.</p>
 connection.</p>
 <p>A buffer with ID <code>id</code> must exist in the current set when this method is
 invoked, otherwise the service will will close the connection.</p>
-
-
 
 #### Request {#StreamBufferSet.RemovePayloadBuffer_Request}
 
@@ -2686,7 +2483,6 @@ doing so can sometimes skip over re-allocation of buffers. This can be a
 useful thing to do for cases like seeking to a new location - at the
 StreamProcessor interface that can look like switching to a new stream.</p>
 
-
 ### CloseCurrentStream {#StreamProcessor.CloseCurrentStream}
 
 <p>This &quot;closes&quot; the current stream, leaving no current stream.  In
@@ -2706,8 +2502,6 @@ release_output_buffers true to get the buffers released, if the client is
 interested in trying to avoid overlap in resource usage between old
 buffers and new buffers (not all clients are).</p>
 <p>See also Sync().</p>
-
-
 
 #### Request {#StreamProcessor.CloseCurrentStream_Request}
 
@@ -2750,8 +2544,6 @@ will learn the buffer count and packet count).</p>
 <p>Other clients may first wait for sysmem to allocate, prepare to receive
 output, and then send CompleteOutputBufferPartialSettings().</p>
 
-
-
 #### Request {#StreamProcessor.CompleteOutputBufferPartialSettings_Request}
 
 <table>
@@ -2772,8 +2564,6 @@ closing the whole StreamProcessor channel on stream failure.</p>
 <p>If the server hasn't seen this message by the time a stream fails, the
 server will close the StreamProcessor channel instead of sending
 OnStreamFailed().</p>
-
-
 
 #### Request {#StreamProcessor.EnableOnStreamFailed_Request}
 
@@ -2817,8 +2607,6 @@ process OnOutputConstraints() messages until the stream_lifetime_ordinal
 is done. The client will know the stream_lifetime_ordinal is done when
 OnOutputEndOfStream(), OnStreamFailed(), or the StreamProcessor channel
 closes.</p>
-
-
 
 #### Request {#StreamProcessor.FlushEndOfStreamAndCloseStream_Request}
 
@@ -2877,8 +2665,6 @@ intentionally scrambled with respect to each other (but not scrambled
 across OnStreamFailed(), for now).</p>
 
 
-
-
 #### Response {#StreamProcessor.OnFreeInputPacket_Response}
 
 <table>
@@ -2915,8 +2701,6 @@ effectively change when the server processes QueueInputFormatDetails().
 There is not any way in the protocol short of creating a new
 StreamProcessor instance for the client to get those new &quot;recommended&quot;
 values.</p>
-
-
 
 
 #### Response {#StreamProcessor.OnInputConstraints_Response}
@@ -3000,8 +2784,6 @@ packet.</p>
 to OnOutputFormat().</p>
 
 
-
-
 #### Response {#StreamProcessor.OnOutputConstraints_Response}
 
 <table>
@@ -3040,8 +2822,6 @@ for this stream_lifetime_ordinal after this message - if a server doesn't
 follow this rule, a client should close the StreamProcessor channel.</p>
 <p>The error_detected_before bool has the same semantics as the
 error_detected_before bool in OnOutputPacket().</p>
-
-
 
 
 #### Response {#StreamProcessor.OnOutputEndOfStream_Response}
@@ -3108,8 +2888,6 @@ client (by configuring output buffers using
 SetOutputBufferPartialSettings() etc).</p>
 
 
-
-
 #### Response {#StreamProcessor.OnOutputFormat_Response}
 
 <table>
@@ -3150,8 +2928,6 @@ start of the output_packet.</p>
 indicated separately from whether the current packet is damaged.</p>
 <p>The scope of error_detected_during is from the start to the end of this
 output_packet.</p>
-
-
 
 
 #### Response {#StreamProcessor.OnOutputPacket_Response}
@@ -3202,8 +2978,6 @@ without any adverse impact to any later stream.</p>
 <p>No further messages will arrive from the server regarding the failed
 stream.  This includes any OnOutputEndOfStream() that the client would
 have otherwise expected.</p>
-
-
 
 
 #### Response {#StreamProcessor.OnStreamFailed_Response}
@@ -3259,8 +3033,6 @@ QueueInputEndOfStream() for this stream after the first
 QueueInputEndOfStream() for this stream, a server should close the
 StreamProcessor channel.</p>
 
-
-
 #### Request {#StreamProcessor.QueueInputEndOfStream_Request}
 
 <table>
@@ -3298,8 +3070,6 @@ the start of any stream).  The format specified need not match what was
 specified during stream processor creation, but if it doesn't match, the
 StreamProcessor channel might close as described above.</p>
 
-
-
 #### Request {#StreamProcessor.QueueInputFormatDetails_Request}
 
 <table>
@@ -3332,8 +3102,6 @@ previously-queued input packets.  The input data must continue as long
 as there are free packets to be assured that the server will ever
 generate the first OnOutputConstraints().</p>
 
-
-
 #### Request {#StreamProcessor.QueueInputPacket_Request}
 
 <table>
@@ -3358,8 +3126,6 @@ client to recycle an output packet that has been deallocated by an
 explicit or implicit output buffer de-configuration().  See
 buffer_lifetime_ordinal for more on that. A server must ignore any such
 stale RecycleOutputPacket() calls.</p>
-
-
 
 #### Request {#StreamProcessor.RecycleOutputPacket_Request}
 
@@ -3397,8 +3163,6 @@ server can expect that allocation is in fact complete and can expect to
 get the allocation information from sysmem immediately upon requesting
 the information from sysmem.</p>
 
-
-
 #### Request {#StreamProcessor.SetInputBufferPartialSettings_Request}
 
 <table>
@@ -3433,8 +3197,6 @@ so after a CloseCurrentStream() or FlushEndOfStreamAndCloseStream(), a
 subsequent Sync() completion must be received by the client before the
 client knows that there's no longer a current stream.</p>
 <p>See also CompleteOutputBufferPartialSettings().</p>
-
-
 
 #### Request {#StreamProcessor.SetOutputBufferPartialSettings_Request}
 
@@ -3474,8 +3236,6 @@ repeated SetInputBufferSettings() and the like, a client that spams the
 channel can expect that the channel will just close if the server or the
 channel itself gets too far behind.</p>
 
-
-
 #### Request {#StreamProcessor.Sync_Request}
 
 &lt;EMPTY&gt;
@@ -3491,14 +3251,11 @@ channel itself gets too far behind.</p>
 with <code>StreamBufferSet</code> to enable the transport of elementary streams from
 clients to services.</p>
 
-
 ### DiscardAllPackets {#StreamSink.DiscardAllPackets}
 
 <p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
 and not yet released. The response is sent after all packets have been
 released.</p>
-
-
 
 #### Request {#StreamSink.DiscardAllPackets_Request}
 
@@ -3514,8 +3271,6 @@ released.</p>
 <p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
 and not yet released.</p>
 
-
-
 #### Request {#StreamSink.DiscardAllPacketsNoReply_Request}
 
 &lt;EMPTY&gt;
@@ -3525,8 +3280,6 @@ and not yet released.</p>
 
 <p>Indicates the stream has ended. The precise semantics of this method are
 determined by the inheriting interface.</p>
-
-
 
 #### Request {#StreamSink.EndOfStream_Request}
 
@@ -3539,8 +3292,6 @@ determined by the inheriting interface.</p>
 done with the associated payload memory.</p>
 <p><code>packet</code> must be valid for the current buffer set, otherwise the service
 will close the connection.</p>
-
-
 
 #### Request {#StreamSink.SendPacket_Request}
 
@@ -3567,8 +3318,6 @@ The inheriting interface must define that.</p>
 <p><code>packet</code> must be valid for the current buffer set, otherwise the service
 will close the connection.</p>
 
-
-
 #### Request {#StreamSink.SendPacketNoReply_Request}
 
 <table>
@@ -3588,10 +3337,7 @@ will close the connection.</p>
 with <code>StreamBufferSet</code> to enable the transport of elementary streams from
 services to clients.</p>
 
-
 ### DiscardAllPackets {#StreamSource.DiscardAllPackets}
-
-
 
 
 #### Request {#StreamSource.DiscardAllPackets_Request}
@@ -3606,8 +3352,6 @@ services to clients.</p>
 ### DiscardAllPacketsNoReply {#StreamSource.DiscardAllPacketsNoReply}
 
 
-
-
 #### Request {#StreamSource.DiscardAllPacketsNoReply_Request}
 
 &lt;EMPTY&gt;
@@ -3616,8 +3360,6 @@ services to clients.</p>
 ### OnEndOfStream {#StreamSource.OnEndOfStream}
 
 <p>Indicates that the stream has ended.</p>
-
-
 
 
 #### Response {#StreamSource.OnEndOfStream_Response}
@@ -3629,8 +3371,6 @@ services to clients.</p>
 <p>Delivers a packet produced by the service. When the client is done with
 the payload memory, the client must call <code>ReleasePacket</code> to release the
 payload memory.</p>
-
-
 
 
 #### Response {#StreamSource.OnPacketProduced_Response}
@@ -3650,8 +3390,6 @@ payload memory.</p>
 <p>Releases payload memory associated with a packet previously delivered
 via <code>OnPacketProduced</code>.</p>
 
-
-
 #### Request {#StreamSource.ReleasePacket_Request}
 
 <table>
@@ -3669,13 +3407,10 @@ via <code>OnPacketProduced</code>.</p>
 *Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=24)*
 <p>Interface for creating audio consumers for local rendering.</p>
 
-
 ### CreateAudioConsumer {#UsageAudioConsumerFactory.CreateAudioConsumer}
 
 <p>Creates an <code>AudioConsumer</code>, which is an interface for playing audio, given a usage value.
 Audio submitted to such a consumer is always rendered locally.</p>
-
-
 
 #### Request {#UsageAudioConsumerFactory.CreateAudioConsumer_Request}
 
@@ -3701,7 +3436,6 @@ Audio submitted to such a consumer is always rendered locally.</p>
 <p>A protocol for watching changes to usage gain settings.</p>
 <p>The channel will close when the device is not present.</p>
 
-
 ### OnGainMuteChanged {#UsageGainListener.OnGainMuteChanged}
 
 <p>Called immediately on connection and afterward any time
@@ -3709,8 +3443,6 @@ the usage gain setting changes.</p>
 <p>Clients must respond to acknowledge the event. Clients that do not acknowledge their
 events will eventually be disconnected.</p>
 <p>Note: This API does not have mute reporting implemented; <code>muted</code> is always false.</p>
-
-
 
 #### Request {#UsageGainListener.OnGainMuteChanged_Request}
 
@@ -3739,7 +3471,6 @@ events will eventually be disconnected.</p>
 *Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=54)*
 <p>A protocol for setting up watchers of usage gain.</p>
 
-
 ### RegisterListener {#UsageGainReporter.RegisterListener}
 
 <p>Connects a listener to a stream of usage gain setting changes
@@ -3752,8 +3483,6 @@ a <code>device_unique_id</code> is needed to indentify the device.</p>
 <p><code>AudioDeviceEnumerator</code> provides programmatic access to devices
 and their unique ids if it is necessary for a client to select
 an id at runtime.</p>
-
-
 
 #### Request {#UsageGainReporter.RegisterListener_Request}
 
@@ -3784,10 +3513,7 @@ an id at runtime.</p>
 *Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=45)*
 <p>A protocol for setting up watchers of audio usages.</p>
 
-
 ### Watch {#UsageReporter.Watch}
-
-
 
 
 #### Request {#UsageReporter.Watch_Request}
@@ -3815,7 +3541,6 @@ an id at runtime.</p>
 <p>User actions, such as lowering the volume or muting a stream, are not reflected in this
 API.</p>
 
-
 ### OnStateChanged {#UsageWatcher.OnStateChanged}
 
 <p>Called on first connection and whenever the watched usage changes. The provided
@@ -3823,8 +3548,6 @@ usage will always be the bound usage; it is provided so that an implementation o
 this protocol may be bound to more than one usage.</p>
 <p>Clients must respond to acknowledge the event. Clients that do not acknowledge their
 events will eventually be disconnected.</p>
-
-
 
 #### Request {#UsageWatcher.OnStateChanged_Request}
 
@@ -5390,7 +5113,6 @@ Type: <code>uint32</code>
 using the parameter values recommended by Bluetooth Core Spec v5.3
 section 9.2.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
 </table>
@@ -5461,7 +5183,6 @@ packet can be. Values outside this range will be clipped.</p>
 using the parameter values recommended by Bluetooth Core Spec v5.3
 section 9.2.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
 </table>
@@ -6718,8 +6439,7 @@ mute the volume of all streams with this usage.</p>
             <td>
                 <code><a class='link' href='#AudioCompressedFormatCvsd'>AudioCompressedFormatCvsd</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
         </tr>
 </table>
 
@@ -6875,8 +6595,7 @@ formats.</p>
             <td>
                 <code><a class='link' href='#CvsdEncoderSettings'>CvsdEncoderSettings</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
         </tr>
 </table>
 
@@ -7524,7 +7243,7 @@ identify packets that contain key frames.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

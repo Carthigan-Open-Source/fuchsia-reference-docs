@@ -5,14 +5,12 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## DeviceWatcher {#DeviceWatcher}
 *Defined in [fuchsia.lowpan/lowpan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan/lowpan.fidl;l=44)*
 <p>Protocol for discovering and resolving LoWPAN interfaces and their
 associated control protocol instances.</p>
-
 
 ### WatchDevices {#DeviceWatcher.WatchDevices}
 
@@ -34,8 +32,6 @@ fields, then the client should assume that the original device was
 removed and a new device instance started in its place. However, while
 the client should be able to handle this condition, it should not depend
 on the server will always have this behavior.</p>
-
-
 
 #### Request {#DeviceWatcher.WatchDevices_Request}
 
@@ -68,7 +64,6 @@ on the server will always have this behavior.</p>
 <p>LoWPAN MAC address.</p>
 <p>On 802.15.4 networks, this is an EUI64.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="MacAddress.octets">
@@ -100,7 +95,7 @@ on the server will always have this behavior.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

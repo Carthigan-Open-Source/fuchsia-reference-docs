@@ -5,19 +5,15 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
 *Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=10)*
 
-
 ### AcknowledgeDeviceEvent {#Manager.AcknowledgeDeviceEvent}
 
 <p>AcknowledgeDeviceEvent must be called after any of the above events before more
 events will be sent.</p>
-
-
 
 #### Request {#Manager.AcknowledgeDeviceEvent_Request}
 
@@ -41,8 +37,6 @@ Since <code>constraints</code> may not dictate a specific format, the initial fo
 on the stream is indicated on the response.
 The connection is considered to be successful once a response has been given, unless
 <code>stream</code> is closed.</p>
-
-
 
 #### Request {#Manager.ConnectToStream_Request}
 
@@ -98,8 +92,6 @@ of all the devices it currently knows about.
 <code>description</code> describes the properties of the camera.</p>
 
 
-
-
 #### Response {#Manager.OnDeviceAvailable_Response}
 
 <table>
@@ -131,8 +123,6 @@ of all the devices it currently knows about.
 call.</p>
 
 
-
-
 #### Response {#Manager.OnDeviceMuteChanged_Response}
 
 <table>
@@ -156,8 +146,6 @@ call.</p>
 <p>Notifies the client when a camera becomes unavailable.</p>
 
 
-
-
 #### Response {#Manager.OnDeviceUnavailable_Response}
 
 <table>
@@ -173,7 +161,6 @@ call.</p>
 ## MuteControl {#MuteControl}
 *Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=67)*
 
-
 ### Mute {#MuteControl.Mute}
 
 <p>Mutes a camera.  This is independent from stopping or closing a stream.  A muted
@@ -181,8 +168,6 @@ camera will not produce any more images until
 unmute is called.  You can still connect to streams from a muted camera, but they
 will not produce frames until the camera is unmuted.
 <code>device_id</code> refers to the device_id from a previous OnDeviceAvailable call.</p>
-
-
 
 #### Request {#MuteControl.Mute_Request}
 
@@ -210,8 +195,6 @@ will not produce frames until the camera is unmuted.
 </table>
 
 ### Unmute {#MuteControl.Unmute}
-
-
 
 
 #### Request {#MuteControl.Unmute_Request}
@@ -242,12 +225,9 @@ will not produce frames until the camera is unmuted.
 ## Stream {#Stream}
 *Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=76)*
 
-
 ### AcknowledgeFrameError {#Stream.AcknowledgeFrameError}
 
 <p>Provides flow control for receiving frame errors. See OnFrameAvailable comment.</p>
-
-
 
 #### Request {#Stream.AcknowledgeFrameError_Request}
 
@@ -261,8 +241,6 @@ token is <code>dispensable</code> which means it doesn't have to be turned in to
 to complete. This also means that any SetConstraints call on the returned token can't
 conflict with the constraints in the <code>StreamConfig</code>, otherwise attempts to wait for buffers
 on the token will fail.</p>
-
-
 
 #### Request {#Stream.GetBuffers_Request}
 
@@ -284,8 +262,6 @@ on the token will fail.</p>
 ### GetImageFormats {#Stream.GetImageFormats}
 
 <p>Get the image formats that this stream supports.</p>
-
-
 
 #### Request {#Stream.GetImageFormats_Request}
 
@@ -314,8 +290,6 @@ If a frame has an error, the client must call AcknowledgeFrameError before
 another OnFrameAvailable will be called with an error frame.</p>
 
 
-
-
 #### Response {#Stream.OnFrameAvailable_Response}
 
 <table>
@@ -331,8 +305,6 @@ another OnFrameAvailable will be called with an error frame.</p>
 ### ReleaseFrame {#Stream.ReleaseFrame}
 
 <p>Unlocks the specified frame, allowing the driver to reuse the memory.</p>
-
-
 
 #### Request {#Stream.ReleaseFrame_Request}
 
@@ -352,8 +324,6 @@ another OnFrameAvailable will be called with an error frame.</p>
 <p>Change the image format of the stream. This is called when clients want
 to dynamically change the resolution of the stream while the streaming is
 is going on.</p>
-
-
 
 #### Request {#Stream.SetImageFormat_Request}
 
@@ -388,8 +358,6 @@ selection.
 Inputs are the x &amp; y coordinates for the new bounding box.
 For streams which do not support smart framing, this would
 return an error.</p>
-
-
 
 #### Request {#Stream.SetRegionOfInterest_Request}
 
@@ -439,8 +407,6 @@ return an error.</p>
 <p>Control Operations
 Starts the streaming of frames.</p>
 
-
-
 #### Request {#Stream.Start_Request}
 
 &lt;EMPTY&gt;
@@ -449,8 +415,6 @@ Starts the streaming of frames.</p>
 ### Stop {#Stream.Stop}
 
 <p>Stops the streaming of frames.</p>
-
-
 
 #### Request {#Stream.Stop_Request}
 

@@ -5,13 +5,11 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
 *Defined in [fuchsia.sysmem/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/allocator.fidl;l=13)*
 <p>Allocates system memory buffers.</p>
-
 
 ### AllocateNonSharedCollection {#Allocator.AllocateNonSharedCollection}
 
@@ -31,8 +29,6 @@ BufferCollectionInfo_2 for the BufferCollection.  The client should also
 keep the client end of this channel open while using the
 BufferCollection, and should notice when this channel closes and stop
 using the BufferCollection ASAP.</p>
-
-
 
 #### Request {#Allocator.AllocateNonSharedCollection_Request}
 
@@ -54,8 +50,6 @@ participants (using BufferCollectionToken.Duplicate()), and then
 converted into a BufferCollection using BindSharedCollection().</p>
 <p>Success/failure to populate the BufferCollection with buffers is
 determined via the BufferCollection interface.</p>
-
-
 
 #### Request {#Allocator.AllocateSharedCollection_Request}
 
@@ -90,8 +84,6 @@ BufferCollection channel is a single participant's connection to the
 logical BufferCollection.  There typically will be other participants
 with their own BufferCollection channel to the logical BufferCollection.</p>
 
-
-
 #### Request {#Allocator.BindSharedCollection_Request}
 
 <table>
@@ -123,8 +115,6 @@ fsl::GetCurrentProcessKoid()) is a good default.</p>
 BindSharedCollection() or AllocateNonSharedCollection() from this
 allocator. It does not affect BufferCollectionTokens, since they are
 often passed cross-process and should have their names managed manually.</p>
-
-
 
 #### Request {#Allocator.SetDebugClientInfo_Request}
 
@@ -183,8 +173,6 @@ be a zx_status_t from the FIDL layer.</p>
 be a BufferCollectionToken channel.  This can be obtained from
 zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
 
-
-
 #### Request {#Allocator.ValidateBufferCollectionToken_Request}
 
 <table>
@@ -234,7 +222,6 @@ out) before allocating a new BufferCollection, to help control physical
 memory fragmentation and avoid overlap of buffer allocation lifetimes for
 the old and new collections. Collections can be large enough that it's worth
 avoiding allocation overlap (in time).</p>
-
 
 ### AttachLifetimeTracking {#BufferCollection.AttachLifetimeTracking}
 
@@ -292,8 +279,6 @@ signal bits on either end of the eventpair or its peer.</p>
 <p>The server_end may lack ZX_RIGHT_SIGNAL or ZX_RIGHT_SIGNAL_PEER, but
 must have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to
 transfer without causing CodecFactory channel failure).</p>
-
-
 
 #### Request {#BufferCollection.AttachLifetimeTracking_Request}
 
@@ -374,8 +359,6 @@ to help diagnose the bug in client code):</p>
 <li>0xFFFFFFFF (this is reasonable when an attenuation mask is computed)</li>
 </ul>
 
-
-
 #### Request {#BufferCollection.AttachToken_Request}
 
 <table>
@@ -400,8 +383,6 @@ to help diagnose the bug in client code):</p>
 <p>This returns the same result code as WaitForBuffersAllocated if the
 buffer collection has been allocated or failed, or <code>ZX_ERR_UNAVAILABLE</code>
 if WaitForBuffersAllocated would block.</p>
-
-
 
 #### Request {#BufferCollection.CheckBuffersAllocated_Request}
 
@@ -459,9 +440,6 @@ constraints remain intact (just as they would if the
 BufferCollectionTokenGroup channel had remained open), and the close
 doesn't trigger or propagate failure.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.Close_Request}
 
 &lt;EMPTY&gt;
@@ -470,9 +448,6 @@ doesn't trigger or propagate failure.</p>
 ### DeprecatedClose {#BufferCollection.DeprecatedClose}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.DeprecatedClose_Request}
 
 &lt;EMPTY&gt;
@@ -481,9 +456,6 @@ doesn't trigger or propagate failure.</p>
 ### DeprecatedSetDebugClientInfo {#BufferCollection.DeprecatedSetDebugClientInfo}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.DeprecatedSetDebugClientInfo_Request}
 
 <table>
@@ -506,9 +478,6 @@ doesn't trigger or propagate failure.</p>
 ### DeprecatedSetName {#BufferCollection.DeprecatedSetName}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.DeprecatedSetName_Request}
 
 <table>
@@ -531,9 +500,6 @@ doesn't trigger or propagate failure.</p>
 ### DeprecatedSync {#BufferCollection.DeprecatedSync}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.DeprecatedSync_Request}
 
 &lt;EMPTY&gt;
@@ -565,9 +531,6 @@ filled out to match the main buffer_count.</p>
 &quot;allow_clear_aux_buffers_for_secure&quot; false to call GetAuxBuffers(), in
 which case buffer[0].vmo will not be set.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
-
-
-
 #### Request {#BufferCollection.GetAuxBuffers_Request}
 
 &lt;EMPTY&gt;
@@ -602,9 +565,6 @@ GetNodeRef() and the call to IsAlternateFor(), despite the two calls
 potentially being on different channels.</p>
 <p>See also IsAlternateFor().</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.GetNodeRef_Request}
 
 &lt;EMPTY&gt;
@@ -696,9 +656,6 @@ which selects a child sub-tree other than the sub-tree containing
 the calling Node or node_ref Node.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.IsAlternateFor_Request}
 
 <table>
@@ -750,8 +707,6 @@ buffers were allocated and can still refer to buffers by their
 buffer_index.</p>
 <p><code>constraints</code> are constraints on the buffer collection.</p>
 
-
-
 #### Request {#BufferCollection.SetConstraints_Request}
 
 <table>
@@ -780,9 +735,6 @@ is only valid when sent before SetConstraints().  Invalid settings may
 not result in channel closure until SetConstraints() is received by
 sysmem.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span> <span class="fidl-attribute fidl-version">Added: 7</span></div>
-
-
-
 #### Request {#BufferCollection.SetConstraintsAuxBuffers_Request}
 
 <table>
@@ -819,9 +771,6 @@ info directly relevant to the current client.  Also, SetVerboseLogging()
 can be used to help disambiguate if a Node is suspected of having info
 that was copied from its parent.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.SetDebugClientInfo_Request}
 
 <table>
@@ -848,9 +797,6 @@ after creating a collection. Clients can call this method to change
 when the log is printed. If multiple client set the deadline, it's
 unspecified which deadline will take effect.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.SetDebugTimeoutLogDeadline_Request}
 
 <table>
@@ -871,9 +817,6 @@ shorter. The name only affects VMOs allocated after it's set - this call
 does not rename existing VMOs. If multiple clients set different names
 then the larger priority value will win.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.SetName_Request}
 
 <table>
@@ -920,9 +863,6 @@ this message.</p>
 with the node, if we don't trust a node enough to let it turn on verbose
 logging.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.SetVerboseLogging_Request}
 
 &lt;EMPTY&gt;
@@ -960,9 +900,6 @@ know that this token is/was valid, or BufferCollectionToken.Sync() may
 hang forever.  See ValidateBufferCollectionToken() to check token
 validity first if the token isn't already known to be (is/was) valid.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollection.Sync_Request}
 
 &lt;EMPTY&gt;
@@ -992,8 +929,6 @@ Returns <code>ZX_ERR_INVALID_ARGS</code> if the request is malformed.
 Returns <code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be
 satisfied, perhaps due to hardware limitations.</p>
 <p><code>buffer_collection_info</code> has the VMO handles and other related info.</p>
-
-
 
 #### Request {#BufferCollection.WaitForBuffersAllocated_Request}
 
@@ -1026,7 +961,6 @@ being allocated.</p>
 <p>We use a channel for the BufferCollectionToken instead of a single eventpair
 (pair) because this way we can detect error conditions like a participant
 dying mid-create.</p>
-
 
 ### Close {#BufferCollectionToken.Close}
 
@@ -1067,9 +1001,6 @@ constraints remain intact (just as they would if the
 BufferCollectionTokenGroup channel had remained open), and the close
 doesn't trigger or propagate failure.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.Close_Request}
 
 &lt;EMPTY&gt;
@@ -1093,9 +1024,6 @@ as a direct parent of the group.</p>
 <p>group_request - the server end of a BufferCollectionTokenGroup channel
 to be served by sysmem.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.CreateBufferCollectionTokenGroup_Request}
 
 <table>
@@ -1112,9 +1040,6 @@ to be served by sysmem.</p>
 ### DeprecatedClose {#BufferCollectionToken.DeprecatedClose}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.DeprecatedClose_Request}
 
 &lt;EMPTY&gt;
@@ -1123,9 +1048,6 @@ to be served by sysmem.</p>
 ### DeprecatedSetDebugClientInfo {#BufferCollectionToken.DeprecatedSetDebugClientInfo}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.DeprecatedSetDebugClientInfo_Request}
 
 <table>
@@ -1148,9 +1070,6 @@ to be served by sysmem.</p>
 ### DeprecatedSetDebugTimeoutLogDeadline {#BufferCollectionToken.DeprecatedSetDebugTimeoutLogDeadline}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.DeprecatedSetDebugTimeoutLogDeadline_Request}
 
 <table>
@@ -1167,9 +1086,6 @@ to be served by sysmem.</p>
 ### DeprecatedSetName {#BufferCollectionToken.DeprecatedSetName}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.DeprecatedSetName_Request}
 
 <table>
@@ -1192,9 +1108,6 @@ to be served by sysmem.</p>
 ### DeprecatedSync {#BufferCollectionToken.DeprecatedSync}
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.DeprecatedSync_Request}
 
 &lt;EMPTY&gt;
@@ -1244,8 +1157,6 @@ attenuation should be applied.</p>
 The client end of this channel acts as another participant in creating the
 shared BufferCollection.</p>
 
-
-
 #### Request {#BufferCollectionToken.Duplicate_Request}
 
 <table>
@@ -1288,8 +1199,6 @@ participant to gain rights that the participant doesn't already have.
 The value ZX_RIGHT_SAME_RIGHTS can be used to specify that no
 attenuation should be applied.</p>
 
-
-
 #### Request {#BufferCollectionToken.DuplicateSync_Request}
 
 <table>
@@ -1326,9 +1235,6 @@ GetNodeRef() and the call to IsAlternateFor(), despite the two calls
 potentially being on different channels.</p>
 <p>See also IsAlternateFor().</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.GetNodeRef_Request}
 
 &lt;EMPTY&gt;
@@ -1420,9 +1326,6 @@ which selects a child sub-tree other than the sub-tree containing
 the calling Node or node_ref Node.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.IsAlternateFor_Request}
 
 <table>
@@ -1471,9 +1374,6 @@ info directly relevant to the current client.  Also, SetVerboseLogging()
 can be used to help disambiguate if a Node is suspected of having info
 that was copied from its parent.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.SetDebugClientInfo_Request}
 
 <table>
@@ -1500,9 +1400,6 @@ after creating a collection. Clients can call this method to change
 when the log is printed. If multiple client set the deadline, it's
 unspecified which deadline will take effect.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.SetDebugTimeoutLogDeadline_Request}
 
 <table>
@@ -1562,8 +1459,6 @@ a direct child of the group has BufferCollection.AttachToken() which can
 be used to replace the failed dispensable token.</p>
 <p>SetDispensable() on an already-dispensable token is idempotent.</p>
 
-
-
 #### Request {#BufferCollectionToken.SetDispensable_Request}
 
 &lt;EMPTY&gt;
@@ -1576,9 +1471,6 @@ shorter. The name only affects VMOs allocated after it's set - this call
 does not rename existing VMOs. If multiple clients set different names
 then the larger priority value will win.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.SetName_Request}
 
 <table>
@@ -1625,9 +1517,6 @@ this message.</p>
 with the node, if we don't trust a node enough to let it turn on verbose
 logging.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.SetVerboseLogging_Request}
 
 &lt;EMPTY&gt;
@@ -1665,9 +1554,6 @@ know that this token is/was valid, or BufferCollectionToken.Sync() may
 hang forever.  See ValidateBufferCollectionToken() to check token
 validity first if the token isn't already known to be (is/was) valid.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionToken.Sync_Request}
 
 &lt;EMPTY&gt;
@@ -1749,8 +1635,6 @@ SetDispensable() or AttachToken() and the BufferCollectionTokenGroup is part
 of a sub-tree under such a node that doesn't propagate failure to its
 parent).</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 ### AllChildrenPresent {#BufferCollectionTokenGroup.AllChildrenPresent}
 
 <p>AllChildrenPresent()</p>
@@ -1760,8 +1644,6 @@ can know when it's ok to start aggregating constraints.</p>
 <p>If Close() is to be sent, it should be sent <em>after</em>
 AllChildrenPresent(), else failure of the group and propagation of the
 failure to the group's parent will still be triggered.</p>
-
-
 
 #### Request {#BufferCollectionTokenGroup.AllChildrenPresent_Request}
 
@@ -1807,9 +1689,6 @@ constraints remain intact (just as they would if the
 BufferCollectionTokenGroup channel had remained open), and the close
 doesn't trigger or propagate failure.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionTokenGroup.Close_Request}
 
 &lt;EMPTY&gt;
@@ -1825,8 +1704,6 @@ includes the Sync().</p>
 <p>rights_attenuation_mask - If ZX_RIGHT_SAME_RIGHTS, the created token
 allows the holder to get the same rights to buffers as the parent token
 (of the group) had.</p>
-
-
 
 #### Request {#BufferCollectionTokenGroup.CreateChild_Request}
 
@@ -1856,8 +1733,6 @@ potentially multiple calls to CreateChild() and CreateChildrenSync()).</p>
 <p>The maximum permissible total number of children per group, and total
 number of nodes in an overall tree (from the root) are capped to limits
 which are not configurable via these protocols.</p>
-
-
 
 #### Request {#BufferCollectionTokenGroup.CreateChildrenSync_Request}
 
@@ -1895,9 +1770,6 @@ GetNodeRef() and the call to IsAlternateFor(), despite the two calls
 potentially being on different channels.</p>
 <p>See also IsAlternateFor().</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionTokenGroup.GetNodeRef_Request}
 
 &lt;EMPTY&gt;
@@ -1989,9 +1861,6 @@ which selects a child sub-tree other than the sub-tree containing
 the calling Node or node_ref Node.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionTokenGroup.IsAlternateFor_Request}
 
 <table>
@@ -2040,9 +1909,6 @@ info directly relevant to the current client.  Also, SetVerboseLogging()
 can be used to help disambiguate if a Node is suspected of having info
 that was copied from its parent.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionTokenGroup.SetDebugClientInfo_Request}
 
 <table>
@@ -2069,9 +1935,6 @@ after creating a collection. Clients can call this method to change
 when the log is printed. If multiple client set the deadline, it's
 unspecified which deadline will take effect.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionTokenGroup.SetDebugTimeoutLogDeadline_Request}
 
 <table>
@@ -2092,9 +1955,6 @@ shorter. The name only affects VMOs allocated after it's set - this call
 does not rename existing VMOs. If multiple clients set different names
 then the larger priority value will win.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionTokenGroup.SetName_Request}
 
 <table>
@@ -2141,9 +2001,6 @@ this message.</p>
 with the node, if we don't trust a node enough to let it turn on verbose
 logging.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionTokenGroup.SetVerboseLogging_Request}
 
 &lt;EMPTY&gt;
@@ -2181,9 +2038,6 @@ know that this token is/was valid, or BufferCollectionToken.Sync() may
 hang forever.  See ValidateBufferCollectionToken() to check token
 validity first if the token isn't already known to be (is/was) valid.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#BufferCollectionTokenGroup.Sync_Request}
 
 &lt;EMPTY&gt;
@@ -2210,14 +2064,11 @@ for proper functioning of at least the BufferCollection interface since
 that interface has requests that don't complete until the devhost has
 constraints from other participants.</p>
 
-
 ### Connect {#DriverConnector.Connect}
 
 <p>This one-way message sends in the server end of an Allocator channel.</p>
 <p><code>allocator_request</code> will be served by the sysmem driver (or the channel
 will close).</p>
-
-
 
 #### Request {#DriverConnector.Connect_Request}
 
@@ -2233,8 +2084,6 @@ will close).</p>
 
 
 ### SetAuxServiceDirectory {#DriverConnector.SetAuxServiceDirectory}
-
-
 
 
 #### Request {#DriverConnector.SetAuxServiceDirectory_Request}
@@ -2253,8 +2102,6 @@ will close).</p>
 ## Node {#Node}
 *Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=26)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 ### Close {#Node.Close}
 
 <p>On a BufferCollectionToken channel:</p>
@@ -2294,9 +2141,6 @@ constraints remain intact (just as they would if the
 BufferCollectionTokenGroup channel had remained open), and the close
 doesn't trigger or propagate failure.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#Node.Close_Request}
 
 &lt;EMPTY&gt;
@@ -2313,9 +2157,6 @@ GetNodeRef() and the call to IsAlternateFor(), despite the two calls
 potentially being on different channels.</p>
 <p>See also IsAlternateFor().</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#Node.GetNodeRef_Request}
 
 &lt;EMPTY&gt;
@@ -2407,9 +2248,6 @@ which selects a child sub-tree other than the sub-tree containing
 the calling Node or node_ref Node.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#Node.IsAlternateFor_Request}
 
 <table>
@@ -2458,9 +2296,6 @@ info directly relevant to the current client.  Also, SetVerboseLogging()
 can be used to help disambiguate if a Node is suspected of having info
 that was copied from its parent.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#Node.SetDebugClientInfo_Request}
 
 <table>
@@ -2487,9 +2322,6 @@ after creating a collection. Clients can call this method to change
 when the log is printed. If multiple client set the deadline, it's
 unspecified which deadline will take effect.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#Node.SetDebugTimeoutLogDeadline_Request}
 
 <table>
@@ -2510,9 +2342,6 @@ shorter. The name only affects VMOs allocated after it's set - this call
 does not rename existing VMOs. If multiple clients set different names
 then the larger priority value will win.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#Node.SetName_Request}
 
 <table>
@@ -2559,9 +2388,6 @@ this message.</p>
 with the node, if we don't trust a node enough to let it turn on verbose
 logging.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#Node.SetVerboseLogging_Request}
 
 &lt;EMPTY&gt;
@@ -2599,9 +2425,6 @@ know that this token is/was valid, or BufferCollectionToken.Sync() may
 hang forever.  See ValidateBufferCollectionToken() to check token
 validity first if the token isn't already known to be (is/was) valid.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#Node.Sync_Request}
 
 &lt;EMPTY&gt;
@@ -2626,7 +2449,6 @@ physical memory.  Presently, fixed-location secure heaps are configured via
 TEE, as the plumbing goes from the bootloader to the TEE.  However, this
 protocol intentionally doesn't care which heaps are dynamically-allocated
 and which are fixed-location.</p>
-
 
 ### AddSecureHeapPhysicalRange {#SecureMem.AddSecureHeapPhysicalRange}
 
@@ -2660,8 +2482,6 @@ with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are possible, such as from communication failures or
 server propagation of zx_status_t failures.</li>
 </ul>
-
-
 
 #### Request {#SecureMem.AddSecureHeapPhysicalRange_Request}
 
@@ -2724,8 +2544,6 @@ with TEE which doesn't generate zx_status_t errors).</li>
 server propagation of zx_status_t failures.</li>
 </ul>
 
-
-
 #### Request {#SecureMem.DeleteSecureHeapPhysicalRange_Request}
 
 <table>
@@ -2761,9 +2579,6 @@ some physical space to auto-detect how many ranges are REE-usable.  Any
 temporary HW protection ranges will be deleted before this request
 completes.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#SecureMem.GetPhysicalSecureHeapProperties_Request}
 
 <table>
@@ -2809,8 +2624,6 @@ with TEE which doesn't generate zx_status_t errors).</li>
 <li>other errors are possible, such as from communication failures or
 server propagation of zx_status_t failures</li>
 </ul>
-
-
 
 #### Request {#SecureMem.GetPhysicalSecureHeaps_Request}
 
@@ -2867,8 +2680,6 @@ with TEE which doesn't generate zx_status_t errors).</li>
 server propagation of zx_status_t failures.</li>
 </ul>
 
-
-
 #### Request {#SecureMem.ModifySecureHeapPhysicalRange_Request}
 
 <table>
@@ -2910,8 +2721,6 @@ covering range is typically the entire physical range (or a range
 which covers even more) of a heap configured by the TEE and whose
 configuration is conveyed to sysmem via GetPhysicalSecureHeaps().</p>
 <p>Ongoing DMA is not disrupted by this request.</p>
-
-
 
 #### Request {#SecureMem.ZeroSubRange_Request}
 
@@ -3451,7 +3260,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### ColorSpace  {#ColorSpace data-text="ColorSpace"}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=124)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=118)*
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
 Parametric color spaces may require additional properties.</p>
@@ -3857,10 +3666,7 @@ Can be &lt; the width implied by stride_bytes.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Stride in bytes of plane 0.  Planes beyond plane 0 (if any, depending on
-pixel_format) have a known fixed relationship with plane 0's stride.
-For Intel tiled textures, the stride is for the linearized version of the texture.</p>
-</td>
+            <td></td>
             <td>No default</td>
         </tr>
         <tr id="ImageFormat_2.display_width">
@@ -4249,7 +4055,7 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### ColorSpaceType [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#ColorSpaceType data-text="ColorSpaceType"}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=154)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=148)*
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
 example, we'd add a separate entry to this list for that variant.  Similarly
@@ -4335,14 +4141,6 @@ insufficiently-defined combos).</p>
             <td><p>Either the pixel format doesn't represent a color, or it's in an
 application-specific colorspace that isn't describable by another entry
 in this enum.</p>
-</td>
-        </tr>
-        <tr id="ColorSpaceType.DO_NOT_CARE">
-<td><h3 id="ColorSpaceType.DO_NOT_CARE" class="add-link hide-from-toc">DO_NOT_CARE</h3></td>
-            <td><code>4294967294</code></td>
-            <td><p>The sysmem client is explicitly indicating that the sysmem client does
-not care which color space is chosen / used.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 </td>
         </tr>
 </table>
@@ -4539,15 +4337,6 @@ Compatible with ZX_PIXEL_FORMAT_ARGB_2_10_10_10.</p>
             <td><p>32bpp BGRA, 1 plane. 2 bits A, 10 bits R/G/B.
 Compatible with VK_FORMAT_A2B10G10R10_UNORM_PACK32.
 Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
-</td>
-        </tr>
-        <tr id="PixelFormatType.DO_NOT_CARE">
-<td><h3 id="PixelFormatType.DO_NOT_CARE" class="add-link hide-from-toc">DO_NOT_CARE</h3></td>
-            <td><code>4294967294</code></td>
-            <td><p>The sysmem client is explicitly indicating that the sysmem client does
-not care which pixel format is chosen / used.  When setting this value,
-the sysmem client must not set format_modifier_value.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 </td>
         </tr>
 </table>
@@ -5291,8 +5080,7 @@ considered in aggregation attempts to a separate maximum that is not
 settable via these protocols.  The maximum number of total nodes in a sysmem
 token tree is limited to a separate maximum that is not settable via these
 protocols.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="MAX_COUNT_DUPLICATES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=8">MAX_COUNT_DUPLICATES</a></td>

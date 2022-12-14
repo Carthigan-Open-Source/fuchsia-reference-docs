@@ -6,7 +6,6 @@
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
-
 ## **STRUCTS**
 
 ### CSsid  {#CSsid data-text="CSsid"}
@@ -1119,8 +1118,7 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
                     <code>32</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
         </tr>
         <tr id="MAX_MESH_ID_BYTE_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=34">MAX_MESH_ID_BYTE_LEN</a></td>
@@ -1205,8 +1203,7 @@ that assumes a channel number does not exceed one octet.</p>
                     <code>3</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div></td>
         </tr>
         <tr id="SSID_LIST_MAX">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=19">SSID_LIST_MAX</a></td>
@@ -1275,7 +1272,7 @@ Since the IE header is two octets, the whole IE max length is 257 octets.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

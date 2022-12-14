@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
@@ -21,13 +20,10 @@ state often use this interface directly. These clients use the
 <code>CreateWithoutStarting</code> method to create the process without actually
 starting it.</p>
 
-
 ### AddArgs {#Launcher.AddArgs}
 
 <p>Adds the given arguments to the command-line for the process.</p>
 <p>Calling this method multiple times concatenates the arguments.</p>
-
-
 
 #### Request {#Launcher.AddArgs_Request}
 
@@ -47,8 +43,6 @@ starting it.</p>
 <p>Adds the given variables to the environment variables for the process.</p>
 <p>Calling this method multiple times concatenates the variables.</p>
 
-
-
 #### Request {#Launcher.AddEnvirons_Request}
 
 <table>
@@ -66,8 +60,6 @@ starting it.</p>
 
 <p>Adds the given handles to the startup handles for the process.</p>
 <p>Calling this method multiple times concatenates the handles.</p>
-
-
 
 #### Request {#Launcher.AddHandles_Request}
 
@@ -88,8 +80,6 @@ starting it.</p>
 <p>The paths in the namespace must be non-overlapping. See
 <a href="https://fuchsia.dev/fuchsia-src/concepts/process/namespaces">https://fuchsia.dev/fuchsia-src/concepts/process/namespaces</a> for details.</p>
 <p>Calling this method multiple times concatenates the names.</p>
-
-
 
 #### Request {#Launcher.AddNames_Request}
 
@@ -112,8 +102,6 @@ state and is ready to launch another process.</p>
 <p>The caller is responsible for calling <code>zx_process_start</code> using the data
 in <code>ProcessStartData</code> to actually start the process.</p>
 <p><code>data</code> is present if, and only if, <code>status</code> is <code>ZX_OK</code>.</p>
-
-
 
 #### Request {#Launcher.CreateWithoutStarting_Request}
 
@@ -153,8 +141,6 @@ in <code>ProcessStartData</code> to actually start the process.</p>
 state and is ready to launch another process.</p>
 <p><code>process</code> is present if, and only if, <code>status</code> is <code>ZX_OK</code>.</p>
 
-
-
 #### Request {#Launcher.Launch_Request}
 
 <table>
@@ -191,9 +177,6 @@ state and is ready to launch another process.</p>
 <p>Sets the options with which the process is created.</p>
 <p>Calling this method multiple times will overwrite the current options.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#Launcher.SetOptions_Request}
 
 <table>
@@ -222,7 +205,6 @@ associated shared libraries.</p>
 <code>fdio_spawn_etc</code> use this interface internally when they try to run a file
 with a <code>#!resolve</code> directive.</p>
 <p><b>DEPRECATED </b></p>
-
 ### Resolve {#Resolver.Resolve}
 
 <p>Resolves the given <code>name</code> to an <code>executable</code> and an shared library
@@ -234,8 +216,6 @@ handle when launching the process.</p>
 <p>For example, the resolver might locate the given <code>name</code> inside a package
 and return the executable binary from the package as well as a shared
 library loader scoped to that package.</p>
-
-
 
 #### Request {#Resolver.Resolve_Request}
 

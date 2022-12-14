@@ -5,13 +5,11 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ElementarySource {#ElementarySource}
 *Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=69)*
 <p><code>Source</code> variant for providing elementary streams directly to the player.</p>
-
 
 ### AddBinding {#ElementarySource.AddBinding}
 
@@ -19,8 +17,6 @@
 the client can obtain an additional channel through which to communicate
 to this <code>ElementarySource</code> even after a channel is consumed by a call to
 <code>SourceManager.SetSource</code>.</p>
-
-
 
 #### Request {#ElementarySource.AddBinding_Request}
 
@@ -45,8 +41,6 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 <code>ticks_per_second_denominator</code> should be 1. To use units of frames for
 48k audio, <code>ticks_per_second_numerator</code> should be 48000 and
 <code>ticks_per_second_denominator</code> should be 1.</p>
-
-
 
 #### Request {#ElementarySource.AddStream_Request}
 
@@ -83,8 +77,6 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 
 
-
-
 #### Response {#ElementarySource.OnStatusChanged_Response}
 
 <table>
@@ -101,12 +93,9 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 *Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/player.fidl;l=14)*
 <p>Plays media.</p>
 
-
 ### AddBinding {#Player.AddBinding}
 
 <p>Adds a new binding to this player.</p>
-
-
 
 #### Request {#Player.AddBinding_Request}
 
@@ -125,8 +114,6 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 <p>Binds to the gain control for this player.</p>
 
-
-
 #### Request {#Player.BindGainControl_Request}
 
 <table>
@@ -144,8 +131,6 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 <p>Cancels a pending transition, returning the source. If no transition is
 pending, the request channel is closed.</p>
-
-
 
 #### Request {#Player.CancelSourceTransition_Request}
 
@@ -167,8 +152,6 @@ streams to the player. duration_ns, can_pause, can_seek and metadata are
 all included in the SourceStatus and, when the <code>ElementarySource</code> is used by
 the player, in the <code>PlayerStatus</code> as well. <code>can_pause</code> and <code>can_seek</code>, when
 false, constrain the capabilities of the player.</p>
-
-
 
 #### Request {#Player.CreateElementarySource_Request}
 
@@ -211,8 +194,6 @@ false, constrain the capabilities of the player.</p>
 
 <p>Creates a source that reads from a file.</p>
 
-
-
 #### Request {#Player.CreateFileSource_Request}
 
 <table>
@@ -235,8 +216,6 @@ false, constrain the capabilities of the player.</p>
 ### CreateReaderSource {#Player.CreateReaderSource}
 
 <p>Creates a source that reads from a <code>SeekingReader</code>.</p>
-
-
 
 #### Request {#Player.CreateReaderSource_Request}
 
@@ -261,8 +240,6 @@ false, constrain the capabilities of the player.</p>
 
 <p>Creates a video view.</p>
 
-
-
 #### Request {#Player.CreateView_Request}
 
 <table>
@@ -282,8 +259,6 @@ false, constrain the capabilities of the player.</p>
 changes thereafter.</p>
 
 
-
-
 #### Response {#Player.OnStatusChanged_Response}
 
 <table>
@@ -300,8 +275,6 @@ changes thereafter.</p>
 
 <p>Pauses playback.</p>
 
-
-
 #### Request {#Player.Pause_Request}
 
 &lt;EMPTY&gt;
@@ -311,8 +284,6 @@ changes thereafter.</p>
 
 <p>Starts playback.</p>
 
-
-
 #### Request {#Player.Play_Request}
 
 &lt;EMPTY&gt;
@@ -321,8 +292,6 @@ changes thereafter.</p>
 ### Seek {#Player.Seek}
 
 <p>Seeks to the specified position, specified in nanoseconds.</p>
-
-
 
 #### Request {#Player.Seek_Request}
 
@@ -341,8 +310,6 @@ changes thereafter.</p>
 
 <p>Sets a file channel to read from.</p>
 
-
-
 #### Request {#Player.SetFileSource_Request}
 
 <table>
@@ -359,8 +326,6 @@ changes thereafter.</p>
 ### SetFileSourceWithOptions {#Player.SetFileSourceWithOptions}
 
 <p>Sets a file channel to read from.</p>
-
-
 
 #### Request {#Player.SetFileSourceWithOptions_Request}
 
@@ -387,8 +352,6 @@ changes thereafter.</p>
 <code>timeline_function</code> field of <code>PlayerStatus</code> indicates the actual rate when the player
 is playing.</p>
 
-
-
 #### Request {#Player.SetPlaybackRate_Request}
 
 <table>
@@ -406,8 +369,6 @@ is playing.</p>
 
 <p>Sets the source for this player to use. If source is null, the player
 becomes idle.</p>
-
-
 
 #### Request {#Player.SetSource_Request}
 
@@ -428,8 +389,6 @@ becomes idle.</p>
 reaches transition_pts. The new source starts playback at start_pts. If
 a transition is already pending, it will be discarded in favor of the new
 transition.</p>
-
-
 
 #### Request {#Player.TransitionToSource_Request}
 
@@ -459,10 +418,7 @@ transition.</p>
 ## SeekingReader {#SeekingReader}
 *Defined in [fuchsia.media.playback/seeking_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=10)*
 
-
 ### Describe {#SeekingReader.Describe}
-
-
 
 
 #### Request {#SeekingReader.Describe_Request}
@@ -495,8 +451,6 @@ transition.</p>
 </table>
 
 ### ReadAt {#SeekingReader.ReadAt}
-
-
 
 
 #### Request {#SeekingReader.ReadAt_Request}
@@ -534,10 +488,7 @@ transition.</p>
 *Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=60)*
 <p>A source of content that may be used by a player.</p>
 
-
 ### OnStatusChanged {#Source.OnStatusChanged}
-
-
 
 
 
@@ -557,13 +508,10 @@ transition.</p>
 *Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=10)*
 <p>Manages sources on behalf of a Player.</p>
 
-
 ### CancelSourceTransition {#SourceManager.CancelSourceTransition}
 
 <p>Cancels a pending transition, returning the source. If no transition is
 pending, the request channel is closed.</p>
-
-
 
 #### Request {#SourceManager.CancelSourceTransition_Request}
 
@@ -585,8 +533,6 @@ streams to the player. duration_ns, can_pause, can_seek and metadata are
 all included in the SourceStatus and, when the <code>ElementarySource</code> is used by
 the player, in the <code>PlayerStatus</code> as well. <code>can_pause</code> and <code>can_seek</code>, when
 false, constrain the capabilities of the player.</p>
-
-
 
 #### Request {#SourceManager.CreateElementarySource_Request}
 
@@ -629,8 +575,6 @@ false, constrain the capabilities of the player.</p>
 
 <p>Creates a source that reads from a file.</p>
 
-
-
 #### Request {#SourceManager.CreateFileSource_Request}
 
 <table>
@@ -653,8 +597,6 @@ false, constrain the capabilities of the player.</p>
 ### CreateReaderSource {#SourceManager.CreateReaderSource}
 
 <p>Creates a source that reads from a <code>SeekingReader</code>.</p>
-
-
 
 #### Request {#SourceManager.CreateReaderSource_Request}
 
@@ -680,8 +622,6 @@ false, constrain the capabilities of the player.</p>
 <p>Sets the source for this player to use. If source is null, the player
 becomes idle.</p>
 
-
-
 #### Request {#SourceManager.SetSource_Request}
 
 <table>
@@ -701,8 +641,6 @@ becomes idle.</p>
 reaches transition_pts. The new source starts playback at start_pts. If
 a transition is already pending, it will be discarded in favor of the new
 transition.</p>
-
-
 
 #### Request {#SourceManager.TransitionToSource_Request}
 

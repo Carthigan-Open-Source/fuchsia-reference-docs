@@ -7,7 +7,6 @@
 
 
 
-
 ## **ENUMS**
 
 ### Key [flexible](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute} {#Key data-text="Key"}
@@ -678,29 +677,25 @@ Actual behavior varies by layout.</p>
             <td><code>458879</code></td>
             <td><p>Mute</p>
 <p>Silences played sounds.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="Key.VOLUME_DOWN">
 <td><h3 id="Key.VOLUME_DOWN" class="add-link hide-from-toc">VOLUME_DOWN</h3></td>
             <td><code>458881</code></td>
             <td><p>Turn volume down</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="Key.VOLUME_UP">
 <td><h3 id="Key.VOLUME_UP" class="add-link hide-from-toc">VOLUME_UP</h3></td>
             <td><code>458880</code></td>
             <td><p>Turn volume up</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="Key.PLAY_PAUSE">
 <td><h3 id="Key.PLAY_PAUSE" class="add-link hide-from-toc">PLAY_PAUSE</h3></td>
             <td><code>786637</code></td>
             <td><p>Play media, or pause media if playing</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="Key.MEDIA_MUTE">
 <td><h3 id="Key.MEDIA_MUTE" class="add-link hide-from-toc">MEDIA_MUTE</h3></td>
@@ -728,46 +723,40 @@ notification sounds.</p>
             <td><p>Back</p>
 <p>Go back to the previous page in the browser.
 This, and other action keys are <a href="https://source.chromium.org/chromium/chromium/src/+/main:ui/events/keycodes/dom/dom_code_data.inc">defined in Chromium</a>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="Key.AC_REFRESH">
 <td><h3 id="Key.AC_REFRESH" class="add-link hide-from-toc">AC_REFRESH</h3></td>
             <td><code>786983</code></td>
             <td><p>Refresh</p>
 <p>Refresh the current page in the browser.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="Key.AC_FULL_SCREEN_VIEW">
 <td><h3 id="Key.AC_FULL_SCREEN_VIEW" class="add-link hide-from-toc">AC_FULL_SCREEN_VIEW</h3></td>
             <td><code>786992</code></td>
             <td><p>Full screen view</p>
 <p>Zooms the focused window to full screen.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="Key.AC_SELECT_TASK_APPLICATION">
 <td><h3 id="Key.AC_SELECT_TASK_APPLICATION" class="add-link hide-from-toc">AC_SELECT_TASK_APPLICATION</h3></td>
             <td><code>786850</code></td>
             <td><p>Select task/application</p>
 <p>Shows the task selection window</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="Key.BRIGHTNESS_DOWN">
 <td><h3 id="Key.BRIGHTNESS_DOWN" class="add-link hide-from-toc">BRIGHTNESS_DOWN</h3></td>
             <td><code>786543</code></td>
             <td><p>Reduce screen brightness</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="Key.BRIGHTNESS_UP">
 <td><h3 id="Key.BRIGHTNESS_UP" class="add-link hide-from-toc">BRIGHTNESS_UP</h3></td>
             <td><code>786544</code></td>
             <td><p>Increase screen brightness</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="Key.ASSISTANT">
 <td><h3 id="Key.ASSISTANT" class="add-link hide-from-toc">ASSISTANT</h3></td>
@@ -775,15 +764,13 @@ This, and other action keys are <a href="https://source.chromium.org/chromium/ch
             <td><p>NOTE: the following are self-defined and do not have to follow the HID usage pages.
 We use HID-Vendor-Specific page 0xFFFF to represent Fuchsia defined keys.
 Assistant Key.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="Key.POWER">
 <td><h3 id="Key.POWER" class="add-link hide-from-toc">POWER</h3></td>
             <td><code>4294901762</code></td>
             <td><p>Power Button.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
 </table>
 
@@ -814,13 +801,6 @@ ever applied.</p>
 <td><h3 id="KeymapId.US_DVORAK" class="add-link hide-from-toc">US_DVORAK</h3></td>
             <td><code>2</code></td>
             <td><p>The US Dvorak keymap.</p>
-</td>
-        </tr>
-        <tr id="KeymapId.US_COLEMAK">
-<td><h3 id="KeymapId.US_COLEMAK" class="add-link hide-from-toc">US_COLEMAK</h3></td>
-            <td><code>3</code></td>
-            <td><p>The US Colemak keymap.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
 </td>
         </tr>
 </table>

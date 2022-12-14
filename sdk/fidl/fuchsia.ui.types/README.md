@@ -6,7 +6,6 @@
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
-
 ## **STRUCTS**
 
 ### ColorRgb  {#ColorRgb data-text="ColorRgb"}

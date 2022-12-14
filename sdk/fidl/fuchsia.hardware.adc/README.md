@@ -5,18 +5,14 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=8)*
 
-
 ### GetNormalizedSample {#Device.GetNormalizedSample}
 
 <p>Get sample normalized to [0.0-1.0]</p>
-
-
 
 #### Request {#Device.GetNormalizedSample_Request}
 
@@ -39,8 +35,6 @@
 
 <p>Get adc resolution in number of bits</p>
 
-
-
 #### Request {#Device.GetResolution_Request}
 
 &lt;EMPTY&gt;
@@ -61,8 +55,6 @@
 ### GetSample {#Device.GetSample}
 
 <p>Get sample - raw count from adc</p>
-
-
 
 #### Request {#Device.GetSample_Request}
 

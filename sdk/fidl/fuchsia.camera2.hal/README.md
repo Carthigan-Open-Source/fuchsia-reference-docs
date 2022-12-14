@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
@@ -13,7 +12,6 @@
 <p>This is the interface to the camera driver
 which allows setting up a given configuration
 and setting up a stream.</p>
-
 
 ### CreateStream {#Controller.CreateStream}
 
@@ -27,8 +25,6 @@ which is requested to be set, then the HAL will be closing all existing streams
 and honor this new setup call.
 If the new stream requested is already part of the existing running configuration
 the HAL will just be creating this new stream while the other stream still exists as is.</p>
-
-
 
 #### Request {#Controller.CreateStream_Request}
 
@@ -64,8 +60,6 @@ the HAL will just be creating this new stream while the other stream still exist
 ### DisableStreaming {#Controller.DisableStreaming}
 
 
-
-
 #### Request {#Controller.DisableStreaming_Request}
 
 &lt;EMPTY&gt;
@@ -75,16 +69,12 @@ the HAL will just be creating this new stream while the other stream still exist
 
 <p>Enable/Disable Streaming</p>
 
-
-
 #### Request {#Controller.EnableStreaming_Request}
 
 &lt;EMPTY&gt;
 
 
 ### GetDeviceInfo {#Controller.GetDeviceInfo}
-
-
 
 
 #### Request {#Controller.GetDeviceInfo_Request}
@@ -108,8 +98,6 @@ the HAL will just be creating this new stream while the other stream still exist
 
 <p>Returns the next available configuration which the camera driver supports.
 Returns ZX_ERR_STOP if no new configurations are available.</p>
-
-
 
 #### Request {#Controller.GetNextConfig_Request}
 

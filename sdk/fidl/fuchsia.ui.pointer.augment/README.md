@@ -41,7 +41,6 @@ would be reasonable to mint a new augmentation.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## GlobalMouse {#GlobalMouse}
@@ -51,7 +50,6 @@ would be reasonable to mint a new augmentation.</li>
 <li>The augmented data are scoped to the view of the client.</li>
 </ul>
 
-
 ### Upgrade {#GlobalMouse.Upgrade}
 
 <p>An exchange from an <code>original</code> mouse protocol endpoint to an <code>augmented</code>
@@ -59,8 +57,6 @@ mouse protocol endpoint. If successful, <code>error</code> is empty, <code>origi
 consumed, and <code>augmented</code> is returned for the client's use. Otherwise,
 the <code>error</code> carries back <code>original</code> for the client's use, and
 <code>augmented</code> is null.</p>
-
-
 
 #### Request {#GlobalMouse.Upgrade_Request}
 
@@ -98,7 +94,6 @@ the <code>error</code> carries back <code>original</code> for the client's use, 
 <p>A method for a client to upgrade its touch event protocol to additionally
 receive local-hit data for touch events.</p>
 
-
 ### Upgrade {#LocalHit.Upgrade}
 
 <p>An exchange from an <code>original</code> touch protocol endpoint to an <code>augmented</code>
@@ -106,8 +101,6 @@ touch protocol endpoint. If successful, <code>error</code> is empty, <code>origi
 consumed, and <code>augmented</code> is returned for the client's use. Otherwise,
 the <code>error</code> carries back <code>original</code> for the client's use, and
 <code>augmented</code> is null.</p>
-
-
 
 #### Request {#LocalHit.Upgrade_Request}
 
@@ -147,13 +140,10 @@ about the global position of mouse events, and otherwise identical in
 operation. See <a class='link' href='#fuchsia.ui.pointer.MouseSource'>fuchsia.ui.pointer.MouseSource</a> for regular usage
 information.</p>
 
-
 ### Watch {#MouseSourceWithGlobalMouse.Watch}
 
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.MouseSource.Watch'>fuchsia.ui.pointer.MouseSource.Watch</a>, but with
 augmented data.</p>
-
-
 
 #### Request {#MouseSourceWithGlobalMouse.Watch_Request}
 
@@ -179,12 +169,9 @@ about the local-hit position of touch events, and otherwise identical in
 operation. See <a class='link' href='#fuchsia.ui.pointer.TouchSource'>fuchsia.ui.pointer.TouchSource</a> for regular usage
 information.</p>
 
-
 ### UpdateResponse {#TouchSourceWithLocalHit.UpdateResponse}
 
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.TouchSource.UpdateResponse'>fuchsia.ui.pointer.TouchSource.UpdateResponse</a>.</p>
-
-
 
 #### Request {#TouchSourceWithLocalHit.UpdateResponse_Request}
 
@@ -213,8 +200,6 @@ information.</p>
 
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.TouchSource.Watch'>fuchsia.ui.pointer.TouchSource.Watch</a>, but with
 augmented data.</p>
-
-
 
 #### Request {#TouchSourceWithLocalHit.Watch_Request}
 
@@ -418,7 +403,7 @@ the client's view.</p>
 
 
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

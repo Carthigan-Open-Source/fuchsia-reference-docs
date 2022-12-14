@@ -5,18 +5,14 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Counters {#Counters}
 *Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=34)*
 
-
 ### Get {#Counters.Get}
 
 <p>Returns a snapshot of the counters without resetting the counters.</p>
-
-
 
 #### Request {#Counters.Get_Request}
 
@@ -40,8 +36,6 @@
 <p>Resets all of the counters to zero returning the counter values
 immediately prior.</p>
 
-
-
 #### Request {#Counters.Reset_Request}
 
 &lt;EMPTY&gt;
@@ -64,7 +58,6 @@ immediately prior.</p>
 <p>Protocol for connecting to <a class='link' href='#Counters'>Counters</a> on a LoWPAN
 interface.</p>
 
-
 ### Connect {#CountersConnector.Connect}
 
 <p>Connects to the <a class='link' href='#DeviceCounters'>DeviceCounters</a> protocol on the
@@ -82,8 +75,6 @@ given name.</li>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The interface exists but
 does not support this protocol.</li>
 </ul>
-
-
 
 #### Request {#CountersConnector.Connect_Request}
 
@@ -112,15 +103,12 @@ monitor the device.</p>
 <p>Note that aspects of the device that deal with PII must
 be monitored and controlled via the <a class='link' href='#DeviceExtra'>DeviceExtra</a> protocol.</p>
 
-
 ### GetSupportedNetworkTypes {#Device.GetSupportedNetworkTypes}
 
 <p>Returns the types of networks supported by this interface.</p>
 <p>LoWPAN devices typically only support a single network type,
 but some devices may support more than one. Up to <code>MAX_NETWORK_TYPES</code>
 network types may be returned.</p>
-
-
 
 #### Request {#Device.GetSupportedNetworkTypes_Request}
 
@@ -157,8 +145,6 @@ assuming it wasn't already empty.</li>
 <p>If the interface was not previously provisioned,
 calling this method does nothing.</p>
 
-
-
 #### Request {#Device.LeaveNetwork_Request}
 
 &lt;EMPTY&gt;
@@ -194,8 +180,6 @@ The resulting change in state can be monitored via <code>WatchDeviceState()</cod
 Any error that prevents the operation from completing successfully
 will result in the protocol being closed.</p>
 
-
-
 #### Request {#Device.ProvisionNetwork_Request}
 
 <table>
@@ -226,8 +210,6 @@ The resulting change in state can be monitored via <code>WatchDeviceState()</cod
 Any error that prevents the operation from completing successfully
 will result in the protocol being closed.</p>
 
-
-
 #### Request {#Device.SetActive_Request}
 
 <table>
@@ -255,8 +237,6 @@ and returns the delta against the device's internal state.</p>
 the latest and most accurate state values, even if several changes
 had happened in-between calls.</p>
 
-
-
 #### Request {#Device.WatchDeviceState_Request}
 
 &lt;EMPTY&gt;
@@ -279,7 +259,6 @@ had happened in-between calls.</p>
 <p>Protocol for connecting to <a class='link' href='#Device'>Device</a> on a LoWPAN
 interface.</p>
 
-
 ### Connect {#DeviceConnector.Connect}
 
 <p>Connects to the <a class='link' href='#Device'>Device</a> protocol on the
@@ -297,8 +276,6 @@ given name.</li>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The interface exists but
 does not support this protocol.</li>
 </ul>
-
-
 
 #### Request {#DeviceConnector.Connect_Request}
 
@@ -326,7 +303,6 @@ does not support this protocol.</li>
 monitor aspects of the LoWPAN device that can, either
 directly or indirectly, leak PII or cryptographic keys.</p>
 
-
 ### GetCredential {#DeviceExtra.GetCredential}
 
 <p>Fetches the current credential.</p>
@@ -334,8 +310,6 @@ directly or indirectly, leak PII or cryptographic keys.</p>
 to <code>ProvisionNetwork</code>, <code>JoinNetwork</code>, or <code>FormNetwork</code>. If the
 device is not provisioned (for example, by calling <code>LeaveNetwork()</code>)
 then this method returns nothing.</p>
-
-
 
 #### Request {#DeviceExtra.GetCredential_Request}
 
@@ -362,9 +336,6 @@ which may differ from the static factory-assigned MAC address.</p>
 device is re-associated to a different network or a factory
 reset is performed.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#DeviceExtra.GetCurrentMacAddress_Request}
 
 &lt;EMPTY&gt;
@@ -404,8 +375,6 @@ following calls:</p>
 <li><code>DeviceExtra.FormNetwork()</code></li>
 </ul>
 
-
-
 #### Request {#DeviceExtra.WatchIdentity_Request}
 
 &lt;EMPTY&gt;
@@ -428,7 +397,6 @@ following calls:</p>
 <p>Protocol for connecting to <a class='link' href='#DeviceExtra'>DeviceExtra</a> on a LoWPAN
 interface.</p>
 
-
 ### Connect {#DeviceExtraConnector.Connect}
 
 <p>Connects to the <a class='link' href='#DeviceExtra'>DeviceExtra</a> protocol on the
@@ -446,8 +414,6 @@ given name.</li>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The interface exists but
 does not support this protocol.</li>
 </ul>
-
-
 
 #### Request {#DeviceExtraConnector.Connect_Request}
 
@@ -471,7 +437,6 @@ does not support this protocol.</li>
 ## EnergyScan {#EnergyScan}
 *Defined in [fuchsia.lowpan.device/energy_scanner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/energy_scanner.fidl;l=86)*
 
-
 ### StartEnergyScan {#EnergyScan.StartEnergyScan}
 
 <p>Starts an energy scan operation.</p>
@@ -489,8 +454,6 @@ in progress.</p>
 <p>Performing energy scans could be used to profile the spectrum
 energy for a location and thus be used to determine or refine coarse
 location information.</p>
-
-
 
 #### Request {#EnergyScan.StartEnergyScan_Request}
 
@@ -516,7 +479,6 @@ location information.</p>
 <p>Protocol for connecting to <a class='link' href='#EnergyScan'>EnergyScan</a> on a LoWPAN
 interface.</p>
 
-
 ### Connect {#EnergyScanConnector.Connect}
 
 <p>Connects to the <a class='link' href='#EnergyScan'>EnergyScan</a> protocol on the
@@ -534,8 +496,6 @@ given name.</li>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The interface exists but
 does not support this protocol.</li>
 </ul>
-
-
 
 #### Request {#EnergyScanConnector.Connect_Request}
 
@@ -561,13 +521,10 @@ does not support this protocol.</li>
 <p>Protocol for returning the results of an energy scan operation.</p>
 <p>Closing the protocol will cancel the associated scan operation.</p>
 
-
 ### Next {#EnergyScanResultStream.Next}
 
 <p>Called to fetch the next set of energy scan results.</p>
 <p>The last set will have zero items and the protocol will be closed.</p>
-
-
 
 #### Request {#EnergyScanResultStream.Next_Request}
 
@@ -878,8 +835,7 @@ considered as a synonym to Role::ROUTER.</p>
                 <code><a class='link' href='#IpCounters'>IpCounters</a></code>
             </td>
             <td><p>IP Counters for TX.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
         </tr>
         <tr id="AllCounters.ip_rx">
 <td><h3 id="AllCounters.ip_rx" class="add-link hide-from-toc">7</h3></td>
@@ -888,8 +844,7 @@ considered as a synonym to Role::ROUTER.</p>
                 <code><a class='link' href='#IpCounters'>IpCounters</a></code>
             </td>
             <td><p>IP Counters for RX.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
         </tr>
 </table>
 
@@ -1193,7 +1148,6 @@ must be ignored when read and zero when set.</p>
 *Defined in [fuchsia.lowpan.device/counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/counters.fidl;l=214)*
 <p>Counters associated with the IP layer.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="IpCounters.success">
@@ -1582,7 +1536,7 @@ time by a scan stream.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

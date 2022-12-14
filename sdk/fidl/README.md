@@ -601,10 +601,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.version/index">fuchsia.version</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.weave/index">fuchsia.weave</a></td>
     <td></td>
 </tr>

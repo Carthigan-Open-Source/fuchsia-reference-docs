@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## InputDevice {#InputDevice}
@@ -16,12 +15,9 @@ reports for each client that connects. Reports are removed from the FIFO
 once they are read by the client. If the FIFO is full, it will drop the
 oldest report to make room for an incoming report.</p>
 
-
 ### GetDescriptor {#InputDevice.GetDescriptor}
 
 <p>Gets the device descriptor for this device.</p>
-
-
 
 #### Request {#InputDevice.GetDescriptor_Request}
 
@@ -44,8 +40,6 @@ oldest report to make room for an incoming report.</p>
 
 <p>Get the feature report for a given device. This requests the state of
 the device's features.</p>
-
-
 
 #### Request {#InputDevice.GetFeatureReport_Request}
 
@@ -71,8 +65,6 @@ InputReports. For devices that don't send InputReports naturally, this
 method can be used to request a report from the device type indicated.
 Does not block, and returns ZX_ERR_NOT_SUPPORTED if <code>GetInputReport</code> or
 <code>device_type</code> are not supported.</p>
-
-
 
 #### Request {#InputDevice.GetInputReport_Request}
 
@@ -104,8 +96,6 @@ Does not block, and returns ZX_ERR_NOT_SUPPORTED if <code>GetInputReport</code> 
 <p>Open a new InputReportsReader on this device. Each reader receives
 their own reports.</p>
 
-
-
 #### Request {#InputDevice.GetInputReportsReader_Request}
 
 <table>
@@ -123,8 +113,6 @@ their own reports.</p>
 
 <p>Send a single output report to the device. This will throw an error
 if the output report does not follow the OutputDescriptor.</p>
-
-
 
 #### Request {#InputDevice.SendOutputReport_Request}
 
@@ -155,8 +143,6 @@ if the output report does not follow the OutputDescriptor.</p>
 
 <p>Set the feature report for a given device. This sets the state of
 the device's features.</p>
-
-
 
 #### Request {#InputDevice.SetFeatureReport_Request}
 
@@ -190,7 +176,6 @@ When ReadInputReports is called it drains the InputReports FIFO.
 If too many InputReports are created before the FIFO is drained, then
 the oldest InputReport will be silently discarded.</p>
 
-
 ### ReadInputReports {#InputReportsReader.ReadInputReports}
 
 <p>This is a Hanging-Get function to read the reports in the
@@ -198,8 +183,6 @@ InputReport FIFO. This will not reply until there is at least one
 report available.
 If there is already one outstanding Hanging-Get, calling this
 again will return ZX_ERR_ALREADY_BOUND.</p>
-
-
 
 #### Request {#InputReportsReader.ReadInputReports_Request}
 
@@ -1073,8 +1056,7 @@ and they should be in the same units as <code>position_x</code> and <code>positi
 contact was an intended, valid contact. The device should report 0 if the
 contact is not a valid touch. The device should report 1 if the contact is
 intended and valid (e.g. a pointing touch)</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
 </table>
 

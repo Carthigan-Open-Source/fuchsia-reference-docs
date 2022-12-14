@@ -5,20 +5,16 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Log {#Log}
 *Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=91)*
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
 
-
 ### DumpLogsSafe {#Log.DumpLogsSafe}
 
 <p>Dumps all cached logs by calling LogMany() followed by Done() on <code>log_listener</code>.
 A null <code>options</code> indicates no filtering is requested.</p>
-
-
 
 #### Request {#Log.DumpLogsSafe_Request}
 
@@ -45,8 +41,6 @@ A null <code>options</code> indicates no filtering is requested.</p>
 message.
 A null <code>options</code> indicates no filtering is requested.</p>
 
-
-
 #### Request {#Log.ListenSafe_Request}
 
 <table>
@@ -70,8 +64,6 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 <p>Listens to new log entries by calling Log() on <code>log_listener</code>.
 A null <code>options</code> indicates no filtering is requested.</p>
-
-
 
 #### Request {#Log.ListenSafeWithSelectors_Request}
 
@@ -102,12 +94,9 @@ A null <code>options</code> indicates no filtering is requested.</p>
 *Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=159)*
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
-
 ### Done {#LogListenerSafe.Done}
 
 <p>Called when this listener was passed to <code>DumpLogsSafe()</code> and all cached logs have been sent.</p>
-
-
 
 #### Request {#LogListenerSafe.Done_Request}
 
@@ -119,8 +108,6 @@ A null <code>options</code> indicates no filtering is requested.</p>
 <p>Called for single messages.</p>
 <p>The return value is used for flow control, and implementers should acknowledge receipt of
 each message in order to continue receiving future messages.</p>
-
-
 
 #### Request {#LogListenerSafe.Log_Request}
 
@@ -146,8 +133,6 @@ each message in order to continue receiving future messages.</p>
 <p>The return value is used for flow control, and implementers should acknowledge receipt of
 each batch in order to continue receiving future messages.</p>
 
-
-
 #### Request {#LogListenerSafe.LogMany_Request}
 
 <table>
@@ -169,14 +154,11 @@ each batch in order to continue receiving future messages.</p>
 *Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=126)*
 <p>Drains a program's logs.</p>
 
-
 ### Connect {#LogSink.Connect}
 
 <p>Send this socket to be drained.</p>
 <p>See //zircon/system/ulib/syslog/include/lib/syslog/wire_format.h for what is expected to be
 received over the socket.</p>
-
-
 
 #### Request {#LogSink.Connect_Request}
 
@@ -194,10 +176,8 @@ received over the socket.</p>
 ### ConnectStructured {#LogSink.ConnectStructured}
 
 <p>Send this socket to be drained, using the structured logs format.</p>
-<p>See //docs/reference/platform-spec/diagnostics/logs-encoding.md for what is expected to be
-received over the socket.</p>
-
-
+<p>See //docs/reference/diagnostics/logs/encoding.md for what is expected to be received over
+the socket.</p>
 
 #### Request {#LogSink.ConnectStructured_Request}
 
@@ -221,8 +201,6 @@ conveyed, clients should emit messages based on their default
 e.g. compile time configuration. Each client may only poll this once at a time.
 Invoking WaitForInterestChange a second time before the first call returns will
 result in an error being returned.</p>
-
-
 
 #### Request {#LogSink.WaitForInterestChange_Request}
 

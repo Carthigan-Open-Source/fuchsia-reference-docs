@@ -5,15 +5,12 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## HostNameResolver {#HostNameResolver}
 *Defined in [fuchsia.net.mdns/host_name_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/host_name_resolver.fidl;l=13)*
 <p>Discoverable protocol for resolving host names to IP addresses.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 ### ResolveHostName {#HostNameResolver.ResolveHostName}
 
 <p>Gets the addresses for the specified host.</p>
@@ -28,8 +25,6 @@ seconds is recommended.</li>
 <li>response <code>addresses</code> the addresses of the specified host, if it was found, an empty vector
 if not.</li>
 </ul>
-
-
 
 #### Request {#HostNameResolver.ResolveHostName_Request}
 
@@ -72,8 +67,6 @@ if not.</li>
 *Defined in [fuchsia.net.mdns/host_name_subscriber.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/host_name_subscriber.fidl;l=10)*
 <p>Discoverable protocol for subscribing to address changes for given host names.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 ### SubscribeToHostName {#HostNameSubscriber.SubscribeToHostName}
 
 <p>Gets the addresses for the specified host.</p>
@@ -82,8 +75,6 @@ if not.</li>
 <li>request <code>options</code> options to be applied to the subscription.</li>
 <li>request <code>listener</code> client end of the <code>HostNameSubscriptionListener</code> channel.</li>
 </ul>
-
-
 
 #### Request {#HostNameSubscriber.SubscribeToHostName_Request}
 
@@ -116,13 +107,9 @@ if not.</li>
 throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 ### OnAddressesChanged {#HostNameSubscriptionListener.OnAddressesChanged}
 
 <p>Notifies the subscriber that the addresses associated with a host name have changed.</p>
-
-
 
 #### Request {#HostNameSubscriptionListener.OnAddressesChanged_Request}
 
@@ -145,8 +132,6 @@ calling another method.</p>
 *Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=12)*
 <p>Discoverable protocol for publishing on behalf of another host.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 ### PublishProxyHost {#ProxyHostPublisher.PublishProxyHost}
 
 <p>Publishes a host name on behalf of a remote host and provides a <code>ServiceInstancePublisher</code>
@@ -164,8 +149,6 @@ the <code>perform_probe</code> option is true or not supplied (true by default),
 to verify that the host name isn't otherwise published.</p>
 <p>The proxy host created by this method persists until the <code>ServiceInstancePublisher</code>
 channel is closed.</p>
-
-
 
 #### Request {#ProxyHostPublisher.PublishProxyHost_Request}
 
@@ -214,8 +197,6 @@ channel is closed.</p>
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=106)*
 <p>Client-supplied publication responder interface.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
 ### OnPublication {#PublicationResponder.OnPublication}
 
 <p>Provides instance information for initial announcements and query
@@ -224,8 +205,6 @@ responses relating to the service instance specified in
 subtype of the service, <code>subtype</code> contains the subtype, otherwise
 it is null. If <code>publication</code> is null, no announcement or response is
 transmitted. Strings in <code>text</code> are transmitted in the TXT record.</p>
-
-
 
 #### Request {#PublicationResponder.OnPublication_Request}
 
@@ -272,8 +251,6 @@ through <code>OnPublication</code>, which replies with the new port and text
 values.</p>
 
 
-
-
 #### Response {#PublicationResponder.Reannounce_Response}
 
 &lt;EMPTY&gt;
@@ -283,8 +260,6 @@ values.</p>
 <p>Sets the subtypes for the service instance. The specified subtypes will
 be announced subject to filtering through the responder. The initial
 subtype collection is empty.</p>
-
-
 
 
 #### Response {#PublicationResponder.SetSubtypes_Response}
@@ -304,8 +279,6 @@ subtype collection is empty.</p>
 <p>Discoverable protocol for publishing service instances.
 Deprecated: use ServiceInstancePublisher.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
 ### PublishServiceInstance {#Publisher.PublishServiceInstance}
 
 <p>Publishes a service instance. <code>publication_responder</code> is consulted via its
@@ -319,8 +292,6 @@ be <code>true</code> unless the instance name is known to be unique.</p>
 <p>If a service with the same service and instance names is already published, the
 old publication will be terminated, and the responder channel for the old
 publication will be closed.</p>
-
-
 
 #### Request {#Publisher.PublishServiceInstance_Request}
 
@@ -376,8 +347,6 @@ publication will be closed.</p>
 <p>Discoverable protocol for resolving host names to IP addresses.
 Deprecated: use HostNameResolver.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
 ### ResolveHostName {#Resolver.ResolveHostName}
 
 <p>Gets the addresses for the specified host. <code>timeout</code> specifies how long
@@ -386,8 +355,6 @@ a resolution query. In typical use, a timeout of two or three seconds
 is recommended.</p>
 <p>A successful resolution may return one or both addresses. An
 unsuccessful resolution is indicated when both addresses are null.</p>
-
-
 
 #### Request {#Resolver.ResolveHostName_Request}
 
@@ -430,8 +397,6 @@ unsuccessful resolution is indicated when both addresses are null.</p>
 *Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=75)*
 <p>Client-supplied publication responder interface.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 ### OnPublication {#ServiceInstancePublicationResponder.OnPublication}
 
 <p>Provides instance information for initial announcements and query
@@ -451,8 +416,6 @@ in the TXT resource.</li>
 <li>error indicates the publication should not be sent.</li>
 </ul>
 <p>If no publication should be sent, this method should return a <code>DO_NOT_RESPOND</code> error.</p>
-
-
 
 #### Request {#ServiceInstancePublicationResponder.OnPublication_Request}
 
@@ -499,8 +462,6 @@ through <code>OnPublication</code>, which replies with the new port and text
 values.</p>
 
 
-
-
 #### Response {#ServiceInstancePublicationResponder.Reannounce_Response}
 
 &lt;EMPTY&gt;
@@ -510,8 +471,6 @@ values.</p>
 <p>Sets the subtypes for the service instance. The specified subtypes will
 be announced subject to filtering through the responder. The initial
 subtype collection is empty.</p>
-
-
 
 
 #### Response {#ServiceInstancePublicationResponder.SetSubtypes_Response}
@@ -530,8 +489,6 @@ subtype collection is empty.</p>
 *Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=13)*
 <p>Discoverable protocol for publishing service instances.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 ### PublishServiceInstance {#ServiceInstancePublisher.PublishServiceInstance}
 
 <p>Publishes a service instance. <code>publication_responder</code> is consulted via its
@@ -554,8 +511,6 @@ channel consulted when formulating service instance announcements and query resp
 <p>If a service with the same service and instance names is already published, the
 old publication will be terminated, and the responder channel for the old
 publication will be closed.</p>
-
-
 
 #### Request {#ServiceInstancePublisher.PublishServiceInstance_Request}
 
@@ -604,7 +559,6 @@ publication will be closed.</p>
 *Defined in [fuchsia.net.mdns/service_instance_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_resolver.fidl;l=11)*
 <p>Discoverable protocol for resolving service instances.</p>
 
-
 ### ResolveServiceInstance {#ServiceInstanceResolver.ResolveServiceInstance}
 
 <p>Resolves a specific service instance by sending an SRV query and returns
@@ -621,8 +575,6 @@ waiting for a response to a resolution query.</li>
 <p>A successful resolution will return target and at least one endpoint.
 Unsuccessful resolution occurs when either the service instance doesn't respond or
 there is no endpoint (IP &amp; port).</p>
-
-
 
 #### Request {#ServiceInstanceResolver.ResolveServiceInstance_Request}
 
@@ -673,14 +625,10 @@ there is no endpoint (IP &amp; port).</p>
 throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
 ### OnInstanceChanged {#ServiceSubscriber.OnInstanceChanged}
 
 <p>Notifies the subscriber that addresses or text for a known service
 instance have changed.</p>
-
-
 
 #### Request {#ServiceSubscriber.OnInstanceChanged_Request}
 
@@ -703,8 +651,6 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a service instance has been discovered.</p>
 
-
-
 #### Request {#ServiceSubscriber.OnInstanceDiscovered_Request}
 
 <table>
@@ -725,8 +671,6 @@ instance have changed.</p>
 ### OnInstanceLost {#ServiceSubscriber.OnInstanceLost}
 
 <p>Notifies the subscriber that a known service instance has been lost.</p>
-
-
 
 #### Request {#ServiceSubscriber.OnInstanceLost_Request}
 
@@ -755,8 +699,6 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a PTR query has been sent.</p>
 
-
-
 #### Request {#ServiceSubscriber.OnQuery_Request}
 
 <table>
@@ -778,8 +720,6 @@ instance have changed.</p>
 *Defined in [fuchsia.net.mdns/service_subscriber.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_subscriber.fidl;l=11)*
 <p>Discoverable protocol for finding service instances.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 ### SubscribeToAllServices {#ServiceSubscriber2.SubscribeToAllServices}
 
 <p>Subscribes to all services. The subscription lasts until <code>subscriber</code> is unbound.</p>
@@ -788,9 +728,6 @@ instance have changed.</p>
 <li>request <code>listener</code> client end of the <code>ServiceSubscriptionListener</code> channel.</li>
 </ul>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#ServiceSubscriber2.SubscribeToAllServices_Request}
 
 <table>
@@ -820,8 +757,6 @@ closed immediately and an error message is logged.</li>
 <li>request <code>options</code> options to be applied to the subscription.</li>
 <li>request <code>listener</code> client end of the <code>ServiceSubscriptionListener</code> channel.</li>
 </ul>
-
-
 
 #### Request {#ServiceSubscriber2.SubscribeToService_Request}
 
@@ -854,14 +789,10 @@ closed immediately and an error message is logged.</li>
 throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
 ### OnInstanceChanged {#ServiceSubscriptionListener.OnInstanceChanged}
 
 <p>Notifies the subscriber that addresses or text for a known service
 instance have changed.</p>
-
-
 
 #### Request {#ServiceSubscriptionListener.OnInstanceChanged_Request}
 
@@ -884,8 +815,6 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a service instance has been discovered.</p>
 
-
-
 #### Request {#ServiceSubscriptionListener.OnInstanceDiscovered_Request}
 
 <table>
@@ -906,8 +835,6 @@ instance have changed.</p>
 ### OnInstanceLost {#ServiceSubscriptionListener.OnInstanceLost}
 
 <p>Notifies the subscriber that a known service instance has been lost.</p>
-
-
 
 #### Request {#ServiceSubscriptionListener.OnInstanceLost_Request}
 
@@ -936,8 +863,6 @@ instance have changed.</p>
 
 <p>Notifies the subscriber that a PTR query has been sent.</p>
 
-
-
 #### Request {#ServiceSubscriptionListener.OnQuery_Request}
 
 <table>
@@ -960,14 +885,10 @@ instance have changed.</p>
 <p>Discoverable protocol for finding service instances.
 Deprecated: use ServiceInstanceSubscriber.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
-
 ### SubscribeToService {#Subscriber.SubscribeToService}
 
 <p>Subscribes to a service. The subscription lasts until <code>subscriber</code> is
 unbound.</p>
-
-
 
 #### Request {#Subscriber.SubscribeToService_Request}
 
@@ -996,7 +917,6 @@ unbound.</p>
 <p>An IPv4 or IPv6 host address with the id of the interface through which the address was
 received.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="HostAddress.address">
@@ -1046,7 +966,6 @@ values are rounded down to the nearest second. TTL values less than one
 second are not permitted and will result in the <code>PublicationResponder</code>
 channel being closed.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
         <tr id="Publication.port">
@@ -1150,7 +1069,6 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=199)*
 <p>Error values for instance publishing.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="Error.INVALID_SERVICE_NAME">
@@ -1186,7 +1104,6 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=113)*
 <p>Error values for <code>ServiceInstancePublicationResponder.OnPublication</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="OnPublicationError.DO_NOT_RESPOND">
@@ -1203,7 +1120,6 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=137)*
 <p>Describes the cause of a publication.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="PublicationCause.ANNOUNCEMENT">
@@ -1234,7 +1150,6 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=57)*
 <p>Error values for <code>ProxyHostPublisher.PublishProxyHost</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="PublishProxyHostError.ALREADY_PUBLISHED_LOCALLY">
@@ -1258,7 +1173,6 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=64)*
 <p>Error values for <code>ServiceInstancePublisher.PublishServiceInstance</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="PublishServiceInstanceError.ALREADY_PUBLISHED_LOCALLY">
@@ -1304,7 +1218,6 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=120)*
 <p>Describes the cause of a publication.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
         <tr id="ServiceInstancePublicationCause.ANNOUNCEMENT">
@@ -1338,7 +1251,6 @@ unicast response.</p>
 *Defined in [fuchsia.net.mdns/host_name_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/host_name_resolver.fidl;l=34)*
 <p>Options for <code>HostNameResolver.ResolveHostName</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="HostNameResolutionOptions.media">
@@ -1385,7 +1297,6 @@ value is both IPv4 and IPv6.</p>
 *Defined in [fuchsia.net.mdns/host_name_subscriber.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/host_name_subscriber.fidl;l=25)*
 <p>Options for <code>HostNameSubscriber.SubscribeToHostName</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="HostNameSubscriptionOptions.media">
@@ -1432,7 +1343,6 @@ value is both IPv4 and IPv6.</p>
 *Defined in [fuchsia.net.mdns/proxy_host_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/proxy_host_publisher.fidl;l=39)*
 <p>Options for <code>ProxyHostPublisher.PublishProxyHost</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="ProxyHostPublicationOptions.media">
@@ -1502,8 +1412,7 @@ host name. If this value is not supplied, probing is performed.</p>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4SocketAddress'>Ipv4SocketAddress</a></code>
             </td>
             <td><p>IPv4 socket address for the service. May be empty. Deprecated: use <code>addresses</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-<p><b>DEPRECATED </b></p></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div><p><b>DEPRECATED </b></p></td>
         </tr>
         <tr id="ServiceInstance.ipv6_endpoint">
 <td><h3 id="ServiceInstance.ipv6_endpoint" class="add-link hide-from-toc">4</h3></td>
@@ -1512,8 +1421,7 @@ host name. If this value is not supplied, probing is performed.</p>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>
             </td>
             <td><p>IPv6 socket address for the service. May be empty. Deprecated: use <code>addresses</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-<p><b>DEPRECATED </b></p></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div><p><b>DEPRECATED </b></p></td>
         </tr>
         <tr id="ServiceInstance.text">
 <td><h3 id="ServiceInstance.text" class="add-link hide-from-toc">5</h3></td>
@@ -1522,8 +1430,7 @@ host name. If this value is not supplied, probing is performed.</p>
                 <code>vector&lt;string&gt;[256]</code>
             </td>
             <td><p>Text strings describing the instance. Deprecated: use <code>text_strings</code>.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-<p><b>DEPRECATED </b></p></td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div><p><b>DEPRECATED </b></p></td>
         </tr>
         <tr id="ServiceInstance.srv_priority">
 <td><h3 id="ServiceInstance.srv_priority" class="add-link hide-from-toc">6</h3></td>
@@ -1561,8 +1468,7 @@ host name. If this value is not supplied, probing is performed.</p>
                 <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a>&gt;[64]</code>
             </td>
             <td><p>The socket addresses for the service instance.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="ServiceInstance.text_strings">
 <td><h3 id="ServiceInstance.text_strings" class="add-link hide-from-toc">10</h3></td>
@@ -1571,8 +1477,7 @@ host name. If this value is not supplied, probing is performed.</p>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[256]</code>
             </td>
             <td><p>Text strings describing the instance.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
 </table>
 
@@ -1586,7 +1491,6 @@ values are rounded down to the nearest second. TTL values less than one
 second are not permitted and will result in the <code>ServiceInstancePublicationResponder</code>
 channel being closed.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="ServiceInstancePublication.port">
@@ -1668,7 +1572,6 @@ of 75 minutes is used. This value is rounded down to the nearest second.</p>
 *Defined in [fuchsia.net.mdns/service_instance_publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_instance_publisher.fidl;l=42)*
 <p>Options for <code>ServiceInstancePublisher.PublishServiceInstance</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="ServiceInstancePublicationOptions.media">
@@ -1743,8 +1646,7 @@ value is both IPv4 and IPv6.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="ServiceInstanceResolutionOptions.exclude_local_proxies">
 <td><h3 id="ServiceInstanceResolutionOptions.exclude_local_proxies" class="add-link hide-from-toc">4</h3></td>
@@ -1752,8 +1654,7 @@ value is both IPv4 and IPv6.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
 </table>
 
@@ -1763,7 +1664,6 @@ value is both IPv4 and IPv6.</p>
 *Defined in [fuchsia.net.mdns/service_subscriber.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/service_subscriber.fidl;l=38)*
 <p>Options for <code>ServiceSubscriber.SubscribeToService</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="ServiceSubscriptionOptions.media">
@@ -1953,8 +1853,7 @@ Type: <code>uint32</code>
                     <code>120000000000</code>
                 </td>
                 <td><code>int64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div></td>
         </tr>
         <tr id="DEFAULT_SRV_PRIORITY">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=187">DEFAULT_SRV_PRIORITY</a></td>
@@ -1962,8 +1861,7 @@ Type: <code>uint32</code>
                     <code>0</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div></td>
         </tr>
         <tr id="DEFAULT_SRV_TTL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=193">DEFAULT_SRV_TTL</a></td>
@@ -1971,8 +1869,7 @@ Type: <code>uint32</code>
                     <code>120000000000</code>
                 </td>
                 <td><code>int64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div></td>
         </tr>
         <tr id="DEFAULT_SRV_WEIGHT">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=189">DEFAULT_SRV_WEIGHT</a></td>
@@ -1980,8 +1877,7 @@ Type: <code>uint32</code>
                     <code>0</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div></td>
         </tr>
         <tr id="DEFAULT_TXT_TTL">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=195">DEFAULT_TXT_TTL</a></td>
@@ -1989,8 +1885,7 @@ Type: <code>uint32</code>
                     <code>4500000000000</code>
                 </td>
                 <td><code>int64</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div></td>
         </tr>
         <tr id="MAX_ADDRESSES">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/common.fidl;l=101">MAX_ADDRESSES</a></td>
@@ -2018,7 +1913,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
@@ -2069,8 +1964,7 @@ names are UTF-8-encoded.</p>
             <td><p>Provides description relating to a service instance. In typical use, TXT
 strings consist of a key and value separated by '='. TXT strings must be
 at most 255 characters long and are UTF-8-encoded.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
         <tr id="txt_string">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=14">txt_string</a></td>
@@ -2079,7 +1973,6 @@ at most 255 characters long and are UTF-8-encoded.</p>
             <td><p>Provides description relating to a service instance. In typical use, TXT
 strings consist of a key and value separated by '='. TXT strings must be
 at most 255 characters long and are UTF-8-encoded.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 9</span></div></td>
         </tr>
 </table>

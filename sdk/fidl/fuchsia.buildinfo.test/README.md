@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## BuildInfoTestController {#BuildInfoTestController}
@@ -14,10 +13,7 @@
 SetBuildInfo() must be called first, else GetBuildInfo() will return
 an empty table.</p>
 
-
 ### SetBuildInfo {#BuildInfoTestController.SetBuildInfo}
-
-
 
 
 #### Request {#BuildInfoTestController.SetBuildInfo_Request}

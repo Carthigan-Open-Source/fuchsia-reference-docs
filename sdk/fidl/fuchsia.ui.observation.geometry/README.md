@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ViewTreeWatcher {#ViewTreeWatcher}
@@ -38,7 +37,6 @@ frames are issued on behalf of the context view, and a Watch() call will
 sit quietly.</p>
 <p>Lifecycle: The server endpoint is closed when the context view dies.</p>
 
-
 ### Watch {#ViewTreeWatcher.Watch}
 
 <p>A method of obtaining view tree snapshots for a particular view.</p>
@@ -54,8 +52,6 @@ Non-compliance results in channel closure.</p>
 <p>Client pacing. The server will dispatch snapshots to the caller on a
 lossless, best-effort basis, but the caller must allocate enough time to
 keep up with new snapshots.</p>
-
-
 
 #### Request {#ViewTreeWatcher.Watch_Request}
 
@@ -443,7 +439,7 @@ included in a <code>ViewTreeSnapshot</code> when the <code>BUFFER_SIZE</code> is
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
@@ -16,14 +15,11 @@ the <code>Detach</code> method has been called.</p>
 <p>If the component exits, this interface will be closed.</p>
 <p>Typically obtained via <code>Launcher.CreateComponent</code>.</p>
 
-
 ### Detach {#ComponentController.Detach}
 
 <p>Decouples the lifetime of the component from this controller.</p>
 <p>After calling <code>Detach</code>, the component will not be implicitly killed when
 this interface is closed.</p>
-
-
 
 #### Request {#ComponentController.Detach_Request}
 
@@ -35,8 +31,6 @@ this interface is closed.</p>
 <p>Terminates the component.</p>
 <p>This ComponentController connection is closed when the component has
 terminated.</p>
-
-
 
 #### Request {#ComponentController.Kill_Request}
 
@@ -50,8 +44,6 @@ terminated.</p>
 serve a directory over their <code>PA_DIRECTORY_REQUEST</code> handle.</p>
 
 
-
-
 #### Response {#ComponentController.OnDirectoryReady_Response}
 
 &lt;EMPTY&gt;
@@ -63,8 +55,6 @@ serve a directory over their <code>PA_DIRECTORY_REQUEST</code> handle.</p>
 its termination. The return_code is only valid if the termination
 reason is EXITED. If the termination reason is not EXITED, the
 return code is guaranteed not to be 0.</p>
-
-
 
 
 #### Response {#ComponentController.OnTerminated_Response}
@@ -91,7 +81,6 @@ return code is guaranteed not to be 0.</p>
 <p>Applications run inside environments, which provide ambient services and
 support for their lifecycle.</p>
 
-
 ### CreateNestedEnvironment {#Environment.CreateNestedEnvironment}
 
 <p>Creates a new environment nested inside this environment.</p>
@@ -114,8 +103,6 @@ is false, <code>host_directory</code> must provide a <code>Loader</code> service
 allow new components to be loaded in the new environment.</p>
 <p><code>options</code> provides additional options, see <code>EnvironmentOptions</code> for
 details.</p>
-
-
 
 #### Request {#Environment.CreateNestedEnvironment_Request}
 
@@ -159,8 +146,6 @@ details.</p>
 <p>Gets a superset of services provided by this environment's
 <code>host_directory</code>.</p>
 
-
-
 #### Request {#Environment.GetDirectory_Request}
 
 <table>
@@ -180,8 +165,6 @@ details.</p>
 <p>Applications created using this application launcher will be given the
 environment services provided by this environment's <code>host_directory</code>.</p>
 
-
-
 #### Request {#Environment.GetLauncher_Request}
 
 <table>
@@ -199,8 +182,6 @@ environment services provided by this environment's <code>host_directory</code>.
 
 <p>Gets a superset of services provided by this environment's
 <code>host_directory</code>.</p>
-
-
 
 #### Request {#Environment.GetServices_Request}
 
@@ -223,14 +204,11 @@ the <code>Detach</code> method has been called.</p>
 <p>If the environment is destroyed, this interface will be closed.</p>
 <p>Typically obtained via <code>Environment.CreateNestedEnvironment</code>.</p>
 
-
 ### Detach {#EnvironmentController.Detach}
 
 <p>Decouples the lifetime of the environment from this controller.</p>
 <p>After calling <code>Detach</code>, the environment will not be implicitly killed when
 this interface is closed.</p>
-
-
 
 #### Request {#EnvironmentController.Detach_Request}
 
@@ -243,8 +221,6 @@ this interface is closed.</p>
 <p>When an <code>Environment</code> is terminated, all applications launched
 in the environment (and in all transitively nested environments) are also
 killed.</p>
-
-
 
 #### Request {#EnvironmentController.Kill_Request}
 
@@ -260,8 +236,6 @@ killed.</p>
 <p>Event that is triggered when the environment is created.</p>
 
 
-
-
 #### Response {#EnvironmentController.OnCreated_Response}
 
 &lt;EMPTY&gt;
@@ -272,12 +246,9 @@ killed.</p>
 created in the context of an already-identified realm, so there is no need
 to explicitly identify the realm below.</p>
 
-
 ### GetJob {#JobProvider.GetJob}
 
 <p>Gets the root job associated with the realm.</p>
-
-
 
 #### Request {#JobProvider.GetJob_Request}
 
@@ -301,7 +272,6 @@ to explicitly identify the realm below.</p>
 <p>An interface for creating component instances.</p>
 <p>Typically obtained via <code>Environment.GetLauncher</code>.</p>
 
-
 ### CreateComponent {#Launcher.CreateComponent}
 
 <p>Creates a new instance of the component described by <code>launch_info</code>.</p>
@@ -312,8 +282,6 @@ its <code>EnvironmentHost</code>.</p>
 <p>The <code>controller</code> can be used to control the lifecycle of the created
 component instance. If an <code>ComponentController</code>'s interface is
 requested, the component instance is killed when the interface is closed.</p>
-
-
 
 #### Request {#Launcher.CreateComponent_Request}
 
@@ -338,14 +306,11 @@ requested, the component instance is killed when the interface is closed.</p>
 *Defined in [fuchsia.sys/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys/loader.fidl;l=8)*
 <p>An interface for loading from packages.</p>
 
-
 ### LoadUrl {#Loader.LoadUrl}
 
 <p>Load a package by url.  The returned <code>package</code>'s <code>data</code> VMO handle will
 not have <code>ZX_RIGHT_EXECUTE</code>, but the <code>directory</code> field, if present, will
 have both the <code>READABLE</code> and <code>EXECUTABLE</code> rights.</p>
-
-
 
 #### Request {#Loader.LoadUrl_Request}
 
@@ -379,7 +344,6 @@ have both the <code>READABLE</code> and <code>EXECUTABLE</code> rights.</p>
 particular classes of programs. For example, the Dart virtual machine
 exposes this interface to run Dart programs.</p>
 
-
 ### StartComponent {#Runner.StartComponent}
 
 <p>Execute the given component.</p>
@@ -389,8 +353,6 @@ information is up to the component runner.</p>
 <p>The <code>controller</code> interface request typically originates from the
 <code>Launcher.CreateComponent</code> message that caused this component to be
 started.</p>
-
-
 
 #### Request {#Runner.StartComponent_Request}
 
@@ -426,14 +388,11 @@ identify the client or host in the methods below.</p>
 <p>This interface is deprecated.  Services should be published as directory
 entries instead, just like files.</p>
 
-
 ### ConnectToService {#ServiceProvider.ConnectToService}
 
 <p>Asks the host to provide the service identified by <code>service_name</code> through
 the <code>channel</code> endpoint supplied by the caller. If the host is not willing
 or able to provide the requested service, it should close the <code>channel</code>.</p>
-
-
 
 #### Request {#ServiceProvider.ConnectToService_Request}
 
@@ -584,8 +543,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
 </table>
@@ -643,8 +601,7 @@ ease the transition from the previous component interfaces.</p>
             <td>
                 <code>server_end&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;?</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
         <tr id="LaunchInfo.flat_namespace">
@@ -695,8 +652,7 @@ might contain a dartx package.</p>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
         <tr id="Package.resolved_url">
@@ -767,8 +723,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div></td>
             <td>No default</td>
         </tr>
 </table>
@@ -916,7 +871,7 @@ Type: <code>uint32</code>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Accessibility {#Accessibility}
@@ -14,13 +13,10 @@
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-
 ### Set {#Accessibility.Set}
 
 <p>Sets [AccessibilitySettings] settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
-
-
 
 #### Request {#Accessibility.Set_Request}
 
@@ -61,8 +57,6 @@ values change.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-
-
 #### Request {#Accessibility.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -86,13 +80,10 @@ will be closed.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-
 ### Set {#Audio.Set}
 
 <p>Sets audio settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
-
-
 
 #### Request {#Audio.Set_Request}
 
@@ -126,8 +117,6 @@ subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-
-
 #### Request {#Audio.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -151,13 +140,10 @@ will be closed.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-
 ### Set {#Display.Set}
 
 <p>Sets display settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
-
-
 
 #### Request {#Display.Set_Request}
 
@@ -191,8 +177,6 @@ subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-
-
 #### Request {#Display.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -217,8 +201,6 @@ first call; subsequent calls return when the light sensor value changes
 by a certain amount measured in lux.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
-
-
 
 #### Request {#Display.WatchLightSensor_Request}
 
@@ -255,13 +237,10 @@ allowed.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-
 ### Set {#DoNotDisturb.Set}
 
 <p>Sets <a class='link' href='#DoNotDisturbSettings'>DoNotDisturbSettings</a> settings. Any field not explicitly set in
 the table performs a no-op, and will not make any changes.</p>
-
-
 
 #### Request {#DoNotDisturb.Set_Request}
 
@@ -295,8 +274,6 @@ call; subsequent calls return when the values change.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-
-
 #### Request {#DoNotDisturb.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -318,13 +295,10 @@ will be closed.</p>
 *Defined in [fuchsia.settings/factory_reset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/factory_reset.fidl;l=8)*
 <p>Settings related to factory reset.</p>
 
-
 ### Set {#FactoryReset.Set}
 
 <p>Sets factory reset settings. Any field not explicitly set in the table
 performs a no-op, and will not make any changes.</p>
-
-
 
 #### Request {#FactoryReset.Set_Request}
 
@@ -360,8 +334,6 @@ upon a value change. This follows the hanging get pattern.</p>
 <p>If this call fails, it is considered a fatal error and the channel will
 be closed.</p>
 
-
-
 #### Request {#FactoryReset.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -385,7 +357,6 @@ be closed.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-
 ### Set {#Input.Set}
 
 <p>Requests software input devices to set their software state. May
@@ -394,8 +365,6 @@ the hardware state. Will modify the software state of the existing
 device if a known device_name and device_type are passed. Otherwise
 it will add a new input device. Devices not included in input_states
 will not be modified.</p>
-
-
 
 #### Request {#Input.Set_Request}
 
@@ -438,8 +407,6 @@ device_name and [DeviceType] uniquely identify an [InputDevice].</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-
-
 #### Request {#Input.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -465,13 +432,10 @@ temperature units.</p>
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR,
 FILE_READ_ERROR</p>
 
-
 ### Set {#Intl.Set}
 
 <p>Sets [IntlSettings] settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
-
-
 
 #### Request {#Intl.Set_Request}
 
@@ -505,8 +469,6 @@ subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-
-
 #### Request {#Intl.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -528,13 +490,10 @@ will be closed.</p>
 *Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=45)*
 <p>The SetUI protocol for reading and modifying the keyboard settings.</p>
 
-
 ### Set {#Keyboard.Set}
 
 <p>Setting protocol: if a field is left unset, it is not modified.
 To clear a field, set it to its type's &quot;zero&quot; value.</p>
-
-
 
 #### Request {#Keyboard.Set_Request}
 
@@ -567,8 +526,6 @@ To clear a field, set it to its type's &quot;zero&quot; value.</p>
 <p>Returns immediately on first call; on subsequent calls it blocks until the settings
 change, and then returns following the &quot;hanging get&quot; pattern.</p>
 
-
-
 #### Request {#Keyboard.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -590,13 +547,10 @@ change, and then returns following the &quot;hanging get&quot; pattern.</p>
 *Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=24)*
 <p>The mutable API for modifying the keyboard settings.</p>
 
-
 ### Set {#KeyboardSet.Set}
 
 <p>Setting protocol: if a field is left unset, it is not modified.
 To clear a field, set it to its type's &quot;zero&quot; value.</p>
-
-
 
 #### Request {#KeyboardSet.Set_Request}
 
@@ -627,14 +581,11 @@ To clear a field, set it to its type's &quot;zero&quot; value.</p>
 *Defined in [fuchsia.settings/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/keyboard.fidl;l=33)*
 <p>The read-only API for monitoring the changes to the keyboard settings.</p>
 
-
 ### Watch {#KeyboardWatch.Watch}
 
 <p>The Watch protocol is the same as in the other <code>fuchsia.settings.*</code> protocols.</p>
 <p>Returns immediately on first call; on subsequent calls it blocks until the settings
 change, and then returns following the &quot;hanging get&quot; pattern.</p>
-
-
 
 #### Request {#KeyboardWatch.Watch_Request}
 
@@ -656,7 +607,6 @@ change, and then returns following the &quot;hanging get&quot; pattern.</p>
 ## Light {#Light}
 *Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=83)*
 
-
 ### SetLightGroupValues {#Light.SetLightGroupValues}
 
 <p>Sets the values for the lights in the group with the given name.</p>
@@ -665,8 +615,6 @@ call will fail.</p>
 <p>The requested changes may not take immediate effect if
 the light is forced to a certain state by the device's hardware. This
 call will still succeed, but the light's value may not change.</p>
-
-
 
 #### Request {#Light.SetLightGroupValues_Request}
 
@@ -708,8 +656,6 @@ when the value changes.</p>
 will be closed. If the failure is due to an invalid light group name,
 the channel will be closed with a NOT_FOUND epitaph.</p>
 
-
-
 #### Request {#Light.WatchLightGroup_Request}
 
 <table>
@@ -743,8 +689,6 @@ value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-
-
 #### Request {#Light.WatchLightGroups_Request}
 
 &lt;EMPTY&gt;
@@ -776,13 +720,10 @@ mode, the following settings apply as per night mode parameters:</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-
 ### Set {#NightMode.Set}
 
 <p>Sets <a class='link' href='#NightModeSettings'>NightModeSettings</a> settings. Any field not explicitly set in
 the table performs a no-op, and will not make any changes.</p>
-
-
 
 #### Request {#NightMode.Set_Request}
 
@@ -816,8 +757,6 @@ call; subsequent calls return when the values change.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
-
-
 #### Request {#NightMode.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -841,13 +780,10 @@ will be closed.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-
 ### Set {#Privacy.Set}
 
 <p>Sets the privacy settings.</p>
 <p>Any field not explicitly set in <code>settings</code> performs a no-op, and will not make any changes.</p>
-
-
 
 #### Request {#Privacy.Set_Request}
 
@@ -882,8 +818,6 @@ or if the <code>settings</code> value has changed since a previous call. Otherwi
 wait on a value change before returning the new value. This follows the hanging get pattern.</p>
 <p>If this call fails, it is considered a fatal error and the channel will be closed.</p>
 
-
-
 #### Request {#Privacy.Watch_Request}
 
 &lt;EMPTY&gt;
@@ -907,15 +841,12 @@ wait on a value change before returning the new value. This follows the hanging 
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-
 ### Set {#Setup.Set}
 
 <p>Changes the settings specified in [SetupSettings]. Any field not set in
 the table will not perform any system operation. An error will be
 returned if the provided settings is an invalid change (for example, if
 it is empty).</p>
-
-
 
 #### Request {#Setup.Set_Request}
 
@@ -954,8 +885,6 @@ it is empty).</p>
 subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
-
-
 
 #### Request {#Setup.Watch_Request}
 

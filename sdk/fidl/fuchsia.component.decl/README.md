@@ -6,7 +6,6 @@
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
-
 ## **STRUCTS**
 
 ### CapabilityRef  {#CapabilityRef data-text="CapabilityRef"}
@@ -216,8 +215,7 @@ Type: <code>uint32</code>
         <tr id="Availability.TRANSITIONAL">
 <td><h3 id="Availability.TRANSITIONAL" class="add-link hide-from-toc">TRANSITIONAL</h3></td>
             <td><code>4</code></td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
 </table>
 
@@ -954,7 +952,6 @@ This type cannot be used in <code>fuchsia.component.decl.Component</code>. It is
 used for the framework's built-in capabilities declared in
 <code>internal.Config</code>.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
-
 <table>
     <tr><th>Ordinal</th><th>Field</th><th>Type</th><th>Description</th></tr>
         <tr id="EventStream.name">
@@ -2430,8 +2427,7 @@ is likely to malfunction if this capability is not provided. If set to
             </td>
             <td><p>Filter for the event stream. The structure of the filter depends on the event stream type.
 May be absent for some events.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-</td>
+<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div></td>
         </tr>
 </table>
 
@@ -2728,8 +2724,7 @@ is likely to malfunction if this capability is not provided. If set to
             <td>
                 <code><a class='link' href='#EventStream'>EventStream</a></code>
             </td>
-            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
-</td>
+            <td><div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div></td>
         </tr>
 </table>
 
@@ -3139,7 +3134,7 @@ component.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Focuser {#Focuser}
@@ -13,7 +12,6 @@
 <p>A method of programmatically transferring View focus.</p>
 <p>The protocol client has implicit access to a requestor ViewRef, which is
 used as the basis for request authority.</p>
-
 
 ### RequestFocus {#Focuser.RequestFocus}
 
@@ -35,8 +33,6 @@ FocusEvent in time.</p>
 <li>if <code>view_ref</code>'s View is not hittable or may not receive focus
 etc. A denied request is indicated with a Error.</li>
 </ul>
-
-
 
 #### Request {#Focuser.RequestFocus_Request}
 
@@ -90,9 +86,6 @@ remain with the caller's View.</p>
 <p>AutoFocusError is currently never returned, and is reserved for possible
 future use.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
-
-
 #### Request {#Focuser.SetAutoFocus_Request}
 
 <table>
@@ -122,7 +115,6 @@ future use.</p>
 *Defined in [fuchsia.ui.views/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/view.fidl;l=9)*
 <p>Deprecated API for view creation. DO NOT USE.</p>
 <p><b>DEPRECATED </b></p>
-
 ### Present {#View.Present}
 
 <p>Provides the View with an attachment point to Scenic's scene graph.</p>
@@ -135,8 +127,6 @@ newly-created View resource using a <code>fuchsia.ui.gfx.AddChildCmd</code>.</p>
 had already been called before), then it should terminate the connection
 with an error.</p>
 <p>TODO(fxbug.dev/24470): Allow re-parenting <code>View</code>s with a new <code>Present()</code> call.</p>
-
-
 
 #### Request {#View.Present_Request}
 
@@ -160,7 +150,6 @@ protocol itself does not accept a ViewRef parameter. Clients, both trusted
 or otherwise, need access to view-focus state, so the protocol is
 deliberately minimal. Possession of a ViewRef (and this protocol) does not
 grant the power to learn about a ViewRef's focus state.</p>
-
 
 ### Watch {#ViewRefFocused.Watch}
 
@@ -188,8 +177,6 @@ focus-related services appropriately, such as IME.</p>
 <p>Flow control: The caller is allowed at most one in-flight |Watch| call
 at at time: subsequent |Watch| calls must wait until the acknowledgment
 returns. Non-compliance results in channel closure.</p>
-
-
 
 #### Request {#ViewRefFocused.Watch_Request}
 
@@ -221,7 +208,6 @@ depending on view tree topology.  As such, &quot;installed&quot; cannot imply
 &quot;currently connected to view tree&quot;; even a hypothetical
 &quot;ViewRefConnected&quot; protocol is fundamentally racy.</p>
 
-
 ### Watch {#ViewRefInstalled.Watch}
 
 <p>Sets up a callback to fire when the requested |view_ref| is installed.</p>
@@ -239,8 +225,6 @@ determine ViewRef validity by listening for ZX_EVENTPAIR_PEER_CLOSED.</li>
 ViewRefs. There is at most one response per call back to the client.</p>
 <p>Note: Prior to installation, this |Watch| call is kept alive as long as
 the ViewRef is valid.</p>
-
-
 
 #### Request {#ViewRefInstalled.Watch_Request}
 
@@ -470,7 +454,6 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=13)*
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
-
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>
 </table>
@@ -551,9 +534,9 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Command [strict](/fuchsia-src/reference/fidl/language/language.md#strict-vs-flexible){:.fidl-attribute}  {#Command data-text="Command"}
-*Defined in [fuchsia.ui.views/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/commands.fidl;l=8)*
+*Defined in [fuchsia.ui.views/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views/commands.fidl;l=9)*
 <p>DO NOT USE - Retained for ABI stability in fuchsia.ui.scenic.Command</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Deprecated: 10</span></div>
+<p>DO NOT USE</p>
 <table>
     <tr><th>Ordinal</th><th>Variant</th><th>Type</th><th>Description</th></tr>
         <tr id="Command.empty">

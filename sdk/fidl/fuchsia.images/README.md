@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ImagePipe2 {#ImagePipe2}
@@ -72,7 +71,6 @@ an indeterminate state.  This will typically happen when the other party
 close the image pipe, release all resources which were shared with the
 other party, and re-establish the connection to recover.</p>
 
-
 ### AddBufferCollection {#ImagePipe2.AddBufferCollection}
 
 <p>Adds a BufferCollection resource to the image pipe.</p>
@@ -86,8 +84,6 @@ details.</p>
 <ul>
 <li><code>buffer_collection_id</code> is already registered</li>
 </ul>
-
-
 
 #### Request {#ImagePipe2.AddBufferCollection_Request}
 
@@ -127,8 +123,6 @@ may even overlap.  Consumers must detect this and handle it accordingly.</p>
 BufferCollection bounds</li>
 <li>No resource is allocated in the registered BufferCollection.</li>
 </ul>
-
-
 
 #### Request {#ImagePipe2.AddImage_Request}
 
@@ -187,8 +181,6 @@ This sequence works as a cancellation mechanism.</p>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
 
-
-
 #### Request {#ImagePipe2.PresentImage_Request}
 
 <table>
@@ -246,8 +238,6 @@ the image may still be in use in the presentation queue.</p>
 <li><code>buffer_collection_id</code> does not reference a currently registered BufferCollection</li>
 </ul>
 
-
-
 #### Request {#ImagePipe2.RemoveBufferCollection_Request}
 
 <table>
@@ -275,8 +265,6 @@ the image may still be in use in the presentation queue.</p>
 <ul>
 <li><code>image_id</code> does not reference a currently registered image resource</li>
 </ul>
-
-
 
 #### Request {#ImagePipe2.RemoveImage_Request}
 

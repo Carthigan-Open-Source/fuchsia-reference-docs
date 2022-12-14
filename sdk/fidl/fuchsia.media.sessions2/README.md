@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ActiveSession {#ActiveSession}
@@ -14,14 +13,11 @@
 <p>The currently active media session is the most recent existing media session
 to announce a &quot;Playing&quot; state on the local device, even if it is now paused.</p>
 
-
 ### WatchActiveSession {#ActiveSession.WatchActiveSession}
 
 <p>Watches the active session. The first request will be answered immediately
 with the current active session. Always leave a request hanging to receive
 a reply when the active session changes.</p>
-
-
 
 #### Request {#ActiveSession.WatchActiveSession_Request}
 
@@ -45,13 +41,10 @@ a reply when the active session changes.</p>
 <p><code>Discovery</code> observes the collection of published media sessions
 and connects clients to them.</p>
 
-
 ### ConnectToSession {#Discovery.ConnectToSession}
 
 <p>Connects to a <code>SessionControl</code> for <code>session_id</code> if present. Drops the
 given channel otherwise.</p>
-
-
 
 #### Request {#Discovery.ConnectToSession_Request}
 
@@ -75,8 +68,6 @@ given channel otherwise.</p>
 ### WatchSessions {#Discovery.WatchSessions}
 
 <p>Connects a session watcher configured with the given options.</p>
-
-
 
 #### Request {#Discovery.WatchSessions_Request}
 
@@ -102,13 +93,10 @@ given channel otherwise.</p>
 <p><code>ObserverDiscovery</code> observes the collection of published media sessions
 and connects clients to them for observation without playback controls.</p>
 
-
 ### ConnectToSession {#ObserverDiscovery.ConnectToSession}
 
 <p>Connects to a <code>SessionObserver</code> for <code>session_id</code> if present. Drops the
 given channel otherwise.</p>
-
-
 
 #### Request {#ObserverDiscovery.ConnectToSession_Request}
 
@@ -132,8 +120,6 @@ given channel otherwise.</p>
 ### WatchSessions {#ObserverDiscovery.WatchSessions}
 
 <p>Connects a session watcher configured with the given options.</p>
-
-
 
 #### Request {#ObserverDiscovery.WatchSessions_Request}
 
@@ -160,15 +146,12 @@ given channel otherwise.</p>
 no-ops.  Consult <code>PlaybackCapabilities</code>, sent by to learn which
 commands are supported.</p>
 
-
 ### BindVolumeControl {#Player.BindVolumeControl}
 
 <p>Binds to the session's volume control for control and notifications. If this method is not
 supported as indicated by the absence of the <code>HAS_GAIN_CONTROL</code> flag in
 <code>PlayerCapabilities</code>, the channel handle passed as <code>volume_control_request</code> is closed
 by the service.</p>
-
-
 
 #### Request {#Player.BindVolumeControl_Request}
 
@@ -189,8 +172,6 @@ by the service.</p>
 supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-
-
 #### Request {#Player.NextItem_Request}
 
 &lt;EMPTY&gt;
@@ -201,8 +182,6 @@ supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> fl
 <p>Pauses playback and retains position in media. If this method is not supported as indicated
 by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-
-
 #### Request {#Player.Pause_Request}
 
 &lt;EMPTY&gt;
@@ -212,8 +191,6 @@ by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>
 
 <p>Plays media. If this method is not supported as indicated by the absence of the <code>PLAY</code>
 flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
-
-
 
 #### Request {#Player.Play_Request}
 
@@ -226,8 +203,6 @@ flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-
-
 #### Request {#Player.PrevItem_Request}
 
 &lt;EMPTY&gt;
@@ -239,8 +214,6 @@ supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> fl
 enter an error state if the position is out of bounds. <code>position</code>
 is an offset from the beginning of the media. If this method is not supported as indicated
 by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
-
-
 
 #### Request {#Player.Seek_Request}
 
@@ -260,8 +233,6 @@ by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>,
 <p>Sets the playback rate of the media. This will not change the playback mode. If this method
 is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
-
-
 
 #### Request {#Player.SetPlaybackRate_Request}
 
@@ -286,8 +257,6 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 <li><a class='link' href='#SINGLE'>SINGLE</a> requires the <code>REPEAT_SINGLE</code> capability, and is otherwise ignored.</li>
 </ul>
 
-
-
 #### Request {#Player.SetRepeatMode_Request}
 
 <table>
@@ -305,8 +274,6 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 
 <p>Sets shuffle mode. If this method is not supported as indicated by the absence of the
 <code>SHUFFLE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
-
-
 
 #### Request {#Player.SetShuffleMode_Request}
 
@@ -327,8 +294,6 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 as indicated by the absence of the <code>SKIP_FORWARD</code> flag in <code>PlayerCapabilities</code>, this method
 does nothing.</p>
 
-
-
 #### Request {#Player.SkipForward_Request}
 
 &lt;EMPTY&gt;
@@ -340,8 +305,6 @@ does nothing.</p>
 supported as indicated by the absence of the <code>SKIP_REVERSE</code> flag in <code>PlayerCapabilities</code>,
 this method does nothing.</p>
 
-
-
 #### Request {#Player.SkipReverse_Request}
 
 &lt;EMPTY&gt;
@@ -351,8 +314,6 @@ this method does nothing.</p>
 
 <p>Stops playback. The session should close.</p>
 
-
-
 #### Request {#Player.Stop_Request}
 
 &lt;EMPTY&gt;
@@ -361,8 +322,6 @@ this method does nothing.</p>
 ### WatchInfoChange {#Player.WatchInfoChange}
 
 <p>Gets the net player info change using the hanging get pattern.</p>
-
-
 
 #### Request {#Player.WatchInfoChange_Request}
 
@@ -389,15 +348,12 @@ always know what capabilities will be supported when the method call reaches the
 calling a method that is not supported is simply ignored. In general, clients should not
 expect methods to work unless the player indicates sustained support.</p>
 
-
 ### BindVolumeControl {#PlayerControl.BindVolumeControl}
 
 <p>Binds to the session's volume control for control and notifications. If this method is not
 supported as indicated by the absence of the <code>HAS_GAIN_CONTROL</code> flag in
 <code>PlayerCapabilities</code>, the channel handle passed as <code>volume_control_request</code> is closed
 by the service.</p>
-
-
 
 #### Request {#PlayerControl.BindVolumeControl_Request}
 
@@ -418,8 +374,6 @@ by the service.</p>
 supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-
-
 #### Request {#PlayerControl.NextItem_Request}
 
 &lt;EMPTY&gt;
@@ -430,8 +384,6 @@ supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> fl
 <p>Pauses playback and retains position in media. If this method is not supported as indicated
 by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-
-
 #### Request {#PlayerControl.Pause_Request}
 
 &lt;EMPTY&gt;
@@ -441,8 +393,6 @@ by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>
 
 <p>Plays media. If this method is not supported as indicated by the absence of the <code>PLAY</code>
 flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
-
-
 
 #### Request {#PlayerControl.Play_Request}
 
@@ -455,8 +405,6 @@ flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
 
-
-
 #### Request {#PlayerControl.PrevItem_Request}
 
 &lt;EMPTY&gt;
@@ -468,8 +416,6 @@ supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> fl
 enter an error state if the position is out of bounds. <code>position</code>
 is an offset from the beginning of the media. If this method is not supported as indicated
 by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
-
-
 
 #### Request {#PlayerControl.Seek_Request}
 
@@ -489,8 +435,6 @@ by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>,
 <p>Sets the playback rate of the media. This will not change the playback mode. If this method
 is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</code> flag in
 <code>PlayerCapabilities</code>, this method does nothing.</p>
-
-
 
 #### Request {#PlayerControl.SetPlaybackRate_Request}
 
@@ -515,8 +459,6 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 <li><a class='link' href='#SINGLE'>SINGLE</a> requires the <code>REPEAT_SINGLE</code> capability, and is otherwise ignored.</li>
 </ul>
 
-
-
 #### Request {#PlayerControl.SetRepeatMode_Request}
 
 <table>
@@ -534,8 +476,6 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 
 <p>Sets shuffle mode. If this method is not supported as indicated by the absence of the
 <code>SHUFFLE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
-
-
 
 #### Request {#PlayerControl.SetShuffleMode_Request}
 
@@ -556,8 +496,6 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 as indicated by the absence of the <code>SKIP_FORWARD</code> flag in <code>PlayerCapabilities</code>, this method
 does nothing.</p>
 
-
-
 #### Request {#PlayerControl.SkipForward_Request}
 
 &lt;EMPTY&gt;
@@ -569,8 +507,6 @@ does nothing.</p>
 supported as indicated by the absence of the <code>SKIP_REVERSE</code> flag in <code>PlayerCapabilities</code>,
 this method does nothing.</p>
 
-
-
 #### Request {#PlayerControl.SkipReverse_Request}
 
 &lt;EMPTY&gt;
@@ -579,8 +515,6 @@ this method does nothing.</p>
 ### Stop {#PlayerControl.Stop}
 
 <p>Stops playback. The session should close.</p>
-
-
 
 #### Request {#PlayerControl.Stop_Request}
 
@@ -592,10 +526,7 @@ this method does nothing.</p>
 <p><code>Publisher</code> publishes media players so they may be discovered and
 controlled by clients who have permission to do so.</p>
 
-
 ### Publish {#Publisher.Publish}
-
-
 
 
 #### Request {#Publisher.Publish_Request}
@@ -634,12 +565,9 @@ controlled by clients who have permission to do so.</p>
 <p>Controls a media session and views its status.</p>
 <p>The channel will close if the media session is stopped.</p>
 
-
 ### BindVolumeControl {#SessionControl.BindVolumeControl}
 
 <p>Binds to the session's volume control for control and notifications.</p>
-
-
 
 #### Request {#SessionControl.BindVolumeControl_Request}
 
@@ -658,8 +586,6 @@ controlled by clients who have permission to do so.</p>
 
 <p>Changes media to the next item (e.g. next song in playlist).</p>
 
-
-
 #### Request {#SessionControl.NextItem_Request}
 
 &lt;EMPTY&gt;
@@ -668,8 +594,6 @@ controlled by clients who have permission to do so.</p>
 ### Pause {#SessionControl.Pause}
 
 <p>Pauses playback and retains position in media</p>
-
-
 
 #### Request {#SessionControl.Pause_Request}
 
@@ -680,8 +604,6 @@ controlled by clients who have permission to do so.</p>
 
 <p>Plays media.</p>
 
-
-
 #### Request {#SessionControl.Play_Request}
 
 &lt;EMPTY&gt;
@@ -690,8 +612,6 @@ controlled by clients who have permission to do so.</p>
 ### PrevItem {#SessionControl.PrevItem}
 
 <p>Changes media to the previous item.</p>
-
-
 
 #### Request {#SessionControl.PrevItem_Request}
 
@@ -703,8 +623,6 @@ controlled by clients who have permission to do so.</p>
 <p>Seeks to a specific position in media. Implementations are free to
 enter an error state if the position is out of bounds. <code>position</code>
 is an offset from the beginning of the media.</p>
-
-
 
 #### Request {#SessionControl.Seek_Request}
 
@@ -724,8 +642,6 @@ is an offset from the beginning of the media.</p>
 <p>Sets the playback rate of the media. This will not change the
 playback mode.</p>
 
-
-
 #### Request {#SessionControl.SetPlaybackRate_Request}
 
 <table>
@@ -742,8 +658,6 @@ playback mode.</p>
 ### SetRepeatMode {#SessionControl.SetRepeatMode}
 
 <p>Sets repeat mode to any of the supported repeat modes.</p>
-
-
 
 #### Request {#SessionControl.SetRepeatMode_Request}
 
@@ -762,8 +676,6 @@ playback mode.</p>
 
 <p>Sets shuffle mode.</p>
 
-
-
 #### Request {#SessionControl.SetShuffleMode_Request}
 
 <table>
@@ -781,8 +693,6 @@ playback mode.</p>
 
 <p>Skips forward in media by the player's default skip amount.</p>
 
-
-
 #### Request {#SessionControl.SkipForward_Request}
 
 &lt;EMPTY&gt;
@@ -792,8 +702,6 @@ playback mode.</p>
 
 <p>Skips in reverse in media by the player's default skip amount.</p>
 
-
-
 #### Request {#SessionControl.SkipReverse_Request}
 
 &lt;EMPTY&gt;
@@ -802,8 +710,6 @@ playback mode.</p>
 ### Stop {#SessionControl.Stop}
 
 <p>Stops playback. The session should close.</p>
-
-
 
 #### Request {#SessionControl.Stop_Request}
 
@@ -815,8 +721,6 @@ playback mode.</p>
 <p>Watches the session status. Leave a request hanging to receive a reply when
 the session status changes. The first request will be answered immediately with
 the current state.</p>
-
-
 
 #### Request {#SessionControl.WatchStatus_Request}
 
@@ -840,14 +744,11 @@ the current state.</p>
 <p>Views a media session's status.</p>
 <p>The channel will close if the media session is stopped.</p>
 
-
 ### WatchStatus {#SessionObserver.WatchStatus}
 
 <p>Watches the session status. Leave a request hanging to receive a reply when
 the session status changes. The first request will be answered immediately with
 the current state.</p>
-
-
 
 #### Request {#SessionObserver.WatchStatus_Request}
 
@@ -870,15 +771,12 @@ the current state.</p>
 *Defined in [fuchsia.media.sessions2/discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=121)*
 <p><code>SessionsWatcher</code> watches the collection of published sessions.</p>
 
-
 ### SessionRemoved {#SessionsWatcher.SessionRemoved}
 
 <p>Called by the registry service when a session is removed from the registered
 collection.</p>
 <p><code>SessionsWatcher</code> must reply to acknlowledge receipt of the session removal.
 Delinquent watchers who do not reply will eventually be disconnected.</p>
-
-
 
 #### Request {#SessionsWatcher.SessionRemoved_Request}
 
@@ -904,8 +802,6 @@ this will be called as many times as needed to communicate the state of the
 world.</p>
 <p><code>SessionsWatcher</code> must reply to acknowledge receipt of the session info delta.
 Delinquent watchers who do not reply will eventually be disconnected.</p>
-
-
 
 #### Request {#SessionsWatcher.SessionUpdated_Request}
 
@@ -1601,7 +1497,7 @@ Type: <code>uint32</code>
 
 
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Device {#Device}
@@ -14,13 +13,10 @@
 to an unbound physical camera, however the &quot;Rebind&quot; method can be used to create multiple
 connections to it to be used by a coordinated set of clients.</p>
 
-
 ### ConnectToStream {#Device.ConnectToStream}
 
 <p>Connects to the Stream at the provided index. If any clients already exist for this stream,
 the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
-
-
 
 #### Request {#Device.ConnectToStream_Request}
 
@@ -47,8 +43,6 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 one configuration. The values returned are immutable - they will not change for the
 lifetime of the client's connection to the Camera.</p>
 <p><b>DEPRECATED </b>- Use GetConfigurations2</p>
-
-
 #### Request {#Device.GetConfigurations_Request}
 
 &lt;EMPTY&gt;
@@ -71,8 +65,6 @@ lifetime of the client's connection to the Camera.</p>
 <p>Returns a list of configurations supported by the camera. All cameras will have at least
 one configuration. The values returned are immutable - they will not change for the
 lifetime of the client's connection to the Camera.</p>
-
-
 
 #### Request {#Device.GetConfigurations2_Request}
 
@@ -97,8 +89,6 @@ lifetime of the client's connection to the Camera.</p>
 will have the same identifier. Clients may use this to determine if additional semantics
 known a priori for a given device apply to the current camera.</p>
 
-
-
 #### Request {#Device.GetIdentifier_Request}
 
 &lt;EMPTY&gt;
@@ -121,8 +111,6 @@ known a priori for a given device apply to the current camera.</p>
 <p>Request another connection to this Device. This allows a client to delegate different
 operations to different coordinated clients.</p>
 
-
-
 #### Request {#Device.Rebind_Request}
 
 <table>
@@ -142,8 +130,6 @@ operations to different coordinated clients.</p>
 existing Stream clients associated with this camera. An epitaph of ZX_OK
 will be sent for any connected Stream clients on closing.</p>
 
-
-
 #### Request {#Device.SetCurrentConfiguration_Request}
 
 <table>
@@ -162,8 +148,6 @@ will be sent for any connected Stream clients on closing.</p>
 <p>Sets the current camera's software mute state. When transitioning to the muted state, this
 method returns when the camera has successfully ceased sending new frames to stream
 clients. When transitioning to the unmuted state, this method returns immediately.</p>
-
-
 
 #### Request {#Device.SetSoftwareMuteState_Request}
 
@@ -186,8 +170,6 @@ clients. When transitioning to the unmuted state, this method returns immediatel
 
 <p>Returns the index of the current configuration when it has changed from a previously
 returned configuration, or is called by a client for the first time.</p>
-
-
 
 #### Request {#Device.WatchCurrentConfiguration_Request}
 
@@ -212,8 +194,6 @@ returned configuration, or is called by a client for the first time.</p>
 state, or is called by a client for the first time. A camera may be muted using
 SetSoftwareMuteState or by a physical switch. If either muted mode is active, stream
 clients associated with this physical camera will stop receiving new frames.</p>
-
-
 
 #### Request {#Device.WatchMuteState_Request}
 
@@ -246,13 +226,10 @@ which will allow multiple instances of the same protocol to exist side-by-side. 
 not required to maintain a connection to the Watcher in order to use established Camera
 connections.</p>
 
-
 ### ConnectToDevice {#DeviceWatcher.ConnectToDevice}
 
 <p>Acquires a camera interface for the given ID. If any clients already exist for this camera,
 the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
-
-
 
 #### Request {#DeviceWatcher.ConnectToDevice_Request}
 
@@ -288,8 +265,6 @@ is temporary on such a platform.</p>
 <p>Camera applications should tolerate an empty list returned, and attempt to retry the
 <code>WatchDevices()</code> call.</p>
 
-
-
 #### Request {#DeviceWatcher.WatchDevices_Request}
 
 &lt;EMPTY&gt;
@@ -312,13 +287,10 @@ is temporary on such a platform.</p>
 <p>A Stream represents timing, sequencing, and other camera-specific properties applied to a buffer
 collection.</p>
 
-
 ### GetNextFrame {#Stream.GetNextFrame}
 
 <p>See GetNextFrame2.</p>
 <p><b>DEPRECATED </b>- Use GetNextFrame2</p>
-
-
 #### Request {#Stream.GetNextFrame_Request}
 
 &lt;EMPTY&gt;
@@ -345,8 +317,6 @@ the number of unreleased buffers is less than the count provided via the most re
 negotiated buffer collection token. If a buffer renegotiation is in progress, this call will
 return only after the negotiation is complete and a new collection is available.</p>
 
-
-
 #### Request {#Stream.GetNextFrame2_Request}
 
 &lt;EMPTY&gt;
@@ -369,8 +339,6 @@ return only after the negotiation is complete and a new collection is available.
 <p>Gets the properties associated with this stream. The value returned is identical to the one
 corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 <p><b>DEPRECATED </b>- Use GetProperties2</p>
-
-
 #### Request {#Stream.GetProperties_Request}
 
 &lt;EMPTY&gt;
@@ -392,8 +360,6 @@ corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 
 <p>Gets the properties associated with this stream. The value returned is identical to the one
 corresponding to this stream as returned by |Device.GetConfigurations|.</p>
-
-
 
 #### Request {#Stream.GetProperties2_Request}
 
@@ -418,8 +384,6 @@ corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 operations to different coordinated clients, or have multiple clients concurrently observe
 frames produced by the stream.</p>
 
-
-
 #### Request {#Stream.Rebind_Request}
 
 <table>
@@ -441,8 +405,6 @@ client as a non-participant in buffer negotiation. Upon initial connection, the 
 non-participant. After registering as a participant, clients must always have an outstanding
 call to WatchBufferCollection to receive tokens from the server so that they are able to
 respond to current and future renegotiation requests.</p>
-
-
 
 #### Request {#Stream.SetBufferCollection_Request}
 
@@ -468,8 +430,6 @@ to specifying a region covering the entire image. Upon initial connection, the r
 unset. If the stream does not support crop region, the connection is closed with the
 ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
-
-
 #### Request {#Stream.SetCropRegion_Request}
 
 <table>
@@ -488,8 +448,6 @@ ZX_ERR_NOT_SUPPORTED epitaph.</p>
 <p>Sets the resolution of the stream to the provided value. If the implementation does not
 precisely support the provided value, it will be expanded to the minimum resolution that
 exceeds the provided resolution.</p>
-
-
 
 #### Request {#Stream.SetResolution_Request}
 
@@ -512,8 +470,6 @@ callbacks received after receiving this callback apply to the newly negotiated c
 <p>Because the camera can output directly to these collections, each client should support
 reading from a |fuchsia.sysmem.CoherencyDomain| of RAM, and set |ram_domain_supported| in
 their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
-
-
 
 #### Request {#Stream.WatchBufferCollection_Request}
 
@@ -538,8 +494,6 @@ their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
 a client for the first time. Frame callbacks received after receiving this callback reflect
 the use of the new region. See SetCropRegion for a description of the region parameter.</p>
 
-
-
 #### Request {#Stream.WatchCropRegion_Request}
 
 &lt;EMPTY&gt;
@@ -563,8 +517,6 @@ the use of the new region. See SetCropRegion for a description of the region par
 a client for the first time. Frame callbacks received after receiving this callback reflect
 the new orientation.</p>
 
-
-
 #### Request {#Stream.WatchOrientation_Request}
 
 &lt;EMPTY&gt;
@@ -587,8 +539,6 @@ the new orientation.</p>
 <p>Returns the resolution if it has changed from a previously returned value, or is called by
 a client for the first time. Frame callbacks received after receiving this callback reflect
 the new resolution.</p>
-
-
 
 #### Request {#Stream.WatchResolution_Request}
 
@@ -1015,7 +965,7 @@ reflecting the native resolution specified by |image_format|.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

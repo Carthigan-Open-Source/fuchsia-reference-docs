@@ -12,7 +12,6 @@ The communication protocols between the two driver pieces are defined here.</p>
 protocols have evolved, and can be ignored.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
-
 ## **PROTOCOLS**
 
 ## CombinedDevice {#CombinedDevice}
@@ -20,15 +19,12 @@ protocols have evolved, and can be ignored.</p>
 <p>A combination of all the production |Device| protocols. This protocol is implemented on the
 Magma service side and should not be used by clients.</p>
 
-
 ### Connect2 {#CombinedDevice.Connect2}
 
 <p>Creates a connection to the device comprised of two IPC channels.
 The primary channel is for the Primary protocol (see below).  The notification channel is
 used for vendor-specific messages which are sent only in the reverse (server-client)
 direction, typically in response to client command completion.</p>
-
-
 
 #### Request {#CombinedDevice.Connect2_Request}
 
@@ -59,8 +55,6 @@ direction, typically in response to client command completion.</p>
 
 <p>Dumps driver and hardware state to the log.</p>
 
-
-
 #### Request {#CombinedDevice.DumpState_Request}
 
 <table>
@@ -78,8 +72,6 @@ direction, typically in response to client command completion.</p>
 
 <p>Returns a list of ICDs that can be used with this Magma device. The list is sorted in
 descending order of preference.</p>
-
-
 
 #### Request {#CombinedDevice.GetIcdList_Request}
 
@@ -101,8 +93,6 @@ descending order of preference.</p>
 ### Query {#CombinedDevice.Query}
 
 <p>On success, returns a result either in a buffer or a simple value.</p>
-
-
 
 #### Request {#CombinedDevice.Query_Request}
 
@@ -135,12 +125,9 @@ descending order of preference.</p>
 to inject dependencies on other services into the MSD. It can be used
 only by a privileged process.</p>
 
-
 ### SetMemoryPressureProvider {#DependencyInjection.SetMemoryPressureProvider}
 
 <p>Provides a <code>fuchsia.memorypressure.Provider</code> implementation to the MSD.</p>
-
-
 
 #### Request {#DependencyInjection.SetMemoryPressureProvider_Request}
 
@@ -163,15 +150,12 @@ To engage further with the device, clients may establish connections formed of c
 a primary channel for making requests (see Primary protocol below), and a secondary channel
 for receiving notification messages (see Notification protocol below).</p>
 
-
 ### Connect2 {#Device.Connect2}
 
 <p>Creates a connection to the device comprised of two IPC channels.
 The primary channel is for the Primary protocol (see below).  The notification channel is
 used for vendor-specific messages which are sent only in the reverse (server-client)
 direction, typically in response to client command completion.</p>
-
-
 
 #### Request {#Device.Connect2_Request}
 
@@ -202,8 +186,6 @@ direction, typically in response to client command completion.</p>
 
 <p>On success, returns a result either in a buffer or a simple value.</p>
 
-
-
 #### Request {#Device.Query_Request}
 
 <table>
@@ -233,12 +215,9 @@ direction, typically in response to client command completion.</p>
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=90)*
 <p>Methods used to expose diagnostics from the Magma device.</p>
 
-
 ### DumpState {#DiagnosticDevice.DumpState}
 
 <p>Dumps driver and hardware state to the log.</p>
-
-
 
 #### Request {#DiagnosticDevice.DumpState_Request}
 
@@ -257,13 +236,10 @@ direction, typically in response to client command completion.</p>
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=98)*
 <p>Methods implemented by an MSD and exposed for use of an ICD loader.</p>
 
-
 ### GetIcdList {#IcdLoaderDevice.GetIcdList}
 
 <p>Returns a list of ICDs that can be used with this Magma device. The list is sorted in
 descending order of preference.</p>
-
-
 
 #### Request {#IcdLoaderDevice.GetIcdList_Request}
 
@@ -286,18 +262,14 @@ descending order of preference.</p>
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=379)*
 <p>This protocol is empty as the message contents are vendor specific.</p>
 
-
 ## PerformanceCounterAccess {#PerformanceCounterAccess}
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=382)*
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
-
 
 ### GetPerformanceCountToken {#PerformanceCounterAccess.GetPerformanceCountToken}
 
 <p>This access token is not used as an event, but is instead passed to
 Primary.EnablePerformanceCounterAccess.</p>
-
-
 
 #### Request {#PerformanceCounterAccess.GetPerformanceCountToken_Request}
 
@@ -319,13 +291,10 @@ Primary.EnablePerformanceCounterAccess.</p>
 ## PerformanceCounterEvents {#PerformanceCounterEvents}
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=390)*
 
-
 ### OnPerformanceCounterReadCompleted {#PerformanceCounterEvents.OnPerformanceCounterReadCompleted}
 
 <p>Signals that a performance counter buffer has data. These will be output in the order of
 when the reads are completed.</p>
-
-
 
 
 #### Response {#PerformanceCounterEvents.OnPerformanceCounterReadCompleted_Response}
@@ -345,7 +314,6 @@ when the reads are completed.</p>
 <p>If a system driver error occurs, or if the client sends a message that the client should have
 known is invalid, the connection will be closed and a zx.status sent via epitaph.</p>
 
-
 ### AddPerformanceCounterBufferOffsetsToPool {#Primary.AddPerformanceCounterBufferOffsetsToPool}
 
 <p>Adds a set of offsets into buffers to the pool. |offsets[n].buffer_id| is the id of a
@@ -356,8 +324,6 @@ is called.  When dumped into this entry, counters will be written starting at
 |offsets[n].buffer_size|. |offsets[n].buffer_size| must be large enough to fit all enabled
 counters. Performance counter access must have been enabled using
 EnablePerformanceCounterAccess before calling this method.</p>
-
-
 
 #### Request {#Primary.AddPerformanceCounterBufferOffsetsToPool_Request}
 
@@ -381,8 +347,6 @@ EnablePerformanceCounterAccess before calling this method.</p>
 ### BufferRangeOp2 {#Primary.BufferRangeOp2}
 
 <p>Perform an operation on a range of the buffer.</p>
-
-
 
 #### Request {#Primary.BufferRangeOp2_Request}
 
@@ -409,8 +373,6 @@ EnablePerformanceCounterAccess before calling this method.</p>
 hardware. Performance counter access must have been enabled using
 EnablePerformanceCounterAccess before calling this method.</p>
 
-
-
 #### Request {#Primary.ClearPerformanceCounters_Request}
 
 <table>
@@ -428,8 +390,6 @@ EnablePerformanceCounterAccess before calling this method.</p>
 
 <p>Creates context <code>context_id</code> for use in command execution.  A context may be associated
 with hardware state.</p>
-
-
 
 #### Request {#Primary.CreateContext_Request}
 
@@ -449,8 +409,6 @@ with hardware state.</p>
 <p>Creates a pool of buffers that performance counters can be dumped into. Performance counter
 access must have been enabled using EnablePerformanceCounterAccess before calling this
 method.</p>
-
-
 
 #### Request {#Primary.CreatePerformanceCounterBufferPool_Request}
 
@@ -475,8 +433,6 @@ method.</p>
 
 <p>Destroys context <code>context_id</code>.</p>
 
-
-
 #### Request {#Primary.DestroyContext_Request}
 
 <table>
@@ -496,8 +452,6 @@ method.</p>
 are no buffers in the pool. |trigger_id| is an arbitrary ID assigned by the client that can
 be returned in OnPerformanceCounterReadCompleted. Performance counter access must have been
 enabled using EnablePerformanceCounterAccess before calling this method.</p>
-
-
 
 #### Request {#Primary.DumpPerformanceCounters_Request}
 
@@ -522,8 +476,6 @@ enabled using EnablePerformanceCounterAccess before calling this method.</p>
 
 <p>Enables the events OnNotifyMessagesConsumed and OnNotifyMemoryImported.</p>
 
-
-
 #### Request {#Primary.EnableFlowControl_Request}
 
 &lt;EMPTY&gt;
@@ -534,8 +486,6 @@ enabled using EnablePerformanceCounterAccess before calling this method.</p>
 <p>Tries to enable performance counter FIDL messages. To be successful, |access_token| must
 have been returned by PerformanceCounterAccess.GetPerformanceCountToken() from the matching
 device.</p>
-
-
 
 #### Request {#Primary.EnablePerformanceCounterAccess_Request}
 
@@ -557,8 +507,6 @@ in the new set. Performance counters will also be automatically disabled on conn
 close. Performance counter access must have been enabled using
 EnablePerformanceCounterAccess before calling this method.</p>
 
-
-
 #### Request {#Primary.EnablePerformanceCounters_Request}
 
 <table>
@@ -579,8 +527,6 @@ EnablePerformanceCounterAccess before calling this method.</p>
 <code>wait_semaphores</code> and <code>signal_semaphores</code> must refer to events that have been imported.
 <code>wait_semaphores</code> must all be signaled before execution begins, then are reset.
 <code>signal_semaphores</code> will be signaled after the command buffer is completed.</p>
-
-
 
 #### Request {#Primary.ExecuteCommand_Request}
 
@@ -631,8 +577,6 @@ EnablePerformanceCounterAccess before calling this method.</p>
 <code>semaphores</code> must refer to events that have been imported, and will be signaled after
 the commands are completed.</p>
 
-
-
 #### Request {#Primary.ExecuteImmediateCommands_Request}
 
 <table>
@@ -663,8 +607,6 @@ the commands are completed.</p>
 <p>Incurs a round-trip to the system driver, used to ensure all previous messages have been
 observed, but not necessarily completed.</p>
 
-
-
 #### Request {#Primary.Flush_Request}
 
 &lt;EMPTY&gt;
@@ -677,8 +619,6 @@ observed, but not necessarily completed.</p>
 ### ImportObject2 {#Primary.ImportObject2}
 
 <p>Imports an object for use in the system driver.</p>
-
-
 
 #### Request {#Primary.ImportObject2_Request}
 
@@ -709,8 +649,6 @@ observed, but not necessarily completed.</p>
 
 <p>Returns true if any EnablePerformanceCounterAccess message has succeeded.</p>
 
-
-
 #### Request {#Primary.IsPerformanceCounterAccessAllowed_Request}
 
 &lt;EMPTY&gt;
@@ -732,8 +670,6 @@ observed, but not necessarily completed.</p>
 
 <p>Maps a page range onto the hardware in the connection's address space at address <code>hw_va</code>.
 <code>flags</code> is a set of flags from MapFlags that specify how the hardware can access the buffer.</p>
-
-
 
 #### Request {#Primary.MapBuffer_Request}
 
@@ -761,8 +697,6 @@ if the client's count of inflight bytes is less than max/2, the client should se
 ImportBuffer message regardless of its size.</p>
 
 
-
-
 #### Response {#Primary.OnNotifyMemoryImported_Response}
 
 <table>
@@ -784,8 +718,6 @@ Messages are actually consumed by the server as quickly as possible, however thi
 is sent by the server only when the consumed count reaches half the maximum.</p>
 
 
-
-
 #### Response {#Primary.OnNotifyMessagesConsumed_Response}
 
 <table>
@@ -801,8 +733,6 @@ is sent by the server only when the consumed count reaches half the maximum.</p>
 ### ReleaseObject {#Primary.ReleaseObject}
 
 <p>Destroys the object with <code>object_id</code> within this connection.</p>
-
-
 
 #### Request {#Primary.ReleaseObject_Request}
 
@@ -828,8 +758,6 @@ is sent by the server only when the consumed count reaches half the maximum.</p>
 <p>Releases a pool of performance counter buffers. Performance counter access must have been
 enabled using EnablePerformanceCounterAccess before calling this method.</p>
 
-
-
 #### Request {#Primary.ReleasePerformanceCounterBufferPool_Request}
 
 <table>
@@ -849,8 +777,6 @@ enabled using EnablePerformanceCounterAccess before calling this method.</p>
 on the server, no more dumps will be processed into this buffer. In-flight dumps into this
 buffer may be lost.  Performance counter access must have been enabled using
 EnablePerformanceCounterAccess before calling this method.</p>
-
-
 
 #### Request {#Primary.RemovePerformanceCounterBufferFromPool_Request}
 
@@ -876,8 +802,6 @@ EnablePerformanceCounterAccess before calling this method.</p>
 <p>Releases the mapping at address <code>hw_va</code> from the hardware for the given <code>buffer_id</code>.
 Buffers will also be implicitly unmapped when released.</p>
 
-
-
 #### Request {#Primary.UnmapBuffer_Request}
 
 <table>
@@ -895,15 +819,12 @@ Buffers will also be implicitly unmapped when released.</p>
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=115)*
 <p>Additional device methods for the purposes of testing the MSD and should not be used by ICDs.</p>
 
-
 ### Connect2 {#TestDevice.Connect2}
 
 <p>Creates a connection to the device comprised of two IPC channels.
 The primary channel is for the Primary protocol (see below).  The notification channel is
 used for vendor-specific messages which are sent only in the reverse (server-client)
 direction, typically in response to client command completion.</p>
-
-
 
 #### Request {#TestDevice.Connect2_Request}
 
@@ -934,8 +855,6 @@ direction, typically in response to client command completion.</p>
 
 <p>Dumps driver and hardware state to the log.</p>
 
-
-
 #### Request {#TestDevice.DumpState_Request}
 
 <table>
@@ -953,8 +872,6 @@ direction, typically in response to client command completion.</p>
 
 <p>Returns a list of ICDs that can be used with this Magma device. The list is sorted in
 descending order of preference.</p>
-
-
 
 #### Request {#TestDevice.GetIcdList_Request}
 
@@ -974,8 +891,6 @@ descending order of preference.</p>
 </table>
 
 ### GetUnitTestStatus {#TestDevice.GetUnitTestStatus}
-
-
 
 
 #### Request {#TestDevice.GetUnitTestStatus_Request}
@@ -998,8 +913,6 @@ descending order of preference.</p>
 ### Query {#TestDevice.Query}
 
 <p>On success, returns a result either in a buffer or a simple value.</p>
-
-
 
 #### Request {#TestDevice.Query_Request}
 
@@ -1497,7 +1410,7 @@ the hardware being in protected mode for part of the time.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

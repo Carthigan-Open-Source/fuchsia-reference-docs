@@ -5,12 +5,10 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## EffectsController {#EffectsController}
 *Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=14)*
-
 
 ### UpdateEffect {#EffectsController.UpdateEffect}
 
@@ -28,8 +26,6 @@ effect named <code>effect_name</code>.</p>
 <code>effect_name</code> was found, but the <code>config</code> message was rejected.</p>
 <p>Returns <code>UpdateEffectError.NOT_FOUND</code> if no effect with name <code>effect_name</code>
 could be located.</p>
-
-
 
 #### Request {#EffectsController.UpdateEffect_Request}
 
@@ -69,12 +65,9 @@ a tear-off of other interfaces. For example, <code>fuchsia.media.audio.Renderer<
 has a <code>BindGainControl</code> method that binds to a gain control that controls
 gain for the renderer.</p>
 
-
 ### OnGainMuteChanged {#GainControl.OnGainMuteChanged}
 
 <p>Notifies the client of changes in the current gain/mute values.</p>
-
-
 
 
 #### Response {#GainControl.OnGainMuteChanged_Response}
@@ -98,8 +91,6 @@ gain for the renderer.</p>
 ### SetGain {#GainControl.SetGain}
 
 <p>Sets the gain in decibels.</p>
-
-
 
 #### Request {#GainControl.SetGain_Request}
 
@@ -148,8 +139,6 @@ Time 8: Ramp 3 replaces Ramp 2 and starts from current scale
 (approx 0.5).
 Time 9: Ramp 3 completes; current scale value is now 0.0 (<code>MUTED_GAIN_DB</code>).</p>
 
-
-
 #### Request {#GainControl.SetGainWithRamp_Request}
 
 <table>
@@ -180,8 +169,6 @@ Time 9: Ramp 3 completes; current scale value is now 0.0 (<code>MUTED_GAIN_DB</c
 <p>Sets the mute value. Ramping and mute are fully independent, although
 they both affect the scaling that is applied.</p>
 
-
-
 #### Request {#GainControl.SetMute_Request}
 
 <table>
@@ -199,12 +186,9 @@ they both affect the scaling that is applied.</p>
 *Defined in [fuchsia.media.audio/volume_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/volume_control.fidl;l=13)*
 <p>A protocol for controlling volume.</p>
 
-
 ### OnVolumeMuteChanged {#VolumeControl.OnVolumeMuteChanged}
 
 <p>Emitted when the volume or mute state of the audio element changes.</p>
-
-
 
 
 #### Response {#VolumeControl.OnVolumeMuteChanged_Response}
@@ -232,8 +216,6 @@ as setting volume to 0.0; volume will persist for the duration of
 a mute. If volume was 0.5 before mute, volume will resume at 0.5
 following unmute.</p>
 
-
-
 #### Request {#VolumeControl.SetMute_Request}
 
 <table>
@@ -252,8 +234,6 @@ following unmute.</p>
 <p>Sets the volume of the audio element to the given value in
 [0.0, 1.0]. If the value is provided is outside of [0.0, 1.0],
 the value is clamped before application.</p>
-
-
 
 #### Request {#VolumeControl.SetVolume_Request}
 

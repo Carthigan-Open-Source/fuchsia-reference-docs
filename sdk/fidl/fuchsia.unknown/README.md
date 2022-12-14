@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Cloneable {#Cloneable}
@@ -14,10 +13,7 @@
 <p>See the composing protocol's documentation for a description of
 connection-scoped state, if any.</p>
 
-
 ### Clone2 {#Cloneable.Clone2}
-
-
 
 
 #### Request {#Cloneable.Clone2_Request}
@@ -37,7 +33,6 @@ connection-scoped state, if any.</p>
 *Defined in [fuchsia.unknown/unknown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.unknown/unknown.fidl;l=21)*
 <p>Provides a means of synchrnously closing a connection.</p>
 
-
 ### Close {#Closeable.Close}
 
 <p>Terminates the connection.</p>
@@ -47,8 +42,6 @@ regardless of status and without sending an epitaph.</p>
 <p>Closing the client end of the channel should be semantically equivalent
 to calling <code>Close</code> without knowing when the close has completed or its
 status.</p>
-
-
 
 #### Request {#Closeable.Close_Request}
 
@@ -71,10 +64,7 @@ status.</p>
 *Defined in [fuchsia.unknown/unknown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.unknown/unknown.fidl;l=37)*
 <p>Provides a means of identifying a type-erased protocol.</p>
 
-
 ### Query {#Queryable.Query}
-
-
 
 
 #### Request {#Queryable.Query_Request}

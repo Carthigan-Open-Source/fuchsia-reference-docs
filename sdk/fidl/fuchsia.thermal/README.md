@@ -5,14 +5,12 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ClientStateConnector {#ClientStateConnector}
 *Defined in [fuchsia.thermal/client_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.thermal/client_state.fidl;l=22)*
 <p>Allows a client to connect a <a class='link' href='#ClientStateWatcher'>ClientStateWatcher</a> to the thermal state of
 a given <a class='link' href='#ClientType'>ClientType</a>.</p>
-
 
 ### Connect {#ClientStateConnector.Connect}
 
@@ -35,8 +33,6 @@ client entry found in the central thermal configuration.</p>
 that will be connected to the thermal state of <code>client_type</code>.</p>
 </li>
 </ul>
-
-
 
 #### Request {#ClientStateConnector.Connect_Request}
 
@@ -66,7 +62,6 @@ thermal state of the desired client type using the
 [<code>ClientStateConnector.Connect'] method. The client endpoint of a </code>ClientStateWatcher` channel is only useful after it has been connected in
 this way.</p>
 
-
 ### Watch {#ClientStateWatcher.Watch}
 
 <p>Watches for changes to a client's thermal state.</p>
@@ -84,8 +79,6 @@ pattern.</p>
 <li><code>state</code> is an unsigned integer representing the client's thermal
 state.</li>
 </ul>
-
-
 
 #### Request {#ClientStateWatcher.Watch_Request}
 
@@ -127,7 +120,7 @@ be specified within this range.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

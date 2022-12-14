@@ -8,7 +8,6 @@
 
 
 
-
 ## **TABLES**
 
 ### ComponentDiagnostics [resource](/fuchsia-src/reference/fidl/language/language.md#value-vs-resource){:.fidl-attribute} {#ComponentDiagnostics data-text="ComponentDiagnostics"}

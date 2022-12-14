@@ -5,20 +5,16 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## DeprecatedConfigurator {#DeprecatedConfigurator}
 *Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl;l=19)*
 <p>Allows for the configuration of WLAN devices to support legacy applications.</p>
 
-
 ### SuggestAccessPointMacAddress {#DeprecatedConfigurator.SuggestAccessPointMacAddress}
 
 <p>Suggests a MAC address for <a class='link' href='../fuchsia.wlan.policy/'>fuchsia.wlan.policy</a>/<a class='link' href='../fuchsia.wlan.policy/#AccessPointProvider'>AccessPointProvider</a> to use when creating
 new soft access point interfaces and notifies when the request is complete.</p>
-
-
 
 #### Request {#DeprecatedConfigurator.SuggestAccessPointMacAddress_Request}
 

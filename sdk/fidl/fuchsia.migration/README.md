@@ -5,16 +5,12 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## CastProvider {#CastProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=29)*
 
-
 ### Get {#CastProvider.Get}
-
-
 
 
 #### Request {#CastProvider.Get_Request}
@@ -33,8 +29,6 @@
 ### Processed {#CastProvider.Processed}
 
 
-
-
 #### Request {#CastProvider.Processed_Request}
 
 &lt;EMPTY&gt;
@@ -43,10 +37,7 @@
 ## DisplayProvider {#DisplayProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=34)*
 
-
 ### Get {#DisplayProvider.Get}
-
-
 
 
 #### Request {#DisplayProvider.Get_Request}
@@ -65,8 +56,6 @@
 ### Processed {#DisplayProvider.Processed}
 
 
-
-
 #### Request {#DisplayProvider.Processed_Request}
 
 &lt;EMPTY&gt;
@@ -75,10 +64,7 @@
 ## KronkProvider {#KronkProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=39)*
 
-
 ### Get {#KronkProvider.Get}
-
-
 
 
 #### Request {#KronkProvider.Get_Request}
@@ -97,8 +83,6 @@
 ### Processed {#KronkProvider.Processed}
 
 
-
-
 #### Request {#KronkProvider.Processed_Request}
 
 &lt;EMPTY&gt;
@@ -107,10 +91,7 @@
 ## ProductPolicyProvider {#ProductPolicyProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=49)*
 
-
 ### Get {#ProductPolicyProvider.Get}
-
-
 
 
 #### Request {#ProductPolicyProvider.Get_Request}
@@ -129,8 +110,6 @@
 ### Processed {#ProductPolicyProvider.Processed}
 
 
-
-
 #### Request {#ProductPolicyProvider.Processed_Request}
 
 &lt;EMPTY&gt;
@@ -139,10 +118,7 @@
 ## Provider {#Provider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=21)*
 
-
 ### Get {#Provider.Get}
-
-
 
 
 #### Request {#Provider.Get_Request}
@@ -161,8 +137,6 @@
 ### Processed {#Provider.Processed}
 
 
-
-
 #### Request {#Provider.Processed_Request}
 
 &lt;EMPTY&gt;
@@ -172,13 +146,10 @@
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=55)*
 <p>Protocol to watch for changes when a migration of system data is started.</p>
 
-
 ### Watch {#State.Watch}
 
 <p>Hanging get. Will return immediatedly on first call per connection
 and then on change after that.</p>
-
-
 
 #### Request {#State.Watch_Request}
 
@@ -200,10 +171,7 @@ and then on change after that.</p>
 ## UltrasoundProvider {#UltrasoundProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=44)*
 
-
 ### Get {#UltrasoundProvider.Get}
-
-
 
 
 #### Request {#UltrasoundProvider.Get_Request}
@@ -220,8 +188,6 @@ and then on change after that.</p>
 
 
 ### Processed {#UltrasoundProvider.Processed}
-
-
 
 
 #### Request {#UltrasoundProvider.Processed_Request}

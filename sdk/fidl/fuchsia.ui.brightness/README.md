@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ColorAdjustmentHandler {#ColorAdjustmentHandler}
@@ -14,12 +13,9 @@
 The UI component that controls brightness and screen tint uses this protocol to request changes
 to the screen's color adjustment matrix.</p>
 
-
 ### SetColorAdjustment {#ColorAdjustmentHandler.SetColorAdjustment}
 
 <p>Called when the color adjustment  has changed.</p>
-
-
 
 #### Request {#ColorAdjustmentHandler.SetColorAdjustment_Request}
 
@@ -38,12 +34,9 @@ to the screen's color adjustment matrix.</p>
 *Defined in [fuchsia.ui.brightness/brightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=14)*
 <p>Control provides an interface to manage the brightness component.</p>
 
-
 ### GetMaxAbsoluteBrightness {#Control.GetMaxAbsoluteBrightness}
 
 <p>Gets the maximum supported backlight brightness in nits, if known.</p>
-
-
 
 #### Request {#Control.GetMaxAbsoluteBrightness_Request}
 
@@ -67,8 +60,6 @@ to the screen's color adjustment matrix.</p>
 <p>Turns the auto-brightness mode on.
 SetManualBrightness will turn it off.</p>
 
-
-
 #### Request {#Control.SetAutoBrightness_Request}
 
 &lt;EMPTY&gt;
@@ -79,8 +70,6 @@ SetManualBrightness will turn it off.</p>
 <p>Sets the brightness adjustment.
 This will change the brightness curve by the factor of the adjustment.
 The adjustment is in the range of -1.0 to 1.0.</p>
-
-
 
 #### Request {#Control.SetAutoBrightnessAdjustment_Request}
 
@@ -102,8 +91,6 @@ This will override the built-in brightness curve.
 The default brightness curve will be used if the table is empty.
 The connection will be closed if table errors are detected.</p>
 
-
-
 #### Request {#Control.SetBrightnessTable_Request}
 
 <table>
@@ -124,8 +111,6 @@ Used by e.g. Settings to set manual brightness using a slider
 Value is in the range 0.0 to 1.0 representing min to max and
 will be clamped if out of range.</p>
 
-
-
 #### Request {#Control.SetManualBrightness_Request}
 
 <table>
@@ -143,8 +128,6 @@ will be clamped if out of range.</p>
 
 <p>Set manual brightness specifying the duration over which the
 target brightness will be set.</p>
-
-
 
 #### Request {#Control.SetManualBrightnessSmooth_Request}
 
@@ -170,8 +153,6 @@ target brightness will be set.</p>
 <p>Requests the current auto-brightness mode.
 This call implements the Hanging Get protocol.</p>
 
-
-
 #### Request {#Control.WatchAutoBrightness_Request}
 
 &lt;EMPTY&gt;
@@ -193,8 +174,6 @@ This call implements the Hanging Get protocol.</p>
 
 <p>Gets the current auto brightness adjustment.
 This call implements the Hanging Get protocol.</p>
-
-
 
 #### Request {#Control.WatchAutoBrightnessAdjustment_Request}
 
@@ -219,8 +198,6 @@ This call implements the Hanging Get protocol.</p>
 This result is valid for both manual and auto-brightness modes
 and is typically used to show the current brightness on a slider.
 This call implements the Hanging Get protocol.</p>
-
-
 
 #### Request {#Control.WatchCurrentBrightness_Request}
 
@@ -352,7 +329,7 @@ This field may be omitted to disable color adjustment.</p>
 
 
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

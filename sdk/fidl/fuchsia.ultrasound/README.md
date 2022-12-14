@@ -5,12 +5,10 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Factory {#Factory}
 *Defined in [fuchsia.ultrasound/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ultrasound/factory.fidl;l=11)*
-
 
 ### CreateCapturer {#Factory.CreateCapturer}
 
@@ -38,8 +36,6 @@ configurable, but instead returned from <code>CreateCapturer</code>.</p>
 configurable, but instead returned from <code>CreateCapturer</code>.</p>
 </li>
 </ul>
-
-
 
 #### Request {#Factory.CreateCapturer_Request}
 
@@ -98,8 +94,6 @@ configurable, but instead returned from <code>CreateRenderer</code>.</p>
 configurable, but instead returned from <code>CreateRenderer</code>.</p>
 </li>
 </ul>
-
-
 
 #### Request {#Factory.CreateRenderer_Request}
 

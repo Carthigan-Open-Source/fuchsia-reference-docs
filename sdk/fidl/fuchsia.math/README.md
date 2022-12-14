@@ -6,7 +6,6 @@
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
 
-
 ## **STRUCTS**
 
 ### Inset  {#Inset data-text="Inset"}
@@ -348,60 +347,6 @@ x-axis.</p>
             <td><p>The radius of the quarter ellipse in the bottom-right corner along the
 y-axis.</p>
 <p>Must not be negative.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RatioU32  {#RatioU32 data-text="RatioU32"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=333)*
-<p>A ratio of unsigned 32-bit numbers.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="RatioU32.numerator">
-            <td><code>numerator</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The numerator.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="RatioU32.denominator">
-            <td><code>denominator</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The denominator.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RatioU64  {#RatioU64 data-text="RatioU64"}
-*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.math/math.fidl;l=343)*
-<p>A ratio of unsigned 64-bit numbers.</p>
-<div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 10</span></div>
-
-<table>
-    <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
-        <tr id="RatioU64.numerator">
-            <td><code>numerator</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The numerator.</p>
-</td>
-            <td>No default</td>
-        </tr>
-        <tr id="RatioU64.denominator">
-            <td><code>denominator</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The denominator.</p>
 </td>
             <td>No default</td>
         </tr>

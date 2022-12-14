@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Dataset {#Dataset}
@@ -14,7 +13,6 @@
 <p>This protocol can expose PII.</p>
 <p>This protocol provides methods related to the management of the
 Thread operational dataset in raw TLV form.</p>
-
 
 ### AttachAllNodesTo {#Dataset.AttachAllNodesTo}
 
@@ -32,9 +30,6 @@ Any error that prevents the scheduling of this operation from
 completing successfully (such as being provided with an incomplete
 dataset) will result in the protocol being closed.</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 8</span></div>
-
-
-
 #### Request {#Dataset.AttachAllNodesTo_Request}
 
 <table>
@@ -69,8 +64,6 @@ there is no active operational dataset.</p>
 <p>Any error that prevents the operation from completing successfully
 will result in the protocol being closed.</p>
 
-
-
 #### Request {#Dataset.GetActiveTlvs_Request}
 
 &lt;EMPTY&gt;
@@ -96,8 +89,6 @@ Functionally equivalent to <a class='link' href='#otDatasetSetActiveTlvs()'>otDa
 <p>Any error that prevents the operation from completing successfully
 will result in the protocol being closed.</p>
 
-
-
 #### Request {#Dataset.SetActiveTlvs_Request}
 
 <table>
@@ -119,7 +110,6 @@ will result in the protocol being closed.</p>
 *Defined in [fuchsia.lowpan.thread/dataset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/dataset.fidl;l=22)*
 <p>Protocol for connecting to <a class='link' href='#Dataset'>Dataset</a> on a LoWPAN device.</p>
 
-
 ### Connect {#DatasetConnector.Connect}
 
 <p>Connects to the <a class='link' href='#Dataset'>Dataset</a> protocol on the
@@ -137,8 +127,6 @@ given name.</li>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The interface exists but
 does not support this protocol.</li>
 </ul>
-
-
 
 #### Request {#DatasetConnector.Connect_Request}
 
@@ -163,7 +151,6 @@ does not support this protocol.</li>
 *Defined in [fuchsia.lowpan.thread/meshcop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/meshcop.fidl;l=34)*
 <p>Methods associated with the Mesh Commissioning Protocol (Meshcop).</p>
 
-
 ### UpdateTxtEntries {#Meshcop.UpdateTxtEntries}
 
 <p>Updates the TXT record information associated with the Meshcop border
@@ -184,8 +171,6 @@ a detailed explanation of all the keys and their values.</p>
 <p>Any error that prevents the operation from completing successfully
 (such as being provided with invalid keys) will result in the
 protocol being closed.</p>
-
-
 
 #### Request {#Meshcop.UpdateTxtEntries_Request}
 
@@ -208,7 +193,6 @@ protocol being closed.</p>
 *Defined in [fuchsia.lowpan.thread/meshcop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.thread/meshcop.fidl;l=10)*
 <p>Protocol for connecting to <a class='link' href='#Meshcop'>Meshcop</a> on a LoWPAN device.</p>
 
-
 ### Connect {#MeshcopConnector.Connect}
 
 <p>Connects to the <a class='link' href='#Meshcop'>Meshcop</a> protocol on the
@@ -226,8 +210,6 @@ given name.</li>
 <li><code>ZX_ERR_NOT_SUPPORTED</code>: The interface exists but
 does not support this protocol.</li>
 </ul>
-
-
 
 #### Request {#MeshcopConnector.Connect_Request}
 
@@ -300,7 +282,7 @@ key and key/value separator byte.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

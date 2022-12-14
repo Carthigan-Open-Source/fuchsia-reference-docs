@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Processor {#Processor}
@@ -14,7 +13,6 @@
 or more output streams. On creation, this protocol must be tied to a
 <a class='link' href='../fuchsia.audio.effects.Processor/'>fuchsia.audio.effects.Processor</a>/<a class='link' href='../fuchsia.audio.effects.Processor/#ProcessorConfiguration'>ProcessorConfiguration</a>, which defines
 the processor's input and output streams.</p>
-
 
 ### Process {#Processor.Process}
 
@@ -42,8 +40,6 @@ subdivided into multiple stages.</li>
 <ul>
 <li>error A zx.status value indicating success or failure.</li>
 </ul>
-
-
 
 #### Request {#Processor.Process_Request}
 
@@ -80,7 +76,6 @@ subdivided into multiple stages.</li>
 *Defined in [fuchsia.audio.effects/creator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.audio.effects/creator.fidl;l=10)*
 <p>A factory for creating processors.</p>
 
-
 ### Create {#ProcessorCreator.Create}
 
 <p>Create a new Processor and return it's ProcessorConfiguration.</p>
@@ -94,8 +89,6 @@ name is up to the implementor.</li>
 <ul>
 <li>error A zx.status value indicating success or failure.</li>
 </ul>
-
-
 
 #### Request {#ProcessorCreator.Create_Request}
 

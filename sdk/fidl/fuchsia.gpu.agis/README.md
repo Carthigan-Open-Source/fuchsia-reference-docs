@@ -6,7 +6,6 @@
 <p>AGIS - Android GPU Inspector Service</p>
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 9</span></div>
 
-
 ## **PROTOCOLS**
 
 ## ComponentRegistry {#ComponentRegistry}
@@ -14,15 +13,12 @@
 <p>The AGIS ComponentRegistry protocol allows traceable Fuchsia components to register
 as Vulkan traceable.</p>
 
-
 ### GetVulkanSocket {#ComponentRegistry.GetVulkanSocket}
 
 <p>Hanging get to retrieve the Vulkan endpoint of the ffx/vulkan Zircon
 socket pair.  This get is first satisfied when the client
 (the AGI application) calls FfxBridge::GetSocket() on the |global_id|
 that matches the client id |id|.</p>
-
-
 
 #### Request {#ComponentRegistry.GetVulkanSocket_Request}
 
@@ -52,8 +48,6 @@ that matches the client id |id|.</p>
 ### Register {#ComponentRegistry.Register}
 
 <p>Register a process as traceable.</p>
-
-
 
 #### Request {#ComponentRegistry.Register_Request}
 
@@ -95,8 +89,6 @@ that matches the client id |id|.</p>
 ### Unregister {#ComponentRegistry.Unregister}
 
 
-
-
 #### Request {#ComponentRegistry.Unregister_Request}
 
 <table>
@@ -126,12 +118,9 @@ that matches the client id |id|.</p>
 *Defined in [fuchsia.gpu.agis/agis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.gpu.agis/agis.fidl;l=91)*
 <p>The AGIS Connector protocol provides the interface to retrieve the ffx socket endpoint.</p>
 
-
 ### GetSocket {#Connector.GetSocket}
 
 <p>Retrieves the ffx socket endpoint of the ffx/vulkan socket pair.</p>
-
-
 
 #### Request {#Connector.GetSocket_Request}
 
@@ -163,13 +152,10 @@ that matches the client id |id|.</p>
 <p>The AGIS Observer protocol provides the interface to retrieve the full list of
 registered Vulkan Traceable Components (vtcs).</p>
 
-
 ### Vtcs {#Observer.Vtcs}
 
 <p>Retrieve registered components.
 For AGI, gapis will be the only client of this Vtcs interface.</p>
-
-
 
 #### Request {#Observer.Vtcs_Request}
 
@@ -455,7 +441,7 @@ performing Vulkan tracing on 1 component at a time.</p>
         </tr>
 </table>
 
-## **ALIASES**
+## **TYPE ALIASES**
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr>

@@ -5,13 +5,11 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: HEAD</span></div>
 
-
 ## **PROTOCOLS**
 
 ## CharacteristicNotifier {#CharacteristicNotifier}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=32)*
 <p>Listens to characteristic notifications &amp; indications.</p>
-
 
 ### OnNotification {#CharacteristicNotifier.OnNotification}
 
@@ -24,8 +22,6 @@ received from the server.</p>
 <li>response An empty response should be sent immediately as an
 acknowledgement that the notification was received (for flow control).</li>
 </ul>
-
-
 
 #### Request {#CharacteristicNotifier.OnNotification_Request}
 
@@ -47,7 +43,6 @@ acknowledgement that the notification was received (for flow control).</li>
 ## Client {#Client}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=188)*
 
-
 ### ConnectToService {#Client.ConnectToService}
 
 <p>Connects the RemoteService with the given identifier. Only 1 connection
@@ -61,8 +56,6 @@ reason.</p>
 <li>error Returns a <code>ZX_ERR_NOT_CONNECTED</code> if the peer disconnects.</li>
 <li>error Returns a <code>ZX_ERR_ALREADY_EXISTS</code> if the service is already connected.</li>
 </ul>
-
-
 
 #### Request {#Client.ConnectToService_Request}
 
@@ -113,8 +106,6 @@ be present in <code>removed</code>, not <code>updated</code>.</li>
 since the last call to WatchServices().</li>
 </ul>
 
-
-
 #### Request {#Client.WatchServices_Request}
 
 <table>
@@ -152,7 +143,6 @@ since the last call to WatchServices().</li>
 GATT service to be removed from the local GATT database. Similarly, closure of the client_end
 of this protocol means the Bluetooth stack has removed this service from its GATT database.</p>
 
-
 ### CharacteristicConfiguration {#LocalService.CharacteristicConfiguration}
 
 <p>This notifies the current configuration of a particular characteristic/descriptor for a
@@ -171,8 +161,6 @@ should not rely on this state being persisted indefinitely by the Bluetooth stac
 <ul>
 <li>response empty Returns nothing to acknowledge the characteristic configuration.</li>
 </ul>
-
-
 
 #### Request {#LocalService.CharacteristicConfiguration_Request}
 
@@ -231,8 +219,6 @@ implementation can send this event with a single ID in <code>update.peer_ids</co
 </ul>
 
 
-
-
 #### Response {#LocalService.OnIndicateValue_Response}
 
 <table>
@@ -264,8 +250,6 @@ events are sent than available credits, or the parameters are invalid, the proto
 closed.</p>
 
 
-
-
 #### Response {#LocalService.OnNotifyValue_Response}
 
 <table>
@@ -283,8 +267,6 @@ closed.</p>
 <p>After this event, new peers will no longer be able to discover the service, although peers
 which have already discovered this service may still access it. This should be sent once per
 service lifetime; sending more than once closes the protocol and disconnects GATT clients.</p>
-
-
 
 
 #### Response {#LocalService.OnSuppressDiscovery_Response}
@@ -309,8 +291,6 @@ Optional.</li>
 <ul>
 <li>response An empty response to acknowledge that the update was received.</li>
 </ul>
-
-
 
 #### Request {#LocalService.PeerUpdate_Request}
 
@@ -344,8 +324,6 @@ guaranteed that the peer satisfies the permssions associated with this attribute
 <ul>
 <li>error See <code>gatt2.Error</code> documentation for possible errors.</li>
 </ul>
-
-
 
 #### Request {#LocalService.ReadValue_Request}
 
@@ -392,8 +370,6 @@ track of the available credit they have. The implementor can send exactly one On
 or OnIndicateValue event for each credit. Note that <code>ValueChangedCredit</code> will only be called
 if at least one indication/notification has been sent since the prior call. </p>
 
-
-
 #### Request {#LocalService.ValueChangedCredit_Request}
 
 <table>
@@ -428,8 +404,6 @@ as confirmation.</li>
 <li>error See <code>gatt2.Error</code> documentation for possible errors.</li>
 </ul>
 
-
-
 #### Request {#LocalService.WriteValue_Request}
 
 <table>
@@ -458,13 +432,10 @@ as confirmation.</li>
 ## RemoteService {#RemoteService}
 *Defined in [fuchsia.bluetooth.gatt2/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/client.fidl;l=44)*
 
-
 ### DiscoverCharacteristics {#RemoteService.DiscoverCharacteristics}
 
 <p>Returns the characteristics and characteristic descriptors that belong to
 this service.</p>
-
-
 
 #### Request {#RemoteService.DiscoverCharacteristics_Request}
 
@@ -506,8 +477,6 @@ individually after performing discovery.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error not specific to
 a single result.</li>
 </ul>
-
-
 
 #### Request {#RemoteService.ReadByType_Request}
 
@@ -551,8 +520,6 @@ a single result.</li>
 rejects the read request.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
-
-
 
 #### Request {#RemoteService.ReadCharacteristic_Request}
 
@@ -603,8 +570,6 @@ returns it in the reply.</p>
 rejects the read request.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
-
-
 
 #### Request {#RemoteService.ReadDescriptor_Request}
 
@@ -669,8 +634,6 @@ notifications or indications.</li>
 descriptor write error.</li>
 </ul>
 
-
-
 #### Request {#RemoteService.RegisterCharacteristicNotifier_Request}
 
 <table>
@@ -725,8 +688,6 @@ received from the server (or immediately if
 rejects the write request with a reason.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
-
-
 
 #### Request {#RemoteService.WriteCharacteristic_Request}
 
@@ -790,8 +751,6 @@ rejects the write with a reason.</li>
 <li>error Returns <code>FAILURE</code> if the server returns an error.</li>
 </ul>
 
-
-
 #### Request {#RemoteService.WriteDescriptor_Request}
 
 <table>
@@ -832,7 +791,6 @@ rejects the write with a reason.</li>
 ## Server {#Server}
 *Defined in [fuchsia.bluetooth.gatt2/server.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.gatt2/server.fidl;l=171)*
 
-
 ### PublishService {#Server.PublishService}
 
 <p>Publishes the given <code>service</code> so that it is available to all remote peers. Upon publication,
@@ -853,8 +811,6 @@ of a <code>LocalService</code>.</li>
 <ul>
 <li>error See <code>gatt2.PublishServiceError</code> for possible failure modes.</li>
 </ul>
-
-
 
 #### Request {#Server.PublishService_Request}
 

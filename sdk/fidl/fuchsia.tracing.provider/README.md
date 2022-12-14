@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
@@ -15,7 +14,6 @@ with the <code>TraceRegistry</code> to participate in tracing.</p>
 <p>See //zircon/system/ulib/trace-provider/ for a C++ implementation of
 this interface which can easily be configured by an application.</p>
 
-
 ### Initialize {#Provider.Initialize}
 
 <p>Initialize tracing and prepare for writing trace records for events in
@@ -23,8 +21,6 @@ the specified <code>categories</code> into <code>buffer</code> using <code>fifo<
 Tracing hasn't started yet, a <code>Start()</code> call is still required.</p>
 <p>At most one trace can be active at a time. Subsequent <code>Initialize()</code>
 requests received prior to a <code>Terminate()</code> call must be ignored.</p>
-
-
 
 #### Request {#Provider.Initialize_Request}
 
@@ -45,8 +41,6 @@ requests received prior to a <code>Terminate()</code> call must be ignored.</p>
 <p>If tracing has already started the provider must ignore the request.</p>
 <p>There is no result. The provider must send a <code>TRACE_PROVIDER_STARTED</code>
 packet on <code>fifo</code> to indicate success/failure of starting.</p>
-
-
 
 #### Request {#Provider.Start_Request}
 
@@ -70,8 +64,6 @@ buffer, it must send a <code>TRACE_PROVIDER_STOPPED</code> packet on <code>fifo<
 Note that multiple <code>Start,Stop</code> requests can be received between
 <code>Initialize,Terminate</code>.</p>
 
-
-
 #### Request {#Provider.Stop_Request}
 
 &lt;EMPTY&gt;
@@ -85,8 +77,6 @@ After tracing has fully terminated the provider must close both
 <code>buffer</code> and <code>fifo</code> to indicate to the trace manager that tracing is
 finished.</p>
 
-
-
 #### Request {#Provider.Terminate_Request}
 
 &lt;EMPTY&gt;
@@ -99,7 +89,6 @@ the tracing system.
 Note that one property of this interface is that once registration is made
 the provider can drop this connection.</p>
 
-
 ### RegisterProvider {#Registry.RegisterProvider}
 
 <p>Registers the trace provider.
@@ -108,8 +97,6 @@ returns that the provider is actually registered.
 To unregister, simply close the Provider pipe.
 <code>pid</code> is the process id of the provider, <code>name</code> is the name of the
 provider. Both of these are used in logging and diagnostic messages.</p>
-
-
 
 #### Request {#Registry.RegisterProvider_Request}
 
@@ -147,8 +134,6 @@ wishes to not drop trace records before Start() is received.
 To unregister, simply close the Provider pipe.
 <code>pid</code> is the process id of the provider, <code>name</code> is the name of the
 provider. Both of these are used in logging and diagnostic messages.</p>
-
-
 
 #### Request {#Registry.RegisterProviderSynchronously_Request}
 

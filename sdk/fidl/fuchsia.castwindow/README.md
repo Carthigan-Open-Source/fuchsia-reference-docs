@@ -5,7 +5,6 @@
 
 <div class="fidl-version-div"><span class="fidl-attribute fidl-version">Added: 7</span></div>
 
-
 ## **PROTOCOLS**
 
 ## InteractionHandler {#InteractionHandler}
@@ -13,10 +12,7 @@
 <p>Routes interaction requests to the application instance identified
 by |session_id|.</p>
 
-
 ### SendInteraction {#InteractionHandler.SendInteraction}
-
-
 
 
 #### Request {#InteractionHandler.SendInteraction_Request}
