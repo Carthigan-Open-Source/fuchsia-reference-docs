@@ -48,7 +48,6 @@ Built-in Commands:
   net               View and manage target network configuration
   net-test-realm    Manage a running Network Test Realm
   agis              Agis Service
-  assembly          Assemble images
   audio             Interact with the audio subsystem.
   component         Discover and manage components
   coverage          Show coverage from test outputs
@@ -56,7 +55,6 @@ Built-in Commands:
   debug             Start a debugging session.
   doctor            Run common checks for the ffx tool and host environment
   driver            Support driver development workflows
-  efi               Manipulate efi partition
   emu               Start and manage Fuchsia emulators.
   flutter           Interact with Flutter components on the target.
   fuzz              Start and manage fuzzers.
@@ -79,11 +77,9 @@ ffx --machine json inspect show
   platform          Manage platform build prerequisites
   power             Control system power features
   process_explorer  Query processes related information
-  product           Discover and access product bundle metadata and image data.
   product-bundle    Discover and access product bundle metadata and image data.
   profile           Profile run-time information from various subsystems
   repository        Inspect and manage package repositories
-  scrutiny          Audit the security of Fuchsia
   sdk               Modify or query the installed SDKs
   self-test         Execute the ffx self-test (e2e) suite
   session           Control the session component. See
@@ -97,6 +93,10 @@ ffx --machine json inspect show
   wlan              Developer tool for manipulating WLAN state.
   storage           Manage Fuchsia Filesystems
   guest             Manage guest operating systems
+  assembly          Assemble images
+  efi               Manipulate efi partition
+  product           Discover and access product bundle metadata and image data.
+  scrutiny          Audit the security of Fuchsia
 
 Note: There may be more commands available, use `ffx commands` for a complete list.
 See 'ffx <command> help' for more information on a specific command.
