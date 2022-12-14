@@ -258,31 +258,6 @@ status.</p>
         </tr>
 </table>
 
-### DescribeDeprecated {#Directory.DescribeDeprecated}
-
-<p>Returns extra information about the type of the object.
-If the <code>Describe</code> operation fails, the connection is closed.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by fuchsia.unknown/Queryable.Query</p>
-
-
-#### Request {#Directory.DescribeDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory.DescribeDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#NodeInfoDeprecated'>NodeInfoDeprecated</a></code>
-            </td>
-        </tr>
-</table>
-
 ### Enumerate {#Directory.Enumerate}
 
 <p>Initiates a directory listing operation over the input channel,
@@ -1189,31 +1164,6 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         </tr>
 </table>
 
-
-### DescribeDeprecated {#Directory1.DescribeDeprecated}
-
-<p>Returns extra information about the type of the object.
-If the <code>Describe</code> operation fails, the connection is closed.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by fuchsia.unknown/Queryable.Query</p>
-
-
-#### Request {#Directory1.DescribeDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Directory1.DescribeDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#NodeInfoDeprecated'>NodeInfoDeprecated</a></code>
-            </td>
-        </tr>
-</table>
 
 ### GetAttr {#Directory1.GetAttr}
 
@@ -2428,31 +2378,6 @@ status.</p>
         </tr>
 </table>
 
-### DescribeDeprecated {#File.DescribeDeprecated}
-
-<p>Returns extra information about the type of the object.
-If the <code>Describe</code> operation fails, the connection is closed.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by fuchsia.unknown/Queryable.Query</p>
-
-
-#### Request {#File.DescribeDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#File.DescribeDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#NodeInfoDeprecated'>NodeInfoDeprecated</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetAttr {#File.GetAttr}
 
 <p>Acquires information about the node.</p>
@@ -3289,31 +3214,6 @@ status.</p>
         </tr>
 </table>
 
-### DescribeDeprecated {#Node.DescribeDeprecated}
-
-<p>Returns extra information about the type of the object.
-If the <code>Describe</code> operation fails, the connection is closed.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by fuchsia.unknown/Queryable.Query</p>
-
-
-#### Request {#Node.DescribeDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node.DescribeDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#NodeInfoDeprecated'>NodeInfoDeprecated</a></code>
-            </td>
-        </tr>
-</table>
-
 ### GetAttr {#Node.GetAttr}
 
 <p>Acquires information about the node.</p>
@@ -3766,31 +3666,6 @@ It is invalid to pass any of the <code>OpenFlags.RIGHT_*</code> flags together w
         </tr>
 </table>
 
-
-### DescribeDeprecated {#Node1.DescribeDeprecated}
-
-<p>Returns extra information about the type of the object.
-If the <code>Describe</code> operation fails, the connection is closed.</p>
-<p>This method does not require any rights.</p>
-<p><b>DEPRECATED </b>- replaced by fuchsia.unknown/Queryable.Query</p>
-
-
-#### Request {#Node1.DescribeDeprecated_Request}
-
-&lt;EMPTY&gt;
-
-
-#### Response {#Node1.DescribeDeprecated_Response}
-
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-        <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#NodeInfoDeprecated'>NodeInfoDeprecated</a></code>
-            </td>
-        </tr>
-</table>
 
 ### GetAttr {#Node1.GetAttr}
 
@@ -4630,7 +4505,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo  {#FilesystemInfo data-text="FilesystemInfo"}
-*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=217)*
+*Defined in [fuchsia.io/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/node.fidl;l=207)*
 
 <table>
     <tr><th>Field</th><th>Type</th><th>Description</th><th>Default</th></tr>
