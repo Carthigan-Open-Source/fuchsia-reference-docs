@@ -23,6 +23,8 @@ toc:
   path: /reference/tools/fx/cmd/lint.md
 - title: "pending-commits"
   path: /reference/tools/fx/cmd/pending-commits.md
+- title: "regen-goldens"
+  path: /reference/tools/fx/cmd/regen-goldens.md
 - title: "rustfmt"
   path: /reference/tools/fx/cmd/rustfmt.md
 - title: "set-petal"

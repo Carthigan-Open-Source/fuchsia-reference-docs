@@ -32,6 +32,7 @@ Command | Category | Description
 [cmc](cmd/cmc.md) | [Build](build.md) | Component manifest compiler
 [cp](cmd/cp.md) | [Device management](device_management.md) | copy a file to/from a target device
 [create](cmd/create.md) | [Source tree](source_tree.md) | Scaffold new projects
+[emu](cmd/emu.md) | [Run, inspect and debug](run_inspect_and_debug.md) | start fuchsia in an emulator
 [emu-remote](cmd/emu-remote.md) | [Other](other.md) | Remotely run emulator
 [exec](cmd/exec.md) | [Other](other.md) | read the current build config, then exec
 [fargo](cmd/fargo.md) | [Build](build.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
@@ -137,7 +138,7 @@ Command | Category | Description
 [check-deps](cmd/check-deps.md) | [Build](build.md) | checks dependency graph in areas
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation.md) | analyze the license state of a given package or directory
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree.md) | runs clang-tidy on specified files
-[clippy](cmd/clippy.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment under the lock
+[clippy](cmd/clippy.md) | [Other](other.md) | Runs a Rust helper script inside the fx environment
 [clippy](cmd/clippy.md) | [Diagnostic](diagnostic.md) | 
 [compdb](cmd/compdb.md) | [Build](build.md) | DEPRECATED
 [core-tests](cmd/core-tests.md) | [Test](test.md) | run zircon core-tests
@@ -175,6 +176,7 @@ Command | Category | Description
 [overnet](cmd/overnet.md) | [Run, inspect and debug](run_inspect_and_debug.md) | start an overnet host-pipe to target device
 [pending-commits](cmd/pending-commits.md) | [Source tree](source_tree.md) | view commits not yet published to global integration
 [qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | [Other](other.md) | Generate CIPD files to download the current QEMU package.
+[regen-goldens](cmd/regen-goldens.md) | [Source tree](source_tree.md) | regenerates golden files in the source tree
 [remove-update-source](cmd/remove-update-source.md) | [Software delivery](software_delivery.md) | deregisters dev host as target's update source
 [roll-compiler](cmd/roll-compiler.md) | [Other](other.md) | 
 [run-dart-action](cmd/run-dart-action.md) | [Run, inspect and debug](run_inspect_and_debug.md) | Run Dart actions (analysis, test, target-test)

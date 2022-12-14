@@ -3,6 +3,7 @@
 Command | Description
 ------- | -----------
 [bootfs-size-report](cmd/bootfs-size-report.md) | produce an uncompressed size report from a ZBI
+[emu](cmd/emu.md) | start fuchsia in an emulator
 [host-tool](cmd/host-tool.md) | run a host tool produced by the build
 [klog](cmd/klog.md) | listen for kernel logs
 [log](cmd/log.md) | listen for logs from the on-device log\_listener

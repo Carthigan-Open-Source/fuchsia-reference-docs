@@ -1,6 +1,8 @@
 toc:
 - title: "bootfs-size-report"
   path: /reference/tools/fx/cmd/bootfs-size-report.md
+- title: "emu"
+  path: /reference/tools/fx/cmd/emu.md
 - title: "host-tool"
   path: /reference/tools/fx/cmd/host-tool.md
 - title: "klog"

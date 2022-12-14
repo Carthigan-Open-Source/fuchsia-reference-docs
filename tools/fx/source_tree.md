@@ -14,6 +14,7 @@ Command | Description
 [grep](cmd/grep.md) | print lines in the Fuchsia sources matching the given pattern
 [lint](cmd/lint.md) | runs source linters on modified files
 [pending-commits](cmd/pending-commits.md) | view commits not yet published to global integration
+[regen-goldens](cmd/regen-goldens.md) | regenerates golden files in the source tree
 [rustfmt](cmd/rustfmt.md) | format Rust code
 [set-petal](cmd/set-petal.md) | configure jiri to manage a specific petal
 [shush](cmd/shush.md) | silence rust lints with allows or compiler suggested fixes
