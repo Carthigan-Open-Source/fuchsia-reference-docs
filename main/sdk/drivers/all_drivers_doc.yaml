@@ -51,6 +51,1212 @@ drivers_documentation:
   short_description: Bluetooth HCI driver
   supported_system_configurations: []
 - areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: ahci
+  path: //src/devices/block/drivers/ahci
+  short_description: PCI AHCI controller driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: mbr
+  path: //src/devices/block/drivers/mbr
+  short_description: Master Boot Record partitions manager driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: nvme
+  path: //src/devices/block/drivers/nvme
+  short_description: NVMe controller driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: pci-sdhci
+  path: //src/devices/block/drivers/pci-sdhci
+  short_description: PCI SDHCI driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: sdhci
+  path: //src/devices/block/drivers/sdhci
+  short_description: SDHCI driver
+  supported_system_configurations: []
+- areas:
+  - Board
+  families: []
+  manufacturer: ''
+  models: []
+  name: platform-bus-x86
+  path: //src/devices/board/drivers/x86
+  short_description: x86-64 platform bus board driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - PCI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bus-pci
+  path: //src/devices/bus/drivers/pci
+  short_description: PCI bus driver
+  supported_system_configurations: []
+- areas:
+  - I2C
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-i2c
+  path: //src/devices/i2c/drivers/intel-i2c
+  short_description: Intel I2C driver
+  supported_system_configurations: []
+- areas:
+  - RTC
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-rtc
+  path: //src/devices/rtc/drivers/intel-rtc
+  short_description: Intel RTC driver
+  supported_system_configurations: []
+- areas:
+  - SPI
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-gspi
+  path: //src/devices/spi/drivers/intel-gspi
+  short_description: Intel SPI driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: tpm-driver
+  path: //src/devices/tpm/drivers/tpm
+  short_description: TPM core driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: xhci
+  path: //src/devices/usb/drivers/xhci
+  short_description: USB XHCI driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families:
+  - Kaby Lake
+  - Sky Lake
+  manufacturer: Intel
+  models: []
+  name: intel-i915
+  path: //src/graphics/display/drivers/intel-i915
+  short_description: PCI Intel display and GPU core driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families:
+  - Tiger Lake
+  manufacturer: Intel
+  models: []
+  name: intel-i915-tgl
+  path: //src/graphics/display/drivers/intel-i915-tgl
+  short_description: PCI Intel display and GPU core driver (temporary fork for Tiger
+    Lake enablement
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Realtek
+  models:
+  - Alc5514
+  name: alc5514
+  path: //src/media/audio/drivers/codecs/alc5514
+  short_description: Realtek Alc5514 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Realtek
+  models:
+  - Alc5663
+  name: alc5663
+  path: //src/media/audio/drivers/codecs/alc5663
+  short_description: Realtek Alc5663 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Maxim
+  models:
+  - Max98373
+  name: max98373
+  path: //src/media/audio/drivers/codecs/max98373
+  short_description: Maxim 98373 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families: []
+  manufacturer: Maxim
+  models:
+  - Max98927
+  name: max98927
+  path: //src/media/audio/drivers/codecs/max98927
+  short_description: Maxim 98927 audio hardware codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families:
+  - HDA
+  manufacturer: Intel
+  models:
+  - generic
+  name: hdmi-audio-codec
+  path: //src/media/audio/drivers/intel-hda/codecs/hdmi
+  short_description: Intel HDMI HDA codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families:
+  - HDA
+  manufacturer: Realtek
+  models: []
+  name: realtek-audio-codec
+  path: //src/media/audio/drivers/intel-hda/codecs/realtek
+  short_description: Realtek HDA codec driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families:
+  - HDA
+  manufacturer: Intel
+  models:
+  - generic
+  name: intel-hda
+  path: //src/media/audio/drivers/intel-hda/controller
+  short_description: Intel HDA controller driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: ctaphid
+  path: //src/ui/input/drivers/ctaphid
+  short_description: CTAP HID driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  - I2C
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: i2c-hid
+  path: //src/ui/input/drivers/i2c-hid
+  short_description: ACPI I2C HID driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families: []
+  manufacturer: ''
+  models:
+  - i8042
+  name: pc-ps2
+  path: //src/ui/input/drivers/pc-ps2
+  short_description: ACPI i8042 keyboard controller
+  supported_system_configurations: []
+- areas:
+  - Ethernet
+  - Networking
+  - PCI
+  families: []
+  manufacturer: Google
+  models: []
+  name: gvnic
+  path: //src/connectivity/ethernet/drivers/gvnic
+  short_description: Driver for the gvnic virtual network card.
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families: []
+  manufacturer: Realtek
+  models:
+  - RTL8111
+  name: realtek-8111
+  path: //src/connectivity/ethernet/drivers/realtek-8111
+  short_description: PCI Realtek RTL8111 ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  families: []
+  manufacturer: Intel
+  models:
+  - I225-LM
+  name: igc
+  path: //src/connectivity/ethernet/drivers/third_party/igc
+  short_description: FreeBSD Intel ethernet driver(NUC 11 and later)
+  supported_system_configurations: []
+- areas:
+  - UART
+  families: []
+  manufacturer: ''
+  models:
+  - '16550'
+  name: uart16550
+  path: //src/devices/serial/drivers/uart16550
+  short_description: UART 16550 driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: AMD
+  models:
+  - Kaveri R7
+  name: simple.amd-kaveri
+  path: //src/graphics/display/drivers/simple
+  short_description: Simple PCI AMD display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: Nvidia
+  models: []
+  name: simple.nv
+  path: //src/graphics/display/drivers/simple
+  short_description: Simple PCI Nvidia display driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  families: []
+  manufacturer: Intel
+  models:
+  - e1000
+  name: e1000
+  path: //zircon/third_party/dev/ethernet/e1000
+  short_description: FreeBSD Intel ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: virtio_netdevice
+  path: //src/connectivity/ethernet/drivers/virtio
+  short_description: PCI Virtio ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_block
+  path: //src/devices/block/drivers/virtio
+  short_description: Virtio emulation block driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_scsi
+  path: //src/devices/block/drivers/virtio
+  short_description: Virtio emulation SCSI block driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_rng
+  path: //src/devices/misc/drivers/virtio-rng
+  short_description: Virtio emulation entropy driver
+  supported_system_configurations: []
+- areas:
+  - UART
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_console
+  path: //src/devices/serial/drivers/virtio-console
+  short_description: Virtio emulation console driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ''
+  models: []
+  name: goldfish
+  path: //src/graphics/drivers/misc/goldfish
+  short_description: ACPI Goldfish emulator pipe driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ''
+  models: []
+  name: goldfish_address_space
+  path: //src/graphics/drivers/misc/goldfish_address_space
+  short_description: PCI Goldfish emulator address space driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ''
+  models: []
+  name: goldfish_control
+  path: //src/graphics/drivers/misc/goldfish_control
+  short_description: Goldfish emulator control driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ''
+  models: []
+  name: goldfish_sync
+  path: //src/graphics/drivers/misc/goldfish_sync
+  short_description: ACPI Goldfish emulator control driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: ''
+  models: []
+  name: goldfish-display
+  path: //src/graphics/display/drivers/goldfish-display
+  short_description: Goldfish emulation display driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_gpu
+  path: //src/graphics/drivers/virtio
+  short_description: Virtio emulation GPU driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtio_input
+  path: //src/ui/input/drivers/virtio
+  short_description: Virtio input driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families: []
+  manufacturer: ''
+  models: []
+  name: goldfish_sensor
+  path: //src/ui/input/drivers/goldfish_sensor
+  short_description: Goldfish emulator pipe sensor driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: ''
+  models: []
+  name: simple.bochs
+  path: //src/graphics/display/drivers/simple
+  short_description: Simple PCI Bochs display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: Google
+  models: []
+  name: simple.gga
+  path: //src/graphics/display/drivers/simple
+  short_description: Simple PCI Google Graphics adapter display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: Intel
+  models: []
+  name: simple.intel
+  path: //src/graphics/display/drivers/simple
+  short_description: Simple PCI Intel display driver
+  supported_system_configurations: []
+- areas:
+  - Display
+  families: []
+  manufacturer: Vmware
+  models: []
+  name: simple.vmware
+  path: //src/graphics/display/drivers/simple
+  short_description: Simple PCI Vmware display driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  families:
+  - HDA
+  manufacturer: ''
+  models: []
+  name: qemu-audio-codec
+  path: //src/media/audio/drivers/intel-hda/codecs/qemu
+  short_description: QEMU HDA codec driver
+  supported_system_configurations: []
+- areas:
+  - NAND
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: nand-broker
+  path: //src/devices/nand/drivers/broker
+  short_description: NAND broker serializer driver
+  supported_system_configurations: []
+- areas:
+  - GPIO
+  - Test
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: gpio-test
+  path: //src/devices/gpio/drivers/gpio-test
+  short_description: Core GPIO test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: test
+  path: //src/devices/misc/drivers/test
+  short_description: Driver Framework test driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: sysdev
+  path: //src/devices/tests/sysdev
+  short_description: Driver Framework sysdev test driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: usb-peripheral-test
+  path: //src/devices/usb/drivers/usb-peripheral-test
+  short_description: USB peripheral test driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: ethernet
+  path: //src/connectivity/ethernet/drivers/ethernet
+  short_description: Ethernet implementation core driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: netdevice-migration
+  path: //src/connectivity/ethernet/drivers/ethernet/netdevice-migration
+  short_description: Shim driver for migration from core ethernet to core network
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: network-device
+  path: //src/connectivity/network/drivers/network-device
+  short_description: Core network device driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: block.core
+  path: //src/devices/block/drivers/core
+  short_description: Core block driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: gpt
+  path: //src/devices/block/drivers/gpt
+  short_description: GUID Partition Table driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: ramdisk
+  path: //src/devices/block/drivers/ramdisk
+  short_description: RAM disk driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: sdmmc
+  path: //src/devices/block/drivers/sdmmc
+  short_description: SDMMC driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: zxcrypt
+  path: //src/devices/block/drivers/zxcrypt
+  short_description: Encrypter block device filter driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  families: []
+  manufacturer: ''
+  models: []
+  name: platform-bus
+  path: //src/devices/bus/drivers/platform
+  short_description: Platform bus driver
+  supported_system_configurations: []
+- areas:
+  - Bus
+  - Platform
+  families: []
+  manufacturer: ''
+  models: []
+  name: platform-bus.proxy
+  path: //src/devices/bus/drivers/platform
+  short_description: Platform bus proxy driver
+  supported_system_configurations: []
+- areas:
+  - Clock
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: clock
+  path: //src/devices/clock/drivers/clock
+  short_description: Core clock driver
+  supported_system_configurations: []
+- areas:
+  - GPIO
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: gpio
+  path: //src/devices/gpio/drivers/gpio
+  short_description: Core GPIO driver
+  supported_system_configurations: []
+- areas:
+  - I2C
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: i2c
+  path: //src/devices/i2c/drivers/i2c
+  short_description: Core I2C driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: fragment
+  path: //src/devices/internal/drivers/fragment
+  short_description: Driver Framework fragment driver
+  supported_system_configurations: []
+- areas:
+  - DriverFramework
+  families: []
+  manufacturer: ''
+  models: []
+  name: fragment.proxy
+  path: //src/devices/internal/drivers/fragment
+  short_description: Driver Framework fragment proxy driver
+  supported_system_configurations: []
+- areas:
+  - Power
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: power
+  path: //src/devices/power/drivers/power
+  short_description: Core power driver
+  supported_system_configurations: []
+- areas:
+  - PWM
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: pwm
+  path: //src/devices/pwm/drivers/pwm
+  short_description: PWM core driver
+  supported_system_configurations: []
+- areas:
+  - UART
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: serial
+  path: //src/devices/serial/drivers/serial
+  short_description: Serial core driver
+  supported_system_configurations: []
+- areas:
+  - UART
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: serial-async
+  path: //src/devices/serial/drivers/serial-async
+  short_description: Serial async core driver
+  supported_system_configurations: []
+- areas:
+  - SPI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: spi
+  path: //src/devices/spi/drivers/spi
+  short_description: Core SPI driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: sysmem
+  path: //src/devices/sysmem/drivers/sysmem
+  short_description: Sysmem shared memory driver
+  supported_system_configurations: []
+- areas:
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: fvm
+  path: //src/storage/fvm/driver
+  short_description: Driver for the Fuchsia Volume Manager
+  supported_system_configurations: []
+- areas:
+  - Display
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: display
+  path: //src/graphics/display/drivers/display
+  short_description: Core display controller interface driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: hid
+  path: //src/ui/input/drivers/hid
+  short_description: HID core driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: hid-buttons
+  path: //src/ui/input/drivers/hid-buttons
+  short_description: Generic HID buttons driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: hid-input-report
+  path: //src/ui/input/drivers/hid-input-report
+  short_description: HID input report driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: cpu-trace
+  path: //src/devices/misc/drivers/cpu-trace
+  short_description: CPU tracing driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bt-transport-usb
+  path: //src/connectivity/bluetooth/hci/transport/usb
+  short_description: Bluetooth HCI USB driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families: []
+  manufacturer: ASIX
+  models:
+  - AX88179
+  name: asix-88179
+  path: //src/connectivity/ethernet/drivers/asix-88179
+  short_description: USB ASIX AX88179 ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families: []
+  manufacturer: ASIX
+  models:
+  - 88772b
+  name: asix-88772b
+  path: //src/connectivity/ethernet/drivers/asix-88772b
+  short_description: USB ASIX 88772b ethernet adapter driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-cdc-ecm
+  path: //src/connectivity/ethernet/drivers/usb-cdc-ecm
+  short_description: USB CDC ECM ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-mass-storage
+  path: //src/devices/block/drivers/usb-mass-storage
+  short_description: USB mass storage driver
+  supported_system_configurations: []
+- areas:
+  - ML
+  families: []
+  manufacturer: Harriet
+  models: []
+  name: usb-harriet
+  path: //src/devices/ml/drivers/usb-harriet
+  short_description: USB Harriet driver
+  supported_system_configurations: []
+- areas:
+  - Misc
+  families: []
+  manufacturer: ''
+  models: []
+  name: ftdi
+  path: //src/devices/serial/drivers/ftdi
+  short_description: FTDI driver
+  supported_system_configurations: []
+- areas:
+  - UART
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-cdc-acm
+  path: //src/devices/serial/drivers/usb-cdc-acm
+  short_description: USB Serial CDC-ACM driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-bus
+  path: //src/devices/usb/drivers/usb-bus
+  short_description: USB bus core driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-composite
+  path: //src/devices/usb/drivers/usb-composite
+  short_description: USB composite core driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-dfu
+  path: //src/devices/usb/drivers/usb-dfu
+  short_description: USB Device Firmware Upgrade standard driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-hub
+  path: //src/devices/usb/drivers/usb-hub
+  short_description: USB hub driver
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-audio
+  path: //src/media/audio/drivers/usb-audio
+  short_description: USB audio driver
+  supported_system_configurations: []
+- areas:
+  - Input
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-hid
+  path: //src/ui/input/drivers/usb-hid
+  short_description: USB HID driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: rndis-function
+  path: //src/connectivity/ethernet/drivers/rndis-function
+  short_description: USB RNDIS ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Ethernet
+  - Networking
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-cdc-function
+  path: //src/connectivity/ethernet/drivers/usb-cdc-function
+  short_description: USB CDC function ethernet driver
+  supported_system_configurations: []
+- areas:
+  - Block
+  - Storage
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: ums-function
+  path: //src/devices/block/drivers/ums-function
+  short_description: USB Mass Storage function driver
+  supported_system_configurations: []
+- areas:
+  - USB
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: usb-peripheral
+  path: //src/devices/usb/drivers/usb-peripheral
+  short_description: USB peripheral driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: bt-hci-passthrough
+  path: //src/connectivity/bluetooth/hci/passthrough
+  short_description: Bluetooth HCI transport passthrough driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families: []
+  manufacturer: Atheros
+  models: []
+  name: bt-hci-atheros
+  path: //src/connectivity/bluetooth/hci/vendor/atheros
+  short_description: Atheros Bluetooth USB HCI driver
+  supported_system_configurations: []
+- areas:
+  - Bluetooth
+  - Connectivity
+  families: []
+  manufacturer: Intel
+  models: []
+  name: bt-hci-intel
+  path: //src/connectivity/bluetooth/hci/vendor/intel
+  short_description: Intel Bluetooth USB HCI driver
+  supported_system_configurations: []
+- areas:
+  - Telephony
+  families: []
+  manufacturer: Qualcomm
+  models:
+  - EM7565
+  name: qmi-transport
+  path: //src/connectivity/telephony/drivers/qmi-usb-transport
+  short_description: USB QMI telephony driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: wlanphy_dfv2
+  path: //src/connectivity/wlan/drivers/wlanphy
+  short_description: WLAN PHY layer driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: wlansoftmac
+  path: //src/connectivity/wlan/drivers/wlansoftmac
+  short_description: WLAN SoftMAC driver
+  supported_system_configurations: []
+- areas:
+  - Connectivity
+  - Wlan
+  families:
+  - iwlwifi
+  manufacturer: Intel
+  models:
+  - '7265'
+  - '8265'
+  - '9260'
+  name: iwlwifi
+  path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
+  short_description: Intel WLAN SoftMAC driver
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: acpi-battery
+  path: //src/devices/acpi/drivers/acpi-battery
+  short_description: ACPI battery driver
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families:
+  - generic
+  manufacturer: ''
+  models:
+  - generic
+  name: acpi-lid
+  path: //src/devices/acpi/drivers/acpi-lid
+  short_description: ACPI lid driver
+  supported_system_configurations: []
+- areas:
+  - ACPI
+  families: []
+  manufacturer: Intel
+  models: []
+  name: intel-thermal
+  path: //src/devices/acpi/drivers/intel-thermal
+  short_description: ACPI Intel thermal driver
+  supported_system_configurations: []
+- areas:
+  - Graphics
+  families:
+  - HD/Iris Graphics 5xx
+  - HD/Iris Graphics 6xx
+  manufacturer: Intel
+  models:
+  - generic
+  name: libmsd_intel
+  path: //src/graphics/drivers/msd-intel-gen
+  short_description: Magma Service Driver for the Intel Gen series GPUs
+  supported_system_configurations: []
+- areas:
+  - Media
+  - Audio
+  - Test
+  families: []
+  manufacturer: ''
+  models: []
+  name: virtual_audio_driver
+  path: //src/media/audio/drivers/virtual_audio
+  short_description: Virtual audio driver used for integration testing
+  supported_system_configurations: []
+- areas:
   - Camera
   families: []
   manufacturer: AMLogic
@@ -120,43 +1326,9 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: bt-hci-passthrough
-  path: //src/connectivity/bluetooth/hci/passthrough
-  short_description: Bluetooth HCI transport passthrough driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: bt-transport-uart
   path: //src/connectivity/bluetooth/hci/transport/uart
   short_description: Bluetooth HCI UART driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: bt-transport-usb
-  path: //src/connectivity/bluetooth/hci/transport/usb
-  short_description: Bluetooth HCI USB driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families: []
-  manufacturer: Atheros
-  models: []
-  name: bt-hci-atheros
-  path: //src/connectivity/bluetooth/hci/vendor/atheros
-  short_description: Atheros Bluetooth USB HCI driver
   supported_system_configurations: []
 - areas:
   - Bluetooth
@@ -167,16 +1339,6 @@ drivers_documentation:
   name: bt-hci-broadcom
   path: //src/connectivity/bluetooth/hci/vendor/broadcom
   short_description: Broadcom Bluetooth HCI driver
-  supported_system_configurations: []
-- areas:
-  - Bluetooth
-  - Connectivity
-  families: []
-  manufacturer: Intel
-  models: []
-  name: bt-hci-intel
-  path: //src/connectivity/bluetooth/hci/vendor/intel
-  short_description: Intel Bluetooth USB HCI driver
   supported_system_configurations: []
 - areas:
   - Bluetooth
@@ -220,18 +1382,6 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  families: []
-  manufacturer: ASIX
-  models:
-  - AX88179
-  name: asix-88179
-  path: //src/connectivity/ethernet/drivers/asix-88179
-  short_description: USB ASIX AX88179 ethernet driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
   - Test
   families: []
   manufacturer: ASIX
@@ -240,18 +1390,6 @@ drivers_documentation:
   name: fake-asix-88179
   path: //src/connectivity/ethernet/drivers/asix-88179
   short_description: USB ASIX AX88179 ethernet test driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
-  families: []
-  manufacturer: ASIX
-  models:
-  - 88772b
-  name: asix-88772b
-  path: //src/connectivity/ethernet/drivers/asix-88772b
-  short_description: USB ASIX 88772b ethernet adapter driver
   supported_system_configurations: []
 - areas:
   - Connectivity
@@ -268,32 +1406,6 @@ drivers_documentation:
   - Connectivity
   - Ethernet
   - Networking
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: ethernet
-  path: //src/connectivity/ethernet/drivers/ethernet
-  short_description: Ethernet implementation core driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: netdevice-migration
-  path: //src/connectivity/ethernet/drivers/ethernet/netdevice-migration
-  short_description: Shim driver for migration from core ethernet to core network
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
   - Test
   families:
   - generic
@@ -303,17 +1415,6 @@ drivers_documentation:
   name: ethertap
   path: //src/connectivity/ethernet/drivers/ethertap
   short_description: Ethernet TAP test driver
-  supported_system_configurations: []
-- areas:
-  - Ethernet
-  - Networking
-  - PCI
-  families: []
-  manufacturer: Google
-  models: []
-  name: gvnic
-  path: //src/connectivity/ethernet/drivers/gvnic
-  short_description: Driver for the gvnic virtual network card.
   supported_system_configurations: []
 - areas:
   - Connectivity
@@ -336,85 +1437,9 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: rndis-function
-  path: //src/connectivity/ethernet/drivers/rndis-function
-  short_description: USB RNDIS ethernet driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: rndis-host
   path: //src/connectivity/ethernet/drivers/rndis-host
   short_description: USB RNDIS miscellaneous ethernet driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-cdc-ecm
-  path: //src/connectivity/ethernet/drivers/usb-cdc-ecm
-  short_description: USB CDC ECM ethernet driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-cdc-function
-  path: //src/connectivity/ethernet/drivers/usb-cdc-function
-  short_description: USB CDC function ethernet driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: virtio_netdevice
-  path: //src/connectivity/ethernet/drivers/virtio
-  short_description: PCI Virtio ethernet driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  - Networking
-  families: []
-  manufacturer: Realtek
-  models:
-  - RTL8111
-  name: realtek-8111
-  path: //src/connectivity/ethernet/drivers/realtek-8111
-  short_description: PCI Realtek RTL8111 ethernet driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Networking
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: network-device
-  path: //src/connectivity/network/drivers/network-device
-  short_description: Core network device driver
   supported_system_configurations: []
 - areas:
   - Openthread
@@ -497,16 +1522,6 @@ drivers_documentation:
   short_description: Qualcomm QMI telephony fake driver
   supported_system_configurations: []
 - areas:
-  - Telephony
-  families: []
-  manufacturer: Qualcomm
-  models:
-  - EM7565
-  name: qmi-transport
-  path: //src/connectivity/telephony/drivers/qmi-usb-transport
-  short_description: USB QMI telephony driver
-  supported_system_configurations: []
-- areas:
   - Connectivity
   - Wlan
   families:
@@ -517,20 +1532,6 @@ drivers_documentation:
   name: brcmfmac
   path: //src/connectivity/wlan/drivers/third_party/broadcom/brcmfmac
   short_description: Broadcom BCM43xx FullMAC WLAN driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Wlan
-  families:
-  - iwlwifi
-  manufacturer: Intel
-  models:
-  - '7265'
-  - '8265'
-  - '9260'
-  name: iwlwifi
-  path: //src/connectivity/wlan/drivers/third_party/intel/iwlwifi
-  short_description: Intel WLAN SoftMAC driver
   supported_system_configurations: []
 - areas:
   - Connectivity
@@ -570,30 +1571,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Connectivity
-  - Wlan
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: wlanphy_dfv2
-  path: //src/connectivity/wlan/drivers/wlanphy
-  short_description: WLAN PHY layer driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Wlan
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: wlansoftmac
-  path: //src/connectivity/wlan/drivers/wlansoftmac
-  short_description: WLAN SoftMAC driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
   - Test
   - Wlan
   families:
@@ -617,17 +1594,6 @@ drivers_documentation:
   short_description: Broadcom BCM43xx FullMAC WLAN testing driver
   supported_system_configurations: []
 - areas:
-  - Connectivity
-  - Ethernet
-  families: []
-  manufacturer: Intel
-  models:
-  - I225-LM
-  name: igc
-  path: //src/connectivity/ethernet/drivers/third_party/igc
-  short_description: FreeBSD Intel ethernet driver(NUC 11 and later)
-  supported_system_configurations: []
-- areas:
   - USB
   families:
   - generic
@@ -637,37 +1603,6 @@ drivers_documentation:
   name: usb-adb-function
   path: //src/developer/adb/drivers/usb-adb-function
   short_description: USB ADB function driver
-  supported_system_configurations: []
-- areas:
-  - ACPI
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: acpi-battery
-  path: //src/devices/acpi/drivers/acpi-battery
-  short_description: ACPI battery driver
-  supported_system_configurations: []
-- areas:
-  - ACPI
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: acpi-lid
-  path: //src/devices/acpi/drivers/acpi-lid
-  short_description: ACPI lid driver
-  supported_system_configurations: []
-- areas:
-  - ACPI
-  families: []
-  manufacturer: Intel
-  models: []
-  name: intel-thermal
-  path: //src/devices/acpi/drivers/intel-thermal
-  short_description: ACPI Intel thermal driver
   supported_system_configurations: []
 - areas:
   - DriverFramework
@@ -772,18 +1707,6 @@ drivers_documentation:
 - areas:
   - Block
   - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: ahci
-  path: //src/devices/block/drivers/ahci
-  short_description: PCI AHCI controller driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
   families: []
   manufacturer: AMLogic
   models: []
@@ -833,162 +1756,9 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: block.core
-  path: //src/devices/block/drivers/core
-  short_description: Core block driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: ftl
   path: //src/devices/block/drivers/ftl
   short_description: Flash Translation Layer for NAND devices driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: gpt
-  path: //src/devices/block/drivers/gpt
-  short_description: GUID Partition Table driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: mbr
-  path: //src/devices/block/drivers/mbr
-  short_description: Master Boot Record partitions manager driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: nvme
-  path: //src/devices/block/drivers/nvme
-  short_description: NVMe controller driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: pci-sdhci
-  path: //src/devices/block/drivers/pci-sdhci
-  short_description: PCI SDHCI driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: ramdisk
-  path: //src/devices/block/drivers/ramdisk
-  short_description: RAM disk driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: sdhci
-  path: //src/devices/block/drivers/sdhci
-  short_description: SDHCI driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: sdmmc
-  path: //src/devices/block/drivers/sdmmc
-  short_description: SDMMC driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: ums-function
-  path: //src/devices/block/drivers/ums-function
-  short_description: USB Mass Storage function driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-mass-storage
-  path: //src/devices/block/drivers/usb-mass-storage
-  short_description: USB mass storage driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families: []
-  manufacturer: ''
-  models: []
-  name: virtio_block
-  path: //src/devices/block/drivers/virtio
-  short_description: Virtio emulation block driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families: []
-  manufacturer: ''
-  models: []
-  name: virtio_scsi
-  path: //src/devices/block/drivers/virtio
-  short_description: Virtio emulation SCSI block driver
-  supported_system_configurations: []
-- areas:
-  - Block
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: zxcrypt
-  path: //src/devices/block/drivers/zxcrypt
-  short_description: Encrypter block device filter driver
   supported_system_configurations: []
 - areas:
   - Board
@@ -1154,27 +1924,6 @@ drivers_documentation:
   short_description: VIM3 board driver
   supported_system_configurations: []
 - areas:
-  - Board
-  families: []
-  manufacturer: ''
-  models: []
-  name: platform-bus-x86
-  path: //src/devices/board/drivers/x86
-  short_description: x86-64 platform bus board driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - PCI
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: bus-pci
-  path: //src/devices/bus/drivers/pci
-  short_description: PCI bus driver
-  supported_system_configurations: []
-- areas:
   - Bus
   - PCI
   - Test
@@ -1195,26 +1944,6 @@ drivers_documentation:
   name: pci_protocol_test_driver
   path: //src/devices/bus/drivers/pci/test
   short_description: PCI protocol test driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - Platform
-  families: []
-  manufacturer: ''
-  models: []
-  name: platform-bus
-  path: //src/devices/bus/drivers/platform
-  short_description: Platform bus driver
-  supported_system_configurations: []
-- areas:
-  - Bus
-  - Platform
-  families: []
-  manufacturer: ''
-  models: []
-  name: platform-bus.proxy
-  path: //src/devices/bus/drivers/platform
-  short_description: Platform bus proxy driver
   supported_system_configurations: []
 - areas:
   - Bus
@@ -1452,17 +2181,6 @@ drivers_documentation:
   short_description: Synaptics clock subsystem driver
   supported_system_configurations: []
 - areas:
-  - Clock
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: clock
-  path: //src/devices/clock/drivers/clock
-  short_description: Core clock driver
-  supported_system_configurations: []
-- areas:
   - Misc
   families: []
   manufacturer: AMLogic
@@ -1514,29 +2232,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - GPIO
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: gpio
-  path: //src/devices/gpio/drivers/gpio
-  short_description: Core GPIO driver
-  supported_system_configurations: []
-- areas:
-  - GPIO
-  - Test
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: gpio-test
-  path: //src/devices/gpio/drivers/gpio-test
-  short_description: Core GPIO test driver
-  supported_system_configurations: []
-- areas:
-  - GPIO
   families: []
   manufacturer: NXP
   models: []
@@ -1580,50 +2275,12 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - I2C
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: i2c
-  path: //src/devices/i2c/drivers/i2c
-  short_description: Core I2C driver
-  supported_system_configurations: []
-- areas:
-  - I2C
-  families: []
-  manufacturer: Intel
-  models: []
-  name: intel-i2c
-  path: //src/devices/i2c/drivers/intel-i2c
-  short_description: Intel I2C driver
-  supported_system_configurations: []
-- areas:
-  - I2C
   families: []
   manufacturer: Intel
   models: []
   name: intel-i2c-dfv2
   path: //src/devices/i2c/drivers/intel-i2c
   short_description: Intel I2C driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  families: []
-  manufacturer: ''
-  models: []
-  name: fragment
-  path: //src/devices/internal/drivers/fragment
-  short_description: Driver Framework fragment driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  families: []
-  manufacturer: ''
-  models: []
-  name: fragment.proxy
-  path: //src/devices/internal/drivers/fragment
-  short_description: Driver Framework fragment proxy driver
   supported_system_configurations: []
 - areas:
   - Light
@@ -1734,17 +2391,6 @@ drivers_documentation:
   short_description: Driver Framework DFv1 CompatLoader test driver
   supported_system_configurations: []
 - areas:
-  - Misc
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: cpu-trace
-  path: //src/devices/misc/drivers/cpu-trace
-  short_description: CPU tracing driver
-  supported_system_configurations: []
-- areas:
   - DriverFramework
   families: []
   manufacturer: ''
@@ -1759,28 +2405,9 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: test
-  path: //src/devices/misc/drivers/test
-  short_description: Driver Framework test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: test-parent-sys
   path: //src/devices/misc/drivers/test-parent
   short_description: Driver Framework test driver
-  supported_system_configurations: []
-- areas:
-  - Misc
-  families: []
-  manufacturer: ''
-  models: []
-  name: virtio_rng
-  path: //src/devices/misc/drivers/virtio-rng
-  short_description: Virtio emulation entropy driver
   supported_system_configurations: []
 - areas:
   - ML
@@ -1806,15 +2433,6 @@ drivers_documentation:
   short_description: Verisilicon NNA driver
   supported_system_configurations: []
 - areas:
-  - ML
-  families: []
-  manufacturer: Harriet
-  models: []
-  name: usb-harriet
-  path: //src/devices/ml/drivers/usb-harriet
-  short_description: USB Harriet driver
-  supported_system_configurations: []
-- areas:
   - NAND
   - Storage
   families: []
@@ -1833,18 +2451,6 @@ drivers_documentation:
   name: aml-spinand
   path: //src/devices/nand/drivers/aml-spinand
   short_description: AMLogic SPI NAND device driver
-  supported_system_configurations: []
-- areas:
-  - NAND
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: nand-broker
-  path: //src/devices/nand/drivers/broker
-  short_description: NAND broker serializer driver
   supported_system_configurations: []
 - areas:
   - NAND
@@ -1966,17 +2572,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Power
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: power
-  path: //src/devices/power/drivers/power
-  short_description: Core power driver
-  supported_system_configurations: []
-- areas:
-  - Power
   families: []
   manufacturer: Texas Instruments
   models:
@@ -2014,17 +2609,6 @@ drivers_documentation:
   name: aml-pwm-init
   path: //src/devices/pwm/drivers/aml-pwm-init
   short_description: AMLogic PWM initialization driver
-  supported_system_configurations: []
-- areas:
-  - PWM
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: pwm
-  path: //src/devices/pwm/drivers/pwm
-  short_description: PWM core driver
   supported_system_configurations: []
 - areas:
   - Misc
@@ -2081,15 +2665,6 @@ drivers_documentation:
   short_description: ARM PrimeCell Real Time Clock PL031 driver
   supported_system_configurations: []
 - areas:
-  - RTC
-  families: []
-  manufacturer: Intel
-  models: []
-  name: intel-rtc
-  path: //src/devices/rtc/drivers/intel-rtc
-  short_description: Intel RTC driver
-  supported_system_configurations: []
-- areas:
   - Misc
   families: []
   manufacturer: ''
@@ -2111,15 +2686,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Misc
-  families: []
-  manufacturer: ''
-  models: []
-  name: ftdi
-  path: //src/devices/serial/drivers/ftdi
-  short_description: FTDI driver
-  supported_system_configurations: []
-- areas:
-  - Misc
   - Test
   families: []
   manufacturer: ''
@@ -2130,38 +2696,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - UART
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: serial
-  path: //src/devices/serial/drivers/serial
-  short_description: Serial core driver
-  supported_system_configurations: []
-- areas:
-  - UART
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: serial-async
-  path: //src/devices/serial/drivers/serial-async
-  short_description: Serial async core driver
-  supported_system_configurations: []
-- areas:
-  - UART
-  families: []
-  manufacturer: ''
-  models:
-  - '16550'
-  name: uart16550
-  path: //src/devices/serial/drivers/uart16550
-  short_description: UART 16550 driver
-  supported_system_configurations: []
-- areas:
-  - UART
   - Test
   families: []
   manufacturer: ''
@@ -2169,26 +2703,6 @@ drivers_documentation:
   name: fake-usb-cdc-acm
   path: //src/devices/serial/drivers/usb-cdc-acm
   short_description: Fake USB Serial CDC-ACM driver
-  supported_system_configurations: []
-- areas:
-  - UART
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-cdc-acm
-  path: //src/devices/serial/drivers/usb-cdc-acm
-  short_description: USB Serial CDC-ACM driver
-  supported_system_configurations: []
-- areas:
-  - UART
-  families: []
-  manufacturer: ''
-  models: []
-  name: virtio_console
-  path: //src/devices/serial/drivers/virtio-console
-  short_description: Virtio emulation console driver
   supported_system_configurations: []
 - areas:
   - Misc
@@ -2211,37 +2725,6 @@ drivers_documentation:
   name: aml-spi
   path: //src/devices/spi/drivers/aml-spi
   short_description: AMLogic SPI driver
-  supported_system_configurations: []
-- areas:
-  - SPI
-  families: []
-  manufacturer: Intel
-  models: []
-  name: intel-gspi
-  path: //src/devices/spi/drivers/intel-gspi
-  short_description: Intel SPI driver
-  supported_system_configurations: []
-- areas:
-  - SPI
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: spi
-  path: //src/devices/spi/drivers/spi
-  short_description: Core SPI driver
-  supported_system_configurations: []
-- areas:
-  - Misc
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: sysmem
-  path: //src/devices/sysmem/drivers/sysmem
-  short_description: Sysmem shared memory driver
   supported_system_configurations: []
 - areas:
   - Misc
@@ -2709,16 +3192,6 @@ drivers_documentation:
   families: []
   manufacturer: ''
   models: []
-  name: sysdev
-  path: //src/devices/tests/sysdev
-  short_description: Driver Framework sysdev test driver
-  supported_system_configurations: []
-- areas:
-  - DriverFramework
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
   name: leaf
   path: //src/devices/tests/v2/compat/leaf
   short_description: Leaf driver for Compat test
@@ -3069,17 +3542,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Misc
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: tpm-driver
-  path: //src/devices/tpm/drivers/tpm
-  short_description: TPM core driver
-  supported_system_configurations: []
-- areas:
-  - Misc
   families: []
   manufacturer: ''
   models: []
@@ -3158,71 +3620,6 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: usb-bus
-  path: //src/devices/usb/drivers/usb-bus
-  short_description: USB bus core driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-composite
-  path: //src/devices/usb/drivers/usb-composite
-  short_description: USB composite core driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-dfu
-  path: //src/devices/usb/drivers/usb-dfu
-  short_description: USB Device Firmware Upgrade standard driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-hub
-  path: //src/devices/usb/drivers/usb-hub
-  short_description: USB hub driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-peripheral
-  path: //src/devices/usb/drivers/usb-peripheral
-  short_description: USB peripheral driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: usb-peripheral-test
-  path: //src/devices/usb/drivers/usb-peripheral-test
-  short_description: USB peripheral test driver
-  supported_system_configurations: []
-- areas:
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: usb-virtual-bus
   path: //src/devices/usb/drivers/usb-virtual-bus
   short_description: USB virtual bus driver
@@ -3256,17 +3653,6 @@ drivers_documentation:
   name: vim3-usb-phy
   path: //src/devices/usb/drivers/vim3-usb-phy
   short_description: AMLogic USB PHY driver for vim3
-  supported_system_configurations: []
-- areas:
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: xhci
-  path: //src/devices/usb/drivers/xhci
-  short_description: USB XHCI driver
   supported_system_configurations: []
 - areas:
   - USB
@@ -3319,17 +3705,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Display
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: display
-  path: //src/graphics/display/drivers/display
-  short_description: Core display controller interface driver
-  supported_system_configurations: []
-- areas:
-  - Display
   families: []
   manufacturer: Designware
   models: []
@@ -3346,92 +3721,6 @@ drivers_documentation:
   name: fake-display
   path: //src/graphics/display/drivers/fake
   short_description: Fake display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: ''
-  models: []
-  name: goldfish-display
-  path: //src/graphics/display/drivers/goldfish-display
-  short_description: Goldfish emulation display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families:
-  - Kaby Lake
-  - Sky Lake
-  manufacturer: Intel
-  models: []
-  name: intel-i915
-  path: //src/graphics/display/drivers/intel-i915
-  short_description: PCI Intel display and GPU core driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families:
-  - Tiger Lake
-  manufacturer: Intel
-  models: []
-  name: intel-i915-tgl
-  path: //src/graphics/display/drivers/intel-i915-tgl
-  short_description: PCI Intel display and GPU core driver (temporary fork for Tiger
-    Lake enablement
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: AMD
-  models:
-  - Kaveri R7
-  name: simple.amd-kaveri
-  path: //src/graphics/display/drivers/simple
-  short_description: Simple PCI AMD display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: ''
-  models: []
-  name: simple.bochs
-  path: //src/graphics/display/drivers/simple
-  short_description: Simple PCI Bochs display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: Google
-  models: []
-  name: simple.gga
-  path: //src/graphics/display/drivers/simple
-  short_description: Simple PCI Google Graphics adapter display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: Intel
-  models: []
-  name: simple.intel
-  path: //src/graphics/display/drivers/simple
-  short_description: Simple PCI Intel display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: Nvidia
-  models: []
-  name: simple.nv
-  path: //src/graphics/display/drivers/simple
-  short_description: Simple PCI Nvidia display driver
-  supported_system_configurations: []
-- areas:
-  - Display
-  families: []
-  manufacturer: Vmware
-  models: []
-  name: simple.vmware
-  path: //src/graphics/display/drivers/simple
-  short_description: Simple PCI Vmware display driver
   supported_system_configurations: []
 - areas:
   - Display
@@ -3460,42 +3749,6 @@ drivers_documentation:
 - areas:
   - Graphics
   families: []
-  manufacturer: ''
-  models: []
-  name: goldfish
-  path: //src/graphics/drivers/misc/goldfish
-  short_description: ACPI Goldfish emulator pipe driver
-  supported_system_configurations: []
-- areas:
-  - Graphics
-  families: []
-  manufacturer: ''
-  models: []
-  name: goldfish_address_space
-  path: //src/graphics/drivers/misc/goldfish_address_space
-  short_description: PCI Goldfish emulator address space driver
-  supported_system_configurations: []
-- areas:
-  - Graphics
-  families: []
-  manufacturer: ''
-  models: []
-  name: goldfish_control
-  path: //src/graphics/drivers/misc/goldfish_control
-  short_description: Goldfish emulator control driver
-  supported_system_configurations: []
-- areas:
-  - Graphics
-  families: []
-  manufacturer: ''
-  models: []
-  name: goldfish_sync
-  path: //src/graphics/drivers/misc/goldfish_sync
-  short_description: ACPI Goldfish emulator control driver
-  supported_system_configurations: []
-- areas:
-  - Graphics
-  families: []
   manufacturer: ARM
   models:
   - generic
@@ -3513,18 +3766,6 @@ drivers_documentation:
   name: libmsd_arm_test
   path: //src/graphics/drivers/msd-arm-mali
   short_description: Test Magma Service Driver for ARM Mali
-  supported_system_configurations: []
-- areas:
-  - Graphics
-  families:
-  - HD/Iris Graphics 5xx
-  - HD/Iris Graphics 6xx
-  manufacturer: Intel
-  models:
-  - generic
-  name: libmsd_intel
-  path: //src/graphics/drivers/msd-intel-gen
-  short_description: Magma Service Driver for the Intel Gen series GPUs
   supported_system_configurations: []
 - areas:
   - Graphics
@@ -3559,15 +3800,6 @@ drivers_documentation:
   name: libmsd_vsi_test
   path: //src/graphics/drivers/msd-vsi-vip
   short_description: Test Magma Service Driver for Verisilicon ML
-  supported_system_configurations: []
-- areas:
-  - Graphics
-  families: []
-  manufacturer: ''
-  models: []
-  name: virtio_gpu
-  path: //src/graphics/drivers/virtio
-  short_description: Virtio emulation GPU driver
   supported_system_configurations: []
 - areas:
   - Misc
@@ -3673,28 +3905,6 @@ drivers_documentation:
   - Media
   - Audio
   families: []
-  manufacturer: Realtek
-  models:
-  - Alc5514
-  name: alc5514
-  path: //src/media/audio/drivers/codecs/alc5514
-  short_description: Realtek Alc5514 audio hardware codec driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families: []
-  manufacturer: Realtek
-  models:
-  - Alc5663
-  name: alc5663
-  path: //src/media/audio/drivers/codecs/alc5663
-  short_description: Realtek Alc5663 audio hardware codec driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families: []
   manufacturer: Dialog
   models:
   - da7219
@@ -3712,28 +3922,6 @@ drivers_documentation:
   name: da7219-dfv2
   path: //src/media/audio/drivers/codecs/da7219
   short_description: Dialog DA7219 audio hardware codec driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families: []
-  manufacturer: Maxim
-  models:
-  - Max98373
-  name: max98373
-  path: //src/media/audio/drivers/codecs/max98373
-  short_description: Maxim 98373 audio hardware codec driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families: []
-  manufacturer: Maxim
-  models:
-  - Max98927
-  name: max98927
-  path: //src/media/audio/drivers/codecs/max98927
-  short_description: Maxim 98927 audio hardware codec driver
   supported_system_configurations: []
 - areas:
   - Media
@@ -3795,52 +3983,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Media
-  - Audio
-  families:
-  - HDA
-  manufacturer: Intel
-  models:
-  - generic
-  name: hdmi-audio-codec
-  path: //src/media/audio/drivers/intel-hda/codecs/hdmi
-  short_description: Intel HDMI HDA codec driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families:
-  - HDA
-  manufacturer: ''
-  models: []
-  name: qemu-audio-codec
-  path: //src/media/audio/drivers/intel-hda/codecs/qemu
-  short_description: QEMU HDA codec driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families:
-  - HDA
-  manufacturer: Realtek
-  models: []
-  name: realtek-audio-codec
-  path: //src/media/audio/drivers/intel-hda/codecs/realtek
-  short_description: Realtek HDA codec driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  families:
-  - HDA
-  manufacturer: Intel
-  models:
-  - generic
-  name: intel-hda
-  path: //src/media/audio/drivers/intel-hda/controller
-  short_description: Intel HDA controller driver
-  supported_system_configurations: []
-- areas:
-  - Media
   - Test
   - Audio
   families: []
@@ -3876,41 +4018,6 @@ drivers_documentation:
     tests
   supported_system_configurations: []
 - areas:
-  - Media
-  - Audio
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-audio
-  path: //src/media/audio/drivers/usb-audio
-  short_description: USB audio driver
-  supported_system_configurations: []
-- areas:
-  - Media
-  - Audio
-  - Test
-  families: []
-  manufacturer: ''
-  models: []
-  name: virtual_audio_driver
-  path: //src/media/audio/drivers/virtual_audio
-  short_description: Virtual audio driver used for integration testing
-  supported_system_configurations: []
-- areas:
-  - Storage
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: fvm
-  path: //src/storage/fvm/driver
-  short_description: Driver for the Fuchsia Volume Manager
-  supported_system_configurations: []
-- areas:
   - DriverFramework
   - Test
   families: []
@@ -3929,17 +4036,6 @@ drivers_documentation:
   name: ti-lp8556
   path: //src/ui/backlight/drivers/ti-lp8556
   short_description: Texas Instruments Lp8556 backlight driver
-  supported_system_configurations: []
-- areas:
-  - Input
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: ctaphid
-  path: //src/ui/input/drivers/ctaphid
-  short_description: CTAP HID driver
   supported_system_configurations: []
 - areas:
   - Input
@@ -3976,15 +4072,6 @@ drivers_documentation:
   supported_system_configurations: []
 - areas:
   - Input
-  families: []
-  manufacturer: ''
-  models: []
-  name: goldfish_sensor
-  path: //src/ui/input/drivers/goldfish_sensor
-  short_description: Goldfish emulator pipe sensor driver
-  supported_system_configurations: []
-- areas:
-  - Input
   families:
   - Gt92xx
   manufacturer: Goodix
@@ -4010,39 +4097,6 @@ drivers_documentation:
   manufacturer: ''
   models:
   - generic
-  name: hid
-  path: //src/ui/input/drivers/hid
-  short_description: HID core driver
-  supported_system_configurations: []
-- areas:
-  - Input
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: hid-buttons
-  path: //src/ui/input/drivers/hid-buttons
-  short_description: Generic HID buttons driver
-  supported_system_configurations: []
-- areas:
-  - Input
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: hid-input-report
-  path: //src/ui/input/drivers/hid-input-report
-  short_description: HID input report driver
-  supported_system_configurations: []
-- areas:
-  - Input
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
   name: hid-input-report-v2
   path: //src/ui/input/drivers/hid-input-report
   short_description: HID input report driver
@@ -4057,30 +4111,6 @@ drivers_documentation:
   name: hidctl
   path: //src/ui/input/drivers/hidctl
   short_description: HID Control test driver
-  supported_system_configurations: []
-- areas:
-  - Input
-  - I2C
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: i2c-hid
-  path: //src/ui/input/drivers/i2c-hid
-  short_description: ACPI I2C HID driver
-  supported_system_configurations: []
-- areas:
-  - Input
-  - USB
-  families:
-  - generic
-  manufacturer: ''
-  models:
-  - generic
-  name: usb-hid
-  path: //src/ui/input/drivers/usb-hid
-  short_description: USB HID driver
   supported_system_configurations: []
 - areas:
   - Input
@@ -4103,25 +4133,6 @@ drivers_documentation:
   name: usb-two-endpoint-hid-fake-usb
   path: //src/ui/input/drivers/usb-hid
   short_description: USB HID fake driver
-  supported_system_configurations: []
-- areas:
-  - Input
-  families: []
-  manufacturer: ''
-  models: []
-  name: virtio_input
-  path: //src/ui/input/drivers/virtio
-  short_description: Virtio input driver
-  supported_system_configurations: []
-- areas:
-  - Input
-  families: []
-  manufacturer: ''
-  models:
-  - i8042
-  name: pc-ps2
-  path: //src/ui/input/drivers/pc-ps2
-  short_description: ACPI i8042 keyboard controller
   supported_system_configurations: []
 - areas:
   - Light
@@ -4157,15 +4168,4 @@ drivers_documentation:
   name: lp50xx-light
   path: //src/ui/light/drivers/lp50xx-light
   short_description: Texas Instruments Lp LED driver
-  supported_system_configurations: []
-- areas:
-  - Connectivity
-  - Ethernet
-  families: []
-  manufacturer: Intel
-  models:
-  - e1000
-  name: e1000
-  path: //zircon/third_party/dev/ethernet/e1000
-  short_description: FreeBSD Intel ethernet driver
   supported_system_configurations: []
