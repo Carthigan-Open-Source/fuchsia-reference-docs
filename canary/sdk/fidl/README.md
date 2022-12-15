@@ -200,6 +200,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.i2c/index">fuchsia.hardware.i2c</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.light/index">fuchsia.hardware.light</a></td>
     <td></td>
 </tr>
