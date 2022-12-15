@@ -3,3 +3,21 @@ toc:
 - title: "Overview"
   path: /reference/sdk/lib/fdio/index.md
 - heading: "fdio headers"
+- title: "lib/fdio/directory.h"
+  path: /reference/sdk/lib/fdio/directory.h.md
+- title: "lib/fdio/fd.h"
+  path: /reference/sdk/lib/fdio/fd.h.md
+- title: "lib/fdio/fdio.h"
+  path: /reference/sdk/lib/fdio/fdio.h.md
+- title: "lib/fdio/io.h"
+  path: /reference/sdk/lib/fdio/io.h.md
+- title: "lib/fdio/namespace.h"
+  path: /reference/sdk/lib/fdio/namespace.h.md
+- title: "lib/fdio/spawn.h"
+  path: /reference/sdk/lib/fdio/spawn.h.md
+- title: "lib/fdio/unsafe.h"
+  path: /reference/sdk/lib/fdio/unsafe.h.md
+- title: "lib/fdio/vfs.h"
+  path: /reference/sdk/lib/fdio/vfs.h.md
+- title: "lib/fdio/watcher.h"
+  path: /reference/sdk/lib/fdio/watcher.h.md
